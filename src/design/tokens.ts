@@ -1,0 +1,69 @@
+import { loadFont as loadFraunces } from "@remotion/google-fonts/Fraunces";
+import { loadFont as loadInter } from "@remotion/google-fonts/Inter";
+import { loadFont as loadJetBrainsMono } from "@remotion/google-fonts/JetBrainsMono";
+import { loadFont as loadCaveat } from "@remotion/google-fonts/Caveat";
+
+const { fontFamily: serifFont } = loadFraunces("normal", {
+  weights: ["600", "700", "800"],
+  subsets: ["latin"],
+});
+const { fontFamily: bodyFont } = loadInter("normal", {
+  weights: ["400", "500", "600", "700"],
+  subsets: ["latin"],
+});
+const { fontFamily: monoFont } = loadJetBrainsMono("normal", {
+  weights: ["400", "500", "700"],
+  subsets: ["latin"],
+});
+const { fontFamily: handFont } = loadCaveat("normal", {
+  weights: ["600", "700"],
+  subsets: ["latin"],
+});
+
+export const NBE_FONTS = {
+  serif: serifFont,
+  body: bodyFont,
+  mono: monoFont,
+  hand: handFont,
+} as const;
+
+/**
+ * Not Boring Economics — "Forensic Receipt" Design System
+ * Distinct from Blueprint Earth (cream #F2EDE4 + navy #0E2A4D).
+ * Palette: Warm-white graph paper + black ink + ONE Signal Red accent.
+ * Gold is ONLY allowed for coin particles inside the Three.js IsoDiorama.
+ */
+export const NBE_COLORS = {
+  paper: "#FAFAF7",
+  receipt: "#FDFDFB",
+  gridMinor: "rgba(60, 110, 180, 0.12)",
+  gridMajor: "rgba(60, 110, 180, 0.22)",
+  ink: "#111111",
+  inkSoft: "#2A2A2A",
+  muted: "#6B6B6B",
+  rule: "rgba(17, 17, 17, 0.18)",
+  ruleStrong: "rgba(17, 17, 17, 0.55)",
+  red: "#D7261E",
+  redWash: "rgba(215, 38, 30, 0.12)",
+  barGrey: "#C6C6C1",
+  barGreyDark: "#9A9A94",
+  // Gold strictly for IsoDiorama coin particles
+  dioramaGold: "#C9A227",
+  dioramaGoldBright: "#E6C65C",
+  // Diorama matte stone/cardboard tones
+  dioramaBg: "#ECEBE6",
+  dioramaWall: "#E2DFD7",
+  dioramaFloor: "#D7D4CC",
+  dioramaSlab: "#C7C2B6",
+  dioramaShelf: "#8F8A7E",
+  dioramaBox: "#B79E7A",
+  dioramaBoxAlt: "#9AA7B2",
+  dioramaCheckout: "#5B646E",
+} as const;
+
+export const NBE_SAFE_16X9 = {
+  width: 1920,
+  height: 1080,
+  padX: 88,
+  padY: 64,
+} as const;
