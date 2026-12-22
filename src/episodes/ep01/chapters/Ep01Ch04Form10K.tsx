@@ -40,10 +40,10 @@ export const Ep01Ch04Form10K: React.FC = () => {
 
   const dipFifty = b5.startFrame + Math.max(12, wordCueLocal(ch, b5, "fifty", 28));
   const sfxCues = buildBeatSfx(ch.beats, [
-    { frame: b3.startFrame + 16, src: "audio/ep01/sfx_paper_slide.wav", volume: 0.36, durationFrames: 16 },
-    { frame: b4.startFrame + s4[0].dur + 18, src: "audio/ep01/sfx_marker_squeak.wav", volume: 0.46, durationFrames: 18 },
-    { frame: dipFifty + 12, src: "audio/ep01/sfx_punch_hit.wav", volume: 0.45, durationFrames: 24 },
-    { frame: b6.startFrame + s6[2].start + 12, src: "audio/ep01/sfx_cha_ching.wav", volume: 0.3, durationFrames: 26 },
+    { frame: b3.startFrame + 16, src: "audio/sfx/sfx_paper_slide.wav", volume: 0.36, durationFrames: 16 },
+    { frame: b4.startFrame + s4[0].dur + 18, src: "audio/sfx/sfx_marker_squeak.wav", volume: 0.46, durationFrames: 18 },
+    { frame: dipFifty + 12, src: "audio/sfx/sfx_punch_hit.wav", volume: 0.45, durationFrames: 24 },
+    { frame: b6.startFrame + s6[2].start + 12, src: "audio/sfx/sfx_cha_ching.wav", volume: 0.3, durationFrames: 26 },
   ]);
 
   return (

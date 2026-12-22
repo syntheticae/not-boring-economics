@@ -62,9 +62,9 @@ export function vWordCueLocal(
 }
 
 const TRANSITION_SFX = [
-  "audio/ep01/sfx_whoosh_tight.wav",
-  "audio/ep01/sfx_card_slap.wav",
-  "audio/ep01/sfx_paper_slide.wav",
+  "audio/sfx/sfx_whoosh_tight.wav",
+  "audio/sfx/sfx_card_slap.wav",
+  "audio/sfx/sfx_paper_slide.wav",
 ];
 
 export function buildVerticalSfx(beats: BeatSpec[], extra: SfxCue[] = []): SfxCue[] {

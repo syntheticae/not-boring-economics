@@ -33,10 +33,10 @@ export const Ep01Ch03LossLeaders: React.FC = () => {
 
   const dipFiveBill = b6.startFrame + Math.max(12, wordCueLocal(ch, b6, "five", 30));
   const sfxCues = buildBeatSfx(ch.beats, [
-    { frame: b2.startFrame + 10, src: "audio/ep01/sfx_receipt_print.wav", volume: 0.36, durationFrames: 36 },
-    { frame: b3.startFrame + s3[1].start + 10, src: "audio/ep01/sfx_marker_squeak.wav", volume: 0.45, durationFrames: 18 },
-    { frame: dipFiveBill + 12, src: "audio/ep01/sfx_cha_ching.wav", volume: 0.32, durationFrames: 26 },
-    { frame: b7.startFrame + s7[2].start + 12, src: "audio/ep01/sfx_barcode_beep.wav", volume: 0.3, durationFrames: 14 },
+    { frame: b2.startFrame + 10, src: "audio/sfx/sfx_receipt_print.wav", volume: 0.36, durationFrames: 36 },
+    { frame: b3.startFrame + s3[1].start + 10, src: "audio/sfx/sfx_marker_squeak.wav", volume: 0.45, durationFrames: 18 },
+    { frame: dipFiveBill + 12, src: "audio/sfx/sfx_cha_ching.wav", volume: 0.32, durationFrames: 26 },
+    { frame: b7.startFrame + s7[2].start + 12, src: "audio/sfx/sfx_barcode_beep.wav", volume: 0.3, durationFrames: 14 },
   ]);
 
   return (

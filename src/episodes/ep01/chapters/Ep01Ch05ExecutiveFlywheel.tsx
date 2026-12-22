@@ -32,10 +32,10 @@ export const Ep01Ch05ExecutiveFlywheel: React.FC = () => {
 
   const dipSeventy = b4.startFrame + Math.max(12, wordCueLocal(ch, b4, "seventy", 30));
   const sfxCues = buildBeatSfx(ch.beats, [
-    { frame: b1.startFrame + s1[1].start + 10, src: "audio/ep01/sfx_receipt_print.wav", volume: 0.36, durationFrames: 36 },
-    { frame: b2.startFrame + s2[1].start + 12, src: "audio/ep01/sfx_cha_ching.wav", volume: 0.34, durationFrames: 26 },
-    { frame: dipSeventy + 12, src: "audio/ep01/sfx_punch_hit.wav", volume: 0.45, durationFrames: 24 },
-    { frame: b6.startFrame + s6[1].start + 16, src: "audio/ep01/sfx_marker_squeak.wav", volume: 0.44, durationFrames: 18 },
+    { frame: b1.startFrame + s1[1].start + 10, src: "audio/sfx/sfx_receipt_print.wav", volume: 0.36, durationFrames: 36 },
+    { frame: b2.startFrame + s2[1].start + 12, src: "audio/sfx/sfx_cha_ching.wav", volume: 0.34, durationFrames: 26 },
+    { frame: dipSeventy + 12, src: "audio/sfx/sfx_punch_hit.wav", volume: 0.45, durationFrames: 24 },
+    { frame: b6.startFrame + s6[1].start + 16, src: "audio/sfx/sfx_marker_squeak.wav", volume: 0.44, durationFrames: 18 },
   ]);
 
   return (

@@ -47,10 +47,10 @@ export const brollDurationFrames = 786;
 
 export const Ep01Short1Vertical: React.FC = () => {
   const sfxCues = buildVerticalSfx(CLIP.beats, [
-    { frame: bInflation.startFrame + 6, src: "audio/ep01/sfx_receipt_print.wav", volume: 0.34, durationFrames: 36 },
-    { frame: bQuote.startFrame + qA, src: "audio/ep01/sfx_punch_hit.wav", volume: 0.5, durationFrames: 30 },
-    { frame: bTrust.startFrame + trA, src: "audio/ep01/sfx_cha_ching.wav", volume: 0.48, durationFrames: 42 },
-    { frame: bVerdict.startFrame + veA + 8, src: "audio/ep01/sfx_card_slap.wav", volume: 0.5, durationFrames: 24 },
+    { frame: bInflation.startFrame + 6, src: "audio/sfx/sfx_receipt_print.wav", volume: 0.34, durationFrames: 36 },
+    { frame: bQuote.startFrame + qA, src: "audio/sfx/sfx_punch_hit.wav", volume: 0.5, durationFrames: 30 },
+    { frame: bTrust.startFrame + trA, src: "audio/sfx/sfx_cha_ching.wav", volume: 0.48, durationFrames: 42 },
+    { frame: bVerdict.startFrame + veA + 8, src: "audio/sfx/sfx_card_slap.wav", volume: 0.5, durationFrames: 24 },
   ]);
 
   const silenceDips = [

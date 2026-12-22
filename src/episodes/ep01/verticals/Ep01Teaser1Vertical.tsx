@@ -49,10 +49,10 @@ export const brollDurationFrames = 565;
 
 export const Ep01Teaser1Vertical: React.FC = () => {
   const sfxCues = buildVerticalSfx(CLIP.beats, [
-    { frame: bHotdog.startFrame + 6, src: "audio/ep01/sfx_receipt_print.wav", volume: 0.34, durationFrames: 38 },
-    { frame: bLine3.startFrame + 16, src: "audio/ep01/sfx_marker_squeak.wav", volume: 0.42, durationFrames: 26 },
-    { frame: bFees.startFrame + feA, src: "audio/ep01/sfx_cha_ching.wav", volume: 0.48, durationFrames: 45 },
-    { frame: bShare.startFrame + 8, src: "audio/ep01/sfx_punch_hit.wav", volume: 0.45, durationFrames: 30 },
+    { frame: bHotdog.startFrame + 6, src: "audio/sfx/sfx_receipt_print.wav", volume: 0.34, durationFrames: 38 },
+    { frame: bLine3.startFrame + 16, src: "audio/sfx/sfx_marker_squeak.wav", volume: 0.42, durationFrames: 26 },
+    { frame: bFees.startFrame + feA, src: "audio/sfx/sfx_cha_ching.wav", volume: 0.48, durationFrames: 45 },
+    { frame: bShare.startFrame + 8, src: "audio/sfx/sfx_punch_hit.wav", volume: 0.45, durationFrames: 30 },
   ]);
 
   // 0.50s (15f) silence dip right before the $5.32B reveal card

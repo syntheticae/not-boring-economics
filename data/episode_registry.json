@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "channel": "Not Boring Economics",
+  "handle": "@NotBoringEconomics",
+  "openingArchetypes": [
+    "LiveWarehouseReceiptHook",
+    "Form10KLineAuditSlam",
+    "PriceTagParadoxSplit",
+    "CounterintuitiveNumberReveal",
+    "PhysicalObjectTearDown"
+  ],
+  "thumbnailArchetypes": [
+    "RisographSingleGroundBait",
+    "CleanHalftoneZineCutout"
+  ],
+  "episodes": [
+    {
+      "id": "ep01",
+      "status": "completed",
+      "title": "Costco Barely Makes Money on Groceries. Here's How It Wins.",
+      "primaryFiling": "COST FY2025 Form 10-K",
+      "pillar": "Business Model",
+      "thumbnailFile": "Ep01_Thumb_A_v5.png",
+      "openingArchetype": "LiveWarehouseReceiptHook",
+      "thumbnailArchetype": "RisographSingleGroundBait",
+      "distinctiveEntities": ["costco", "kirkland", "hot dog", "rotisserie", "lincoln premium poultry"],
+      "durationSec16x9": 781.1,
+      "verticalPack": {
+        "files": [
+          "Ep01_Teaser1_9x16.mp4",
+          "Ep01_Short1_9x16.mp4",
+          "Ep01_Short2_9x16.mp4"
+        ],
+        "durationsSec": [42.1, 55.95, 51.0],
+        "totalCycleMinutes": 45.2,
+        "preProdMinutes": 15.5,
+        "cloudRenderMinutes": 15.5,
+        "proofQaMinutes": 14.2,
+        "topBottleneck": "Short1 AAC true-peak overshoot (-0.4 dBTP) rework",
+        "metrics": {
+          "lufs": [-14.7, -14.6, -14.8],
+          "truePeak": [-2.6, -3.6, -2.1],
+          "tempoMedianAvg": 3.9,
+          "brollCoverageAvg": 45.2
+        }
+      },
+      "productionTiming": {
+        "startedUtc": "2026-12-22T06:00:00Z",
+        "completedUtc": "2026-12-22T12:30:00Z",
+        "totalCycleMinutes": 154.0,
+        "preProdMinutes": 85.8,
+        "cloudRenderMinutes": 47.5,
+        "proofQaMinutes": 20.7,
+        "combinedCycleMinutes": 199.2,
+        "topBottleneck": "master-16x9 FFmpeg faster (24.9m) + 12-stream pull (11.7m)",
+        "deltaVsPrevMinutes": null
+      },
+      "metrics": {
+        "lufs16x9": -14.6,
+        "truePeak16x9": -1.3,
+        "tempoMedian16x9": 1.3,
+        "tempoMedianVerticalAvg": 3.9,
+        "brollCoverage16x9": 38.6,
+        "cuts16x9": 132
+      }
+    }
+  ]
+}

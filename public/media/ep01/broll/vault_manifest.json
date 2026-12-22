@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep01",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep01",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep01",
+  "assetName": "ep01_broll_vault.tar.gz",
+  "archiveBytes": 74924264,
+  "archiveSha256": "4d75a3a1a1e3b0a26668be494c92d572a0266999351fd1a34b09f353ffc54b26",
+  "rawTotalBytes": 74932686,
+  "clipCount": 18,
+  "archivedUtc": "2026-12-22T14:31:38Z",
+  "restoreCommand": "py scripts/archive_episode_media.py restore --episode ep01",
+  "files": [
+    {
+      "name": "broll_01_warehouse.mp4",
+      "bytes": 4052836,
+      "sha256": "8dff39848b9e289b17ffc707c52670fecb5ddd1d59001500c7c9ef4119407ab6"
+    },
+    {
+      "name": "broll_02_cart.mp4",
+      "bytes": 7227274,
+      "sha256": "bb188fffb8525a617f220afd7b27d52aa161a5186c56c80fb2b3e96729c43717"
+    },
+    {
+      "name": "broll_03_food.mp4",
+      "bytes": 4408676,
+      "sha256": "902d0da77df9460fdd2574e25e4e954597ad615101a5970ebd1332feaa11bf24"
+    },
+    {
+      "name": "broll_04_shelves.mp4",
+      "bytes": 5376104,
+      "sha256": "034ae9309fcd5ff57e29f1f12f7c560938edf46cc10f80f0db350907c29a98ca"
+    },
+    {
+      "name": "broll_05_forklift.mp4",
+      "bytes": 3764747,
+      "sha256": "1973d30321504bbd16ed210ece90eb1be56434e5cf0152ea606d1ab549e06b22"
+    },
+    {
+      "name": "broll_06_card.mp4",
+      "bytes": 2504774,
+      "sha256": "afdc786dcb84907be776e3641cb3321568ba45086c4e657c5bf0bb40fd4384ca"
+    },
+    {
+      "name": "broll_07_crowd.mp4",
+      "bytes": 5684978,
+      "sha256": "cb7d91d5832bad7dae21e8bb30c1164625d87246a6c9b724443a02b49e9fbb92"
+    },
+    {
+      "name": "broll_08_factory.mp4",
+      "bytes": 4365621,
+      "sha256": "c5486efaba2ff3ccb45b34e97796e87f38ef3e4e80c339d22022a2ba07216aa1"
+    },
+    {
+      "name": "broll_09_truck_aerial.mp4",
+      "bytes": 4594404,
+      "sha256": "d5218564f52069e5b7c7324191fdeba192b9bc6007e7435b7fad5930beee9500"
+    },
+    {
+      "name": "broll_10_truck_straight.mp4",
+      "bytes": 6555834,
+      "sha256": "6f59ba34f48d336fd4e6784f117e322f7b270f3b273692ccf69ab37aa24a8953"
+    },
+    {
+      "name": "broll_11_rotisserie.mp4",
+      "bytes": 3949609,
+      "sha256": "ed42619f8de6215f942c43537075c13d40684a79d3119cae9d55292e6b870f5a"
+    },
+    {
+      "name": "broll_12_grill.mp4",
+      "bytes": 2326150,
+      "sha256": "476a49aab43192660bae6752a0e544e82cc8557c95a4789a980fca408cf7dfb2"
+    },
+    {
+      "name": "broll_13_office_ledger.mp4",
+      "bytes": 744262,
+      "sha256": "4734de9bc50caa6d023533e043f16faeae94b410c48152e6ad79642bd8162bee"
+    },
+    {
+      "name": "broll_14_cash_bills.mp4",
+      "bytes": 2466283,
+      "sha256": "074f64d5750b1d63ddee3eb8641d4fced857b427a20b913bf420c85fceb5b467"
+    },
+    {
+      "name": "broll_15_cash_fan.mp4",
+      "bytes": 2666028,
+      "sha256": "2d101bea43b721e760488cde21e19de4bdc4ad95fdbcc043bbe596fc6a4ed30c"
+    },
+    {
+      "name": "broll_16_cargo_port.mp4",
+      "bytes": 5675953,
+      "sha256": "4e81c59b7a284c446fe8f77284c1ceea56cbb98d5a530b7e51b5d74069b1a94e"
+    },
+    {
+      "name": "broll_17_cardboard_box.mp4",
+      "bytes": 3365331,
+      "sha256": "59df7de73dfa1e878ca15a693295b4003b7618966429be182f5dc0a111df9a2b"
+    },
+    {
+      "name": "broll_18_airplane.mp4",
+      "bytes": 5203822,
+      "sha256": "966ad83eefc8c1953f94d9ffc17fc0e9a5e46a8343cc6eb3030796fc84927756"
+    }
+  ]
+}

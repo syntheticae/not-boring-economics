@@ -34,10 +34,10 @@ export const Ep01Ch02AntiRetailer: React.FC = () => {
 
   const dipEleven = b7.startFrame + Math.max(12, wordCueLocal(ch, b7, "eleven", 20));
   const sfxCues = buildBeatSfx(ch.beats, [
-    { frame: b2.startFrame + s2[3].start + 12, src: "audio/ep01/sfx_receipt_print.wav", volume: 0.36, durationFrames: 36 },
-    { frame: b5.startFrame + s5[1].start + 18, src: "audio/ep01/sfx_marker_squeak.wav", volume: 0.4, durationFrames: 18 },
-    { frame: b6.startFrame + 16, src: "audio/ep01/sfx_paper_slide.wav", volume: 0.36, durationFrames: 16 },
-    { frame: dipEleven + 14, src: "audio/ep01/sfx_punch_hit.wav", volume: 0.42, durationFrames: 24 },
+    { frame: b2.startFrame + s2[3].start + 12, src: "audio/sfx/sfx_receipt_print.wav", volume: 0.36, durationFrames: 36 },
+    { frame: b5.startFrame + s5[1].start + 18, src: "audio/sfx/sfx_marker_squeak.wav", volume: 0.4, durationFrames: 18 },
+    { frame: b6.startFrame + 16, src: "audio/sfx/sfx_paper_slide.wav", volume: 0.36, durationFrames: 16 },
+    { frame: dipEleven + 14, src: "audio/sfx/sfx_punch_hit.wav", volume: 0.42, durationFrames: 24 },
   ]);
 
   return (

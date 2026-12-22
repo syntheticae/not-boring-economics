@@ -31,9 +31,9 @@ export const Ep01Ch07Verdict: React.FC = () => {
 
   const dipSub = b5.startFrame + Math.max(12, wordCueLocal(ch, b5, "subscription", 36));
   const sfxCues = buildBeatSfx(ch.beats, [
-    { frame: b5.startFrame + s5[1].start + 12, src: "audio/ep01/sfx_punch_hit.wav", volume: 0.52, durationFrames: 26 },
-    { frame: b6.startFrame + 8, src: "audio/ep01/sfx_whoosh_tight.wav", volume: 0.36, durationFrames: 18 },
-    { frame: b7.startFrame + 20, src: "audio/ep01/sfx_marker_squeak.wav", volume: 0.48, durationFrames: 18 },
+    { frame: b5.startFrame + s5[1].start + 12, src: "audio/sfx/sfx_punch_hit.wav", volume: 0.52, durationFrames: 26 },
+    { frame: b6.startFrame + 8, src: "audio/sfx/sfx_whoosh_tight.wav", volume: 0.36, durationFrames: 18 },
+    { frame: b7.startFrame + 20, src: "audio/sfx/sfx_marker_squeak.wav", volume: 0.48, durationFrames: 18 },
   ]);
 
   return (

@@ -27,7 +27,7 @@ from pathlib import Path
 from typing import Any
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
-DEFAULT_GEMINI_MODELS = ("gemini-2.5-flash", "gemini-2.0-flash")
+DEFAULT_GEMINI_MODELS = ("gemini-3.8-flash", "gemini-3.5-flash", "gemini-3-flash-preview", "gemini-flash-latest")
 
 
 def format_srt_timestamp(sec: float) -> str:

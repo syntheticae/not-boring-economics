@@ -76,6 +76,7 @@ jobs:
             src
             scripts
             public/audio/sfx
+            public/audio/nbe_grooves
             public/audio/cc0_bank
             public/media/film_grain_256.png
             public/media/nbe
@@ -124,6 +125,7 @@ jobs:
             src
             scripts
             public/audio/sfx
+            public/audio/nbe_grooves
             public/audio/cc0_bank
             public/media/film_grain_256.png
             public/media/nbe
@@ -219,12 +221,19 @@ jobs:
               "--inputs", *ch_files,
               "--output", str(out_mp4),
               "--preset", "youtube",
-              "--x264-preset", "faster",
+              "--x264-preset", "veryfast",
           ], text=True)
           print(master_out, end="" if master_out.endswith("\n") else "\n")
           ln = {}
           try:
-              ln = json.loads(master_out).get("loudnormMeasured") or {}
+              parsed_m = json.loads(master_out)
+              ln_out = parsed_m.get("loudnormOutput") or {}
+              ln_in = parsed_m.get("loudnormMeasured") or {}
+              ln = {
+                  "i": ln_out.get("output_i") if ln_out.get("output_i") is not None else ln_in.get("input_i"),
+                  "tp": ln_out.get("output_tp") if ln_out.get("output_tp") is not None else ln_in.get("input_tp"),
+                  "lra": ln_out.get("output_lra") if ln_out.get("output_lra") is not None else ln_in.get("input_lra"),
+              }
           except Exception:
               pass
 
@@ -275,9 +284,9 @@ jobs:
                   "pixFmt": v_stream.get("pix_fmt"),
                   "colorPrimaries": v_stream.get("color_primaries"),
                   "audioCodec": a_stream.get("codec_name"),
-                  "loudnessLufs": ln.get("input_i"),
-                  "loudnessTruePeak": ln.get("input_tp"),
-                  "loudnessLra": ln.get("input_lra"),
+                  "loudnessLufs": ln.get("i"),
+                  "loudnessTruePeak": ln.get("tp"),
+                  "loudnessLra": ln.get("lra"),
               }],
           }
           for target_dir in (enc_dir, proof_dir):
@@ -365,7 +374,14 @@ jobs:
               print(master_out, end="" if master_out.endswith("\n") else "\n")
               ln = {}
               try:
-                  ln = json.loads(master_out).get("loudnormMeasured") or {}
+                  parsed_m = json.loads(master_out)
+                  ln_out = parsed_m.get("loudnormOutput") or {}
+                  ln_in = parsed_m.get("loudnormMeasured") or {}
+                  ln = {
+                      "i": ln_out.get("output_i") if ln_out.get("output_i") is not None else ln_in.get("input_i"),
+                      "tp": ln_out.get("output_tp") if ln_out.get("output_tp") is not None else ln_in.get("input_tp"),
+                      "lra": ln_out.get("output_lra") if ln_out.get("output_lra") is not None else ln_in.get("input_lra"),
+                  }
               except Exception:
                   pass
 
@@ -409,9 +425,9 @@ jobs:
                   "pixFmt": v_stream.get("pix_fmt"),
                   "colorPrimaries": v_stream.get("color_primaries"),
                   "audioCodec": a_stream.get("codec_name"),
-                  "loudnessLufs": ln.get("input_i"),
-                  "loudnessTruePeak": ln.get("input_tp"),
-                  "loudnessLra": ln.get("input_lra"),
+                  "loudnessLufs": ln.get("i"),
+                  "loudnessTruePeak": ln.get("tp"),
+                  "loudnessLra": ln.get("lra"),
               })
 
           manifest = {

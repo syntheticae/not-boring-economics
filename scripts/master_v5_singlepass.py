@@ -22,6 +22,32 @@ import time
 from pathlib import Path
 
 FFMPEG_SKILL_WIN = Path(r"C:\Users\afa\.gemini\config\plugins\ffmpeg-skill\scripts")
+FFMPEG_SKILL_LINUX = Path.home() / ".local" / "share" / "nbe-ffmpeg-skill" / "scripts"
+
+
+def resolve_ffmpeg_skill_dir() -> Path | None:
+    for cand in (FFMPEG_SKILL_WIN, FFMPEG_SKILL_LINUX):
+        if (cand / "check.py").exists():
+            return cand
+    return None
+
+
+def verify_output_ebur128(output: Path) -> dict:
+    """Measure the FINAL encoded output via ffmpeg ebur128 (catches post-AAC inter-sample peaks!)."""
+    null_sink = "NUL" if sys.platform == "win32" else "/dev/null"
+    proc = run_capture([
+        "ffmpeg", "-hide_banner", "-nostats", "-i", str(output),
+        "-af", "ebur128=peak=true", "-vn", "-f", "null", null_sink,
+    ])
+    tail = proc.stderr.split("Summary:")[-1] if "Summary:" in proc.stderr else proc.stderr[-1500:]
+    m_i = re.search(r"I:\s*(-?\d+(?:\.\d+)?)\s*LUFS", tail)
+    m_lra = re.search(r"LRA:\s*(-?\d+(?:\.\d+)?)\s*LU", tail)
+    m_tp = re.search(r"Peak:\s*(-?\d+(?:\.\d+)?)\s*dBFS", tail)
+    return {
+        "output_i": float(m_i.group(1)) if m_i else None,
+        "output_lra": float(m_lra.group(1)) if m_lra else None,
+        "output_tp": float(m_tp.group(1)) if m_tp else None,
+    }
 
 
 def run_capture(cmd: list[str]) -> subprocess.CompletedProcess:
@@ -133,7 +159,8 @@ def single_pass_encode(
 
 
 def run_qa_if_available(output: Path, preset: str, qa_sheet: Path | None) -> dict:
-    if not FFMPEG_SKILL_WIN.exists():
+    skill_dir = resolve_ffmpeg_skill_dir()
+    if skill_dir is None:
         # Minimal cross-platform ffprobe check on Linux/CI where ffmpeg-skill isn't installed
         probe = run_capture([
             "ffprobe", "-v", "error", "-show_format", "-show_streams", "-of", "json", str(output),
@@ -153,7 +180,7 @@ def run_qa_if_available(output: Path, preset: str, qa_sheet: Path | None) -> dic
     checks = {}
     measured: dict[str, object] = {}
     for plat in platforms:
-        args = [sys.executable, str(FFMPEG_SKILL_WIN / "check.py"), str(output), "--platform", plat, "--expect-identity", identity, "--json"]
+        args = [sys.executable, str(skill_dir / "check.py"), str(output), "--platform", plat, "--expect-identity", identity, "--json"]
         if plat in ("youtube", "reels"):
             args.append("--content")
         res = json.loads(run_capture(args).stdout)
@@ -177,7 +204,7 @@ def run_qa_if_available(output: Path, preset: str, qa_sheet: Path | None) -> dic
     if qa_sheet:
         safe_flag = "reels" if preset == "reels" else "youtube"
         run_capture([
-            sys.executable, str(FFMPEG_SKILL_WIN / "look.py"),
+            sys.executable, str(skill_dir / "look.py"),
             str(output), "--tiles", "4x3", "--safe", safe_flag, "-o", str(qa_sheet), "--overwrite", "--json",
         ])
 
@@ -210,6 +237,7 @@ def main() -> None:
         preset=args.preset,
         x264_preset=args.x264_preset,
     )
+    output_ebur = verify_output_ebur128(output)
     qa = run_qa_if_available(output, args.preset, qa_sheet)
     total_sec = round(time.perf_counter() - t_start, 2)
 
@@ -223,8 +251,16 @@ def main() -> None:
             "input_tp": measured_ln["input_tp"],
             "input_lra": measured_ln.get("input_lra"),
         },
+        "loudnormOutput": output_ebur,
         "qa": qa,
     }, indent=2))
+
+    if output_ebur["output_tp"] is not None and output_ebur["output_tp"] > -1.0:
+        print(
+            f"[master_v5_singlepass] FAIL: Post-mastered true peak {output_ebur['output_tp']} dBFS exceeds -1.0 dBTP ceiling!",
+            file=sys.stderr,
+        )
+        sys.exit(2)
 
 
 if __name__ == "__main__":

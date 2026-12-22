@@ -1,5 +1,5 @@
 """Generate 3 distinct stereo editorial groove BGM variations for Full Episode 01 (13–14 min)
-so chapters never feel repetitive or fatiguing. Outputs compact 256kbps MP3s to public/audio/ep01/full/
+so chapters never feel repetitive or fatiguing. Outputs compact 256kbps MP3s to public/audio/nbe_grooves/
 plus 20s preview WAVs to out/bgm_previews/ for mandatory read_file audio QA.
 """
 
@@ -11,7 +11,7 @@ from pathlib import Path
 import numpy as np
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT_MP3 = ROOT / "public" / "audio" / "ep01" / "full"
+OUT_MP3 = ROOT / "public" / "audio" / "nbe_grooves"
 OUT_PREV = ROOT / "out" / "bgm_previews"
 OUT_MP3.mkdir(parents=True, exist_ok=True)
 OUT_PREV.mkdir(parents=True, exist_ok=True)

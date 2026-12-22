@@ -31,9 +31,9 @@ export const Ep01Ch06CashFloat: React.FC = () => {
 
   const dipFourFive = b5.startFrame + Math.max(12, wordCueLocal(ch, b5, "four", 24));
   const sfxCues = buildBeatSfx(ch.beats, [
-    { frame: b2.startFrame + s2[3].start + 12, src: "audio/ep01/sfx_marker_squeak.wav", volume: 0.42, durationFrames: 18 },
-    { frame: b3.startFrame + s3[5].start + 10, src: "audio/ep01/sfx_cha_ching.wav", volume: 0.34, durationFrames: 26 },
-    { frame: dipFourFive + 12, src: "audio/ep01/sfx_punch_hit.wav", volume: 0.46, durationFrames: 24 },
+    { frame: b2.startFrame + s2[3].start + 12, src: "audio/sfx/sfx_marker_squeak.wav", volume: 0.42, durationFrames: 18 },
+    { frame: b3.startFrame + s3[5].start + 10, src: "audio/sfx/sfx_cha_ching.wav", volume: 0.34, durationFrames: 26 },
+    { frame: dipFourFive + 12, src: "audio/sfx/sfx_punch_hit.wav", volume: 0.46, durationFrames: 24 },
   ]);
 
   return (

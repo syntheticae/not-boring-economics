@@ -108,11 +108,11 @@ const DioDpoRaceCard: React.FC<{ dur: number }> = ({ dur }) => {
 
 export const Ep01Short2Vertical: React.FC = () => {
   const sfxCues = buildVerticalSfx(CLIP.beats, [
-    { frame: bInv.startFrame + 8, src: "audio/ep01/sfx_receipt_print.wav", volume: 0.34, durationFrames: 34 },
-    { frame: bSup.startFrame + 16, src: "audio/ep01/sfx_marker_squeak.wav", volume: 0.4, durationFrames: 26 },
-    { frame: bDef.startFrame + defB - 4, src: "audio/ep01/sfx_cha_ching.wav", volume: 0.46, durationFrames: 42 },
-    { frame: bComb.startFrame + coA + 6, src: "audio/ep01/sfx_punch_hit.wav", volume: 0.5, durationFrames: 28 },
-    { frame: bVerdict.startFrame + veA + 8, src: "audio/ep01/sfx_card_slap.wav", volume: 0.5, durationFrames: 22 },
+    { frame: bInv.startFrame + 8, src: "audio/sfx/sfx_receipt_print.wav", volume: 0.34, durationFrames: 34 },
+    { frame: bSup.startFrame + 16, src: "audio/sfx/sfx_marker_squeak.wav", volume: 0.4, durationFrames: 26 },
+    { frame: bDef.startFrame + defB - 4, src: "audio/sfx/sfx_cha_ching.wav", volume: 0.46, durationFrames: 42 },
+    { frame: bComb.startFrame + coA + 6, src: "audio/sfx/sfx_punch_hit.wav", volume: 0.5, durationFrames: 28 },
+    { frame: bVerdict.startFrame + veA + 8, src: "audio/sfx/sfx_card_slap.wav", volume: 0.5, durationFrames: 22 },
   ]);
 
   const silenceDips = [

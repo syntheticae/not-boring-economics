@@ -39,8 +39,8 @@ export const Ep01PreviewOpen: React.FC = () => {
     <AbsoluteFill style={{ backgroundColor: NBE_COLORS.paper }}>
       {/* Energetic Puck Narration + 118 BPM Underscore + 3 Pre-Punchline Silence Dips + Foley */}
       <CinemaAudioBedNBE
-        voSrc="audio/ep01/ep01_preview_v2_vo.wav"
-        bgmSrc="audio/ep01/nbe_ep01_bgm_v2.wav"
+        voSrc="audio/ep01/full/ep01_ch01_vo.mp3"
+        bgmSrc="audio/nbe_grooves/bgm_groove_main.mp3"
         totalFrames={1740}
         bgmIntroVol={0.22}
         bgmUnderVoVol={0.14}
@@ -51,26 +51,26 @@ export const Ep01PreviewOpen: React.FC = () => {
           { startFrame: 1361, endFrame: 1380, fadeFrames: 5 }, // Right before "Wait a second!" / "Over half"
         ]}
         sfxCues={[
-          { frame: 0, src: "audio/ep01/sfx_whoosh_tight.wav", volume: 0.34, durationFrames: 18 },
-          { frame: 74, src: "audio/ep01/sfx_receipt_print.wav", volume: 0.44, durationFrames: 46 },
-          { frame: 159, src: "audio/ep01/sfx_barcode_beep.wav", volume: 0.32, durationFrames: 14 },
-          { frame: 210, src: "audio/ep01/sfx_marker_squeak.wav", volume: 0.45, durationFrames: 18 },
-          { frame: 292, src: "audio/ep01/sfx_card_slap.wav", volume: 0.34, durationFrames: 18 },
-          { frame: 406, src: "audio/ep01/sfx_paper_slide.wav", volume: 0.36, durationFrames: 16 },
-          { frame: 503, src: "audio/ep01/sfx_whoosh_tight.wav", volume: 0.36, durationFrames: 16 },
-          { frame: 561, src: "audio/ep01/sfx_marker_squeak.wav", volume: 0.5, durationFrames: 20 },
-          { frame: 566, src: "audio/ep01/sfx_cha_ching.wav", volume: 0.28, durationFrames: 28 },
-          { frame: 663, src: "audio/ep01/sfx_whoosh_tight.wav", volume: 0.32, durationFrames: 18 },
-          { frame: 768, src: "audio/ep01/sfx_paper_slide.wav", volume: 0.34, durationFrames: 16 },
-          { frame: 867, src: "audio/ep01/sfx_paper_slide.wav", volume: 0.38, durationFrames: 16 },
-          { frame: 970, src: "audio/ep01/sfx_marker_squeak.wav", volume: 0.5, durationFrames: 20 },
-          { frame: 1032, src: "audio/ep01/sfx_barcode_beep.wav", volume: 0.26, durationFrames: 16 },
-          { frame: 1130, src: "audio/ep01/sfx_card_slap.wav", volume: 0.44, durationFrames: 18 },
-          { frame: 1224, src: "audio/ep01/sfx_punch_hit.wav", volume: 0.46, durationFrames: 24 },
-          { frame: 1252, src: "audio/ep01/sfx_cha_ching.wav", volume: 0.34, durationFrames: 28 },
-          { frame: 1380, src: "audio/ep01/sfx_whoosh_tight.wav", volume: 0.38, durationFrames: 24 },
-          { frame: 1479, src: "audio/ep01/sfx_whoosh_tight.wav", volume: 0.32, durationFrames: 18 },
-          { frame: 1585, src: "audio/ep01/sfx_marker_squeak.wav", volume: 0.52, durationFrames: 20 },
+          { frame: 0, src: "audio/sfx/sfx_whoosh_tight.wav", volume: 0.34, durationFrames: 18 },
+          { frame: 74, src: "audio/sfx/sfx_receipt_print.wav", volume: 0.44, durationFrames: 46 },
+          { frame: 159, src: "audio/sfx/sfx_barcode_beep.wav", volume: 0.32, durationFrames: 14 },
+          { frame: 210, src: "audio/sfx/sfx_marker_squeak.wav", volume: 0.45, durationFrames: 18 },
+          { frame: 292, src: "audio/sfx/sfx_card_slap.wav", volume: 0.34, durationFrames: 18 },
+          { frame: 406, src: "audio/sfx/sfx_paper_slide.wav", volume: 0.36, durationFrames: 16 },
+          { frame: 503, src: "audio/sfx/sfx_whoosh_tight.wav", volume: 0.36, durationFrames: 16 },
+          { frame: 561, src: "audio/sfx/sfx_marker_squeak.wav", volume: 0.5, durationFrames: 20 },
+          { frame: 566, src: "audio/sfx/sfx_cha_ching.wav", volume: 0.28, durationFrames: 28 },
+          { frame: 663, src: "audio/sfx/sfx_whoosh_tight.wav", volume: 0.32, durationFrames: 18 },
+          { frame: 768, src: "audio/sfx/sfx_paper_slide.wav", volume: 0.34, durationFrames: 16 },
+          { frame: 867, src: "audio/sfx/sfx_paper_slide.wav", volume: 0.38, durationFrames: 16 },
+          { frame: 970, src: "audio/sfx/sfx_marker_squeak.wav", volume: 0.5, durationFrames: 20 },
+          { frame: 1032, src: "audio/sfx/sfx_barcode_beep.wav", volume: 0.26, durationFrames: 16 },
+          { frame: 1130, src: "audio/sfx/sfx_card_slap.wav", volume: 0.44, durationFrames: 18 },
+          { frame: 1224, src: "audio/sfx/sfx_punch_hit.wav", volume: 0.46, durationFrames: 24 },
+          { frame: 1252, src: "audio/sfx/sfx_cha_ching.wav", volume: 0.34, durationFrames: 28 },
+          { frame: 1380, src: "audio/sfx/sfx_whoosh_tight.wav", volume: 0.38, durationFrames: 24 },
+          { frame: 1479, src: "audio/sfx/sfx_whoosh_tight.wav", volume: 0.32, durationFrames: 18 },
+          { frame: 1585, src: "audio/sfx/sfx_marker_squeak.wav", volume: 0.52, durationFrames: 20 },
         ]}
       />
 
