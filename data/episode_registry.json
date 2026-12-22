@@ -10,8 +10,12 @@
     "PhysicalObjectTearDown"
   ],
   "thumbnailArchetypes": [
-    "RisographSingleGroundBait",
-    "CleanHalftoneZineCutout"
+    "EditorialFlatLayForensics",
+    "SurrealMaterialTransform",
+    "RippedPaperMacroReveal",
+    "MixedMediaPhotoCollage",
+    "TactilePhysicalMetaphor",
+    "MonumentalScaleDepth"
   ],
   "episodes": [
     {
@@ -90,7 +94,7 @@
       "pillar": "Business Model / Forensic Accounting",
       "thumbnailFile": "Ep02_Thumb_A_v5.png",
       "openingArchetype": "Form10KLineAuditSlam",
-      "thumbnailArchetype": "CleanHalftoneZineCutout",
+      "thumbnailArchetype": "MixedMediaPhotoCollage",
       "distinctiveEntities": [
         "nvidia",
         "nvda",
@@ -169,7 +173,7 @@
       "pillar": "Business Model / Forensic Accounting",
       "thumbnailFile": "Ep03_Thumb_A_v5.png",
       "openingArchetype": "PriceTagParadoxSplit",
-      "thumbnailArchetype": "RisographSingleGroundBait",
+      "thumbnailArchetype": "SurrealMaterialTransform",
       "distinctiveEntities": [
         "delta",
         "dal",

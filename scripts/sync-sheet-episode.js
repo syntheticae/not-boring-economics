@@ -24,12 +24,32 @@ const { loadDotEnvInto } = require("./artifact-crypto");
 
 const ROOT = path.resolve(__dirname, "..");
 
+function resolveGsheetsBin() {
+  if (process.platform !== "win32") return "gsheets";
+  // Prefer newest Antigravity plugin CLI shim (carries live session auth token)
+  const shimsDir = path.join(os.homedir(), ".gemini", "antigravity", "plugin_cli_shims");
+  if (fs.existsSync(shimsDir)) {
+    const candidates = [];
+    for (const d of fs.readdirSync(shimsDir, { withFileTypes: true })) {
+      if (!d.isDirectory() || !d.name.startsWith("agy-plugin-cli-")) continue;
+      const cmdPath = path.join(shimsDir, d.name, "gsheets.cmd");
+      if (fs.existsSync(cmdPath)) {
+        candidates.push({ cmdPath, mtimeMs: fs.statSync(cmdPath).mtimeMs });
+      }
+    }
+    candidates.sort((a, b) => b.mtimeMs - a.mtimeMs);
+    if (candidates.length > 0) return candidates[0].cmdPath;
+  }
+  return "gsheets";
+}
+
 function runGsheets(args) {
   const opts = { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] };
+  const bin = resolveGsheetsBin();
   if (process.platform === "win32") {
-    return execFileSync("cmd.exe", ["/d", "/s", "/c", "gsheets", ...args], opts).trim();
+    return execFileSync("cmd.exe", ["/d", "/s", "/c", bin, ...args], opts).trim();
   }
-  return execFileSync("gsheets", args, opts).trim();
+  return execFileSync(bin, args, opts).trim();
 }
 
 function runJsonBatch(sid, subcmd, payload, prefix) {
@@ -80,7 +100,14 @@ function computeNextRotation(archetypes, currentArchetype) {
 function computeNextThumbRotation(thumbs, currentThumb) {
   const pool = thumbs && thumbs.length > 0
     ? thumbs
-    : ["RisographSingleGroundBait", "CleanHalftoneZineCutout"];
+    : [
+        "EditorialFlatLayForensics",
+        "SurrealMaterialTransform",
+        "RippedPaperMacroReveal",
+        "MixedMediaPhotoCollage",
+        "TactilePhysicalMetaphor",
+        "MonumentalScaleDepth",
+      ];
   const idx = pool.indexOf(currentThumb);
   return pool[idx >= 0 ? (idx + 1) % pool.length : 0];
 }

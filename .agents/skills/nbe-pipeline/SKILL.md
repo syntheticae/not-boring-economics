@@ -46,7 +46,7 @@ description: Production playbook v3 for Not Boring Economics — Market-First hi
   - DOM-anchored `<RedPenWrap>` ONLY (zero hardcoded screen coords).
   - Bright Studio 3D (`mean_luma >= 165`, `RoomEnvironment` + `<Edges />`), `ForensicStamp width <= 680` on 9:16.
   - Alternate high-contrast surfaces (B-roll / crimson / ink / paper) so every cut triggers `< 4.0s` on 9:16.
-  - Composite episode thumbnail via `NBEThumbnailV2.tsx` following Anti-Copycat Law (single object, unified paper ground, `0–4` words, `1–2` text colors, bottom-right `140x44px` clear).
+  - Generate bespoke 16:9 episode thumbnail directly via Nano Banana (`image-generator`) following `.agents/skills/nbe-thumbnail-art/SKILL.md` (rotate across 6 visual families, `0%` title overlap via `title.py`, never repeat color/motif within 3 episodes), verify `1280×720` + `160×90` + `140×44` safe zone via `scripts/qa_thumbnail.py` + `read_file`, then install with `--install`.
 - `py scripts/episode_timer.py mark --episode epXX --phase stills_qa`.
 - Run: `py scripts/pre_flight_lint.py --episode epXX --pre-still` → `npx tsc --noEmit` → render beat stills + thumbnails (`320x180` & `160x90` mobile scale) → inspect EVERY still via `read_file`.
 

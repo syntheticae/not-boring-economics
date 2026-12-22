@@ -436,8 +436,12 @@ def run_scout(registry_path: Path, out_path: Path, limit: int = 12, mine_hooks: 
         "PhysicalObjectTearDown",
     ]
     thumb_archs: list[str] = reg.get("thumbnailArchetypes") or [
-        "RisographSingleGroundBait",
-        "CleanHalftoneZineCutout",
+        "EditorialFlatLayForensics",
+        "SurrealMaterialTransform",
+        "RippedPaperMacroReveal",
+        "MixedMediaPhotoCollage",
+        "TactilePhysicalMetaphor",
+        "MonumentalScaleDepth",
     ]
     episodes: list[dict[str, Any]] = reg.get("episodes") or []
     completed = [ep for ep in episodes if ep.get("status") == "completed"]
