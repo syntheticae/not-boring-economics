@@ -234,6 +234,23 @@ def finish_timer(
             updated.append(str(meta_path.relative_to(ROOT_DIR)))
         else:
             skipped.append(f"Final/{ep_cap}_Metadata.json (missing)")
+        brain_meta_path = ROOT_DIR / "studio-brain" / "episodes" / f"{ep_cap}_Metadata.json"
+        if brain_meta_path.exists():
+            bmeta = json.loads(brain_meta_path.read_text(encoding="utf-8"))
+            bmeta["productionTiming"] = timing
+            brain_meta_path.write_text(json.dumps(bmeta, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+            updated.append(str(brain_meta_path.relative_to(ROOT_DIR)))
+        pending_path = ROOT_DIR / "studio-brain" / "state" / "pending_runs.json"
+        if pending_path.exists():
+            pdata = json.loads(pending_path.read_text(encoding="utf-8"))
+            p_changed = False
+            for r in pdata.get("runs") or []:
+                if str(r.get("episode", "")).lower() == ep_low:
+                    r["productionTiming"] = timing
+                    p_changed = True
+            if p_changed:
+                pending_path.write_text(json.dumps(pdata, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+                updated.append(str(pending_path.relative_to(ROOT_DIR)))
 
     ref = f" vs {prev_ep.upper()}" if prev_ep else ""
     d_str = f" | Delta: {delta_vs_prev:+.1f}m{ref}" if delta_vs_prev is not None else ""

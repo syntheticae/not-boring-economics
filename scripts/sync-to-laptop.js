@@ -5,7 +5,7 @@
  * Not Boring Economics — Resumable, Lock-Safe Local Auto-Sync CLI (`scripts/sync-to-laptop.js`).
  *
  * Connects to the VPS staging parking lot (configured strictly via untracked `.env`:
- * `BLUEPRINT_VPS_HOST` & `BLUEPRINT_VPS_STAGING_DIR`), pulls parked decrypted MP4s via
+ * `NBE_VPS_HOST` & `NBE_VPS_STAGING_DIR`), pulls parked decrypted MP4s via
  * resumable `.part` SSH byte-offset streaming, verifies SHA-256 + `ffprobe`, copies
  * Thumbnails & Metadata into `Final/`, runs idempotent Google Sheets sync, optionally
  * cleans VPS staging (`--clean-vps`), and reconciles `studio-brain/state/lock.json`
@@ -316,7 +316,7 @@ function syncEpisodeSidecars(episodeId, opts = {}) {
   const enSrtDst = path.join(finalDir, `${epCap}_Master_16x9.en.srt`);
   const timelinePath = path.join(rootDir, "src", "data", `${ep}_timeline.json`);
   const exporterScript = path.join(rootDir, "scripts", "srt_exporter.py");
-  if (runSrtFallback && epNum >= 15 && !fs.existsSync(enSrtDst) && fs.existsSync(timelinePath) && fs.existsSync(exporterScript)) {
+  if (runSrtFallback && epNum >= 1 && !fs.existsSync(enSrtDst) && fs.existsSync(timelinePath) && fs.existsSync(exporterScript)) {
     const pyCandidates = process.platform === "win32" ? ["py", "python"] : ["python3", "python"];
     let exported = false;
     for (const pyBin of pyCandidates) {

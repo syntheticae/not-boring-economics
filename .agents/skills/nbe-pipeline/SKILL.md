@@ -7,7 +7,7 @@ description: Production playbook v3 for Not Boring Economics — Market-First hi
 
 ## 1. Identity & Workspace
 - **Channel:** `Not Boring Economics` (`@NotBoringEconomics`, global English YouTube & Facebook)
-- **Workspace:** `D:\Project\Facebook\NotBoringEconomics` (isolated from BlueprintEarth / HarusnyaHorror / Paijo)
+- **Workspace:** `D:\Project\Videos Production\NotBoringEconomics` (isolated from BlueprintEarth / HarusnyaHorror / Paijo)
 - **Production Hub Sheet:** `NBE_SHEET_ID` in untracked `.env` (4 tabs: `Dashboard`, `Content Library`, `Topic Pipeline`, `Production Telemetry`)
 - **Asset Vault & Registry:** `data/asset_vault.json`, `data/episode_registry.json`
 - **Evolution Log:** [references/evolution-log.md](references/evolution-log.md)
