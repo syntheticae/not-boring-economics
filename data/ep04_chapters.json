@@ -1,0 +1,81 @@
+{
+  "episode": "ep04",
+  "title": "Amazon Spent $103B on Free Shipping — and Made $80B",
+  "thumbnail": "Final/Thumbnails/Ep04_Thumb_A_v5.png",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "openingArchetype": "CounterintuitiveNumberReveal",
+  "thumbnailArchetype": "CleanHalftoneZineCutout",
+  "chapters": [
+    {
+      "id": "ch01",
+      "compId": "Ep04Ch01ColdOpen",
+      "title": "Cold Open: The $103B Free Shipping Paradox",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "parts": [
+        "[[BEAT:open_porch_drop]] Every single December, billions of brown cardboard boxes land on front porches labeled free shipping. You did not pay a dime at checkout for that delivery van. So naturally, you assume someone inside Amazon eats the bill. [[BEAT:number_reveal]] Now rip open Amazon's audited fiscal twenty twenty five Form 10 K and put two giant numbers side by side. Shipping costs: one hundred and two point seven billion dollars. Plus fulfillment operations and you hit two hundred and eleven point eight billion dollars spent moving boxes. Yet in that exact same year, Amazon generated seventy nine point nine eight billion dollars in operating profit.",
+        "[[BEAT:tollbooth_slam]] Wait. How do you spend one point two eight times your entire profit just delivering supposedly free packages, and still print nearly eighty billion dollars? Simple. The brown box on your porch is not the business. It is the bait. Flip two pages past the retail headlines and you find an advertising business growing at a seventy eight point five billion dollar annualized run rate by the third quarter of twenty twenty six, plus a seller tollbooth rivaling the store itself. One quick accounting rule before we dive in: in nine months of twenty twenty six, net income hit one hundred and thirteen point six billion dollars, inflated by sixty eight point four billion in non operating gains including Anthropic. To keep this forensic audit honest, every profit claim today stays locked strictly on operating income."
+      ]
+    },
+    {
+      "id": "ch02",
+      "compId": "Ep04Ch02WalmartFlip",
+      "title": "The Walmart Flip: Same Sales, 2.7x Profit",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "parts": [
+        "[[BEAT:twin_giants]] Start with the cleanest comparison in modern retail. Put Amazon's fiscal twenty twenty five Form 10 K right next to Walmart's fiscal twenty twenty six Form 10 K. Both companies finished their fiscal years around seven hundred billion dollars in sales. Walmart rang up seven hundred and thirteen point one six billion. Amazon rang up seven hundred and sixteen point nine two billion. Almost an exact tie — less than four billion dollars apart. [[BEAT:profit_gap]] Now drop down to the operating income line and watch the tie shatter. Walmart kept twenty nine point eight three billion dollars, a razor thin four point two percent margin. Classic brick and mortar retail. Amazon kept seventy nine point nine eight billion dollars, an eleven point two percent margin. On practically identical revenue, Amazon produced two point six eight times Walmart's operating profit.",
+        "[[BEAT:service_flip]] How? Stop thinking of Amazon as a store that sells batteries and dog food. Look straight at its product versus service split in the filing. In fiscal twenty twenty five, actual physical product sales were only forty one point three percent of revenue, two hundred and ninety six point three billion dollars. Service revenue was fifty eight point seven percent, four hundred and twenty point seven billion. By the third quarter of twenty twenty six, services climbed even higher to sixty two point seven percent of Amazon's entire top line. Moving one point five seven six million employees and millions of parcels does not generate an eleven percent margin. Charging digital rent on top of the traffic does. By Q3 twenty twenty six, Amazon's operating margin hit a record thirteen point nine percent — twenty eight point zero eight billion dollars in just ninety days."
+      ]
+    },
+    {
+      "id": "ch03",
+      "compId": "Ep04Ch03AdTollbooth",
+      "title": "The $78.5B Ad Machine Bigger Than YouTube",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_float.mp3",
+      "parts": [
+        "[[BEAT:search_tax]] Next time you type blender or running shoes into Amazon, count how many results appear before you actually see an organic listing. That top shelf is not a recommendation. It is prime digital real estate sold at auction every millisecond. Unlike a social app where users scroll past ads hoping to see friends, shoppers on Amazon already have a credit card saved and one finger on Buy Now. That purchase intent makes sponsored placement ridiculously lucrative. [[BEAT:growth_rocket]] Watch the line item labeled advertising services explode inside Amazon's Form 10 K. In fiscal twenty twenty three: forty six point nine one billion dollars. Fiscal twenty twenty four: fifty six point two one billion. Fiscal twenty twenty five: sixty eight point six four billion — up twenty two point one percent in a single year, and forty six point three percent in just two years. In the first nine months of twenty twenty six, ad revenue hit fifty six point six nine billion, up another nineteen point eight percent.",
+        "[[BEAT:youtube_crush]] Annualize the third quarter of twenty twenty six alone — nineteen point six four billion times four — and Amazon is running a seventy eight point five billion dollar advertising machine. For context, open Alphabet's fiscal twenty twenty five Form 10 K. All of YouTube advertising pulled in forty point three seven billion dollars. Amazon's side hustle inside a shopping app is already one point seven times the size of YouTube Ads using fiscal twenty twenty five filings. Meta's entire empire earned two hundred and one billion dollars at a forty one point four percent margin. Think about what advertising dollars do to a retailer's P and L: zero warehouse shelf space, zero cardboard, zero delivery van, and almost pure contribution margin subsidizing the box on your doorstep."
+      ]
+    },
+    {
+      "id": "ch04",
+      "compId": "Ep04Ch04SellerSqueeze",
+      "title": "The Seller Tollbooth & The 2027 Fee Squeeze",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "parts": [
+        "[[BEAT:tollbooth_receipt]] Advertising is only half of the rent check. Open the revenue disaggregation table and stack third party seller services right on top of advertising. Third party seller services — referral fees, storage, fulfillment by Amazon, and shipping — generated one hundred and seventy two point one six billion dollars in fiscal twenty twenty five. Add sixty eight point six four billion in ads and you reach two hundred and forty point eight billion dollars. Compare that to Amazon's own online stores, where Amazon actually buys and resells inventory: two hundred and sixty nine point two nine billion. [[BEAT:q3_crossover]] Now jump forward to the third quarter of twenty twenty six and watch the crossover happen right in front of your eyes. Online stores came in at sixty eight point four seven billion dollars. Third party seller services plus ads totaled sixty six point one three billion — ninety six point six percent as big as Amazon's own store. Toss in fourteen point zero one billion from Prime subscriptions and the tollbooth hits eighty point one four billion dollars, nearly twelve billion bigger than Amazon selling goods itself.",
+        "[[BEAT:fee_2027]] Critics and merchants call this the Amazon tax, a digital mall tollbooth. Just to stay razor clear, that phrase is press commentary, not a line inside the Form 10 K. And the squeeze keeps tightening outside the filing too. According to Amazon Seller Central notice G two zero one four one one three zero zero — explicitly a fee schedule update, not an audited 10 K footnote — twenty twenty seven U S fulfillment fees rise an average of nineteen cents per unit sold, roughly zero point eight percent of average selling price. Small per box, massive across billions of parcels. Even Digiday highlighted management's Q4 outlook calling for high teens ad growth powered by agentic A I shopping ads."
+      ]
+    },
+    {
+      "id": "ch05",
+      "compId": "Ep04Ch05CashFloat",
+      "title": "The $116B Negative Working-Capital Bank",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "parts": [
+        "[[BEAT:float_setup]] Even before you count cloud computing or ad auctions, Amazon runs one of the most staggering cash timing tricks in corporate history. Remember how Costco collects membership cash upfront and airlines hold fifty billion in unredeemed tickets? Amazon plays the exact same float game on retail suppliers. You tap Buy Now today, and your card settles in days. Meanwhile, Amazon turns lean warehouse inventory fast and pays its suppliers weeks or months later. [[BEAT:ap_vs_inv]] Check the balance sheet gap inside the filings. At the end of fiscal twenty twenty five, Amazon held thirty eight point three three billion dollars in inventory, yet owed suppliers one hundred and twenty one point nine one billion in accounts payable. Subtract inventory from payables and you get eighty three point five eight billion dollars of zero interest supplier cash funding Amazon's empire.",
+        "[[BEAT:q3_116b]] Nine months later, on September thirtieth twenty twenty six, that spread widened dramatically. Inventories ticked up to forty two point six three billion dollars, while accounts payable exploded to one hundred and fifty eight point seven two billion. That is one hundred and sixteen point zero eight billion dollars in derived accounts payable minus inventory float. Stack another twenty one point seven one billion dollars of unearned revenue on top — mostly prepaid Prime memberships and gift cards — and Amazon sits on one hundred and thirty seven point eight billion dollars of other people's cash before it borrows a single penny from Wall Street. And yes, those cash piles make total assets balloon to one point two four trillion dollars by Q3 twenty twenty six."
+      ]
+    },
+    {
+      "id": "ch06",
+      "compId": "Ep04Ch06AwsCapexBet",
+      "title": "AWS Pays the Rent — and Bets $215B on AI",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_float.mp3",
+      "parts": [
+        "[[BEAT:segment_truth]] Time for the twist that breaks every lazy retail hot take. Advertising and seller fees keep the shopping mall profitable, yet the single biggest operating profit engine inside Amazon is still invisible from your porch. Open the segment table for fiscal twenty twenty five. North America retail posted twenty nine point six two billion dollars in operating profit — a six point nine percent margin. International posted four point seventy five billion — two point nine percent. Together, retail generated thirty four point three seven billion, or forty three percent of total profit. Amazon Web Services, on just one hundred and twenty eight point seventy three billion in sales, delivered forty five point six one billion in operating profit. A thirty five point four percent margin. Fifty seven percent of the whole company.",
+        "[[BEAT:ai_capex_rocket]] By the third quarter of twenty twenty six, AWS growth blasted to thirty nine point three percent year over year, hitting forty five point nine eight billion in quarterly sales and seventeen point seventy seven billion in quarterly profit. Here is the catch almost nobody notices until they read the cash flow statement. Building the A I data center era is devouring cash at an unprecedented pace. Purchases of property and equipment jumped from fifty two point seven three billion in twenty twenty three, to eighty three billion in twenty twenty four, to one hundred and thirty one point eight two billion in twenty twenty five. In just the first nine months of twenty twenty six, Amazon spent one hundred and seventy five point six seven billion dollars — a trailing twelve month CapEx bill of two hundred and fifteen point one nine billion dollars, with long term debt climbing two point six times from sixty five point six five billion to one hundred and seventy three point one three billion."
+      ]
+    },
+    {
+      "id": "ch07",
+      "compId": "Ep04Ch07Verdict",
+      "title": "The Auditor's Verdict & What Could Break It",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "parts": [
+        "[[BEAT:verdict_recap]] Put the entire X ray together and free Prime shipping finally clicks into focus. Amazon spends one hundred and three billion dollars shipping boxes so that millions of shoppers never open another app. Once you are locked inside the mall, sellers pay toll fees, brands bid seventy eight point five billion annualized to buy the top row of your screen, suppliers float one hundred and sixteen billion interest free, and AWS converts cloud rent into forty five point six billion in annual profit to bankroll an A I infrastructure spree. [[BEAT:three_risks]] So what breaks this machine? Three real risks straight from the Risk Factors and balance sheet. First, merchant exhaustion: raise fees and ad load too aggressively and sellers eventually raise prices or follow Walmart's rival marketplace. Second, regulatory pressure over self preferencing and marketplace fees. Third, A I return risk: spending two hundred and fifteen billion a year in CapEx while more than doubling long term debt only pays off if enterprise cloud demand stays scorching hot.",
+        "[[BEAT:next_ep05_tease]] And speaking of invisible checkout fees nobody notices until it is too late — next episode, we rip open Live Nation and Ticketmaster's Form 10 K plus the two hundred and eighty million dollar March twenty twenty six Department of Justice settlement to explain how a ninety dollar concert ticket quietly turns into one hundred and thirty five dollars at checkout. Subscribe so you do not miss the next forensic audit."
+      ]
+    }
+  ]
+}

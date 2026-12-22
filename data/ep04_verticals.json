@@ -1,0 +1,28 @@
+{
+  "episode": "ep04",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "verticals": [
+    {
+      "id": "teaser1",
+      "compId": "Ep04Teaser1Vertical",
+      "title": "Amazon Spent $103B on Free Shipping — and Made $80B",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "text": "[[BEAT:hook_box]] Free shipping is never actually free. [[BEAT:ship_cost]] On Amazon's fiscal twenty twenty five Form 10 K, shipping alone cost one hundred and two point seven billion dollars. [[BEAT:op_profit]] Yet Amazon still made seventy nine point nine eight billion in operating profit. [[BEAT:ad_toll]] How? Advertising ran at a seventy eight point five billion annualized pace in Q3 twenty twenty six — nearly double YouTube's fiscal twenty twenty five ads. [[BEAT:seller_cross]] Third party seller fees plus ads hit ninety six point six percent of Amazon's own online store. [[BEAT:cta_audit]] Tap the related video below for the full forensic Form 10 K audit."
+    },
+    {
+      "id": "short1",
+      "compId": "Ep04Short1Vertical",
+      "title": "Amazon's Secret Ad Business Is 1.7x Larger Than YouTube",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "text": "[[BEAT:hook_youtube]] Most people think Amazon is a cardboard box company. Its Form 10 K proves it is a giant ad agency. [[BEAT:ad_climb]] Advertising services jumped from forty six point nine one billion in twenty twenty three to fifty six point two one billion in twenty twenty four, then sixty eight point six four billion in twenty twenty five. [[BEAT:vs_youtube]] Open Alphabet's fiscal twenty twenty five Form 10 K: all of YouTube ads earned forty point three seven billion dollars. Amazon's search ads are already one point seven times larger. [[BEAT:q3_pace]] And Q3 twenty twenty six hit nineteen point six four billion — seventy eight point five billion annualized. [[BEAT:verdict]] Zero cardboard. Zero vans. Pure digital rent."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep04Short2Vertical",
+      "title": "How Amazon Holds $116B of Supplier Cash Interest-Free",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_float.mp3",
+      "text": "[[BEAT:hook_float]] Before Amazon sells a single gadget, suppliers are lending it one hundred and sixteen billion dollars at zero percent interest. [[BEAT:inv_ap_25]] Check the balance sheet. In fiscal twenty twenty five, inventory was thirty eight point three three billion, while accounts payable sat at one hundred and twenty one point nine one billion. [[BEAT:spread_26]] By September thirtieth twenty twenty six, inventory rose to forty two point six three billion, but accounts payable exploded to one hundred and fifty eight point seven two billion. [[BEAT:gap_116]] Subtract the two: one hundred and sixteen point zero eight billion in free float. [[BEAT:add_prime]] Add twenty one point seven one billion of unearned revenue for one hundred and thirty seven point eight billion total. [[BEAT:verdict]] The store is also a hidden bank."
+    }
+  ]
+}

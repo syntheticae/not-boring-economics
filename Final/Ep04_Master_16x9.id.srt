@@ -1,0 +1,883 @@
+1
+00:00:00,000 --> 00:00:04,060
+Setiap Desember, miliaran kardus
+cokelat mendarat di teras rumah
+
+2
+00:00:04,220 --> 00:00:05,300
+dengan label free shipping.
+
+3
+00:00:05,700 --> 00:00:08,520
+Anda tidak membayar sepeser
+pun untuk biaya kurir tersebut.
+
+4
+00:00:08,680 --> 00:00:11,500
+Wajar jika Anda mengira Amazon
+yang menanggung biayanya.
+
+5
+00:00:11,900 --> 00:00:16,340
+Buka Form 10-K audit fiskal 2025 Amazon
+dan bandingkan dua angka raksasa.
+
+6
+00:00:16,360 --> 00:00:17,360
+Bandingkan secara berdampingan.
+
+7
+00:00:17,520 --> 00:00:20,900
+Biaya pengiriman: $102,7 miliar.
+
+8
+00:00:20,920 --> 00:00:24,160
+Ditambah biaya fulfillment,
+totalnya menjadi $211,8 miliar
+
+9
+00:00:24,180 --> 00:00:25,480
+hanya untuk memindahkan paket.
+
+10
+00:00:25,500 --> 00:00:29,840
+Namun di tahun yang sama,
+Amazon meraih $79,98 miliar
+
+11
+00:00:29,860 --> 00:00:31,160
+dalam laba operasi.
+
+12
+00:00:31,760 --> 00:00:32,240
+Tunggu dulu.
+
+13
+00:00:32,260 --> 00:00:35,880
+Bagaimana bisa Anda membayarnya
+1,28 kali lipat dari seluruh laba
+
+14
+00:00:35,900 --> 00:00:40,560
+hanya untuk paket gratis, tapi
+tetap mencetak hampir $80 miliar?
+
+15
+00:00:40,580 --> 00:00:41,340
+Sederhana.
+
+16
+00:00:41,360 --> 00:00:43,320
+Kardus cokelat di teras Anda
+bukanlah bisnis utamanya.
+
+17
+00:00:43,740 --> 00:00:44,680
+Itu hanyalah umpan.
+
+18
+00:00:44,700 --> 00:00:48,200
+Lihat di balik berita ritel dan
+Anda akan temukan bisnis periklanan
+
+19
+00:00:48,220 --> 00:00:52,240
+dengan annualized run rate $78,5
+miliar pada kuartal ketiga 2026,
+
+20
+00:00:52,260 --> 00:00:56,000
+ditambah biaya admin penjual
+yang menyaingi toko itu
+
+21
+00:00:56,020 --> 00:00:56,920
+sendiri.
+
+22
+00:00:56,940 --> 00:01:00,060
+Satu aturan akuntansi: dalam
+sembilan bulan di 2026,
+
+23
+00:01:00,080 --> 00:01:03,280
+net income mencapai $113,6 miliar,
+
+24
+00:01:03,300 --> 00:01:06,860
+terdongkrak $68,4 miliar dari
+non-operating gains termasuk
+
+25
+00:01:06,880 --> 00:01:07,760
+Anthropic.
+
+26
+00:01:07,780 --> 00:01:11,420
+Agar audit forensik ini jujur,
+setiap klaim laba hari ini
+
+27
+00:01:11,440 --> 00:01:12,640
+hanya mengacu pada operating income.
+
+28
+00:01:14,333 --> 00:01:16,653
+Mulai dengan perbandingan
+terbersih dalam ritel modern.
+
+29
+00:01:17,093 --> 00:01:21,193
+Sandingkan Form 10-K fiskal 2025
+Amazon dengan Form 10-K fiskal
+
+30
+00:01:21,213 --> 00:01:23,153
+2026 milik Walmart.
+
+31
+00:01:23,173 --> 00:01:26,533
+Kedua perusahaan menutup tahun
+fiskal dengan penjualan sekitar
+
+32
+00:01:26,553 --> 00:01:27,213
+$700 miliar.
+
+33
+00:01:27,233 --> 00:01:29,993
+Walmart mencatat $713.16 B.
+
+34
+00:01:30,313 --> 00:01:33,113
+Amazon mencatat $716.92 B.
+
+35
+00:01:33,433 --> 00:01:36,253
+Hampir seri — selisihnya kurang dari $4 B.
+
+36
+00:01:36,633 --> 00:01:40,213
+Kini lihat baris operating
+income dan saksikan perbedaannya.
+
+37
+00:01:40,553 --> 00:01:43,013
+Walmart mengantongi $29.83 B,
+
+38
+00:01:43,213 --> 00:01:45,293
+margin tipis sebesar 4.2%.
+
+39
+00:01:45,633 --> 00:01:46,733
+Ritel fisik konvensional.
+
+40
+00:01:47,073 --> 00:01:50,313
+Amazon mengantongi $79.98 B,
+
+41
+00:01:50,513 --> 00:01:51,813
+margin sebesar 11.2%.
+
+42
+00:01:52,153 --> 00:01:56,213
+Dengan pendapatan identik, Amazon
+menghasilkan 2.68 kali lipat
+
+43
+00:01:56,233 --> 00:01:57,373
+laba operasional Walmart.
+
+44
+00:01:58,013 --> 00:01:58,693
+Bagaimana bisa?
+
+45
+00:01:58,713 --> 00:02:02,033
+Jangan anggap Amazon sekadar
+toko baterai dan makanan anjing.
+
+46
+00:02:02,293 --> 00:02:08,493
+Lihat langsung pada
+
+47
+00:02:08,513 --> 00:02:08,763
+pemisahan produk vs jasa di laporan.
+
+48
+00:02:08,763 --> 00:02:09,484
+Di fiskal 2025, penjualan produk
+fisik hanya 41.3% dari pendapatan,
+
+49
+00:02:09,504 --> 00:02:12,753
+persen dari pendapatan,
+senilai $296,3 miliar
+
+50
+00:02:12,773 --> 00:02:13,693
+dolar.
+
+51
+00:02:13,713 --> 00:02:16,633
+Pendapatan jasa mencapai 58.7%,
+
+52
+00:02:16,653 --> 00:02:18,413
+senilai $420.7 B.
+
+53
+00:02:18,813 --> 00:02:22,329
+Pada Q3 2026, jasa naik
+lebih tinggi menjadi 62.7%
+
+54
+00:02:22,349 --> 00:02:25,053
+dari total pendapatan Amazon.
+
+55
+00:02:25,393 --> 00:02:30,073
+Mengelola 1,576 juta karyawan
+dan jutaan paket tidak
+
+56
+00:02:30,093 --> 00:02:31,873
+menghasilkan margin 11 persen.
+
+57
+00:02:32,353 --> 00:02:34,673
+Menarik sewa digital dari
+trafiklah yang menghasilkannya.
+
+58
+00:02:35,113 --> 00:02:39,733
+Pada Q3 2026, margin operasional
+Amazon rekor di 13.9% —
+
+59
+00:02:39,753 --> 00:02:43,473
+$28.08 B hanya dalam 90 hari.
+
+60
+00:02:45,100 --> 00:02:47,540
+Saat Anda mencari blender atau
+sepatu lari di Amazon nanti,
+
+61
+00:02:47,960 --> 00:02:51,500
+hitung berapa hasil yang muncul
+sebelum anda melihat daftar organik.
+
+62
+00:02:52,060 --> 00:02:53,460
+Rak teratas itu bukan rekomendasi.
+
+63
+00:02:53,940 --> 00:02:57,360
+Itu real estate digital utama
+yang dilelang setiap milidetik.
+
+64
+00:02:57,540 --> 00:03:00,680
+Tak seperti aplikasi sosial di mana
+pengguna melewati iklan demi teman,
+
+65
+00:03:01,200 --> 00:03:04,660
+pembeli Amazon sudah simpan kartu
+kredit dan siap menekan Buy Now.
+
+66
+00:03:04,980 --> 00:03:08,020
+Niat beli itu membuat penempatan
+sponsor sangat menguntungkan.
+
+67
+00:03:08,460 --> 00:03:12,720
+Lihat pos advertising services
+yang meledak di Form 10-K Amazon.
+
+68
+00:03:12,740 --> 00:03:14,401
+Tahun fiskal 2023: $46.91 B.
+
+69
+00:03:14,421 --> 00:03:15,680
+Tahun fiskal 2024: $56.21 B.
+
+70
+00:03:16,240 --> 00:03:18,780
+Tahun fiskal 2025: $68.64 B.
+
+71
+00:03:23,260 --> 00:03:24,360
+— naik 22.1% dalam setahun,
+
+72
+00:03:24,660 --> 00:03:26,860
+dan 46.3% hanya dalam dua tahun.
+
+73
+00:03:27,260 --> 00:03:30,984
+Sembilan bulan pertama 2026,
+pendapatan iklan tembus $56.69 B,
+
+74
+00:03:31,004 --> 00:03:34,116
+naik lagi 19.8%.
+
+75
+00:03:34,136 --> 00:03:36,694
+Setahunkan kuartal ketiga 2026 saja —
+
+76
+00:03:36,714 --> 00:03:39,120
+$19.64 B dikali empat —
+
+77
+00:03:39,140 --> 00:03:43,060
+Amazon mengelola mesin
+iklan senilai $78.5 B.
+
+78
+00:03:43,680 --> 00:03:47,120
+Sebagai konteks, buka Form 10-K
+tahun fiskal 2025 milik Alphabet.
+
+79
+00:03:47,140 --> 00:03:50,980
+Total iklan YouTube meraup $40.37 B.
+
+80
+00:03:51,000 --> 00:03:55,260
+Bisnis sampingan Amazon ini sudah
+1.7 kali lipat ukuran YouTube Ads
+
+81
+00:03:55,280 --> 00:03:58,000
+berdasarkan laporan fiskal 2025.
+
+82
+00:03:58,020 --> 00:04:02,492
+Seluruh imperium Meta meraup
+$201 miliar dengan margin 41
+
+83
+00:04:02,512 --> 00:04:03,512
+koma 4 persen.
+
+84
+00:04:04,060 --> 00:04:06,660
+Pikirkan dampak dolar
+iklan pada P&L peritel:
+
+85
+00:04:07,140 --> 00:04:10,220
+nol ruang rak gudang, nol
+kardus, nol mobil pengantar,
+
+86
+00:04:10,240 --> 00:04:13,700
+dan margin kontribusi murni yang
+menyubsidi paket di depan pintu anda.
+
+87
+00:04:15,300 --> 00:04:17,460
+Iklan hanyalah setengah dari uang sewa.
+
+88
+00:04:17,740 --> 00:04:22,280
+Buka tabel disagregasi pendapatan dan
+tumpuk third-party seller services
+
+89
+00:04:22,300 --> 00:04:23,300
+tepat di atas iklan.
+
+90
+00:04:23,800 --> 00:04:26,220
+Third-party seller services —
+biaya referral, penyimpanan,
+
+91
+00:04:26,660 --> 00:04:30,265
+fulfillment by Amazon, dan pengiriman
+— menghasilkan $172,16 miliar
+
+92
+00:04:30,285 --> 00:04:33,240
+pada tahun fiskal 2025.
+
+93
+00:04:33,260 --> 00:04:36,926
+Ditambah iklan $68,64 miliar,
+totalnya mencapai $240
+
+94
+00:04:36,946 --> 00:04:38,740
+koma 8 miliar dolar.
+
+95
+00:04:38,760 --> 00:04:42,880
+Bandingkan dengan toko online Amazon,
+di mana Amazon membeli & menjual stok:
+
+96
+00:04:42,900 --> 00:04:45,640
+$269,29 miliar.
+
+97
+00:04:46,440 --> 00:04:49,480
+Kini lihat kuartal ketiga 2026,
+dan saksikan perubahannya
+
+98
+00:04:49,500 --> 00:04:51,240
+terjadi di depan mata Anda.
+
+99
+00:04:51,680 --> 00:04:54,740
+Toko online meraup $68,47 miliar.
+
+100
+00:04:54,760 --> 00:04:59,080
+Layanan penjual pihak ketiga plus
+iklan mencapai $66,13 miliar —
+
+101
+00:05:00,540 --> 00:05:02,460
+96,6% sebesar toko milik Amazon sendiri.
+
+102
+00:05:02,900 --> 00:05:05,120
+Tambah $14,01 miliar dari langganan Prime,
+
+103
+00:05:05,580 --> 00:05:08,300
+dan 'gerbang tol' ini
+meraup $80,14 miliar,
+
+104
+00:05:08,320 --> 00:05:11,380
+hampir $12 miliar lebih besar dari
+penjualan barang Amazon sendiri.
+
+105
+00:05:12,160 --> 00:05:14,700
+Kritikus dan pedagang
+menyebutnya 'pajak Amazon',
+
+106
+00:05:15,140 --> 00:05:16,840
+sebuah gerbang tol mal digital.
+
+107
+00:05:16,860 --> 00:05:19,520
+Agar jelas, istilah itu
+adalah komentar pers,
+
+108
+00:05:19,800 --> 00:05:21,760
+bukan baris dalam Form 10-K.
+
+109
+00:05:21,780 --> 00:05:24,440
+Dan tekanan makin ketat di
+luar laporan resmi tersebut.
+
+110
+00:05:24,860 --> 00:05:28,853
+Menurut notifikasi Amazon
+Seller Central G201411300 —
+
+111
+00:05:28,873 --> 00:05:31,280
+yang jelas merupakan pembaruan biaya,
+bukan catatan kaki 10-K yang diaudit —
+
+112
+00:05:31,460 --> 00:05:35,280
+biaya fulfillment AS 2027 naik
+rata-rata 19¢ per unit terjual,
+
+113
+00:05:35,300 --> 00:05:39,520
+rata-rata 19 sen per unit,
+sekitar 0,8% dari harga jual
+
+114
+00:05:39,540 --> 00:05:40,060
+rata-rata.
+
+115
+00:05:40,080 --> 00:05:43,320
+Kecil per boks, namun
+masif bagi miliaran paket.
+
+116
+00:05:43,980 --> 00:05:47,620
+Digiday menyoroti target Q4 manajemen
+untuk pertumbuhan iklan belasan persen
+
+117
+00:05:47,640 --> 00:05:50,020
+yang didorong iklan belanja agentic AI.
+
+118
+00:05:51,600 --> 00:05:54,220
+Bahkan sebelum menghitung
+cloud atau lelang iklan,
+
+119
+00:05:54,540 --> 00:05:58,160
+Amazon menjalankan trik arus kas paling
+mengejutkan dalam sejarah korporasi.
+
+120
+00:05:58,440 --> 00:06:02,540
+Ingat bagaimana Costco menarik
+biaya keanggotaan di muka?
+
+121
+00:06:02,560 --> 00:06:03,720
+dalam tiket yang tidak ditukarkan?
+
+122
+00:06:04,160 --> 00:06:07,000
+Amazon mainkan strategi float
+serupa pada pemasok ritel mereka.
+
+123
+00:06:07,600 --> 00:06:09,980
+Anda klik Buy Now hari ini, dan
+kartu Anda lunas dalam hitungan hari.
+
+124
+00:06:10,400 --> 00:06:14,640
+Amazon memutar stok gudang dengan cepat
+tapi baru membayar pemasok berminggu-minggu
+
+125
+00:06:14,660 --> 00:06:15,740
+atau berbulan-bulan kemudian.
+
+126
+00:06:16,000 --> 00:06:17,800
+Cek selisih neraca dalam laporan keuangan.
+
+127
+00:06:18,060 --> 00:06:21,120
+Pada akhir fiskal 2025, Amazon memegang
+38.33 miliar dolar dalam inventory,
+
+128
+00:06:21,140 --> 00:06:24,996
+namun berutang pada pemasok
+sebesar 121.91 miliar
+
+129
+00:06:25,016 --> 00:06:26,940
+dalam accounts payable.
+
+130
+00:06:27,340 --> 00:06:31,060
+Kurangi inventory dari payables
+dan Anda dapat 83.58 miliar dolar
+
+131
+00:06:31,080 --> 00:06:34,420
+dana pemasok bunga 0% yang
+mendanai imperium Amazon.
+
+132
+00:06:35,000 --> 00:06:37,920
+Sembilan bulan kemudian,
+pada 30 September 2026,
+
+133
+00:06:37,940 --> 00:06:39,520
+selisih tersebut melebar drastis.
+
+134
+00:06:39,540 --> 00:06:42,780
+Inventories naik tipis
+menjadi 42.63 miliar dolar,
+
+135
+00:06:42,800 --> 00:06:46,840
+sementara utang usaha melonjak
+ke $158,72
+
+136
+00:06:46,860 --> 00:06:47,720
+miliar.
+
+137
+00:06:47,740 --> 00:06:52,680
+Itu adalah $116,08 miliar
+dari turunan utang usaha
+
+138
+00:06:52,700 --> 00:06:54,420
+dikurangi stok (float).
+
+139
+00:06:54,980 --> 00:06:58,800
+Tambahkan lagi 21.71 miliar
+dolar dari unearned revenue—
+
+140
+00:06:58,820 --> 00:07:01,100
+mayoritas dari keanggotaan
+Prime prabayar dan gift cards—
+
+141
+00:07:01,120 --> 00:07:06,080
+dan Amazon menguasai 137.8
+miliar dolar uang orang lain
+
+142
+00:07:06,100 --> 00:07:09,520
+sebelum meminjam satu
+sen pun dari Wall Street.
+
+143
+00:07:09,900 --> 00:07:14,100
+Dan ya, tumpukan kas itu membuat total
+assets membengkak jadi 1.24 triliun dolar
+
+144
+00:07:14,120 --> 00:07:15,740
+pada Q3 2026.
+
+145
+00:07:17,533 --> 00:07:21,113
+Kini saatnya plot twist yang
+mematahkan asumsi dangkal soal ritel.
+
+146
+00:07:21,133 --> 00:07:23,413
+Iklan dan biaya penjual menjaga
+mal belanja tetap untung,
+
+147
+00:07:23,433 --> 00:07:28,493
+namun mesin laba operasi terbesar
+di Amazon masih tak terlihat
+
+148
+00:07:28,513 --> 00:07:29,273
+dari teras rumah Anda.
+
+149
+00:07:29,293 --> 00:07:31,633
+Buka tabel segmen untuk fiskal 2025.
+
+150
+00:07:31,653 --> 00:07:35,553
+Ritel North America mencatat 29.62
+miliar dolar dalam laba operasi.
+
+151
+00:07:35,573 --> 00:07:37,776
+laba — margin enam koma sembilan %.
+
+152
+00:07:37,933 --> 00:07:40,115
+Internasional mencatat 4,75 miliar —
+
+153
+00:07:40,135 --> 00:07:41,013
+dua koma sembilan %.
+
+154
+00:07:41,033 --> 00:07:44,433
+Total ritel meraup 34,37 miliar,
+
+155
+00:07:44,713 --> 00:07:46,233
+atau 43% dari total laba.
+
+156
+00:07:46,253 --> 00:07:49,213
+AWS, hanya dari penjualan 128,73 miliar,
+
+157
+00:07:49,233 --> 00:07:54,213
+meraih laba operasional 45,61 miliar.
+
+158
+00:07:54,593 --> 00:07:56,493
+Margin sebesar 35,4%.
+
+159
+00:07:56,513 --> 00:07:58,473
+57% dari seluruh perusahaan.
+
+160
+00:07:59,053 --> 00:08:03,602
+Di Q3 2026, pertumbuhan AWS melonjak
+
+161
+00:08:03,622 --> 00:08:07,353
+ke 39,3% YoY, mencapai 45,98 miliar
+
+162
+00:08:07,373 --> 00:08:11,273
+penjualan & 17,77 miliar laba kuartalan.
+
+163
+00:08:11,673 --> 00:08:15,533
+Inilah jebakan yang jarang disadari
+tanpa membaca laporan arus kas.
+
+164
+00:08:15,553 --> 00:08:20,373
+Era pusat data AI menguras kas dengan
+kecepatan yang belum pernah ada.
+
+165
+00:08:20,693 --> 00:08:24,433
+Pembelian properti & alat naik
+dari 52,73 miliar pada 2023,
+
+166
+00:08:24,453 --> 00:08:27,653
+menjadi 83 miliar pada 2024,
+
+167
+00:08:27,673 --> 00:08:32,093
+hingga 131,82 miliar pada 2025.
+
+168
+00:08:32,113 --> 00:08:34,293
+Hanya dalam sembilan bulan pertama 2026,
+
+169
+00:08:34,313 --> 00:08:38,353
+Amazon menghabiskan 175,67 miliar $ —
+
+170
+00:08:38,373 --> 00:08:42,753
+tagihan CapEx TTM sebesar 215,19 miliar $,
+
+171
+00:08:42,773 --> 00:08:46,956
+dengan utang jangka panjang
+naik 2,6x dari 65,65 miliar
+
+172
+00:08:46,976 --> 00:08:50,413
+menjadi 173,13 miliar.
+
+173
+00:08:51,900 --> 00:08:55,700
+Lihat gambaran besarnya, dan pengiriman
+gratis Prime akhirnya masuk akal.
+
+174
+00:08:56,140 --> 00:08:59,700
+Amazon keluar 103 miliar $
+kirim paket agar jutaan pembeli
+
+175
+00:08:59,720 --> 00:09:01,540
+tak pernah membuka aplikasi lain.
+
+176
+00:09:01,800 --> 00:09:04,540
+Begitu Anda terkunci,
+penjual bayar biaya tol,
+
+177
+00:09:04,960 --> 00:09:08,400
+brand tawar 78,5 miliar per tahun
+untuk baris teratas layar Anda,
+
+178
+00:09:08,420 --> 00:09:12,000
+pemasok beri pinjaman
+116 miliar tanpa bunga,
+
+179
+00:09:12,400 --> 00:09:17,380
+dan AWS ubah sewa cloud jadi
+laba tahunan 45,6 miliar
+
+180
+00:09:17,400 --> 00:09:19,120
+untuk mendanai infrastruktur AI.
+
+181
+00:09:19,580 --> 00:09:20,460
+Lalu, apa yang bisa merusak mesin ini?
+
+182
+00:09:20,480 --> 00:09:23,300
+Tiga risiko nyata dari Risk
+Factors dan neraca keuangan.
+
+183
+00:09:23,600 --> 00:09:24,640
+Pertama, kelelahan pedagang:
+
+184
+00:09:25,200 --> 00:09:28,960
+naikkan biaya dan ad load terlalu agresif,
+maka penjual akan menaikkan harga atau
+
+185
+00:09:28,980 --> 00:09:30,440
+pindah ke marketplace rival Walmart.
+
+186
+00:09:31,000 --> 00:09:33,980
+Kedua, tekanan regulasi terkait self
+preferencing dan biaya marketplace.
+
+187
+00:09:34,520 --> 00:09:38,300
+Ketiga, risiko imbal hasil AI: belanja
+CapEx dua ratus lima belas miliar setahun
+
+188
+00:09:38,320 --> 00:09:41,960
+sambil menggandakan utang jangka panjang
+hanya untung jika permintaan cloud
+
+189
+00:09:41,980 --> 00:09:43,100
+tetap sangat tinggi.
+
+190
+00:09:43,700 --> 00:09:47,720
+Bicara soal biaya checkout siluman
+yang tak disadari hingga terlambat—
+
+191
+00:09:47,740 --> 00:09:52,863
+episode depan, kita bedah Form 10-K
+Live Nation dan Ticketmaster, serta
+
+192
+00:09:52,883 --> 00:09:56,140
+penyelesaian dua ratus delapan puluh
+juta dolar dengan Departemen Kehakiman
+
+193
+00:09:56,160 --> 00:10:00,366
+Maret 2026 untuk jelaskan bagaimana tiket
+konser sembilan puluh dolar diam-diam
+
+194
+00:10:00,386 --> 00:10:02,020
+menjadi seratus tiga puluh
+lima dolar saat checkout.
+
+195
+00:10:02,720 --> 00:10:04,880
+Subscribe agar tak ketinggalan
+audit forensik berikutnya.

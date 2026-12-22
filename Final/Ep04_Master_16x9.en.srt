@@ -1,0 +1,926 @@
+1
+00:00:00,000 --> 00:00:04,060
+Every single December, billions of brown
+cardboard boxes land on front porches
+
+2
+00:00:04,220 --> 00:00:05,300
+labeled free shipping.
+
+3
+00:00:05,700 --> 00:00:08,520
+You did not pay a dime at
+checkout for that delivery van.
+
+4
+00:00:08,680 --> 00:00:11,500
+So naturally, you assume someone
+inside Amazon eats the bill.
+
+5
+00:00:11,900 --> 00:00:16,340
+Now rip open Amazon's audited fiscal
+twenty twenty five Form 10 K and put two giant
+
+6
+00:00:16,360 --> 00:00:17,360
+numbers side by side.
+
+7
+00:00:17,520 --> 00:00:20,900
+Shipping costs: one hundred and
+two point seven billion dollars.
+
+8
+00:00:20,920 --> 00:00:24,160
+Plus fulfillment operations and you hit
+two hundred and eleven point eight billion
+
+9
+00:00:24,180 --> 00:00:25,480
+dollars spent moving boxes.
+
+10
+00:00:25,500 --> 00:00:29,840
+Yet in that exact same year, Amazon
+generated seventy nine point nine eight billion
+
+11
+00:00:29,860 --> 00:00:31,160
+dollars in operating profit.
+
+12
+00:00:31,760 --> 00:00:32,240
+Wait.
+
+13
+00:00:32,260 --> 00:00:35,880
+How do you spend one point two eight
+times your entire profit just delivering
+
+14
+00:00:35,900 --> 00:00:40,560
+supposedly free packages, and still
+print nearly eighty billion dollars?
+
+15
+00:00:40,580 --> 00:00:41,340
+Simple.
+
+16
+00:00:41,360 --> 00:00:43,320
+The brown box on your
+porch is not the business.
+
+17
+00:00:43,740 --> 00:00:44,680
+It is the bait.
+
+18
+00:00:44,700 --> 00:00:48,200
+Flip two pages past the retail headlines
+and you find an advertising business
+
+19
+00:00:48,220 --> 00:00:52,240
+growing at a seventy eight point five
+billion dollar annualized run rate by the
+
+20
+00:00:52,260 --> 00:00:56,000
+third quarter of twenty twenty six, plus
+a seller tollbooth rivaling the store
+
+21
+00:00:56,020 --> 00:00:56,920
+itself.
+
+22
+00:00:56,940 --> 00:01:00,060
+One quick accounting rule before we dive
+in: in nine months of twenty twenty six,
+
+23
+00:01:00,080 --> 00:01:03,280
+net income hit one hundred and
+thirteen point six billion dollars,
+
+24
+00:01:03,300 --> 00:01:06,860
+inflated by sixty eight point four
+billion in non operating gains including
+
+25
+00:01:06,880 --> 00:01:07,760
+Anthropic.
+
+26
+00:01:07,780 --> 00:01:11,420
+To keep this forensic audit honest, every
+profit claim today stays locked strictly
+
+27
+00:01:11,440 --> 00:01:12,640
+on operating income.
+
+28
+00:01:14,333 --> 00:01:16,653
+Start with the cleanest
+comparison in modern retail.
+
+29
+00:01:17,093 --> 00:01:21,193
+Put Amazon's fiscal twenty twenty five
+Form 10 K right next to Walmart's fiscal
+
+30
+00:01:21,213 --> 00:01:23,153
+twenty twenty six Form 10 K.
+
+31
+00:01:23,173 --> 00:01:26,533
+Both companies finished their fiscal years
+around seven hundred billion dollars in
+
+32
+00:01:26,553 --> 00:01:27,213
+sales.
+
+33
+00:01:27,233 --> 00:01:29,993
+Walmart rang up seven hundred and
+thirteen point one six billion.
+
+34
+00:01:30,313 --> 00:01:33,113
+Amazon rang up seven hundred and
+sixteen point nine two billion.
+
+35
+00:01:33,433 --> 00:01:36,253
+Almost an exact tie — less than
+four billion dollars apart.
+
+36
+00:01:36,633 --> 00:01:40,213
+Now drop down to the operating income
+line and watch the tie shatter.
+
+37
+00:01:40,553 --> 00:01:43,013
+Walmart kept twenty nine point
+eight three billion dollars,
+
+38
+00:01:43,213 --> 00:01:45,293
+a razor thin four point
+two percent margin.
+
+39
+00:01:45,633 --> 00:01:46,733
+Classic brick and mortar retail.
+
+40
+00:01:47,073 --> 00:01:50,313
+Amazon kept seventy nine point
+nine eight billion dollars,
+
+41
+00:01:50,513 --> 00:01:51,813
+an eleven point two percent margin.
+
+42
+00:01:52,153 --> 00:01:56,213
+On practically identical revenue, Amazon
+produced two point six eight times
+
+43
+00:01:56,233 --> 00:01:57,373
+Walmart's operating profit.
+
+44
+00:01:58,013 --> 00:01:58,693
+How?
+
+45
+00:01:58,713 --> 00:02:02,033
+Stop thinking of Amazon as a store
+that sells batteries and dog food.
+
+46
+00:02:02,293 --> 00:02:08,493
+Look straight at
+
+47
+00:02:08,513 --> 00:02:08,763
+its product versus service
+split in the filing.
+
+48
+00:02:08,763 --> 00:02:09,484
+In fiscal twenty twenty five, actual
+physical product sales were only forty one
+
+49
+00:02:09,504 --> 00:02:12,753
+point three percent of revenue, two
+hundred and ninety six point three billion
+
+50
+00:02:12,773 --> 00:02:13,693
+dollars.
+
+51
+00:02:13,713 --> 00:02:16,633
+Service revenue was fifty
+eight point seven percent,
+
+52
+00:02:16,653 --> 00:02:18,413
+four hundred and twenty
+point seven billion.
+
+53
+00:02:18,813 --> 00:02:22,329
+By the third quarter of twenty twenty six,
+services climbed even higher to sixty two
+
+54
+00:02:22,349 --> 00:02:25,053
+point seven percent of
+Amazon's entire top line.
+
+55
+00:02:25,393 --> 00:02:30,073
+Moving one point five seven six million
+employees and millions of parcels does not
+
+56
+00:02:30,093 --> 00:02:31,873
+generate an eleven percent margin.
+
+57
+00:02:32,353 --> 00:02:34,673
+Charging digital rent on
+top of the traffic does.
+
+58
+00:02:35,113 --> 00:02:39,733
+By Q3 twenty twenty six, Amazon's
+operating margin hit a record thirteen point nine
+
+59
+00:02:39,753 --> 00:02:43,473
+percent — twenty eight point zero eight
+billion dollars in just ninety days.
+
+60
+00:02:45,100 --> 00:02:47,540
+Next time you type blender
+or running shoes into Amazon,
+
+61
+00:02:47,960 --> 00:02:51,500
+count how many results appear before
+you actually see an organic listing.
+
+62
+00:02:52,060 --> 00:02:53,460
+That top shelf is not a recommendation.
+
+63
+00:02:53,940 --> 00:02:57,360
+It is prime digital real estate
+sold at auction every millisecond.
+
+64
+00:02:57,540 --> 00:03:00,680
+Unlike a social app where users
+scroll past ads hoping to see friends,
+
+65
+00:03:01,200 --> 00:03:04,660
+shoppers on Amazon already have a credit
+card saved and one finger on Buy Now.
+
+66
+00:03:04,980 --> 00:03:08,020
+That purchase intent makes sponsored
+placement ridiculously lucrative.
+
+67
+00:03:08,460 --> 00:03:12,720
+Watch the line item labeled advertising
+services explode inside Amazon's Form 10 K.
+
+68
+00:03:12,740 --> 00:03:14,401
+In fiscal twenty twenty three: forty
+six point nine one billion dollars.
+
+69
+00:03:14,421 --> 00:03:15,680
+Fiscal twenty twenty four:
+fifty six point two one billion.
+
+70
+00:03:16,240 --> 00:03:18,780
+Fiscal twenty twenty five: sixty
+eight point six four billion
+
+71
+00:03:23,260 --> 00:03:24,360
+— up twenty two point one
+percent in a single year,
+
+72
+00:03:24,660 --> 00:03:26,860
+and forty six point three
+percent in just two years.
+
+73
+00:03:27,260 --> 00:03:30,984
+In the first nine months of twenty twenty
+six, ad revenue hit fifty six point six
+
+74
+00:03:31,004 --> 00:03:34,116
+nine billion, up another
+nineteen point eight percent.
+
+75
+00:03:34,136 --> 00:03:36,694
+Annualize the third quarter
+of twenty twenty six alone —
+
+76
+00:03:36,714 --> 00:03:39,120
+nineteen point six four
+billion times four —
+
+77
+00:03:39,140 --> 00:03:43,060
+and Amazon is running a seventy eight
+point five billion dollar advertising machine.
+
+78
+00:03:43,680 --> 00:03:47,120
+For context, open Alphabet's fiscal
+twenty twenty five Form 10 K.
+
+79
+00:03:47,140 --> 00:03:50,980
+All of YouTube advertising pulled in
+forty point three seven billion dollars.
+
+80
+00:03:51,000 --> 00:03:55,260
+Amazon's side hustle inside a shopping app
+is already one point seven times the size
+
+81
+00:03:55,280 --> 00:03:58,000
+of YouTube Ads using fiscal
+twenty twenty five filings.
+
+82
+00:03:58,020 --> 00:04:02,492
+Meta's entire empire earned two hundred
+and one billion dollars at a forty one point
+
+83
+00:04:02,512 --> 00:04:03,512
+four percent margin.
+
+84
+00:04:04,060 --> 00:04:06,660
+Think about what advertising
+dollars do to a retailer's P and L:
+
+85
+00:04:07,140 --> 00:04:10,220
+zero warehouse shelf space, zero
+cardboard, zero delivery van,
+
+86
+00:04:10,240 --> 00:04:13,700
+and almost pure contribution margin
+subsidizing the box on your doorstep.
+
+87
+00:04:15,300 --> 00:04:17,460
+Advertising is only
+half of the rent check.
+
+88
+00:04:17,740 --> 00:04:22,280
+Open the revenue disaggregation table and
+stack third party seller services right on
+
+89
+00:04:22,300 --> 00:04:23,300
+top of advertising.
+
+90
+00:04:23,800 --> 00:04:26,220
+Third party seller services
+— referral fees, storage,
+
+91
+00:04:26,660 --> 00:04:30,265
+fulfillment by Amazon, and shipping —
+generated one hundred and seventy two point
+
+92
+00:04:30,285 --> 00:04:33,240
+one six billion dollars in
+fiscal twenty twenty five.
+
+93
+00:04:33,260 --> 00:04:36,926
+Add sixty eight point six four billion in
+ads and you reach two hundred and forty
+
+94
+00:04:36,946 --> 00:04:38,740
+point eight billion dollars.
+
+95
+00:04:38,760 --> 00:04:42,880
+Compare that to Amazon's own online
+stores, where Amazon actually buys and resells
+
+96
+00:04:42,900 --> 00:04:45,640
+inventory: two hundred and sixty
+nine point two nine billion.
+
+97
+00:04:46,440 --> 00:04:49,480
+Now jump forward to the third quarter of
+twenty twenty six and watch the crossover
+
+98
+00:04:49,500 --> 00:04:51,240
+happen right in front of your eyes.
+
+99
+00:04:51,680 --> 00:04:54,740
+Online stores came in at sixty eight
+point four seven billion dollars.
+
+100
+00:04:54,760 --> 00:04:59,080
+Third party seller services plus ads
+totaled sixty six point one three billion
+
+101
+00:05:00,540 --> 00:05:02,460
+— ninety six point six percent
+as big as Amazon's own store.
+
+102
+00:05:02,900 --> 00:05:05,120
+Toss in fourteen point zero one
+billion from Prime subscriptions
+
+103
+00:05:05,580 --> 00:05:08,300
+and the tollbooth hits eighty
+point one four billion dollars,
+
+104
+00:05:08,320 --> 00:05:11,380
+nearly twelve billion bigger
+than Amazon selling goods itself.
+
+105
+00:05:12,160 --> 00:05:14,700
+Critics and merchants
+call this the Amazon tax,
+
+106
+00:05:15,140 --> 00:05:16,840
+a digital mall tollbooth.
+
+107
+00:05:16,860 --> 00:05:19,520
+Just to stay razor clear, that
+phrase is press commentary,
+
+108
+00:05:19,800 --> 00:05:21,760
+not a line inside the Form 10 K.
+
+109
+00:05:21,780 --> 00:05:24,440
+And the squeeze keeps tightening
+outside the filing too.
+
+110
+00:05:24,860 --> 00:05:28,853
+According to Amazon Seller Central notice
+G two zero one four one one three zero
+
+111
+00:05:28,873 --> 00:05:31,280
+zero — explicitly a fee schedule update,
+
+112
+00:05:31,460 --> 00:05:35,280
+not an audited 10 K footnote — twenty
+twenty seven U S fulfillment fees rise an
+
+113
+00:05:35,300 --> 00:05:39,520
+average of nineteen cents per unit sold,
+roughly zero point eight percent of average
+
+114
+00:05:39,540 --> 00:05:40,060
+selling price.
+
+115
+00:05:40,080 --> 00:05:43,320
+Small per box, massive
+across billions of parcels.
+
+116
+00:05:43,980 --> 00:05:47,620
+Even Digiday highlighted management's Q4
+outlook calling for high teens ad growth
+
+117
+00:05:47,640 --> 00:05:50,020
+powered by agentic A I shopping ads.
+
+118
+00:05:51,600 --> 00:05:54,220
+Even before you count cloud
+computing or ad auctions,
+
+119
+00:05:54,540 --> 00:05:58,160
+Amazon runs one of the most staggering
+cash timing tricks in corporate history.
+
+120
+00:05:58,440 --> 00:06:02,540
+Remember how Costco collects membership
+cash upfront and airlines hold fifty billion
+
+121
+00:06:02,560 --> 00:06:03,720
+in unredeemed tickets?
+
+122
+00:06:04,160 --> 00:06:07,000
+Amazon plays the exact same
+float game on retail suppliers.
+
+123
+00:06:07,600 --> 00:06:09,980
+You tap Buy Now today, and
+your card settles in days.
+
+124
+00:06:10,400 --> 00:06:14,640
+Meanwhile, Amazon turns lean warehouse
+inventory fast and pays its suppliers weeks
+
+125
+00:06:14,660 --> 00:06:15,740
+or months later.
+
+126
+00:06:16,000 --> 00:06:17,800
+Check the balance sheet
+gap inside the filings.
+
+127
+00:06:18,060 --> 00:06:21,120
+At the end of fiscal twenty twenty five,
+Amazon held thirty eight point three three
+
+128
+00:06:21,140 --> 00:06:24,996
+billion dollars in inventory, yet owed
+suppliers one hundred and twenty one point
+
+129
+00:06:25,016 --> 00:06:26,940
+nine one billion in accounts payable.
+
+130
+00:06:27,340 --> 00:06:31,060
+Subtract inventory from payables and you
+get eighty three point five eight billion
+
+131
+00:06:31,080 --> 00:06:34,420
+dollars of zero interest supplier
+cash funding Amazon's empire.
+
+132
+00:06:35,000 --> 00:06:37,920
+Nine months later, on September
+thirtieth twenty twenty six,
+
+133
+00:06:37,940 --> 00:06:39,520
+that spread widened dramatically.
+
+134
+00:06:39,540 --> 00:06:42,780
+Inventories ticked up to forty two
+point six three billion dollars,
+
+135
+00:06:42,800 --> 00:06:46,840
+while accounts payable exploded to one
+hundred and fifty eight point seven two
+
+136
+00:06:46,860 --> 00:06:47,720
+billion.
+
+137
+00:06:47,740 --> 00:06:52,680
+That is one hundred and sixteen point zero
+eight billion dollars in derived accounts
+
+138
+00:06:52,700 --> 00:06:54,420
+payable minus inventory float.
+
+139
+00:06:54,980 --> 00:06:58,800
+Stack another twenty one point seven one
+billion dollars of unearned revenue on top
+
+140
+00:06:58,820 --> 00:07:01,100
+— mostly prepaid Prime
+memberships and gift cards —
+
+141
+00:07:01,120 --> 00:07:06,080
+and Amazon sits on one hundred and thirty
+seven point eight billion dollars of other
+
+142
+00:07:06,100 --> 00:07:09,520
+people's cash before it borrows
+a single penny from Wall Street.
+
+143
+00:07:09,900 --> 00:07:14,100
+And yes, those cash piles make total
+assets balloon to one point two four trillion
+
+144
+00:07:14,120 --> 00:07:15,740
+dollars by Q3 twenty twenty six.
+
+145
+00:07:17,533 --> 00:07:21,113
+Time for the twist that breaks
+every lazy retail hot take.
+
+146
+00:07:21,133 --> 00:07:23,413
+Advertising and seller fees keep
+the shopping mall profitable,
+
+147
+00:07:23,433 --> 00:07:28,493
+yet the single biggest operating profit
+engine inside Amazon is still invisible from
+
+148
+00:07:28,513 --> 00:07:29,273
+your porch.
+
+149
+00:07:29,293 --> 00:07:31,633
+Open the segment table for
+fiscal twenty twenty five.
+
+150
+00:07:31,653 --> 00:07:35,553
+North America retail posted twenty nine
+point six two billion dollars in operating
+
+151
+00:07:35,573 --> 00:07:37,776
+profit — a six point nine percent margin.
+
+152
+00:07:37,933 --> 00:07:40,115
+International posted four
+point seventy five billion —
+
+153
+00:07:40,135 --> 00:07:41,013
+two point nine percent.
+
+154
+00:07:41,033 --> 00:07:44,433
+Together, retail generated thirty
+four point three seven billion,
+
+155
+00:07:44,713 --> 00:07:46,233
+or forty three percent of total profit.
+
+156
+00:07:46,253 --> 00:07:49,213
+Amazon Web Services, on just one hundred
+and twenty eight point seventy three
+
+157
+00:07:49,233 --> 00:07:54,213
+billion in sales, delivered forty five
+point six one billion in operating profit.
+
+158
+00:07:54,593 --> 00:07:56,493
+A thirty five point four percent margin.
+
+159
+00:07:56,513 --> 00:07:58,473
+Fifty seven percent of the whole company.
+
+160
+00:07:59,053 --> 00:08:03,602
+By the third quarter of twenty twenty six,
+AWS growth blasted to thirty nine point
+
+161
+00:08:03,622 --> 00:08:07,353
+three percent year over year, hitting
+forty five point nine eight billion in
+
+162
+00:08:07,373 --> 00:08:11,273
+quarterly sales and seventeen point
+seventy seven billion in quarterly profit.
+
+163
+00:08:11,673 --> 00:08:15,533
+Here is the catch almost nobody notices
+until they read the cash flow statement.
+
+164
+00:08:15,553 --> 00:08:20,373
+Building the A I data center era is
+devouring cash at an unprecedented pace.
+
+165
+00:08:20,693 --> 00:08:24,433
+Purchases of property and equipment jumped
+from fifty two point seven three billion
+
+166
+00:08:24,453 --> 00:08:27,653
+in twenty twenty three, to eighty
+three billion in twenty twenty four,
+
+167
+00:08:27,673 --> 00:08:32,093
+to one hundred and thirty one point
+eight two billion in twenty twenty five.
+
+168
+00:08:32,113 --> 00:08:34,293
+In just the first nine
+months of twenty twenty six,
+
+169
+00:08:34,313 --> 00:08:38,353
+Amazon spent one hundred and seventy
+five point six seven billion dollars —
+
+170
+00:08:38,373 --> 00:08:42,753
+a trailing twelve month CapEx bill of two
+hundred and fifteen point one nine billion
+
+171
+00:08:42,773 --> 00:08:46,956
+dollars, with long term debt climbing two
+point six times from sixty five point six
+
+172
+00:08:46,976 --> 00:08:50,413
+five billion to one hundred and
+seventy three point one three billion.
+
+173
+00:08:51,900 --> 00:08:55,700
+Put the entire X ray together and free
+Prime shipping finally clicks into focus.
+
+174
+00:08:56,140 --> 00:08:59,700
+Amazon spends one hundred and three
+billion dollars shipping boxes so that millions
+
+175
+00:08:59,720 --> 00:09:01,540
+of shoppers never open another app.
+
+176
+00:09:01,800 --> 00:09:04,540
+Once you are locked inside the
+mall, sellers pay toll fees,
+
+177
+00:09:04,960 --> 00:09:08,400
+brands bid seventy eight point five
+billion annualized to buy the top row of your
+
+178
+00:09:08,420 --> 00:09:12,000
+screen, suppliers float one hundred
+and sixteen billion interest free,
+
+179
+00:09:12,400 --> 00:09:17,380
+and AWS converts cloud rent into forty
+five point six billion in annual profit to
+
+180
+00:09:17,400 --> 00:09:19,120
+bankroll an A I infrastructure spree.
+
+181
+00:09:19,580 --> 00:09:20,460
+So what breaks this machine?
+
+182
+00:09:20,480 --> 00:09:23,300
+Three real risks straight from the
+Risk Factors and balance sheet.
+
+183
+00:09:23,600 --> 00:09:24,640
+First, merchant exhaustion:
+
+184
+00:09:25,200 --> 00:09:28,960
+raise fees and ad load too aggressively
+and sellers eventually raise prices or
+
+185
+00:09:28,980 --> 00:09:30,440
+follow Walmart's rival marketplace.
+
+186
+00:09:31,000 --> 00:09:33,980
+Second, regulatory pressure over self
+preferencing and marketplace fees.
+
+187
+00:09:34,520 --> 00:09:38,300
+Third, A I return risk: spending two
+hundred and fifteen billion a year in CapEx
+
+188
+00:09:38,320 --> 00:09:41,960
+while more than doubling long term debt
+only pays off if enterprise cloud demand
+
+189
+00:09:41,980 --> 00:09:43,100
+stays scorching hot.
+
+190
+00:09:43,700 --> 00:09:47,720
+And speaking of invisible checkout fees
+nobody notices until it is too late —
+
+191
+00:09:47,740 --> 00:09:52,863
+next episode, we rip open Live Nation
+and Ticketmaster's Form 10 K plus the two
+
+192
+00:09:52,883 --> 00:09:56,140
+hundred and eighty million dollar March
+twenty twenty six Department of Justice
+
+193
+00:09:56,160 --> 00:10:00,366
+settlement to explain how a ninety dollar
+concert ticket quietly turns into one
+
+194
+00:10:00,386 --> 00:10:02,020
+hundred and thirty five
+dollars at checkout.
+
+195
+00:10:02,720 --> 00:10:04,880
+Subscribe so you do not miss
+the next forensic audit.
