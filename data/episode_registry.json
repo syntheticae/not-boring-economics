@@ -10,12 +10,12 @@
     "PhysicalObjectTearDown"
   ],
   "thumbnailArchetypes": [
-    "EditorialFlatLayForensics",
+    "MixedMediaPhotoCollage",
     "SurrealMaterialTransform",
     "RippedPaperMacroReveal",
-    "MixedMediaPhotoCollage",
     "TactilePhysicalMetaphor",
-    "MonumentalScaleDepth"
+    "MonumentalScaleDepth",
+    "EditorialFlatLayForensics"
   ],
   "episodes": [
     {
@@ -259,7 +259,7 @@
       "pillar": "Business Model / Forensic Accounting",
       "thumbnailFile": "Ep04_Thumb_A_v5.png",
       "openingArchetype": "CounterintuitiveNumberReveal",
-      "thumbnailArchetype": "CleanHalftoneZineCutout",
+      "thumbnailArchetype": "RippedPaperMacroReveal",
       "distinctiveEntities": [
         "amazon",
         "amzn",
