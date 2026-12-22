@@ -10,7 +10,7 @@ description: Production playbook v2 for Not Boring Economics — energetic globa
 - **Workspace:** `D:\Project\Facebook\NotBoringEconomics` (isolated from BlueprintEarth / HarusnyaHorror / Paijo)
 - **Production Hub Sheet:** `NBE_SHEET_ID` in untracked `.env` (tabs: `Dashboard`, `Content Library`, `Topic Pipeline`)
 - **Pillars:** (a) Business-model teardowns ("How X actually makes money"), (b) Everyday economics ("Why X costs so much")
-- **Locked Fonts:** `Fraunces` (serif), `JetBrains Mono` (receipt/10-K), `Caveat` (hero red-pen marker), `Inter` (UI)
+- **Locked Fonts:** `Fraunces` (serif), `Oswald` (condensed display for Brand Kit & Thumbnails), `JetBrains Mono` (receipt/10-K), `Caveat` (hero red-pen marker), `Inter` (UI)
 
 ## 2. Production Workflow v2 (Per Episode)
 1. **Research & Primary Sources (`data/<ep>_sources.md`):**
@@ -23,9 +23,10 @@ description: Production playbook v2 for Not Boring Economics — energetic globa
    - Fetch `>= 6` commercial-safe 1080p clips (`$0`: Pixabay Video / Wikimedia / Internet Archive, auto `cropdetect`, anti-AI-slop filter) into `public/media/<ep>/broll/`.
    - Grade crisp bright daylight (`eq=contrast=1.05:saturation=1.08:brightness=0.02`) — NEVER dark navy filters.
    - Inspect candidate contact sheet via `read_file` before trimming.
-4. **Cutouts & Real CC0 Audio (`scripts/prep_nbe_cutouts.py` + `scripts/audio_cc0_fetcher.py`):**
-   - Text-free studio macro objects on `#00FF00` via Nano Banana -> spill-suppressed RGBA PNG + light/dark halo QA.
-   - Fetch CC0 ambience/foley (`nbe-retail` preset) into `public/audio/cc0_bank/` and build rich rhythmic underscore + foley (`scripts/build_nbe_audio_v2.py`). Listen via `read_file`.
+4. **Cutouts, Bespoke Thumbnail Art & Real CC0 Audio (`scripts/prep_nbe_cutouts.py`, `scripts/key_magenta_cutout.py`, `scripts/audio_cc0_fetcher.py`):**
+   - Text-free studio macro objects on `#00FF00` (or **pure `#FF00FF` hot-magenta** whenever the subject contains green such as `$100` bills!) via Nano Banana -> spill-suppressed RGBA PNG + 50/50 light/dark halo QA sheet inspected via `read_file`.
+   - Generate **bespoke text-free Nano Banana thumbnail hero artwork** (0% AI text/letters/logos) matching the rotated `NBEThumbnailV2` archetype (`VisualMetaphorHero`, `ZineCollageDepth`, `BigNumberDepthSandwich`) + optional `#FF00FF` foreground cutout for Z-depth sandwiching.
+   - Fetch CC0 ambience/foley (`nbe-retail` preset) into `public/audio/cc0_bank/` and build rich rhythmic underscore + foley (`scripts/build_nbe_audio_v2.py`). Verify manifest titles & listen via `read_file`.
 5. **Energetic Voiceover + Polish + Mandatory `read_file` Audio QA:**
    - Synthesize with ONE locked Gemini TTS voice & model (`gemini-3.8-flash-tts`) via `scripts/gemini_tts_pool.py` (8-key rotation, energetic `~180 WPM` investigative storyteller prompt).
    - Run `py scripts/tts_polish.py <in.wav> <out.wav> --tempo 1.10 --max-silence 0.25` (hard cap `atempo <= 1.18`).
@@ -37,9 +38,9 @@ description: Production playbook v2 for Not Boring Economics — energetic globa
    - Data & Scale: `ThermalReceipt`, `PnLStatement` (`DynamicLedgerFocus` + `AnimatedNumberRoll`), `VisualScaleGrid`, `MarkerChart`, `SplitFootageDesk` (`fullbleed`/`split`/`polaroid`), `MultiAngleShotDirector` (`< 5.5s` ceiling).
    - 3D Set-Piece (`<= 2`/ep): `IsoDiorama` with `SceneRendererSetup3D` (`RoomEnvironment` + `ACESFilmic` + `PCFSoftShadowMap`), `<Edges />`, bright `#FAFAF7` palette (`mean_luma >= 165`), 2-stage camera sweep, and deterministic 3D-projected callouts.
    - Audio Mix: `CinemaAudioBedNBE` with ducking + `0.5–0.8s` pre-punchline silence dips.
-7. **Pre-Render Gate, Render, Master & Audits:**
+7. **Pre-Render Gate, Bespoke Thumbnails, Render, Master & Audits:**
    - `npx tsc --noEmit` (0 errors) -> `npx remotion bundle src/index.ts --out-dir out/shared_bundle`.
-   - Render stills for every beat + `EpXX_Thumb_A/B.png` + `Brand` QA (`28px` Light/Dark circle crops). Inspect ALL via `read_file`.
+   - Composite episode thumbnails via `src/components/nbe/NBEThumbnailV2.tsx` (0–4 words, bottom-right `140x44px` clear, zero flat CSS boxes) -> render `EpXX_Thumb_*.png` + `320px` mobile feed QA sheet + `Brand` QA (`140/64/40/28px` Light/Dark circle crops). Inspect ALL stills & thumbnails via `read_file`.
    - Local preview: `npx remotion render out/shared_bundle <CompId> out/<raw>.mp4 --gl=angle --concurrency=2`.
    - Full 12–16 min episodes (Milestone 2+): GitHub Actions parallel matrix (`.github/workflows/render-episode.yml`).
    - Master with `py scripts/master_v5_singlepass.py` (`-14 LUFS`, `<= -1.0 dBTP`, BT.709, YT `0 failed`).

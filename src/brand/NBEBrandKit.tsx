@@ -1,174 +1,119 @@
 import React from "react";
-import { AbsoluteFill } from "remotion";
-import { GraphPaperDesk } from "../components/nbe/GraphPaperDesk";
+import { AbsoluteFill, Img, staticFile } from "remotion";
 import { RedPenWrap } from "../components/nbe/RedPen";
 import { NBE_COLORS, NBE_FONTS } from "../design/tokens";
 
 /**
- * Logo v2 Concept 1 (1024x1024) — Obsidian Ink Solid Anchor (#111316)
- * High contrast on BOTH YouTube Dark Mode & Light Mode feeds, readable down to 28px.
- * Celebrates the beloved Caveat marker/spidol accent + crisp Fraunces serif.
+ * Logo v3 Concept A (1024x1024) — Signal Red Zine + Perimeter 3D Cutout Stickers + Opsi 2 Lockup
+ * "NOT BORING" decisively crossed out with bold Signal Red X-slash on a tilted white slip;
+ * "ECONOMICS" crisp, bold, and UN-CROSSED inside an Obsidian Ink strip underneath.
+ * Perimeter 3D stickers (Adam Smith w/ shades, banknote, gold coins + arrow, receipt + magnifier)
+ * framed cleanly inside the square AND scaled cleanly so circular avatar crops keep character!
  */
-export const NBELogoV2Obsidian: React.FC = () => {
+export const NBELogoV3SignalRed: React.FC = () => {
   return (
     <AbsoluteFill
       style={{
-        backgroundColor: "#111316",
+        backgroundColor: "#C82720",
         alignItems: "center",
         justifyContent: "center",
         overflow: "hidden",
       }}
     >
-      {/* Subtle architectural dark grid texture */}
-      <AbsoluteFill
+      {/* Tactile Nano Banana Signal Red zine + 3D vinyl stickers background (scaled gently so stickers peek in circular crop too!) */}
+      <Img
+        src={staticFile("media/brand/brand_logo_bg_red_nano.jpg")}
         style={{
-          backgroundImage:
-            "linear-gradient(to right, rgba(255,255,255,0.05) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.05) 1px, transparent 1px)",
-          backgroundSize: "64px 64px",
+          position: "absolute",
+          inset: 0,
+          width: "100%",
+          height: "100%",
+          objectFit: "cover",
         }}
       />
 
-      {/* Crisp tilted white editorial receipt accent tag */}
+      {/* Soft full-bleed crimson center halo (inset:0 so zero clipped box edge!) */}
+      <div
+        style={{
+          position: "absolute",
+          inset: 0,
+          background:
+            "radial-gradient(ellipse 46% 28% at 50% 50%, rgba(196,29,22,0.82) 0%, rgba(196,29,22,0) 100%)",
+          pointerEvents: "none",
+        }}
+      />
+
+      {/* Full Wordmark Lockup (Opsi 2: NOT BORING crossed out, ECONOMICS clean!) */}
       <div
         style={{
           position: "relative",
+          zIndex: 2,
           display: "flex",
           flexDirection: "column",
           alignItems: "center",
           justifyContent: "center",
+          gap: 14,
+          marginTop: 8,
         }}
       >
-        {/* Top bold red spidol flourish */}
-        <div
-          style={{
-            fontFamily: NBE_FONTS.hand,
-            fontSize: 132,
-            fontWeight: 700,
-            color: NBE_COLORS.red,
-            lineHeight: 0.72,
-            transform: "rotate(-6deg)",
-            marginBottom: -12,
-            alignSelf: "flex-start",
-            marginLeft: 18,
-          }}
-        >
-          not boring
-        </div>
-
-        {/* Monolithic bold serif monogram */}
-        <div
-          style={{
-            fontFamily: NBE_FONTS.serif,
-            fontSize: 332,
-            fontWeight: 900,
-            letterSpacing: -18,
-            color: "#FAFAF7",
-            lineHeight: 0.88,
-            paddingRight: 18,
-          }}
-        >
-          NBE
-        </div>
-
-        {/* Crisp Signal Red marker underline */}
-        <div
-          style={{
-            marginTop: 18,
-            width: 560,
-            height: 22,
-            backgroundColor: NBE_COLORS.red,
-            transform: "rotate(-1.8deg)",
-            borderRadius: 4,
-          }}
-        />
-
-        {/* Bottom tiny crisp descriptor (visible at 140px+, clean negative space at 28px) */}
-        <div
-          style={{
-            fontFamily: NBE_FONTS.mono,
-            fontSize: 38,
-            fontWeight: 700,
-            letterSpacing: 10,
-            color: "#FFD43B",
-            marginTop: 32,
-          }}
-        >
-          ECONOMICS
-        </div>
-      </div>
-    </AbsoluteFill>
-  );
-};
-
-/**
- * Logo v2 Concept 2 (1024x1024) — Signal Red Solid Anchor (#D7261E)
- * Instant scroll-stopper badge (like The Economist / Vox high-contrast stamp).
- */
-export const NBELogoV2SignalRed: React.FC = () => {
-  return (
-    <AbsoluteFill
-      style={{
-        backgroundColor: "#D7261E",
-        alignItems: "center",
-        justifyContent: "center",
-        overflow: "hidden",
-      }}
-    >
-      {/* Subtle diagonal paper sheen */}
-      <AbsoluteFill
-        style={{
-          backgroundImage:
-            "radial-gradient(circle at 28% 22%, rgba(255,255,255,0.16) 0%, rgba(255,255,255,0) 56%)",
-        }}
-      />
-
-      <div
-        style={{
-          display: "flex",
-          flexDirection: "column",
-          alignItems: "center",
-          justifyContent: "center",
-          transform: "rotate(-2deg)",
-        }}
-      >
-        {/* Cream tilted receipt pill */}
+        {/* Top tilted warm-white sticker slip: NOT BORING crossed out with red marker X-slash */}
         <div
           style={{
             backgroundColor: "#FAFAF7",
-            padding: "46px 68px 34px 68px",
-            boxShadow: "0 26px 56px rgba(17,19,22,0.34)",
-            border: "10px solid #111316",
-            display: "flex",
-            flexDirection: "column",
-            alignItems: "center",
+            padding: "12px 46px 14px 46px",
+            border: "7px solid #111316",
+            transform: "rotate(-2.4deg)",
+            boxShadow: "0 20px 40px rgba(17,19,22,0.44)",
           }}
         >
-          <div
+          <span
             style={{
-              fontFamily: NBE_FONTS.hand,
-              fontSize: 108,
+              fontFamily: NBE_FONTS.condensed,
+              fontSize: 122,
               fontWeight: 700,
-              color: "#D7261E",
-              lineHeight: 0.72,
-              marginBottom: -4,
-              transform: "rotate(-4deg)",
-            }}
-          >
-            not boring
-          </div>
-          <div
-            style={{
-              fontFamily: NBE_FONTS.serif,
-              fontSize: 280,
-              fontWeight: 900,
-              letterSpacing: -14,
+              letterSpacing: 2,
               color: "#111316",
-              lineHeight: 0.88,
-              paddingRight: 10,
+              lineHeight: 0.9,
+              display: "block",
             }}
           >
-            NBE
-          </div>
+            <RedPenWrap
+              mode="x-strike"
+              startFrame={-999}
+              color={NBE_COLORS.red}
+              strokeWidth={12}
+              padX={8}
+              padY={6}
+              seed={19}
+            >
+              NOT BORING
+            </RedPenWrap>
+          </span>
+        </div>
+
+        {/* Bottom Obsidian Ink strip: ECONOMICS clean, bold, UN-CROSSED */}
+        <div
+          style={{
+            backgroundColor: "#111316",
+            padding: "10px 44px 16px 44px",
+            border: "5px solid #FAFAF7",
+            transform: "rotate(1.4deg)",
+            boxShadow: "0 24px 46px rgba(17,19,22,0.52)",
+          }}
+        >
+          <span
+            style={{
+              fontFamily: NBE_FONTS.condensed,
+              fontSize: 144,
+              fontWeight: 700,
+              letterSpacing: 4,
+              color: "#FAFAF7",
+              lineHeight: 0.9,
+              display: "block",
+            }}
+          >
+            ECONOMICS
+          </span>
         </div>
       </div>
     </AbsoluteFill>
@@ -176,150 +121,45 @@ export const NBELogoV2SignalRed: React.FC = () => {
 };
 
 /**
- * Logo v2 Concept 3 (1024x1024) — Deep Money Forest Solid Anchor (#0D3B2E)
- * Wealth/finance authority meets sharp Caveat spidol wit + golden receipt bar.
+ * Logo v3 Concept B (1024x1024) — Direct Editorial Variant
+ * Pure bold white "NOT BORING" crossed out directly with Black + Yellow marker X-slash
+ * over the Signal Red zine canvas; "ECONOMICS" crisp inside an Obsidian Ink strip below.
  */
-export const NBELogoV2MoneyForest: React.FC = () => {
+export const NBELogoV3EditorialDirect: React.FC = () => {
   return (
     <AbsoluteFill
       style={{
-        backgroundColor: "#0D3B2E",
+        backgroundColor: "#C82720",
         alignItems: "center",
         justifyContent: "center",
         overflow: "hidden",
       }}
     >
-      <AbsoluteFill
+      <Img
+        src={staticFile("media/brand/brand_logo_bg_red_nano.jpg")}
         style={{
-          backgroundImage:
-            "linear-gradient(to right, rgba(255,255,255,0.06) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.06) 1px, transparent 1px)",
-          backgroundSize: "56px 56px",
+          position: "absolute",
+          inset: 0,
+          width: "100%",
+          height: "100%",
+          objectFit: "cover",
         }}
       />
 
       <div
         style={{
-          display: "flex",
-          flexDirection: "column",
-          alignItems: "center",
-          justifyContent: "center",
+          position: "absolute",
+          inset: 0,
+          background:
+            "radial-gradient(ellipse 46% 28% at 50% 50%, rgba(155,16,12,0.78) 0%, rgba(155,16,12,0) 100%)",
+          pointerEvents: "none",
         }}
-      >
-        <div
-          style={{
-            fontFamily: NBE_FONTS.serif,
-            fontSize: 256,
-            fontWeight: 900,
-            letterSpacing: -12,
-            color: "#FAFAF7",
-            lineHeight: 0.88,
-            paddingRight: 12,
-          }}
-        >
-          <RedPenWrap
-            mode="circle"
-            startFrame={-999}
-            color="#FFD43B"
-            strokeWidth={16}
-            padX={22}
-            padY={18}
-            rotationDeg={-3}
-          >
-            NBE
-          </RedPenWrap>
-        </div>
-        <div
-          style={{
-            fontFamily: NBE_FONTS.hand,
-            fontSize: 88,
-            fontWeight: 700,
-            color: "#FFD43B",
-            marginTop: 74,
-            transform: "rotate(-3deg)",
-            lineHeight: 0.9,
-          }}
-        >
-          audit the receipt
-        </div>
-      </div>
-    </AbsoluteFill>
-  );
-};
+      />
 
-/**
- * YouTube Banner v2 (2560x1440) — ALL copy strictly inside 1546x423 mobile-safe center
- * Uses DOM-anchored <RedPenWrap> (0% miss rate!) + prominent Caveat spidol tagline.
- */
-export const NBEBannerYouTube: React.FC = () => {
-  return (
-    <GraphPaperDesk drift={false} vignette={true}>
-      {/* Left angled ledger edge */}
       <div
         style={{
-          position: "absolute",
-          left: -96,
-          top: 300,
-          width: 490,
-          height: 840,
-          backgroundColor: NBE_COLORS.receipt,
-          border: `3px solid ${NBE_COLORS.ink}`,
-          transform: "rotate(-6deg)",
-          boxShadow: "0 28px 60px rgba(17,19,22,0.16)",
-          padding: "56px 46px",
-          fontFamily: NBE_FONTS.mono,
-          color: NBE_COLORS.muted,
-          fontSize: 22,
-          lineHeight: 2.2,
-          opacity: 0.94,
-        }}
-      >
-        <div style={{ color: NBE_COLORS.ink, fontWeight: 700 }}>PROFIT &amp; LOSS</div>
-        <div>──────────────────────</div>
-        <div>REVENUE .......... $—</div>
-        <div>COST OF GOODS .... $—</div>
-        <div>OPERATING COSTS .. $—</div>
-        <div>──────────────────────</div>
-        <div style={{ color: NBE_COLORS.red, fontWeight: 700 }}>THE REAL PROFIT ↑</div>
-      </div>
-
-      {/* Right angled receipt edge */}
-      <div
-        style={{
-          position: "absolute",
-          right: -82,
-          top: 280,
-          width: 480,
-          height: 860,
-          backgroundColor: NBE_COLORS.receipt,
-          border: `3px solid ${NBE_COLORS.ink}`,
-          transform: "rotate(5deg)",
-          boxShadow: "0 28px 60px rgba(17,19,22,0.16)",
-          padding: "58px 46px",
-          fontFamily: NBE_FONTS.mono,
-          color: NBE_COLORS.muted,
-          fontSize: 22,
-          lineHeight: 2.15,
-          opacity: 0.94,
-        }}
-      >
-        <div style={{ color: NBE_COLORS.ink, fontWeight: 700, textAlign: "center" }}>AUDIT COPY</div>
-        <div>──────────────────────</div>
-        <div>COFFEE ........ $6.75</div>
-        <div>STREAMING ..... $15.99</div>
-        <div>CONCERT TIX ... $189.00</div>
-        <div>RENT .......... $2,140</div>
-        <div>──────────────────────</div>
-        <div style={{ color: NBE_COLORS.red, fontWeight: 700 }}>WHO GETS PAID? .. ???</div>
-      </div>
-
-      {/* Mobile-safe center lockup (1546x423 -> x:507..2053, y:508..931) */}
-      <div
-        style={{
-          position: "absolute",
-          left: 550,
-          right: 550,
-          top: 520,
-          height: 396,
+          position: "relative",
+          zIndex: 2,
           display: "flex",
           flexDirection: "column",
           alignItems: "center",
@@ -329,45 +169,191 @@ export const NBEBannerYouTube: React.FC = () => {
       >
         <div
           style={{
+            transform: "rotate(-2.5deg)",
+            padding: "4px 18px",
+          }}
+        >
+          <span
+            style={{
+              fontFamily: NBE_FONTS.condensed,
+              fontSize: 132,
+              fontWeight: 700,
+              letterSpacing: 3,
+              color: "#FAFAF7",
+              lineHeight: 0.9,
+              textShadow: "0 10px 26px rgba(17,19,22,0.55)",
+              display: "block",
+            }}
+          >
+            <RedPenWrap
+              mode="x-strike"
+              startFrame={-999}
+              color="#111316"
+              strokeWidth={15}
+              padX={8}
+              padY={6}
+              seed={31}
+            >
+              <RedPenWrap
+                mode="strike"
+                startFrame={-999}
+                color="#FFD43B"
+                strokeWidth={9}
+                padX={6}
+                padY={2}
+                seed={7}
+              >
+                NOT BORING
+              </RedPenWrap>
+            </RedPenWrap>
+          </span>
+        </div>
+
+        <div
+          style={{
+            backgroundColor: "#111316",
+            padding: "10px 46px 16px 46px",
+            transform: "rotate(1.2deg)",
+            boxShadow: "0 22px 44px rgba(17,19,22,0.55)",
+            border: "5px solid #FFD43B",
+          }}
+        >
+          <span
+            style={{
+              fontFamily: NBE_FONTS.condensed,
+              fontSize: 148,
+              fontWeight: 700,
+              letterSpacing: 4,
+              color: "#FAFAF7",
+              lineHeight: 0.9,
+              display: "block",
+            }}
+          >
+            ECONOMICS
+          </span>
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+/**
+ * YouTube Banner v3 (2560x1440) — Opsi A: Warm archival cream halftone + torn Signal Red edges
+ * + flanking 3D cutout economics stickers + Opsi 2 vector lockup strictly inside 1546x423 safe zone.
+ */
+export const NBEBannerYouTube: React.FC = () => {
+  return (
+    <AbsoluteFill style={{ backgroundColor: "#F5F0E6", overflow: "hidden" }}>
+      <Img
+        src={staticFile("media/brand/brand_banner_art_nano.jpg")}
+        style={{
+          position: "absolute",
+          inset: 0,
+          width: "100%",
+          height: "100%",
+          objectFit: "cover",
+        }}
+      />
+
+      {/* Soft cream editorial halo (inset:0 so zero hard box edge!) */}
+      <div
+        style={{
+          position: "absolute",
+          inset: 0,
+          background:
+            "radial-gradient(ellipse 30% 28% at 50% 50%, rgba(245,240,230,0.88) 0%, rgba(245,240,230,0) 100%)",
+          pointerEvents: "none",
+        }}
+      />
+
+      {/* STRICT MOBILE-SAFE CENTER LOCKUP (inside 1546x423 -> x:507..2053, y:508..931) */}
+      <div
+        style={{
+          position: "absolute",
+          left: 540,
+          right: 540,
+          top: 520,
+          height: 398,
+          display: "flex",
+          flexDirection: "column",
+          alignItems: "center",
+          justifyContent: "center",
+          gap: 14,
+          zIndex: 2,
+        }}
+      >
+        <div
+          style={{
             fontFamily: NBE_FONTS.mono,
             fontSize: 22,
             fontWeight: 700,
             letterSpacing: 6,
             color: "#FFFFFF",
-            backgroundColor: NBE_COLORS.ink,
-            padding: "8px 24px",
+            backgroundColor: "#111316",
+            padding: "7px 24px",
           }}
         >
           THE HIDDEN MECHANICS OF MONEY
         </div>
 
-        <div
-          style={{
-            fontFamily: NBE_FONTS.serif,
-            fontSize: 104,
-            fontWeight: 900,
-            letterSpacing: -2,
-            color: NBE_COLORS.ink,
-            lineHeight: 1.0,
-            display: "flex",
-            alignItems: "baseline",
-            gap: 72,
-            marginTop: 12,
-            marginBottom: 8,
-          }}
-        >
-          <span>Not Boring</span>
-          <RedPenWrap
-            mode="circle"
-            startFrame={-999}
-            color={NBE_COLORS.red}
-            strokeWidth={8}
-            padX={10}
-            padY={6}
-            rotationDeg={-1.2}
+        {/* Opsi 2 Two-Strip Lockup: NOT BORING (X-crossed!) + ECONOMICS (clean!) */}
+        <div style={{ display: "flex", alignItems: "center", gap: 22 }}>
+          <div
+            style={{
+              backgroundColor: "#FFFFFF",
+              border: "5px solid #111316",
+              padding: "8px 34px 12px 34px",
+              transform: "rotate(-1.8deg)",
+              boxShadow: "0 16px 34px rgba(17,19,22,0.20)",
+            }}
           >
-            Economics
-          </RedPenWrap>
+            <span
+              style={{
+                fontFamily: NBE_FONTS.condensed,
+                fontSize: 112,
+                fontWeight: 700,
+                letterSpacing: 2,
+                color: "#111316",
+                lineHeight: 0.9,
+                display: "block",
+              }}
+            >
+              <RedPenWrap
+                mode="x-strike"
+                startFrame={-999}
+                color={NBE_COLORS.red}
+                strokeWidth={11}
+                padX={12}
+                padY={4}
+                seed={19}
+              >
+                NOT BORING
+              </RedPenWrap>
+            </span>
+          </div>
+
+          <div
+            style={{
+              backgroundColor: "#111316",
+              padding: "11px 38px 15px 38px",
+              transform: "rotate(1.1deg)",
+              boxShadow: "0 18px 36px rgba(17,19,22,0.28)",
+            }}
+          >
+            <span
+              style={{
+                fontFamily: NBE_FONTS.condensed,
+                fontSize: 116,
+                fontWeight: 700,
+                letterSpacing: 4,
+                color: "#FAFAF7",
+                lineHeight: 0.9,
+                display: "block",
+              }}
+            >
+              ECONOMICS
+            </span>
+          </div>
         </div>
 
         <div
@@ -378,107 +364,129 @@ export const NBEBannerYouTube: React.FC = () => {
             color: NBE_COLORS.red,
             transform: "rotate(-1.8deg)",
             lineHeight: 0.9,
-            marginTop: 18,
+            marginTop: 4,
           }}
         >
           Every price has a paper trail.
         </div>
       </div>
-    </GraphPaperDesk>
+    </AbsoluteFill>
   );
 };
 
 /**
- * Facebook Cover v2 (1640x624 @ 2x Retina) — Clear of bottom-left avatar overlay
+ * Facebook Cover v3 (1640x624 @ 2x Retina) — Opsi A matching YouTube Banner
+ * Clear of bottom-left avatar overlay.
  */
 export const NBEBannerFacebook: React.FC = () => {
   return (
-    <GraphPaperDesk drift={false} vignette={true}>
-      <div
+    <AbsoluteFill style={{ backgroundColor: "#F5F0E6", overflow: "hidden" }}>
+      <Img
+        src={staticFile("media/brand/brand_banner_art_nano.jpg")}
         style={{
           position: "absolute",
-          right: -54,
-          top: 52,
-          width: 340,
-          height: 520,
-          backgroundColor: NBE_COLORS.receipt,
-          border: `2.5px solid ${NBE_COLORS.ink}`,
-          transform: "rotate(5deg)",
-          boxShadow: "0 20px 44px rgba(17,19,22,0.16)",
-          padding: "32px 28px",
-          fontFamily: NBE_FONTS.mono,
-          fontSize: 15,
-          lineHeight: 2.1,
-          color: NBE_COLORS.muted,
-          opacity: 0.94,
+          inset: 0,
+          width: "100%",
+          height: "100%",
+          objectFit: "cover",
+          objectPosition: "50% 48%",
         }}
-      >
-        <div style={{ color: NBE_COLORS.ink, fontWeight: 700, textAlign: "center" }}>AUDIT COPY</div>
-        <div>────────────────</div>
-        <div>COFFEE ... $6.75</div>
-        <div>STREAM ... $15.99</div>
-        <div>TIX ...... $189.00</div>
-        <div>RENT ..... $2,140</div>
-        <div>────────────────</div>
-        <div style={{ color: NBE_COLORS.red, fontWeight: 700 }}>PROFIT? ... ???</div>
-      </div>
+      />
 
-      {/* Shifted slightly right so bottom-left avatar stays 100% clear */}
       <div
         style={{
           position: "absolute",
-          left: 270,
-          right: 260,
-          top: 0,
-          bottom: 0,
+          inset: 0,
+          background:
+            "radial-gradient(ellipse 32% 38% at 50% 50%, rgba(245,240,230,0.88) 0%, rgba(245,240,230,0) 100%)",
+          pointerEvents: "none",
+        }}
+      />
+
+      {/* Centered lockup clears both side 3D sticker clusters AND bottom-left FB avatar */}
+      <div
+        style={{
+          position: "absolute",
+          inset: 0,
           display: "flex",
           flexDirection: "column",
           alignItems: "center",
           justifyContent: "center",
           gap: 10,
+          zIndex: 2,
         }}
       >
         <div
           style={{
             fontFamily: NBE_FONTS.mono,
-            fontSize: 17,
+            fontSize: 15,
             fontWeight: 700,
             letterSpacing: 4.5,
             color: "#FFFFFF",
-            backgroundColor: NBE_COLORS.ink,
-            padding: "6px 18px",
+            backgroundColor: "#111316",
+            padding: "5px 18px",
           }}
         >
           THE HIDDEN MECHANICS OF MONEY
         </div>
 
-        <div
-          style={{
-            fontFamily: NBE_FONTS.serif,
-            fontSize: 78,
-            fontWeight: 900,
-            letterSpacing: -1.5,
-            color: NBE_COLORS.ink,
-            lineHeight: 1.0,
-            display: "flex",
-            alignItems: "baseline",
-            gap: 58,
-            marginTop: 10,
-            marginBottom: 8,
-          }}
-        >
-          <span>Not Boring</span>
-          <RedPenWrap
-            mode="circle"
-            startFrame={-999}
-            color={NBE_COLORS.red}
-            strokeWidth={6.5}
-            padX={8}
-            padY={5}
-            rotationDeg={-1.2}
+        <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
+          <div
+            style={{
+              backgroundColor: "#FFFFFF",
+              border: "4px solid #111316",
+              padding: "6px 24px 9px 24px",
+              transform: "rotate(-1.8deg)",
+              boxShadow: "0 12px 26px rgba(17,19,22,0.18)",
+            }}
           >
-            Economics
-          </RedPenWrap>
+            <span
+              style={{
+                fontFamily: NBE_FONTS.condensed,
+                fontSize: 72,
+                fontWeight: 700,
+                letterSpacing: 1.5,
+                color: "#111316",
+                lineHeight: 0.9,
+                display: "block",
+              }}
+            >
+              <RedPenWrap
+                mode="x-strike"
+                startFrame={-999}
+                color={NBE_COLORS.red}
+                strokeWidth={9}
+                padX={9}
+                padY={3}
+                seed={19}
+              >
+                NOT BORING
+              </RedPenWrap>
+            </span>
+          </div>
+
+          <div
+            style={{
+              backgroundColor: "#111316",
+              padding: "8px 26px 11px 26px",
+              transform: "rotate(1.1deg)",
+              boxShadow: "0 14px 28px rgba(17,19,22,0.26)",
+            }}
+          >
+            <span
+              style={{
+                fontFamily: NBE_FONTS.condensed,
+                fontSize: 76,
+                fontWeight: 700,
+                letterSpacing: 3,
+                color: "#FAFAF7",
+                lineHeight: 0.9,
+                display: "block",
+              }}
+            >
+              ECONOMICS
+            </span>
+          </div>
         </div>
 
         <div
@@ -489,12 +497,12 @@ export const NBEBannerFacebook: React.FC = () => {
             color: NBE_COLORS.red,
             transform: "rotate(-1.8deg)",
             lineHeight: 0.9,
-            marginTop: 14,
+            marginTop: 2,
           }}
         >
           Every price has a paper trail.
         </div>
       </div>
-    </GraphPaperDesk>
+    </AbsoluteFill>
   );
 };

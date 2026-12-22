@@ -3,11 +3,10 @@ import { Composition, Folder } from "remotion";
 import {
   NBEBannerFacebook,
   NBEBannerYouTube,
-  NBELogoV2MoneyForest,
-  NBELogoV2Obsidian,
-  NBELogoV2SignalRed,
+  NBELogoV3EditorialDirect,
+  NBELogoV3SignalRed,
 } from "./brand/NBEBrandKit";
-import { Ep01ThumbA, Ep01ThumbB } from "./episodes/ep01/Ep01Thumbnails";
+import { Ep01ThumbA, Ep01ThumbB, Ep01ThumbC } from "./episodes/ep01/Ep01Thumbnails";
 import { Ep01PreviewOpen } from "./episodes/ep01/Ep01PreviewOpen";
 
 export const RemotionRoot: React.FC = () => {
@@ -38,27 +37,27 @@ export const RemotionRoot: React.FC = () => {
           width={1280}
           height={720}
         />
+        <Composition
+          id="Ep01ThumbC"
+          component={Ep01ThumbC}
+          durationInFrames={1}
+          fps={30}
+          width={1280}
+          height={720}
+        />
       </Folder>
       <Folder name="NotBoringEconomics-Brand">
         <Composition
-          id="NBELogoV2Obsidian"
-          component={NBELogoV2Obsidian}
+          id="NBELogoV3SignalRed"
+          component={NBELogoV3SignalRed}
           durationInFrames={1}
           fps={30}
           width={1024}
           height={1024}
         />
         <Composition
-          id="NBELogoV2SignalRed"
-          component={NBELogoV2SignalRed}
-          durationInFrames={1}
-          fps={30}
-          width={1024}
-          height={1024}
-        />
-        <Composition
-          id="NBELogoV2MoneyForest"
-          component={NBELogoV2MoneyForest}
+          id="NBELogoV3EditorialDirect"
+          component={NBELogoV3EditorialDirect}
           durationInFrames={1}
           fps={30}
           width={1024}

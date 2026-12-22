@@ -2,6 +2,7 @@ import { loadFont as loadFraunces } from "@remotion/google-fonts/Fraunces";
 import { loadFont as loadInter } from "@remotion/google-fonts/Inter";
 import { loadFont as loadJetBrainsMono } from "@remotion/google-fonts/JetBrainsMono";
 import { loadFont as loadCaveat } from "@remotion/google-fonts/Caveat";
+import { loadFont as loadOswald } from "@remotion/google-fonts/Oswald";
 
 const { fontFamily: serifFont } = loadFraunces("normal", {
   weights: ["600", "700", "800"],
@@ -19,9 +20,14 @@ const { fontFamily: handFont } = loadCaveat("normal", {
   weights: ["600", "700"],
   subsets: ["latin"],
 });
+const { fontFamily: condensedFont } = loadOswald("normal", {
+  weights: ["700"],
+  subsets: ["latin"],
+});
 
 export const NBE_FONTS = {
   serif: serifFont,
+  condensed: condensedFont,
   body: bodyFont,
   mono: monoFont,
   hand: handFont,

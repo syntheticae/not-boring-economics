@@ -1,6 +1,6 @@
-"""Render Not Boring Economics Brand Identity Kit v2
-(3 solid-anchor 1:1 logos + YouTube 2560x1440 Banner + Facebook 1640x624 Cover) + Dark/Light QA sheet.
-Tests circular crop legibility at 140px, 64px, 40px, and 28px.
+"""Render Not Boring Economics Brand Identity Kit v3
+(2 Signal Red 3D-sticker logos w/ NOT BORING X-slash + Opsi A halftone/torn-red YouTube & Facebook banners)
++ Dark/Light circular crop QA at 140px, 64px, 40px, 28px.
 """
 
 from __future__ import annotations
@@ -48,7 +48,7 @@ def make_safe_zone_qa(logos: list[tuple[str, Path]], yt_p: Path, fb_p: Path, qa_
     draw_fb.ellipse([48, 360, 290, 602], outline=(215, 38, 30), width=6)
     fb_small = fb.resize((1280, 487), Image.Resampling.LANCZOS)
 
-    row_h = 224
+    row_h = 228
     total_h = 720 + 16 + 487 + 16 + len(logos) * row_h + 24
     canvas = Image.new("RGB", (1280, total_h), (15, 15, 15))
     canvas.paste(yt_small, (0, 0))
@@ -63,11 +63,11 @@ def make_safe_zone_qa(logos: list[tuple[str, Path]], yt_p: Path, fb_p: Path, qa_
         for base_x, txt_color in ((32, (240, 240, 240)), (672, (20, 20, 20))):
             draw = ImageDraw.Draw(canvas)
             draw.text((base_x, ry), label, fill=txt_color)
-            canvas.paste(im.resize((176, 176), Image.Resampling.LANCZOS), (base_x, ry + 20))
-            x_cur = base_x + 204
+            canvas.paste(im.resize((180, 180), Image.Resampling.LANCZOS), (base_x, ry + 20))
+            x_cur = base_x + 208
             for sz in (140, 64, 40, 28):
                 c = _circle_crop(im, sz)
-                cy = ry + 20 + (176 - sz) // 2
+                cy = ry + 20 + (180 - sz) // 2
                 canvas.paste(c, (x_cur, cy), c)
                 draw.text((x_cur, cy + sz + 4), f"{sz}px", fill=txt_color)
                 x_cur += sz + 22
@@ -77,29 +77,26 @@ def make_safe_zone_qa(logos: list[tuple[str, Path]], yt_p: Path, fb_p: Path, qa_
 
 
 def main() -> None:
-    l1 = BRAND_DIR / "NBE_Logo_v2_Obsidian.png"
-    l2 = BRAND_DIR / "NBE_Logo_v2_SignalRed.png"
-    l3 = BRAND_DIR / "NBE_Logo_v2_MoneyForest.png"
+    l1 = BRAND_DIR / "NBE_Logo_v3_SignalRed.png"
+    l2 = BRAND_DIR / "NBE_Logo_v3_EditorialDirect.png"
     yt = BRAND_DIR / "NBE_Banner_YouTube_2560x1440.png"
     fb = BRAND_DIR / "NBE_Banner_Facebook_1640x624.png"
 
-    render_still("NBELogoV2Obsidian", l1)
-    render_still("NBELogoV2SignalRed", l2)
-    render_still("NBELogoV2MoneyForest", l3)
+    render_still("NBELogoV3SignalRed", l1)
+    render_still("NBELogoV3EditorialDirect", l2)
     render_still("NBEBannerYouTube", yt)
     render_still("NBEBannerFacebook", fb)
 
-    qa = OUT / "brand_qa_v2.jpg"
+    qa = OUT / "brand_qa_v3.jpg"
     make_safe_zone_qa(
-        [("Obsidian Ink (#111316)", l1), ("Signal Red (#D7261E)", l2), ("Money Forest (#0D3B2E)", l3)],
+        [("Signal Red Slip (Primary)", l1), ("Signal Red Direct (Variant B)", l2)],
         yt,
         fb,
         qa,
     )
     print(json.dumps({
-        "logoObsidian": str(l1),
-        "logoSignalRed": str(l2),
-        "logoMoneyForest": str(l3),
+        "logoSignalRed": str(l1),
+        "logoEditorialDirect": str(l2),
         "youtubeBanner": str(yt),
         "facebookBanner": str(fb),
         "qaPreview": str(qa),

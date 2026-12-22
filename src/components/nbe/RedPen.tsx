@@ -38,7 +38,7 @@ const AnimatedStroke: React.FC<{
 
 export interface RedPenWrapProps {
   children: React.ReactNode;
-  mode?: "circle" | "underline" | "strike" | "highlighter";
+  mode?: "circle" | "underline" | "strike" | "x-strike" | "highlighter";
   startFrame?: number;
   durationFrames?: number;
   seed?: number;
@@ -106,6 +106,17 @@ export const RedPenWrap: React.FC<RedPenWrapProps> = ({
       const s1 = gen.line(4, 52, 236, 28, { roughness: 2.1, bowing: 1.5, seed });
       return drawRoughPathsToStrings(gen, s1);
     }
+    if (mode === "x-strike") {
+      // Bold corner-to-corner Sharpie X cross-out spanning 100% of the phrase + center slash
+      const x1 = gen.line(4, 6, 236, 74, { roughness: 1.9, bowing: 1.1, seed });
+      const x2 = gen.line(4, 74, 236, 6, { roughness: 2.0, bowing: 1.2, seed: seed + 11 });
+      const mid = gen.line(2, 42, 238, 38, { roughness: 1.5, bowing: 0.9, seed: seed + 23 });
+      return [
+        ...drawRoughPathsToStrings(gen, x1),
+        ...drawRoughPathsToStrings(gen, x2),
+        ...drawRoughPathsToStrings(gen, mid),
+      ];
+    }
     return [];
   }, [mode, seed]);
 
@@ -169,21 +180,29 @@ export const RedPenWrap: React.FC<RedPenWrapProps> = ({
           }
         >
           {paths.map((d, i) => {
-            const segStart = (i / Math.max(1, paths.length)) * 0.35;
-            const segP = Math.max(0, Math.min(1, (p - segStart) / (1 - segStart)));
+            const segStart = startFrame <= -500 ? 0 : (i / Math.max(1, paths.length)) * 0.35;
+            const segP = startFrame <= -500 ? 1 : Math.max(0, Math.min(1, (p - segStart) / (1 - segStart)));
             return (
               <path
                 key={i}
                 d={d}
                 fill="none"
                 stroke={resolvedColor}
-                strokeWidth={i === 0 ? strokeWidth : strokeWidth * 0.72}
+                strokeWidth={
+                  mode === "x-strike"
+                    ? i === 2
+                      ? strokeWidth * 0.72
+                      : strokeWidth
+                    : i === 0
+                      ? strokeWidth
+                      : strokeWidth * 0.72
+                }
                 strokeLinecap="round"
                 strokeLinejoin="round"
                 vectorEffect="non-scaling-stroke"
-                pathLength={1}
-                strokeDasharray={1}
-                strokeDashoffset={1 - segP}
+                pathLength={startFrame <= -500 ? undefined : 1}
+                strokeDasharray={startFrame <= -500 ? undefined : 1}
+                strokeDashoffset={startFrame <= -500 ? undefined : 1 - segP}
               />
             );
           })}
