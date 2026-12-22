@@ -95,7 +95,7 @@ def single_pass_encode(
         f":linear=true:print_format=summary"
     )
     parts.append(
-        f"{a_src}{ln},aresample=192000,alimiter=limit=0.70:attack=0.5:release=30:level=disabled,aresample=48000[aout]"
+        f"{a_src}{ln},aresample=192000,alimiter=limit=0.62:attack=0.1:release=40:level=disabled,aresample=48000[aout]"
     )
 
     crf = "18" if preset == "youtube" else "19"
