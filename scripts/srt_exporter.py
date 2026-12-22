@@ -27,7 +27,7 @@ from pathlib import Path
 from typing import Any
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
-DEFAULT_GEMINI_MODELS = ("gemini-3.8-flash", "gemini-3.5-flash", "gemini-3-flash-preview", "gemini-flash-latest")
+DEFAULT_GEMINI_MODELS = ("gemini-3-flash-preview", "gemini-3.8-flash", "gemini-3.5-flash", "gemini-flash-latest")
 
 
 def format_srt_timestamp(sec: float) -> str:
@@ -241,15 +241,19 @@ def _call_gemini_translate_batch(items: list[dict[str, Any]], api_key: str, mode
         "Translate these English economics documentary subtitles into natural, crisp, engaging Indonesian "
         "(Netflix/Vox investigative documentary style). Preserve ALL numbers, currency/financial symbols "
         "($, %, ¢, B, M), accounting terms (10-K, SG&A, SKU, DPO, DIO), and brand/proper nouns "
-        "(Costco, Kirkland Signature, Jim Sinegal, Fremont, Nebraska, Walmart, Target, Kroger) verbatim. "
+        "(Costco, Kirkland Signature, Jim Sinegal, Fremont, Nebraska, Walmart, Target, Kroger, "
+        "NVIDIA, AMD, Intel, Broadcom, Alphabet, Groq, TSMC, CUDA, NVLink, Neocloud, Form 10-K) verbatim. "
         "Keep each line concise (<= 42 chars/line, max 2 lines). "
         "Return STRICT JSON array of objects: [{\"id\": <int>, \"text\": \"<indonesian>\"}].\n\n"
         + json.dumps(items, ensure_ascii=False)
     )
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+    gen_cfg: dict[str, Any] = {"temperature": 0.2, "responseMimeType": "application/json"}
+    if model.startswith("gemini-3"):
+        gen_cfg["thinkingConfig"] = {"thinkingLevel": "minimal"}
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"},
+        "generationConfig": gen_cfg,
     }
     req = urllib.request.Request(
         url,
@@ -257,7 +261,7 @@ def _call_gemini_translate_batch(items: list[dict[str, Any]], api_key: str, mode
         headers={"Content-Type": "application/json"},
         method="POST",
     )
-    with urllib.request.urlopen(req, timeout=60) as resp:
+    with urllib.request.urlopen(req, timeout=30) as resp:
         data = json.loads(resp.read().decode("utf-8"))
     raw_text = data["candidates"][0]["content"]["parts"][0]["text"]
     parsed = json.loads(raw_text)
@@ -270,37 +274,43 @@ def _call_gemini_translate_batch(items: list[dict[str, Any]], api_key: str, mode
 def translate_cues_to_indonesian(
     cues: list[dict[str, Any]],
     api_key: str | None = None,
-    batch_size: int = 35,
+    batch_size: int = 30,
 ) -> list[dict[str, Any]]:
     """Translate cues to natural Indonesian via Gemini Flash API, preserving exact timing & indices."""
     keys = _load_gemini_keys(api_key)
     if not keys:
         raise RuntimeError("No GEMINI_API_KEYS / GEMINI_API_KEY configured for Indonesian SRT translation.")
 
-    models = ("gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-flash-latest", "gemini-3.1-flash-lite")
+    models = DEFAULT_GEMINI_MODELS
     translated: list[dict[str, Any]] = []
     key_idx = 0
-    for start in range(0, len(cues), batch_size):
+    total_batches = (len(cues) + batch_size - 1) // batch_size
+    for bi, start in enumerate(range(0, len(cues), batch_size), start=1):
         batch = cues[start : start + batch_size]
         expected_ids = {c["index"] for c in batch}
         req_items = [{"id": c["index"], "text": c["text"].replace("\n", " ")} for c in batch]
         mapping: dict[int, str] | None = None
         last_err: Exception | None = None
-        for attempt in range(len(keys) * len(models)):
-            k = keys[(key_idx + attempt) % len(keys)]
-            model = models[attempt % len(models)]
-            try:
-                cand = _call_gemini_translate_batch(req_items, k, model)
-                if not expected_ids.issubset(cand.keys()):
-                    raise ValueError(f"Missing translated IDs: {sorted(expected_ids - set(cand.keys()))[:5]}")
-                mapping = cand
-                key_idx = (key_idx + attempt + 1) % len(keys)
+        used_model = ""
+        for model in models:
+            for offset in range(len(keys)):
+                k = keys[(key_idx + offset) % len(keys)]
+                try:
+                    cand = _call_gemini_translate_batch(req_items, k, model)
+                    if not expected_ids.issubset(cand.keys()):
+                        raise ValueError(f"Missing translated IDs: {sorted(expected_ids - set(cand.keys()))[:5]}")
+                    mapping = cand
+                    used_model = model
+                    key_idx = (key_idx + offset + 1) % len(keys)
+                    break
+                except (urllib.error.URLError, KeyError, ValueError, TimeoutError) as exc:
+                    last_err = exc
+                    continue
+            if mapping is not None:
                 break
-            except (urllib.error.URLError, KeyError, ValueError, TimeoutError) as exc:
-                last_err = exc
-                continue
         if mapping is None:
             raise RuntimeError(f"Gemini ID translation failed on batch {start}: {last_err}")
+        print(f"[srt_exporter] ID batch {bi}/{total_batches} ({len(batch)} cues) via {used_model}", flush=True)
 
         for c in batch:
             id_text = mapping.get(c["index"], c["text"])

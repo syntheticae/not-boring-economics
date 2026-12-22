@@ -1,0 +1,1066 @@
+1
+00:00:00,000 --> 00:00:03,300
+Saat ini, di setiap pusat
+data AI utama di Bumi,
+
+2
+00:00:03,660 --> 00:00:07,920
+satu perusahaan meraup laba operasional
+enam puluh koma empat sen dari setiap
+
+3
+00:00:07,940 --> 00:00:08,940
+dolar yang terjual.
+
+4
+00:00:09,400 --> 00:00:12,428
+Buka audit Form 10-K fiskal
+dua ribu dua puluh enam NVIDIA.
+
+5
+00:00:12,448 --> 00:00:15,980
+Dua ratus lima belas koma
+sembilan miliar dolar pendapatan.
+
+6
+00:00:16,000 --> 00:00:19,480
+Seratus tiga puluh koma empat
+miliar dolar laba operasional.
+
+7
+00:00:19,940 --> 00:00:22,640
+Bandingkan dengan Alphabet,
+raksasa di balik Google Search,
+
+8
+00:00:22,940 --> 00:00:23,940
+YouTube, dan Android.
+
+9
+00:00:24,020 --> 00:00:27,660
+Alphabet menjual empat ratus dua
+koma delapan miliar dolar iklan dan
+
+10
+00:00:27,680 --> 00:00:30,740
+cloud untuk meraih seratus dua puluh
+sembilan miliar laba operasional.
+
+11
+00:00:31,060 --> 00:00:34,880
+NVIDIA mengalahkan laba Google
+hanya dengan separuh pendapatan.
+
+12
+00:00:35,420 --> 00:00:37,100
+Inilah bagian yang hampir
+tidak pernah dibaca orang.
+
+13
+00:00:37,760 --> 00:00:40,940
+Lewati margin utama ke Halaman
+70 dan laporan arus kas.
+
+14
+00:00:40,960 --> 00:00:45,206
+Dua puluh dua koma dua lima
+miliar dolar di ekuitas AI swasta.
+
+15
+00:00:45,226 --> 00:00:48,620
+Dua puluh tujuh miliar untuk sewa
+server cloud dari pelanggannya sendiri.
+
+16
+00:00:48,640 --> 00:00:51,160
+Sebelas koma empat miliar dalam
+komitmen investasi tertunda.
+
+17
+00:00:51,180 --> 00:00:53,800
+Tiga koma lima miliar dalam
+jaminan sewa pusat data.
+
+18
+00:00:54,240 --> 00:00:54,720
+Jumlahkan semuanya.
+
+19
+00:00:54,740 --> 00:00:58,920
+Enam puluh empat koma satu lima miliar
+dolar berputar kembali ke ekosistem
+
+20
+00:00:58,940 --> 00:01:00,080
+pembeli chip mereka.
+
+21
+00:01:00,540 --> 00:01:01,660
+Selamat datang di audit forensik.
+
+22
+00:01:03,267 --> 00:01:06,947
+Selama dua puluh tahun, jika Anda
+mendengar nama NVIDIA, Anda membayangkan
+
+23
+00:01:06,967 --> 00:01:10,927
+remaja memasang kartu grafis plastik
+ke PC desktop demi frame rate tinggi
+
+24
+00:01:10,947 --> 00:01:11,787
+di video game.
+
+25
+00:01:11,807 --> 00:01:13,107
+Bisnis itu masih sangat besar.
+
+26
+00:01:13,647 --> 00:01:17,827
+Di fiskal dua ribu dua puluh enam,
+Gaming meraup enam belas miliar dolar.
+
+27
+00:01:17,847 --> 00:01:20,067
+Professional Visualization
+menambah tiga koma dua miliar.
+
+28
+00:01:20,087 --> 00:01:22,207
+Automotive menambah dua koma tiga miliar.
+
+29
+00:01:22,807 --> 00:01:24,747
+Chip OEM menghasilkan enam
+ratus sembilan belas juta.
+
+30
+00:01:25,347 --> 00:01:30,247
+Namun kini, gaming hanyalah angka kecil
+di samping monster asli di baris satu.
+
+31
+00:01:30,267 --> 00:01:31,007
+dari tabel segmen tersebut.
+
+32
+00:01:31,027 --> 00:01:35,967
+Pendapatan Data Center melonjak ke
+seratus sembilan puluh tiga koma tujuh
+
+33
+00:01:35,987 --> 00:01:36,767
+miliar dolar.
+
+34
+00:01:36,787 --> 00:01:39,947
+Itu 89,7% dari seluruh bisnis NVIDIA.
+
+35
+00:01:40,527 --> 00:01:43,087
+Bedah angka itu, dan Anda akan
+melihat dua mesin penggerak.
+
+36
+00:01:43,107 --> 00:01:46,607
+162,4 miliar dari Compute accelerator,
+
+37
+00:01:46,627 --> 00:01:50,307
+dan 31,4 miliar dari Networking
+gear yang menyatukan ribuan chip
+
+38
+00:01:50,327 --> 00:01:52,007
+agar bekerja bak satu mesin raksasa.
+
+39
+00:01:52,367 --> 00:01:55,487
+Dua tahun lalu, Data Center
+hanya bernilai 47,5 miliar.
+
+40
+00:01:55,847 --> 00:01:57,707
+Dalam 24 bulan, nilainya naik 4x lipat.
+
+41
+00:01:58,087 --> 00:02:01,747
+Mengapa raksasa cloud tetap membayar
+mahal alih-alih beralih ke chip murah?
+
+42
+00:02:02,367 --> 00:02:03,367
+Kuncian perangkat lunak.
+
+43
+00:02:03,627 --> 00:02:05,447
+Model AI, pustaka riset, dan tim teknis
+
+44
+00:02:05,927 --> 00:02:10,027
+selama bertahun-tahun berjalan asli
+di CUDA dan interkoneksi NVLink.
+
+45
+00:02:10,327 --> 00:02:12,767
+Ganti perangkat keras bukan
+sekadar membeli chip baru.
+
+46
+00:02:13,247 --> 00:02:16,307
+Itu berarti merombak total sistem
+saat kompetitor melaju kencang.
+
+47
+00:02:16,687 --> 00:02:18,647
+Kini, bagi laporan itu
+dengan jumlah karyawan.
+
+48
+00:02:18,667 --> 00:02:22,047
+NVIDIA mempekerjakan sekitar
+42.000 orang di 38 negara,
+
+49
+00:02:22,347 --> 00:02:24,367
+termasuk 31.000 di bagian R&D.
+
+50
+00:02:24,387 --> 00:02:28,187
+Itu setara 5,14 juta dolar
+pendapatan dan 2,86 juta dolar
+
+51
+00:02:28,207 --> 00:02:30,507
+laba bersih per karyawan.
+
+52
+00:02:32,100 --> 00:02:35,360
+Normalnya, meraup 130 miliar dolar
+dari menjual perangkat keras fisik
+
+53
+00:02:35,380 --> 00:02:38,700
+butuh kepemilikan pabrik
+termahal di planet ini.
+
+54
+00:02:39,120 --> 00:02:40,120
+Ruang steril tanpa akhir.
+
+55
+00:02:40,140 --> 00:02:43,480
+Miliaran dolar untuk baja, pengolahan
+air, dan mesin litografi ultraviolet.
+
+56
+00:02:43,960 --> 00:02:46,580
+Lihat Form 10-K fiskal 2025 milik Intel.
+
+57
+00:02:46,600 --> 00:02:50,200
+Intel habiskan 14,65 miliar
+dolar dalam belanja modal untuk
+
+58
+00:02:50,220 --> 00:02:53,940
+membangun pabrik fabrikasi,
+27,7% dari seluruh pendapatannya,
+
+59
+00:02:53,960 --> 00:02:58,420
+sembari menanggung utang
+jangka panjang 44,1 miliar dan
+
+60
+00:02:58,440 --> 00:03:00,820
+mencatat rugi operasional 2,2 miliar.
+
+61
+00:03:00,840 --> 00:03:04,500
+Sekarang cek laporan arus kas
+NVIDIA untuk metrik yang sama.
+
+62
+00:03:04,940 --> 00:03:08,835
+Pembelian properti, peralatan, dan
+aset takberwujud totalnya hanya 6,0
+
+63
+00:03:08,855 --> 00:03:10,460
+4 miliar dolar.
+
+64
+00:03:10,480 --> 00:03:12,000
+Hanya 2,8% dari pendapatan.
+
+65
+00:03:12,360 --> 00:03:15,320
+Properti dan peralatan bersih
+di balance sheet adalah 10,38
+
+66
+00:03:15,340 --> 00:03:16,820
+miliar dolar.
+
+67
+00:03:16,840 --> 00:03:19,220
+NVIDIA merancang cetak biru,
+menulis software stack,
+
+68
+00:03:19,520 --> 00:03:22,060
+dan menyerahkan fabrikasi wafer ke TSMC.
+
+69
+00:03:22,620 --> 00:03:25,980
+Lihat margin kotor di sektor
+semikonduktor saat Anda tidak
+
+70
+00:03:26,000 --> 00:03:28,380
+memiliki pabrik dan menguasai
+ekosistem sebagai gantinya.
+
+71
+00:03:28,860 --> 00:03:32,360
+Pada laporan Form 10-K, Intel
+memiliki gross margin 34,8%.
+
+72
+00:03:32,380 --> 00:03:32,960
+
+
+73
+00:03:32,980 --> 00:03:36,667
+AMD naik ke 49,5%, meski
+AMD menghabiskan 23,4%
+
+74
+00:03:36,687 --> 00:03:40,300
+pendapatan untuk R&D dan berakhir
+di operating margin 10,7%.
+
+75
+00:03:40,320 --> 00:03:40,900
+
+
+76
+00:03:40,920 --> 00:03:43,140
+Broadcom, raksasa jaringan
+dan chip kustom lainnya,
+
+77
+00:03:43,160 --> 00:03:47,340
+mencapai gross margin 68,5%
+dan operating margin 51,4%.
+
+78
+00:03:47,360 --> 00:03:48,020
+
+
+79
+00:03:48,040 --> 00:03:48,440
+Dan NVIDIA?
+
+80
+00:03:48,460 --> 00:03:51,000
+Gross margin 71,1%,
+
+81
+00:03:51,020 --> 00:03:54,760
+operating margin 60,4%,
+dan hanya 8,6% pendapatan
+
+82
+00:03:54,780 --> 00:03:56,300
+yang dibutuhkan untuk R&D.
+
+83
+00:03:56,320 --> 00:03:57,920
+Tanpa cerobong asap pabrik.
+
+84
+00:03:57,940 --> 00:04:00,380
+Hampir murni kekayaan intelektual
+yang dikemas dalam silikon.
+
+85
+00:04:02,000 --> 00:04:04,060
+Saatnya memeriksa setiap
+baris audit dengan pena merah.
+
+86
+00:04:04,340 --> 00:04:08,456
+Setiap angka di layar berasal dari
+NVIDIA Corporation fiskal 2026
+
+87
+00:04:08,476 --> 00:04:11,546
+Form 10-K, untuk tahun yang
+berakhir 25 Januari 2026,
+
+88
+00:04:11,566 --> 00:04:14,700
+diajukan pada 25 Februari 2026.
+
+89
+00:04:14,720 --> 00:04:18,860
+Baris satu, total pendapatan
+mencapai 215,94 miliar dolar,
+
+90
+00:04:19,040 --> 00:04:22,740
+melonjak 65,5% dari 130,5 miliar.
+
+91
+00:04:22,760 --> 00:04:26,740
+tahun sebelumnya, dan tiga kali lipat
+dari enam puluh koma sembilan miliar
+
+92
+00:04:26,760 --> 00:04:27,360
+di tahun fiskal twenty twenty four.
+
+93
+00:04:27,380 --> 00:04:30,480
+Kurangi cost of revenue sebesar enam
+puluh dua koma empat delapan $B,
+
+94
+00:04:30,500 --> 00:04:33,200
+untuk biaya wafer fabrication,
+packaging, memory,
+
+95
+00:04:33,460 --> 00:04:35,440
+testing, shipping, dan
+inventory write downs.
+
+96
+00:04:35,840 --> 00:04:39,320
+Sisanya adalah seratus lima puluh
+tiga koma empat enam $B gross
+
+97
+00:04:39,340 --> 00:04:40,240
+profit.
+
+98
+00:04:40,260 --> 00:04:41,680
+Berikutnya adalah operating expenses.
+
+99
+00:04:42,100 --> 00:04:45,160
+Research and development mencapai
+delapan belas koma lima $B.
+
+100
+00:04:45,380 --> 00:04:47,280
+Terdengar masif sampai Anda
+membaginya dengan revenue.
+
+101
+00:04:47,680 --> 00:04:49,226
+Tepatnya delapan koma enam %.
+
+102
+00:04:49,246 --> 00:04:51,660
+Tambah empat koma enam
+$B untuk sales, general,
+
+103
+00:04:51,680 --> 00:04:55,420
+dan administrative costs (SG&A),
+hampir tak ada margin yang bocor
+
+104
+00:04:55,440 --> 00:04:56,320
+antara gross line dan operating line.
+
+105
+00:04:56,340 --> 00:04:59,800
+Operating income tercatat seratus
+tiga puluh koma tiga sembilan $B,
+
+106
+00:04:59,820 --> 00:05:02,040
+dengan operating margin
+enam puluh koma empat %.
+
+107
+00:05:02,480 --> 00:05:06,336
+Setelah pajak, net income berakhir
+di angka seratus dua puluh koma
+
+108
+00:05:06,356 --> 00:05:07,680
+nol tujuh $B.
+
+109
+00:05:07,700 --> 00:05:12,080
+Lima puluh lima koma enam ¢ net profit
+dari setiap satu dolar yang masuk.
+
+110
+00:05:12,540 --> 00:05:14,460
+Lebih gila lagi, lihat tumpukan kasnya.
+
+111
+00:05:14,800 --> 00:05:18,100
+Operating cash flow tembus
+seratus dua koma tujuh dua $B.
+
+112
+00:05:18,380 --> 00:05:21,920
+NVIDIA membeli kembali empat puluh
+koma nol sembilan $B sahamnya sendiri,
+
+113
+00:05:21,940 --> 00:05:25,060
+namun tetap menutup tahun dengan
+enam puluh dua koma lima enam $B kas,
+
+114
+00:05:25,480 --> 00:05:29,340
+cash equivalents, dan marketable
+securities dibanding hanya delapan
+
+115
+00:05:29,360 --> 00:05:30,200
+koma lima $B total debt.
+
+116
+00:05:30,220 --> 00:05:32,040
+Di atas kertas, balance sheet
+itu terlihat tak terkalahkan.
+
+117
+00:05:32,640 --> 00:05:33,860
+Sekarang buka Halaman 70.
+
+118
+00:05:35,367 --> 00:05:39,227
+Apa yang dilakukan fabless chip designer
+saat kliennya meminjam miliaran dolar
+
+119
+00:05:39,247 --> 00:05:43,487
+hanya untuk membangun pembangkit
+listrik, gedung beton, dan server rack
+
+120
+00:05:43,507 --> 00:05:44,207
+yang cukup besar untuk chip mereka?
+
+121
+00:05:44,227 --> 00:05:47,407
+Analis dan komentator keuangan
+menjuluki fenomena ini sebagai Bank
+
+122
+00:05:47,427 --> 00:05:48,347
+of NVIDIA.
+
+123
+00:05:48,367 --> 00:05:51,147
+Tepatnya, label tersebut
+hanyalah komentar pasar,
+
+124
+00:05:51,407 --> 00:05:53,027
+bukan baris akuntansi resmi
+dalam dokumen tersebut.
+
+125
+00:05:53,527 --> 00:05:58,227
+Yang TERCETAK di Form 10-K yang
+diaudit adalah angka fantastis 64,15
+
+126
+00:05:58,247 --> 00:06:00,927
+miliar dolar dalam bentuk ekuitas,
+
+127
+00:06:01,227 --> 00:06:02,227
+komitmen, dan jaminan.
+
+128
+00:06:02,927 --> 00:06:03,727
+Mari lihat neraca keuangannya.
+
+129
+00:06:03,747 --> 00:06:07,467
+Efek ekuitas non-marketable, alias
+investasi di perusahaan privat
+
+130
+00:06:07,487 --> 00:06:11,487
+tanpa harga saham publik,
+melonjak 6,6X dalam setahun.
+
+131
+00:06:11,767 --> 00:06:15,047
+Dari 3,39 miliar dolar
+menjadi 22,25 miliar dolar.
+
+132
+00:06:15,067 --> 00:06:15,827
+
+
+133
+00:06:15,847 --> 00:06:19,247
+Cek laporan arus kas; pembelian
+tunai saham privat tersebut melonjak
+
+134
+00:06:19,267 --> 00:06:23,607
+11,8X, dari 1,49 miliar
+menjadi 17,5 miliar dolar
+
+135
+00:06:23,627 --> 00:06:25,867
+hanya di tahun fiskal 2026.
+
+136
+00:06:26,367 --> 00:06:29,887
+Selain itu, NVIDIA mentransfer
+13 miliar dolar tunai untuk
+
+137
+00:06:29,907 --> 00:06:32,107
+lisensi kekayaan intelektual
+dengan Groq, Inc.,
+
+138
+00:06:32,127 --> 00:06:35,567
+dan memegang 11,4 miliar
+dolar dalam komitmen investasi
+
+139
+00:06:35,587 --> 00:06:39,087
+yang diprediksi berlanjut
+hingga tahun fiskal 2027.
+
+140
+00:06:39,107 --> 00:06:40,887
+Kini baca Halaman 70 baris demi baris.
+
+141
+00:06:41,147 --> 00:06:44,537
+Perjanjian layanan cloud
+multi-tahun tembus 27 miliar dolar.
+
+142
+00:06:44,557 --> 00:06:46,775
+7 miliar jatuh tempo pada fiskal 2027,
+
+143
+00:06:46,795 --> 00:06:50,087
+6 miliar pada 2028, masing-masing
+5 miliar pada 2029 dan
+
+144
+00:06:50,107 --> 00:06:52,367
+2030, lalu 2 miliar per tahun setelahnya.
+
+145
+00:06:52,667 --> 00:06:55,787
+Dokumen mencatat NVIDIA memakai
+kontrak cloud ini untuk mendukung R&D,
+
+146
+00:06:55,807 --> 00:06:56,807
+namun secara ekonomi,
+
+147
+00:06:57,067 --> 00:07:00,267
+ini mengunci komitmen pendapatan jangka
+panjang untuk menyewa kembali komputasi
+
+148
+00:07:00,287 --> 00:07:01,587
+dari pelanggan cloud
+yang memakai chip-nya.
+
+149
+00:07:02,127 --> 00:07:05,467
+Di samping itu, Faktor Risiko mengungkap
+3,5 miliar dolar dalam jaminan lahan,
+
+150
+00:07:05,627 --> 00:07:08,507
+listrik, dan bangunan untuk
+mitra datacenter tahap awal.
+
+151
+00:07:09,067 --> 00:07:12,747
+Jika mitra gagal bayar dan dana escrow
+habis, NVIDIA bisa mengambil alih sewa
+
+152
+00:07:12,767 --> 00:07:13,687
+tersebut.
+
+153
+00:07:13,707 --> 00:07:14,707
+Mari kita lihat gambaran besarnya.
+
+154
+00:07:15,007 --> 00:07:17,967
+Kas NVIDIA mengalir ke
+ekuitas AI, lisensi Groq,
+
+155
+00:07:18,507 --> 00:07:19,687
+kontrak cloud, dan jaminan sewa.
+
+156
+00:07:20,387 --> 00:07:23,667
+Modal itu membangun data center
+dan beli rak berisi GPU NVIDIA.
+
+157
+00:07:24,507 --> 00:07:26,947
+Pendapatan balik ke baris pertama
+dengan margin enam puluh persen.
+
+158
+00:07:28,700 --> 00:07:32,360
+Mesin laba raksasa punya titik tekan
+saat pertumbuhan melesat di atas dua
+
+159
+00:07:32,380 --> 00:07:34,040
+ratus miliar dolar.
+
+160
+00:07:34,060 --> 00:07:35,880
+Lihat catatan kaki tentang konsentrasi.
+
+161
+00:07:36,220 --> 00:07:40,106
+Di tahun fiskal dua ribu dua puluh enam,
+satu pelanggan langsung menyumbang dua
+
+162
+00:07:40,126 --> 00:07:42,400
+puluh dua persen total revenue NVIDIA.
+
+163
+00:07:42,660 --> 00:07:44,800
+Pelanggan kedua menyumbang
+empat belas persen.
+
+164
+00:07:44,820 --> 00:07:48,120
+Hanya dua pembeli mencakup tiga
+puluh enam persen total penjualan,
+
+165
+00:07:48,540 --> 00:07:52,020
+naik tajam dari dua belas, sebelas,
+dan sebelas persen dari tiga pelanggan
+
+166
+00:07:52,040 --> 00:07:52,780
+setahun sebelumnya.
+
+167
+00:07:52,800 --> 00:07:55,120
+Geser ke Accounts Receivable
+dan perbedaannya makin tajam.
+
+168
+00:07:55,140 --> 00:07:58,924
+Total piutang naik enam puluh enam
+point delapan persen ke tiga puluh
+
+169
+00:07:58,944 --> 00:08:00,160
+delapan point empat tujuh miliar dolar.
+
+170
+00:08:00,180 --> 00:08:02,058
+Tiga pelanggan langsung
+mewakili dua puluh lima persen,
+
+171
+00:08:02,078 --> 00:08:04,700
+delapan belas persen, dan tiga belas
+persen dari saldo yang belum dibayar.
+
+172
+00:08:04,720 --> 00:08:08,560
+Lima puluh enam persen piutang
+NVIDIA tertahan di tiga pembeli saja.
+
+173
+00:08:09,160 --> 00:08:12,560
+Laporan itu juga mengestimasi satu
+perusahaan riset AI menyumbang
+
+174
+00:08:12,580 --> 00:08:16,200
+revenue tidak langsung yang besar
+dengan menyewa cloud dari klien NVIDIA.
+
+175
+00:08:16,220 --> 00:08:17,040
+
+
+176
+00:08:17,060 --> 00:08:19,920
+Sementara itu, inventaris naik dua
+kali lipat dalam dua belas bulan.
+
+177
+00:08:19,940 --> 00:08:23,500
+Dari sepuluh point nol delapan miliar
+dolar ke dua puluh satu point empat,
+
+178
+00:08:23,760 --> 00:08:26,680
+terbagi atas bahan baku, barang
+dalam proses, dan barang jadi.
+
+179
+00:08:27,160 --> 00:08:30,820
+NVIDIA membebankan empat miliar
+dolar provisi inventaris langsung ke
+
+180
+00:08:30,840 --> 00:08:34,340
+cost of revenue, dua kali lipat dari
+satu point enam miliar sebelumnya.
+
+181
+00:08:34,360 --> 00:08:35,360
+tahun sebelumnya.
+
+182
+00:08:35,380 --> 00:08:37,720
+Inilah angka terbesar yang
+tersembunyi di seluruh audit ini.
+
+183
+00:08:38,040 --> 00:08:41,940
+Auditor independen menandai valuasi
+inventaris sebagai Critical Audit Matter
+
+184
+00:08:41,960 --> 00:08:45,720
+karena ada $95.2 B di luar
+neraca dalam bentuk inventaris
+
+185
+00:08:45,740 --> 00:08:48,120
+dan komitmen kapasitas
+pasokan jangka panjang.
+
+186
+00:08:48,140 --> 00:08:51,120
+Hampir semua harus dibayar
+hingga tahun fiskal 2027.
+
+187
+00:08:51,140 --> 00:08:52,440
+Bandingkan kedua sisi kontrak ini.
+
+188
+00:08:52,800 --> 00:08:56,520
+Di hulu, NVIDIA mengikat diri
+pada $95.2 B untuk pesanan wafer,
+
+189
+00:08:56,780 --> 00:08:58,700
+memori, dan pengemasan
+beberapa bulan sebelumnya.
+
+190
+00:08:59,180 --> 00:09:02,260
+Di hilir, dokumen menyatakan
+pelanggan umumnya bisa membatalkan,
+
+191
+00:09:02,520 --> 00:09:05,780
+mengubah, atau menunda pesanan tanpa
+denda dan pemberitahuan singkat.
+
+192
+00:09:06,240 --> 00:09:08,800
+Saat permintaan melebihi pasokan,
+leverage itu tampak tak terbendung.
+
+193
+00:09:09,360 --> 00:09:13,120
+Jika pesanan terhenti dua kuartal
+saja, ban berjalan senilai $95 B itu
+
+194
+00:09:13,140 --> 00:09:14,920
+akan terus bergulir masuk
+langsung ke neraca keuangan.
+
+195
+00:09:16,467 --> 00:09:17,847
+Peringatan singkat
+sebelum kita menutup buku.
+
+196
+00:09:18,087 --> 00:09:20,607
+Video ini bukan nasihat
+keuangan, rekomendasi saham,
+
+197
+00:09:20,807 --> 00:09:21,667
+atau target harga.
+
+198
+00:09:21,687 --> 00:09:26,347
+Murni audit forensik atas tiga risiko
+struktural dalam dokumen NVIDIA
+
+199
+00:09:26,367 --> 00:09:28,347
+fiscal 2026 Form 10-K.
+
+200
+00:09:28,367 --> 00:09:30,107
+Risiko satu: tekanan silikon kustom.
+
+201
+00:09:30,547 --> 00:09:34,327
+Pembeli cloud terbesar penyumbang
+36% pendapatan langsung juga
+
+202
+00:09:34,347 --> 00:09:38,327
+merancang akselerator AI internal
+untuk memangkas pajak hardware 71%.
+
+203
+00:09:38,347 --> 00:09:39,347
+
+
+204
+00:09:39,427 --> 00:09:43,667
+Beban kerja yang pindah dari rak GPU
+menguji seberapa kuat parit softwarenya.
+
+205
+00:09:43,687 --> 00:09:46,347
+Risiko dua: refleksivitas
+kredit ekosistem.
+
+206
+00:09:46,787 --> 00:09:50,047
+Saat NVIDIA memegang $22.25
+B dalam saham AI swasta,
+
+207
+00:09:50,287 --> 00:09:51,927
+berkomitmen $11.4 B lagi,
+
+208
+00:09:52,407 --> 00:09:55,027
+menjamin $3.5 B sewa datacenter,
+
+209
+00:09:55,047 --> 00:09:57,327
+dan meneken $27 B kontrak cloud,
+
+210
+00:09:57,707 --> 00:10:01,367
+krisis pendanaan pembangun Neocloud
+berutang besar bisa memukul baris satu
+
+211
+00:10:01,387 --> 00:10:04,287
+valuasi pendapatan dan
+neraca di kuartal yang sama.
+
+212
+00:10:05,047 --> 00:10:07,147
+Risiko ketiga adalah geografi
+dan guncangan pasokan.
+
+213
+00:10:07,447 --> 00:10:10,987
+Pendapatan markas pelanggan
+langsung non-US turun dari 41%
+
+214
+00:10:11,007 --> 00:10:13,347
+menjadi 31% hanya dalam satu tahun,
+
+215
+00:10:13,627 --> 00:10:16,307
+akibat aturan ekspor ketat dan
+konsentrasi hyperscaler domestik.
+
+216
+00:10:16,967 --> 00:10:20,767
+Gabungkan risiko kebijakan
+dengan komitmen pasokan $95.2 B,
+
+217
+00:10:20,787 --> 00:10:22,767
+maka volatilitas margin
+bisa berayun cepat.
+
+218
+00:10:23,247 --> 00:10:24,247
+Kini, inilah vonis akhirnya.
+
+219
+00:10:24,687 --> 00:10:27,327
+NVIDIA bukan sekadar pembuat chip
+yang menjual kotak lebih cepat.
+
+220
+00:10:27,827 --> 00:10:31,647
+Ini adalah gerbang tol kekayaan
+intelektual dengan margin operasi 60.4%
+
+221
+00:10:31,667 --> 00:10:35,547
+tanpa pabrik, diperkuat oleh
+ekosistem loop senilai $64 B,
+
+222
+00:10:35,567 --> 00:10:40,187
+dan taruhan $95 B bahwa ekspansi
+AI tidak akan pernah melambat.
+
+223
+00:10:40,207 --> 00:10:40,927
+
+
+224
+00:10:40,947 --> 00:10:44,147
+Begitu Anda membaca lebih dalam,
+terlihat mesin finansial tersembunyi.
+
+225
+00:10:44,167 --> 00:10:45,107
+di mana-mana.
+
+226
+00:10:45,127 --> 00:10:48,607
+Audit berikutnya, kita bedah Form
+10-K maskapai besar untuk mengungkap
+
+227
+00:10:48,627 --> 00:10:52,987
+mengapa tiket pesawat rugi, tapi
+jual miles kartu kredit jadi cuan.
+
+228
+00:10:53,007 --> 00:10:54,007
+Ini adalah Not Boring Economics.
+
+229
+00:10:54,487 --> 00:10:55,487
+Berkas ditutup.

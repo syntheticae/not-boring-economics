@@ -1,0 +1,2395 @@
+{
+  "episode": "ep02",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "verticals": [
+    {
+      "id": "teaser1",
+      "compId": "Ep02Teaser1Vertical",
+      "title": "NVIDIA Beat Google's Profit on Half the Revenue \u2014 Audit Teaser",
+      "voSrc": "audio/ep02/vertical/ep02_teaser1_vo.mp3",
+      "bgmSrc": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "voDurationSec": 35.247,
+      "durationFrames": 1088,
+      "durationSec": 36.267,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.34,
+      "maxBeatSec": 5.37,
+      "beats": [
+        {
+          "id": "b01_hook_60pct",
+          "role": "hook_60pct",
+          "startFrame": 0,
+          "endFrame": 140,
+          "durationFrames": 140,
+          "subBeats": [
+            {
+              "id": "b01_hook_60pct_s01",
+              "startFrame": 0,
+              "durationFrames": 140
+            }
+          ]
+        },
+        {
+          "id": "b02_beat_google",
+          "role": "beat_google",
+          "startFrame": 140,
+          "endFrame": 263,
+          "durationFrames": 123,
+          "subBeats": [
+            {
+              "id": "b02_beat_google_s01",
+              "startFrame": 0,
+              "durationFrames": 123
+            }
+          ]
+        },
+        {
+          "id": "b03_fabless_capex",
+          "role": "fabless_capex",
+          "startFrame": 263,
+          "endFrame": 406,
+          "durationFrames": 143,
+          "subBeats": [
+            {
+              "id": "b03_fabless_capex_s01",
+              "startFrame": 0,
+              "durationFrames": 143
+            }
+          ]
+        },
+        {
+          "id": "b04_flip_page70",
+          "role": "flip_page70",
+          "startFrame": 406,
+          "endFrame": 462,
+          "durationFrames": 56,
+          "subBeats": [
+            {
+              "id": "b04_flip_page70_s01",
+              "startFrame": 0,
+              "durationFrames": 56
+            }
+          ]
+        },
+        {
+          "id": "b05_equity_22b",
+          "role": "equity_22b",
+          "startFrame": 462,
+          "endFrame": 578,
+          "durationFrames": 116,
+          "subBeats": [
+            {
+              "id": "b05_equity_22b_s01",
+              "startFrame": 0,
+              "durationFrames": 116
+            }
+          ]
+        },
+        {
+          "id": "b06_cloud_27b",
+          "role": "cloud_27b",
+          "startFrame": 578,
+          "endFrame": 691,
+          "durationFrames": 113,
+          "subBeats": [
+            {
+              "id": "b06_cloud_27b_s01",
+              "startFrame": 0,
+              "durationFrames": 113
+            }
+          ]
+        },
+        {
+          "id": "b07_loop_64b",
+          "role": "loop_64b",
+          "startFrame": 691,
+          "endFrame": 852,
+          "durationFrames": 161,
+          "subBeats": [
+            {
+              "id": "b07_loop_64b_s01",
+              "startFrame": 0,
+              "durationFrames": 80
+            },
+            {
+              "id": "b07_loop_64b_s02",
+              "startFrame": 80,
+              "durationFrames": 81
+            }
+          ]
+        },
+        {
+          "id": "b08_supply_95b",
+          "role": "supply_95b",
+          "startFrame": 852,
+          "endFrame": 971,
+          "durationFrames": 119,
+          "subBeats": [
+            {
+              "id": "b08_supply_95b_s01",
+              "startFrame": 0,
+              "durationFrames": 119
+            }
+          ]
+        },
+        {
+          "id": "b09_cta_audit",
+          "role": "cta_audit",
+          "startFrame": 971,
+          "endFrame": 1088,
+          "durationFrames": 117,
+          "subBeats": [
+            {
+              "id": "b09_cta_audit_s01",
+              "startFrame": 0,
+              "durationFrames": 117
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "NVIDIA",
+          "startSec": 0.0,
+          "endSec": 0.22
+        },
+        {
+          "word": "keeps",
+          "startSec": 0.22,
+          "endSec": 0.52
+        },
+        {
+          "word": "sixty",
+          "startSec": 0.52,
+          "endSec": 0.856
+        },
+        {
+          "word": "point",
+          "startSec": 0.856,
+          "endSec": 1.191
+        },
+        {
+          "word": "four",
+          "startSec": 1.191,
+          "endSec": 1.46
+        },
+        {
+          "word": "cents",
+          "startSec": 1.46,
+          "endSec": 1.66
+        },
+        {
+          "word": "of",
+          "startSec": 1.66,
+          "endSec": 1.86
+        },
+        {
+          "word": "operating",
+          "startSec": 1.86,
+          "endSec": 2.18
+        },
+        {
+          "word": "profit",
+          "startSec": 2.18,
+          "endSec": 2.46
+        },
+        {
+          "word": "on",
+          "startSec": 2.46,
+          "endSec": 2.8
+        },
+        {
+          "word": "every",
+          "startSec": 2.8,
+          "endSec": 3.08
+        },
+        {
+          "word": "single",
+          "startSec": 3.08,
+          "endSec": 3.48
+        },
+        {
+          "word": "dollar",
+          "startSec": 3.48,
+          "endSec": 3.86
+        },
+        {
+          "word": "it",
+          "startSec": 3.86,
+          "endSec": 3.98
+        },
+        {
+          "word": "sells.",
+          "startSec": 3.98,
+          "endSec": 4.2
+        },
+        {
+          "word": "In",
+          "startSec": 4.66,
+          "endSec": 4.7
+        },
+        {
+          "word": "fiscal",
+          "startSec": 4.68,
+          "endSec": 4.82
+        },
+        {
+          "word": "twenty",
+          "startSec": 4.82,
+          "endSec": 5.134
+        },
+        {
+          "word": "twenty",
+          "startSec": 5.134,
+          "endSec": 5.448
+        },
+        {
+          "word": "six,",
+          "startSec": 5.448,
+          "endSec": 5.72
+        },
+        {
+          "word": "it",
+          "startSec": 5.72,
+          "endSec": 5.78
+        },
+        {
+          "word": "beat",
+          "startSec": 5.78,
+          "endSec": 5.9
+        },
+        {
+          "word": "Alphabet's",
+          "startSec": 5.9,
+          "endSec": 6.46
+        },
+        {
+          "word": "entire",
+          "startSec": 6.46,
+          "endSec": 6.78
+        },
+        {
+          "word": "operating",
+          "startSec": 6.78,
+          "endSec": 7.36
+        },
+        {
+          "word": "profit",
+          "startSec": 7.36,
+          "endSec": 7.66
+        },
+        {
+          "word": "on",
+          "startSec": 7.66,
+          "endSec": 7.88
+        },
+        {
+          "word": "barely",
+          "startSec": 7.88,
+          "endSec": 8.06
+        },
+        {
+          "word": "half",
+          "startSec": 8.06,
+          "endSec": 8.4
+        },
+        {
+          "word": "the",
+          "startSec": 8.4,
+          "endSec": 8.58
+        },
+        {
+          "word": "revenue.",
+          "startSec": 8.58,
+          "endSec": 8.78
+        },
+        {
+          "word": "How?",
+          "startSec": 8.78,
+          "endSec": 9.94
+        },
+        {
+          "word": "Zero",
+          "startSec": 9.94,
+          "endSec": 9.98
+        },
+        {
+          "word": "chip",
+          "startSec": 9.94,
+          "endSec": 10.16
+        },
+        {
+          "word": "factories.",
+          "startSec": 10.16,
+          "endSec": 10.52
+        },
+        {
+          "word": "CapEx",
+          "startSec": 11.0,
+          "endSec": 11.28
+        },
+        {
+          "word": "was",
+          "startSec": 11.28,
+          "endSec": 11.5
+        },
+        {
+          "word": "just",
+          "startSec": 11.5,
+          "endSec": 11.64
+        },
+        {
+          "word": "two",
+          "startSec": 11.64,
+          "endSec": 11.769
+        },
+        {
+          "word": "point",
+          "startSec": 11.769,
+          "endSec": 11.984
+        },
+        {
+          "word": "eight",
+          "startSec": 11.984,
+          "endSec": 12.199
+        },
+        {
+          "word": "percent",
+          "startSec": 12.199,
+          "endSec": 12.5
+        },
+        {
+          "word": "of",
+          "startSec": 12.5,
+          "endSec": 12.7
+        },
+        {
+          "word": "sales.",
+          "startSec": 12.7,
+          "endSec": 12.84
+        },
+        {
+          "word": "Now",
+          "startSec": 13.52,
+          "endSec": 13.56
+        },
+        {
+          "word": "flip",
+          "startSec": 13.58,
+          "endSec": 13.76
+        },
+        {
+          "word": "to",
+          "startSec": 13.76,
+          "endSec": 13.9
+        },
+        {
+          "word": "Page",
+          "startSec": 13.9,
+          "endSec": 14.02
+        },
+        {
+          "word": "70",
+          "startSec": 14.02,
+          "endSec": 14.48
+        },
+        {
+          "word": "of",
+          "startSec": 14.48,
+          "endSec": 14.7
+        },
+        {
+          "word": "the",
+          "startSec": 14.7,
+          "endSec": 14.8
+        },
+        {
+          "word": "Form",
+          "startSec": 14.8,
+          "endSec": 14.92
+        },
+        {
+          "word": "10",
+          "startSec": 14.92,
+          "endSec": 15.041
+        },
+        {
+          "word": "K.",
+          "startSec": 15.041,
+          "endSec": 15.414
+        },
+        {
+          "word": "Twenty",
+          "startSec": 15.414,
+          "endSec": 15.776
+        },
+        {
+          "word": "two",
+          "startSec": 15.776,
+          "endSec": 15.957
+        },
+        {
+          "word": "point",
+          "startSec": 15.957,
+          "endSec": 16.258
+        },
+        {
+          "word": "two",
+          "startSec": 16.258,
+          "endSec": 16.439
+        },
+        {
+          "word": "five",
+          "startSec": 16.439,
+          "endSec": 16.68
+        },
+        {
+          "word": "billion",
+          "startSec": 16.68,
+          "endSec": 17.1
+        },
+        {
+          "word": "parked",
+          "startSec": 17.1,
+          "endSec": 17.76
+        },
+        {
+          "word": "in",
+          "startSec": 17.76,
+          "endSec": 17.98
+        },
+        {
+          "word": "private",
+          "startSec": 17.98,
+          "endSec": 18.3
+        },
+        {
+          "word": "AI",
+          "startSec": 18.3,
+          "endSec": 18.6
+        },
+        {
+          "word": "equity",
+          "startSec": 18.6,
+          "endSec": 19.02
+        },
+        {
+          "word": "stakes.",
+          "startSec": 19.02,
+          "endSec": 19.26
+        },
+        {
+          "word": "Twenty",
+          "startSec": 19.26,
+          "endSec": 19.642
+        },
+        {
+          "word": "seven",
+          "startSec": 19.642,
+          "endSec": 19.96
+        },
+        {
+          "word": "billion",
+          "startSec": 19.96,
+          "endSec": 20.54
+        },
+        {
+          "word": "pledged",
+          "startSec": 20.54,
+          "endSec": 20.8
+        },
+        {
+          "word": "to",
+          "startSec": 20.8,
+          "endSec": 21.02
+        },
+        {
+          "word": "rent",
+          "startSec": 21.02,
+          "endSec": 21.18
+        },
+        {
+          "word": "cloud",
+          "startSec": 21.18,
+          "endSec": 21.4
+        },
+        {
+          "word": "servers",
+          "startSec": 21.4,
+          "endSec": 21.8
+        },
+        {
+          "word": "back",
+          "startSec": 21.8,
+          "endSec": 22.18
+        },
+        {
+          "word": "from",
+          "startSec": 22.18,
+          "endSec": 22.38
+        },
+        {
+          "word": "its",
+          "startSec": 22.38,
+          "endSec": 22.52
+        },
+        {
+          "word": "own",
+          "startSec": 22.52,
+          "endSec": 22.68
+        },
+        {
+          "word": "customers.",
+          "startSec": 22.68,
+          "endSec": 23.04
+        },
+        {
+          "word": "Stack",
+          "startSec": 23.04,
+          "endSec": 23.432
+        },
+        {
+          "word": "pending",
+          "startSec": 23.432,
+          "endSec": 23.98
+        },
+        {
+          "word": "deals",
+          "startSec": 23.98,
+          "endSec": 24.26
+        },
+        {
+          "word": "and",
+          "startSec": 24.26,
+          "endSec": 24.46
+        },
+        {
+          "word": "lease",
+          "startSec": 24.46,
+          "endSec": 24.6
+        },
+        {
+          "word": "guarantees",
+          "startSec": 24.6,
+          "endSec": 24.9
+        },
+        {
+          "word": "and",
+          "startSec": 24.9,
+          "endSec": 25.3
+        },
+        {
+          "word": "sixty",
+          "startSec": 25.3,
+          "endSec": 25.533
+        },
+        {
+          "word": "four",
+          "startSec": 25.533,
+          "endSec": 25.72
+        },
+        {
+          "word": "billion",
+          "startSec": 25.72,
+          "endSec": 26.36
+        },
+        {
+          "word": "circulates",
+          "startSec": 26.36,
+          "endSec": 27.3
+        },
+        {
+          "word": "right",
+          "startSec": 27.3,
+          "endSec": 27.62
+        },
+        {
+          "word": "back",
+          "startSec": 27.62,
+          "endSec": 27.88
+        },
+        {
+          "word": "into",
+          "startSec": 27.88,
+          "endSec": 28.06
+        },
+        {
+          "word": "the",
+          "startSec": 28.06,
+          "endSec": 28.18
+        },
+        {
+          "word": "ecosystem.",
+          "startSec": 28.18,
+          "endSec": 28.4
+        },
+        {
+          "word": "Plus",
+          "startSec": 28.4,
+          "endSec": 29.02
+        },
+        {
+          "word": "ninety",
+          "startSec": 29.02,
+          "endSec": 29.427
+        },
+        {
+          "word": "five",
+          "startSec": 29.427,
+          "endSec": 29.698
+        },
+        {
+          "word": "point",
+          "startSec": 29.698,
+          "endSec": 30.037
+        },
+        {
+          "word": "two",
+          "startSec": 30.037,
+          "endSec": 30.24
+        },
+        {
+          "word": "billion",
+          "startSec": 30.24,
+          "endSec": 30.42
+        },
+        {
+          "word": "in",
+          "startSec": 30.42,
+          "endSec": 30.64
+        },
+        {
+          "word": "non",
+          "startSec": 30.64,
+          "endSec": 30.9
+        },
+        {
+          "word": "stop",
+          "startSec": 30.9,
+          "endSec": 31.18
+        },
+        {
+          "word": "supply",
+          "startSec": 31.18,
+          "endSec": 31.54
+        },
+        {
+          "word": "commitments.",
+          "startSec": 31.54,
+          "endSec": 31.94
+        },
+        {
+          "word": "Tap",
+          "startSec": 32.38,
+          "endSec": 32.48
+        },
+        {
+          "word": "the",
+          "startSec": 32.48,
+          "endSec": 32.62
+        },
+        {
+          "word": "related",
+          "startSec": 32.62,
+          "endSec": 32.84
+        },
+        {
+          "word": "video",
+          "startSec": 32.84,
+          "endSec": 33.1
+        },
+        {
+          "word": "below",
+          "startSec": 33.1,
+          "endSec": 33.34
+        },
+        {
+          "word": "for",
+          "startSec": 33.34,
+          "endSec": 33.54
+        },
+        {
+          "word": "the",
+          "startSec": 33.54,
+          "endSec": 33.62
+        },
+        {
+          "word": "full",
+          "startSec": 33.62,
+          "endSec": 33.86
+        },
+        {
+          "word": "forensic",
+          "startSec": 33.86,
+          "endSec": 34.24
+        },
+        {
+          "word": "10",
+          "startSec": 34.24,
+          "endSec": 34.5
+        },
+        {
+          "word": "K",
+          "startSec": 34.5,
+          "endSec": 34.76
+        },
+        {
+          "word": "audit.",
+          "startSec": 34.76,
+          "endSec": 34.98
+        }
+      ],
+      "brollDurationFrames": 514,
+      "brollDurationSec": 17.13
+    },
+    {
+      "id": "short1",
+      "compId": "Ep02Short1Vertical",
+      "title": "How 42,000 People Beat Google's Profit With Zero Factories",
+      "voSrc": "audio/ep02/vertical/ep02_short1_vo.mp3",
+      "bgmSrc": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "voDurationSec": 40.372,
+      "durationFrames": 1242,
+      "durationSec": 41.4,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.22,
+      "maxBeatSec": 6.5,
+      "beats": [
+        {
+          "id": "b01_hook_google",
+          "role": "hook_google",
+          "startFrame": 0,
+          "endFrame": 129,
+          "durationFrames": 129,
+          "subBeats": [
+            {
+              "id": "b01_hook_google_s01",
+              "startFrame": 0,
+              "durationFrames": 129
+            }
+          ]
+        },
+        {
+          "id": "b02_google_num",
+          "role": "google_num",
+          "startFrame": 129,
+          "endFrame": 303,
+          "durationFrames": 174,
+          "subBeats": [
+            {
+              "id": "b02_google_num_s01",
+              "startFrame": 0,
+              "durationFrames": 87
+            },
+            {
+              "id": "b02_google_num_s02",
+              "startFrame": 87,
+              "durationFrames": 87
+            }
+          ]
+        },
+        {
+          "id": "b03_nvda_num",
+          "role": "nvda_num",
+          "startFrame": 303,
+          "endFrame": 458,
+          "durationFrames": 155,
+          "subBeats": [
+            {
+              "id": "b03_nvda_num_s01",
+              "startFrame": 0,
+              "durationFrames": 78
+            },
+            {
+              "id": "b03_nvda_num_s02",
+              "startFrame": 78,
+              "durationFrames": 77
+            }
+          ]
+        },
+        {
+          "id": "b04_per_emp",
+          "role": "per_emp",
+          "startFrame": 458,
+          "endFrame": 584,
+          "durationFrames": 126,
+          "subBeats": [
+            {
+              "id": "b04_per_emp_s01",
+              "startFrame": 0,
+              "durationFrames": 126
+            }
+          ]
+        },
+        {
+          "id": "b05_intel_pain",
+          "role": "intel_pain",
+          "startFrame": 584,
+          "endFrame": 779,
+          "durationFrames": 195,
+          "subBeats": [
+            {
+              "id": "b05_intel_pain_s01",
+              "startFrame": 0,
+              "durationFrames": 98
+            },
+            {
+              "id": "b05_intel_pain_s02",
+              "startFrame": 98,
+              "durationFrames": 97
+            }
+          ]
+        },
+        {
+          "id": "b06_nvda_capex",
+          "role": "nvda_capex",
+          "startFrame": 779,
+          "endFrame": 918,
+          "durationFrames": 139,
+          "subBeats": [
+            {
+              "id": "b06_nvda_capex_s01",
+              "startFrame": 0,
+              "durationFrames": 139
+            }
+          ]
+        },
+        {
+          "id": "b07_tsmc_out",
+          "role": "tsmc_out",
+          "startFrame": 918,
+          "endFrame": 1035,
+          "durationFrames": 117,
+          "subBeats": [
+            {
+              "id": "b07_tsmc_out_s01",
+              "startFrame": 0,
+              "durationFrames": 117
+            }
+          ]
+        },
+        {
+          "id": "b08_margins_71",
+          "role": "margins_71",
+          "startFrame": 1035,
+          "endFrame": 1102,
+          "durationFrames": 67,
+          "subBeats": [
+            {
+              "id": "b08_margins_71_s01",
+              "startFrame": 0,
+              "durationFrames": 67
+            }
+          ]
+        },
+        {
+          "id": "b09_verdict_ip",
+          "role": "verdict_ip",
+          "startFrame": 1102,
+          "endFrame": 1242,
+          "durationFrames": 140,
+          "subBeats": [
+            {
+              "id": "b09_verdict_ip_s01",
+              "startFrame": 0,
+              "durationFrames": 140
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Forty",
+          "startSec": 0.0,
+          "endSec": 0.375
+        },
+        {
+          "word": "two",
+          "startSec": 0.375,
+          "endSec": 0.6
+        },
+        {
+          "word": "thousand",
+          "startSec": 0.6,
+          "endSec": 1.2
+        },
+        {
+          "word": "people",
+          "startSec": 1.2,
+          "endSec": 1.56
+        },
+        {
+          "word": "just",
+          "startSec": 1.56,
+          "endSec": 1.86
+        },
+        {
+          "word": "out",
+          "startSec": 1.86,
+          "endSec": 2.14
+        },
+        {
+          "word": "earned",
+          "startSec": 2.14,
+          "endSec": 2.4
+        },
+        {
+          "word": "Google's",
+          "startSec": 2.4,
+          "endSec": 2.88
+        },
+        {
+          "word": "entire",
+          "startSec": 2.88,
+          "endSec": 3.32
+        },
+        {
+          "word": "empire.",
+          "startSec": 3.32,
+          "endSec": 3.88
+        },
+        {
+          "word": "Alphabet",
+          "startSec": 4.3,
+          "endSec": 4.44
+        },
+        {
+          "word": "sold",
+          "startSec": 4.44,
+          "endSec": 4.78
+        },
+        {
+          "word": "four",
+          "startSec": 4.78,
+          "endSec": 4.961
+        },
+        {
+          "word": "hundred",
+          "startSec": 4.961,
+          "endSec": 5.277
+        },
+        {
+          "word": "and",
+          "startSec": 5.277,
+          "endSec": 5.413
+        },
+        {
+          "word": "two",
+          "startSec": 5.413,
+          "endSec": 5.548
+        },
+        {
+          "word": "point",
+          "startSec": 5.548,
+          "endSec": 5.774
+        },
+        {
+          "word": "eight",
+          "startSec": 5.774,
+          "endSec": 6.0
+        },
+        {
+          "word": "billion",
+          "startSec": 6.0,
+          "endSec": 6.32
+        },
+        {
+          "word": "dollars",
+          "startSec": 6.32,
+          "endSec": 6.48
+        },
+        {
+          "word": "of",
+          "startSec": 6.32,
+          "endSec": 6.82
+        },
+        {
+          "word": "ads",
+          "startSec": 6.82,
+          "endSec": 6.94
+        },
+        {
+          "word": "and",
+          "startSec": 6.94,
+          "endSec": 7.1
+        },
+        {
+          "word": "cloud",
+          "startSec": 7.1,
+          "endSec": 7.26
+        },
+        {
+          "word": "to",
+          "startSec": 7.26,
+          "endSec": 7.48
+        },
+        {
+          "word": "earn",
+          "startSec": 7.48,
+          "endSec": 7.6
+        },
+        {
+          "word": "one",
+          "startSec": 7.6,
+          "endSec": 7.665
+        },
+        {
+          "word": "hundred",
+          "startSec": 7.665,
+          "endSec": 7.817
+        },
+        {
+          "word": "and",
+          "startSec": 7.817,
+          "endSec": 7.883
+        },
+        {
+          "word": "twenty",
+          "startSec": 7.883,
+          "endSec": 8.013
+        },
+        {
+          "word": "nine",
+          "startSec": 8.013,
+          "endSec": 8.1
+        },
+        {
+          "word": "billion",
+          "startSec": 8.1,
+          "endSec": 8.94
+        },
+        {
+          "word": "in",
+          "startSec": 8.94,
+          "endSec": 9.12
+        },
+        {
+          "word": "operating",
+          "startSec": 9.12,
+          "endSec": 9.4
+        },
+        {
+          "word": "profit.",
+          "startSec": 9.4,
+          "endSec": 9.8
+        },
+        {
+          "word": "NVIDIA",
+          "startSec": 10.1,
+          "endSec": 10.22
+        },
+        {
+          "word": "sold",
+          "startSec": 10.22,
+          "endSec": 10.64
+        },
+        {
+          "word": "just",
+          "startSec": 10.64,
+          "endSec": 10.84
+        },
+        {
+          "word": "two",
+          "startSec": 10.84,
+          "endSec": 10.997
+        },
+        {
+          "word": "hundred",
+          "startSec": 10.997,
+          "endSec": 11.364
+        },
+        {
+          "word": "and",
+          "startSec": 11.364,
+          "endSec": 11.521
+        },
+        {
+          "word": "fifteen",
+          "startSec": 11.521,
+          "endSec": 11.888
+        },
+        {
+          "word": "point",
+          "startSec": 11.888,
+          "endSec": 12.15
+        },
+        {
+          "word": "nine",
+          "startSec": 12.15,
+          "endSec": 12.36
+        },
+        {
+          "word": "billion",
+          "startSec": 12.36,
+          "endSec": 12.62
+        },
+        {
+          "word": "and",
+          "startSec": 12.62,
+          "endSec": 13.04
+        },
+        {
+          "word": "booked",
+          "startSec": 13.04,
+          "endSec": 13.18
+        },
+        {
+          "word": "one",
+          "startSec": 13.18,
+          "endSec": 13.326
+        },
+        {
+          "word": "hundred",
+          "startSec": 13.326,
+          "endSec": 13.666
+        },
+        {
+          "word": "and",
+          "startSec": 13.666,
+          "endSec": 13.811
+        },
+        {
+          "word": "thirty",
+          "startSec": 13.811,
+          "endSec": 14.103
+        },
+        {
+          "word": "point",
+          "startSec": 14.103,
+          "endSec": 14.346
+        },
+        {
+          "word": "four",
+          "startSec": 14.346,
+          "endSec": 14.54
+        },
+        {
+          "word": "billion.",
+          "startSec": 14.54,
+          "endSec": 14.82
+        },
+        {
+          "word": "That",
+          "startSec": 15.26,
+          "endSec": 15.3
+        },
+        {
+          "word": "is",
+          "startSec": 15.26,
+          "endSec": 15.42
+        },
+        {
+          "word": "two",
+          "startSec": 15.42,
+          "endSec": 15.6
+        },
+        {
+          "word": "point",
+          "startSec": 15.6,
+          "endSec": 15.9
+        },
+        {
+          "word": "eight",
+          "startSec": 15.9,
+          "endSec": 16.2
+        },
+        {
+          "word": "six",
+          "startSec": 16.2,
+          "endSec": 16.38
+        },
+        {
+          "word": "million",
+          "startSec": 16.38,
+          "endSec": 16.82
+        },
+        {
+          "word": "dollars",
+          "startSec": 16.82,
+          "endSec": 16.98
+        },
+        {
+          "word": "in",
+          "startSec": 16.82,
+          "endSec": 17.44
+        },
+        {
+          "word": "net",
+          "startSec": 17.44,
+          "endSec": 17.6
+        },
+        {
+          "word": "profit",
+          "startSec": 17.6,
+          "endSec": 17.98
+        },
+        {
+          "word": "per",
+          "startSec": 17.98,
+          "endSec": 18.3
+        },
+        {
+          "word": "employee.",
+          "startSec": 18.3,
+          "endSec": 18.86
+        },
+        {
+          "word": "Normally",
+          "startSec": 19.46,
+          "endSec": 19.5
+        },
+        {
+          "word": "hardware",
+          "startSec": 19.56,
+          "endSec": 19.74
+        },
+        {
+          "word": "crushes",
+          "startSec": 19.74,
+          "endSec": 20.42
+        },
+        {
+          "word": "cash.",
+          "startSec": 20.42,
+          "endSec": 20.62
+        },
+        {
+          "word": "Intel",
+          "startSec": 21.12,
+          "endSec": 21.16
+        },
+        {
+          "word": "spent",
+          "startSec": 21.14,
+          "endSec": 21.48
+        },
+        {
+          "word": "fourteen",
+          "startSec": 21.48,
+          "endSec": 21.856
+        },
+        {
+          "word": "point",
+          "startSec": 21.856,
+          "endSec": 22.091
+        },
+        {
+          "word": "six",
+          "startSec": 22.091,
+          "endSec": 22.232
+        },
+        {
+          "word": "five",
+          "startSec": 22.232,
+          "endSec": 22.42
+        },
+        {
+          "word": "billion",
+          "startSec": 22.42,
+          "endSec": 22.88
+        },
+        {
+          "word": "on",
+          "startSec": 22.88,
+          "endSec": 23.32
+        },
+        {
+          "word": "factories",
+          "startSec": 23.32,
+          "endSec": 23.62
+        },
+        {
+          "word": "and",
+          "startSec": 23.62,
+          "endSec": 24.12
+        },
+        {
+          "word": "lost",
+          "startSec": 24.12,
+          "endSec": 24.28
+        },
+        {
+          "word": "two",
+          "startSec": 24.28,
+          "endSec": 24.449
+        },
+        {
+          "word": "point",
+          "startSec": 24.449,
+          "endSec": 24.731
+        },
+        {
+          "word": "two",
+          "startSec": 24.731,
+          "endSec": 24.9
+        },
+        {
+          "word": "billion",
+          "startSec": 24.9,
+          "endSec": 25.12
+        },
+        {
+          "word": "operating.",
+          "startSec": 25.12,
+          "endSec": 25.6
+        },
+        {
+          "word": "NVIDIA",
+          "startSec": 25.96,
+          "endSec": 26.12
+        },
+        {
+          "word": "spent",
+          "startSec": 26.12,
+          "endSec": 26.5
+        },
+        {
+          "word": "only",
+          "startSec": 26.5,
+          "endSec": 26.72
+        },
+        {
+          "word": "six",
+          "startSec": 26.72,
+          "endSec": 26.892
+        },
+        {
+          "word": "point",
+          "startSec": 26.892,
+          "endSec": 27.18
+        },
+        {
+          "word": "zero",
+          "startSec": 27.18,
+          "endSec": 27.41
+        },
+        {
+          "word": "four",
+          "startSec": 27.41,
+          "endSec": 27.64
+        },
+        {
+          "word": "billion.",
+          "startSec": 27.64,
+          "endSec": 28.24
+        },
+        {
+          "word": "Literally",
+          "startSec": 28.24,
+          "endSec": 28.7
+        },
+        {
+          "word": "two",
+          "startSec": 28.7,
+          "endSec": 28.865
+        },
+        {
+          "word": "point",
+          "startSec": 28.865,
+          "endSec": 29.14
+        },
+        {
+          "word": "eight",
+          "startSec": 29.14,
+          "endSec": 29.415
+        },
+        {
+          "word": "percent",
+          "startSec": 29.415,
+          "endSec": 29.8
+        },
+        {
+          "word": "of",
+          "startSec": 29.8,
+          "endSec": 29.94
+        },
+        {
+          "word": "sales.",
+          "startSec": 29.94,
+          "endSec": 30.14
+        },
+        {
+          "word": "It",
+          "startSec": 30.6,
+          "endSec": 30.64
+        },
+        {
+          "word": "writes",
+          "startSec": 30.6,
+          "endSec": 30.76
+        },
+        {
+          "word": "CUDA",
+          "startSec": 30.76,
+          "endSec": 31.06
+        },
+        {
+          "word": "software,",
+          "startSec": 31.06,
+          "endSec": 31.34
+        },
+        {
+          "word": "designs",
+          "startSec": 31.76,
+          "endSec": 31.92
+        },
+        {
+          "word": "blueprints,",
+          "startSec": 31.92,
+          "endSec": 32.36
+        },
+        {
+          "word": "and",
+          "startSec": 32.58,
+          "endSec": 32.62
+        },
+        {
+          "word": "lets",
+          "startSec": 32.58,
+          "endSec": 32.72
+        },
+        {
+          "word": "TSMC",
+          "startSec": 32.72,
+          "endSec": 33.24
+        },
+        {
+          "word": "build",
+          "startSec": 33.24,
+          "endSec": 33.68
+        },
+        {
+          "word": "the",
+          "startSec": 33.68,
+          "endSec": 33.84
+        },
+        {
+          "word": "silicon.",
+          "startSec": 33.84,
+          "endSec": 34.02
+        },
+        {
+          "word": "Gross",
+          "startSec": 34.5,
+          "endSec": 34.54
+        },
+        {
+          "word": "margin?",
+          "startSec": 34.54,
+          "endSec": 34.7
+        },
+        {
+          "word": "Seventy",
+          "startSec": 34.7,
+          "endSec": 35.184
+        },
+        {
+          "word": "one",
+          "startSec": 35.184,
+          "endSec": 35.392
+        },
+        {
+          "word": "point",
+          "startSec": 35.392,
+          "endSec": 35.738
+        },
+        {
+          "word": "one",
+          "startSec": 35.738,
+          "endSec": 35.945
+        },
+        {
+          "word": "percent.",
+          "startSec": 35.945,
+          "endSec": 36.72
+        },
+        {
+          "word": "That",
+          "startSec": 36.72,
+          "endSec": 37.16
+        },
+        {
+          "word": "is",
+          "startSec": 37.16,
+          "endSec": 37.32
+        },
+        {
+          "word": "not",
+          "startSec": 37.32,
+          "endSec": 37.58
+        },
+        {
+          "word": "a",
+          "startSec": 37.58,
+          "endSec": 37.7
+        },
+        {
+          "word": "factory",
+          "startSec": 37.7,
+          "endSec": 37.9
+        },
+        {
+          "word": "business.",
+          "startSec": 37.9,
+          "endSec": 38.3
+        },
+        {
+          "word": "That",
+          "startSec": 38.68,
+          "endSec": 38.82
+        },
+        {
+          "word": "is",
+          "startSec": 38.82,
+          "endSec": 39.04
+        },
+        {
+          "word": "an",
+          "startSec": 39.04,
+          "endSec": 39.16
+        },
+        {
+          "word": "IP",
+          "startSec": 39.16,
+          "endSec": 39.4
+        },
+        {
+          "word": "tollbooth.",
+          "startSec": 39.4,
+          "endSec": 40.06
+        }
+      ],
+      "brollDurationFrames": 588,
+      "brollDurationSec": 19.6
+    },
+    {
+      "id": "short2",
+      "compId": "Ep02Short2Vertical",
+      "title": "NVIDIA's Hidden $64B Circular Money Loop (Page 70 Audit)",
+      "voSrc": "audio/ep02/vertical/ep02_short2_vo.mp3",
+      "bgmSrc": "audio/nbe_grooves/bgm_groove_float.mp3",
+      "voDurationSec": 41.069,
+      "durationFrames": 1263,
+      "durationSec": 42.1,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.24,
+      "maxBeatSec": 7.7,
+      "beats": [
+        {
+          "id": "b01_hook_page70",
+          "role": "hook_page70",
+          "startFrame": 0,
+          "endFrame": 98,
+          "durationFrames": 98,
+          "subBeats": [
+            {
+              "id": "b01_hook_page70_s01",
+              "startFrame": 0,
+              "durationFrames": 98
+            }
+          ]
+        },
+        {
+          "id": "b02_stake_jump",
+          "role": "stake_jump",
+          "startFrame": 98,
+          "endFrame": 326,
+          "durationFrames": 228,
+          "subBeats": [
+            {
+              "id": "b02_stake_jump_s01",
+              "startFrame": 0,
+              "durationFrames": 76
+            },
+            {
+              "id": "b02_stake_jump_s02",
+              "startFrame": 76,
+              "durationFrames": 76
+            },
+            {
+              "id": "b02_stake_jump_s03",
+              "startFrame": 152,
+              "durationFrames": 76
+            }
+          ]
+        },
+        {
+          "id": "b03_buy_17b",
+          "role": "buy_17b",
+          "startFrame": 326,
+          "endFrame": 557,
+          "durationFrames": 231,
+          "subBeats": [
+            {
+              "id": "b03_buy_17b_s01",
+              "startFrame": 0,
+              "durationFrames": 77
+            },
+            {
+              "id": "b03_buy_17b_s02",
+              "startFrame": 77,
+              "durationFrames": 77
+            },
+            {
+              "id": "b03_buy_17b_s03",
+              "startFrame": 154,
+              "durationFrames": 77
+            }
+          ]
+        },
+        {
+          "id": "b04_commit_11b",
+          "role": "commit_11b",
+          "startFrame": 557,
+          "endFrame": 649,
+          "durationFrames": 92,
+          "subBeats": [
+            {
+              "id": "b04_commit_11b_s01",
+              "startFrame": 0,
+              "durationFrames": 92
+            }
+          ]
+        },
+        {
+          "id": "b05_cloud_27b",
+          "role": "cloud_27b",
+          "startFrame": 649,
+          "endFrame": 772,
+          "durationFrames": 123,
+          "subBeats": [
+            {
+              "id": "b05_cloud_27b_s01",
+              "startFrame": 0,
+              "durationFrames": 123
+            }
+          ]
+        },
+        {
+          "id": "b06_guar_35b",
+          "role": "guar_35b",
+          "startFrame": 772,
+          "endFrame": 877,
+          "durationFrames": 105,
+          "subBeats": [
+            {
+              "id": "b06_guar_35b_s01",
+              "startFrame": 0,
+              "durationFrames": 105
+            }
+          ]
+        },
+        {
+          "id": "b07_sum_64b",
+          "role": "sum_64b",
+          "startFrame": 877,
+          "endFrame": 1003,
+          "durationFrames": 126,
+          "subBeats": [
+            {
+              "id": "b07_sum_64b_s01",
+              "startFrame": 0,
+              "durationFrames": 126
+            }
+          ]
+        },
+        {
+          "id": "b08_risk_ar",
+          "role": "risk_ar",
+          "startFrame": 1003,
+          "endFrame": 1097,
+          "durationFrames": 94,
+          "subBeats": [
+            {
+              "id": "b08_risk_ar_s01",
+              "startFrame": 0,
+              "durationFrames": 94
+            }
+          ]
+        },
+        {
+          "id": "b09_verdict_loop",
+          "role": "verdict_loop",
+          "startFrame": 1097,
+          "endFrame": 1263,
+          "durationFrames": 166,
+          "subBeats": [
+            {
+              "id": "b09_verdict_loop_s01",
+              "startFrame": 0,
+              "durationFrames": 83
+            },
+            {
+              "id": "b09_verdict_loop_s02",
+              "startFrame": 83,
+              "durationFrames": 83
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Flip",
+          "startSec": 0.0,
+          "endSec": 0.22
+        },
+        {
+          "word": "NVIDIA's",
+          "startSec": 0.22,
+          "endSec": 0.68
+        },
+        {
+          "word": "Form",
+          "startSec": 0.68,
+          "endSec": 0.86
+        },
+        {
+          "word": "10",
+          "startSec": 0.86,
+          "endSec": 1.09
+        },
+        {
+          "word": "K",
+          "startSec": 1.09,
+          "endSec": 1.32
+        },
+        {
+          "word": "to",
+          "startSec": 1.32,
+          "endSec": 1.46
+        },
+        {
+          "word": "Page",
+          "startSec": 1.46,
+          "endSec": 1.58
+        },
+        {
+          "word": "70",
+          "startSec": 1.58,
+          "endSec": 2.02
+        },
+        {
+          "word": "and",
+          "startSec": 2.02,
+          "endSec": 2.26
+        },
+        {
+          "word": "follow",
+          "startSec": 2.26,
+          "endSec": 2.58
+        },
+        {
+          "word": "the",
+          "startSec": 2.58,
+          "endSec": 2.76
+        },
+        {
+          "word": "cash.",
+          "startSec": 2.76,
+          "endSec": 3.28
+        },
+        {
+          "word": "Private",
+          "startSec": 3.28,
+          "endSec": 3.5
+        },
+        {
+          "word": "AI",
+          "startSec": 3.5,
+          "endSec": 3.7
+        },
+        {
+          "word": "equity",
+          "startSec": 3.7,
+          "endSec": 4.02
+        },
+        {
+          "word": "stakes",
+          "startSec": 4.02,
+          "endSec": 4.26
+        },
+        {
+          "word": "exploded",
+          "startSec": 4.26,
+          "endSec": 4.84
+        },
+        {
+          "word": "six",
+          "startSec": 4.84,
+          "endSec": 5.126
+        },
+        {
+          "word": "point",
+          "startSec": 5.126,
+          "endSec": 5.603
+        },
+        {
+          "word": "six",
+          "startSec": 5.603,
+          "endSec": 5.889
+        },
+        {
+          "word": "X",
+          "startSec": 5.889,
+          "endSec": 6.08
+        },
+        {
+          "word": "in",
+          "startSec": 6.08,
+          "endSec": 6.36
+        },
+        {
+          "word": "one",
+          "startSec": 6.36,
+          "endSec": 6.62
+        },
+        {
+          "word": "year,",
+          "startSec": 6.62,
+          "endSec": 6.94
+        },
+        {
+          "word": "from",
+          "startSec": 7.14,
+          "endSec": 7.22
+        },
+        {
+          "word": "three",
+          "startSec": 7.22,
+          "endSec": 7.484
+        },
+        {
+          "word": "point",
+          "startSec": 7.484,
+          "endSec": 7.749
+        },
+        {
+          "word": "four",
+          "startSec": 7.749,
+          "endSec": 7.96
+        },
+        {
+          "word": "billion",
+          "startSec": 7.96,
+          "endSec": 8.16
+        },
+        {
+          "word": "to",
+          "startSec": 8.16,
+          "endSec": 8.54
+        },
+        {
+          "word": "twenty",
+          "startSec": 8.54,
+          "endSec": 8.9
+        },
+        {
+          "word": "two",
+          "startSec": 8.9,
+          "endSec": 9.08
+        },
+        {
+          "word": "point",
+          "startSec": 9.08,
+          "endSec": 9.38
+        },
+        {
+          "word": "two",
+          "startSec": 9.38,
+          "endSec": 9.56
+        },
+        {
+          "word": "five",
+          "startSec": 9.56,
+          "endSec": 9.8
+        },
+        {
+          "word": "billion",
+          "startSec": 9.8,
+          "endSec": 10.32
+        },
+        {
+          "word": "dollars.",
+          "startSec": 10.32,
+          "endSec": 10.88
+        },
+        {
+          "word": "Cash",
+          "startSec": 10.88,
+          "endSec": 11.34
+        },
+        {
+          "word": "invested",
+          "startSec": 11.34,
+          "endSec": 11.56
+        },
+        {
+          "word": "into",
+          "startSec": 11.56,
+          "endSec": 11.94
+        },
+        {
+          "word": "private",
+          "startSec": 11.94,
+          "endSec": 12.16
+        },
+        {
+          "word": "firms",
+          "startSec": 12.16,
+          "endSec": 12.5
+        },
+        {
+          "word": "jumped",
+          "startSec": 12.5,
+          "endSec": 12.72
+        },
+        {
+          "word": "eleven",
+          "startSec": 12.72,
+          "endSec": 13.147
+        },
+        {
+          "word": "point",
+          "startSec": 13.147,
+          "endSec": 13.502
+        },
+        {
+          "word": "eight",
+          "startSec": 13.502,
+          "endSec": 13.858
+        },
+        {
+          "word": "X",
+          "startSec": 13.858,
+          "endSec": 14.0
+        },
+        {
+          "word": "to",
+          "startSec": 14.0,
+          "endSec": 14.26
+        },
+        {
+          "word": "seventeen",
+          "startSec": 14.26,
+          "endSec": 14.74
+        },
+        {
+          "word": "point",
+          "startSec": 14.74,
+          "endSec": 15.007
+        },
+        {
+          "word": "five",
+          "startSec": 15.007,
+          "endSec": 15.22
+        },
+        {
+          "word": "billion,",
+          "startSec": 15.22,
+          "endSec": 15.38
+        },
+        {
+          "word": "plus",
+          "startSec": 15.6,
+          "endSec": 15.78
+        },
+        {
+          "word": "thirteen",
+          "startSec": 15.78,
+          "endSec": 16.16
+        },
+        {
+          "word": "billion",
+          "startSec": 16.16,
+          "endSec": 16.54
+        },
+        {
+          "word": "wired",
+          "startSec": 16.54,
+          "endSec": 16.84
+        },
+        {
+          "word": "to",
+          "startSec": 16.84,
+          "endSec": 17.06
+        },
+        {
+          "word": "Groq",
+          "startSec": 17.06,
+          "endSec": 17.34
+        },
+        {
+          "word": "for",
+          "startSec": 17.34,
+          "endSec": 17.56
+        },
+        {
+          "word": "IP",
+          "startSec": 17.56,
+          "endSec": 17.7
+        },
+        {
+          "word": "licensing.",
+          "startSec": 17.7,
+          "endSec": 18.16
+        },
+        {
+          "word": "Add",
+          "startSec": 18.58,
+          "endSec": 18.66
+        },
+        {
+          "word": "eleven",
+          "startSec": 18.66,
+          "endSec": 19.004
+        },
+        {
+          "word": "point",
+          "startSec": 19.004,
+          "endSec": 19.291
+        },
+        {
+          "word": "four",
+          "startSec": 19.291,
+          "endSec": 19.52
+        },
+        {
+          "word": "billion",
+          "startSec": 19.52,
+          "endSec": 19.76
+        },
+        {
+          "word": "more",
+          "startSec": 19.76,
+          "endSec": 20.1
+        },
+        {
+          "word": "in",
+          "startSec": 20.1,
+          "endSec": 20.26
+        },
+        {
+          "word": "pending",
+          "startSec": 20.26,
+          "endSec": 20.44
+        },
+        {
+          "word": "investment",
+          "startSec": 20.44,
+          "endSec": 20.84
+        },
+        {
+          "word": "commitments.",
+          "startSec": 20.84,
+          "endSec": 21.14
+        },
+        {
+          "word": "Then",
+          "startSec": 21.64,
+          "endSec": 21.78
+        },
+        {
+          "word": "twenty",
+          "startSec": 21.78,
+          "endSec": 22.031
+        },
+        {
+          "word": "seven",
+          "startSec": 22.031,
+          "endSec": 22.24
+        },
+        {
+          "word": "billion",
+          "startSec": 22.24,
+          "endSec": 22.68
+        },
+        {
+          "word": "pledged",
+          "startSec": 22.68,
+          "endSec": 22.94
+        },
+        {
+          "word": "to",
+          "startSec": 22.94,
+          "endSec": 23.22
+        },
+        {
+          "word": "rent",
+          "startSec": 23.22,
+          "endSec": 23.4
+        },
+        {
+          "word": "cloud",
+          "startSec": 23.4,
+          "endSec": 23.66
+        },
+        {
+          "word": "compute",
+          "startSec": 23.66,
+          "endSec": 23.98
+        },
+        {
+          "word": "right",
+          "startSec": 23.98,
+          "endSec": 24.46
+        },
+        {
+          "word": "back",
+          "startSec": 24.46,
+          "endSec": 24.76
+        },
+        {
+          "word": "from",
+          "startSec": 24.76,
+          "endSec": 24.92
+        },
+        {
+          "word": "its",
+          "startSec": 24.92,
+          "endSec": 25.02
+        },
+        {
+          "word": "own",
+          "startSec": 25.02,
+          "endSec": 25.14
+        },
+        {
+          "word": "buyers.",
+          "startSec": 25.14,
+          "endSec": 25.34
+        },
+        {
+          "word": "Plus",
+          "startSec": 25.74,
+          "endSec": 25.9
+        },
+        {
+          "word": "three",
+          "startSec": 25.9,
+          "endSec": 26.221
+        },
+        {
+          "word": "point",
+          "startSec": 26.221,
+          "endSec": 26.543
+        },
+        {
+          "word": "five",
+          "startSec": 26.543,
+          "endSec": 26.8
+        },
+        {
+          "word": "billion",
+          "startSec": 26.8,
+          "endSec": 27.02
+        },
+        {
+          "word": "in",
+          "startSec": 27.02,
+          "endSec": 27.26
+        },
+        {
+          "word": "datacenter",
+          "startSec": 27.26,
+          "endSec": 27.68
+        },
+        {
+          "word": "land,",
+          "startSec": 27.68,
+          "endSec": 27.96
+        },
+        {
+          "word": "power,",
+          "startSec": 28.12,
+          "endSec": 28.3
+        },
+        {
+          "word": "and",
+          "startSec": 28.3,
+          "endSec": 28.64
+        },
+        {
+          "word": "shell",
+          "startSec": 28.64,
+          "endSec": 28.84
+        },
+        {
+          "word": "guarantees.",
+          "startSec": 28.84,
+          "endSec": 29.22
+        },
+        {
+          "word": "Total",
+          "startSec": 29.22,
+          "endSec": 29.84
+        },
+        {
+          "word": "ecosystem",
+          "startSec": 29.84,
+          "endSec": 30.5
+        },
+        {
+          "word": "loop?",
+          "startSec": 30.5,
+          "endSec": 30.76
+        },
+        {
+          "word": "Sixty",
+          "startSec": 30.76,
+          "endSec": 31.146
+        },
+        {
+          "word": "four",
+          "startSec": 31.146,
+          "endSec": 31.454
+        },
+        {
+          "word": "point",
+          "startSec": 31.454,
+          "endSec": 31.84
+        },
+        {
+          "word": "one",
+          "startSec": 31.84,
+          "endSec": 32.071
+        },
+        {
+          "word": "five",
+          "startSec": 32.071,
+          "endSec": 32.38
+        },
+        {
+          "word": "billion",
+          "startSec": 32.38,
+          "endSec": 32.7
+        },
+        {
+          "word": "dollars.",
+          "startSec": 32.7,
+          "endSec": 33.18
+        },
+        {
+          "word": "While",
+          "startSec": 33.44,
+          "endSec": 33.5
+        },
+        {
+          "word": "three",
+          "startSec": 33.5,
+          "endSec": 33.72
+        },
+        {
+          "word": "buyers",
+          "startSec": 33.72,
+          "endSec": 33.94
+        },
+        {
+          "word": "hold",
+          "startSec": 33.94,
+          "endSec": 34.42
+        },
+        {
+          "word": "fifty",
+          "startSec": 34.42,
+          "endSec": 34.733
+        },
+        {
+          "word": "six",
+          "startSec": 34.733,
+          "endSec": 34.921
+        },
+        {
+          "word": "percent",
+          "startSec": 34.921,
+          "endSec": 35.36
+        },
+        {
+          "word": "of",
+          "startSec": 35.36,
+          "endSec": 35.52
+        },
+        {
+          "word": "unpaid",
+          "startSec": 35.52,
+          "endSec": 35.76
+        },
+        {
+          "word": "invoices.",
+          "startSec": 35.76,
+          "endSec": 36.3
+        },
+        {
+          "word": "Genius",
+          "startSec": 36.58,
+          "endSec": 36.84
+        },
+        {
+          "word": "rocket",
+          "startSec": 36.84,
+          "endSec": 37.18
+        },
+        {
+          "word": "fuel",
+          "startSec": 37.18,
+          "endSec": 37.48
+        },
+        {
+          "word": "when",
+          "startSec": 37.48,
+          "endSec": 37.72
+        },
+        {
+          "word": "booms",
+          "startSec": 37.72,
+          "endSec": 38.02
+        },
+        {
+          "word": "run",
+          "startSec": 38.02,
+          "endSec": 38.14
+        },
+        {
+          "word": "hot.",
+          "startSec": 38.14,
+          "endSec": 38.38
+        },
+        {
+          "word": "Massive",
+          "startSec": 38.66,
+          "endSec": 38.88
+        },
+        {
+          "word": "reflexivity",
+          "startSec": 38.88,
+          "endSec": 39.62
+        },
+        {
+          "word": "if",
+          "startSec": 39.78,
+          "endSec": 39.9
+        },
+        {
+          "word": "credit",
+          "startSec": 39.9,
+          "endSec": 40.1
+        },
+        {
+          "word": "ever",
+          "startSec": 40.1,
+          "endSec": 40.46
+        },
+        {
+          "word": "freezes.",
+          "startSec": 40.46,
+          "endSec": 40.66
+        }
+      ],
+      "brollDurationFrames": 541,
+      "brollDurationSec": 18.03
+    }
+  ]
+}

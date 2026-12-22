@@ -1,0 +1,26 @@
+{
+  "episode": "ep02",
+  "primaryTitle": "NVIDIA Prints $130B Profit — Then Pays Its Own Customers",
+  "thumbnailFile": "Ep02_Thumb_A_v5.png",
+  "durationSec": 658.3,
+  "youtubeDescription": "NVIDIA sells $215.9 billion of AI silicon and keeps 60.4 cents of operating profit on every single dollar — beating Alphabet's entire $129.0B operating profit on barely half the revenue. With zero chip factories and ~42,000 employees, CapEx was just $6.04 billion (2.8% of sales).\n\nThen flip to Page 70 of NVIDIA's audited FY2026 Form 10-K (year ended January 25, 2026, filed February 25, 2026): $22.25B in private AI equity stakes (up 6.6x YoY), $11.4B in pending investment commitments, $27.0B in multi-year Cloud Service Agreements, and $3.5B in land/power/shell lease guarantees — a derived $64.15B ecosystem capital loop alongside $95.2B in supply commitments (flagged as a Critical Audit Matter) and 56% of receivables held by just three buyers.\n\nCHAPTERS\n00:00 Cold Open: The 60-Cent Dollar & Page 70\n01:03 From Gaming Cards to an 89.7% Data Center Engine\n02:32 Zero Factories, 71% Gross Margins\n04:02 Auditing the FY2026 Form 10-K Line by Line\n05:35 Page 70 — Inside The Bank of NVIDIA\n07:29 The $95.2B Supply Bet & Two-Customer Cliff\n09:16 Stress-Testing the Machine & The Auditor's Verdict\n\nPRIMARY SOURCES\n- NVIDIA Corporation FY2026 Form 10-K (year ended Jan 25, 2026; Accession 0001045810-26-000021): https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm\n- Peer SEC Form 10-Ks: Broadcom FY2026 (0001730168-26-000094), AMD FY2025 (0000002488-26-000021), Intel FY2025 (0000050863-26-000011), Alphabet FY2025 (0001652044-26-000018)\n- Note on terminology: \"Bank of NVIDIA\" and \"circular financing\" are analyst/media commentary framing — NOT official accounting classifications printed inside the Form 10-K. Every dollar figure cited for equity stakes, commitments, CSAs, and lease guarantees is pulled directly from audited disclosures.\n\nDISCLAIMER\nEducational forensic business-model analysis only — NOT financial, investment, or tax advice.\n\n#NVIDIA #NVDA #Economics #BusinessModel #Form10K #NotBoringEconomics",
+  "facebookLongCaption": "NVIDIA printed $130.4B in operating profit on $215.9B in revenue — a 60.4% operating margin that beat Alphabet's entire operating income on half the sales.\n\nBut Page 70 of the audited FY2026 Form 10-K tells an even wilder story: $22.25B in private AI equity stakes (up 6.6x YoY), $11.4B in pending commitments, $27.0B in multi-year cloud agreements, and $3.5B in land/power/shell guarantees ($64.15B combined ecosystem loop — analyst framing, not a 10-K term), plus $95.2B in supply commitments flagged as a Critical Audit Matter.\n\nFull English documentary with EN & ID subtitles ready.\n\nEducational analysis only — not financial advice.",
+  "tags": [
+    "nvidia business model",
+    "nvidia 10-k",
+    "how nvidia makes money",
+    "nvidia circular financing",
+    "bank of nvidia",
+    "nvda fy2026 earnings",
+    "cuda moat",
+    "not boring economics",
+    "unit economics",
+    "forensic accounting"
+  ],
+  "notes": "Pending cloud render dispatch & proof QA (EP02 v3, Puck VO, dual SRT EN+ID 229 cues, 16:9 B-roll 42.8%, Ep02_Thumb_A_v5.png). Posting left blank for manual upload.",
+  "facebookReelsCaption1": "NVIDIA keeps 60.4 cents of operating profit per dollar — beating Alphabet on half the sales. Then flip to Page 70 of the FY2026 Form 10-K: $22.25B in private AI equity + $27.0B in cloud contracts + $11.4B pending + $3.5B guarantees = $64.15B circulating back into the ecosystem, alongside $95.2B in supply commitments.\n\nTap Related Video for the full forensic Form 10-K audit.\n\nEducational analysis only — not financial advice.\n#NVIDIA #AI #Economics #Form10K #NotBoringEconomics",
+  "short1Title": "How 42,000 People Out-Earned Google's Entire Empire",
+  "short1Caption": "Alphabet sold $402.8B to book $129.0B in operating profit (FY2025 10-K). NVIDIA sold $215.9B and booked $130.4B (FY2026 10-K) — $2.86M in net profit per employee.\n\nWhy? Zero chip factories. Intel spent $14.65B on CapEx and lost $2.2B operating. NVIDIA spent just $6.04B (2.8% of sales), writing CUDA and letting TSMC build the silicon — delivering a 71.1% gross margin.\n\nEducational analysis only — not financial advice. Sources: NVDA FY26, GOOGL FY25 & INTC FY25 Form 10-Ks.\n#NVIDIA #Google #Intel #BusinessModel #NotBoringEconomics",
+  "short2Title": "Inside NVIDIA's $64B Customer Financing Loop (10-K)",
+  "short2Caption": "Flip NVIDIA's FY2026 Form 10-K to Page 70:\n• Non-marketable AI equity stakes: $22.25B (6.6× YoY; $17.5B cash)\n• Groq IP licensing cash outflow: $13.0B (separate line)\n• Pending investment commitments: $11.4B\n• Multi-year cloud agreements: $27.0B\n• Land/power/shell lease guarantees: $3.5B\n= $64.15B derived ecosystem sum (analyst framing, not a 10-K term), while 3 buyers hold 56% of receivables.\n\nEducational analysis only — not financial advice. Source: NVIDIA FY2026 Form 10-K (ended Jan 25, 2026).\n#NVIDIA #Accounting #AI #Form10K #NotBoringEconomics"
+}

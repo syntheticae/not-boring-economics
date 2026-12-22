@@ -1,0 +1,28 @@
+{
+  "episode": "ep02",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "verticals": [
+    {
+      "id": "teaser1",
+      "compId": "Ep02Teaser1Vertical",
+      "title": "NVIDIA Beat Google's Profit on Half the Revenue — Audit Teaser",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "text": "[[BEAT:hook_60pct]] NVIDIA keeps sixty point four cents of operating profit on every single dollar it sells. [[BEAT:beat_google]] In fiscal twenty twenty six, it beat Alphabet's entire operating profit on barely half the revenue. [[BEAT:fabless_capex]] How? Zero chip factories. CapEx was just two point eight percent of sales. [[BEAT:flip_page70]] Now flip to Page 70 of the Form 10 K. [[BEAT:equity_22b]] Twenty two point two five billion parked in private AI equity stakes. [[BEAT:cloud_27b]] Twenty seven billion pledged to rent cloud servers back from its own customers. [[BEAT:loop_64b]] Stack pending deals and lease guarantees and sixty four billion circulates right back into the ecosystem. [[BEAT:supply_95b]] Plus ninety five point two billion in non stop supply commitments. [[BEAT:cta_audit]] Tap the related video below for the full forensic 10 K audit."
+    },
+    {
+      "id": "short1",
+      "compId": "Ep02Short1Vertical",
+      "title": "How 42,000 People Beat Google's Profit With Zero Factories",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "text": "[[BEAT:hook_google]] Forty two thousand people just out earned Google's entire empire. [[BEAT:google_num]] Alphabet sold four hundred and two point eight billion dollars of ads and cloud to earn one hundred and twenty nine billion in operating profit. [[BEAT:nvda_num]] NVIDIA sold just two hundred and fifteen point nine billion and booked one hundred and thirty point four billion. [[BEAT:per_emp]] That is two point eight six million dollars in net profit per employee. [[BEAT:intel_pain]] Normally hardware crushes cash. Intel spent fourteen point six five billion on factories and lost two point two billion operating. [[BEAT:nvda_capex]] NVIDIA spent only six point zero four billion. Literally two point eight percent of sales. [[BEAT:tsmc_out]] It writes CUDA software, designs blueprints, and lets TSMC build the silicon. [[BEAT:margins_71]] Gross margin? Seventy one point one percent. [[BEAT:verdict_ip]] That is not a factory business. That is an IP tollbooth."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep02Short2Vertical",
+      "title": "NVIDIA's Hidden $64B Circular Money Loop (Page 70 Audit)",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_float.mp3",
+      "text": "[[BEAT:hook_page70]] Flip NVIDIA's Form 10 K to Page 70 and follow the cash. [[BEAT:stake_jump]] Private AI equity stakes exploded six point six X in one year, from three point four billion to twenty two point two five billion dollars. [[BEAT:buy_17b]] Cash invested into private firms jumped eleven point eight X to seventeen point five billion, plus thirteen billion wired to Groq for IP licensing. [[BEAT:commit_11b]] Add eleven point four billion more in pending investment commitments. [[BEAT:cloud_27b]] Then twenty seven billion pledged to rent cloud compute right back from its own buyers. [[BEAT:guar_35b]] Plus three point five billion in datacenter land, power, and shell guarantees. [[BEAT:sum_64b]] Total ecosystem loop? Sixty four point one five billion dollars. [[BEAT:risk_ar]] While three buyers hold fifty six percent of unpaid invoices. [[BEAT:verdict_loop]] Genius rocket fuel when booms run hot. Massive reflexivity if credit ever freezes."
+    }
+  ]
+}
