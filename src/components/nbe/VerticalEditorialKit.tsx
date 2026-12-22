@@ -291,7 +291,7 @@ export const VerticalFullBleedBroll: React.FC<{
       <AbsoluteFill
         style={{
           background:
-            "linear-gradient(180deg, rgba(17,19,22,0.52) 0%, rgba(17,19,22,0.12) 26%, rgba(17,19,22,0.14) 56%, rgba(17,19,22,0.68) 100%)",
+            "linear-gradient(180deg, rgba(17,19,22,0.56) 0%, rgba(17,19,22,0.34) 26%, rgba(17,19,22,0.36) 56%, rgba(17,19,22,0.72) 100%)",
           pointerEvents: "none",
         }}
       />
@@ -378,7 +378,7 @@ export const VerticalFullBleedBroll: React.FC<{
                 color: "#FFD43B",
                 lineHeight: 0.95,
                 transform: "rotate(-2deg)",
-                textShadow: "0 5px 18px rgba(17,19,22,0.78)",
+                textShadow: "0 4px 12px rgba(17,19,22,0.96), 0 0 6px rgba(17,19,22,0.92)",
               }}
             >
               {markerSub}

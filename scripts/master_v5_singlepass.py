@@ -59,7 +59,7 @@ def run_capture(cmd: list[str]) -> subprocess.CompletedProcess:
     return proc
 
 
-def measure_loudnorm(inputs: list[Path], target_i: float = -14.0, target_tp: float = -2.0, target_lra: float = 11.0) -> dict:
+def measure_loudnorm(inputs: list[Path], target_i: float = -13.5, target_tp: float = -2.0, target_lra: float = 11.0) -> dict:
     cmd = ["ffmpeg", "-hide_banner", "-nostats"]
     for p in inputs:
         cmd.extend(["-i", str(p)])
@@ -82,7 +82,7 @@ def single_pass_encode(
     output: Path,
     measured: dict,
     preset: str = "youtube",
-    target_i: float = -14.0,
+    target_i: float = -13.5,
     target_tp: float = -2.0,
     target_lra: float = 11.0,
     x264_preset: str = "medium",

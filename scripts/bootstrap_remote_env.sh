@@ -25,12 +25,12 @@ else
   echo "[nbe-bootstrap] OS packages ready — skipping apt."
 fi
 
-# 2. Python deps (numpy, pillow, faster-whisper, edgartools)
-python3 - <<'PY' || pip install --quiet --break-system-packages numpy pillow faster-whisper edgartools
+# 2. Python deps (numpy, pillow, faster-whisper, edgartools, python-dotenv)
+python3 - <<'PY' || pip install --quiet --break-system-packages numpy pillow faster-whisper edgartools python-dotenv
 import importlib
-for mod in ("numpy", "PIL", "faster_whisper", "edgar"):
+for mod in ("numpy", "PIL", "faster_whisper", "edgar", "dotenv"):
     importlib.import_module(mod)
-print("[nbe-bootstrap] Python deps (numpy, pillow, faster_whisper, edgartools) ready.")
+print("[nbe-bootstrap] Python deps (numpy, pillow, faster_whisper, edgartools, python-dotenv) ready.")
 PY
 
 # 3. Node deps

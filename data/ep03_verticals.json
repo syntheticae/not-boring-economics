@@ -1,0 +1,28 @@
+{
+  "episode": "ep03",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "verticals": [
+    {
+      "id": "teaser1",
+      "compId": "Ep03Teaser1Vertical",
+      "title": "Why Airlines Don't Care About Your $299 Ticket — Audit Teaser",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "text": "[[BEAT:hook_ticket]] You paid two hundred and ninety nine dollars for a cramped economy seat. [[BEAT:dal_profit]] Divide Delta's Form 10 K operating profit by two hundred million flyers and it earned about twenty nine dollars per passenger. [[BEAT:amex_check]] Yet American Express paid Delta eight point two billion dollars in twenty twenty five for SkyMiles credit cards. That is forty one dollars a traveler. [[BEAT:main_drop]] Meanwhile, Main Cabin economy fell five percent while Premium climbed seven percent. [[BEAT:float_50b]] Together, the Big Three airlines hold fifty billion dollars in zero interest float. [[BEAT:cta_audit]] Tap the related video below for the full forensic Form 10 K audit."
+    },
+    {
+      "id": "short1",
+      "compId": "Ep03Short1Vertical",
+      "title": "How One Airline Owns 21% of Amex's Credit Card Debt",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "text": "[[BEAT:hook_21pct]] Open American Express's fiscal twenty twenty five Form 10 K and freeze on one line. [[BEAT:delta_share]] Delta Air Lines co-branded cards represent thirteen percent of Amex's worldwide billed business. [[BEAT:loans_21]] And twenty one percent of Amex's entire worldwide Card Member loan balance. [[BEAT:five_dollars]] More than one out of every five dollars owed to Amex globally sits on a Delta card. [[BEAT:check_82b]] In return, Amex paid Delta eight point two billion dollars in twenty twenty five, then jumped fourteen percent to six point nine billion in nine months of twenty twenty six. [[BEAT:citi_aal]] Over at American Airlines, Citi's co-brand cash hit six point two billion against just one hundred and eleven million net profit. [[BEAT:verdict]] They are not sponsoring airlines. They are printing a high income spending habit."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep03Short2Vertical",
+      "title": "Why Airlines Borrow 4x More Against Miles Than Airplanes",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_float.mp3",
+      "text": "[[BEAT:hook_collateral]] If an airline goes broke, what do Wall Street lenders want to seize first? Not the airplanes. [[BEAT:plane_debt]] Check Delta's fiscal twenty twenty five Form 10 K debt schedule. Financing backed by actual physical aircraft totals just nine hundred and seventy two million dollars. [[BEAT:miles_debt]] Now look one line higher at SkyMiles I P Limited, the subsidiary owning the frequent flyer points. [[BEAT:debt_4b]] Three point four two billion in SkyMiles Notes plus five hundred and eighty eight million in term loans. Total: four point zero one billion dollars. [[BEAT:ratio_4x]] That is four point one times more debt backed by fake miles than by aluminum jets. [[BEAT:verdict]] Lenders trust software points more than jet engines."
+    }
+  ]
+}
