@@ -10,6 +10,8 @@ export const NBE_THUMBNAIL_V2_ARCHETYPES = [
   "MagazineZineCutout",
   "RisographDuotoneMinimal",
   "HalftoneEditorialCream",
+  "RisographSingleGroundBait",
+  "CleanHalftoneZineCutout",
 ] as const;
 
 export type NBEThumbnailV2Archetype = (typeof NBE_THUMBNAIL_V2_ARCHETYPES)[number];
@@ -45,6 +47,13 @@ export interface NBEThumbnailV2Props {
   titleLines?: [string, string];
   deck?: string;
   tapeLabel?: string;
+  /** RisographSingleGroundBait / CleanHalftoneZineCutout diegetic tag & 2-token stack */
+  tagPrice?: string;
+  tagX?: number;
+  tagY?: number;
+  tagRotateDeg?: number;
+  stackTop?: string;
+  stackBottom?: string;
 }
 
 /**
@@ -75,9 +84,246 @@ export const NBEThumbnailV2: React.FC<NBEThumbnailV2Props> = ({
   titleLines,
   deck,
   tapeLabel,
+  tagPrice = "$1.50",
+  tagX = 640,
+  tagY = 472,
+  tagRotateDeg = -8,
+  stackTop = "$5.3B",
+  stackBottom = "BAIT.",
 }) => {
   const words = headline.trim().split(/\s+/).filter(Boolean).slice(0, 4);
   const fullHeadline = words.join(" ").toUpperCase();
+
+  if (archetype === "RisographSingleGroundBait") {
+    // Konsep 1 (v5): Single unified grainy Signal Red risograph ground (NO floor split, NO faces)
+    // + right-side halftone hot dog on hook + diegetic kraft-paper price tag + 2-token left stack
+    return (
+      <AbsoluteFill style={{ backgroundColor: NBE_COLORS.red, overflow: "hidden" }}>
+        {primaryImageSrc && (
+          <Img
+            src={staticFile(primaryImageSrc)}
+            style={{ width: "100%", height: "100%", objectFit: "cover" }}
+          />
+        )}
+        {/* Gentle left-side contrast gradient keeping grainy red texture continuous */}
+        <AbsoluteFill
+          style={{
+            background:
+              "linear-gradient(90deg, rgba(160,18,12,0.34) 0%, rgba(160,18,12,0) 46%)",
+            pointerEvents: "none",
+          }}
+        />
+        {/* Left typography: strictly 2 tokens, 2 colors max (#FFD43B + #FAFAF7) */}
+        <div
+          style={{
+            position: "absolute",
+            left: 62,
+            top: 134,
+            width: 520,
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "flex-start",
+            zIndex: 3,
+          }}
+        >
+          <span
+            style={{
+              fontFamily: NBE_FONTS.condensed,
+              fontSize: 204,
+              fontWeight: 700,
+              color: "#FFD43B",
+              lineHeight: 0.9,
+              letterSpacing: -3,
+              textShadow: "0 12px 28px rgba(17,19,22,0.34)",
+              display: "block",
+            }}
+          >
+            {stackTop}
+          </span>
+          <span
+            style={{
+              fontFamily: NBE_FONTS.condensed,
+              fontSize: 176,
+              fontWeight: 700,
+              color: "#FAFAF7",
+              lineHeight: 0.88,
+              letterSpacing: -1,
+              marginTop: 28,
+              textShadow: "0 12px 28px rgba(17,19,22,0.34)",
+              display: "block",
+            }}
+          >
+            {stackBottom}
+          </span>
+        </div>
+
+        {/* Diegetic physical kraft-paper price tag pinned cleanly near the hook/hot dog */}
+        {tagPrice && (
+          <div
+            style={{
+              position: "absolute",
+              left: tagX,
+              top: tagY,
+              transform: `rotate(${tagRotateDeg}deg)`,
+              display: "flex",
+              alignItems: "center",
+              backgroundColor: "#F5EAD2",
+              backgroundImage:
+                "radial-gradient(rgba(17,19,22,0.08) 1px, transparent 1px)",
+              backgroundSize: "6px 6px",
+              border: "3px solid #111316",
+              borderRadius: "10px 6px 6px 10px",
+              padding: "10px 26px 12px 22px",
+              gap: 14,
+              boxShadow: "0 14px 28px rgba(17,19,22,0.38)",
+              zIndex: 4,
+            }}
+          >
+            {/* Punched eyelet ring */}
+            <svg width={20} height={20} viewBox="0 0 20 20" aria-hidden>
+              <circle cx={10} cy={10} r={7.5} fill="#C63122" stroke="#111316" strokeWidth={2.5} />
+              <circle cx={10} cy={10} r={3.5} fill="#7B1912" />
+            </svg>
+            <span
+              style={{
+                fontFamily: NBE_FONTS.condensed,
+                fontSize: 48,
+                fontWeight: 700,
+                color: "#111316",
+                lineHeight: 0.9,
+                letterSpacing: -0.5,
+              }}
+            >
+              {tagPrice}
+            </span>
+          </div>
+        )}
+      </AbsoluteFill>
+    );
+  }
+
+  if (archetype === "CleanHalftoneZineCutout") {
+    // Konsep 2 (v5): Single unified warm archival halftone newsprint cream ground
+    // + giant Signal Red figure BEHIND keyed halftone zine cutout + Obsidian Ink 2-token left stack
+    return (
+      <AbsoluteFill
+        style={{
+          backgroundColor: "#F4EFE6",
+          backgroundImage:
+            "radial-gradient(rgba(17,19,22,0.11) 1.25px, transparent 1.25px), linear-gradient(132deg, rgba(255,255,255,0.45) 0%, rgba(17,19,22,0.03) 50%, rgba(255,255,255,0.35) 100%)",
+          backgroundSize: "8px 8px, 100% 100%",
+          overflow: "hidden",
+        }}
+      >
+        {/* Z-LAYER 1: Giant Signal Red figure behind the halftone zine cutout */}
+        <div
+          style={{
+            position: "absolute",
+            left: 365,
+            top: 12,
+            zIndex: 1,
+            pointerEvents: "none",
+          }}
+        >
+          <span
+            style={{
+              fontFamily: NBE_FONTS.condensed,
+              fontSize: 300,
+              fontWeight: 700,
+              lineHeight: 0.9,
+              letterSpacing: -6,
+              color: NBE_COLORS.red,
+              whiteSpace: "nowrap",
+              textShadow: "5px 7px 0 rgba(17,19,22,0.10)",
+              display: "block",
+            }}
+          >
+            {bigNumber}
+          </span>
+        </div>
+
+        {/* Z-LAYER 2: Keyed coarse halftone zine collage cutout overlapping in front of $5.3B */}
+        {foregroundCutoutSrc && (
+          <Img
+            src={staticFile(foregroundCutoutSrc)}
+            style={{
+              position: "absolute",
+              left: fgX ?? 420,
+              top: fgY ?? 150,
+              width: fgWidth ?? 690,
+              transform: `rotate(${fgRotateDeg}deg)`,
+              filter: "drop-shadow(0 24px 36px rgba(17,19,22,0.28))",
+              zIndex: 2,
+            }}
+          />
+        )}
+
+        {/* Z-LAYER 3: Clean left stack — strictly Obsidian Ink #111316 (Red + Black total across whole thumbnail!) */}
+        <div
+          style={{
+            position: "absolute",
+            left: 58,
+            top: 212,
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "flex-start",
+            zIndex: 3,
+          }}
+        >
+          <span
+            style={{
+              fontFamily: NBE_FONTS.condensed,
+              fontSize: 150,
+              fontWeight: 700,
+              color: "#111316",
+              lineHeight: 0.96,
+              letterSpacing: -2,
+              display: "block",
+            }}
+          >
+            {stackTop}
+          </span>
+          {/* Hand-drawn red marker underline placed strictly BELOW the $1.50 baseline */}
+          <svg
+            width={296}
+            height={22}
+            viewBox="0 0 296 22"
+            style={{ marginTop: 10, marginLeft: -4, display: "block", overflow: "visible" }}
+            aria-hidden
+          >
+            <path
+              d="M 4 12 Q 148 5 292 10"
+              fill="none"
+              stroke={NBE_COLORS.red}
+              strokeWidth={8}
+              strokeLinecap="round"
+            />
+            <path
+              d="M 10 17 Q 152 12 284 15"
+              fill="none"
+              stroke={NBE_COLORS.red}
+              strokeWidth={5}
+              strokeLinecap="round"
+            />
+          </svg>
+          <span
+            style={{
+              fontFamily: NBE_FONTS.condensed,
+              fontSize: 120,
+              fontWeight: 700,
+              color: "#111316",
+              lineHeight: 0.9,
+              letterSpacing: -1,
+              marginTop: 14,
+              display: "block",
+            }}
+          >
+            {stackBottom}
+          </span>
+        </div>
+      </AbsoluteFill>
+    );
+  }
 
   if (archetype === "MagazineZineCutout") {
     // Raw mixed-media crumpled-paper magazine cover (inspired by Dana White UFC collage)

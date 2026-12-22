@@ -3,45 +3,48 @@ import { NBEThumbnailV2 } from "../../components/nbe/NBEThumbnailV2";
 import { NBE_COLORS } from "../../design/tokens";
 
 /**
- * Ep01 Thumbnail A v4 — `MagazineZineCutout` (1280x720)
- * Raw mixed-media crumpled-paper magazine cover inspired by Dana White UFC collage:
- * giant red masthead, left-column teasers, keyed crumpled-paper hand + red-blue card + hot dog + portrait dollar bills,
- * playful hand-drawn marker doodles, and diagonal plastic-wrap sheen.
+ * Ep01 Thumbnail A v5 — `RisographSingleGroundBait` (1280x720)
+ * Single unified grainy Signal Red risograph ground (NO floor split, NO faces)
+ * + engraved halftone hot dog dangling from a metallic fishing hook
+ * + diegetic kraft-paper "$1.50" price tag tied beside the hook eyelet
+ * + 2-token, 2-color left stack ("$5.3B" yellow + "BAIT." white).
  */
 export const Ep01ThumbA: React.FC = () => {
   return (
     <NBEThumbnailV2
-      archetype="MagazineZineCutout"
-      foregroundCutoutSrc="media/ep01/ep01_thumb_v4a_hero_cutout.png"
-      headline="COSTCO"
-      accentColor={NBE_COLORS.red}
-      fgWidth={676}
-      fgX={396}
-      fgY={56}
-      fgRotateDeg={-1.4}
-      teasers={[
-        { big: "$1.50", small: "HOT DOG BAIT", color: "#0D8A9E" },
-        { big: "$5.3B", small: "MEMBERSHIP FEES", color: "#111316" },
-        { big: "92.3%", small: "RENEWAL RATE", color: NBE_COLORS.red },
-      ]}
+      archetype="RisographSingleGroundBait"
+      primaryImageSrc="media/ep01/ep01_thumb_v5a_risograph_bait_nano.jpg"
+      headline="$5.3B BAIT"
+      stackTop="$5.3B"
+      stackBottom="BAIT."
+      tagPrice="$1.50"
+      tagX={928}
+      tagY={102}
+      tagRotateDeg={5}
     />
   );
 };
 
 /**
- * Ep01 Thumbnail B v4 — `RisographDuotoneMinimal` (1280x720)
- * Inspired directly by Alif Mahmud's "egg / chicken?" risograph poster masterpiece:
- * vivid vermilion red + textured white paper floor shelf + Ben Franklin & halftone hot dog dead-center,
- * flanked cleanly by ONLY two minimal bold white words ("$1.50" left, "$5.3B?" right).
+ * Ep01 Thumbnail B v5 — `CleanHalftoneZineCutout` (1280x720)
+ * Single unified warm archival halftone newsprint cream ground (ZERO neon doodles, ZERO faces)
+ * + giant Signal Red "$5.3B" sitting behind the keyed halftone zine collage cutout
+ * (hot dog + blank red/blue membership card + wavy receipt + ornate green bills)
+ * + strictly 2-color text (Signal Red "$5.3B" + Obsidian Ink "$1.50" underlined & "TRAP.").
  */
 export const Ep01ThumbB: React.FC = () => {
   return (
     <NBEThumbnailV2
-      archetype="RisographDuotoneMinimal"
-      primaryImageSrc="media/ep01/ep01_thumb_v4b_duotone_nano.jpg"
-      headline="$1.50 $5.3B"
-      leftWord="$1.50"
-      rightWord="$5.3B?"
+      archetype="CleanHalftoneZineCutout"
+      foregroundCutoutSrc="media/ep01/ep01_thumb_v5b_zine_collage_cutout.png"
+      headline="$1.50 TRAP"
+      bigNumber="$5.3B"
+      stackTop="$1.50"
+      stackBottom="TRAP."
+      fgWidth={548}
+      fgX={508}
+      fgY={178}
+      fgRotateDeg={-2}
     />
   );
 };

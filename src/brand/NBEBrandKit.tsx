@@ -4,11 +4,51 @@ import { RedPenWrap } from "../components/nbe/RedPen";
 import { NBE_COLORS, NBE_FONTS } from "../design/tokens";
 
 /**
- * Logo v3 Concept A (1024x1024) — Signal Red Zine + Perimeter 3D Cutout Stickers + Opsi 2 Lockup
- * "NOT BORING" decisively crossed out with bold Signal Red X-slash on a tilted white slip;
- * "ECONOMICS" crisp, bold, and UN-CROSSED inside an Obsidian Ink strip underneath.
- * Perimeter 3D stickers (Adam Smith w/ shades, banknote, gold coins + arrow, receipt + magnifier)
- * framed cleanly inside the square AND scaled cleanly so circular avatar crops keep character!
+ * Small tilted Signal Yellow sticker label perched above BORING ("EXPLAIN") and ECONOMICS ("FUN").
+ */
+const YellowStickerBadge: React.FC<{
+  label: string;
+  fontSize: number;
+  rotateDeg: number;
+  padding?: string;
+  borderWidth?: number;
+  style?: React.CSSProperties;
+}> = ({
+  label,
+  fontSize,
+  rotateDeg,
+  padding = "4px 20px 6px 20px",
+  borderWidth = 4,
+  style,
+}) => {
+  return (
+    <div
+      style={{
+        backgroundColor: "#FFD43B",
+        color: "#111316",
+        fontFamily: NBE_FONTS.condensed,
+        fontSize,
+        fontWeight: 700,
+        letterSpacing: 2.5,
+        lineHeight: 0.9,
+        textTransform: "uppercase",
+        padding,
+        border: `${borderWidth}px solid #111316`,
+        boxShadow: "0 10px 22px rgba(17,19,22,0.34)",
+        whiteSpace: "nowrap",
+        transform: `rotate(${rotateDeg}deg)`,
+        ...style,
+      }}
+    >
+      {label}
+    </div>
+  );
+};
+
+/**
+ * Logo v5 Concept A (1024x1024) — Signal Red Zine + Perimeter 3D Cutout Stickers
+ * Lockup: "EXPLAIN" sticker + "~~BORING~~" (NOT dropped, thin red X) + generous gap
+ * + "FUN" sticker + "ECONOMICS" (Obsidian Ink, clean & un-crossed).
  */
 export const NBELogoV3SignalRed: React.FC = () => {
   return (
@@ -43,7 +83,7 @@ export const NBELogoV3SignalRed: React.FC = () => {
         }}
       />
 
-      {/* Full Wordmark Lockup (Opsi 2: NOT BORING with thin clean X, ECONOMICS clean!) */}
+      {/* Full Wordmark Lockup v5: EXPLAIN ~~BORING~~ / FUN ECONOMICS */}
       <div
         style={{
           position: "relative",
@@ -52,68 +92,99 @@ export const NBELogoV3SignalRed: React.FC = () => {
           flexDirection: "column",
           alignItems: "center",
           justifyContent: "center",
-          gap: 14,
-          marginTop: 8,
+          gap: 72,
+          marginTop: -18,
         }}
       >
-        {/* Top tilted warm-white sticker slip: NOT BORING crossed out with thin legible red X */}
-        <div
-          style={{
-            backgroundColor: "#FAFAF7",
-            padding: "12px 46px 14px 46px",
-            border: "7px solid #111316",
-            transform: "rotate(-2.4deg)",
-            boxShadow: "0 20px 40px rgba(17,19,22,0.44)",
-          }}
-        >
-          <span
+        {/* Top tilted warm-white sticker slip: EXPLAIN badge + BORING crossed out with thin legible red X */}
+        <div style={{ position: "relative" }}>
+          <YellowStickerBadge
+            label="EXPLAIN"
+            fontSize={40}
+            padding="4px 20px 6px 20px"
+            borderWidth={4}
+            rotateDeg={-4.5}
             style={{
-              fontFamily: NBE_FONTS.condensed,
-              fontSize: 122,
-              fontWeight: 700,
-              letterSpacing: 2,
-              color: "#111316",
-              lineHeight: 0.9,
-              display: "block",
+              position: "absolute",
+              top: -48,
+              left: 14,
+              zIndex: 4,
+            }}
+          />
+          <div
+            style={{
+              backgroundColor: "#FAFAF7",
+              padding: "10px 54px 14px 54px",
+              border: "7px solid #111316",
+              transform: "rotate(-2.4deg)",
+              boxShadow: "0 20px 40px rgba(17,19,22,0.44)",
             }}
           >
-            <RedPenWrap
-              mode="x-strike"
-              startFrame={-999}
-              color={NBE_COLORS.red}
-              strokeWidth={7.5}
-              padX={8}
-              padY={6}
-              seed={19}
+            <span
+              style={{
+                fontFamily: NBE_FONTS.condensed,
+                fontSize: 132,
+                fontWeight: 700,
+                letterSpacing: 2,
+                color: "#111316",
+                lineHeight: 0.9,
+                display: "block",
+              }}
             >
-              NOT BORING
-            </RedPenWrap>
-          </span>
+              <RedPenWrap
+                mode="x-strike"
+                startFrame={-999}
+                color={NBE_COLORS.red}
+                strokeWidth={7.5}
+                padX={10}
+                padY={6}
+                seed={19}
+              >
+                BORING
+              </RedPenWrap>
+            </span>
+          </div>
         </div>
 
-        {/* Bottom Obsidian Ink strip: ECONOMICS clean, bold, UN-CROSSED */}
-        <div
-          style={{
-            backgroundColor: "#111316",
-            padding: "10px 44px 16px 44px",
-            border: "5px solid #FAFAF7",
-            transform: "rotate(1.4deg)",
-            boxShadow: "0 24px 46px rgba(17,19,22,0.52)",
-          }}
-        >
-          <span
+        {/* Bottom Obsidian Ink strip: FUN badge + ECONOMICS clean, bold, UN-CROSSED */}
+        <div style={{ position: "relative" }}>
+          <YellowStickerBadge
+            label="FUN"
+            fontSize={42}
+            padding="4px 22px 6px 22px"
+            borderWidth={4}
+            rotateDeg={3.5}
             style={{
-              fontFamily: NBE_FONTS.condensed,
-              fontSize: 144,
-              fontWeight: 700,
-              letterSpacing: 4,
-              color: "#FAFAF7",
-              lineHeight: 0.9,
-              display: "block",
+              position: "absolute",
+              top: -50,
+              left: "50%",
+              transform: "translateX(-50%) rotate(3.5deg)",
+              zIndex: 4,
+            }}
+          />
+          <div
+            style={{
+              backgroundColor: "#111316",
+              padding: "10px 44px 16px 44px",
+              border: "5px solid #FAFAF7",
+              transform: "rotate(1.4deg)",
+              boxShadow: "0 24px 46px rgba(17,19,22,0.52)",
             }}
           >
-            ECONOMICS
-          </span>
+            <span
+              style={{
+                fontFamily: NBE_FONTS.condensed,
+                fontSize: 138,
+                fontWeight: 700,
+                letterSpacing: 4,
+                color: "#FAFAF7",
+                lineHeight: 0.9,
+                display: "block",
+              }}
+            >
+              ECONOMICS
+            </span>
+          </div>
         </div>
       </div>
     </AbsoluteFill>
@@ -121,9 +192,9 @@ export const NBELogoV3SignalRed: React.FC = () => {
 };
 
 /**
- * Logo v3 Concept B (1024x1024) — Direct Editorial Variant
- * Pure bold white "NOT BORING" crossed out directly with Black + Yellow marker X-slash
- * over the Signal Red zine canvas; "ECONOMICS" crisp inside an Obsidian Ink strip below.
+ * Logo v5 Concept B (1024x1024) — Direct Editorial Variant
+ * "EXPLAIN" sticker + direct white "BORING" crossed out with thin black 2-stroke X
+ * + generous gap + "FUN" sticker + Obsidian Ink "ECONOMICS" strip below.
  */
 export const NBELogoV3EditorialDirect: React.FC = () => {
   return (
@@ -164,63 +235,95 @@ export const NBELogoV3EditorialDirect: React.FC = () => {
           flexDirection: "column",
           alignItems: "center",
           justifyContent: "center",
-          gap: 10,
+          gap: 68,
+          marginTop: -14,
         }}
       >
-        <div
-          style={{
-            transform: "rotate(-2.5deg)",
-            padding: "4px 18px",
-          }}
-        >
-          <span
+        <div style={{ position: "relative" }}>
+          <YellowStickerBadge
+            label="EXPLAIN"
+            fontSize={40}
+            padding="4px 20px 6px 20px"
+            borderWidth={4}
+            rotateDeg={-4.5}
             style={{
-              fontFamily: NBE_FONTS.condensed,
-              fontSize: 132,
-              fontWeight: 700,
-              letterSpacing: 3,
-              color: "#FAFAF7",
-              lineHeight: 0.9,
-              textShadow: "0 10px 26px rgba(17,19,22,0.55)",
-              display: "block",
+              position: "absolute",
+              top: -46,
+              left: 16,
+              zIndex: 4,
+            }}
+          />
+          <div
+            style={{
+              transform: "rotate(-2.5deg)",
+              padding: "4px 24px",
             }}
           >
-            <RedPenWrap
-              mode="x-strike"
-              startFrame={-999}
-              color="#111316"
-              strokeWidth={8.5}
-              padX={8}
-              padY={6}
-              seed={31}
+            <span
+              style={{
+                fontFamily: NBE_FONTS.condensed,
+                fontSize: 138,
+                fontWeight: 700,
+                letterSpacing: 3,
+                color: "#FAFAF7",
+                lineHeight: 0.9,
+                textShadow: "0 10px 26px rgba(17,19,22,0.55)",
+                display: "block",
+              }}
             >
-              NOT BORING
-            </RedPenWrap>
-          </span>
+              <RedPenWrap
+                mode="x-strike"
+                startFrame={-999}
+                color="#111316"
+                strokeWidth={8.5}
+                padX={10}
+                padY={6}
+                seed={31}
+              >
+                BORING
+              </RedPenWrap>
+            </span>
+          </div>
         </div>
 
-        <div
-          style={{
-            backgroundColor: "#111316",
-            padding: "10px 46px 16px 46px",
-            transform: "rotate(1.2deg)",
-            boxShadow: "0 22px 44px rgba(17,19,22,0.55)",
-            border: "5px solid #FFD43B",
-          }}
-        >
-          <span
+        <div style={{ position: "relative" }}>
+          <YellowStickerBadge
+            label="FUN"
+            fontSize={42}
+            padding="4px 22px 6px 22px"
+            borderWidth={4}
+            rotateDeg={3.5}
             style={{
-              fontFamily: NBE_FONTS.condensed,
-              fontSize: 148,
-              fontWeight: 700,
-              letterSpacing: 4,
-              color: "#FAFAF7",
-              lineHeight: 0.9,
-              display: "block",
+              position: "absolute",
+              top: -50,
+              left: "50%",
+              transform: "translateX(-50%) rotate(3.5deg)",
+              zIndex: 4,
+            }}
+          />
+          <div
+            style={{
+              backgroundColor: "#111316",
+              padding: "10px 46px 16px 46px",
+              transform: "rotate(1.2deg)",
+              boxShadow: "0 22px 44px rgba(17,19,22,0.55)",
+              border: "5px solid #FFD43B",
             }}
           >
-            ECONOMICS
-          </span>
+            <span
+              style={{
+                fontFamily: NBE_FONTS.condensed,
+                fontSize: 142,
+                fontWeight: 700,
+                letterSpacing: 4,
+                color: "#FAFAF7",
+                lineHeight: 0.9,
+                display: "block",
+              }}
+            >
+              ECONOMICS
+            </span>
+          </div>
         </div>
       </div>
     </AbsoluteFill>
@@ -262,8 +365,8 @@ export const NBEBannerYouTube: React.FC = () => {
           position: "absolute",
           left: 540,
           right: 540,
-          top: 520,
-          height: 398,
+          top: 514,
+          height: 410,
           display: "flex",
           flexDirection: "column",
           alignItems: "center",
@@ -275,86 +378,116 @@ export const NBEBannerYouTube: React.FC = () => {
         <div
           style={{
             fontFamily: NBE_FONTS.mono,
-            fontSize: 22,
+            fontSize: 20,
             fontWeight: 700,
             letterSpacing: 6,
             color: "#FFFFFF",
             backgroundColor: "#111316",
-            padding: "7px 24px",
+            padding: "6px 22px",
           }}
         >
           THE HIDDEN MECHANICS OF MONEY
         </div>
 
-        {/* Opsi 2 Two-Strip Lockup: NOT BORING (thin clean X!) + ECONOMICS (clean!) */}
-        <div style={{ display: "flex", alignItems: "center", gap: 22 }}>
-          <div
-            style={{
-              backgroundColor: "#FFFFFF",
-              border: "5px solid #111316",
-              padding: "8px 34px 12px 34px",
-              transform: "rotate(-1.8deg)",
-              boxShadow: "0 16px 34px rgba(17,19,22,0.20)",
-            }}
-          >
-            <span
+        {/* v5 Two-Strip Lockup: EXPLAIN ~~BORING~~ + FUN ECONOMICS */}
+        <div style={{ display: "flex", alignItems: "center", gap: 36, marginTop: 22 }}>
+          <div style={{ position: "relative" }}>
+            <YellowStickerBadge
+              label="EXPLAIN"
+              fontSize={30}
+              padding="3px 16px 5px 16px"
+              borderWidth={3.5}
+              rotateDeg={-4}
               style={{
-                fontFamily: NBE_FONTS.condensed,
-                fontSize: 112,
-                fontWeight: 700,
-                letterSpacing: 2,
-                color: "#111316",
-                lineHeight: 0.9,
-                display: "block",
+                position: "absolute",
+                top: -40,
+                left: 16,
+                zIndex: 4,
+              }}
+            />
+            <div
+              style={{
+                backgroundColor: "#FFFFFF",
+                border: "5px solid #111316",
+                padding: "8px 40px 12px 40px",
+                transform: "rotate(-1.8deg)",
+                boxShadow: "0 16px 34px rgba(17,19,22,0.20)",
               }}
             >
-              <RedPenWrap
-                mode="x-strike"
-                startFrame={-999}
-                color={NBE_COLORS.red}
-                strokeWidth={6.5}
-                padX={8}
-                padY={4}
-                seed={19}
+              <span
+                style={{
+                  fontFamily: NBE_FONTS.condensed,
+                  fontSize: 112,
+                  fontWeight: 700,
+                  letterSpacing: 2,
+                  color: "#111316",
+                  lineHeight: 0.9,
+                  display: "block",
+                }}
               >
-                NOT BORING
-              </RedPenWrap>
-            </span>
+                <RedPenWrap
+                  mode="x-strike"
+                  startFrame={-999}
+                  color={NBE_COLORS.red}
+                  strokeWidth={6.5}
+                  padX={8}
+                  padY={4}
+                  seed={19}
+                >
+                  BORING
+                </RedPenWrap>
+              </span>
+            </div>
           </div>
 
-          <div
-            style={{
-              backgroundColor: "#111316",
-              padding: "11px 38px 15px 38px",
-              transform: "rotate(1.1deg)",
-              boxShadow: "0 18px 36px rgba(17,19,22,0.28)",
-            }}
-          >
-            <span
+          <div style={{ position: "relative" }}>
+            <YellowStickerBadge
+              label="FUN"
+              fontSize={30}
+              padding="3px 18px 5px 18px"
+              borderWidth={3.5}
+              rotateDeg={3.5}
               style={{
-                fontFamily: NBE_FONTS.condensed,
-                fontSize: 116,
-                fontWeight: 700,
-                letterSpacing: 4,
-                color: "#FAFAF7",
-                lineHeight: 0.9,
-                display: "block",
+                position: "absolute",
+                top: -40,
+                left: 24,
+                zIndex: 4,
+              }}
+            />
+            <div
+              style={{
+                backgroundColor: "#111316",
+                padding: "11px 38px 15px 38px",
+                transform: "rotate(1.1deg)",
+                boxShadow: "0 18px 36px rgba(17,19,22,0.28)",
               }}
             >
-              ECONOMICS
-            </span>
+              <span
+                style={{
+                  fontFamily: NBE_FONTS.condensed,
+                  fontSize: 116,
+                  fontWeight: 700,
+                  letterSpacing: 4,
+                  color: "#FAFAF7",
+                  lineHeight: 0.9,
+                  display: "block",
+                }}
+              >
+                ECONOMICS
+              </span>
+            </div>
           </div>
         </div>
 
         <div
           style={{
             fontFamily: NBE_FONTS.hand,
-            fontSize: 64,
+            fontSize: 58,
             fontWeight: 700,
             color: NBE_COLORS.red,
             transform: "rotate(-1.8deg)",
             lineHeight: 0.9,
-            marginTop: 4,
+            marginTop: 6,
           }}
         >
           Every price has a paper trail.
@@ -409,7 +542,7 @@ export const NBEBannerFacebook: React.FC = () => {
         <div
           style={{
             fontFamily: NBE_FONTS.mono,
-            fontSize: 15,
+            fontSize: 14,
             fontWeight: 700,
             letterSpacing: 4.5,
             color: "#FFFFFF",
@@ -420,74 +553,104 @@ export const NBEBannerFacebook: React.FC = () => {
           THE HIDDEN MECHANICS OF MONEY
         </div>
 
-        <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
-          <div
-            style={{
-              backgroundColor: "#FFFFFF",
-              border: "4px solid #111316",
-              padding: "6px 24px 9px 24px",
-              transform: "rotate(-1.8deg)",
-              boxShadow: "0 12px 26px rgba(17,19,22,0.18)",
-            }}
-          >
-            <span
+        <div style={{ display: "flex", alignItems: "center", gap: 24, marginTop: 18 }}>
+          <div style={{ position: "relative" }}>
+            <YellowStickerBadge
+              label="EXPLAIN"
+              fontSize={22}
+              padding="2px 12px 4px 12px"
+              borderWidth={3}
+              rotateDeg={-4}
               style={{
-                fontFamily: NBE_FONTS.condensed,
-                fontSize: 72,
-                fontWeight: 700,
-                letterSpacing: 1.5,
-                color: "#111316",
-                lineHeight: 0.9,
-                display: "block",
+                position: "absolute",
+                top: -28,
+                left: 12,
+                zIndex: 4,
+              }}
+            />
+            <div
+              style={{
+                backgroundColor: "#FFFFFF",
+                border: "4px solid #111316",
+                padding: "6px 28px 9px 28px",
+                transform: "rotate(-1.8deg)",
+                boxShadow: "0 12px 26px rgba(17,19,22,0.18)",
               }}
             >
-              <RedPenWrap
-                mode="x-strike"
-                startFrame={-999}
-                color={NBE_COLORS.red}
-                strokeWidth={5}
-                padX={6}
-                padY={3}
-                seed={19}
+              <span
+                style={{
+                  fontFamily: NBE_FONTS.condensed,
+                  fontSize: 74,
+                  fontWeight: 700,
+                  letterSpacing: 1.5,
+                  color: "#111316",
+                  lineHeight: 0.9,
+                  display: "block",
+                }}
               >
-                NOT BORING
-              </RedPenWrap>
-            </span>
+                <RedPenWrap
+                  mode="x-strike"
+                  startFrame={-999}
+                  color={NBE_COLORS.red}
+                  strokeWidth={5}
+                  padX={6}
+                  padY={3}
+                  seed={19}
+                >
+                  BORING
+                </RedPenWrap>
+              </span>
+            </div>
           </div>
 
-          <div
-            style={{
-              backgroundColor: "#111316",
-              padding: "8px 26px 11px 26px",
-              transform: "rotate(1.1deg)",
-              boxShadow: "0 14px 28px rgba(17,19,22,0.26)",
-            }}
-          >
-            <span
+          <div style={{ position: "relative" }}>
+            <YellowStickerBadge
+              label="FUN"
+              fontSize={22}
+              padding="2px 14px 4px 14px"
+              borderWidth={3}
+              rotateDeg={3.5}
               style={{
-                fontFamily: NBE_FONTS.condensed,
-                fontSize: 76,
-                fontWeight: 700,
-                letterSpacing: 3,
-                color: "#FAFAF7",
-                lineHeight: 0.9,
-                display: "block",
+                position: "absolute",
+                top: -28,
+                left: 18,
+                zIndex: 4,
+              }}
+            />
+            <div
+              style={{
+                backgroundColor: "#111316",
+                padding: "8px 26px 11px 26px",
+                transform: "rotate(1.1deg)",
+                boxShadow: "0 14px 28px rgba(17,19,22,0.26)",
               }}
             >
-              ECONOMICS
-            </span>
+              <span
+                style={{
+                  fontFamily: NBE_FONTS.condensed,
+                  fontSize: 78,
+                  fontWeight: 700,
+                  letterSpacing: 3,
+                  color: "#FAFAF7",
+                  lineHeight: 0.9,
+                  display: "block",
+                }}
+              >
+                ECONOMICS
+              </span>
+            </div>
           </div>
         </div>
 
         <div
           style={{
             fontFamily: NBE_FONTS.hand,
-            fontSize: 50,
+            fontSize: 46,
             fontWeight: 700,
             color: NBE_COLORS.red,
             transform: "rotate(-1.8deg)",
             lineHeight: 0.9,
-            marginTop: 2,
+            marginTop: 4,
           }}
         >
           Every price has a paper trail.
