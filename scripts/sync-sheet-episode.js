@@ -58,93 +58,84 @@ function computeNextRotation(archetypes, currentArchetype) {
   return [0, 1, 2].map((o) => pool[(start + o) % pool.length]).join("  →  ");
 }
 
-function buildEpisodeSheetCluster({ epCode, epCap, lastNo, meta = {}, regEntry = {}, finalDir }) {
+function resolveSheetIds(sid) {
+  const info = JSON.parse(runGsheets(["readonly", "info", sid, "--json"]));
+  const map = {};
+  for (const s of info.sheets || []) {
+    const title = s.properties?.title;
+    if (title) map[title] = s.properties.sheetId ?? 0;
+  }
+  return map;
+}
+
+function buildEpisodeSheetCluster({ epCode, epCap, lastNo, meta = {}, finalDir, masterOnly = false }) {
   const safeFinalDir = finalDir || path.join(ROOT, "Final");
-  const masterMin = ffprobeDurationMin(path.join(safeFinalDir, `${epCap}_Master_16x9.mp4`), Number(meta.durationSec || 600));
+  const masterMin = ffprobeDurationMin(path.join(safeFinalDir, `${epCap}_Master_16x9.mp4`), Number(meta.durationSec || 800));
   const hasShortFiles =
-    fs.existsSync(path.join(safeFinalDir, `${epCap}_Short1_9x16.mp4`)) ||
-    fs.existsSync(path.join(safeFinalDir, `${epCap}_Short2_9x16.mp4`));
-  const hasShortMeta = Boolean(meta.short1Title || meta.short1Caption || meta.short2Title || meta.short2Caption);
-  const isV91Shorts = hasShortFiles || hasShortMeta;
+    !masterOnly &&
+    (fs.existsSync(path.join(safeFinalDir, `${epCap}_Short1_9x16.mp4`)) ||
+      fs.existsSync(path.join(safeFinalDir, `${epCap}_Short2_9x16.mp4`)));
+  const hasTeaserFiles =
+    !masterOnly &&
+    (fs.existsSync(path.join(safeFinalDir, `${epCap}_Teaser1_9x16.mp4`)) ||
+      fs.existsSync(path.join(safeFinalDir, `${epCap}_Teaser2_9x16.mp4`)));
+  const title = meta.primaryTitle || `${epCode} Documentary`;
+  const thumbFile = meta.thumbnailFile || `${epCap}_Thumb_A_v5.png`;
+  const desc = meta.facebookLongCaption || meta.youtubeDescription || "";
+  const notes = meta.notes || "Full 16:9 Master (NBE v2, Puck VO, Cloud Matrix Render, -14 LUFS, YT 0 failed, dual SRT EN+ID).";
 
-  const pipelineVer = meta.pipelineVersion || regEntry.pipelineVersion || (isV91Shorts ? "v9.1" : "v7.4");
-  const opening = meta.openingArchetype || regEntry.openingArchetype || "MacroPortalZoom";
-  const title = meta.primaryTitle || regEntry.title || `${epCode} Documentary`;
-  const thumbFile = `${epCap}_Thumbnail_A_EditorialCollage.png`;
-  const notes = `${pipelineVer} Encrypted Relay Flagship (${opening}, Critic >= 90/100, synced via VPS Parking Relay + SHA-256 & ffprobe verified).`;
+  const rows = [
+    [
+      lastNo + 1, epCode, `${epCap}_Master_16x9.mp4`, "16:9 Long-Form", masterMin,
+      "YouTube & FB Video", title, desc,
+      thumbFile, "Siap Upload", "Siap Upload", "", notes,
+    ],
+  ];
 
-  if (isV91Shorts) {
+  if (hasShortFiles) {
     const t1Min = ffprobeDurationMin(path.join(safeFinalDir, `${epCap}_Teaser1_9x16.mp4`), 38);
     const short1Min = ffprobeDurationMin(path.join(safeFinalDir, `${epCap}_Short1_9x16.mp4`), 60);
     const short2Min = ffprobeDurationMin(path.join(safeFinalDir, `${epCap}_Short2_9x16.mp4`), 60);
-    const rows = [
-      [
-        lastNo + 1, epCode, `${epCap}_Master_16x9.mp4`, "16:9 Long-Form", masterMin,
-        "YouTube & FB Video", title, meta.facebookLongCaption || meta.youtubeDescription || "",
-        thumbFile, "Siap Upload", "Siap Upload", "", notes,
-      ],
+    rows.push(
       [
         lastNo + 2, `${epCode}-T1`, `${epCap}_Teaser1_9x16.mp4`, "9:16 Funnel Teaser", t1Min,
         "YT Shorts, IG & FB Reels", `${title} — Launch Teaser`, meta.facebookReelsCaption1 || "",
-        thumbFile, "Siap Upload", "Siap Upload", "", `${pipelineVer} Launch Funnel Teaser (link Related Video to Master).`,
+        thumbFile, "Siap Upload", "Siap Upload", "", "Launch Funnel Teaser (link Related Video to Master).",
       ],
       [
         lastNo + 3, `${epCode}-S1`, `${epCap}_Short1_9x16.mp4`, "9:16 Explainer Short", short1Min,
         "YT Shorts, IG & FB Reels", meta.short1Title || `${title} — Short 1`, meta.short1Caption || "",
-        thumbFile, "Siap Upload", "Siap Upload", "", `${pipelineVer} Standalone Explainer Short 1 (seamless loop, 0 promo outro).`,
+        thumbFile, "Siap Upload", "Siap Upload", "", "Standalone Explainer Short 1.",
       ],
       [
         lastNo + 4, `${epCode}-S2`, `${epCap}_Short2_9x16.mp4`, "9:16 Explainer Short", short2Min,
         "YT Shorts, IG & FB Reels", meta.short2Title || `${title} — Short 2`, meta.short2Caption || "",
-        thumbFile, "Siap Upload", "Siap Upload", "", `${pipelineVer} Standalone Explainer Short 2 (seamless loop, 0 promo outro).`,
+        thumbFile, "Siap Upload", "Siap Upload", "", "Standalone Explainer Short 2.",
       ],
-    ];
-    return {
-      rows,
-      isV91Shorts: true,
-      pipelineVer,
-      opening,
-      dashboardVerticalSummary: "1 Teaser + 2 Shorts",
-      masterMin,
-      t1Min,
-      short1Min,
-      short2Min,
-    };
+    );
+  } else if (hasTeaserFiles) {
+    const t1Min = ffprobeDurationMin(path.join(safeFinalDir, `${epCap}_Teaser1_9x16.mp4`), 54);
+    const t2Min = ffprobeDurationMin(path.join(safeFinalDir, `${epCap}_Teaser2_9x16.mp4`), 54);
+    rows.push(
+      [
+        lastNo + 2, `${epCode}-T1`, `${epCap}_Teaser1_9x16.mp4`, "9:16 Teaser", t1Min,
+        "YT Shorts, IG & FB Reels", `${title} — Teaser 1`, meta.facebookReelsCaption1 || "",
+        thumbFile, "Siap Upload", "Siap Upload", "", "Full-HD Teaser 1.",
+      ],
+      [
+        lastNo + 3, `${epCode}-T2`, `${epCap}_Teaser2_9x16.mp4`, "9:16 Teaser", t2Min,
+        "YT Shorts, IG & FB Reels", `${title} — Teaser 2`, meta.facebookReelsCaption2 || "",
+        thumbFile, "Siap Upload", "Siap Upload", "", "Full-HD Teaser 2.",
+      ],
+    );
   }
 
-  const t1Min = ffprobeDurationMin(path.join(safeFinalDir, `${epCap}_Teaser1_9x16.mp4`), 54);
-  const t2Min = ffprobeDurationMin(path.join(safeFinalDir, `${epCap}_Teaser2_9x16.mp4`), 54);
-  const rows = [
-    [
-      lastNo + 1, epCode, `${epCap}_Master_16x9.mp4`, "16:9 Long-Form", masterMin,
-      "YouTube & FB Video", title, meta.facebookLongCaption || meta.youtubeDescription || "",
-      thumbFile, "Siap Upload", "Siap Upload", "", notes,
-    ],
-    [
-      lastNo + 2, `${epCode}-T1`, `${epCap}_Teaser1_9x16.mp4`, "9:16 Teaser", t1Min,
-      "YT Shorts, IG & FB Reels", `${title} — Teaser 1`, meta.facebookReelsCaption1 || "",
-      thumbFile, "Siap Upload", "Siap Upload", "", `${pipelineVer} Full-HD Teaser 1 (VPS Relay verified).`,
-    ],
-    [
-      lastNo + 3, `${epCode}-T2`, `${epCap}_Teaser2_9x16.mp4`, "9:16 Teaser", t2Min,
-      "YT Shorts, IG & FB Reels", `${title} — Teaser 2`, meta.facebookReelsCaption2 || "",
-      thumbFile, "Siap Upload", "Siap Upload", "", `${pipelineVer} Full-HD Teaser 2 (VPS Relay verified).`,
-    ],
-  ];
-  return {
-    rows,
-    isV91Shorts: false,
-    pipelineVer,
-    opening,
-    dashboardVerticalSummary: "2 Reels/Shorts",
-    masterMin,
-    t1Min,
-    t2Min,
-  };
+  return { rows, masterMin, thumbFile };
 }
 
 function syncEpisodeToSheet(episodeId, options = {}) {
   const dryRun = Boolean(options.dryRun);
+  const masterOnly = Boolean(options.masterOnly);
   const envCopy = { ...process.env };
   loadDotEnvInto(envCopy, ROOT);
   const sid = (envCopy.NBE_SHEET_ID || "").trim();
@@ -166,63 +157,54 @@ function syncEpisodeToSheet(episodeId, options = {}) {
   }
   const meta = JSON.parse(fs.readFileSync(metaPath, "utf8"));
 
-  const regPath = path.join(ROOT, "data", "episode_registry.json");
-  const reg = fs.existsSync(regPath) ? JSON.parse(fs.readFileSync(regPath, "utf8")) : { openingArchetypes: [], episodes: [] };
-  const regEntry = (reg.episodes || []).find((e) => e.id === epLower) || {};
+  const sheetIds = resolveSheetIds(sid);
 
-  // Check idempotency in Content Library!A1:B150
-  const libRaw = JSON.parse(runGsheets(["readonly", "read", sid, "'Content Library'!A1:B150", "--json"]));
-  const existingCodes = new Set(libRaw.map((row) => String(row[1] || "").trim().toUpperCase()));
+  // Check idempotency in Content Library!A1:B200 (header row 1, data starts row 2)
+  const libRaw = JSON.parse(runGsheets(["readonly", "read", sid, "'Content Library'!A1:B200", "--json"]));
+  const existingCodes = new Set(libRaw.slice(1).map((row) => String(row[1] || "").trim().toUpperCase()));
   if (existingCodes.has(epCode)) {
     console.log(`[sync-sheet] ${epCode} already exists in Content Library — skipping (idempotent).`);
     return { synced: false, reason: "already_exists", episode: epCode };
   }
 
-  // Find last populated row & master/vertical style template indices in Content Library
-  let lastRow = 3;
+  let lastRow = 1;
   let lastNo = 0;
-  let lastMasterRowIdx = 3;
-  for (let i = 3; i < libRaw.length; i += 1) {
+  for (let i = 1; i < libRaw.length; i += 1) {
     const code = String(libRaw[i]?.[1] || "").trim().toUpperCase();
     if (code) {
-      lastRow = i + 1; // 1-indexed
-      if (/^EP\d+$/.test(code)) lastMasterRowIdx = i; // 0-indexed
+      lastRow = i + 1;
       const n = Number(libRaw[i]?.[0]);
       if (Number.isFinite(n) && n > lastNo) lastNo = n;
     }
   }
-  const lastVerticalRowIdx = Math.max(3, lastRow - 1); // 0-indexed
   const startRow = lastRow + 1;
   const cluster = buildEpisodeSheetCluster({
     epCode,
     epCap,
     lastNo,
     meta,
-    regEntry,
     finalDir: path.join(ROOT, "Final"),
+    masterOnly,
   });
-  const { rows, pipelineVer, opening, dashboardVerticalSummary } = cluster;
+  const { rows, masterMin, thumbFile } = cluster;
   const endRow = startRow + rows.length - 1;
 
-  // Inspect Dashboard dynamically to find last EP catalog row + Next Rotation row
-  const dashRaw = JSON.parse(runGsheets(["readonly", "read", sid, "Dashboard!A1:J40", "--value-render-option", "FORMULA", "--json"]));
-  let lastEpRow = 10;
-  let nextRotRow = null;
+  // Locate Long-Form Count formula row dynamically inside Dashboard!A1:C25
+  const dashRaw = JSON.parse(runGsheets(["readonly", "read", sid, "Dashboard!A1:C25", "--json"]));
+  let countRowNum = null;
   for (let i = 0; i < dashRaw.length; i += 1) {
-    const colB = String(dashRaw[i]?.[1] || "").trim().toUpperCase();
-    const colF = String(dashRaw[i]?.[5] || "").trim();
-    if (/^EP\d+$/.test(colB)) lastEpRow = i + 1;
-    if (colF === "Next Rotation") nextRotRow = i + 1;
+    const metric = String(dashRaw[i]?.[0] || "").trim().toLowerCase();
+    if (metric.includes("long-form count")) {
+      countRowNum = i + 1;
+      break;
+    }
   }
-  const insertDashRowIdx = lastEpRow; // 0-indexed insert directly after lastEpRow -> new 1-indexed row = lastEpRow + 1
-  const newDashRowNum = lastEpRow + 1;
-  const shiftedNextRotRow = nextRotRow ? nextRotRow + 1 : null;
 
-  // Inspect Topic Pipeline for matching target episode row
-  const pipeRaw = JSON.parse(runGsheets(["readonly", "read", sid, "'Topic Pipeline'!A1:I40", "--json"]));
+  // Locate matching episode row in Topic Pipeline!A1:F40 (Status is column F)
+  const pipeRaw = JSON.parse(runGsheets(["readonly", "read", sid, "'Topic Pipeline'!A1:F40", "--json"]));
   let pipeMatchRow = null;
-  for (let i = 4; i < pipeRaw.length; i += 1) {
-    if (String(pipeRaw[i]?.[1] || "").trim().toUpperCase() === epCode) {
+  for (let i = 1; i < pipeRaw.length; i += 1) {
+    if (String(pipeRaw[i]?.[0] || "").trim().toUpperCase() === epCode) {
       pipeMatchRow = i + 1;
       break;
     }
@@ -234,11 +216,14 @@ function syncEpisodeToSheet(episodeId, options = {}) {
         {
           dryRun: true,
           episode: epCode,
+          sheetIds,
           contentLibraryRange: `'Content Library'!A${startRow}:M${endRow}`,
-          dashboardInsertRow: newDashRowNum,
-          dashboardVerticalSummary,
-          nextRotation: computeNextRotation(reg.openingArchetypes, opening),
-          topicPipelineRow: pipeMatchRow,
+          masterMin,
+          thumbnailFile: thumbFile,
+          postingColumnValue: rows[0][11],
+          dashboardLongFormCountCell: countRowNum ? `Dashboard!B${countRowNum}` : null,
+          topicPipelineStatusCell: pipeMatchRow ? `'Topic Pipeline'!F${pipeMatchRow}` : null,
+          rowCount: rows.length,
         },
         null,
         2,
@@ -247,88 +232,34 @@ function syncEpisodeToSheet(episodeId, options = {}) {
     return { synced: false, dryRun: true, episode: epCode };
   }
 
-  const rawPayload = {
-    requests: [
-      {
-        insertDimension: {
-          range: { sheetId: 100, dimension: "ROWS", startIndex: insertDashRowIdx, endIndex: insertDashRowIdx + 1 },
-          inheritFromBefore: true,
-        },
-      },
-      {
-        copyPaste: {
-          source: { sheetId: 0, startRowIndex: lastMasterRowIdx, endRowIndex: lastMasterRowIdx + 1, startColumnIndex: 0, endColumnIndex: 13 },
-          destination: { sheetId: 0, startRowIndex: startRow - 1, endRowIndex: startRow, startColumnIndex: 0, endColumnIndex: 13 },
-          pasteType: "PASTE_FORMAT",
-        },
-      },
-      {
-        copyPaste: {
-          source: { sheetId: 0, startRowIndex: lastMasterRowIdx, endRowIndex: lastMasterRowIdx + 1, startColumnIndex: 0, endColumnIndex: 13 },
-          destination: { sheetId: 0, startRowIndex: startRow - 1, endRowIndex: startRow, startColumnIndex: 0, endColumnIndex: 13 },
-          pasteType: "PASTE_DATA_VALIDATION",
-        },
-      },
-      {
-        copyPaste: {
-          source: { sheetId: 0, startRowIndex: lastVerticalRowIdx, endRowIndex: lastVerticalRowIdx + 1, startColumnIndex: 0, endColumnIndex: 13 },
-          destination: { sheetId: 0, startRowIndex: startRow, endRowIndex: endRow, startColumnIndex: 0, endColumnIndex: 13 },
-          pasteType: "PASTE_FORMAT",
-        },
-      },
-      {
-        copyPaste: {
-          source: { sheetId: 0, startRowIndex: lastVerticalRowIdx, endRowIndex: lastVerticalRowIdx + 1, startColumnIndex: 0, endColumnIndex: 13 },
-          destination: { sheetId: 0, startRowIndex: startRow, endRowIndex: endRow, startColumnIndex: 0, endColumnIndex: 13 },
-          pasteType: "PASTE_DATA_VALIDATION",
-        },
-      },
-    ],
-  };
-
   const batchOps = [
     { op: "write", range: `'Content Library'!A${startRow}:M${endRow}`, data: rows },
-    { op: "write", range: "Dashboard!H5:H5", data: [[`${pipelineVer} Encrypted Relay`]] },
-    {
-      op: "write",
-      range: `Dashboard!B${newDashRowNum}:I${newDashRowNum}`,
-      data: [[
-        epCode,
-        `='Content Library'!G${startRow}`,
-        `${pipelineVer} Cloud`,
-        opening,
-        `='Content Library'!E${startRow}`,
-        `='Content Library'!J${startRow}`,
-        `='Content Library'!K${startRow}`,
-        dashboardVerticalSummary,
-      ]],
-    },
   ];
-  if (shiftedNextRotRow) {
+  if (countRowNum) {
     batchOps.push({
       op: "write",
-      range: `Dashboard!G${shiftedNextRotRow}:G${shiftedNextRotRow}`,
-      data: [[computeNextRotation(reg.openingArchetypes, opening)]],
+      range: `Dashboard!B${countRowNum}:B${countRowNum}`,
+      data: [['=COUNTIF(\'Content Library\'!D2:D,"16:9*")']],
     });
   }
   if (pipeMatchRow) {
     batchOps.push({
       op: "write",
-      range: `'Topic Pipeline'!H${pipeMatchRow}:H${pipeMatchRow}`,
+      range: `'Topic Pipeline'!F${pipeMatchRow}:F${pipeMatchRow}`,
       data: [["Completed"]],
     });
   }
 
-  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), "be-sheet-"));
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), "nbe-sheet-"));
   try {
-    const rawFile = path.join(tmpDir, "raw.json");
     const batchFile = path.join(tmpDir, "batch.json");
-    fs.writeFileSync(rawFile, JSON.stringify(rawPayload, null, 2), "utf8");
     fs.writeFileSync(batchFile, JSON.stringify(batchOps, null, 2), "utf8");
-    runGsheets(["mutate", "raw-batch", sid, "-f", rawFile]);
     runGsheets(["mutate", "batch", sid, "-f", batchFile]);
-    console.log(`[sync-sheet] Synced ${epCode} -> Content Library rows ${startRow}-${endRow}, Dashboard row ${newDashRowNum}.`);
-    return { synced: true, episode: epCode, startRow, dashboardRow: newDashRowNum };
+    console.log(
+      `[sync-sheet] Synced ${epCode} -> Content Library rows ${startRow}-${endRow} (Posting blank), ` +
+      `Dashboard!B${countRowNum || "?"}, Topic Pipeline!F${pipeMatchRow || "?"}.`,
+    );
+    return { synced: true, episode: epCode, startRow, endRow, countRowNum, pipeMatchRow };
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
   }
@@ -337,10 +268,11 @@ function syncEpisodeToSheet(episodeId, options = {}) {
 function main() {
   const epIdx = process.argv.indexOf("--episode");
   if (epIdx < 0 || !process.argv[epIdx + 1]) {
-    throw new Error("Usage: node scripts/sync-sheet-episode.js --episode <epXX> [--dry-run]");
+    throw new Error("Usage: node scripts/sync-sheet-episode.js --episode <epXX> [--master-only] [--dry-run]");
   }
   const dryRun = process.argv.includes("--dry-run");
-  syncEpisodeToSheet(process.argv[epIdx + 1], { dryRun });
+  const masterOnly = process.argv.includes("--master-only");
+  syncEpisodeToSheet(process.argv[epIdx + 1], { dryRun, masterOnly });
 }
 
 if (require.main === module) {

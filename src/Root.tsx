@@ -8,11 +8,43 @@ import {
 } from "./brand/NBEBrandKit";
 import { Ep01ThumbA, Ep01ThumbB, Ep01ThumbC } from "./episodes/ep01/Ep01Thumbnails";
 import { Ep01PreviewOpen } from "./episodes/ep01/Ep01PreviewOpen";
+import { Ep01Ch01ColdOpen } from "./episodes/ep01/chapters/Ep01Ch01ColdOpen";
+import { Ep01Ch02AntiRetailer } from "./episodes/ep01/chapters/Ep01Ch02AntiRetailer";
+import { Ep01Ch03LossLeaders } from "./episodes/ep01/chapters/Ep01Ch03LossLeaders";
+import { Ep01Ch04Form10K } from "./episodes/ep01/chapters/Ep01Ch04Form10K";
+import { Ep01Ch05ExecutiveFlywheel } from "./episodes/ep01/chapters/Ep01Ch05ExecutiveFlywheel";
+import { Ep01Ch06CashFloat } from "./episodes/ep01/chapters/Ep01Ch06CashFloat";
+import { Ep01Ch07Verdict } from "./episodes/ep01/chapters/Ep01Ch07Verdict";
+import { getEp01Chapter } from "./episodes/ep01/chapters/chapterHelpers";
+
+const EP01_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
+  { id: "ch01", comp: Ep01Ch01ColdOpen },
+  { id: "ch02", comp: Ep01Ch02AntiRetailer },
+  { id: "ch03", comp: Ep01Ch03LossLeaders },
+  { id: "ch04", comp: Ep01Ch04Form10K },
+  { id: "ch05", comp: Ep01Ch05ExecutiveFlywheel },
+  { id: "ch06", comp: Ep01Ch06CashFloat },
+  { id: "ch07", comp: Ep01Ch07Verdict },
+];
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
       <Folder name="NotBoringEconomics-EP01">
+        {EP01_FULL_CHAPTERS.map(({ id, comp }) => {
+          const ch = getEp01Chapter(id);
+          return (
+            <Composition
+              key={ch.compId}
+              id={ch.compId}
+              component={comp}
+              durationInFrames={ch.durationFrames}
+              fps={30}
+              width={1920}
+              height={1080}
+            />
+          );
+        })}
         <Composition
           id="Ep01PreviewOpen"
           component={Ep01PreviewOpen}

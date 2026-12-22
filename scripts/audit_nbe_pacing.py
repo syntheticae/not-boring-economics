@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import argparse
+import glob
 import json
 import re
 import subprocess
@@ -66,28 +68,83 @@ def measure_segment_luma(video_path: Path, start_s: float, dur_s: float) -> floa
     return round(sum(vals) / len(vals), 2) if vals else 0.0
 
 
-def main() -> None:
-    if len(sys.argv) < 2:
-        print("Usage: py scripts/audit_nbe_pacing.py <video.mp4> [--broll-manifest path]", file=sys.stderr)
-        sys.exit(2)
+def parse_iso_windows(raw: str) -> list[tuple[float, float]]:
+    windows: list[tuple[float, float]] = []
+    for part in raw.split(","):
+        tok = part.strip()
+        if not tok:
+            continue
+        if ":" in tok:
+            s_str, d_str = tok.split(":", 1)
+            windows.append((float(s_str), float(d_str)))
+        else:
+            windows.append((float(tok), 3.0))
+    return windows or [(45.8, 3.0)]
 
-    video = Path(sys.argv[1]).resolve()
+
+def compute_broll_coverage_sec(source_glob: str, root: Path, timeline_path: Path | None = None) -> float:
+    if timeline_path and timeline_path.exists():
+        tl = json.loads(timeline_path.read_text(encoding="utf-8"))
+        explicit = tl.get("brollDurationSec")
+        if isinstance(explicit, (int, float)) and explicit > 0:
+            return float(explicit)
+        ch_sum = sum(float(c.get("brollDurationSec", 0.0)) for c in (tl.get("chapters") or []))
+        if ch_sum > 0:
+            return ch_sum
+
+    pattern = str(root / source_glob) if not Path(source_glob).is_absolute() else source_glob
+    matched = [Path(p) for p in sorted(glob.glob(pattern))]
+    if not matched and Path(pattern).exists():
+        matched = [Path(pattern)]
+
+    broll_sec = 0.0
+    pat_literal = re.compile(
+        r"durationInFrames=\{(\d+)\}>\s*(?:<GraphPaperDesk[^>]*>\s*)?<SplitFootageDesk[\s\S]{0,360}?mode=\"(fullbleed|split)\""
+    )
+    pat_explicit = re.compile(
+        r"brollDurationFrames\s*=\s*(\d+)"
+    )
+    for fp in matched:
+        txt = fp.read_text(encoding="utf-8")
+        # Support explicit exported summary constant when chapter uses dynamic beat durations
+        m_exp = pat_explicit.search(txt)
+        if m_exp:
+            broll_sec += int(m_exp.group(1)) / 30.0
+            continue
+        for m in pat_literal.finditer(txt):
+            broll_sec += int(m.group(1)) / 30.0
+    return broll_sec
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description="Automated pacing, brightness, B-roll coverage & dead-air auditor for NBE.")
+    ap.add_argument("video", type=Path, help="Path to rendered MP4")
+    ap.add_argument("--broll-manifest", type=Path, default=None)
+    ap.add_argument("--source-glob", default="src/episodes/ep01/Ep01PreviewOpen.tsx")
+    ap.add_argument("--iso-windows", default="45.8:3.0", help="Comma-separated startSec:durSec pairs for IsoDiorama luma checks")
+    ap.add_argument("--timeline", type=Path, default=None, help="Optional timeline JSON carrying exact brollDurationSec")
+    args = ap.parse_args()
+
+    video = args.video.resolve()
     root = Path(__file__).resolve().parent.parent
-    manifest = root / "public" / "media" / "ep01" / "broll" / "broll_manifest.json"
-    tsx_src = root / "src" / "episodes" / "ep01" / "Ep01PreviewOpen.tsx"
+    manifest = args.broll_manifest or (root / "public" / "media" / "ep01" / "broll" / "broll_manifest.json")
+    iso_windows = parse_iso_windows(args.iso_windows)
 
     dur = probe_duration(video)
     cuts = detect_scene_changes(video, threshold=0.20)
     cuts_30 = [c for c in cuts if c <= 30.0]
 
-    # Longest gap between detected cuts
     bounds = [0.0] + cuts + [round(dur, 2)]
     gaps = [round(bounds[i + 1] - bounds[i], 2) for i in range(len(bounds) - 1)]
     max_hold = max(gaps) if gaps else dur
 
-    # Measure IsoDiorama beat (Beat 13: 45.3s–49.3s)
-    iso_luma = measure_segment_luma(video, 45.8, 3.0)
-    # Check dead-air silence gaps > 1.1s inside VO window (0..55.0s)
+    iso_results = []
+    for s_sec, d_sec in iso_windows:
+        if s_sec < dur:
+            eff_d = max(0.5, min(d_sec, dur - s_sec - 0.1))
+            iso_results.append({"startSec": s_sec, "durSec": round(eff_d, 2), "meanLuma": measure_segment_luma(video, s_sec, eff_d)})
+    iso_luma = min((r["meanLuma"] for r in iso_results), default=0.0)
+
     silences = detect_silence_gaps(video, db="-38dB", min_sec=1.1)
 
     broll_clips = 0
@@ -95,21 +152,17 @@ def main() -> None:
         data = json.loads(manifest.read_text(encoding="utf-8"))
         broll_clips = len(data.get("clips") or [])
 
-    # Also measure real B-roll sequence coverage from Ep01PreviewOpen.tsx (heuristic source check)
-    broll_sec = 0.0
-    if tsx_src.exists():
-        txt = tsx_src.read_text(encoding="utf-8")
-        # Match every Sequence containing SplitFootageDesk with durationInFrames
-        for m in re.finditer(r"durationInFrames=\{(\d+)\}>\s*<SplitFootageDesk[\s\S]{0,180}mode=\"(fullbleed|split)\"", txt):
-            broll_sec += int(m.group(1)) / 30.0
+    broll_sec = compute_broll_coverage_sec(args.source_glob, root, args.timeline)
     broll_pct = round((broll_sec / dur) * 100.0, 1) if dur > 0 else 0.0
 
     checks: dict[str, Any] = {
         "video": str(video),
         "durationSec": round(dur, 2),
-        "detectedCuts": cuts,
+        "detectedCuts": len(cuts),
         "cutsInFirst30s": len(cuts_30),
+        "cutsInFirst30sList": cuts_30,
         "maxHoldBetweenCutsSec": max_hold,
+        "isoDioramaWindows": iso_results,
         "isoDioramaMeanLuma": iso_luma,
         "longSilenceGapsOver1_1s": silences,
         "brollManifestClipCount": broll_clips,

@@ -248,7 +248,7 @@ export const ThermalReceipt: React.FC<ThermalReceiptProps> = ({
       </div>
 
       {/* Bottom serrated paper edge */}
-      <svg width={width} height={18} viewBox={`0 0 ${width} 18`} style={{ display: "block" }}>
+      <svg width={width} height={18} viewBox={`0 0 ${width} 18`} style={{ display: "block", opacity: printProgress > 0.92 ? 1 : 0 }}>
         <path
           d={`M 0 0 ${Array.from({ length: 28 }, (_, i) => {
             const px = (i + 0.5) * (width / 28);

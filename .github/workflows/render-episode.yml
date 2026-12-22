@@ -73,22 +73,13 @@ jobs:
             remotion.config.*
             src
             scripts
-            data/episode_registry.json
             public/audio/sfx
             public/audio/cc0_bank
             public/media/film_grain_256.png
-            public/media/ep01_thumbs/navy_brush_ribbon.png
-            public/media/ep01_v3/paper_texture_warm.jpg
-            public/media/ep01_v3/desk_blueprint_cable.jpg
-            public/media/ep01_v3/desk_blueprint_cable_blur.jpg
+            public/media/nbe
             public/media/brand
             public/media/${{ inputs.episode }}
             public/audio/${{ inputs.episode }}
-      - name: Expand sparse-checkout for legacy episodes without entry.ts
-        run: |
-          if [ ! -f "src/episodes/${{ inputs.episode }}/entry.ts" ]; then
-            git sparse-checkout add public/media/ep01 public/media/ep01_v3 public/media/ep02 public/media/ep03 public/audio/ep01 public/audio/ep02 public/audio/ep03
-          fi
       - uses: actions/setup-node@v7
         with:
           node-version: "22"
@@ -133,18 +124,10 @@ jobs:
             public/audio/sfx
             public/audio/cc0_bank
             public/media/film_grain_256.png
-            public/media/ep01_thumbs/navy_brush_ribbon.png
-            public/media/ep01_v3/paper_texture_warm.jpg
-            public/media/ep01_v3/desk_blueprint_cable.jpg
-            public/media/ep01_v3/desk_blueprint_cable_blur.jpg
+            public/media/nbe
             public/media/brand
             public/media/${{ inputs.episode }}
             public/audio/${{ inputs.episode }}
-      - name: Expand sparse-checkout for legacy episodes without entry.ts
-        run: |
-          if [ ! -f "src/episodes/${{ inputs.episode }}/entry.ts" ]; then
-            git sparse-checkout add public/media/ep01 public/media/ep01_v3 public/media/ep02 public/media/ep03 public/audio/ep01 public/audio/ep02 public/audio/ep03
-          fi
       - uses: actions/setup-node@v7
         with:
           node-version: "22"

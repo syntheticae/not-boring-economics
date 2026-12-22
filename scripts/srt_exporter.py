@@ -218,12 +218,12 @@ def _load_gemini_keys(explicit_key: str | None = None) -> list[str]:
         return [explicit_key.strip()]
     env_path = ROOT_DIR / ".env"
     if env_path.exists():
-        for raw in env_path.read_text(encoding="utf-8").splitlines():
+        for raw in env_path.read_text(encoding="utf-8-sig").splitlines():
             line = raw.strip()
             if not line or line.startswith("#") or "=" not in line:
                 continue
             k, v = line.split("=", 1)
-            k = k.strip()
+            k = k.lstrip("\ufeff").strip()
             v = v.strip().strip('"').strip("'")
             if k and k not in os.environ:
                 os.environ[k] = v
@@ -238,9 +238,11 @@ def _load_gemini_key(explicit_key: str | None = None) -> str | None:
 
 def _call_gemini_translate_batch(items: list[dict[str, Any]], api_key: str, model: str) -> dict[int, str]:
     prompt = (
-        "Translate these English engineering documentary subtitles into natural, crisp, engaging Indonesian "
-        "(Netflix/Kurzgesagt documentary style). Preserve ALL numbers, scientific units (km, MW, GHz, bar, °C), "
-        "equations, and proper nouns verbatim. Keep each line concise (<= 42 chars/line, max 2 lines). "
+        "Translate these English economics documentary subtitles into natural, crisp, engaging Indonesian "
+        "(Netflix/Vox investigative documentary style). Preserve ALL numbers, currency/financial symbols "
+        "($, %, ¢, B, M), accounting terms (10-K, SG&A, SKU, DPO, DIO), and brand/proper nouns "
+        "(Costco, Kirkland Signature, Jim Sinegal, Fremont, Nebraska, Walmart, Target, Kroger) verbatim. "
+        "Keep each line concise (<= 42 chars/line, max 2 lines). "
         "Return STRICT JSON array of objects: [{\"id\": <int>, \"text\": \"<indonesian>\"}].\n\n"
         + json.dumps(items, ensure_ascii=False)
     )
@@ -280,6 +282,7 @@ def translate_cues_to_indonesian(
     key_idx = 0
     for start in range(0, len(cues), batch_size):
         batch = cues[start : start + batch_size]
+        expected_ids = {c["index"] for c in batch}
         req_items = [{"id": c["index"], "text": c["text"].replace("\n", " ")} for c in batch]
         mapping: dict[int, str] | None = None
         last_err: Exception | None = None
@@ -287,7 +290,10 @@ def translate_cues_to_indonesian(
             k = keys[(key_idx + attempt) % len(keys)]
             model = models[attempt % len(models)]
             try:
-                mapping = _call_gemini_translate_batch(req_items, k, model)
+                cand = _call_gemini_translate_batch(req_items, k, model)
+                if not expected_ids.issubset(cand.keys()):
+                    raise ValueError(f"Missing translated IDs: {sorted(expected_ids - set(cand.keys()))[:5]}")
+                mapping = cand
                 key_idx = (key_idx + attempt + 1) % len(keys)
                 break
             except (urllib.error.URLError, KeyError, ValueError, TimeoutError) as exc:
