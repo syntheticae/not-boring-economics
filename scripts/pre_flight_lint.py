@@ -155,7 +155,19 @@ def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
             if words and ("startSec" not in words[0] or "endSec" not in words[0]):
                 errors.append(f"Timeline {tl_path.name} chapter {ch.get('id')} uses legacy word keys (require startSec/endSec)")
 
-    # 5. B-roll manifest & active size ceiling
+    # 5. Visual Craft v4 diversity warnings (EP05+, non-blocking)
+    ep_match = re.match(r"ep(\d+)$", ep)
+    ep_num = int(ep_match.group(1)) if ep_match else 0
+    if ep_num >= 5 and tsx_files:
+        combined_code = "\n".join(fp.read_text(encoding="utf-8", errors="ignore") for fp in tsx_files)
+        bar_uses = len(re.findall(r"<MarkerChart\b", combined_code))
+        alt_charts = len(re.findall(r"<(MarkerLineChart|MarkerWaterfallChart|MarkerDonutChart|MarkerSplitBar|MarkerFlowDiagram)\b", combined_code))
+        if bar_uses >= 3 and alt_charts == 0:
+            warnings.append(f"Visual diversity: {bar_uses}x MarkerChart with 0 alternate MarkerCharts.tsx types (see nbe-visual-craft/SKILL.md)")
+        if not re.search(r"(NBETransitions|TransitionSeries|BeatTransitionWrap|EvidenceHighlightCard)", combined_code):
+            warnings.append("Visual diversity: no NBETransitions/TransitionSeries or EvidenceHighlightCard detected (EP05+ budget)")
+
+    # 6. B-roll manifest & active size ceiling
     broll_dir = ROOT_DIR / "public" / "media" / ep / "broll"
     manifest = broll_dir / "broll_manifest.json"
     vault_manifest = broll_dir / "vault_manifest.json"

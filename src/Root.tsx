@@ -6,6 +6,7 @@ import {
   NBELogoV3EditorialDirect,
   NBELogoV3SignalRed,
 } from "./brand/NBEBrandKit";
+import { NBEVisualShowcase } from "./showcase/NBEVisualShowcase";
 import { Ep01ThumbA, Ep01ThumbB, Ep01ThumbC } from "./episodes/ep01/Ep01Thumbnails";
 import { Ep01PreviewOpen } from "./episodes/ep01/Ep01PreviewOpen";
 import { Ep01Ch01ColdOpen } from "./episodes/ep01/chapters/Ep01Ch01ColdOpen";
@@ -335,6 +336,14 @@ export const RemotionRoot: React.FC = () => {
           fps={30}
           width={1640}
           height={624}
+        />
+        <Composition
+          id="NBEVisualShowcase"
+          component={NBEVisualShowcase}
+          durationInFrames={180}
+          fps={30}
+          width={1920}
+          height={1080}
         />
       </Folder>
     </>

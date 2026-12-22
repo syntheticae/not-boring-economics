@@ -46,7 +46,8 @@ description: Production playbook v3 for Not Boring Economics — Market-First hi
   - DOM-anchored `<RedPenWrap>` ONLY (zero hardcoded screen coords).
   - Bright Studio 3D (`mean_luma >= 165`, `RoomEnvironment` + `<Edges />`), `ForensicStamp width <= 680` on 9:16.
   - Alternate high-contrast surfaces (B-roll / crimson / ink / paper) so every cut triggers `< 4.0s` on 9:16.
-  - Generate bespoke 16:9 episode thumbnail directly via Nano Banana (`image-generator`) following `.agents/skills/nbe-thumbnail-art/SKILL.md` (rotate across 6 visual families, `0%` title overlap via `title.py`, never repeat color/motif within 3 episodes), verify `1280×720` + `160×90` + `140×44` safe zone via `scripts/qa_thumbnail.py` + `read_file`, then install with `--install`.
+  - Follow `.agents/skills/nbe-visual-craft/SKILL.md` (v4): pick the right chart (`MarkerChart`, `MarkerLineChart`, `MarkerWaterfallChart`, `MarkerDonutChart`, `MarkerSplitBar`, `MarkerFlowDiagram`), add `>= 2` tactile `NBETransitions.tsx` wipes + `CutoutStage` + `EvidenceHighlightCard` + `DeskCameraCanvas`, max `1 hero + 1 annotation` per beat, zero plain-text slides.
+  - Generate bespoke 16:9 episode thumbnail directly via Nano Banana (`image-generator`) following `.agents/skills/nbe-thumbnail-art/SKILL.md` (rotate across 6 visual families & 4 geometries, Pass-2 solidness, `0%` title overlap via `title.py`, never repeat color/motif within 3 episodes), verify `1280×720` + `160×90` + `140×44` safe zone via `scripts/qa_thumbnail.py` + `read_file`, then install with `--install`.
 - `py scripts/episode_timer.py mark --episode epXX --phase stills_qa`.
 - Run: `py scripts/pre_flight_lint.py --episode epXX --pre-still` → `npx tsc --noEmit` → render beat stills + thumbnails (`320x180` & `160x90` mobile scale) → inspect EVERY still via `read_file`.
 

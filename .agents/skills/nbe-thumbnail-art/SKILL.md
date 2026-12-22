@@ -46,3 +46,15 @@ If ANY check fails, refine the prompt and regenerate. Only after all 4 pass, ins
 py scripts/qa_thumbnail.py --episode epXX --src <generated_path> --install
 ```
 (Fallback: `NBEThumbnailV2.tsx` remains only for manual vector text recovery if a specific glyph repeatedly warps.)
+
+## 5. Pass-2 Solidness & Anti-AI-Render Critique Gate
+After Pass-1 passes basic QA, run a brutal craft audit before shipping:
+1. **Hero Frame Dominance (`>= 65%`):** Never leave a tiny miniature object floating on empty paper — push macro scale tight so the physical metaphor commands the frame even at `160×90`.
+2. **Rotate 4 Layout Geometries (Break `[Top Text / Bottom Object]`):** Never repeat the same geometry back-to-back:
+   - `Z-Depth Breakthrough` (giant distressed background figure broken forward by lower-center hero)
+   - `Diagonal Close-Up` (weathered object slicing diagonally corner-to-corner)
+   - `Asymmetric Split` (dominant tear/object on one side, rugged print headline on opposite band)
+   - `Macro Edge-to-Edge` (single object fills viewport with ink-stamped typography on calm area)
+3. **Zero CGI / Neon / Smooth-Ad Look:** Ban glowing holographic bars, sterile plastic 3D lids, or sci-fi rim glow. Use real creased paper, brushed metal, torn cardboard fibers, matte painted wood/print, and authentic shadows.
+4. **Legible Z-Depth Overlap Rule:** Foreground objects may overlap only the **bottom `30–35%`** of giant background numerals — never split a digit pair apart (e.g., `$6` | GPU | `4B` fails `160×90` readability!).
+5. **Active Physical Tension Verb:** Every prompt must show an action happening (`peeling`, `splitting`, `tearing`, `looping`, `slicing`, `wedging`) rather than a passive object sitting still.

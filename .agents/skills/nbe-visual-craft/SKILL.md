@@ -1,0 +1,59 @@
+---
+name: nbe-visual-craft
+description: >-
+  Context-first editorial motion, hand-drawn data visualization, tactile transition,
+  cutout choreography, and foley pairing playbook for Not Boring Economics (v4+).
+  Use whenever storyboarding, writing, or reviewing Remotion chapter/vertical TSX
+  compositions so every beat uses the right visual explanation tool with zero bloat.
+---
+
+# Not Boring Economics — Editorial Visual Craft & Data-Viz Playbook (v4)
+
+## 1. Context-First Anti-Clutter Law
+- **Max 1 hero visual + 1 annotation layer per beat.** Never stack a chart + cutout + receipt + stamp simultaneously.
+- **Ban plain text-only slides:** Every key claim MUST be anchored by real footage, a physical filing/receipt, a cutout, a 3D diorama, or a data visualization.
+- **Zero neon / zero glow / zero CSS animations:** Keep strict Forensic Receipt DNA (`#FAFAF7` paper, `#111111` ink, `#C6C6C1` neutral, **ONE** Signal Red `#D7261E` accent; `#FFD43B` only inside 3D coins or highlighter markers). Always memoize `roughjs` generators in `useMemo`.
+
+## 2. Chart-to-Story Decision Matrix (`MarkerChart` + `MarkerCharts.tsx`)
+Never default to bar charts back-to-back. Pick the chart whose shape matches the economics claim:
+
+| Data Relationship | Component | When to Use |
+| :--- | :--- | :--- |
+| Static comparison (2–5 items) | `MarkerChart` | Revenue vs profit side-by-side (`FY25` vs `FY26`). |
+| Multi-period trend / divergence | `MarkerLineChart` | Margin erosion, ad share climbing vs retail, gap shading (`fillGapBetweenFirstTwo`). |
+| Unit-economics / profit bridge | `MarkerWaterfallChart` | `$299` ticket → fuel → crew → `$29` net + `$41` card check. |
+| Share / concentration (`%`) | `MarkerDonutChart` | `89.7%` Data Center share, `21%` of Amex loan book (red pop-out slice). |
+| Quick 3s ratio (great on 9:16) | `MarkerSplitBar` | 100% stacked proportion bar with bracket callout. |
+| Money / incentive loops (2–4 nodes) | `MarkerFlowDiagram` | Circular financing, co-brand card flows, seller tollbooths. |
+
+## 3. Tactile Transitions (`NBETransitions.tsx`)
+Keep **hard cuts at ~65%** so pacing stays crisp. Reserve tactile transitions (**~35%**, at major story turns) using `@remotion/transitions` `<TransitionSeries>` (or `BeatTransitionWrap`) paired with `NBE_TRANSITION_SFX`:
+- `paperTearWipe()` → `audio/sfx/paper_snap.wav` (exposing a hidden layer / chapter pivot)
+- `redMarkerWipe()` → `audio/sfx/sfx_marker_squeak.wav` (punchline / forensic reversal)
+- `deskSlideTransition()` → `audio/sfx/sfx_paper_slide.wav` (new filing or exhibit on desk)
+- `whipPanCut()` → `audio/sfx/whip.wav` (fast kinetic jump across comparisons, `8–10` frames)
+- `shutterSnapCut()` → `audio/sfx/shutter-modern.wav` (cutting straight into daylight B-roll)
+
+## 4. Interactive Storytelling Components
+- **`CutoutStage.tsx`** (4 context-driven modes — replace repetitive static sticker drops):
+  - `z-depth-sandwich`: giant condensed word behind keyed cutout.
+  - `peel-reveal`: cover object slides away to expose hidden profit engine underneath.
+  - `stack-multiply`: 2–6 fanned copies stamping in for ratio claims (`4.1×`).
+  - `callout-pin`: cutout + curved `RedPenArrow` + `RedPenNote` pointers.
+- **`EvidenceHighlightCard.tsx`**: Archival 10-K / press excerpt with gentle optical settle and irregular `roughjs` marker sweeping **BEHIND** verified phrases (zero invented quotes).
+- **`ComparisonScaleBoard.tsx`**: Universal scale contrast (e.g., `80` tickets/boxes/coins/servers ticking in vs `1` slamming Signal Red card).
+- **`DeskCameraCanvas.tsx`**: Unbroken `2600×1480` archival graph-paper world where camera glides smoothly from Receipt → Chart → Cutout in one continuous shot (use **1–2 signature shots per episode**).
+
+## 5. Visual-Action ↔ Foley Pairing
+- Chart draw / line reveal → `audio/sfx/sfx_pen_scratch.wav`
+- Red pen circle / marker wipe → `audio/sfx/sfx_marker_squeak.wav`
+- Paper tear / exhibit reveal → `audio/sfx/paper_snap.wav`
+- Cutout slam / card hit → `audio/sfx/sfx_card_slap.wav`
+- Biggest 10-K twist → **`0.5s` BGM dip** + `audio/sfx/sub_drop.wav`
+
+## 6. Per-Episode Diversity Budget (EP05+)
+- `>= 3` distinct chart types (zero consecutive identical chart types)
+- `>= 2` tactile transition types (`TransitionSeries` or `BeatTransitionWrap`)
+- `>= 1` `EvidenceHighlightCard`
+- `>= 1` `CutoutStage` interactive choreography
+- `>= 1` `DeskCameraCanvas` continuous shot
