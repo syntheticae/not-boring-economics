@@ -107,14 +107,12 @@ export const RedPenWrap: React.FC<RedPenWrapProps> = ({
       return drawRoughPathsToStrings(gen, s1);
     }
     if (mode === "x-strike") {
-      // Bold corner-to-corner Sharpie X cross-out spanning 100% of the phrase + center slash
-      const x1 = gen.line(4, 6, 236, 74, { roughness: 1.9, bowing: 1.1, seed });
-      const x2 = gen.line(4, 74, 236, 6, { roughness: 2.0, bowing: 1.2, seed: seed + 11 });
-      const mid = gen.line(2, 42, 238, 38, { roughness: 1.5, bowing: 0.9, seed: seed + 23 });
+      // Clean thin 2-stroke marker X cross-out spanning corner-to-corner (NO 3rd middle bar!)
+      const x1 = gen.line(4, 6, 236, 74, { roughness: 1.4, bowing: 0.9, seed });
+      const x2 = gen.line(4, 74, 236, 6, { roughness: 1.4, bowing: 0.9, seed: seed + 11 });
       return [
         ...drawRoughPathsToStrings(gen, x1),
         ...drawRoughPathsToStrings(gen, x2),
-        ...drawRoughPathsToStrings(gen, mid),
       ];
     }
     return [];
@@ -190,9 +188,7 @@ export const RedPenWrap: React.FC<RedPenWrapProps> = ({
                 stroke={resolvedColor}
                 strokeWidth={
                   mode === "x-strike"
-                    ? i === 2
-                      ? strokeWidth * 0.72
-                      : strokeWidth
+                    ? strokeWidth
                     : i === 0
                       ? strokeWidth
                       : strokeWidth * 0.72

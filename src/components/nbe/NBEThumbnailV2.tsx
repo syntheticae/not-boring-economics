@@ -7,6 +7,9 @@ export const NBE_THUMBNAIL_V2_ARCHETYPES = [
   "VisualMetaphorHero",
   "ZineCollageDepth",
   "BigNumberDepthSandwich",
+  "MagazineZineCutout",
+  "RisographDuotoneMinimal",
+  "HalftoneEditorialCream",
 ] as const;
 
 export type NBEThumbnailV2Archetype = (typeof NBE_THUMBNAIL_V2_ARCHETYPES)[number];
@@ -32,6 +35,16 @@ export interface NBEThumbnailV2Props {
   fgX?: number;
   fgY?: number;
   fgRotateDeg?: number;
+  /** MagazineZineCutout left-column teasers (max 3 short pairs) */
+  teasers?: { big: string; small: string; color?: string }[];
+  /** RisographDuotoneMinimal left/right flanking words */
+  leftWord?: string;
+  rightWord?: string;
+  /** HalftoneEditorialCream 3-tier copy + bottom-left masking tape tag */
+  eyebrow?: string;
+  titleLines?: [string, string];
+  deck?: string;
+  tapeLabel?: string;
 }
 
 /**
@@ -55,9 +68,335 @@ export const NBEThumbnailV2: React.FC<NBEThumbnailV2Props> = ({
   fgX,
   fgY,
   fgRotateDeg = -3,
+  teasers,
+  leftWord = "$1.50",
+  rightWord = "$5.3B?",
+  eyebrow,
+  titleLines,
+  deck,
+  tapeLabel,
 }) => {
   const words = headline.trim().split(/\s+/).filter(Boolean).slice(0, 4);
   const fullHeadline = words.join(" ").toUpperCase();
+
+  if (archetype === "MagazineZineCutout") {
+    // Raw mixed-media crumpled-paper magazine cover (inspired by Dana White UFC collage)
+    const singleMasthead = (headline || "COSTCO").trim().toUpperCase();
+    const mastFit = fitText({
+      fontFamily: NBE_FONTS.condensed,
+      text: singleMasthead,
+      withinWidth: 1120,
+    });
+    const mastSize = Math.max(168, Math.min(276, Math.round(mastFit.fontSize)));
+
+    return (
+      <AbsoluteFill style={{ backgroundColor: "#F2EFE9", overflow: "hidden" }}>
+        {/* Fine magazine halftone + subtle paper creases */}
+        <AbsoluteFill
+          style={{
+            backgroundImage:
+              "radial-gradient(rgba(17,19,22,0.12) 1.25px, transparent 1.25px), linear-gradient(128deg, rgba(255,255,255,0.6) 0%, rgba(17,19,22,0.03) 34%, rgba(255,255,255,0.45) 56%, rgba(17,19,22,0.04) 100%)",
+            backgroundSize: "9px 9px, 100% 100%",
+          }}
+        />
+        {/* Faint top-right editorial magazine barcode accent (clear of giant masthead & bottom-right badge) */}
+        <div
+          style={{
+            position: "absolute",
+            right: 40,
+            top: 32,
+            display: "flex",
+            gap: 2.5,
+            height: 46,
+            opacity: 0.36,
+            zIndex: 2,
+          }}
+        >
+          {[3, 1, 2, 4, 1, 2, 1, 3, 2, 1, 3, 1, 2, 1, 4, 1, 2].map((bw, i) => (
+            <div key={i} style={{ width: bw * 1.8, backgroundColor: i % 2 === 0 ? "#111316" : "transparent" }} />
+          ))}
+        </div>
+
+        {/* Z-LAYER 1: GIANT bold Signal Red SINGLE-LINE magazine masthead BEHIND the crumpled-paper hero! */}
+        <div
+          style={{
+            position: "absolute",
+            left: 24,
+            right: 24,
+            top: -12,
+            display: "flex",
+            justifyContent: "center",
+            zIndex: 1,
+            pointerEvents: "none",
+          }}
+        >
+          <span
+            style={{
+              fontFamily: NBE_FONTS.condensed,
+              fontSize: mastSize,
+              fontWeight: 700,
+              lineHeight: 0.88,
+              letterSpacing: 14,
+              color: accentColor,
+              whiteSpace: "nowrap",
+              textShadow: "4px 6px 0 rgba(17,19,22,0.12)",
+            }}
+          >
+            {singleMasthead}
+          </span>
+        </div>
+
+        {/* Left-margin stacked magazine teaser callouts (clean pure halftone paper behind!) */}
+        <div
+          style={{
+            position: "absolute",
+            left: 48,
+            top: 266,
+            width: 320,
+            display: "flex",
+            flexDirection: "column",
+            gap: 30,
+            zIndex: 2,
+          }}
+        >
+          {(teasers ?? []).slice(0, 3).map((t, i) => (
+            <div key={i} style={{ display: "flex", flexDirection: "column" }}>
+              <span
+                style={{
+                  fontFamily: NBE_FONTS.condensed,
+                  fontSize: 66,
+                  fontWeight: 700,
+                  lineHeight: 0.88,
+                  color: t.color ?? (i === 0 ? "#0D8A9E" : i === 2 ? accentColor : "#111316"),
+                }}
+              >
+                {t.big}
+              </span>
+              <span
+                style={{
+                  fontFamily: NBE_FONTS.condensed,
+                  fontSize: 28,
+                  fontWeight: 700,
+                  letterSpacing: 0.8,
+                  lineHeight: 1.0,
+                  color: "#111316",
+                  marginTop: 4,
+                }}
+              >
+                {t.small}
+              </span>
+            </div>
+          ))}
+        </div>
+
+        {/* Z-LAYER 2: Keyed crumpled white torn-paper hero overlapping IN FRONT of giant red masthead! */}
+        {foregroundCutoutSrc && (
+          <Img
+            src={staticFile(foregroundCutoutSrc)}
+            style={{
+              position: "absolute",
+              left: fgX ?? 340,
+              top: fgY ?? 52,
+              width: fgWidth ?? 730,
+              transform: `rotate(${fgRotateDeg}deg)`,
+              filter: "drop-shadow(0 28px 42px rgba(17,19,22,0.34))",
+              zIndex: 2,
+            }}
+          />
+        )}
+
+        {/* Z-LAYER 3: Playful hand-drawn editorial marker doodles + crisp subtle magazine crease sheen */}
+        <svg
+          width={1280}
+          height={720}
+          viewBox="0 0 1280 720"
+          style={{ position: "absolute", inset: 0, pointerEvents: "none", zIndex: 3 }}
+        >
+          {/* Neon-teal + black lightning bolt top-left */}
+          <path
+            d="M 272 94 L 318 68 L 304 102 L 344 96 L 294 134 L 306 106 Z"
+            fill="none"
+            stroke="#111316"
+            strokeWidth={7}
+            strokeLinejoin="round"
+          />
+          <path
+            d="M 274 96 L 320 70 L 306 104 L 346 98 L 296 136 L 308 108 Z"
+            fill="none"
+            stroke="#00C896"
+            strokeWidth={3.5}
+            strokeLinejoin="round"
+          />
+          {/* Red marker crown accent top-right */}
+          <path
+            d="M 1030 148 L 1054 110 L 1080 140 L 1112 104 L 1126 154 Z"
+            fill="none"
+            stroke={accentColor}
+            strokeWidth={6}
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+          {/* Tiny red marker loop left-mid */}
+          <path
+            d="M 294 316 C 322 292, 344 334, 312 346 C 282 356, 276 320, 318 312 C 346 308, 340 342, 304 332"
+            fill="none"
+            stroke={accentColor}
+            strokeWidth={4.5}
+            strokeLinecap="round"
+          />
+          {/* Subtle diagonal glossy magazine wrap highlight */}
+          <polygon points="940,0 1055,0 640,720 535,720" fill="rgba(255,255,255,0.12)" />
+        </svg>
+      </AbsoluteFill>
+    );
+  }
+
+  if (archetype === "RisographDuotoneMinimal") {
+    // Iconic minimal vermilion red poster + coarse halftone centerpiece (inspired by Alif Mahmud "egg / chicken?")
+    return (
+      <AbsoluteFill style={{ backgroundColor: "#E63218", overflow: "hidden" }}>
+        {primaryImageSrc && (
+          <Img
+            src={staticFile(primaryImageSrc)}
+            style={{ width: "100%", height: "100%", objectFit: "cover" }}
+          />
+        )}
+        {/* Strictly 2 clean bold white sans-serif flanking words — zero clutter, zero boxes! */}
+        <div
+          style={{
+            position: "absolute",
+            left: 58,
+            top: 256,
+            fontFamily: NBE_FONTS.body,
+            fontSize: 94,
+            fontWeight: 700,
+            letterSpacing: -3.5,
+            lineHeight: 0.95,
+            color: "#FFFFFF",
+            textShadow: "0 4px 18px rgba(17,19,22,0.18)",
+          }}
+        >
+          {leftWord}
+        </div>
+        <div
+          style={{
+            position: "absolute",
+            right: 52,
+            top: 256,
+            fontFamily: NBE_FONTS.body,
+            fontSize: 94,
+            fontWeight: 700,
+            letterSpacing: -3.5,
+            lineHeight: 0.95,
+            color: "#FFFFFF",
+            textAlign: "right",
+            textShadow: "0 4px 18px rgba(17,19,22,0.18)",
+          }}
+        >
+          {rightWord}
+        </div>
+      </AbsoluteFill>
+    );
+  }
+
+  if (archetype === "HalftoneEditorialCream") {
+    // Bright archival cream 3-tier editorial cover (inspired by "The Evolution of Diversification" on light paper!)
+    const [t1, t2] = titleLines ?? ["THE COSTCO", "PROFIT TRAP"];
+    return (
+      <AbsoluteFill style={{ backgroundColor: "#F5F1E8", overflow: "hidden" }}>
+        {primaryImageSrc && (
+          <Img
+            src={staticFile(primaryImageSrc)}
+            style={{ width: "100%", height: "100%", objectFit: "cover" }}
+          />
+        )}
+        {/* Gentle right-half cream clarity boost so typography hits 13:1+ contrast */}
+        <AbsoluteFill
+          style={{
+            background:
+              "linear-gradient(90deg, rgba(245,241,232,0.0) 0%, rgba(245,241,232,0.0) 41%, rgba(245,241,232,0.72) 55%, rgba(245,241,232,0.58) 100%)",
+            pointerEvents: "none",
+          }}
+        />
+        {/* Clean 3-tier editorial right-side typography */}
+        <div
+          style={{
+            position: "absolute",
+            left: 556,
+            right: 48,
+            top: 158,
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "flex-start",
+          }}
+        >
+          {eyebrow && (
+            <div
+              style={{
+                fontFamily: NBE_FONTS.condensed,
+                fontSize: 44,
+                fontWeight: 700,
+                letterSpacing: 0.8,
+                lineHeight: 1.0,
+                color: "#111316",
+                marginBottom: 8,
+              }}
+            >
+              {eyebrow}
+            </div>
+          )}
+          <div
+            style={{
+              fontFamily: NBE_FONTS.condensed,
+              fontSize: 124,
+              fontWeight: 700,
+              letterSpacing: -1.5,
+              lineHeight: 0.88,
+              color: accentColor,
+              textTransform: "uppercase",
+            }}
+          >
+            <div>{t1}</div>
+            <div>{t2}</div>
+          </div>
+          {deck && (
+            <div
+              style={{
+                fontFamily: NBE_FONTS.serif,
+                fontStyle: "italic",
+                fontSize: 38,
+                fontWeight: 600,
+                lineHeight: 1.18,
+                color: "#2A2A2A",
+                marginTop: 18,
+                maxWidth: 620,
+              }}
+            >
+              {deck}
+            </div>
+          )}
+        </div>
+        {/* Crisp label placed dead-center inside bottom-left tilted masking-tape strip */}
+        {tapeLabel && (
+          <div
+            style={{
+              position: "absolute",
+              left: 112,
+              top: 590,
+              fontFamily: NBE_FONTS.serif,
+              fontSize: 30,
+              fontWeight: 800,
+              color: "#111316",
+              transform: "rotate(7.8deg)",
+              letterSpacing: -0.4,
+            }}
+          >
+            {tapeLabel}
+          </div>
+        )}
+      </AbsoluteFill>
+    );
+  }
 
   if (archetype === "VisualMetaphorHero") {
     const fitted = fitText({

@@ -22,7 +22,7 @@ export const NBELogoV3SignalRed: React.FC = () => {
     >
       {/* Tactile Nano Banana Signal Red zine + 3D vinyl stickers background (scaled gently so stickers peek in circular crop too!) */}
       <Img
-        src={staticFile("media/brand/brand_logo_bg_red_nano.jpg")}
+        src={staticFile("media/brand/brand_logo_bg_red_v4_nano.jpg")}
         style={{
           position: "absolute",
           inset: 0,
@@ -38,12 +38,12 @@ export const NBELogoV3SignalRed: React.FC = () => {
           position: "absolute",
           inset: 0,
           background:
-            "radial-gradient(ellipse 46% 28% at 50% 50%, rgba(196,29,22,0.82) 0%, rgba(196,29,22,0) 100%)",
+            "radial-gradient(ellipse 46% 26% at 50% 50%, rgba(196,29,22,0.72) 0%, rgba(196,29,22,0) 100%)",
           pointerEvents: "none",
         }}
       />
 
-      {/* Full Wordmark Lockup (Opsi 2: NOT BORING crossed out, ECONOMICS clean!) */}
+      {/* Full Wordmark Lockup (Opsi 2: NOT BORING with thin clean X, ECONOMICS clean!) */}
       <div
         style={{
           position: "relative",
@@ -56,7 +56,7 @@ export const NBELogoV3SignalRed: React.FC = () => {
           marginTop: 8,
         }}
       >
-        {/* Top tilted warm-white sticker slip: NOT BORING crossed out with red marker X-slash */}
+        {/* Top tilted warm-white sticker slip: NOT BORING crossed out with thin legible red X */}
         <div
           style={{
             backgroundColor: "#FAFAF7",
@@ -81,7 +81,7 @@ export const NBELogoV3SignalRed: React.FC = () => {
               mode="x-strike"
               startFrame={-999}
               color={NBE_COLORS.red}
-              strokeWidth={12}
+              strokeWidth={7.5}
               padX={8}
               padY={6}
               seed={19}
@@ -136,7 +136,7 @@ export const NBELogoV3EditorialDirect: React.FC = () => {
       }}
     >
       <Img
-        src={staticFile("media/brand/brand_logo_bg_red_nano.jpg")}
+        src={staticFile("media/brand/brand_logo_bg_red_v4_nano.jpg")}
         style={{
           position: "absolute",
           inset: 0,
@@ -151,7 +151,7 @@ export const NBELogoV3EditorialDirect: React.FC = () => {
           position: "absolute",
           inset: 0,
           background:
-            "radial-gradient(ellipse 46% 28% at 50% 50%, rgba(155,16,12,0.78) 0%, rgba(155,16,12,0) 100%)",
+            "radial-gradient(ellipse 46% 26% at 50% 50%, rgba(155,16,12,0.72) 0%, rgba(155,16,12,0) 100%)",
           pointerEvents: "none",
         }}
       />
@@ -189,22 +189,12 @@ export const NBELogoV3EditorialDirect: React.FC = () => {
               mode="x-strike"
               startFrame={-999}
               color="#111316"
-              strokeWidth={15}
+              strokeWidth={8.5}
               padX={8}
               padY={6}
               seed={31}
             >
-              <RedPenWrap
-                mode="strike"
-                startFrame={-999}
-                color="#FFD43B"
-                strokeWidth={9}
-                padX={6}
-                padY={2}
-                seed={7}
-              >
-                NOT BORING
-              </RedPenWrap>
+              NOT BORING
             </RedPenWrap>
           </span>
         </div>
@@ -245,7 +235,7 @@ export const NBEBannerYouTube: React.FC = () => {
   return (
     <AbsoluteFill style={{ backgroundColor: "#F5F0E6", overflow: "hidden" }}>
       <Img
-        src={staticFile("media/brand/brand_banner_art_nano.jpg")}
+        src={staticFile("media/brand/brand_banner_art_v4_nano.jpg")}
         style={{
           position: "absolute",
           inset: 0,
@@ -296,7 +286,7 @@ export const NBEBannerYouTube: React.FC = () => {
           THE HIDDEN MECHANICS OF MONEY
         </div>
 
-        {/* Opsi 2 Two-Strip Lockup: NOT BORING (X-crossed!) + ECONOMICS (clean!) */}
+        {/* Opsi 2 Two-Strip Lockup: NOT BORING (thin clean X!) + ECONOMICS (clean!) */}
         <div style={{ display: "flex", alignItems: "center", gap: 22 }}>
           <div
             style={{
@@ -322,8 +312,8 @@ export const NBEBannerYouTube: React.FC = () => {
                 mode="x-strike"
                 startFrame={-999}
                 color={NBE_COLORS.red}
-                strokeWidth={11}
-                padX={12}
+                strokeWidth={6.5}
+                padX={8}
                 padY={4}
                 seed={19}
               >
@@ -382,7 +372,7 @@ export const NBEBannerFacebook: React.FC = () => {
   return (
     <AbsoluteFill style={{ backgroundColor: "#F5F0E6", overflow: "hidden" }}>
       <Img
-        src={staticFile("media/brand/brand_banner_art_nano.jpg")}
+        src={staticFile("media/brand/brand_banner_art_v4_nano.jpg")}
         style={{
           position: "absolute",
           inset: 0,
@@ -455,8 +445,8 @@ export const NBEBannerFacebook: React.FC = () => {
                 mode="x-strike"
                 startFrame={-999}
                 color={NBE_COLORS.red}
-                strokeWidth={9}
-                padX={9}
+                strokeWidth={5}
+                padX={6}
                 padY={3}
                 seed={19}
               >

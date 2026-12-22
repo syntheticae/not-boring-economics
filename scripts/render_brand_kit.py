@@ -77,8 +77,8 @@ def make_safe_zone_qa(logos: list[tuple[str, Path]], yt_p: Path, fb_p: Path, qa_
 
 
 def main() -> None:
-    l1 = BRAND_DIR / "NBE_Logo_v3_SignalRed.png"
-    l2 = BRAND_DIR / "NBE_Logo_v3_EditorialDirect.png"
+    l1 = BRAND_DIR / "NBE_Logo_v4_SignalRed.png"
+    l2 = BRAND_DIR / "NBE_Logo_v4_EditorialDirect.png"
     yt = BRAND_DIR / "NBE_Banner_YouTube_2560x1440.png"
     fb = BRAND_DIR / "NBE_Banner_Facebook_1640x624.png"
 
@@ -87,9 +87,9 @@ def main() -> None:
     render_still("NBEBannerYouTube", yt)
     render_still("NBEBannerFacebook", fb)
 
-    qa = OUT / "brand_qa_v3.jpg"
+    qa = OUT / "brand_qa_v4.jpg"
     make_safe_zone_qa(
-        [("Signal Red Slip (Primary)", l1), ("Signal Red Direct (Variant B)", l2)],
+        [("Signal Red Slip v4 (Primary)", l1), ("Signal Red Direct v4 (Variant B)", l2)],
         yt,
         fb,
         qa,

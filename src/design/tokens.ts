@@ -8,6 +8,10 @@ const { fontFamily: serifFont } = loadFraunces("normal", {
   weights: ["600", "700", "800"],
   subsets: ["latin"],
 });
+loadFraunces("italic", {
+  weights: ["600"],
+  subsets: ["latin"],
+});
 const { fontFamily: bodyFont } = loadInter("normal", {
   weights: ["400", "500", "600", "700"],
   subsets: ["latin"],
