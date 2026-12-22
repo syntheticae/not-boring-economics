@@ -1,4 +1,7 @@
-"""Render Blueprint Earth Brand Identity Kit (1:1 Logo, YouTube 2560x1440 Banner, Facebook 1640x624 Cover) + QA sheet."""
+"""Render Not Boring Economics Brand Identity Kit v2
+(3 solid-anchor 1:1 logos + YouTube 2560x1440 Banner + Facebook 1640x624 Cover) + Dark/Light QA sheet.
+Tests circular crop legibility at 140px, 64px, 40px, and 28px.
+"""
 
 from __future__ import annotations
 
@@ -34,68 +37,69 @@ def _circle_crop(img: Image.Image, size: int) -> Image.Image:
     return im
 
 
-def make_safe_zone_qa(logo_a: Path, logo_b: Path, yt_p: Path, fb_p: Path, qa_out: Path) -> None:
+def make_safe_zone_qa(logos: list[tuple[str, Path]], yt_p: Path, fb_p: Path, qa_out: Path) -> None:
     yt = Image.open(yt_p).convert("RGB")
     draw_yt = ImageDraw.Draw(yt)
-    draw_yt.rectangle([507, 508, 2053, 931], outline=(217, 30, 54), width=6)
+    draw_yt.rectangle([507, 508, 2053, 931], outline=(215, 38, 30), width=6)
     yt_small = yt.resize((1280, 720), Image.Resampling.LANCZOS)
 
     fb = Image.open(fb_p).convert("RGB")
     draw_fb = ImageDraw.Draw(fb)
-    draw_fb.ellipse([48, 360, 290, 602], outline=(217, 30, 54), width=6)
+    draw_fb.ellipse([48, 360, 290, 602], outline=(215, 38, 30), width=6)
     fb_small = fb.resize((1280, 487), Image.Resampling.LANCZOS)
 
-    la = Image.open(logo_a).convert("RGB")
-    lb = Image.open(logo_b).convert("RGB")
-
-    # Bottom QA strip: Left half Dark UI (#0F0F0F), Right half Light UI (#FFFFFF) with circular crops
-    canvas = Image.new("RGB", (1280, 1760), (15, 15, 15))
+    row_h = 224
+    total_h = 720 + 16 + 487 + 16 + len(logos) * row_h + 24
+    canvas = Image.new("RGB", (1280, total_h), (15, 15, 15))
     canvas.paste(yt_small, (0, 0))
     canvas.paste(fb_small, (0, 736))
 
-    # Draw light-mode test background on right half of bottom section
-    ImageDraw.Draw(canvas).rectangle([640, 1236, 1280, 1760], fill=(255, 255, 255))
+    y_start = 736 + 487 + 16
+    ImageDraw.Draw(canvas).rectangle([640, y_start, 1280, total_h], fill=(255, 255, 255))
 
-    # Row 1 (y=1266): Option A (Navy Tile) on Dark (left) and Light (right)
-    for base_x in (40, 680):
-        canvas.paste(la.resize((210, 210), Image.Resampling.LANCZOS), (base_x, 1266))
-        c140 = _circle_crop(la, 140)
-        canvas.paste(c140, (base_x + 240, 1301), c140)
-        c64 = _circle_crop(la, 64)
-        canvas.paste(c64, (base_x + 410, 1339), c64)
-        c40 = _circle_crop(la, 40)
-        canvas.paste(c40, (base_x + 500, 1351), c40)
-
-    # Row 2 (y=1510): Option B (Cream Paper Twin) on Dark (left) and Light (right)
-    for base_x in (40, 680):
-        canvas.paste(lb.resize((210, 210), Image.Resampling.LANCZOS), (base_x, 1510))
-        c140 = _circle_crop(lb, 140)
-        canvas.paste(c140, (base_x + 240, 1545), c140)
-        c64 = _circle_crop(lb, 64)
-        canvas.paste(c64, (base_x + 410, 1583), c64)
-        c40 = _circle_crop(lb, 40)
-        canvas.paste(c40, (base_x + 500, 1595), c40)
+    for r_idx, (label, path) in enumerate(logos):
+        im = Image.open(path).convert("RGB")
+        ry = y_start + 12 + r_idx * row_h
+        for base_x, txt_color in ((32, (240, 240, 240)), (672, (20, 20, 20))):
+            draw = ImageDraw.Draw(canvas)
+            draw.text((base_x, ry), label, fill=txt_color)
+            canvas.paste(im.resize((176, 176), Image.Resampling.LANCZOS), (base_x, ry + 20))
+            x_cur = base_x + 204
+            for sz in (140, 64, 40, 28):
+                c = _circle_crop(im, sz)
+                cy = ry + 20 + (176 - sz) // 2
+                canvas.paste(c, (x_cur, cy), c)
+                draw.text((x_cur, cy + sz + 4), f"{sz}px", fill=txt_color)
+                x_cur += sz + 22
 
     qa_out.parent.mkdir(parents=True, exist_ok=True)
     canvas.save(qa_out, quality=92)
 
 
 def main() -> None:
-    logo_a = BRAND_DIR / "NBE_Logo_A_Receipt.png"
-    logo_b = BRAND_DIR / "NBE_Logo_B_Monogram.png"
+    l1 = BRAND_DIR / "NBE_Logo_v2_Obsidian.png"
+    l2 = BRAND_DIR / "NBE_Logo_v2_SignalRed.png"
+    l3 = BRAND_DIR / "NBE_Logo_v2_MoneyForest.png"
     yt = BRAND_DIR / "NBE_Banner_YouTube_2560x1440.png"
     fb = BRAND_DIR / "NBE_Banner_Facebook_1640x624.png"
 
-    render_still("NBELogoA", logo_a)
-    render_still("NBELogoB", logo_b)
+    render_still("NBELogoV2Obsidian", l1)
+    render_still("NBELogoV2SignalRed", l2)
+    render_still("NBELogoV2MoneyForest", l3)
     render_still("NBEBannerYouTube", yt)
     render_still("NBEBannerFacebook", fb)
 
-    qa = OUT / "brand_qa_preview.jpg"
-    make_safe_zone_qa(logo_a, logo_b, yt, fb, qa)
+    qa = OUT / "brand_qa_v2.jpg"
+    make_safe_zone_qa(
+        [("Obsidian Ink (#111316)", l1), ("Signal Red (#D7261E)", l2), ("Money Forest (#0D3B2E)", l3)],
+        yt,
+        fb,
+        qa,
+    )
     print(json.dumps({
-        "logoAReceipt": str(logo_a),
-        "logoBMonogram": str(logo_b),
+        "logoObsidian": str(l1),
+        "logoSignalRed": str(l2),
+        "logoMoneyForest": str(l3),
         "youtubeBanner": str(yt),
         "facebookBanner": str(fb),
         "qaPreview": str(qa),

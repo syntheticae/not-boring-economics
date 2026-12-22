@@ -1,0 +1,832 @@
+{
+  "model": "base.en",
+  "language": "en",
+  "duration": 55.262,
+  "words": [
+    {
+      "word": "This",
+      "start": 0.0,
+      "end": 0.2
+    },
+    {
+      "word": "single",
+      "start": 0.2,
+      "end": 0.68
+    },
+    {
+      "word": "warehouse",
+      "start": 0.68,
+      "end": 1.04
+    },
+    {
+      "word": "receipt",
+      "start": 1.04,
+      "end": 1.38
+    },
+    {
+      "word": "explains",
+      "start": 1.38,
+      "end": 2.04
+    },
+    {
+      "word": "a",
+      "start": 2.04,
+      "end": 2.26
+    },
+    {
+      "word": "$275",
+      "start": 2.26,
+      "end": 2.8
+    },
+    {
+      "word": "billion",
+      "start": 2.8,
+      "end": 4.3
+    },
+    {
+      "word": "empire.",
+      "start": 4.3,
+      "end": 4.94
+    },
+    {
+      "word": "Line",
+      "start": 5.38,
+      "end": 5.5
+    },
+    {
+      "word": "1",
+      "start": 5.5,
+      "end": 5.76
+    },
+    {
+      "word": "is",
+      "start": 5.76,
+      "end": 6.1
+    },
+    {
+      "word": "a",
+      "start": 6.1,
+      "end": 6.12
+    },
+    {
+      "word": "hot",
+      "start": 6.12,
+      "end": 6.26
+    },
+    {
+      "word": "dog",
+      "start": 6.26,
+      "end": 6.48
+    },
+    {
+      "word": "and",
+      "start": 6.48,
+      "end": 6.6
+    },
+    {
+      "word": "soda",
+      "start": 6.6,
+      "end": 6.74
+    },
+    {
+      "word": "for",
+      "start": 6.74,
+      "end": 6.98
+    },
+    {
+      "word": "$1",
+      "start": 6.98,
+      "end": 7.2
+    },
+    {
+      "word": ".50,",
+      "start": 7.2,
+      "end": 7.58
+    },
+    {
+      "word": "same",
+      "start": 7.76,
+      "end": 8.0
+    },
+    {
+      "word": "price",
+      "start": 8.0,
+      "end": 8.32
+    },
+    {
+      "word": "since",
+      "start": 8.32,
+      "end": 8.6
+    },
+    {
+      "word": "1985.",
+      "start": 8.6,
+      "end": 9.1
+    },
+    {
+      "word": "Line",
+      "start": 9.78,
+      "end": 9.82
+    },
+    {
+      "word": "2",
+      "start": 9.82,
+      "end": 10.08
+    },
+    {
+      "word": "is",
+      "start": 10.08,
+      "end": 10.22
+    },
+    {
+      "word": "a",
+      "start": 10.22,
+      "end": 10.3
+    },
+    {
+      "word": "whole",
+      "start": 10.3,
+      "end": 10.42
+    },
+    {
+      "word": "rotisserie",
+      "start": 10.42,
+      "end": 10.82
+    },
+    {
+      "word": "chicken",
+      "start": 10.82,
+      "end": 11.04
+    },
+    {
+      "word": "for",
+      "start": 11.04,
+      "end": 11.28
+    },
+    {
+      "word": "$4",
+      "start": 11.28,
+      "end": 11.48
+    },
+    {
+      "word": ".99,",
+      "start": 11.48,
+      "end": 11.84
+    },
+    {
+      "word": "barely",
+      "start": 12.36,
+      "end": 12.36
+    },
+    {
+      "word": "breaking",
+      "start": 12.36,
+      "end": 12.92
+    },
+    {
+      "word": "even.",
+      "start": 12.92,
+      "end": 13.16
+    },
+    {
+      "word": "And",
+      "start": 13.58,
+      "end": 13.64
+    },
+    {
+      "word": "if",
+      "start": 13.64,
+      "end": 13.72
+    },
+    {
+      "word": "you",
+      "start": 13.72,
+      "end": 13.82
+    },
+    {
+      "word": "stop",
+      "start": 13.82,
+      "end": 14.0
+    },
+    {
+      "word": "reading",
+      "start": 14.0,
+      "end": 14.2
+    },
+    {
+      "word": "there,",
+      "start": 14.2,
+      "end": 14.48
+    },
+    {
+      "word": "you",
+      "start": 14.66,
+      "end": 14.72
+    },
+    {
+      "word": "completely",
+      "start": 14.72,
+      "end": 15.14
+    },
+    {
+      "word": "fall",
+      "start": 15.14,
+      "end": 15.7
+    },
+    {
+      "word": "for",
+      "start": 15.7,
+      "end": 15.9
+    },
+    {
+      "word": "the",
+      "start": 15.9,
+      "end": 15.98
+    },
+    {
+      "word": "illusion,",
+      "start": 15.98,
+      "end": 16.12
+    },
+    {
+      "word": "because",
+      "start": 16.86,
+      "end": 16.86
+    },
+    {
+      "word": "Line",
+      "start": 16.86,
+      "end": 17.04
+    },
+    {
+      "word": "3",
+      "start": 17.04,
+      "end": 17.36
+    },
+    {
+      "word": "is",
+      "start": 17.36,
+      "end": 17.68
+    },
+    {
+      "word": "the",
+      "start": 17.68,
+      "end": 17.82
+    },
+    {
+      "word": "real",
+      "start": 17.82,
+      "end": 18.0
+    },
+    {
+      "word": "money",
+      "start": 18.0,
+      "end": 18.3
+    },
+    {
+      "word": "machine,",
+      "start": 18.3,
+      "end": 18.64
+    },
+    {
+      "word": "$65",
+      "start": 18.92,
+      "end": 19.52
+    },
+    {
+      "word": "a",
+      "start": 19.52,
+      "end": 20.26
+    },
+    {
+      "word": "year",
+      "start": 20.26,
+      "end": 20.42
+    },
+    {
+      "word": "just",
+      "start": 20.42,
+      "end": 20.8
+    },
+    {
+      "word": "to",
+      "start": 20.8,
+      "end": 20.98
+    },
+    {
+      "word": "walk",
+      "start": 20.98,
+      "end": 21.12
+    },
+    {
+      "word": "through",
+      "start": 21.12,
+      "end": 21.32
+    },
+    {
+      "word": "the",
+      "start": 21.32,
+      "end": 21.4
+    },
+    {
+      "word": "front",
+      "start": 21.4,
+      "end": 21.56
+    },
+    {
+      "word": "door.",
+      "start": 21.56,
+      "end": 21.76
+    },
+    {
+      "word": "Here",
+      "start": 22.28,
+      "end": 22.28
+    },
+    {
+      "word": "is",
+      "start": 22.28,
+      "end": 22.48
+    },
+    {
+      "word": "the",
+      "start": 22.48,
+      "end": 22.6
+    },
+    {
+      "word": "Wild",
+      "start": 22.6,
+      "end": 22.82
+    },
+    {
+      "word": "Math",
+      "start": 22.82,
+      "end": 23.04
+    },
+    {
+      "word": "straight",
+      "start": 23.04,
+      "end": 23.34
+    },
+    {
+      "word": "from",
+      "start": 23.34,
+      "end": 23.6
+    },
+    {
+      "word": "Costco's",
+      "start": 23.6,
+      "end": 23.8
+    },
+    {
+      "word": "2025",
+      "start": 23.8,
+      "end": 24.62
+    },
+    {
+      "word": "Form",
+      "start": 24.62,
+      "end": 24.9
+    },
+    {
+      "word": "10K.",
+      "start": 24.9,
+      "end": 25.36
+    },
+    {
+      "word": "They",
+      "start": 25.66,
+      "end": 25.82
+    },
+    {
+      "word": "sold",
+      "start": 25.82,
+      "end": 25.92
+    },
+    {
+      "word": "$270",
+      "start": 25.92,
+      "end": 26.4
+    },
+    {
+      "word": "billion",
+      "start": 26.4,
+      "end": 27.08
+    },
+    {
+      "word": "of",
+      "start": 27.08,
+      "end": 27.58
+    },
+    {
+      "word": "bookmarking",
+      "start": 27.58,
+      "end": 28.08
+    },
+    {
+      "word": "dice.",
+      "start": 28.08,
+      "end": 28.22
+    },
+    {
+      "word": "After",
+      "start": 28.22,
+      "end": 28.84
+    },
+    {
+      "word": "buying",
+      "start": 28.84,
+      "end": 29.06
+    },
+    {
+      "word": "the",
+      "start": 29.06,
+      "end": 29.18
+    },
+    {
+      "word": "goods",
+      "start": 29.18,
+      "end": 29.38
+    },
+    {
+      "word": "and",
+      "start": 29.38,
+      "end": 29.6
+    },
+    {
+      "word": "paying",
+      "start": 29.6,
+      "end": 29.8
+    },
+    {
+      "word": "every",
+      "start": 29.8,
+      "end": 30.16
+    },
+    {
+      "word": "warehouse",
+      "start": 30.16,
+      "end": 30.54
+    },
+    {
+      "word": "worker,",
+      "start": 30.54,
+      "end": 30.84
+    },
+    {
+      "word": "retail",
+      "start": 31.08,
+      "end": 31.3
+    },
+    {
+      "word": "operations",
+      "start": 31.3,
+      "end": 31.8
+    },
+    {
+      "word": "kept",
+      "start": 31.8,
+      "end": 32.1
+    },
+    {
+      "word": "just",
+      "start": 32.1,
+      "end": 32.36
+    },
+    {
+      "word": "$5",
+      "start": 32.36,
+      "end": 32.72
+    },
+    {
+      "word": ".06",
+      "start": 32.72,
+      "end": 33.3
+    },
+    {
+      "word": "billion.",
+      "start": 33.3,
+      "end": 33.82
+    },
+    {
+      "word": "That",
+      "start": 34.6,
+      "end": 34.78
+    },
+    {
+      "word": "is",
+      "start": 34.78,
+      "end": 34.9
+    },
+    {
+      "word": "less",
+      "start": 34.9,
+      "end": 35.08
+    },
+    {
+      "word": "than",
+      "start": 35.08,
+      "end": 35.26
+    },
+    {
+      "word": "two",
+      "start": 35.26,
+      "end": 35.56
+    },
+    {
+      "word": "cents",
+      "start": 35.56,
+      "end": 35.92
+    },
+    {
+      "word": "on",
+      "start": 35.92,
+      "end": 36.16
+    },
+    {
+      "word": "every",
+      "start": 36.16,
+      "end": 36.48
+    },
+    {
+      "word": "dollar",
+      "start": 36.48,
+      "end": 37.04
+    },
+    {
+      "word": "sold.",
+      "start": 37.04,
+      "end": 37.26
+    },
+    {
+      "word": "Now",
+      "start": 37.76,
+      "end": 37.92
+    },
+    {
+      "word": "look",
+      "start": 37.92,
+      "end": 38.18
+    },
+    {
+      "word": "at",
+      "start": 38.18,
+      "end": 38.26
+    },
+    {
+      "word": "that",
+      "start": 38.26,
+      "end": 38.36
+    },
+    {
+      "word": "tiny",
+      "start": 38.36,
+      "end": 38.72
+    },
+    {
+      "word": "plastic",
+      "start": 38.72,
+      "end": 39.26
+    },
+    {
+      "word": "membership",
+      "start": 39.26,
+      "end": 39.66
+    },
+    {
+      "word": "card.",
+      "start": 39.66,
+      "end": 39.98
+    },
+    {
+      "word": "It",
+      "start": 40.4,
+      "end": 40.44
+    },
+    {
+      "word": "pulled",
+      "start": 40.44,
+      "end": 40.6
+    },
+    {
+      "word": "in",
+      "start": 40.6,
+      "end": 40.78
+    },
+    {
+      "word": "$5",
+      "start": 40.78,
+      "end": 41.12
+    },
+    {
+      "word": ".32",
+      "start": 41.12,
+      "end": 41.62
+    },
+    {
+      "word": "billion",
+      "start": 41.62,
+      "end": 42.22
+    },
+    {
+      "word": "in",
+      "start": 42.22,
+      "end": 42.84
+    },
+    {
+      "word": "fees",
+      "start": 42.84,
+      "end": 43.06
+    },
+    {
+      "word": "with",
+      "start": 43.06,
+      "end": 43.26
+    },
+    {
+      "word": "almost",
+      "start": 43.26,
+      "end": 43.52
+    },
+    {
+      "word": "zero",
+      "start": 43.52,
+      "end": 44.12
+    },
+    {
+      "word": "extra",
+      "start": 44.12,
+      "end": 44.44
+    },
+    {
+      "word": "cost.",
+      "start": 44.44,
+      "end": 44.96
+    },
+    {
+      "word": "Wait",
+      "start": 45.46,
+      "end": 45.48
+    },
+    {
+      "word": "a",
+      "start": 45.48,
+      "end": 45.54
+    },
+    {
+      "word": "second.",
+      "start": 45.54,
+      "end": 45.78
+    },
+    {
+      "word": "Over",
+      "start": 46.24,
+      "end": 46.24
+    },
+    {
+      "word": "half",
+      "start": 46.24,
+      "end": 46.6
+    },
+    {
+      "word": "of",
+      "start": 46.6,
+      "end": 46.76
+    },
+    {
+      "word": "Costco's",
+      "start": 46.76,
+      "end": 47.24
+    },
+    {
+      "word": "entire",
+      "start": 47.24,
+      "end": 47.52
+    },
+    {
+      "word": "operating",
+      "start": 47.52,
+      "end": 48.04
+    },
+    {
+      "word": "profit",
+      "start": 48.04,
+      "end": 48.4
+    },
+    {
+      "word": "came",
+      "start": 48.4,
+      "end": 48.62
+    },
+    {
+      "word": "from",
+      "start": 48.62,
+      "end": 48.82
+    },
+    {
+      "word": "a",
+      "start": 48.82,
+      "end": 48.9
+    },
+    {
+      "word": "card",
+      "start": 48.9,
+      "end": 49.06
+    },
+    {
+      "word": "you",
+      "start": 49.06,
+      "end": 49.26
+    },
+    {
+      "word": "bought",
+      "start": 49.26,
+      "end": 49.48
+    },
+    {
+      "word": "before",
+      "start": 49.48,
+      "end": 49.72
+    },
+    {
+      "word": "putting",
+      "start": 49.72,
+      "end": 50.22
+    },
+    {
+      "word": "one",
+      "start": 50.22,
+      "end": 50.5
+    },
+    {
+      "word": "item",
+      "start": 50.5,
+      "end": 50.92
+    },
+    {
+      "word": "in",
+      "start": 50.92,
+      "end": 51.2
+    },
+    {
+      "word": "your",
+      "start": 51.2,
+      "end": 51.32
+    },
+    {
+      "word": "card.",
+      "start": 51.32,
+      "end": 51.52
+    },
+    {
+      "word": "This",
+      "start": 51.88,
+      "end": 52.04
+    },
+    {
+      "word": "is",
+      "start": 52.04,
+      "end": 52.54
+    },
+    {
+      "word": "not",
+      "start": 52.54,
+      "end": 52.84
+    },
+    {
+      "word": "boring",
+      "start": 52.84,
+      "end": 53.1
+    },
+    {
+      "word": "economics.",
+      "start": 53.1,
+      "end": 53.34
+    },
+    {
+      "word": "Let's",
+      "start": 53.98,
+      "end": 54.24
+    },
+    {
+      "word": "out",
+      "start": 54.24,
+      "end": 54.34
+    },
+    {
+      "word": "at",
+      "start": 54.34,
+      "end": 54.44
+    },
+    {
+      "word": "the",
+      "start": 54.44,
+      "end": 54.52
+    },
+    {
+      "word": "receipt.",
+      "start": 54.52,
+      "end": 54.66
+    }
+  ]
+}

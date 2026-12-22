@@ -36,6 +36,163 @@ const AnimatedStroke: React.FC<{
   );
 };
 
+export interface RedPenWrapProps {
+  children: React.ReactNode;
+  mode?: "circle" | "underline" | "strike" | "highlighter";
+  startFrame?: number;
+  durationFrames?: number;
+  seed?: number;
+  color?: string;
+  strokeWidth?: number;
+  padX?: number;
+  padY?: number;
+  rotationDeg?: number;
+  display?: "inline-block" | "block" | "flex";
+  style?: React.CSSProperties;
+}
+
+/**
+ * DOM-anchored hand-drawn marker/pen annotation.
+ * Mathematically 0% miss rate: SVG locks directly to the wrapped child's bounding box.
+ */
+export const RedPenWrap: React.FC<RedPenWrapProps> = ({
+  children,
+  mode = "circle",
+  startFrame = -999,
+  durationFrames = 14,
+  seed = 7,
+  color,
+  strokeWidth = 4.5,
+  padX = 14,
+  padY = 8,
+  rotationDeg = -1.2,
+  display = "inline-block",
+  style,
+}) => {
+  const frame = useCurrentFrame();
+  const p =
+    startFrame <= -500
+      ? 1
+      : interpolate(frame, [startFrame, startFrame + durationFrames], [0, 1], {
+          extrapolateLeft: "clamp",
+          extrapolateRight: "clamp",
+          easing: Easing.out(Easing.cubic),
+        });
+
+  const resolvedColor =
+    color ?? (mode === "highlighter" ? "rgba(255, 212, 59, 0.58)" : NBE_COLORS.red);
+
+  const paths = useMemo(() => {
+    const gen = rough.generator();
+    if (mode === "circle") {
+      const e1 = gen.ellipse(120, 40, 232, 74, {
+        roughness: 1.8,
+        bowing: 1.4,
+        seed,
+      });
+      const e2 = gen.ellipse(121, 39, 236, 76, {
+        roughness: 2.2,
+        bowing: 1.7,
+        seed: seed + 17,
+      });
+      return [...drawRoughPathsToStrings(gen, e1), ...drawRoughPathsToStrings(gen, e2)];
+    }
+    if (mode === "underline") {
+      const l1 = gen.line(4, 71, 236, 68, { roughness: 1.8, bowing: 1.4, seed });
+      const l2 = gen.line(8, 75, 230, 72, { roughness: 2.2, bowing: 1.2, seed: seed + 13 });
+      return [...drawRoughPathsToStrings(gen, l1), ...drawRoughPathsToStrings(gen, l2)];
+    }
+    if (mode === "strike") {
+      const s1 = gen.line(4, 52, 236, 28, { roughness: 2.1, bowing: 1.5, seed });
+      return drawRoughPathsToStrings(gen, s1);
+    }
+    return [];
+  }, [mode, seed]);
+
+  return (
+    <span
+      style={{
+        position: "relative",
+        display,
+        ...style,
+      }}
+    >
+      {mode === "highlighter" && p > 0.005 && (
+        <span
+          aria-hidden
+          style={{
+            position: "absolute",
+            left: -Math.max(4, padX * 0.45),
+            right: -Math.max(4, padX * 0.45),
+            top: "10%",
+            bottom: "6%",
+            backgroundColor: resolvedColor,
+            borderRadius: "4px 7px 5px 6px",
+            transform: `rotate(${rotationDeg * 0.6}deg) scaleX(${p})`,
+            transformOrigin: "left center",
+            zIndex: 0,
+            pointerEvents: "none",
+          }}
+        />
+      )}
+      <span style={{ position: "relative", zIndex: 1, display: display === "flex" ? "flex" : "inline", width: display === "block" || display === "flex" ? "100%" : undefined }}>
+        {children}
+      </span>
+      {mode !== "highlighter" && p > 0.005 && (
+        <svg
+          viewBox="0 0 240 80"
+          preserveAspectRatio="none"
+          aria-hidden
+          style={
+            mode === "circle"
+              ? {
+                  position: "absolute",
+                  left: `calc(-16% - ${Math.round(padX * 0.4)}px)`,
+                  top: `calc(-22% - ${Math.round(padY * 0.5)}px)`,
+                  width: `calc(132% + ${Math.round(padX * 0.8)}px)`,
+                  height: `calc(144% + ${Math.round(padY)}px)`,
+                  transform: `rotate(${rotationDeg}deg)`,
+                  pointerEvents: "none",
+                  overflow: "visible",
+                  zIndex: 2,
+                }
+              : {
+                  position: "absolute",
+                  left: -padX,
+                  top: -padY,
+                  width: `calc(100% + ${padX * 2}px)`,
+                  height: `calc(100% + ${padY * 2}px)`,
+                  pointerEvents: "none",
+                  overflow: "visible",
+                  zIndex: 2,
+                }
+          }
+        >
+          {paths.map((d, i) => {
+            const segStart = (i / Math.max(1, paths.length)) * 0.35;
+            const segP = Math.max(0, Math.min(1, (p - segStart) / (1 - segStart)));
+            return (
+              <path
+                key={i}
+                d={d}
+                fill="none"
+                stroke={resolvedColor}
+                strokeWidth={i === 0 ? strokeWidth : strokeWidth * 0.72}
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                vectorEffect="non-scaling-stroke"
+                pathLength={1}
+                strokeDasharray={1}
+                strokeDashoffset={1 - segP}
+              />
+            );
+          })}
+        </svg>
+      )}
+    </span>
+  );
+};
+
 export interface RedPenCircleProps {
   x: number;
   y: number;

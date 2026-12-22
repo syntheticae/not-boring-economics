@@ -1,47 +1,55 @@
 ---
 name: nbe-pipeline
-description: Production playbook for Not Boring Economics — global English 12-18 min forensic business-model & everyday economics documentaries using Hybrid Forensic Receipt house look, word-synced roughjs red-pen marks, Nano Banana cutouts, Three.js isometric dioramas, Gemini TTS ('The Auditor'), faster-whisper timestamps, single-pass FFmpeg mastering, and YPP-safe governance.
+description: Production playbook v2 for Not Boring Economics — energetic global English forensic business-model & everyday economics documentaries using Hybrid Forensic Receipt v2, daylight Full-HD B-roll, DOM-anchored roughjs red-pen marks, Nano Banana cutouts, Bright Studio 3D IsoDiorama (RoomEnvironment + ACESFilmic + Edges), energetic Gemini TTS + tts_polish + read_file audio QA, CC0 audio beds, faster-whisper word timestamps, automated pacing/luma audit, and YPP-safe governance.
 ---
 
-# Not Boring Economics — Production Playbook
+# Not Boring Economics — Production Playbook (v2)
 
 ## 1. Identity & Workspace
 - **Channel:** `Not Boring Economics` (`@NotBoringEconomics`)
 - **Workspace:** `D:\Project\Facebook\NotBoringEconomics` (isolated from BlueprintEarth / HarusnyaHorror / Paijo)
 - **Production Hub Sheet:** `NBE_SHEET_ID` in untracked `.env` (tabs: `Dashboard`, `Content Library`, `Topic Pipeline`)
 - **Pillars:** (a) Business-model teardowns ("How X actually makes money"), (b) Everyday economics ("Why X costs so much")
+- **Locked Fonts:** `Fraunces` (serif), `JetBrains Mono` (receipt/10-K), `Caveat` (hero red-pen marker), `Inter` (UI)
 
-## 2. Production Workflow (Per Episode)
+## 2. Production Workflow v2 (Per Episode)
 1. **Research & Primary Sources (`data/<ep>_sources.md`):**
    - Verify every number against Form 10-K / 20-F / SEC / official IR / reputable press. Record URLs & exact quotes.
-   - Check title accuracy — never let a catchy title contradict the filing!
-   - Optional VPS trend scan: `<vps-worker-dir>/last30days` (free sources only).
+   - Ensure catchy titles match filings accurately.
 2. **Script & Hook Packaging (`data/<ep>_script.md`):**
    - Pick a hook formula from `.agents/skills/nbe-yt-hooks/hooks.json`.
-   - Write for natural spoken flow ("The Auditor" voice — calm, dry, witty; NO choppy vocative commas).
-   - Pair title + thumbnail using `.agents/skills/nbe-yt-package/`.
-3. **Cutouts & Visual Assets (`scripts/prep_nbe_cutouts.py`):**
-   - Generate text-free studio macro objects on solid `#00FF00` via Nano Banana (`image-generator`).
-   - Spill-suppress & matte to transparent RGBA PNG; inspect 50/50 light/dark halo QA sheet.
-   - Use max 1–2 `IsoDiorama` set-pieces per full episode (`dpr={1}`, NO HDRI/ContactShadows/bloom).
-4. **Voiceover + Word Timestamps:**
-   - Generate VO via `scripts/gemini_tts_pool.py` (8-key rotation, ONE locked voice for The Auditor; Kokoro deferred/emergency EN only — never mix voices inside one video).
-   - Extract word-level timestamps with `py scripts/word_timestamps.py <audio> <out.json>` (CPU `base.en` int8, ffmpeg-decoded to avoid PyAV mismatch).
-   - Anchor every `RedPenCircle`, `RedPenStrike`, `RedPenArrow`, and `PhotoCutout` drop to exact spoken word frames.
-5. **Pre-Render Still QA Gate:**
-   - `npx tsc --noEmit` (0 errors) → `npx remotion bundle src/index.ts --out-dir out/shared_bundle`.
-   - Render still per beat + `EpXX_Thumb_A/B.png` (check bottom-right 320px clear + 320px downscale legibility).
-   - Inspect every still via `read_file` and fix layout/alignment before full video render.
-6. **Render, Master & Pacing Audit:**
+   - Write crisp, energetic, conversational sentences (NO choppy vocative commas). Pair title + thumbnail via `.agents/skills/nbe-yt-package/`.
+3. **Real Daylight Full-HD B-Roll (`scripts/broll_fetcher.py`):**
+   - Fetch `>= 6` commercial-safe 1080p clips (`$0`: Pixabay Video / Wikimedia / Internet Archive, auto `cropdetect`, anti-AI-slop filter) into `public/media/<ep>/broll/`.
+   - Grade crisp bright daylight (`eq=contrast=1.05:saturation=1.08:brightness=0.02`) — NEVER dark navy filters.
+   - Inspect candidate contact sheet via `read_file` before trimming.
+4. **Cutouts & Real CC0 Audio (`scripts/prep_nbe_cutouts.py` + `scripts/audio_cc0_fetcher.py`):**
+   - Text-free studio macro objects on `#00FF00` via Nano Banana -> spill-suppressed RGBA PNG + light/dark halo QA.
+   - Fetch CC0 ambience/foley (`nbe-retail` preset) into `public/audio/cc0_bank/` and build rich rhythmic underscore + foley (`scripts/build_nbe_audio_v2.py`). Listen via `read_file`.
+5. **Energetic Voiceover + Polish + Mandatory `read_file` Audio QA:**
+   - Synthesize with ONE locked Gemini TTS voice & model (`gemini-3.8-flash-tts`) via `scripts/gemini_tts_pool.py` (8-key rotation, energetic `~180 WPM` investigative storyteller prompt).
+   - Run `py scripts/tts_polish.py <in.wav> <out.wav> --tempo 1.10 --max-silence 0.25` (hard cap `atempo <= 1.18`).
+   - **LISTEN to the polished WAV directly via `read_file`** before rendering any video frame.
+   - Extract word timestamps via `py scripts/word_timestamps.py <audio> <out.json>` (CPU `base.en` int8, ffmpeg-decoded).
+6. **Visual Assembly (v2 Anti-Boring Engine):**
+   - Cold open `0–5s`: `SplitFootageDesk` (`mode="fullbleed"`) + kinetic `Fraunces`/`Caveat` hook (zero blank-paper open).
+   - Annotations: **ALWAYS `<RedPenWrap>`** DOM-anchored inside target rows/text (BAN hardcoded screen coords).
+   - Data & Scale: `ThermalReceipt`, `PnLStatement` (`DynamicLedgerFocus` + `AnimatedNumberRoll`), `VisualScaleGrid`, `MarkerChart`, `SplitFootageDesk` (`fullbleed`/`split`/`polaroid`), `MultiAngleShotDirector` (`< 5.5s` ceiling).
+   - 3D Set-Piece (`<= 2`/ep): `IsoDiorama` with `SceneRendererSetup3D` (`RoomEnvironment` + `ACESFilmic` + `PCFSoftShadowMap`), `<Edges />`, bright `#FAFAF7` palette (`mean_luma >= 165`), 2-stage camera sweep, and deterministic 3D-projected callouts.
+   - Audio Mix: `CinemaAudioBedNBE` with ducking + `0.5–0.8s` pre-punchline silence dips.
+7. **Pre-Render Gate, Render, Master & Audits:**
+   - `npx tsc --noEmit` (0 errors) -> `npx remotion bundle src/index.ts --out-dir out/shared_bundle`.
+   - Render stills for every beat + `EpXX_Thumb_A/B.png` + `Brand` QA (`28px` Light/Dark circle crops). Inspect ALL via `read_file`.
    - Local preview: `npx remotion render out/shared_bundle <CompId> out/<raw>.mp4 --gl=angle --concurrency=2`.
-   - Milestone 2 full episodes: switch to GitHub Actions parallel matrix (`.github/workflows/render-episode.yml`).
-   - Master with `py scripts/master_v5_singlepass.py` (`-14 LUFS`, `<= -1.0 dBTP`, BT.709).
-   - Check pace with `py scripts/tempo.py <final.mp4>` and fix slow holds (`> 7.5s`).
-7. **Post-Publish Review & Evolution:**
+   - Full 12–16 min episodes (Milestone 2+): GitHub Actions parallel matrix (`.github/workflows/render-episode.yml`).
+   - Master with `py scripts/master_v5_singlepass.py` (`-14 LUFS`, `<= -1.0 dBTP`, BT.709, YT `0 failed`).
+   - Audit with `py scripts/tempo.py <final.mp4>` AND `py scripts/audit_nbe_pacing.py <final.mp4>` (must print `PASS`).
+8. **Post-Publish Review & Evolution:**
    - Analyze Studio retention CSV using `.agents/skills/nbe-yt-retention/`.
    - Log mandatory **4-Pillar Self-Critique** below AND in Engram (`topic_key: "pipeline/nbe-evolution"`).
 
 ## 3. Continuous Evolution Log
 | Build | Duration / Speed | What Looked Weak | Concrete Upgrade | Next Upgrade |
 | :--- | :--- | :--- | :--- | :--- |
-| **Ep01 Milestone 1 Preview (`72.0s`, 2160f)** | Local `--gl=angle --concurrency=2`: `352.2s` (`5m52s`, incl. Three.js `IsoDiorama`), single-pass master `168.3s` (`55.25 MB`, `-14.5 LUFS`, `-2.7 dBTP`, YT `0 failed`) | (1) `tempo.py` flagged `quiet` holds at `29.1–45.2s` (Scene 3 P&L), `53.5–62.1s` (Scene 5 IsoDiorama subtle orbit), & `62.2–70.7s` (title hold); (2) `MEMBERSHIP $65.00` `RedPenCircle` in Thumb A & `f0760` grazes the `M` and trailing `0` edges; (3) `voice_audition` split across `gemini-3.8-flash-tts` & `lite-tts` due to per-key quota fallback. | Zero-slop Forensic Receipt look (0/31 peers), topic-agnostic banners, `faster-whisper` ffmpeg-decoded word timestamps (`150` words), spill-suppressed hotdog/cup/chicken/card/warehouse cutouts, Three.js `IsoDiorama` working locally under `--gl=angle`. | **Milestone 2:** Add slight `scale/pan` focus punches inside long P&L/Diorama stretches (`tempo.py` > 0.8% median), widen `RedPenCircle` padding `+20px` auto-sizing helper, lock single Gemini TTS model per episode, adapt `.github/workflows/render-episode.yml` for full 12–16 min parallel cloud render. |
+| **Ep01 Milestone 1 Preview (`72.0s`, 2160f)** | Local `--gl=angle --concurrency=2`: `352.2s` (`5m52s`), master `168.3s` (`55.25 MB`, `-14.5 LUFS`, `-2.7 dBTP`, YT `0 failed`) | (1) `Charon` `134 WPM` sleepy lecture VO; (2) Hardcoded `RedPenCircle` screen coords clipped `$65.00` & `$5,060`; (3) `IsoDiorama` murky/muddy gold (`metalness` with ZERO `RoomEnvironment`); (4) `0s` real footage + 60–75% blank white voids + `tempo.py` quiet holds at `29.1–45.2s`, `53.5–70.7s`; (5) Flat sine-wave BGM; (6) White-on-white 1:1 logos disappeared in Light Mode; (7) `"Read Line Three."` clipped top safe margin. | Hybrid Forensic Receipt look locked, `Fraunces`+`JetBrains Mono`+`Caveat`+`Inter` loved, `faster-whisper` ffmpeg decode working, spill-suppressed cutouts clean. | **Milestone 1.5 Overhaul (completed below).** |
+| **Ep01 Milestone 1.5 Overhaul (`58.0s`, 1740f)** | Local `--gl=angle --concurrency=2`: `351s` (`5m51s`), master `101.1s` (`74.04 MB`, `-14.5 LUFS`, `-2.8 dBTP`, YT `0 failed`). `audit_nbe_pacing.py`: **ALL 5 GATES PASS** (`cutsInFirst30s=8`, `isoDioramaLuma=211.23`, `deadAir=[]`, `brollClips=7`, `brollCoverage=37.3%`). `tempo.py`: median changed area `4.5%`, `>=8%` in `30.2%`, cold open `65.2%`. | **4-Pillar Self-Critique:** (1) **Visual:** `broll_01_warehouse` has tiny `"IYI FIYAT"` shelf tag at left edge; Beat 2 receipt enters slightly late (brief blank right half at `2.43s`); Beat 12 `cardSlamFrame=16` leaves empty right card for ~`0.5s` (`40.57s`). (2) **Audio/Pacing:** `tempo.py` flags brief holds at `13.7–16.7s`, `18.8–22.0s`, `52.1–56.7s` (paper beats + outro); `master` warns `subtitles: none`. (3) **Narrative/Hook:** Energetic `Puck` `203 WPM` + 118 BPM stereo groove + 3 silence dips hit way harder than `Charon` `134 WPM`; full Ep01 should expand narrative arc past receipt hook into real warehouse unit economics + risks. (4) **Production Speed:** Local `5m51s`/min means full 12–16 min episodes MUST use GitHub Actions parallel matrix render. | Locked `Puck` (`gemini-3.8-flash-tts`, `tempo=0.99`, `max_silence=0.30`), 118 BPM layered BGM + 7 foley WAVs, 7 daylight 1080p B-roll clips (`35.01 MB`), DOM-anchored `<RedPenWrap>` (`132% x 144%` ellipse + `non-scaling-stroke`), Bright Studio 3D `IsoDiorama v2` (`RoomEnvironment` + `<Edges />` + 3D-projected leaders, `luma 211.23`), 3 solid-anchor logos (`Obsidian`, `SignalRed`, `MoneyForest`) QA'd down to `28px`, `Ep01_Thumb_A/B_v2`, `audit_nbe_pacing.py`. | **Full Episode 01 (`12–15 min`):** (a) Swap `broll_01_warehouse` for US-signage aisle clip; (b) pre-start Beat 2 receipt (`printStartFrame=-4`) & Beat 12 card slam (`cardSlamFrame=6`); (c) add animated word-synced caption/SRT track (`--srt`); (d) move full-episode renders to `.github/workflows/render-episode.yml` parallel matrix after user picks logo & thumbnail. |

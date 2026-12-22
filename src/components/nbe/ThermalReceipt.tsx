@@ -1,6 +1,7 @@
 import React from "react";
 import { Easing, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { NBE_COLORS, NBE_FONTS } from "../../design/tokens";
+import { RedPenWrap } from "./RedPen";
 
 export interface ReceiptItem {
   label: string;
@@ -16,6 +17,13 @@ export interface ThermalReceiptProps {
   footer?: string;
   highlightIndex?: number;
   highlightStartFrame?: number;
+  /** Row index to circle internally via DOM-anchored RedPenWrap (0% miss rate). */
+  circleIndex?: number;
+  circleStartFrame?: number;
+  circleColor?: string;
+  /** Row index to strikethrough internally via DOM-anchored RedPenWrap. */
+  strikeIndex?: number;
+  strikeStartFrame?: number;
   printStartFrame?: number;
   /** Frames between each printed line */
   framesPerLine?: number;
@@ -38,6 +46,11 @@ export const ThermalReceipt: React.FC<ThermalReceiptProps> = ({
   footer = "THANK YOU FOR RENEWING",
   highlightIndex = -1,
   highlightStartFrame = 99999,
+  circleIndex = -1,
+  circleStartFrame = 99999,
+  circleColor = NBE_COLORS.red,
+  strikeIndex = -1,
+  strikeStartFrame = 99999,
   printStartFrame = 0,
   framesPerLine = 9,
   x = 180,
@@ -159,7 +172,35 @@ export const ThermalReceipt: React.FC<ThermalReceiptProps> = ({
                   }}
                 >
                   <span>{item.label}</span>
-                  <span>{item.price}</span>
+                  <span>
+                    {idx === circleIndex ? (
+                      <RedPenWrap
+                        mode="circle"
+                        startFrame={circleStartFrame}
+                        durationFrames={12}
+                        color={circleColor}
+                        strokeWidth={4.5}
+                        padX={16}
+                        padY={7}
+                      >
+                        {item.price}
+                      </RedPenWrap>
+                    ) : idx === strikeIndex ? (
+                      <RedPenWrap
+                        mode="strike"
+                        startFrame={strikeStartFrame}
+                        durationFrames={9}
+                        color={NBE_COLORS.red}
+                        strokeWidth={4.5}
+                        padX={6}
+                        padY={2}
+                      >
+                        {item.price}
+                      </RedPenWrap>
+                    ) : (
+                      item.price
+                    )}
+                  </span>
                 </div>
                 {item.sublabel && (
                   <div style={{ fontSize: 13.5, color: NBE_COLORS.muted, marginTop: 3 }}>

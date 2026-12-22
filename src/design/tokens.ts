@@ -47,18 +47,19 @@ export const NBE_COLORS = {
   redWash: "rgba(215, 38, 30, 0.12)",
   barGrey: "#C6C6C1",
   barGreyDark: "#9A9A94",
-  // Gold strictly for IsoDiorama coin particles
-  dioramaGold: "#C9A227",
-  dioramaGoldBright: "#E6C65C",
-  // Diorama matte stone/cardboard tones
-  dioramaBg: "#ECEBE6",
-  dioramaWall: "#E2DFD7",
-  dioramaFloor: "#D7D4CC",
-  dioramaSlab: "#C7C2B6",
-  dioramaShelf: "#8F8A7E",
-  dioramaBox: "#B79E7A",
-  dioramaBoxAlt: "#9AA7B2",
-  dioramaCheckout: "#5B646E",
+  // Gold strictly for IsoDiorama coin particles (bright studio gold!)
+  dioramaGold: "#F5B800",
+  dioramaGoldBright: "#FFD43B",
+  // Bright Daylight Studio 3D palette (anti-murk standard)
+  dioramaBg: "#FAFAF7",
+  dioramaWall: "#FFFFFF",
+  dioramaFloor: "#F3F1EB",
+  dioramaSlab: "#E5E2D9",
+  dioramaShelf: "#2C4A6E",
+  dioramaBox: "#DDA663",
+  dioramaBoxAlt: "#4B86B4",
+  dioramaCheckout: "#1E293B",
+  dioramaEdge: "#1E242B",
 } as const;
 
 export const NBE_SAFE_16X9 = {

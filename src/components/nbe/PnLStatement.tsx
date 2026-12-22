@@ -1,10 +1,17 @@
 import React from "react";
 import { Easing, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { NBE_COLORS, NBE_FONTS } from "../../design/tokens";
+import { AnimatedNumberRoll } from "./AnimatedNumberRoll";
+import { RedPenWrap } from "./RedPen";
 
 export interface LedgerRow {
   label: string;
   value: string;
+  /** Optional numeric animation for odometer roll on reveal */
+  numericValue?: number;
+  prefix?: string;
+  suffix?: string;
+  decimals?: number;
   pct?: string;
   isSubtotal?: boolean;
   isTotal?: boolean;
@@ -19,6 +26,13 @@ export interface PnLStatementProps {
   rows: LedgerRow[];
   startFrame?: number;
   framesPerRow?: number;
+  /** Soft-dim non-active rows so viewer eyes snap to the narrated line item */
+  activeRowIndex?: number;
+  /** Circle this row's value internally via DOM-anchored RedPenWrap */
+  circleRowIndex?: number;
+  circleStartFrame?: number;
+  circleColor?: string;
+  animateValues?: boolean;
   x?: number;
   y?: number;
   width?: number;
@@ -36,6 +50,11 @@ export const PnLStatement: React.FC<PnLStatementProps> = ({
   rows,
   startFrame = 0,
   framesPerRow = 12,
+  activeRowIndex = -1,
+  circleRowIndex = -1,
+  circleStartFrame = 99999,
+  circleColor = NBE_COLORS.red,
+  animateValues = true,
   x = 140,
   y = 120,
   width = 1040,
@@ -144,6 +163,22 @@ export const PnLStatement: React.FC<PnLStatementProps> = ({
             extrapolateRight: "clamp",
             easing: Easing.out(Easing.cubic),
           });
+          const isActive = activeRowIndex < 0 || idx === activeRowIndex;
+          const dimFactor = activeRowIndex >= 0 ? (isActive ? 1 : 0.42) : 1;
+          const renderedValue =
+            animateValues && typeof row.numericValue === "number" ? (
+              <AnimatedNumberRoll
+                from={0}
+                to={row.numericValue}
+                startFrame={rs}
+                durationFrames={14}
+                decimals={row.decimals ?? 0}
+                prefix={row.prefix ?? ""}
+                suffix={row.suffix ?? ""}
+              />
+            ) : (
+              row.value
+            );
           return (
             <div
               key={idx}
@@ -151,19 +186,25 @@ export const PnLStatement: React.FC<PnLStatementProps> = ({
                 display: "grid",
                 gridTemplateColumns: "1fr 220px 140px",
                 alignItems: "baseline",
-                padding: row.isTotal ? "16px 8px" : "13px 8px",
+                padding: row.isTotal ? "16px 10px" : "13px 10px",
                 borderTop: row.isSubtotal || row.isTotal ? `2px solid ${NBE_COLORS.ink}` : `1px solid ${NBE_COLORS.rule}`,
                 borderBottom: row.isTotal ? `4px double ${NBE_COLORS.ink}` : "none",
-                backgroundColor: row.highlightRed ? `rgba(215, 38, 30, ${0.08 * p})` : "transparent",
-                opacity: p,
-                transform: `translateX(${(1 - p) * -18}px)`,
+                backgroundColor:
+                  row.highlightRed
+                    ? `rgba(215, 38, 30, ${0.11 * p})`
+                    : activeRowIndex === idx
+                      ? `rgba(255, 212, 59, ${0.22 * p})`
+                      : "transparent",
+                opacity: p * dimFactor,
+                transform: `translateX(${(1 - p) * -18}px) scale(${activeRowIndex === idx ? 1.015 : 1})`,
+                transformOrigin: "left center",
                 fontFamily: row.isTotal ? NBE_FONTS.mono : NBE_FONTS.body,
               }}
             >
               <span
                 style={{
                   fontSize: row.isTotal ? 26 : 23,
-                  fontWeight: row.isTotal || row.isSubtotal || row.highlightRed ? 700 : 500,
+                  fontWeight: row.isTotal || row.isSubtotal || row.highlightRed || activeRowIndex === idx ? 700 : 500,
                   paddingLeft: row.indent ? 24 : 0,
                   color: row.highlightRed ? NBE_COLORS.red : NBE_COLORS.ink,
                 }}
@@ -179,7 +220,21 @@ export const PnLStatement: React.FC<PnLStatementProps> = ({
                   color: row.highlightRed ? NBE_COLORS.red : NBE_COLORS.ink,
                 }}
               >
-                {row.value}
+                {idx === circleRowIndex ? (
+                  <RedPenWrap
+                    mode="circle"
+                    startFrame={circleStartFrame}
+                    durationFrames={12}
+                    color={circleColor}
+                    strokeWidth={4.5}
+                    padX={16}
+                    padY={6}
+                  >
+                    {renderedValue}
+                  </RedPenWrap>
+                ) : (
+                  renderedValue
+                )}
               </span>
               <span
                 style={{

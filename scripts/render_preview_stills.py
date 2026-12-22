@@ -1,4 +1,4 @@
-"""Render diagnostic beat stills for Ep01PreviewOpen and tile into a QA contact sheet."""
+"""Render diagnostic beat stills for ALL 15 beats of Ep01PreviewOpen v2 and tile into a 4x4 QA contact sheet."""
 
 from __future__ import annotations
 
@@ -8,11 +8,12 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "out" / "preview_stills"
+OUT = ROOT / "out" / "preview_stills_v2"
 OUT.mkdir(parents=True, exist_ok=True)
 NPX = "npx.cmd" if sys.platform == "win32" else "npx"
 
-FRAMES = [90, 300, 520, 760, 1000, 1250, 1450, 1560, 1700, 1950, 2120]
+# One hero frame inside every one of the 15 beats (plus IsoDiorama mid-sweep!)
+FRAMES = [35, 118, 232, 348, 455, 588, 715, 815, 995, 1085, 1170, 1290, 1418, 1520, 1650]
 
 
 def main() -> None:
@@ -30,17 +31,16 @@ def main() -> None:
         paths.append((f, p))
         print(f"OK f{f:04d}")
 
-    # 4x3 grid of 640x360 thumbnails -> 2560x1080
     tw, th = 640, 360
-    sheet = Image.new("RGB", (tw * 4, th * 3), (20, 20, 20))
+    sheet = Image.new("RGB", (tw * 4, th * 4), (17, 19, 22))
     for i, (f, p) in enumerate(paths):
         im = Image.open(p).convert("RGB").resize((tw, th), Image.Resampling.LANCZOS)
         draw = ImageDraw.Draw(im)
-        draw.rectangle([8, 8, 124, 38], fill=(17, 17, 17))
+        draw.rectangle([8, 8, 134, 38], fill=(17, 19, 22))
         draw.text((16, 16), f"f{f} ({f/30:.1f}s)", fill=(250, 250, 247))
         sheet.paste(im, ((i % 4) * tw, (i // 4) * th))
 
-    sheet_path = ROOT / "out" / "ep01_preview_contact_sheet.jpg"
+    sheet_path = ROOT / "out" / "ep01_preview_v2_contact_sheet.jpg"
     sheet.save(sheet_path, quality=90)
     print(f"Saved contact sheet: {sheet_path}")
 

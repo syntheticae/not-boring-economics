@@ -1,8 +1,8 @@
 ---
-description: Studio guardrails, YouTube YPP policy compliance, Forensic Receipt visual standard, and continuous self-improvement rules for Not Boring Economics.
+description: Studio guardrails, YouTube YPP policy compliance, Forensic Receipt visual standard v2, Bright Studio 3D, Real Daylight B-Roll, DOM-anchored red-pen precision, energetic narration, and continuous self-improvement rules for Not Boring Economics.
 ---
 
-# Not Boring Economics — Studio Guardrails & Operating Rules
+# Not Boring Economics — Studio Guardrails & Operating Rules (v2)
 
 ## 1. Workspace Isolation & Secrets Hygiene
 - Work exclusively inside `D:\Project\Facebook\NotBoringEconomics`. **NEVER modify** `BlueprintEarth/`, `HarusnyaHorror/`, `Paijo/`, or their Google Sheets / VPS directories.
@@ -11,34 +11,31 @@ description: Studio guardrails, YouTube YPP policy compliance, Forensic Receipt 
 
 ## 2. YouTube Monetization & Policy Checklist (2025–2027 YPP Compliance)
 From **Feb 1, 2027**, new YPP applicants need **8,000 watch hours / 365d** (or 20M Shorts views / 90d) + 1,000 subs. Stay 100% safe from "inauthentic / mass-produced content" enforcement:
-1. **Human-Reviewed Original Script + Primary Sources:** Every episode verifies every financial metric against primary filings (Form 10-K / 20-F / SEC / official IR / reputable press) and lists source URLs in the description. Never claim unverified internet lore as a filing fact.
-2. **No Fixed Template Loop:** Vary cold opens, visual sequence order, marker chart formats, and diorama set-pieces across episodes.
-3. **Human-Paced Cadence:** Max **2–3 long-form videos per week** (start 1/wk month 1 → 2/wk). NO bulk AI uploads.
-4. **One Consistent Narrator Persona:** "The Auditor" — calm, dry, witty forensic accountant, ONE locked Gemini TTS voice. Write scripts cleanly for speech flow (no choppy vocative commas).
-5. **No Realistic Fake People / Events:** Stylized/macro product cutouts and low-poly dioramas only. Label anything borderline synthetic per YouTube disclosure policy.
+1. **Human-Reviewed Original Script + Primary Sources:** Verify every financial metric against primary filings (Form 10-K / 20-F / SEC / official IR / reputable press) and list source URLs in the description. Never claim unverified lore as a filing fact.
+2. **No Fixed Template Loop:** Vary cold opens, visual sequence order, marker chart formats, B-roll pacing, and diorama set-pieces across episodes.
+3. **Human-Paced Cadence:** Max **2–3 long-form videos per week** (start 1/wk month 1 -> 2/wk). NO bulk AI uploads.
+4. **One Energetic Narrator Persona & Mandatory Audio QA:** **"Sharp Investigative Storyteller"** — energetic, curious, fast, crisp dynamic inflection (`175–190 WPM`, Vox x Johnny Harris x Half as Interesting feel — NEVER sleepy, slow, or monotone). ONE locked Gemini TTS voice & model per episode. Run `scripts/tts_polish.py` (`atempo=1.08–1.14`, hard cap `<= 1.18`, `silenceremove` dead pauses `<= 250ms`), and **MANDATORILY listen to generated WAVs via `read_file` BEFORE rendering a single frame**.
+5. **No Realistic Fake People / Events:** Stylized/macro product cutouts, real commercial-safe B-roll, and crisp studio 3D dioramas only. Label anything borderline synthetic per YouTube disclosure policy.
 6. **Zero Financial Advice Framing:** Always frame as forensic business/economic explanation — never stock picks, tax advice, or "invest in X".
 7. **Manual Upload Only:** User owns posting; Google Sheet `Posting` column stays blank for the user.
 
-## 3. House Visual Identity — Hybrid "Forensic Receipt"
+## 3. House Visual Identity — Hybrid "Forensic Receipt" v2
 - **Palette (strictly distinct from Blueprint Earth cream+navy):**
   - Warm-white graph paper `#FAFAF7` (`32px` minor / `160px` major pale-blue grid `rgba(60,110,180,0.12)`)
   - Receipt/ledger paper `#FDFDFB`, Black ink `#111111`, Muted grey `#6B6B6B`
-  - **ONE Accent:** Signal Red `#D7261E` (red pen marks, key bar, key number). Gold `#C9A227` allowed **ONLY** for coins inside `IsoDiorama`.
-- **Fonts:** Serif headlines (`Fraunces`), mono receipts/10-K (`JetBrains Mono`), red-pen notes (`Caveat`), UI labels (`Inter`).
-- **Banned Looks:** Generic cream stickman clones, Impact yellow/red thumbnail text, cream newsprint broadsheets, neon multi-color charts, plastic smooth primitives for food/products, baked AI text inside images.
+  - **ONE Accent:** Signal Red `#D7261E` (red pen marks, key bar, key number). Studio Gold `#F5B800`/`#FFD43B` allowed **ONLY** for coins inside `IsoDiorama`.
+- **Beloved Typography (LOCKED):** Serif headlines (`Fraunces`), mono receipts/10-K (`JetBrains Mono`), **red-pen marker (`Caveat` — hero accent!)**, UI labels (`Inter`).
+- **High-Contrast Brand Mark Law:** **BAN white-on-white 1:1 logos.** Channel avatars MUST use a full-bleed solid high-contrast color anchor (Obsidian Ink / Signal Red / Deep Money Forest) readable down to `28px` on BOTH Light Mode and Dark Mode UIs.
+- **Real Daylight B-Roll Law:** Every episode MUST include **`>= 25%` runtime of real moving Full-HD 1080p footage** (`>= 5` unique clips from Pixabay / Wikimedia / Internet Archive, `$0` commercial-safe), **crisp daylight-graded** (NEVER dark/navy moody filters like Blueprint Earth).
+- **Banned Looks:** Generic cream stickman clones, Impact yellow/red thumbnail text, cream newsprint broadsheets, neon multi-color charts, plastic smooth primitives for food/products, baked AI text inside images, blank white-void openings.
 - **No Burned-In Subtitles on 16:9:** Clean 16:9 frames; word-level timestamps (`faster-whisper`) drive red-pen cues & separate `.srt` exports.
 
-## 4. Mandatory Pre-Render Still QA Gate
-Before rendering ANY video MP4:
-1. Render diagnostic stills for every beat + full-res thumbnails (`npx remotion still ...`).
-2. Inspect every still via `read_file`: verify zero clipped text, accurate red-pen circle alignment, clean sticker cutout edges (zero green halo on light/dark QA split), and bottom-right `320px` thumbnail corner clear for YouTube timestamp.
-3. Also verify a `320px`-wide thumbnail downscale stays legible on mobile.
+## 4. Technical Quality Laws (v2 — Zero Exceptions)
+- **4A. DOM-Anchored Annotation Law (0% Miss Rate):** **BAN hardcoded global screen `(x, y, width, height)`** for red-pen circles, underlines, strikes, or highlights on receipts, P&L tables, headlines, or banners. Mandate `<RedPenWrap>` relative SVG wrappers directly inside the target DOM element, and deterministic 3D camera projection for `IsoDiorama` callout anchors.
+- **4B. Bright Studio 3D Law (`IsoDiorama` Anti-Murk):** **BAN `metalness > 0.1` without `RoomEnvironment`.** Every Three.js scene MUST mount `SceneRendererSetup3D` (`PMREMGenerator` + `RoomEnvironment` + `ACESFilmicToneMapping` + `SRGBColorSpace` + `PCFSoftShadowMap`, exposure `1.12`) + `@react-three/drei` `<Edges />` outlines + bright `#FAFAF7` studio backdrop (`mean_luma >= 165`).
+- **4C. Anti-Boring Pacing & Real Audio Bed Law:** Zero Blank-Paper Opening (`0–5s` MUST open on Full-HD moving footage + kinetic `Caveat` marker hook). Target `>= 7` visual shifts in `0–30s`, hard `< 5.5s` static hold ceiling (16:9) / `< 4.0s` (9:16), enforced by `scripts/audit_nbe_pacing.py`. **BAN raw sine-beep BGM** — require `CinemaAudioBedNBE` + `scripts/audio_cc0_fetcher.py` (or rich multi-layered percussive underscore + real foley) with `0.5–0.8s` pre-punchline silence dips.
 
-## 5. Mandatory Post-Video 4-Pillar Self-Critique (NEVER SKIP)
-Immediately after finishing every rendered preview or full episode and inspecting its QA frames + `scripts/tempo.py` output, run a brutal **4-Pillar Self-Critique**:
-1. **Visual Authenticity & Anti-Slop Audit:** Any clip look flat, generic, or template-like? Flag the exact frame & upgrade.
-2. **Motion & Transition Choreography Audit:** Does every 4–7s beat advance visually? Are red-pen cues locked to spoken words? Run `tempo.py` to catch slow stretches.
-3. **Thumbnail & Color Restraint Audit:** Strictly white/black/ONE Signal Red? Zero clutter? Readable at 320px mobile width?
-4. **Production Speed & Efficiency Audit:** Log wall-clock render time, bottlenecks (e.g., Three.js WebGL cost vs 2D beats), and >= 1 concrete upgrade for the next episode.
+## 5. Mandatory Pre-Render Still QA Gate & Post-Video 4-Pillar Self-Critique
+Before rendering ANY video MP4: run `npx tsc --noEmit`, `py scripts/audit_nbe_pacing.py`, render stills for every beat + thumbnails, and inspect EVERY still via `read_file` (0 missed circles, safe margins `top >= 96px`, clean cutouts, `IsoDiorama` `mean_luma >= 165`, bottom-right `320px` thumbnail corner clear, `320px` downscale legible).
 
-Append findings into `.agents/skills/nbe-pipeline/SKILL.md` (`## Continuous Evolution Log`) AND save to Engram (`project: "facebook"`, `topic_key: "pipeline/nbe-evolution"`).
+Immediately after finishing every rendered preview or full episode, run a brutal **4-Pillar Self-Critique** (Visual Authenticity, Motion & Transition Choreography + `tempo.py`, Thumbnail & Color Restraint, Production Speed & Efficiency). Append findings to `.agents/skills/nbe-pipeline/SKILL.md` (`## 3. Continuous Evolution Log`) AND save to Engram (`project: "facebook"` until dedicated `nbe` project registration exists, `topic_key: "pipeline/nbe-evolution"`).

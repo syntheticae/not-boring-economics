@@ -3,18 +3,18 @@ import { AbsoluteFill } from "remotion";
 import { GraphPaperDesk } from "../../components/nbe/GraphPaperDesk";
 import { IsoDiorama } from "../../components/nbe/IsoDiorama";
 import { PhotoCutout } from "../../components/nbe/PhotoCutout";
-import { RedPenArrow, RedPenCircle, RedPenNote } from "../../components/nbe/RedPen";
+import { RedPenArrow, RedPenNote } from "../../components/nbe/RedPen";
 import { ThermalReceipt } from "../../components/nbe/ThermalReceipt";
 import { NBE_COLORS, NBE_FONTS } from "../../design/tokens";
 
 /**
- * Ep01 Thumbnail A — Forensic Receipt (1280x720)
- * 0–4 words max, ONE red accent, bottom-right 320px kept clear for YouTube timestamp.
+ * Ep01 Thumbnail A v2 — Forensic Receipt (1280x720)
+ * Internal DOM-anchored <RedPenWrap> circle on $65.00 (0% miss rate!),
+ * Caveat spidol price accent, crisp hotdog cutout, bottom-right 320px kept clear.
  */
 export const Ep01ThumbA: React.FC = () => {
   return (
     <GraphPaperDesk drift={false} vignette={true}>
-      {/* Scaled wrapper from 1920x1080 mental grid onto 1280x720 */}
       <ThermalReceipt
         header="WAREHOUSE CLUB"
         subHeader="AUDIT COPY // FY2025"
@@ -25,55 +25,42 @@ export const Ep01ThumbA: React.FC = () => {
         ]}
         footer=""
         highlightIndex={2}
-        highlightStartFrame={-20}
-        printStartFrame={-100}
+        highlightStartFrame={-999}
+        circleIndex={2}
+        circleStartFrame={-999}
+        printStartFrame={-999}
         framesPerLine={1}
         x={64}
-        y={52}
+        y={56}
         width={560}
-        rotationDeg={-3.5}
+        rotationDeg={-3.4}
         showBarcode={false}
-        scale={0.98}
+        scale={0.99}
       />
 
-      {/* Red-pen circle tightly on MEMBERSHIP $65.00 */}
-      <RedPenCircle
-        x={70}
-        y={268}
-        width={558}
-        height={88}
-        startFrame={-20}
-        durationFrames={1}
-        strokeWidth={8.5}
-        seed={91}
-        rotationDeg={-3.5}
-      />
-
-      {/* Red curved arrow pointing right */}
       <RedPenArrow
-        x1={614}
-        y1={302}
-        x2={710}
-        y2={244}
+        x1={608}
+        y1={300}
+        x2={704}
+        y2={238}
         curveOffset={-24}
-        startFrame={-20}
+        startFrame={-999}
         durationFrames={1}
         strokeWidth={8}
         seed={92}
       />
 
-      {/* Giant 3-word serif hook on upper-right */}
       <div
         style={{
           position: "absolute",
-          left: 694,
-          top: 64,
+          left: 696,
+          top: 62,
           maxWidth: 540,
           fontFamily: NBE_FONTS.serif,
-          fontSize: 94,
-          fontWeight: 800,
+          fontSize: 96,
+          fontWeight: 900,
           lineHeight: 0.94,
-          letterSpacing: -2,
+          letterSpacing: -2.2,
           color: NBE_COLORS.ink,
         }}
       >
@@ -81,34 +68,33 @@ export const Ep01ThumbA: React.FC = () => {
         <div style={{ color: NBE_COLORS.red }}>PROFIT</div>
       </div>
 
-      {/* Hot dog cutout mid-right (keeps bottom-right corner 320px timestamp area clear) */}
+      {/* Hot dog cutout mid-right (keeps bottom-right timestamp safe) */}
       <PhotoCutout
         src="media/nbe/hotdog_cutout.png"
-        x={768}
-        y={312}
-        width={355}
-        startFrame={-20}
+        x={786}
+        y={286}
+        width={356}
+        startFrame={-999}
         rotationDeg={7}
-        stickerBorderPx={10}
+        stickerBorderPx={11}
       />
 
-      {/* Price handwritten badge cleanly clear of sticker border */}
       <RedPenNote
-        text="$1.50"
-        x={556}
-        y={522}
-        startFrame={-20}
-        fontSize={68}
-        rotationDeg={-7}
-        color={NBE_COLORS.ink}
+        text="$1.50 bait!"
+        x={186}
+        y={546}
+        startFrame={-999}
+        fontSize={72}
+        rotationDeg={-5}
+        color={NBE_COLORS.red}
       />
     </GraphPaperDesk>
   );
 };
 
 /**
- * Ep01 Thumbnail B — Isometric Warehouse Diorama (1280x720)
- * Clean gold coin stream to vault + short serif hook, bottom-right 320px clear.
+ * Ep01 Thumbnail B v2 — Bright Daylight Studio 3D IsoDiorama (1280x720)
+ * Sparkling gold coin river to Signal Red vault ring, crisp bottom-right clear.
  */
 export const Ep01ThumbB: React.FC = () => {
   return (
@@ -117,7 +103,7 @@ export const Ep01ThumbB: React.FC = () => {
         style={{
           position: "absolute",
           left: -180,
-          top: -80,
+          top: -70,
           width: 1920,
           height: 1080,
           transform: "scale(0.84)",
@@ -130,27 +116,32 @@ export const Ep01ThumbB: React.FC = () => {
           showLabels={false}
           startFrame={-30}
           orbitAmplitude={0}
+          sweepDurationFrames={120}
         />
       </div>
 
-      {/* Top-left editorial serif hook */}
+      {/* Top-left editorial lockup */}
       <div
         style={{
           position: "absolute",
           left: 44,
-          top: 40,
+          top: 38,
           display: "flex",
           flexDirection: "column",
-          gap: 4,
+          gap: 6,
         }}
       >
         <div
           style={{
+            display: "inline-block",
+            alignSelf: "flex-start",
             fontFamily: NBE_FONTS.mono,
-            fontSize: 20,
+            fontSize: 19,
             fontWeight: 700,
             letterSpacing: 3,
-            color: NBE_COLORS.red,
+            color: "#FFFFFF",
+            backgroundColor: NBE_COLORS.ink,
+            padding: "6px 14px",
           }}
         >
           FY2025 10-K AUDIT
@@ -158,14 +149,26 @@ export const Ep01ThumbB: React.FC = () => {
         <div
           style={{
             fontFamily: NBE_FONTS.serif,
-            fontSize: 64,
-            fontWeight: 800,
-            letterSpacing: -1.5,
+            fontSize: 68,
+            fontWeight: 900,
+            letterSpacing: -1.8,
             lineHeight: 0.96,
             color: NBE_COLORS.ink,
           }}
         >
           $1.50 → <span style={{ color: NBE_COLORS.red }}>$5.3B</span>
+        </div>
+        <div
+          style={{
+            fontFamily: NBE_FONTS.hand,
+            fontSize: 48,
+            fontWeight: 700,
+            color: NBE_COLORS.red,
+            transform: "rotate(-2deg)",
+            lineHeight: 0.9,
+          }}
+        >
+          Follow the fees.
         </div>
       </div>
     </AbsoluteFill>

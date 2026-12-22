@@ -42,6 +42,15 @@ DOCUMENTARY_STARTER_PRESETS: list[dict[str, Any]] = [
     {"id": "foley_camera_click", "query": "camera shutter click", "kind": "foley", "maxSec": 1.2},
 ]
 
+NBE_RETAIL_PRESETS: list[dict[str, Any]] = [
+    {"id": "amb_supermarket", "query": "supermarket grocery store ambience", "kind": "ambience", "maxSec": 12.0},
+    {"id": "foley_cash_register", "query": "cash register bell chime", "kind": "foley", "maxSec": 2.2},
+    {"id": "foley_barcode_beep", "query": "beep scanner register", "kind": "foley", "maxSec": 1.2},
+    {"id": "foley_paper_rustle", "query": "paper rustle receipt", "kind": "foley", "maxSec": 1.8},
+    {"id": "foley_marker_write", "query": "pen marker writing paper", "kind": "foley", "maxSec": 1.8},
+    {"id": "foley_coins_drop", "query": "coins clink drop", "kind": "foley", "maxSec": 1.8},
+]
+
 
 def is_cc0_or_pd_license(license_name: str) -> bool:
     """Strictly allow CC0 / Public Domain audio only; reject CC-BY, NC, ND, SA, or unknown."""
@@ -387,7 +396,7 @@ def main() -> None:
     ap = argparse.ArgumentParser(description="Not Boring Economics CC0 / PD Audio Fetcher")
     ap.add_argument("--mode", choices=["search", "fetch"], required=True)
     ap.add_argument("--query", default="wind ambience")
-    ap.add_argument("--preset", choices=["documentary-starter"], default="documentary-starter")
+    ap.add_argument("--preset", choices=["documentary-starter", "nbe-retail"], default="documentary-starter")
     ap.add_argument("--limit", type=int, default=6)
     args = ap.parse_args()
 
@@ -395,7 +404,8 @@ def main() -> None:
         hits = search_all_cc0(args.query, limit=args.limit)
         print(json.dumps({"query": args.query, "count": len(hits), "hits": hits}, indent=2))
     else:
-        res = fetch_preset_bank()
+        chosen = NBE_RETAIL_PRESETS if args.preset == "nbe-retail" else DOCUMENTARY_STARTER_PRESETS
+        res = fetch_preset_bank(presets=chosen)
         print(json.dumps(res, indent=2))
 
 
