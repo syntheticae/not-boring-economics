@@ -246,6 +246,89 @@
         "topBottleneck": "stills_qa (28.2m) + script_vo (24.4m) + master-16x9 FFmpeg veryfast (14.1m)",
         "upgradeApplied": "Enforce chronological MarkerChart axis order in lint, test superfast on master-16x9, ban pixabay_269529 (Portuguese POS text), add GH Actions B-roll vault workflow"
       }
+    },
+    {
+      "id": "ep04",
+      "status": "completed",
+      "title": "Amazon Spent $103B on Free Shipping — and Made $80B",
+      "primaryFiling": "AMZN FY2025 Form 10-K (0001018724-26-000004) & Q3 2026 10-Q (0001018724-26-000040) + WMT/GOOGL/META FY25/26 10-Ks",
+      "pillar": "Business Model / Forensic Accounting",
+      "thumbnailFile": "Ep04_Thumb_A_v5.png",
+      "openingArchetype": "CounterintuitiveNumberReveal",
+      "thumbnailArchetype": "CleanHalftoneZineCutout",
+      "distinctiveEntities": [
+        "amazon",
+        "amzn",
+        "prime",
+        "aws",
+        "fba",
+        "walmart",
+        "wmt",
+        "youtube",
+        "googl",
+        "meta",
+        "anthropic"
+      ],
+      "durationSec16x9": 608.4,
+      "verticalPack": {
+        "files": [
+          "Ep04_Teaser1_9x16.mp4",
+          "Ep04_Short1_9x16.mp4",
+          "Ep04_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          26.9,
+          33.2,
+          33.4
+        ],
+        "topBottleneck": "master-teasers completed in 10m30s; Remote skips local tempo.py",
+        "metrics": {
+          "lufs": [
+            -14.4,
+            -14.5,
+            -14.3
+          ],
+          "truePeak": [
+            -3.3,
+            -3.7,
+            -3.6
+          ],
+          "brollCoverageAvg": 49.55
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.5,
+        "truePeak16x9": -2.7,
+        "brollCoverage16x9": 46.99,
+        "dioramaLumaMin": 225.85
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v3.0",
+        "startedUtc": "2026-12-22T20:55:18Z",
+        "dispatchedUtc": "2026-12-22T22:14:47Z",
+        "completedUtc": "2026-12-22T22:48:37Z",
+        "totalCycleMinutes": 113.3,
+        "preProdMinutes": 79.5,
+        "cloudRenderMinutes": 27.4,
+        "proofQaMinutes": 4.3,
+        "deltaVsPrevMinutes": 3.5,
+        "tempoMedianPct": null,
+        "lufs": -14.5,
+        "truePeak": -2.7,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 0.6,
+          "sec_research": 0.7,
+          "script_vo": 25.9,
+          "tsx": 20.8,
+          "stills_qa": 31.6,
+          "qa_handoff": 4.3,
+          "cloudRender": 27.4
+        },
+        "topBottleneck": "stills_qa (31.6m) + script_vo (25.9m) + tsx (20.8m); master-16x9 fell to 9m44s!",
+        "upgradeApplied": "Strip #FFD43B default in VerticalEditorialKit.tsx, lint 2D gold tokens in pre_flight_lint.py, add GH Actions archive-broll-vault.yml, fix srt_exporter.py short-cue merge"
+      }
     }
   ]
 }

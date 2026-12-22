@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-22T20:15:36Z",
+  "updatedUtc": "2026-12-22T22:48:37Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -17,6 +17,7 @@
     "src/components/nbe/NBEThumbnailV2.tsx",
     "src/components/nbe/PhotoCutout.tsx",
     "src/components/nbe/PnLStatement.tsx",
+    "src/components/nbe/PrimeTollDiorama.tsx",
     "src/components/nbe/RedPen.tsx",
     "src/components/nbe/SplitFootageDesk.tsx",
     "src/components/nbe/ThermalReceipt.tsx",
@@ -47,6 +48,12 @@
       "file": "src/components/nbe/AirlineBankDiorama.tsx",
       "meanLumaVerified": 233.35,
       "notes": "Dual-mode Bright Studio 3D (card_plane luma 235.34 & miles_vault luma 233.35; RoomEnvironment + ACESFilmic + Edges), supports zoomScale & showLabels for 9:16."
+    },
+    {
+      "name": "PrimeTollDiorama",
+      "file": "src/components/nbe/PrimeTollDiorama.tsx",
+      "meanLumaVerified": 225.85,
+      "notes": "Dual-mode Bright Studio 3D (box_toll luma 231.06-231.18 & capex_vault luma 225.85; 9:16 teaser1 237.10 / short2 234.12; RoomEnvironment + ACESFilmic + Edges + camera projection callouts)."
     }
   ],
   "audioGrooves": [
@@ -201,6 +208,35 @@
         "bank",
         "finance"
       ]
+    },
+    {
+      "path": "public/media/ep04/ep04_thumb_zine_cutout.png",
+      "tags": [
+        "amazon",
+        "prime",
+        "box",
+        "thumbnail",
+        "zine"
+      ]
+    },
+    {
+      "path": "public/media/ep04/prime_box_cutout.png",
+      "tags": [
+        "amazon",
+        "cardboard",
+        "box",
+        "parcel",
+        "shipping"
+      ]
+    },
+    {
+      "path": "public/media/ep04/ad_megaphone_cutout.png",
+      "tags": [
+        "advertising",
+        "megaphone",
+        "digital_ads",
+        "marketing"
+      ]
     }
   ],
   "archivedBrollVaults": [
@@ -280,6 +316,75 @@
           "query": "commercial airplane takeoff daylight"
         }
       ]
+    },
+    {
+      "episode": "ep04",
+      "releaseTag": "asset-vault-ep04",
+      "status": "pending_laptop_release_upload",
+      "note": "Remote uploads.github.com returned HTTP 401; 26.07 MB B-roll retained cleanly in public/media/ep04/broll/ for laptop archive_episode_media.py run.",
+      "restoreCommand": "py scripts/archive_episode_media.py restore --episode ep04",
+      "verifiedCleanClips": [
+        {
+          "file": "broll_01_porch_box.mp4",
+          "id": "pixabay_388479",
+          "query": "cardboard box doorstep delivery"
+        },
+        {
+          "file": "broll_02_delivery_van.mp4",
+          "id": "pixabay_180618",
+          "query": "delivery freight truck highway daylight"
+        },
+        {
+          "file": "broll_03_conveyor.mp4",
+          "id": "pixabay_267358",
+          "query": "cardboard box conveyor belt"
+        },
+        {
+          "file": "broll_04_taping_box.mp4",
+          "id": "pixabay_8686",
+          "query": "cardboard box taping machine"
+        },
+        {
+          "file": "broll_05_warehouse_aisle.mp4",
+          "id": "pixabay_267363",
+          "query": "warehouse forklift aisle"
+        },
+        {
+          "file": "broll_06_phone_shop.mp4",
+          "id": "pixabay_130212",
+          "query": "smartphone shopping daylight"
+        },
+        {
+          "file": "broll_07_retail_aisle.mp4",
+          "id": "pixabay_20910",
+          "query": "supermarket grocery aisle"
+        },
+        {
+          "file": "broll_08_ad_laptop.mp4",
+          "id": "pixabay_371022",
+          "query": "laptop graphs workspace"
+        },
+        {
+          "file": "broll_09_small_biz.mp4",
+          "id": "pixabay_293083",
+          "query": "woman laptop bright office"
+        },
+        {
+          "file": "broll_10_server_rack.mp4",
+          "id": "pixabay_197208",
+          "query": "data center ethernet cable"
+        },
+        {
+          "file": "broll_11_card_cash.mp4",
+          "id": "pixabay_153461",
+          "query": "dollar bills cash hands"
+        },
+        {
+          "file": "broll_12_concert_crowd.mp4",
+          "id": "pixabay_1630",
+          "query": "concert stage lights live crowd"
+        }
+      ]
     }
   ],
   "bannedClips": [
@@ -293,12 +398,12 @@
     },
     {
       "file": "broll_11_rotisserie.mp4",
-      "reason": "Ambiguous amber steam/glass macro close-up \u2014 replace with clear subject."
+      "reason": "Ambiguous amber steam/glass macro close-up — replace with clear subject."
     },
     {
       "file": "broll_04_card_tap.mp4",
       "pixabayId": "pixabay_269529",
-      "reason": "Contains Portuguese POS terminal text ('OPERA\u00c7\u00c3O ANULADA / RETIRE O CART\u00c3O') \u2014 spotted during EP03 zoomed screening (also previously archived in ep01 as broll_06_card.mp4)."
+      "reason": "Contains Portuguese POS terminal text ('OPERAÇÃO ANULADA / RETIRE O CARTÃO') — spotted during EP03 zoomed screening (also previously archived in ep01 as broll_06_card.mp4)."
     }
   ]
 }
