@@ -2,7 +2,7 @@
   "episode": "ep03",
   "primaryTitle": "Why Airlines Don't Care About Your $299 Ticket Anymore",
   "thumbnailFile": "Ep03_Thumb_A_v5.png",
-  "durationSec": 631.7,
+  "durationSec": 631.8,
   "youtubeDescription": "You paid $299 for a cramped middle seat in row 32 — yet Delta Air Lines made roughly $29 per passenger in operating profit across 200+ million flyers in FY2025 ($5.822B operating income on $63.364B revenue).\n\nFlip deeper inside Delta's audited FY2025 Form 10-K and Q3 2026 Form 10-Q: American Express paid Delta $8.2B in cash remuneration in FY2025 (+11% YoY — ~$41 per passenger!) and $6.9B in just the first nine months of 2026 (+14% YoY, dwarfing Delta's $3.819B 9M26 operating profit). Even on strict GAAP recognized revenue, SkyMiles loyalty hit $7.599B ($4.237B travel awards + $3.362B brand usage).\n\nMeanwhile, American Express's FY2025 Form 10-K reveals Delta co-brand cards represent ~13% of worldwide billed business and ~21% of ALL Card Member loans globally. Across Delta ($16.42B), American ($17.72B), and United ($15.91B), America's Big Three airlines sit on $50.05B in zero-interest customer float — and Delta backs $4.01B of debt with SkyMiles IP vs just $972M backed by physical aircraft (4.1× more!).\n\nCHAPTERS\n00:00 Cold Open: The $299 Ticket vs The $8.2B Check\n01:15 Why Flying Economy Is Barely Breaking Even\n02:49 The $8.2B Card Engine & Amex's 21% Secret\n04:23 The $50 Billion Zero-Interest Vault\n06:03 When Fake Miles Are Worth 4× More Than Jetliners\n07:55 The 2026 Loyalty Crackdown\n09:17 The Auditor's Verdict & What Breaks It\n\nPRIMARY SOURCES (SEC EDGAR)\n- Delta Air Lines (DAL) FY2025 Form 10-K (filed Feb 11, 2026; Acc. 0000027904-26-000013): https://www.sec.gov/Archives/edgar/data/27904/000002790426000013/0000027904-26-000013-index.html\n- Delta Air Lines (DAL) Q3 2026 Form 10-Q (filed Oct 9, 2026; Acc. 0000027904-26-000038): https://www.sec.gov/Archives/edgar/data/27904/000002790426000038/0000027904-26-000038-index.html\n- American Express (AXP) FY2025 Form 10-K (filed Feb 6, 2026; Acc. 0000004962-26-000080): https://www.sec.gov/Archives/edgar/data/4962/000000496226000080/0000004962-26-000080-index.html\n- American Airlines (AAL) FY2025 Form 10-K (filed Feb 18, 2026; Acc. 0000006201-26-000014) & Q3 2026 10-Q (Acc. 0000006201-26-000065): https://www.sec.gov/Archives/edgar/data/6201/000000620126000014/0000006201-26-000014-index.html\n- United Airlines (UAL) FY2025 Form 10-K (filed Feb 12, 2026; Acc. 0000100517-26-000023): https://www.sec.gov/Archives/edgar/data/100517/000010051726000023/0000100517-26-000023-index.html\n- Southwest Airlines (LUV) FY2025 Form 10-K (CIK 0000092380)\n\nCOMMENTARY & PRESS REPORTING NOTE\n- \"Credit card banks with wings\" is Wall Street analyst/commentator framing, NOT an accounting classification inside SEC filings. Derived figures (e.g., $50.05B combined Big Three float, ~$29 vs ~$41 per passenger) are computed from audited disclosures.\n- 2026 loyalty program changes (United 5×→3× non-cardholder rate in Apr 2026, ending flight-segment status for 2027 in Oct 2026, tapping Vasu Raja on Dec 16, 2026; American AAdvantage 2027 threshold hikes on Dec 16, 2026) are attributed to trade/press reporting (AFAR, CNN, The Points Guy) — NOT Form 10-K footnotes.\n\nDISCLAIMER\nEducational forensic business-model analysis only — NOT financial, investment, or tax advice.\n\n#Airlines #Delta #Amex #CreditCards #Economics #Form10K #NotBoringEconomics",
   "facebookLongCaption": "You paid $299 for a cramped middle seat — yet Delta only made ~$29 per flyer in operating profit in FY2025.\n\nMeanwhile, American Express paid Delta $8.2B in cash remuneration (~$41 per traveler!), and jumped another +14% to $6.9B in just 9M 2026. Across Delta, American, and United, America's Big Three airlines sit on $50.05B in zero-interest customer float — and Delta mortgaged 4.1× more debt against SkyMiles IP ($4.01B) than against actual airplanes ($972M).\n\nNote: \"Credit card banks with wings\" is analyst framing, not a Form 10-K line; 2026 loyalty rule changes come from AFAR, CNN & The Points Guy press reporting.\n\nFull English documentary with EN & ID subtitles ready.\n\nEducational analysis only — not financial advice.",
   "tags": [
@@ -17,10 +17,37 @@
     "not boring economics",
     "unit economics"
   ],
-  "notes": "EP03 WIP — updated after cloud render & proof QA. Posting left blank for manual upload.",
+  "notes": "Full 16:9 Master (10:31.8 / 288.1 MiB [302,055,721 B], NBE v3, Puck VO, Unified Cloud Matrix Run 51149725782 31m51s [15/15 green; master-16x9 14m05s veryfast, master-teasers 2m26s], -14.6 LUFS / -2.7 dBTP [target_i=-13.5], 16:9 B-roll 49.9%, AirlineBankDiorama luma 233.35-235.34, Verticals 29.4s/35.9s/32.4s [-14.5/-14.7/-14.6 LUFS, -2.6/-3.3/-3.3 dBTP, B-roll 45.7%-46.6% avg 46.25%], dual SRT EN+ID 211 cues, locked Ep03_Thumb_A_v5.png). Raw B-roll (32.04 MB) retained in main (Remote uploads.github.com HTTP 401; laptop vault/prune deferred). Posting left blank for manual upload.",
   "facebookReelsCaption1": "You paid $299 for row 32. Delta earned ~$29/flyer in operating profit — while Amex paid Delta $8.2B ($41/flyer!) for SkyMiles cards. Main Cabin fell 5% while Premium rose 7%, and the Big Three sit on $50.05B in zero-interest float.\n\nTap Related Video for the full forensic Form 10-K audit.\n\nEducational analysis only — not financial advice.\n#Airlines #Delta #Amex #Economics #NotBoringEconomics",
   "short1Title": "How One Airline Owns 21% of Amex's Credit Card Debt",
   "short1Caption": "Open American Express's FY2025 Form 10-K: Delta co-branded cards represent ~13% of Amex's worldwide billed business — and ~21% of ALL Card Member loans globally. In return, Amex paid Delta $8.2B in FY2025 (+14% to $6.9B in 9M26), while Citi paid American Airlines $6.2B against just $111M in net profit.\n\nEducational analysis only — not financial advice. Sources: AXP, DAL & AAL FY2025 Form 10-Ks.\n#Amex #Delta #CreditCards #Economics #NotBoringEconomics",
   "short2Title": "Why Airlines Borrow 4× More Against Miles Than Airplanes",
-  "short2Caption": "Check Delta's FY2025 Form 10-K debt schedule:\n• Debt backed by actual aircraft: $972M\n• Debt backed by SkyMiles IP Ltd.: $4.01B ($3.422B Notes + $588M Term Loan)\n= 4.1× more debt mortgaged against software points than aluminum jets!\n\nEducational analysis only — not financial advice. Source: DAL FY2025 Form 10-K.\n#Delta #SkyMiles #Airlines #Accounting #NotBoringEconomics"
+  "short2Caption": "Check Delta's FY2025 Form 10-K debt schedule:\n• Debt backed by actual aircraft: $972M\n• Debt backed by SkyMiles IP Ltd.: $4.01B ($3.422B Notes + $588M Term Loan)\n= 4.1× more debt mortgaged against software points than aluminum jets!\n\nEducational analysis only — not financial advice. Source: DAL FY2025 Form 10-K.\n#Delta #SkyMiles #Airlines #Accounting #NotBoringEconomics",
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v3.0",
+    "startedUtc": "2026-12-22T18:25:47Z",
+    "dispatchedUtc": "2026-12-22T19:30:44Z",
+    "completedUtc": "2026-12-22T20:15:37Z",
+    "totalCycleMinutes": 109.8,
+    "preProdMinutes": 65.0,
+    "cloudRenderMinutes": 31.9,
+    "proofQaMinutes": 11.3,
+    "deltaVsPrevMinutes": -16.5,
+    "tempoMedianPct": null,
+    "lufs": -14.6,
+    "truePeak": -2.7,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 0.0,
+      "sec_research": 1.8,
+      "script_vo": 24.4,
+      "tsx": 10.5,
+      "stills_qa": 28.2,
+      "qa_handoff": 11.3,
+      "cloudRender": 31.9
+    },
+    "topBottleneck": "stills_qa (28.2m) + script_vo (24.4m) + master-16x9 FFmpeg veryfast (14.1m)",
+    "upgradeApplied": "Enforce chronological MarkerChart axis order in lint, test superfast on master-16x9, ban pixabay_269529 (Portuguese POS text), add GH Actions B-roll vault workflow"
+  }
 }

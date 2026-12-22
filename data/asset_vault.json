@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-22T18:06:19Z",
+  "updatedUtc": "2026-12-22T20:15:36Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
+    "src/components/nbe/AirlineBankDiorama.tsx",
     "src/components/nbe/AnimatedNumberRoll.tsx",
     "src/components/nbe/CameraRig.tsx",
     "src/components/nbe/CashFloatDiorama.tsx",
@@ -40,6 +41,12 @@
       "file": "src/components/nbe/CircularBankDiorama.tsx",
       "meanLumaVerified": 228.88,
       "notes": "Dual-mode Bright Studio 3D (loop & supply modes, RoomEnvironment + ACESFilmic + Edges), supports zoomScale & showLabels for 9:16 (luma 240.06-240.79)."
+    },
+    {
+      "name": "AirlineBankDiorama",
+      "file": "src/components/nbe/AirlineBankDiorama.tsx",
+      "meanLumaVerified": 233.35,
+      "notes": "Dual-mode Bright Studio 3D (card_plane luma 235.34 & miles_vault luma 233.35; RoomEnvironment + ACESFilmic + Edges), supports zoomScale & showLabels for 9:16."
     }
   ],
   "audioGrooves": [
@@ -175,6 +182,25 @@
         "cloud",
         "cash"
       ]
+    },
+    {
+      "path": "public/media/ep03/boarding_pass_cutout.png",
+      "tags": [
+        "airlines",
+        "ticket",
+        "boarding_pass",
+        "travel"
+      ]
+    },
+    {
+      "path": "public/media/ep03/gold_card_cutout.png",
+      "tags": [
+        "credit_card",
+        "loyalty",
+        "gold",
+        "bank",
+        "finance"
+      ]
     }
   ],
   "archivedBrollVaults": [
@@ -267,7 +293,12 @@
     },
     {
       "file": "broll_11_rotisserie.mp4",
-      "reason": "Ambiguous amber steam/glass macro close-up — replace with clear subject."
+      "reason": "Ambiguous amber steam/glass macro close-up \u2014 replace with clear subject."
+    },
+    {
+      "file": "broll_04_card_tap.mp4",
+      "pixabayId": "pixabay_269529",
+      "reason": "Contains Portuguese POS terminal text ('OPERA\u00c7\u00c3O ANULADA / RETIRE O CART\u00c3O') \u2014 spotted during EP03 zoomed screening (also previously archived in ep01 as broll_06_card.mp4)."
     }
   ]
 }

@@ -160,6 +160,92 @@
         "topBottleneck": "master-16x9 FFmpeg veryfast (20.9m) + SRT Gemini 3 thinking fix",
         "upgradeApplied": "Add python-dotenv to bootstrap_remote_env.sh, test superfast preset on master-16x9, +0.5dB gain trim to -14.3 LUFS, bare integer brollDurationFrames"
       }
+    },
+    {
+      "id": "ep03",
+      "status": "completed",
+      "title": "Why Airlines Don't Care About Your $299 Ticket Anymore",
+      "primaryFiling": "DAL FY2025 Form 10-K (0000027904-26-000013) & Q3 2026 10-Q + AXP/AAL/UAL/LUV FY25 10-Ks",
+      "pillar": "Business Model / Forensic Accounting",
+      "thumbnailFile": "Ep03_Thumb_A_v5.png",
+      "openingArchetype": "PriceTagParadoxSplit",
+      "thumbnailArchetype": "RisographSingleGroundBait",
+      "distinctiveEntities": [
+        "delta",
+        "dal",
+        "skymiles",
+        "amex",
+        "axp",
+        "american airlines",
+        "aal",
+        "aadvantage",
+        "united",
+        "ual",
+        "mileageplus",
+        "citibank",
+        "southwest",
+        "luv"
+      ],
+      "durationSec16x9": 631.8,
+      "verticalPack": {
+        "files": [
+          "Ep03_Teaser1_9x16.mp4",
+          "Ep03_Short1_9x16.mp4",
+          "Ep03_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          29.4,
+          35.9,
+          32.4
+        ],
+        "topBottleneck": "master-teasers finished in 2m26s; Remote skips local tempo.py",
+        "metrics": {
+          "lufs": [
+            -14.5,
+            -14.7,
+            -14.6
+          ],
+          "truePeak": [
+            -2.6,
+            -3.3,
+            -3.3
+          ],
+          "brollCoverageAvg": 46.25
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.6,
+        "truePeak16x9": -2.7,
+        "brollCoverage16x9": 49.9,
+        "dioramaLumaMin": 233.35
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v3.0",
+        "startedUtc": "2026-12-22T18:25:47Z",
+        "dispatchedUtc": "2026-12-22T19:30:44Z",
+        "completedUtc": "2026-12-22T20:15:37Z",
+        "totalCycleMinutes": 109.8,
+        "preProdMinutes": 65.0,
+        "cloudRenderMinutes": 31.9,
+        "proofQaMinutes": 11.3,
+        "deltaVsPrevMinutes": -16.5,
+        "tempoMedianPct": null,
+        "lufs": -14.6,
+        "truePeak": -2.7,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 0.0,
+          "sec_research": 1.8,
+          "script_vo": 24.4,
+          "tsx": 10.5,
+          "stills_qa": 28.2,
+          "qa_handoff": 11.3,
+          "cloudRender": 31.9
+        },
+        "topBottleneck": "stills_qa (28.2m) + script_vo (24.4m) + master-16x9 FFmpeg veryfast (14.1m)",
+        "upgradeApplied": "Enforce chronological MarkerChart axis order in lint, test superfast on master-16x9, ban pixabay_269529 (Portuguese POS text), add GH Actions B-roll vault workflow"
+      }
     }
   ]
 }
