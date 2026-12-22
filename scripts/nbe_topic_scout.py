@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import argparse
 import importlib.util
+import io
 import json
 import math
 import os
@@ -220,7 +221,7 @@ def _suggest_packaging(title: str, ticker_hint: str | None) -> tuple[list[str], 
     thumb_seed = "READ LINE 3." if ticker_hint else "HIDDEN FEE."
     if any(k in title.lower() for k in ("airline", "miles", "flight")):
         thumb_seed = "NOT PLANES."
-        metaphor = "Plane boarding pass dangling over a giant credit card bait hook"
+        metaphor = "Full commercial jetliner fused with a metallic black-and-gold credit card core"
     elif any(k in title.lower() for k in ("bank", "credit", "interest", "fee")):
         thumb_seed = "FREE MONEY?"
         metaphor = "Crisp dollar bill stamped with red forensic interest circle"
@@ -292,12 +293,15 @@ def fetch_youtube_outliers(
             age_days = max(0.5, (now - pub_dt).total_seconds() / 86400.0)
             stat_el = entry.find(".//media:statistics", ns)
             views = int(stat_el.attrib.get("views", "0")) if stat_el is not None else 0
+            thumb_el = entry.find(".//media:thumbnail", ns)
+            thumb_url = (thumb_el.attrib.get("url", "") if thumb_el is not None else "").strip()
             if not title or "#shorts" in title.lower():
                 continue
             rows.append({
                 "title": title,
                 "source": f"youtube:{cname}",
                 "sourceUrl": link,
+                "thumbnailUrl": thumb_url,
                 "publishedUtc": pub_dt.isoformat(),
                 "views": views,
                 "viewsPerDay": round(views / age_days, 1),
@@ -426,7 +430,104 @@ def extract_hook_insights(video_url: str, hook_sec: float = 30.0) -> dict[str, A
         return None
 
 
-def run_scout(registry_path: Path, out_path: Path, limit: int = 12, mine_hooks: bool = False) -> dict[str, Any]:
+def build_rnd_outlier_board(
+    yt_rows: list[dict[str, Any]],
+    out_img: Path,
+    top_n: int = 6,
+) -> str | None:
+    """Fetch top distinct-channel YouTube outlier thumbnails into a 3x2 R&D board."""
+    try:
+        from PIL import Image, ImageDraw, ImageFont, ImageOps
+    except ImportError:
+        return None
+
+    ranked = sorted(
+        (r for r in yt_rows if r.get("thumbnailUrl")),
+        key=lambda r: (float(r.get("outlierRatio") or 0.0), float(r.get("marketVelocity") or 0.0)),
+        reverse=True,
+    )
+    picked: list[dict[str, Any]] = []
+    seen_sources: set[str] = set()
+    for r in ranked:
+        src = str(r.get("source") or "")
+        if src in seen_sources:
+            continue
+        seen_sources.add(src)
+        picked.append(r)
+        if len(picked) >= top_n:
+            break
+
+    tiles: list[tuple[dict[str, Any], Any]] = []
+    for r in picked:
+        url = str(r["thumbnailUrl"])
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+            with urllib.request.urlopen(req, timeout=8) as resp:
+                raw = resp.read()
+            im = Image.open(io.BytesIO(raw)).convert("RGB")
+            tiles.append((r, im))
+        except Exception:
+            continue
+
+    if not tiles:
+        return None
+
+    cols, rows = 3, 2
+    tile_w, tile_h = 460, 260
+    bar_h = 42
+    pad = 12
+    board_w = cols * tile_w + (cols + 1) * pad
+    board_h = rows * (tile_h + bar_h) + (rows + 1) * pad
+    canvas = Image.new("RGB", (board_w, board_h), (17, 17, 17))
+    draw = ImageDraw.Draw(canvas)
+
+    font = None
+    for cand in (
+        "C:/Windows/Fonts/arialbd.ttf",
+        "C:/Windows/Fonts/DejaVuSans-Bold.ttf",
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+        "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+    ):
+        if Path(cand).exists():
+            try:
+                font = ImageFont.truetype(cand, 15)
+                break
+            except Exception:
+                pass
+    if font is None:
+        font = ImageFont.load_default()
+
+    for idx, (row, im) in enumerate(tiles[: cols * rows]):
+        cx = idx % cols
+        cy = idx // cols
+        x0 = pad + cx * (tile_w + pad)
+        y0 = pad + cy * (tile_h + bar_h + pad)
+        fitted = ImageOps.fit(im, (tile_w, tile_h), method=Image.Resampling.LANCZOS)
+        canvas.paste(fitted, (x0, y0))
+        draw.rectangle([x0, y0 + tile_h, x0 + tile_w, y0 + tile_h + bar_h], fill=(28, 28, 28))
+        draw.rectangle([x0, y0 + tile_h, x0 + 5, y0 + tile_h + bar_h], fill=(215, 38, 30))
+        ch_name = str(row.get("source") or "").replace("youtube:", "")
+        ratio = float(row.get("outlierRatio") or 0.0)
+        title_txt = str(row.get("title") or "").strip()
+        if len(title_txt) > 52:
+            title_txt = title_txt[:49] + "..."
+        label = f"{ch_name} | {ratio:.1f}x\n{title_txt}"
+        draw.multiline_text((x0 + 12, y0 + tile_h + 4), label, fill=(245, 243, 236), font=font, spacing=2)
+
+    out_img.parent.mkdir(parents=True, exist_ok=True)
+    tmp = out_img.with_name(out_img.stem + ".tmp.jpg")
+    canvas.save(tmp, format="JPEG", quality=86, optimize=True)
+    os.replace(tmp, out_img)
+    return str(out_img)
+
+
+def run_scout(
+    registry_path: Path,
+    out_path: Path,
+    limit: int = 12,
+    mine_hooks: bool = False,
+    rnd_board_path: Path | None = None,
+) -> dict[str, Any]:
     reg = json.loads(registry_path.read_text(encoding="utf-8")) if registry_path.exists() else {}
     open_archs: list[str] = reg.get("openingArchetypes") or [
         "LiveWarehouseReceiptHook",
@@ -505,6 +606,10 @@ def run_scout(registry_path: Path, out_path: Path, limit: int = 12, mine_hooks: 
                 if hook:
                     cand["hookInsights"] = hook
 
+    rnd_board_saved: str | None = None
+    if rnd_board_path is not None and yt_rows:
+        rnd_board_saved = build_rnd_outlier_board(yt_rows, rnd_board_path, top_n=6)
+
     payload = {
         "schemaVersion": 1,
         "updatedUtc": datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
@@ -512,6 +617,7 @@ def run_scout(registry_path: Path, out_path: Path, limit: int = 12, mine_hooks: 
         "lastOpeningArchetype": last_open,
         "lastThumbnailArchetype": last_thumb,
         "preservedPriorCandidates": preserved_prior,
+        "rndOutlierBoard": rnd_board_saved,
         "rankedCount": len(filtered),
         "rankedCandidates": filtered,
         "liveFeeds": {
@@ -533,9 +639,16 @@ def main() -> None:
     ap.add_argument("--out", type=Path, default=ROOT_DIR / "out" / "topic_queue.json")
     ap.add_argument("--limit", type=int, default=10)
     ap.add_argument("--mine-hooks", action="store_true")
+    ap.add_argument("--rnd-board", type=Path, default=None, help="Optional output path for 3x2 YouTube outlier thumbnail board")
     args = ap.parse_args()
 
-    payload = run_scout(args.registry, args.out, limit=max(1, args.limit), mine_hooks=args.mine_hooks)
+    payload = run_scout(
+        args.registry,
+        args.out,
+        limit=max(1, args.limit),
+        mine_hooks=args.mine_hooks,
+        rnd_board_path=args.rnd_board,
+    )
     top5 = [
         {
             "score": c["totalScore"],

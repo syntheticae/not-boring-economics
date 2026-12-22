@@ -41,20 +41,21 @@ Inspect ALL 3 outputs via `read_file` (`EpXX_Thumb_1280x720.png`, `thumb_160x90.
 - [ ] **Safe Zone:** Zero text or focal object inside the dashed yellow `140×44` bottom-right box.
 - [ ] **Zero Copycat / Zero Repeat:** Visually distinct from the last 3 episodes in `Final/Thumbnails/`.
 
-If ANY check fails, refine the prompt and regenerate. Only after all 4 pass, install to both `Final/Thumbnails/EpXX_Thumb_A_v5.png` and `Final/EpXX_Thumb_A.png`:
+If ANY check fails, refine the prompt and regenerate. Next, run **Gate A Blind Packaging Critic** (fresh-context `research` subagent per `.agents/skills/nbe-studio-roles/SKILL.md` comparing `1280x720`, `160x90`, `safe_check`, last 3 shipped thumbnails, and `studio-brain/references/taste_anchor_board.jpg`). **Never run `--install` until Gate A returns `"verdict": "PASS"`** (max 2 forced regenerations; Round 3 failure escalates to user):
 ```bash
 py scripts/qa_thumbnail.py --episode epXX --src <generated_path> --install
 ```
 (Fallback: `NBEThumbnailV2.tsx` remains only for manual vector text recovery if a specific glyph repeatedly warps.)
 
-## 5. Pass-2 Solidness & Anti-AI-Render Critique Gate
-After Pass-1 passes basic QA, run a brutal craft audit before shipping:
-1. **Hero Frame Dominance (`>= 65%`):** Never leave a tiny miniature object floating on empty paper — push macro scale tight so the physical metaphor commands the frame even at `160×90`.
-2. **Rotate 4 Layout Geometries (Break `[Top Text / Bottom Object]`):** Never repeat the same geometry back-to-back:
+## 5. Pass-2/3 Solidness, Uncut Silhouette & Anti-AI-Slop Rules
+After Pass-1 passes basic QA, enforce these hard gates (audited by Blind Critic Gate A):
+1. **Hero Frame Dominance (`>= 65%`) & Full Uncut Silhouette:** Never leave a tiny miniature object floating on empty paper, AND **never crop off defining extremities** (e.g., jetliner nose cone or vertical tailfin) — keep the entire iconic silhouette crisp and unmistakable at `160×90`.
+2. **Massive Straight Solid Typography:** When placing a headline above the hero, default to straight, level, ultra-heavy solid editorial sans-serif spanning **`>= 75%` of top width**, pairing clean solid ink with a crisp straight rectangular accent block (e.g., Signal Yellow `#FFD43B` + Obsidian Black text, or Signal Red `#D7261E` + white text). Avoid weak, small, or tilted masking-tape strips unless intentionally monumental.
+3. **Rotate 4 Layout Geometries (Break `[Top Text / Bottom Object]`):** Never repeat the same geometry back-to-back:
    - `Z-Depth Breakthrough` (giant distressed background figure broken forward by lower-center hero)
    - `Diagonal Close-Up` (weathered object slicing diagonally corner-to-corner)
    - `Asymmetric Split` (dominant tear/object on one side, rugged print headline on opposite band)
    - `Macro Edge-to-Edge` (single object fills viewport with ink-stamped typography on calm area)
-3. **Zero CGI / Neon / Smooth-Ad Look:** Ban glowing holographic bars, sterile plastic 3D lids, or sci-fi rim glow. Use real creased paper, brushed metal, torn cardboard fibers, matte painted wood/print, and authentic shadows.
-4. **Legible Z-Depth Overlap Rule:** Foreground objects may overlap only the **bottom `30–35%`** of giant background numerals — never split a digit pair apart (e.g., `$6` | GPU | `4B` fails `160×90` readability!).
-5. **Active Physical Tension Verb:** Every prompt must show an action happening (`peeling`, `splitting`, `tearing`, `looping`, `slicing`, `wedging`) rather than a passive object sitting still.
+4. **Anti-Slop Physical Gravity Test (Zero CGI / Neon / Floating Chaos):** Ban glowing holographic bars, sterile plastic 3D lids, sci-fi rim glow, floating motherboard fragments, or unanchored floating dollar rings. Every object must rest with believable physical gravity, contact shadows, real creased paper, brushed metal, torn cardboard fibers, or matte painted wood/print.
+5. **Legible Z-Depth Overlap Rule:** Foreground objects may overlap only the **bottom `30–35%`** of giant background numerals — never split a digit pair apart (e.g., `$6` | GPU | `4B` fails `160×90` readability!).
+6. **Active Physical Tension Verb:** Every prompt must show an action happening (`peeling`, `splitting`, `tearing`, `looping`, `slicing`, `printing`, `wedging`) rather than a passive object sitting still.

@@ -1,0 +1,81 @@
+---
+name: nbe-studio-roles
+description: >-
+  Autonomous 3-role studio separation (R&D Researcher, Builder, Fresh-Context Blind
+  Adversarial Critic) with 1-bet-per-episode innovation ratchet and Gate A/B veto
+  controls for Not Boring Economics (v4.1+). Activate whenever starting an episode,
+  evaluating thumbnails/stills, or running structural R&D upgrades.
+---
+
+# Not Boring Economics — Autonomous 3-Role Studio & QC Protocol (v4.1)
+
+No single agent may invent, build, **and** approve its own visual work. Separate roles cleanly so every episode compounds craft autonomously without bloating render time or shipping AI slop.
+
+## 1. The 3 Separated Roles
+
+### Role 1 — R&D & Market Researcher (Step 0, `<= 5m`)
+1. Run:
+   ```bash
+   python3 scripts/nbe_topic_scout.py --out out/topic_queue.json --limit 10 --mine-hooks --rnd-board out/rnd_outlier_board.jpg
+   ```
+   (Windows: use `py`.)
+2. Inspect via `read_file`:
+   - `out/rnd_outlier_board.jpg` (top 6 live YouTube economics outlier thumbnails)
+   - `studio-brain/references/taste_anchor_board.jpg` (private user taste floor — never copy subjects/props)
+   - Latest row in `.agents/skills/nbe-pipeline/references/evolution-log.md`
+   - `data/asset_vault.json` (reuse before inventing)
+3. Write `out/<epXX>_rnd_brief.json` containing:
+   - `topic`, `ticker`, `primaryTwist` (1 sentence 10-K contradiction)
+   - `title`, `thumbText` (`0%` overlap verified via `title.py`)
+   - `thumbnailBrief`: `{family, layoutGeometry, activeVerb, heroSilhouette, bgPalette}`
+   - `innovationBet`: **EXACTLY `1`** scoped visual/editing/data-viz experiment tied directly to this episode's story (e.g., new chart variant, cutout choreography, or transition accent — zero random clutter!)
+
+### Role 2 — Director / Builder (Main Agent)
+- Executes SEC 10-K forensics, script, `Puck` VO + `read_file` audio QA, screened daylight B-roll, direct Nano Banana thumbnail, TSX chapters/verticals, and prototypes the `1` `innovationBet` (verify isolated still before spreading across chapters).
+- **FORBIDDEN** from self-approving thumbnails (`--install`) or cloud dispatch without passing Blind Critic Gate A and Gate B.
+
+### Role 3 — Fresh-Context Blind Adversarial Critic
+Always invoke via **`invoke_subagent`** with `TypeName: "research"`, `Model: "inherit"` (read-only sandbox, **zero Builder chat history, zero Builder reasoning or excuses**).
+
+#### Gate A — Early Packaging & Thumbnail Blind Critic (BEFORE TSX Assembly)
+Run right after Nano Banana generation + `scripts/qa_thumbnail.py`. Pass **ONLY**:
+- Exact video `title` + `thumbText` string
+- Raw paths: `1280x720`, `160x90`, and `safe_check` PNGs
+- Last 3 shipped thumbnails (`Final/Thumbnails/Ep*.png`)
+- `studio-brain/references/taste_anchor_board.jpg`
+
+Paste this adversarial framing verbatim:
+> *"Adversarial Gate A packaging audit. Assume the designer shipped AI slop. Find every reason a viewer scrolls past on mobile. Do NOT validate or summarize. Check all 5 binary VETO rules and compare honestly against taste_anchor_board.jpg and the previous 3 thumbnails."*
+
+**5 Hard Binary VETO Rules** (any `true` forces `"verdict": "VETO"`):
+1. **AI Slop / Chaos:** Messy floating collage, unanchored floating dollar rings/PCB scraps, neon CGI glow, or plastic clipart.
+2. **Cropped Hero Silhouette:** Defining extremities cut off (e.g., jetliner nose or vertical tailfin cropped) so silhouette fails instant `< 0.2s` recognition.
+3. **Weak Typography:** Headline too small, tilted/unsolid masking-tape feel, illegible at `160x90`, or lacking commanding weight/contrast.
+4. **Copycat / Repeat:** Repeats background family, layout geometry, or signature motif of last 3 episodes, or clones a reference prop/pose literally.
+5. **Defect / Safe-Zone Violation:** Misspelled character/digit, `> 0%` title-word overlap, or focal element/text colliding with bottom-right `140x44` timestamp pill.
+
+Required strict JSON reply:
+```json
+{"verdict":"PASS|VETO","score":0,"vetoReasons":[],"concreteFix":""}
+```
+Max **2 forced regenerations** per episode. If Round 3 still receives `VETO`, **STOP and escalate to the user** — never force a 4th silent retry or override the Critic.
+
+#### Gate B — Pre-Render Craft & R&D Promotion Blind Critic (AFTER Stills QA, BEFORE Cloud Dispatch)
+Builder first saves `pre_flight_lint.py` + `audit_nbe_pacing.py` stdout to `out/<epXX>_lint_report.txt`. Pass **ONLY**:
+- `chapters_grid.png`, `teasers_grid.png`, and the isolated `innovationBet` still
+- `out/<epXX>_lint_report.txt` and `luma_report.json`
+- `out/<epXX>_rnd_brief.json` (contract only — strip Builder notes)
+- Latest `N-1` row of `.agents/skills/nbe-pipeline/references/evolution-log.md`
+
+Pass Bar: **`score >= 90/100` AND `0` Auto-Fails** (0 plain text-only slides, `>= 3` distinct hand-drawn chart types on EP05+, 0 clipped labels / foreign signage, 0 `N-1` defect recurrences).
+
+Required strict JSON reply including mandatory **R&D Verdict**:
+```json
+{"verdict":"PASS|VETO","score":0,"autoFails":[],"fixes":[],"rndVerdict":"PROMOTE|EPISODE_ONLY|KILL","rndReason":""}
+```
+- **`PROMOTE`** → graduate the new component/pattern into `data/asset_vault.json` and `.agents/skills/nbe-visual-craft/SKILL.md` in Phase 4.
+- **`EPISODE_ONLY`** → keep cleanly inside `src/episodes/<epXX>/` (do not bloat shared engine).
+- **`KILL`** → revert/replace before cloud render so broken experiments never ship.
+
+## 2. Structural R&D Cadence
+Every **3 episodes** (or on-demand), audit the last 3 `evolution-log.md` rows + a fresh `out/rnd_outlier_board.jpg` to design major reusable upgrades inside `src/showcase/NBEVisualShowcase.tsx` outside live episode render deadlines.
