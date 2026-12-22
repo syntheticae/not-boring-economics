@@ -8,9 +8,9 @@ on:
         required: true
         default: "ep10"
       master_chapters:
-        description: "Comma-separated 16:9 chapter comp IDs (e.g. Ep10Ch01,Ep10Ch02)"
-        required: true
-        default: "Ep10Ch01"
+        description: "Comma-separated 16:9 chapter comp IDs (e.g. Ep10Ch01,Ep10Ch02). Leave empty for vertical-only runs."
+        required: false
+        default: ""
       teasers:
         description: "Optional comma-separated 9:16 vertical comp IDs (e.g. Ep15Teaser1Vertical,Ep15Short1Vertical,Ep15Short2Vertical)"
         required: false
@@ -28,6 +28,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       all_comps: ${{ steps.calc.outputs.all_comps }}
+      has_chapters: ${{ steps.calc.outputs.has_chapters }}
       has_teasers: ${{ steps.calc.outputs.has_teasers }}
     steps:
       - name: Compute combined parallel render matrix
@@ -57,6 +58,7 @@ jobs:
               raise SystemExit("Matrix cannot be empty")
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
               fh.write(f"all_comps={json.dumps(combined)}\n")
+              fh.write(f"has_chapters={'true' if chs else 'false'}\n")
               fh.write(f"has_teasers={'true' if ts else 'false'}\n")
           PY
 
@@ -162,7 +164,8 @@ jobs:
           retention-days: 1
 
   master-16x9:
-    needs: [render-matrix]
+    needs: [prepare-matrix, render-matrix]
+    if: needs.prepare-matrix.outputs.has_chapters == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -357,7 +360,7 @@ jobs:
                   "--inputs", str(t_file),
                   "--output", str(out_mp4),
                   "--preset", "reels",
-                  "--x264-preset", "faster",
+                  "--x264-preset", "veryfast",
               ], text=True)
               print(master_out, end="" if master_out.endswith("\n") else "\n")
               ln = {}

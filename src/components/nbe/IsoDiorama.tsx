@@ -20,6 +20,8 @@ export interface IsoDioramaProps {
   orbitAmplitude?: number;
   /** Total duration of this beat for 2-stage dynamic camera sweep */
   sweepDurationFrames?: number;
+  /** Optional orthographic zoom multiplier (e.g. ~0.58 for 1080px-wide 9:16 portrait frames) */
+  zoomScale?: number;
 }
 
 const TARGET: [number, number, number] = [0, 1.1, 0];
@@ -451,6 +453,7 @@ export const IsoDiorama: React.FC<IsoDioramaProps> = ({
   startFrame = 0,
   orbitAmplitude = 0.08,
   sweepDurationFrames = 240,
+  zoomScale = 1,
 }) => {
   const frame = useCurrentFrame();
   const { width: vw, height: vh } = useVideoConfig();
@@ -459,7 +462,8 @@ export const IsoDiorama: React.FC<IsoDioramaProps> = ({
   const localFrame = Math.max(0, frame - startFrame);
 
   const yaw = Math.sin(localFrame / 95) * orbitAmplitude;
-  const { pos: camPos, zoom } = computeIsoCamera(localFrame, sweepDurationFrames);
+  const { pos: camPos, zoom: baseZoom } = computeIsoCamera(localFrame, sweepDurationFrames);
+  const zoom = baseZoom * zoomScale;
 
   // Mathematically locked 3D anchor -> 2D screen dots
   const ptVault = projectLocalToScreen([-4.2, 3.85, -1.2], yaw, camPos, zoom, w, h);

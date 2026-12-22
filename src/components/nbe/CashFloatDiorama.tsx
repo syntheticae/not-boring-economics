@@ -12,6 +12,10 @@ export interface CashFloatDioramaProps {
   height?: number;
   startFrame?: number;
   sweepDurationFrames?: number;
+  /** Optional orthographic zoom multiplier (e.g. ~0.58 for 1080px-wide 9:16 portrait frames) */
+  zoomScale?: number;
+  /** Toggle 16:9 SVG leader overlays (set false inside custom 9:16 stages) */
+  showLabels?: boolean;
 }
 
 const TARGET: [number, number, number] = [0, 0.9, 0];
@@ -255,6 +259,8 @@ export const CashFloatDiorama: React.FC<CashFloatDioramaProps> = ({
   height = 1080,
   startFrame = 0,
   sweepDurationFrames = 180,
+  zoomScale = 1,
+  showLabels = true,
 }) => {
   const frame = useCurrentFrame();
   const { width: vw, height: vh } = useVideoConfig();
@@ -262,7 +268,8 @@ export const CashFloatDiorama: React.FC<CashFloatDioramaProps> = ({
   const h = height || vh;
   const local = Math.max(0, frame - startFrame);
   const yaw = Math.sin(local / 85) * 0.075;
-  const { pos: camPos, zoom } = computeCam(local, sweepDurationFrames);
+  const { pos: camPos, zoom: baseZoom } = computeCam(local, sweepDurationFrames);
+  const zoom = baseZoom * zoomScale;
 
   const ptDock = projectLocal([-3.4, 1.85, 0.3], yaw, camPos, zoom, w, h);
   const ptFloor = projectLocal([-0.2, 1.4, 0.2], yaw, camPos, zoom, w, h);
@@ -292,58 +299,62 @@ export const CashFloatDiorama: React.FC<CashFloatDioramaProps> = ({
         }}
       />
 
-      <svg width={w} height={h} viewBox={`0 0 ${w} ${h}`} style={{ position: "absolute", inset: 0, pointerEvents: "none" }}>
-        <polyline points={`${ptDock.x},${ptDock.y} ${ptDock.x - 40},152 440,152`} fill="none" stroke={NBE_COLORS.ink} strokeWidth={2.8} />
-        <circle cx={ptDock.x} cy={ptDock.y} r={6.5} fill={NBE_COLORS.ink} stroke="#FFFFFF" strokeWidth={2.5} />
+      {showLabels && (
+        <>
+          <svg width={w} height={h} viewBox={`0 0 ${w} ${h}`} style={{ position: "absolute", inset: 0, pointerEvents: "none" }}>
+            <polyline points={`${ptDock.x},${ptDock.y} ${ptDock.x - 40},152 440,152`} fill="none" stroke={NBE_COLORS.ink} strokeWidth={2.8} />
+            <circle cx={ptDock.x} cy={ptDock.y} r={6.5} fill={NBE_COLORS.ink} stroke="#FFFFFF" strokeWidth={2.5} />
 
-        <line x1={ptFloor.x} y1={ptFloor.y} x2={ptFloor.x} y2={Math.min(h - 190, ptFloor.y + 225)} stroke={NBE_COLORS.ink} strokeWidth={2.5} />
-        <circle cx={ptFloor.x} cy={ptFloor.y} r={6.5} fill="#2C4A6E" stroke="#FFFFFF" strokeWidth={2.5} />
+            <line x1={ptFloor.x} y1={ptFloor.y} x2={ptFloor.x} y2={Math.min(h - 190, ptFloor.y + 225)} stroke={NBE_COLORS.ink} strokeWidth={2.5} />
+            <circle cx={ptFloor.x} cy={ptFloor.y} r={6.5} fill="#2C4A6E" stroke="#FFFFFF" strokeWidth={2.5} />
 
-        <polyline points={`${ptVault.x},${ptVault.y} ${ptVault.x + 36},138 ${w - 450},138`} fill="none" stroke={NBE_COLORS.red} strokeWidth={3.2} />
-        <circle cx={ptVault.x} cy={ptVault.y} r={7.5} fill={NBE_COLORS.red} stroke="#FFFFFF" strokeWidth={2.5} />
-      </svg>
+            <polyline points={`${ptVault.x},${ptVault.y} ${ptVault.x + 36},138 ${w - 450},138`} fill="none" stroke={NBE_COLORS.red} strokeWidth={3.2} />
+            <circle cx={ptVault.x} cy={ptVault.y} r={7.5} fill={NBE_COLORS.red} stroke="#FFFFFF" strokeWidth={2.5} />
+          </svg>
 
-      <div
-        style={{
-          position: "absolute", left: 72, top: 120, fontFamily: NBE_FONTS.mono, fontSize: 21, fontWeight: 700,
-          letterSpacing: 1.4, color: NBE_COLORS.ink, backgroundColor: "#FFFFFF", padding: "10px 18px",
-          border: `2.5px solid ${NBE_COLORS.ink}`, boxShadow: "0 10px 22px rgba(17,19,22,0.12)",
-        }}
-      >
-        SUPPLIER DOCK · 30.1d DPO ($19.78B AP)
-      </div>
+          <div
+            style={{
+              position: "absolute", left: 72, top: 120, fontFamily: NBE_FONTS.mono, fontSize: 21, fontWeight: 700,
+              letterSpacing: 1.4, color: NBE_COLORS.ink, backgroundColor: "#FFFFFF", padding: "10px 18px",
+              border: `2.5px solid ${NBE_COLORS.ink}`, boxShadow: "0 10px 22px rgba(17,19,22,0.12)",
+            }}
+          >
+            SUPPLIER DOCK · 30.1d DPO ($19.78B AP)
+          </div>
 
-      <div
-        style={{
-          position: "absolute", right: 72, top: 106, fontFamily: NBE_FONTS.mono, fontSize: 22, fontWeight: 700,
-          letterSpacing: 1.4, color: "#FFFFFF", backgroundColor: NBE_COLORS.red, padding: "12px 22px",
-          border: `2.5px solid ${NBE_COLORS.ink}`, boxShadow: "0 12px 26px rgba(215,38,30,0.28)",
-        }}
-      >
-        CASH + DEFERRED VAULT · ~$4.52B FLOAT
-      </div>
+          <div
+            style={{
+              position: "absolute", right: 72, top: 106, fontFamily: NBE_FONTS.mono, fontSize: 22, fontWeight: 700,
+              letterSpacing: 1.4, color: "#FFFFFF", backgroundColor: NBE_COLORS.red, padding: "12px 22px",
+              border: `2.5px solid ${NBE_COLORS.ink}`, boxShadow: "0 12px 26px rgba(215,38,30,0.28)",
+            }}
+          >
+            CASH + DEFERRED VAULT · ~$4.52B FLOAT
+          </div>
 
-      <div
-        style={{
-          position: "absolute", left: Math.max(88, ptFloor.x - 190), top: Math.min(h - 196, ptFloor.y + 219),
-          fontFamily: NBE_FONTS.mono, fontSize: 20, fontWeight: 700, letterSpacing: 1.2,
-          color: NBE_COLORS.ink, backgroundColor: "rgba(255,255,255,0.96)", padding: "8px 16px",
-          border: `2px solid ${NBE_COLORS.ink}`,
-        }}
-      >
-        INVENTORY · 27.6d DIO ($18.12B)
-      </div>
+          <div
+            style={{
+              position: "absolute", left: Math.max(88, ptFloor.x - 190), top: Math.min(h - 196, ptFloor.y + 219),
+              fontFamily: NBE_FONTS.mono, fontSize: 20, fontWeight: 700, letterSpacing: 1.2,
+              color: NBE_COLORS.ink, backgroundColor: "rgba(255,255,255,0.96)", padding: "8px 16px",
+              border: `2px solid ${NBE_COLORS.ink}`,
+            }}
+          >
+            INVENTORY · 27.6d DIO ($18.12B)
+          </div>
 
-      <div
-        style={{
-          position: "absolute", left: 88, bottom: 64, fontFamily: NBE_FONTS.serif, fontSize: 44, fontWeight: 900,
-          color: NBE_COLORS.ink, backgroundColor: "rgba(255,255,255,0.96)", padding: "12px 26px",
-          border: `2.5px solid ${NBE_COLORS.ink}`, borderLeft: `10px solid ${NBE_COLORS.red}`,
-          boxShadow: "0 14px 32px rgba(17,19,22,0.14)",
-        }}
-      >
-        Paid in 27.6 Days — Suppliers Wait 30.1 Days
-      </div>
+          <div
+            style={{
+              position: "absolute", left: 88, bottom: 64, fontFamily: NBE_FONTS.serif, fontSize: 44, fontWeight: 900,
+              color: NBE_COLORS.ink, backgroundColor: "rgba(255,255,255,0.96)", padding: "12px 26px",
+              border: `2.5px solid ${NBE_COLORS.ink}`, borderLeft: `10px solid ${NBE_COLORS.red}`,
+              boxShadow: "0 14px 32px rgba(17,19,22,0.14)",
+            }}
+          >
+            Paid in 27.6 Days — Suppliers Wait 30.1 Days
+          </div>
+        </>
+      )}
     </div>
   );
 };

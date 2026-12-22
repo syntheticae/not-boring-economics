@@ -136,6 +136,7 @@ function buildEpisodeSheetCluster({ epCode, epCap, lastNo, meta = {}, finalDir, 
 function syncEpisodeToSheet(episodeId, options = {}) {
   const dryRun = Boolean(options.dryRun);
   const masterOnly = Boolean(options.masterOnly);
+  const appendVerticals = Boolean(options.appendVerticals);
   const envCopy = { ...process.env };
   loadDotEnvInto(envCopy, ROOT);
   const sid = (envCopy.NBE_SHEET_ID || "").trim();
@@ -162,7 +163,7 @@ function syncEpisodeToSheet(episodeId, options = {}) {
   // Check idempotency in Content Library!A1:B200 (header row 1, data starts row 2)
   const libRaw = JSON.parse(runGsheets(["readonly", "read", sid, "'Content Library'!A1:B200", "--json"]));
   const existingCodes = new Set(libRaw.slice(1).map((row) => String(row[1] || "").trim().toUpperCase()));
-  if (existingCodes.has(epCode)) {
+  if (existingCodes.has(epCode) && !appendVerticals) {
     console.log(`[sync-sheet] ${epCode} already exists in Content Library — skipping (idempotent).`);
     return { synced: false, reason: "already_exists", episode: epCode };
   }
@@ -184,9 +185,19 @@ function syncEpisodeToSheet(episodeId, options = {}) {
     lastNo,
     meta,
     finalDir: path.join(ROOT, "Final"),
-    masterOnly,
+    masterOnly: appendVerticals ? false : masterOnly,
   });
-  const { rows, masterMin, thumbFile } = cluster;
+  let rows = cluster.rows;
+  if (appendVerticals) {
+    rows = rows
+      .filter((r) => !existingCodes.has(String(r[1] || "").trim().toUpperCase()))
+      .map((r, idx) => [lastNo + 1 + idx, ...r.slice(1)]);
+    if (rows.length === 0) {
+      console.log(`[sync-sheet] All ${epCode} vertical rows already exist in Content Library — skipping (idempotent).`);
+      return { synced: false, reason: "already_exists", episode: epCode };
+    }
+  }
+  const { masterMin, thumbFile } = cluster;
   const endRow = startRow + rows.length - 1;
 
   // Locate Long-Form Count formula row dynamically inside Dashboard!A1:C25
@@ -235,14 +246,14 @@ function syncEpisodeToSheet(episodeId, options = {}) {
   const batchOps = [
     { op: "write", range: `'Content Library'!A${startRow}:M${endRow}`, data: rows },
   ];
-  if (countRowNum) {
+  if (!appendVerticals && countRowNum) {
     batchOps.push({
       op: "write",
       range: `Dashboard!B${countRowNum}:B${countRowNum}`,
       data: [['=COUNTIF(\'Content Library\'!D2:D,"16:9*")']],
     });
   }
-  if (pipeMatchRow) {
+  if (!appendVerticals && pipeMatchRow) {
     batchOps.push({
       op: "write",
       range: `'Topic Pipeline'!F${pipeMatchRow}:F${pipeMatchRow}`,
@@ -268,11 +279,12 @@ function syncEpisodeToSheet(episodeId, options = {}) {
 function main() {
   const epIdx = process.argv.indexOf("--episode");
   if (epIdx < 0 || !process.argv[epIdx + 1]) {
-    throw new Error("Usage: node scripts/sync-sheet-episode.js --episode <epXX> [--master-only] [--dry-run]");
+    throw new Error("Usage: node scripts/sync-sheet-episode.js --episode <epXX> [--master-only] [--append-verticals] [--dry-run]");
   }
   const dryRun = process.argv.includes("--dry-run");
   const masterOnly = process.argv.includes("--master-only");
-  syncEpisodeToSheet(process.argv[epIdx + 1], { dryRun, masterOnly });
+  const appendVerticals = process.argv.includes("--append-verticals");
+  syncEpisodeToSheet(process.argv[epIdx + 1], { dryRun, masterOnly, appendVerticals });
 }
 
 if (require.main === module) {

@@ -62,20 +62,25 @@ def get_redirect_url(art_id: int) -> str:
 def _decrypt_extracted_files(out_dir: Path, keep_encrypted: bool = False) -> None:
     """Decrypt any extracted *.mp4.enc files using artifact-crypto.js and verify SHA-256 against manifest."""
     expected_sha: dict[str, str] = {}
+    canonical_map: dict[str, str] = {}
     for mf in sorted(out_dir.glob("manifest_*.json")):
         try:
             data = json.loads(mf.read_text(encoding="utf-8"))
             for item in data.get("files") or []:
                 enc_name = item.get("encryptedName")
                 sha = item.get("plainSha256")
+                canon = item.get("canonicalName")
                 if enc_name and sha:
                     expected_sha[enc_name] = sha
+                if enc_name and canon:
+                    canonical_map[enc_name] = canon
         except Exception:
             pass
 
     crypto_js = ROOT / "scripts" / "artifact-crypto.js"
     for enc_file in sorted(out_dir.glob("*.mp4.enc")):
-        plain_out = enc_file.with_name(enc_file.name[:-4])
+        target_name = canonical_map.get(enc_file.name) or enc_file.name[:-4]
+        plain_out = enc_file.with_name(target_name)
         cmd = ["node", str(crypto_js), "decrypt", "--in", str(enc_file), "--out", str(plain_out)]
         if enc_file.name in expected_sha:
             cmd.extend(["--expected-sha256", expected_sha[enc_file.name]])

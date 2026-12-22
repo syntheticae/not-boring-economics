@@ -16,6 +16,10 @@ import { Ep01Ch05ExecutiveFlywheel } from "./episodes/ep01/chapters/Ep01Ch05Exec
 import { Ep01Ch06CashFloat } from "./episodes/ep01/chapters/Ep01Ch06CashFloat";
 import { Ep01Ch07Verdict } from "./episodes/ep01/chapters/Ep01Ch07Verdict";
 import { getEp01Chapter } from "./episodes/ep01/chapters/chapterHelpers";
+import { Ep01Teaser1Vertical } from "./episodes/ep01/verticals/Ep01Teaser1Vertical";
+import { Ep01Short1Vertical } from "./episodes/ep01/verticals/Ep01Short1Vertical";
+import { Ep01Short2Vertical } from "./episodes/ep01/verticals/Ep01Short2Vertical";
+import { getEp01Vertical } from "./episodes/ep01/verticals/verticalHelpers";
 
 const EP01_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
   { id: "ch01", comp: Ep01Ch01ColdOpen },
@@ -27,10 +31,30 @@ const EP01_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
   { id: "ch07", comp: Ep01Ch07Verdict },
 ];
 
+const EP01_VERTICALS: Array<{ id: string; comp: React.FC }> = [
+  { id: "teaser1", comp: Ep01Teaser1Vertical },
+  { id: "short1", comp: Ep01Short1Vertical },
+  { id: "short2", comp: Ep01Short2Vertical },
+];
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
       <Folder name="NotBoringEconomics-EP01">
+        {EP01_VERTICALS.map(({ id, comp }) => {
+          const v = getEp01Vertical(id);
+          return (
+            <Composition
+              key={v.compId}
+              id={v.compId}
+              component={comp}
+              durationInFrames={v.durationFrames}
+              fps={30}
+              width={1080}
+              height={1920}
+            />
+          );
+        })}
         {EP01_FULL_CHAPTERS.map(({ id, comp }) => {
           const ch = getEp01Chapter(id);
           return (

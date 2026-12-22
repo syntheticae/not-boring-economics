@@ -123,6 +123,9 @@ def main() -> None:
     ap.add_argument("--source-glob", default="src/episodes/ep01/Ep01PreviewOpen.tsx")
     ap.add_argument("--iso-windows", default="45.8:3.0", help="Comma-separated startSec:durSec pairs for IsoDiorama luma checks")
     ap.add_argument("--timeline", type=Path, default=None, help="Optional timeline JSON carrying exact brollDurationSec")
+    ap.add_argument("--max-hold", type=float, default=0.0, help="Optional max static hold ceiling in seconds (e.g. 4.0 for 9:16)")
+    ap.add_argument("--skip-iso", action="store_true", help="Skip 3D IsoDiorama luma gate when composition has no 3D set-piece")
+    ap.add_argument("--min-cuts-30s", type=int, default=7, help="Minimum detected visual cuts in first 30 seconds")
     args = ap.parse_args()
 
     video = args.video.resolve()
@@ -139,10 +142,11 @@ def main() -> None:
     max_hold = max(gaps) if gaps else dur
 
     iso_results = []
-    for s_sec, d_sec in iso_windows:
-        if s_sec < dur:
-            eff_d = max(0.5, min(d_sec, dur - s_sec - 0.1))
-            iso_results.append({"startSec": s_sec, "durSec": round(eff_d, 2), "meanLuma": measure_segment_luma(video, s_sec, eff_d)})
+    if not args.skip_iso:
+        for s_sec, d_sec in iso_windows:
+            if s_sec < dur:
+                eff_d = max(0.5, min(d_sec, dur - s_sec - 0.1))
+                iso_results.append({"startSec": s_sec, "durSec": round(eff_d, 2), "meanLuma": measure_segment_luma(video, s_sec, eff_d)})
     iso_luma = min((r["meanLuma"] for r in iso_results), default=0.0)
 
     silences = detect_silence_gaps(video, db="-38dB", min_sec=1.1)
@@ -169,11 +173,12 @@ def main() -> None:
         "brollSequenceCoverageSec": round(broll_sec, 2),
         "brollSequenceCoveragePct": broll_pct,
         "gates": {
-            "cutsInFirst30s_ge7": len(cuts_30) >= 7,
-            "isoDioramaLuma_ge165": iso_luma >= 165.0,
+            "cutsInFirst30s_geMin": len(cuts_30) >= args.min_cuts_30s,
+            "isoDioramaLuma_ge165": True if args.skip_iso else iso_luma >= 165.0,
             "noDeadAirOver1_1s": len(silences) == 0,
             "brollClips_ge5": broll_clips >= 5,
             "brollCoverage_ge25pct": broll_pct >= 25.0,
+            **({"maxHoldBetweenCuts_leLimit": max_hold <= args.max_hold} if args.max_hold > 0 else {}),
         },
     }
     checks["allPassed"] = all(checks["gates"].values())
