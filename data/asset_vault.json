@@ -1,12 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-22T14:30:00Z",
+  "updatedUtc": "2026-12-22T18:06:19Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AnimatedNumberRoll.tsx",
     "src/components/nbe/CameraRig.tsx",
     "src/components/nbe/CashFloatDiorama.tsx",
     "src/components/nbe/CinemaAudioBedNBE.tsx",
+    "src/components/nbe/CircularBankDiorama.tsx",
     "src/components/nbe/ForensicStamp.tsx",
     "src/components/nbe/GraphPaperDesk.tsx",
     "src/components/nbe/IsoDiorama.tsx",
@@ -33,32 +34,148 @@
       "file": "src/components/nbe/CashFloatDiorama.tsx",
       "meanLumaVerified": 205.13,
       "notes": "Cash-flow negative working capital float loop; supports zoomScale & showLabels for 9:16."
+    },
+    {
+      "name": "CircularBankDiorama",
+      "file": "src/components/nbe/CircularBankDiorama.tsx",
+      "meanLumaVerified": 228.88,
+      "notes": "Dual-mode Bright Studio 3D (loop & supply modes, RoomEnvironment + ACESFilmic + Edges), supports zoomScale & showLabels for 9:16 (luma 240.06-240.79)."
     }
   ],
   "audioGrooves": [
-    { "path": "public/audio/nbe_grooves/bgm_groove_main.mp3", "bpm": 118, "mood": "investigative_pocket", "source": "ep01_generated" },
-    { "path": "public/audio/nbe_grooves/bgm_groove_pulse.mp3", "bpm": 122, "mood": "data_drive", "source": "ep01_generated" },
-    { "path": "public/audio/nbe_grooves/bgm_groove_float.mp3", "bpm": 112, "mood": "ledger_reflection", "source": "ep01_generated" }
+    {
+      "path": "public/audio/nbe_grooves/bgm_groove_main.mp3",
+      "bpm": 118,
+      "mood": "investigative_pocket",
+      "source": "ep01_generated"
+    },
+    {
+      "path": "public/audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "bpm": 122,
+      "mood": "data_drive",
+      "source": "ep01_generated"
+    },
+    {
+      "path": "public/audio/nbe_grooves/bgm_groove_float.mp3",
+      "bpm": 112,
+      "mood": "ledger_reflection",
+      "source": "ep01_generated"
+    }
   ],
   "sfxDir": "public/audio/sfx",
   "sfxFiles": [
-    "chapter_sting.wav", "cinema_riser.wav", "hud_tick.wav", "metal_clank.wav",
-    "micro_pop.wav", "micro_tick.wav", "page-turn.wav", "paper_snap.wav",
-    "seismic_impact.wav", "sfx_barcode_beep.wav", "sfx_card_slap.wav",
-    "sfx_cha_ching.wav", "sfx_marker_squeak.wav", "sfx_paper_slide.wav",
-    "sfx_pen_scratch.wav", "sfx_punch_hit.wav", "sfx_receipt_print.wav",
-    "sfx_whoosh_tight.wav", "short_riser.wav", "shutter-modern.wav",
-    "sonar_ping.wav", "sub_drop.wav", "switch.wav", "voltage_hum.wav",
-    "whip.wav", "whoosh.wav"
+    "chapter_sting.wav",
+    "cinema_riser.wav",
+    "hud_tick.wav",
+    "metal_clank.wav",
+    "micro_pop.wav",
+    "micro_tick.wav",
+    "page-turn.wav",
+    "paper_snap.wav",
+    "seismic_impact.wav",
+    "sfx_barcode_beep.wav",
+    "sfx_card_slap.wav",
+    "sfx_cha_ching.wav",
+    "sfx_marker_squeak.wav",
+    "sfx_paper_slide.wav",
+    "sfx_pen_scratch.wav",
+    "sfx_punch_hit.wav",
+    "sfx_receipt_print.wav",
+    "sfx_whoosh_tight.wav",
+    "short_riser.wav",
+    "shutter-modern.wav",
+    "sonar_ping.wav",
+    "sub_drop.wav",
+    "switch.wav",
+    "voltage_hum.wav",
+    "whip.wav",
+    "whoosh.wav"
   ],
   "cutouts": [
-    { "path": "public/media/nbe/airplane_card_cutout.png", "tags": ["airlines", "credit_card", "ep02_ready"] },
-    { "path": "public/media/nbe/card_cutout.png", "tags": ["membership", "credit_card", "retail"] },
-    { "path": "public/media/nbe/chicken_cutout.png", "tags": ["costco", "food", "loss_leader"] },
-    { "path": "public/media/nbe/exec_card_cutout.png", "tags": ["costco", "tier", "card"] },
-    { "path": "public/media/nbe/hotdog_cutout.png", "tags": ["costco", "food", "loss_leader"] },
-    { "path": "public/media/nbe/kirkland_pallet_cutout.png", "tags": ["wholesale", "pallet", "logistics"] },
-    { "path": "public/media/nbe/warehouse_cutout.png", "tags": ["retail", "warehouse", "store"] }
+    {
+      "path": "public/media/nbe/airplane_card_cutout.png",
+      "tags": [
+        "airlines",
+        "credit_card",
+        "ep02_ready"
+      ]
+    },
+    {
+      "path": "public/media/nbe/card_cutout.png",
+      "tags": [
+        "membership",
+        "credit_card",
+        "retail"
+      ]
+    },
+    {
+      "path": "public/media/nbe/chicken_cutout.png",
+      "tags": [
+        "costco",
+        "food",
+        "loss_leader"
+      ]
+    },
+    {
+      "path": "public/media/nbe/exec_card_cutout.png",
+      "tags": [
+        "costco",
+        "tier",
+        "card"
+      ]
+    },
+    {
+      "path": "public/media/nbe/hotdog_cutout.png",
+      "tags": [
+        "costco",
+        "food",
+        "loss_leader"
+      ]
+    },
+    {
+      "path": "public/media/nbe/kirkland_pallet_cutout.png",
+      "tags": [
+        "wholesale",
+        "pallet",
+        "logistics"
+      ]
+    },
+    {
+      "path": "public/media/nbe/warehouse_cutout.png",
+      "tags": [
+        "retail",
+        "warehouse",
+        "store"
+      ]
+    },
+    {
+      "path": "public/media/ep02/ep02_thumb_zine_cutout.png",
+      "tags": [
+        "nvidia",
+        "gpu",
+        "wafer",
+        "circular_loop",
+        "thumbnail"
+      ]
+    },
+    {
+      "path": "public/media/ep02/gpu_chip_cutout.png",
+      "tags": [
+        "nvidia",
+        "gpu",
+        "hardware",
+        "semiconductor"
+      ]
+    },
+    {
+      "path": "public/media/ep02/server_rack_cutout.png",
+      "tags": [
+        "datacenter",
+        "server",
+        "cloud",
+        "cash"
+      ]
+    }
   ],
   "archivedBrollVaults": [
     {
@@ -66,26 +183,91 @@
       "releaseTag": "asset-vault-ep01",
       "restoreCommand": "py scripts/archive_episode_media.py restore --episode ep01",
       "verifiedCleanClips": [
-        { "file": "broll_01_warehouse.mp4", "id": "pixabay_209883", "query": "retail store shelf" },
-        { "file": "broll_04_shelves.mp4", "id": "pixabay_197209", "query": "warehouse logistics shelves" },
-        { "file": "broll_05_forklift.mp4", "id": "pixabay_154950", "query": "warehouse logistics shelves" },
-        { "file": "broll_06_card.mp4", "id": "pixabay_269529", "query": "credit card payment terminal" },
-        { "file": "broll_07_crowd.mp4", "id": "pixabay_24114", "query": "crowded store parking lot" },
-        { "file": "broll_08_factory.mp4", "id": "pixabay_141581", "query": "warehouse pallets logistics" },
-        { "file": "broll_09_truck_aerial.mp4", "id": "pixabay_107330", "query": "freight truck highway" },
-        { "file": "broll_10_truck_straight.mp4", "id": "pixabay_180618", "query": "delivery courier parcel" },
-        { "file": "broll_13_office_ledger.mp4", "id": "pixabay_215751", "query": "office accounting calculator desk" },
-        { "file": "broll_14_cash_bills.mp4", "id": "pixabay_263588", "query": "counting dollar bills money" },
-        { "file": "broll_15_cash_fan.mp4", "id": "pixabay_20857", "query": "counting dollar bills money" },
-        { "file": "broll_16_cargo_port.mp4", "id": "pixabay_23008", "query": "shipping container cargo port" },
-        { "file": "broll_17_cardboard_box.mp4", "id": "pixabay_74506", "query": "packing cardboard box" },
-        { "file": "broll_18_airplane.mp4", "id": "pixabay_129855", "query": "commercial airplane takeoff daylight" }
+        {
+          "file": "broll_01_warehouse.mp4",
+          "id": "pixabay_209883",
+          "query": "retail store shelf"
+        },
+        {
+          "file": "broll_04_shelves.mp4",
+          "id": "pixabay_197209",
+          "query": "warehouse logistics shelves"
+        },
+        {
+          "file": "broll_05_forklift.mp4",
+          "id": "pixabay_154950",
+          "query": "warehouse logistics shelves"
+        },
+        {
+          "file": "broll_06_card.mp4",
+          "id": "pixabay_269529",
+          "query": "credit card payment terminal"
+        },
+        {
+          "file": "broll_07_crowd.mp4",
+          "id": "pixabay_24114",
+          "query": "crowded store parking lot"
+        },
+        {
+          "file": "broll_08_factory.mp4",
+          "id": "pixabay_141581",
+          "query": "warehouse pallets logistics"
+        },
+        {
+          "file": "broll_09_truck_aerial.mp4",
+          "id": "pixabay_107330",
+          "query": "freight truck highway"
+        },
+        {
+          "file": "broll_10_truck_straight.mp4",
+          "id": "pixabay_180618",
+          "query": "delivery courier parcel"
+        },
+        {
+          "file": "broll_13_office_ledger.mp4",
+          "id": "pixabay_215751",
+          "query": "office accounting calculator desk"
+        },
+        {
+          "file": "broll_14_cash_bills.mp4",
+          "id": "pixabay_263588",
+          "query": "counting dollar bills money"
+        },
+        {
+          "file": "broll_15_cash_fan.mp4",
+          "id": "pixabay_20857",
+          "query": "counting dollar bills money"
+        },
+        {
+          "file": "broll_16_cargo_port.mp4",
+          "id": "pixabay_23008",
+          "query": "shipping container cargo port"
+        },
+        {
+          "file": "broll_17_cardboard_box.mp4",
+          "id": "pixabay_74506",
+          "query": "packing cardboard box"
+        },
+        {
+          "file": "broll_18_airplane.mp4",
+          "id": "pixabay_129855",
+          "query": "commercial airplane takeoff daylight"
+        }
       ]
     }
   ],
   "bannedClips": [
-    { "file": "broll_02_cart.mp4", "reason": "Contains tiny yellow Turkish 'COK IYI FIYAT' signage tags inside cart." },
-    { "file": "broll_12_grill.mp4", "reason": "Shows burger patty instead of hot dog sausage." },
-    { "file": "broll_11_rotisserie.mp4", "reason": "Ambiguous amber steam/glass macro close-up — replace with clear subject." }
+    {
+      "file": "broll_02_cart.mp4",
+      "reason": "Contains tiny yellow Turkish 'COK IYI FIYAT' signage tags inside cart."
+    },
+    {
+      "file": "broll_12_grill.mp4",
+      "reason": "Shows burger patty instead of hot dog sausage."
+    },
+    {
+      "file": "broll_11_rotisserie.mp4",
+      "reason": "Ambiguous amber steam/glass macro close-up — replace with clear subject."
+    }
   ]
 }

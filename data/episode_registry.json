@@ -23,7 +23,13 @@
       "thumbnailFile": "Ep01_Thumb_A_v5.png",
       "openingArchetype": "LiveWarehouseReceiptHook",
       "thumbnailArchetype": "RisographSingleGroundBait",
-      "distinctiveEntities": ["costco", "kirkland", "hot dog", "rotisserie", "lincoln premium poultry"],
+      "distinctiveEntities": [
+        "costco",
+        "kirkland",
+        "hot dog",
+        "rotisserie",
+        "lincoln premium poultry"
+      ],
       "durationSec16x9": 781.1,
       "verticalPack": {
         "files": [
@@ -31,15 +37,27 @@
           "Ep01_Short1_9x16.mp4",
           "Ep01_Short2_9x16.mp4"
         ],
-        "durationsSec": [42.1, 55.95, 51.0],
+        "durationsSec": [
+          42.1,
+          55.95,
+          51.0
+        ],
         "totalCycleMinutes": 45.2,
         "preProdMinutes": 15.5,
         "cloudRenderMinutes": 15.5,
         "proofQaMinutes": 14.2,
         "topBottleneck": "Short1 AAC true-peak overshoot (-0.4 dBTP) rework",
         "metrics": {
-          "lufs": [-14.7, -14.6, -14.8],
-          "truePeak": [-2.6, -3.6, -2.1],
+          "lufs": [
+            -14.7,
+            -14.6,
+            -14.8
+          ],
+          "truePeak": [
+            -2.6,
+            -3.6,
+            -2.1
+          ],
           "tempoMedianAvg": 3.9,
           "brollCoverageAvg": 45.2
         }
@@ -62,6 +80,85 @@
         "tempoMedianVerticalAvg": 3.9,
         "brollCoverage16x9": 38.6,
         "cuts16x9": 132
+      }
+    },
+    {
+      "id": "ep02",
+      "status": "completed",
+      "title": "NVIDIA Prints $130B Profit — Then Pays Its Own Customers",
+      "primaryFiling": "NVDA FY2026 Form 10-K (0001045810-26-000021)",
+      "pillar": "Business Model / Forensic Accounting",
+      "thumbnailFile": "Ep02_Thumb_A_v5.png",
+      "openingArchetype": "Form10KLineAuditSlam",
+      "thumbnailArchetype": "CleanHalftoneZineCutout",
+      "distinctiveEntities": [
+        "nvidia",
+        "nvda",
+        "cuda",
+        "blackwell",
+        "tsmc",
+        "groq",
+        "neocloud"
+      ],
+      "durationSec16x9": 658.5,
+      "verticalPack": {
+        "files": [
+          "Ep02_Teaser1_9x16.mp4",
+          "Ep02_Short1_9x16.mp4",
+          "Ep02_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          36.3,
+          41.5,
+          42.2
+        ],
+        "topBottleneck": "master-16x9 FFmpeg veryfast (20.9m); master-teasers finished in 2.5m",
+        "metrics": {
+          "lufs": [
+            -14.9,
+            -15.0,
+            -14.9
+          ],
+          "truePeak": [
+            -3.7,
+            -3.7,
+            -3.2
+          ],
+          "brollCoverageAvg": 45.8
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.9,
+        "truePeak16x9": -2.6,
+        "brollCoverage16x9": 42.8,
+        "dioramaLumaMin": 228.88
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v3.0",
+        "startedUtc": "2026-12-22T16:00:02Z",
+        "dispatchedUtc": "2026-12-22T17:13:43Z",
+        "completedUtc": "2026-12-22T18:06:20Z",
+        "totalCycleMinutes": 126.3,
+        "preProdMinutes": 73.7,
+        "cloudRenderMinutes": 40.2,
+        "proofQaMinutes": 9.4,
+        "deltaVsPrevMinutes": -72.9,
+        "tempoMedianPct": null,
+        "lufs": -14.9,
+        "truePeak": -2.6,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 0.4,
+          "sec_research": 0.8,
+          "script_vo": 17.5,
+          "tsx": 23.0,
+          "stills_qa": 32.0,
+          "qa_handoff": 9.4,
+          "cloudRender": 40.2
+        },
+        "topBottleneck": "master-16x9 FFmpeg veryfast (20.9m) + SRT Gemini 3 thinking fix",
+        "upgradeApplied": "Add python-dotenv to bootstrap_remote_env.sh, test superfast preset on master-16x9, +0.5dB gain trim to -14.3 LUFS, bare integer brollDurationFrames"
       }
     }
   ]

@@ -2,7 +2,7 @@
   "episode": "ep02",
   "primaryTitle": "NVIDIA Prints $130B Profit — Then Pays Its Own Customers",
   "thumbnailFile": "Ep02_Thumb_A_v5.png",
-  "durationSec": 658.3,
+  "durationSec": 658.5,
   "youtubeDescription": "NVIDIA sells $215.9 billion of AI silicon and keeps 60.4 cents of operating profit on every single dollar — beating Alphabet's entire $129.0B operating profit on barely half the revenue. With zero chip factories and ~42,000 employees, CapEx was just $6.04 billion (2.8% of sales).\n\nThen flip to Page 70 of NVIDIA's audited FY2026 Form 10-K (year ended January 25, 2026, filed February 25, 2026): $22.25B in private AI equity stakes (up 6.6x YoY), $11.4B in pending investment commitments, $27.0B in multi-year Cloud Service Agreements, and $3.5B in land/power/shell lease guarantees — a derived $64.15B ecosystem capital loop alongside $95.2B in supply commitments (flagged as a Critical Audit Matter) and 56% of receivables held by just three buyers.\n\nCHAPTERS\n00:00 Cold Open: The 60-Cent Dollar & Page 70\n01:03 From Gaming Cards to an 89.7% Data Center Engine\n02:32 Zero Factories, 71% Gross Margins\n04:02 Auditing the FY2026 Form 10-K Line by Line\n05:35 Page 70 — Inside The Bank of NVIDIA\n07:29 The $95.2B Supply Bet & Two-Customer Cliff\n09:16 Stress-Testing the Machine & The Auditor's Verdict\n\nPRIMARY SOURCES\n- NVIDIA Corporation FY2026 Form 10-K (year ended Jan 25, 2026; Accession 0001045810-26-000021): https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm\n- Peer SEC Form 10-Ks: Broadcom FY2026 (0001730168-26-000094), AMD FY2025 (0000002488-26-000021), Intel FY2025 (0000050863-26-000011), Alphabet FY2025 (0001652044-26-000018)\n- Note on terminology: \"Bank of NVIDIA\" and \"circular financing\" are analyst/media commentary framing — NOT official accounting classifications printed inside the Form 10-K. Every dollar figure cited for equity stakes, commitments, CSAs, and lease guarantees is pulled directly from audited disclosures.\n\nDISCLAIMER\nEducational forensic business-model analysis only — NOT financial, investment, or tax advice.\n\n#NVIDIA #NVDA #Economics #BusinessModel #Form10K #NotBoringEconomics",
   "facebookLongCaption": "NVIDIA printed $130.4B in operating profit on $215.9B in revenue — a 60.4% operating margin that beat Alphabet's entire operating income on half the sales.\n\nBut Page 70 of the audited FY2026 Form 10-K tells an even wilder story: $22.25B in private AI equity stakes (up 6.6x YoY), $11.4B in pending commitments, $27.0B in multi-year cloud agreements, and $3.5B in land/power/shell guarantees ($64.15B combined ecosystem loop — analyst framing, not a 10-K term), plus $95.2B in supply commitments flagged as a Critical Audit Matter.\n\nFull English documentary with EN & ID subtitles ready.\n\nEducational analysis only — not financial advice.",
   "tags": [
@@ -17,10 +17,37 @@
     "unit economics",
     "forensic accounting"
   ],
-  "notes": "Pending cloud render dispatch & proof QA (EP02 v3, Puck VO, dual SRT EN+ID 229 cues, 16:9 B-roll 42.8%, Ep02_Thumb_A_v5.png). Posting left blank for manual upload.",
+  "notes": "Full 16:9 Master (10:58.5 / 306.9 MB, NBE v3, Puck VO, Unified Cloud Matrix Run 51119965495 40m11s [15/15 green], -14.9 LUFS / -2.6 dBTP, 16:9 B-roll 42.8%, CircularBankDiorama luma 228.88-240.79, Verticals 36.3s/41.5s/42.2s [-14.9/-15.0/-14.9 LUFS, -3.7/-3.7/-3.2 dBTP, B-roll 42.8%-47.3%], dual SRT EN+ID 229 cues, locked Ep02_Thumb_A_v5.png). Posting left blank for manual upload.",
   "facebookReelsCaption1": "NVIDIA keeps 60.4 cents of operating profit per dollar — beating Alphabet on half the sales. Then flip to Page 70 of the FY2026 Form 10-K: $22.25B in private AI equity + $27.0B in cloud contracts + $11.4B pending + $3.5B guarantees = $64.15B circulating back into the ecosystem, alongside $95.2B in supply commitments.\n\nTap Related Video for the full forensic Form 10-K audit.\n\nEducational analysis only — not financial advice.\n#NVIDIA #AI #Economics #Form10K #NotBoringEconomics",
   "short1Title": "How 42,000 People Out-Earned Google's Entire Empire",
   "short1Caption": "Alphabet sold $402.8B to book $129.0B in operating profit (FY2025 10-K). NVIDIA sold $215.9B and booked $130.4B (FY2026 10-K) — $2.86M in net profit per employee.\n\nWhy? Zero chip factories. Intel spent $14.65B on CapEx and lost $2.2B operating. NVIDIA spent just $6.04B (2.8% of sales), writing CUDA and letting TSMC build the silicon — delivering a 71.1% gross margin.\n\nEducational analysis only — not financial advice. Sources: NVDA FY26, GOOGL FY25 & INTC FY25 Form 10-Ks.\n#NVIDIA #Google #Intel #BusinessModel #NotBoringEconomics",
   "short2Title": "Inside NVIDIA's $64B Customer Financing Loop (10-K)",
-  "short2Caption": "Flip NVIDIA's FY2026 Form 10-K to Page 70:\n• Non-marketable AI equity stakes: $22.25B (6.6× YoY; $17.5B cash)\n• Groq IP licensing cash outflow: $13.0B (separate line)\n• Pending investment commitments: $11.4B\n• Multi-year cloud agreements: $27.0B\n• Land/power/shell lease guarantees: $3.5B\n= $64.15B derived ecosystem sum (analyst framing, not a 10-K term), while 3 buyers hold 56% of receivables.\n\nEducational analysis only — not financial advice. Source: NVIDIA FY2026 Form 10-K (ended Jan 25, 2026).\n#NVIDIA #Accounting #AI #Form10K #NotBoringEconomics"
+  "short2Caption": "Flip NVIDIA's FY2026 Form 10-K to Page 70:\n• Non-marketable AI equity stakes: $22.25B (6.6× YoY; $17.5B cash)\n• Groq IP licensing cash outflow: $13.0B (separate line)\n• Pending investment commitments: $11.4B\n• Multi-year cloud agreements: $27.0B\n• Land/power/shell lease guarantees: $3.5B\n= $64.15B derived ecosystem sum (analyst framing, not a 10-K term), while 3 buyers hold 56% of receivables.\n\nEducational analysis only — not financial advice. Source: NVIDIA FY2026 Form 10-K (ended Jan 25, 2026).\n#NVIDIA #Accounting #AI #Form10K #NotBoringEconomics",
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v3.0",
+    "startedUtc": "2026-12-22T16:00:02Z",
+    "dispatchedUtc": "2026-12-22T17:13:43Z",
+    "completedUtc": "2026-12-22T18:06:20Z",
+    "totalCycleMinutes": 126.3,
+    "preProdMinutes": 73.7,
+    "cloudRenderMinutes": 40.2,
+    "proofQaMinutes": 9.4,
+    "deltaVsPrevMinutes": -72.9,
+    "tempoMedianPct": null,
+    "lufs": -14.9,
+    "truePeak": -2.6,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 0.4,
+      "sec_research": 0.8,
+      "script_vo": 17.5,
+      "tsx": 23.0,
+      "stills_qa": 32.0,
+      "qa_handoff": 9.4,
+      "cloudRender": 40.2
+    },
+    "topBottleneck": "master-16x9 FFmpeg veryfast (20.9m) + SRT Gemini 3 thinking fix",
+    "upgradeApplied": "Add python-dotenv to bootstrap_remote_env.sh, test superfast preset on master-16x9, +0.5dB gain trim to -14.3 LUFS, bare integer brollDurationFrames"
+  }
 }
