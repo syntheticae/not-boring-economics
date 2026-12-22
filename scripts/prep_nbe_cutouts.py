@@ -4,8 +4,9 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
-OUT_DIR = Path(r"D:\Project\Facebook\NotBoringEconomics\public\media\nbe")
-QA_DIR = Path(r"D:\Project\Facebook\NotBoringEconomics\out")
+ROOT = Path(__file__).resolve().parent.parent
+OUT_DIR = ROOT / "public" / "media" / "nbe"
+QA_DIR = ROOT / "out"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 QA_DIR.mkdir(parents=True, exist_ok=True)
 
