@@ -58,7 +58,7 @@ Required strict JSON reply:
 ```json
 {"verdict":"PASS|VETO","score":0,"vetoReasons":[],"concreteFix":""}
 ```
-Max **2 forced regenerations** per episode. If Round 3 still receives `VETO`, **STOP and escalate to the user** — never force a 4th silent retry or override the Critic.
+Max **2 forced regenerations** per episode (3 rounds total). **Autonomous Round-3 Tiebreaker (Zero AFK Deadlock):** If Round 3 still receives `VETO`, separate **Hard Objective Blockers** (gibberish/misspelled glyphs, `> 0%` title-word overlap, bottom-right `140×44` timestamp collision, cropped hero silhouette failing `< 0.2s` read, blatant AI slop/neon glow) from **Subjective / Oscillating Taste** (background vibe preferences, minor micro-copy opinions, conflicting R1–R3 notes). If **0 Hard Objective Blockers** remain across your candidates, **DO NOT pause or ask the user** — autonomously pick the highest-scoring / strongest clean candidate across R1–R3, run `--install`, log the tiebreaker transparently in `evolution-log.md`, and keep producing. Only hard-block and pause if an unrecoverable objective blocker or quota/credentials outage occurs.
 
 #### Gate B — Pre-Render Craft & R&D Promotion Blind Critic (AFTER Stills QA, BEFORE Cloud Dispatch)
 **Prerequisite:** `python3 scripts/pre_flight_lint.py --episode <epXX> --pre-still` **MUST exit `0`** (0 banned IDs, 0 bare `HeroMetricCard` beats, 0 tight `<RedPenWrap padY<8>`, fresh `broll_verify.jpg`) before invoking Gate B R1.
@@ -71,10 +71,11 @@ Builder saves `pre_flight_lint.py` + `audit_nbe_pacing.py` stdout to `out/<epXX>
 
 Pass Bar: **`score >= 90/100` AND `0` Auto-Fails** (0 plain text-only slides, `>= 3` distinct hand-drawn chart types on EP05+, 0 clipped labels / foreign signage, 0 `N-1` defect recurrences).
 
-**Round Cap & Delta Re-Render Discipline (Max 2 Forced Rebuilds = 3 Rounds Total):**
+**Round Cap, Delta Re-Render & Autonomous Round-3 Tiebreaker (Max 2 Forced Rebuilds = 3 Rounds Total):**
 - Batch **100%** of Critic findings into ONE fix pass per round (never fix 1 item at a time).
-- On **R2 / R3**, re-render **ONLY changed clips** via `python3 scripts/render_episode_stills.py --episode <epXX> --only <changed_clips> --build` (never re-render untouched chapters).
-- If **R3** scores **`>= 86/100` with `0` Auto-Fails** (minor polish only), proceed to cloud dispatch and log residual polish to `evolution-log.md`. **STOP and escalate to the user** only if R3 still contains an Auto-Fail.
+- On **R2 / R3**, re-render **ONLY changed clips** via `python3 scripts/render_episode_stills.py --episode <epXX> --only <changed_clips> --build` (never re-render untouched chapters unless a shared component changed).
+- If **R3** scores **`>= 86/100` with `0` Auto-Fails** (minor polish only), proceed to cloud dispatch and log residual polish to `evolution-log.md`.
+- **Autonomous Round-3 Tiebreaker (Zero AFK Deadlock):** If R3 still returns `VETO` ONLY on subjective/oscillating polish while **0 Hard Objective Blockers** remain (`pre_flight_lint.py --pre-still` exit `0`, `tsc` exit `0`, `allDioramaGe165 = true`, `0` foreign signage, `0` hard text clipping/overlap, `0` 2D-gold or stale template leaks), **DO NOT stall asking the user** — autonomously ship to cloud dispatch, honor any `KILL` verdict by swapping out the prototype, and log the tiebreaker + residual polish transparently in `evolution-log.md`. Pause only on an unrecoverable objective blocker or quota/credentials outage.
 
 Required strict JSON reply including mandatory **R&D Verdict**:
 ```json

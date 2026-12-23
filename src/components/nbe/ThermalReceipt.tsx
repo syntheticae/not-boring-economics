@@ -40,10 +40,10 @@ export interface ThermalReceiptProps {
  * Tactile thermal store receipt that feeds/prints line by line with micro-jitter.
  */
 export const ThermalReceipt: React.FC<ThermalReceiptProps> = ({
-  header = "WAREHOUSE CLUB",
-  subHeader = "MEMBER AUDIT COPY // FY2025",
+  header = "FORENSIC LEDGER",
+  subHeader = "",
   items,
-  footer = "THANK YOU FOR RENEWING",
+  footer = "",
   highlightIndex = -1,
   highlightStartFrame = 99999,
   circleIndex = -1,
@@ -68,7 +68,7 @@ export const ThermalReceipt: React.FC<ThermalReceiptProps> = ({
     fps,
     config: { damping: 16, stiffness: 120, mass: 0.9 },
   });
-  const totalPrintFrames = Math.max(12, items.length * framesPerLine + 14);
+  const totalPrintFrames = Math.max(6, items.length * framesPerLine + 2);
   const printProgress = interpolate(
     frame,
     [printStartFrame, printStartFrame + totalPrintFrames],
@@ -121,9 +121,11 @@ export const ThermalReceipt: React.FC<ThermalReceiptProps> = ({
       >
         <div style={{ textAlign: "center", marginBottom: 18 }}>
           <div style={{ fontSize: 28, fontWeight: 700, letterSpacing: 2.5 }}>{header}</div>
-          <div style={{ fontSize: 13, color: NBE_COLORS.muted, letterSpacing: 1.4, marginTop: 6 }}>
-            {subHeader}
-          </div>
+          {subHeader && (
+            <div style={{ fontSize: 13, color: NBE_COLORS.muted, letterSpacing: 1.4, marginTop: 6 }}>
+              {subHeader}
+            </div>
+          )}
           <div
             style={{
               borderBottom: `2px dashed ${NBE_COLORS.ruleStrong}`,
@@ -135,8 +137,9 @@ export const ThermalReceipt: React.FC<ThermalReceiptProps> = ({
 
         <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
           {items.map((item, idx) => {
-            const lineStart = printStartFrame + 6 + idx * framesPerLine;
-            const op = interpolate(frame, [lineStart, lineStart + 5], [0, 1], {
+            const lineStart = printStartFrame + idx * framesPerLine;
+            const lineFade = framesPerLine <= 2 ? 3 : 5;
+            const op = interpolate(frame, [lineStart, lineStart + lineFade], [0, 1], {
               extrapolateLeft: "clamp",
               extrapolateRight: "clamp",
             });
@@ -181,7 +184,7 @@ export const ThermalReceipt: React.FC<ThermalReceiptProps> = ({
                         color={circleColor}
                         strokeWidth={4.5}
                         padX={16}
-                        padY={7}
+                        padY={8}
                       >
                         {item.price}
                       </RedPenWrap>
@@ -193,7 +196,7 @@ export const ThermalReceipt: React.FC<ThermalReceiptProps> = ({
                         color={NBE_COLORS.red}
                         strokeWidth={4.5}
                         padX={6}
-                        padY={2}
+                        padY={8}
                       >
                         {item.price}
                       </RedPenWrap>
@@ -220,7 +223,9 @@ export const ThermalReceipt: React.FC<ThermalReceiptProps> = ({
             textAlign: "center",
           }}
         >
-          <div style={{ fontSize: 13, color: NBE_COLORS.muted, letterSpacing: 1.6 }}>{footer}</div>
+          {footer && (
+            <div style={{ fontSize: 13, color: NBE_COLORS.muted, letterSpacing: 1.6 }}>{footer}</div>
+          )}
           {showBarcode && (
             <div
               style={{

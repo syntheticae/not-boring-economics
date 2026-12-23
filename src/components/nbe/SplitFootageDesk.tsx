@@ -230,12 +230,15 @@ export const SplitFootageDesk: React.FC<SplitFootageDeskProps> = ({
               left: 44,
               bottom: 52,
               fontFamily: NBE_FONTS.hand,
-              fontSize: 64,
+              fontSize: 50,
               fontWeight: 700,
               color: "#FFFFFF",
-              lineHeight: 0.94,
-              transform: "rotate(-2.5deg)",
-              textShadow: "0 4px 18px rgba(17,19,22,0.65)",
+              backgroundColor: "rgba(17,17,17,0.90)",
+              borderLeft: "6px solid #D7261E",
+              padding: "8px 20px 10px 18px",
+              lineHeight: 0.96,
+              transform: "rotate(-2.2deg)",
+              boxShadow: "0 12px 26px rgba(17,17,17,0.34)",
             }}
           >
             {markerNote}
@@ -349,38 +352,48 @@ export const SplitFootageDesk: React.FC<SplitFootageDeskProps> = ({
           <div
             style={{
               fontFamily: NBE_FONTS.serif,
-              fontSize: 84,
+              fontSize: 80,
               fontWeight: 800,
               color: "#FFFFFF",
               lineHeight: 0.96,
               letterSpacing: -2,
-              textShadow: "0 8px 32px rgba(17,19,22,0.58)",
+              display: "inline-block",
+              backgroundColor: "rgba(17,17,17,0.90)",
+              borderLeft: "8px solid #D7261E",
+              padding: "8px 22px 10px 20px",
+              boxShadow: "0 14px 32px rgba(17,19,22,0.48)",
             }}
           >
             <RedPenWrap
               mode="highlighter"
-              startFrame={startFrame + 6}
-              durationFrames={14}
+              startFrame={startFrame}
+              durationFrames={12}
               color="rgba(215, 38, 30, 0.92)"
-              padX={18}
+              padX={12}
               padY={6}
             >
               {badgeText}
             </RedPenWrap>
           </div>
           {badgeSub && (
-            <div
-              style={{
-                marginTop: 14,
-                fontFamily: NBE_FONTS.hand,
-                fontSize: 58,
-                fontWeight: 700,
-                color: "#FFD43B",
-                transform: "rotate(-1.8deg)",
-                textShadow: "0 4px 18px rgba(17,19,22,0.72)",
-              }}
-            >
-              {badgeSub}
+            <div style={{ marginTop: 14 }}>
+              <div
+                style={{
+                  fontFamily: NBE_FONTS.hand,
+                  fontSize: 46,
+                  fontWeight: 700,
+                  color: "#FFFFFF",
+                  backgroundColor: "rgba(17,17,17,0.90)",
+                  borderLeft: "6px solid #D7261E",
+                  padding: "6px 18px 8px 16px",
+                  display: "inline-block",
+                  lineHeight: 0.96,
+                  transform: "rotate(-1.4deg)",
+                  boxShadow: "0 10px 24px rgba(17,19,22,0.44)",
+                }}
+              >
+                {badgeSub}
+              </div>
             </div>
           )}
         </div>

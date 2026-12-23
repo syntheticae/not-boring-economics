@@ -303,7 +303,7 @@ export const VerticalFullBleedBroll: React.FC<{
         <div
           style={{
             position: "absolute",
-            left: SAFE_9X16.left + 26,
+            left: SAFE_9X16.left + 38,
             top: 304,
             display: "inline-flex",
             alignItems: "center",
@@ -340,9 +340,9 @@ export const VerticalFullBleedBroll: React.FC<{
         <div
           style={{
             position: "absolute",
-            left: SAFE_9X16.left + 26,
+            left: SAFE_9X16.left + 38,
             top: headlineTop,
-            width: SAFE_9X16.width - 56,
+            width: SAFE_9X16.width - 76,
             transform: `translateY(${(1 - enter) * 32}px)`,
             opacity: Math.min(1, enter * 1.45),
           }}
@@ -364,7 +364,7 @@ export const VerticalFullBleedBroll: React.FC<{
                 startFrame={4}
                 durationFrames={12}
                 color="rgba(215, 38, 30, 0.92)"
-                padX={10}
+                padX={8}
                 padY={6}
               >
                 {headline}
@@ -383,7 +383,7 @@ export const VerticalFullBleedBroll: React.FC<{
                 borderLeft: "6px solid #D7261E",
                 padding: "6px 18px",
                 display: "inline-block",
-                maxWidth: SAFE_9X16.width - 56,
+                maxWidth: SAFE_9X16.width - 76,
                 lineHeight: 0.95,
                 transform: "rotate(-1deg)",
                 transformOrigin: "left center",

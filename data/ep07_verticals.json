@@ -1,0 +1,28 @@
+{
+  "episode": "ep07",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "verticals": [
+    {
+      "id": "teaser1",
+      "compId": "Ep07Teaser1Vertical",
+      "title": "Ireland Closed Its Banks for 6 Months. Pubs Took Over.",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "text": "[[BEAT:hook_close]] On May first, nineteen seventy, Ireland locked its four biggest clearing banks for two hundred days — freezing roughly eighty-five percent of its clearing money supply behind brass padlocks. [[BEAT:pub_takeover]] So eleven thousand neighborhood pubs and twelve thousand shops took over. Regulars slid handwritten personal cheques across mahogany counters, and publicans endorsed them straight back into circulation. [[BEAT:five_billion]] By November, roughly five billion pounds in uncleared cheques had stacked up — nearly three times Ireland's entire annual GDP. Yet real GDP didn't collapse. It grew two point six six percent. [[BEAT:cta]] Tap Related Video for the full forensic breakdown."
+    },
+    {
+      "id": "short1",
+      "compId": "Ep07Short1Vertical",
+      "title": "1 Pub per 190 Adults: How Bartenders Beat Credit Scores",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "text": "[[BEAT:hook_density]] In nineteen seventy, Ireland had one pub for every one hundred ninety adults — instantly turning eleven thousand local bartenders into amateur bankers when every major clearing bank went on strike for six months. [[BEAT:dempsey_rule]] One Dublin-area publican, John Dempsey, explained his entire credit-risk model in one unforgettable line: I deal only with my regulars. I refuse strangers. [[BEAT:chain_flip]] A worker handed over a handwritten forty-five-pound personal cheque. The publican flipped it over, signed the back, and passed it to a brewery supplier, who signed again to pay a farmer. Every signature stacked pure local trust onto paper. [[BEAT:close_note]] Follow for wild money history explained clearly."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep07Short2Vertical",
+      "title": "Why Ireland's 1970 Pub Banking Trick Would Fail Today",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_float.mp3",
+      "text": "[[BEAT:hook_myth]] Everybody loves the internet legend of Ireland running without banks in nineteen seventy — until you check the Central Bank of Ireland's hidden bill. [[BEAT:real_bill]] Sixty percent of surveyed firms had to pull workers off real jobs just to chase cash and track IOUs. Irish stock market trading dropped one-third, property deeds stayed physically trapped in locked vaults, and police later investigated seven hundred fifty fraud cases. [[BEAT:banner_twist]] When Irish banks struck again in nineteen seventy-six, one fed-up pub hung a blunt sign: When the banks start serving booze, we will start cashing cheques. [[BEAT:kicker]] Historical analysis only, not financial advice. Real money only works when people trust settlement."
+    }
+  ]
+}

@@ -34,10 +34,10 @@ BANNED_CLIPS = (
     "broll_04_card_tap.mp4",
 )
 VISUAL_ANCHOR_RE = re.compile(
-    r"(SplitFootageDesk|Diorama|Chart|Cutout|Receipt|Video|<Img\b|<svg\b|EvidenceHighlightCard|"
-    r"DeskCameraCanvas|ComparisonScaleBoard|PriceTagFlipCompare|"
+    r"(SplitFootageDesk|Diorama|Chart|MarkerSplitBar|MarkerFlowDiagram|Cutout|Receipt|Video|<Img\b|<svg\b|"
+    r"EvidenceHighlightCard|DeskCameraCanvas|ComparisonScaleBoard|PriceTagFlipCompare|"
     r"PerforatedStubTeardown|ForensicStamp|VerticalFullBleedBroll|"
-    r"VerticalSplitStack|PnLStatement|VisualScaleGrid)"
+    r"VerticalSplitStack|PnLStatement|VisualScaleGrid|EndorsedChequeChain)"
 )
 
 
@@ -219,6 +219,16 @@ def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
     ep_match = re.match(r"ep(\d+)$", ep)
     ep_num = int(ep_match.group(1)) if ep_match else 0
     if ep_num >= 5 and tsx_files:
+        shared_dir = ROOT_DIR / "src" / "components" / "nbe"
+        if shared_dir.exists():
+            for sfp in sorted(shared_dir.glob("*.tsx")):
+                low_name = sfp.name.lower()
+                if "diorama" in low_name or "thumbnail" in low_name:
+                    continue
+                srel = sfp.relative_to(ROOT_DIR).as_posix()
+                for lineno, ln in enumerate(sfp.read_text(encoding="utf-8", errors="ignore").splitlines(), start=1):
+                    if re.search(r"#(ffd43b|f5b800)\b", ln, re.I) and "highlightColor" not in ln:
+                        errors.append(f"2D gold token prohibited in shared NBE component ({srel}:{lineno}): {ln.strip()[:80]}")
         for fp in tsx_files:
             rel = fp.relative_to(ROOT_DIR).as_posix()
             raw_text = fp.read_text(encoding="utf-8", errors="ignore")

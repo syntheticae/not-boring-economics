@@ -86,6 +86,19 @@ import { Ep06Teaser1Vertical } from "./episodes/ep06/verticals/Ep06Teaser1Vertic
 import { Ep06Short1Vertical } from "./episodes/ep06/verticals/Ep06Short1Vertical";
 import { Ep06Short2Vertical } from "./episodes/ep06/verticals/Ep06Short2Vertical";
 import { getEp06Vertical } from "./episodes/ep06/verticals/verticalHelpers";
+import { Ep07ThumbA } from "./episodes/ep07/Ep07Thumbnails";
+import { Ep07Ch01ColdOpen } from "./episodes/ep07/chapters/Ep07Ch01ColdOpen";
+import { Ep07Ch02TheBankLockout } from "./episodes/ep07/chapters/Ep07Ch02TheBankLockout";
+import { Ep07Ch03PubsAsClearinghouses } from "./episodes/ep07/chapters/Ep07Ch03PubsAsClearinghouses";
+import { Ep07Ch04EndorsedChequeMoney } from "./episodes/ep07/chapters/Ep07Ch04EndorsedChequeMoney";
+import { Ep07Ch05VaultVsPub3D } from "./episodes/ep07/chapters/Ep07Ch05VaultVsPub3D";
+import { Ep07Ch06HiddenCracks } from "./episodes/ep07/chapters/Ep07Ch06HiddenCracks";
+import { Ep07Ch07WhatMoneyReallyIs } from "./episodes/ep07/chapters/Ep07Ch07WhatMoneyReallyIs";
+import { getEp07Chapter } from "./episodes/ep07/chapters/chapterHelpers";
+import { Ep07Teaser1Vertical } from "./episodes/ep07/verticals/Ep07Teaser1Vertical";
+import { Ep07Short1Vertical } from "./episodes/ep07/verticals/Ep07Short1Vertical";
+import { Ep07Short2Vertical } from "./episodes/ep07/verticals/Ep07Short2Vertical";
+import { getEp07Vertical } from "./episodes/ep07/verticals/verticalHelpers";
 
 const EP01_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
   { id: "ch01", comp: Ep01Ch01ColdOpen },
@@ -181,6 +194,22 @@ const EP06_VERTICALS: Array<{ id: string; comp: React.FC }> = [
   { id: "teaser1", comp: Ep06Teaser1Vertical },
   { id: "short1", comp: Ep06Short1Vertical },
   { id: "short2", comp: Ep06Short2Vertical },
+];
+
+const EP07_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
+  { id: "ch01", comp: Ep07Ch01ColdOpen },
+  { id: "ch02", comp: Ep07Ch02TheBankLockout },
+  { id: "ch03", comp: Ep07Ch03PubsAsClearinghouses },
+  { id: "ch04", comp: Ep07Ch04EndorsedChequeMoney },
+  { id: "ch05", comp: Ep07Ch05VaultVsPub3D },
+  { id: "ch06", comp: Ep07Ch06HiddenCracks },
+  { id: "ch07", comp: Ep07Ch07WhatMoneyReallyIs },
+];
+
+const EP07_VERTICALS: Array<{ id: string; comp: React.FC }> = [
+  { id: "teaser1", comp: Ep07Teaser1Vertical },
+  { id: "short1", comp: Ep07Short1Vertical },
+  { id: "short2", comp: Ep07Short2Vertical },
 ];
 
 export const RemotionRoot: React.FC = () => {
@@ -432,6 +461,44 @@ export const RemotionRoot: React.FC = () => {
         <Composition
           id="Ep06ThumbA"
           component={Ep06ThumbA}
+          durationInFrames={1}
+          fps={30}
+          width={1280}
+          height={720}
+        />
+      </Folder>
+      <Folder name="NotBoringEconomics-EP07">
+        {EP07_VERTICALS.map(({ id, comp }) => {
+          const v = getEp07Vertical(id);
+          return (
+            <Composition
+              key={v.compId}
+              id={v.compId}
+              component={comp}
+              durationInFrames={v.durationFrames}
+              fps={30}
+              width={1080}
+              height={1920}
+            />
+          );
+        })}
+        {EP07_FULL_CHAPTERS.map(({ id, comp }) => {
+          const ch = getEp07Chapter(id);
+          return (
+            <Composition
+              key={ch.compId}
+              id={ch.compId}
+              component={comp}
+              durationInFrames={ch.durationFrames}
+              fps={30}
+              width={1920}
+              height={1080}
+            />
+          );
+        })}
+        <Composition
+          id="Ep07ThumbA"
+          component={Ep07ThumbA}
           durationInFrames={1}
           fps={30}
           width={1280}
