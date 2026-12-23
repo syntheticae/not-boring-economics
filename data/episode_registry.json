@@ -601,6 +601,15 @@
         },
         "topBottleneck": "stills_qa (113.3m across 6 Gate B rounds from 14 unanchored HeroMetricCard beats + stale broll_verify.jpg) + 2x cloud_render (66.8m wall-clock; run 51257260056 caught +0.5 dBFS post-AAC peak before dual-stage limiter fix)",
         "upgradeApplied": "Add automated bare-HeroMetricCard + 3D-coin-clearance + fresh broll_verify.jpg checks to pre_flight_lint.py before Gate B R1; keep dual-stage latency=1 alimiter + -c:v copy rescue (maybe nudge target_i -13.5->-13.0 for -14.5 LUFS); tighten left HeroMetricCard width/padding + use NON-MFG shorthand + Personal Care proxy label"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 25.56,
+        "archiveMb": 25.53,
+        "clipCount": 12,
+        "releaseTag": "asset-vault-ep06",
+        "archiveSha256": "3027247af72b918001781293c75e1ea444532670b702f8b6973e2eaa8bcbada8",
+        "archivedUtc": "2026-12-23T06:44:09Z"
       }
     }
   ]
