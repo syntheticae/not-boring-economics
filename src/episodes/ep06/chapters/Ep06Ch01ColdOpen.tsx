@@ -13,7 +13,7 @@ import { RedPenWrap } from "../../../components/nbe/RedPen";
 import { SplitFootageDesk } from "../../../components/nbe/SplitFootageDesk";
 import { ThermalReceipt } from "../../../components/nbe/ThermalReceipt";
 import { NBE_COLORS, NBE_FONTS } from "../../../design/tokens";
-import { PriceTagFlipCompare } from "../components/PriceTagFlipCompare";
+import { PriceTagFlipCompare } from "../../../components/nbe/PriceTagFlipCompare";
 import {
   ContrastPenTag,
   HeroMetricCard,

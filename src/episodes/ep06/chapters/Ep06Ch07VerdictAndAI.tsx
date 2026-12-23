@@ -19,7 +19,7 @@ import {
   SafeKicker,
   SourceBadge,
 } from "../components/ep06Ui";
-import { PriceTagFlipCompare } from "../components/PriceTagFlipCompare";
+import { PriceTagFlipCompare } from "../../../components/nbe/PriceTagFlipCompare";
 import { buildBeatSfx, getBeat, getEp06Chapter, sliceSubShots } from "./chapterHelpers";
 
 const CH07 = getEp06Chapter("ch07");

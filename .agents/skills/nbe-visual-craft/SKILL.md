@@ -44,6 +44,7 @@ Keep **hard cuts at ~65%** so pacing stays crisp. Reserve tactile transitions (*
 - **`ComparisonScaleBoard.tsx`**: Universal scale contrast (e.g., `80` tickets/boxes/coins/servers ticking in vs `1` slamming Signal Red card).
 - **`DeskCameraCanvas.tsx`**: Unbroken `2600×1480` archival graph-paper world where camera glides smoothly from Receipt → Chart → Cutout in one continuous shot (use **1–2 signature shots per episode**).
 - **`PerforatedStubTeardown.tsx`** *(promoted from EP05 Gate B `92/100`)*: Tactile physical tear-open reveal — ticket/receipt/boarding-pass splits along a serrated perforation seam (spring physics + `paper_snap.wav` foley) to expose a hidden stacked breakdown with DOM-anchored `<RedPenWrap>` callouts.
+- **`PriceTagFlipCompare.tsx`** *(promoted from EP06 Gate B R6 `91/100`)*: Side-by-side die-cut hanging cardboard retail tag (SVG chamfered border + red string + spring pendulum sway) vs serrated thermal service receipt bridged by a Signal Red divergence-ratio badge, DOM-anchored `<RedPenWrap>` marks, zero 2D gold, and `compact` 9:16 mode. Reusable across inflation, markup, and price-paradox episodes.
 
 ## 5. Visual-Action ↔ Foley Pairing
 - Chart draw / line reveal → `audio/sfx/sfx_pen_scratch.wav`

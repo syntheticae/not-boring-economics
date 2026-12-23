@@ -9,8 +9,8 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
-import { NBE_COLORS, NBE_FONTS } from "../../../design/tokens";
-import { RedPenWrap } from "../../../components/nbe/RedPen";
+import { NBE_COLORS, NBE_FONTS } from "../../design/tokens";
+import { RedPenWrap } from "./RedPen";
 
 export interface PriceTagFlipCompareProps {
   /** Left hanging retail price tag heading & data */
@@ -61,7 +61,7 @@ function buildSerratedPolygon(width: number, teeth = 18, amp = 8): string {
 }
 
 /**
- * EP06 Innovation Bet — `PriceTagFlipCompare`
+ * Promoted Shared Component (EP06 Gate B R6 `91/100`, `PROMOTE`) — `PriceTagFlipCompare`
  * Tactile side-by-side retail price-tag (die-cut cardboard w/ red string &
  * continuous spring pendulum sway) vs serrated thermal service receipt
  * (continuous paper-feed drift), bridged by a Signal Red divergence ratio
@@ -319,7 +319,7 @@ export const PriceTagFlipCompare: React.FC<PriceTagFlipCompareProps> = ({
                   color={NBE_COLORS.ink}
                   strokeWidth={5}
                   padX={6}
-                  padY={7}
+                  padY={11}
                 >
                   {leftDelta}
                 </RedPenWrap>

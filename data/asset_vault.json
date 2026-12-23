@@ -1,10 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-23T02:26:53Z",
+  "updatedUtc": "2026-12-23T06:41:27.973630Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
     "src/components/nbe/AnimatedNumberRoll.tsx",
+    "src/components/nbe/BaumolSplitDiorama.tsx",
     "src/components/nbe/CameraRig.tsx",
     "src/components/nbe/CashFloatDiorama.tsx",
     "src/components/nbe/CinemaAudioBedNBE.tsx",
@@ -25,6 +26,7 @@
     "src/components/nbe/PerforatedStubTeardown.tsx",
     "src/components/nbe/PhotoCutout.tsx",
     "src/components/nbe/PnLStatement.tsx",
+    "src/components/nbe/PriceTagFlipCompare.tsx",
     "src/components/nbe/PrimeTollDiorama.tsx",
     "src/components/nbe/RedPen.tsx",
     "src/components/nbe/SplitFootageDesk.tsx",
@@ -68,6 +70,12 @@
       "file": "src/components/nbe/LiveTicketDiorama.tsx",
       "meanLumaVerified": 229.69,
       "notes": "Dual-mode Bright Studio 3D (fee_split luma 229.69 / teaser1 235.66 & float_vault Signal Red vault luma 233.47 / short2 237.93; gold strictly inside CoinStream coins; RoomEnvironment + ACESFilmic + Edges)."
+    },
+    {
+      "name": "BaumolSplitDiorama",
+      "file": "src/components/nbe/BaumolSplitDiorama.tsx",
+      "meanLumaVerified": 232.06,
+      "notes": "Dual-mode Bright Studio 3D (factory_vs_chair luma 239.32 / teaser1 239.64 & workforce_shift luma 232.06 / short2 235.63; RoomEnvironment + ACESFilmic + Edges, helical barber pole CanvasTexture, collision-free gold coin stream)."
     }
   ],
   "audioGrooves": [
@@ -283,6 +291,41 @@
         "ep05"
       ],
       "source": "ep05_magenta_keyed"
+    },
+    {
+      "path": "public/media/ep06/barber_shears_cutout.png",
+      "tags": [
+        "barber",
+        "scissors",
+        "shears",
+        "haircut",
+        "services",
+        "ep06"
+      ],
+      "source": "ep06_magenta_keyed"
+    },
+    {
+      "path": "public/media/ep06/vintage_tv_cutout.png",
+      "tags": [
+        "television",
+        "crt",
+        "vintage",
+        "1980",
+        "sears",
+        "ep06"
+      ],
+      "source": "ep06_magenta_keyed"
+    },
+    {
+      "path": "public/media/ep06/flatscreen_tv_cutout.png",
+      "tags": [
+        "television",
+        "flatscreen",
+        "electronics",
+        "goods",
+        "ep06"
+      ],
+      "source": "ep06_magenta_keyed"
     }
   ],
   "archivedBrollVaults": [
@@ -460,6 +503,16 @@
       "file": "broll_09_accounting_desk.mp4 (retired)",
       "pixabayId": "pixabay_293084",
       "reason": "Contains Turkish keyboard keycaps (kntrl, \u00d6, \u00c7, \u015e) \u2014 caught during EP05 full-res foreign-text audit."
+    },
+    {
+      "file": "broll_01_tv_livingroom.mp4 (retired)",
+      "pixabayId": "pixabay_47601",
+      "reason": "Contains Turkish signage \u2014 caught during EP06 Step 1D full-res screening and replaced with pixabay_259050."
+    },
+    {
+      "file": "broll_08_factory_line.mp4 (retired)",
+      "pixabayId": "pixabay_141581",
+      "reason": "Contains Chinese signage ('\u5e86\u6866') \u2014 caught during EP06 Step 1D full-res screening (also archived in ep01 as broll_08_factory.mp4); replaced with pixabay_267358."
     }
   ]
 }

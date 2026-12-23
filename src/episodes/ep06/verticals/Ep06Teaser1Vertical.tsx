@@ -15,7 +15,7 @@ import {
 } from "../../../components/nbe/VerticalEditorialKit";
 import { NBE_COLORS, NBE_FONTS } from "../../../design/tokens";
 import { BaumolSplitDiorama } from "../../../components/nbe/BaumolSplitDiorama";
-import { PriceTagFlipCompare } from "../components/PriceTagFlipCompare";
+import { PriceTagFlipCompare } from "../../../components/nbe/PriceTagFlipCompare";
 import { antiFreezeMotion } from "../components/ep06Ui";
 import { buildVerticalSfx, getEp06Vertical, getVBeat, vWordCueLocal } from "./verticalHelpers";
 
