@@ -96,19 +96,14 @@ def main() -> None:
 
     installed: list[str] = []
     if args.install:
-        thumb_dir = ROOT_DIR / "Final" / "Thumbnails"
-        final_dir = ROOT_DIR / "Final"
-        thumb_dir.mkdir(parents=True, exist_ok=True)
-        final_dir.mkdir(parents=True, exist_ok=True)
-        targets = [
-            thumb_dir / f"{ep_cap}_Thumb_A_v5.png",
-            final_dir / f"{ep_cap}_Thumb_A.png",
-        ]
-        for dst in targets:
-            tmp = dst.with_suffix(dst.suffix + ".tmp")
-            shutil.copy2(full_path, tmp)
-            tmp.replace(dst)
-            installed.append(str(dst))
+        ep_num = int("".join(ch for ch in ep if ch.isdigit()) or "0")
+        ep_dir = ROOT_DIR / "Final" / f"Episode {ep_num:02d}" if ep_num > 0 else ROOT_DIR / "Final"
+        ep_dir.mkdir(parents=True, exist_ok=True)
+        dst = ep_dir / f"{ep_cap}_Thumb_A.png"
+        tmp = dst.with_suffix(dst.suffix + ".tmp")
+        shutil.copy2(full_path, tmp)
+        tmp.replace(dst)
+        installed.append(str(dst))
 
     print(
         json.dumps(

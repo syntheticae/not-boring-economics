@@ -39,7 +39,7 @@ Inspect ALL 3 outputs via `read_file` (`EpXX_Thumb_1280x720.png`, `thumb_160x90.
 - [ ] **Spelling:** Every single character & digit 100% crisp and spelled right (no warped letters or missing decimal dots).
 - [ ] **Mobile `160×90` Pop:** Subject silhouette and headline instantly readable at thumbnail scale.
 - [ ] **Safe Zone:** Zero text or focal object inside the dashed yellow `140×44` bottom-right box.
-- [ ] **Zero Copycat / Zero Repeat:** Visually distinct from the last 3 episodes in `Final/Thumbnails/`.
+- [ ] **Zero Copycat / Zero Repeat:** Visually distinct from the last 3 episodes in `Final/Episode */`.
 
 If ANY check fails, refine the prompt and regenerate. Next, run **Gate A Blind Packaging Critic** (fresh-context `research` subagent per `.agents/skills/nbe-studio-roles/SKILL.md` comparing `1280x720`, `160x90`, `safe_check`, last 3 shipped thumbnails, and `studio-brain/references/taste_anchor_board.jpg`). **Never run `--install` until Gate A returns `"verdict": "PASS"`** (max 2 forced regenerations; Round 3 failure escalates to user):
 ```bash

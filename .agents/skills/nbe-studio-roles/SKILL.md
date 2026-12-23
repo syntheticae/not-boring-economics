@@ -41,7 +41,7 @@ Always invoke via **`invoke_subagent`** with `TypeName: "research"`, `Model: "in
 Run right after Nano Banana generation + `scripts/qa_thumbnail.py`. Pass **ONLY**:
 - Exact video `title` + `thumbText` string
 - Raw paths: `1280x720`, `160x90`, and `safe_check` PNGs
-- Last 3 shipped thumbnails (`Final/Thumbnails/Ep*.png`)
+- Last 3 shipped thumbnails (`Final/Episode */Ep*_Thumb*.png`)
 - `studio-brain/references/taste_anchor_board.jpg`
 
 Paste this adversarial framing verbatim:

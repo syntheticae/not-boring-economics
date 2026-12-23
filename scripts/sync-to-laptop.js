@@ -26,6 +26,11 @@ const { syncEpisodeToSheet } = require("./sync-sheet-episode");
 const ROOT = path.resolve(__dirname, "..");
 const BRAIN_DIR = path.join(ROOT, "studio-brain");
 const FINAL_DIR = path.join(ROOT, "Final");
+
+function episodeFinalDir(episodeId, baseFinalDir = FINAL_DIR) {
+  const m = String(episodeId || "").trim().match(/(\d+)/);
+  return m ? path.join(baseFinalDir, `Episode ${m[1].padStart(2, "0")}`) : baseFinalDir;
+}
 const STALE_LOCK_MS = 3 * 3600 * 1000;
 const SYNC_LOCK_PATH = path.join(BRAIN_DIR, "state", ".sync.lock");
 const SYNC_LOCK_STALE_MS = 30 * 60 * 1000;
@@ -293,17 +298,18 @@ function syncEpisodeSidecars(episodeId, opts = {}) {
 
   const ep = String(episodeId || "").trim().toLowerCase();
   const epCap = ep.charAt(0).toUpperCase() + ep.slice(1);
+  const targetDir = opts.exactDir ? finalDir : episodeFinalDir(ep, finalDir);
   const candidates = [
     `${epCap}_Metadata.json`,
     `${epCap}_Master_16x9.en.srt`,
     `${epCap}_Master_16x9.id.srt`,
   ];
 
-  fs.mkdirSync(finalDir, { recursive: true });
+  fs.mkdirSync(targetDir, { recursive: true });
   const copied = [];
   for (const name of candidates) {
     const src = path.join(brainDir, "episodes", name);
-    const dst = path.join(finalDir, name);
+    const dst = path.join(targetDir, name);
     if (fs.existsSync(src) && !fs.existsSync(dst)) {
       fs.copyFileSync(src, dst);
       copied.push(name);
@@ -313,7 +319,7 @@ function syncEpisodeSidecars(episodeId, opts = {}) {
 
   const epMatch = ep.match(/^ep(\d+)$/);
   const epNum = epMatch ? Number(epMatch[1]) : 0;
-  const enSrtDst = path.join(finalDir, `${epCap}_Master_16x9.en.srt`);
+  const enSrtDst = path.join(targetDir, `${epCap}_Master_16x9.en.srt`);
   const timelinePath = path.join(rootDir, "src", "data", `${ep}_timeline.json`);
   const exporterScript = path.join(rootDir, "scripts", "srt_exporter.py");
   if (runSrtFallback && epNum >= 1 && !fs.existsSync(enSrtDst) && fs.existsSync(timelinePath) && fs.existsSync(exporterScript)) {
@@ -321,7 +327,7 @@ function syncEpisodeSidecars(episodeId, opts = {}) {
     let exported = false;
     for (const pyBin of pyCandidates) {
       try {
-        execFileSync(pyBin, [exporterScript, "--episode", ep, "--out-dir", finalDir], { stdio: "inherit" });
+        execFileSync(pyBin, [exporterScript, "--episode", ep, "--out-dir", targetDir], { stdio: "inherit" });
         exported = true;
         console.log(`  [srt]  Generated ${epCap}_Master_16x9.{en,id}.srt fallback from ${ep}_timeline.json.`);
         break;
@@ -437,7 +443,7 @@ async function main() {
       await downloadResumableFile({
         host,
         remotePath: remoteMp4,
-        destPath: path.join(FINAL_DIR, file.canonicalName),
+        destPath: path.join(episodeFinalDir(ep), file.canonicalName),
         expectedBytes: file.bytes,
         expectedSha256: file.sha256,
       });
@@ -519,4 +525,4 @@ if (require.main === module) {
     });
 }
 
-module.exports = { isLockStale, checkQueueCap, reconcileLockQueue, syncEpisodeSidecars };
+module.exports = { isLockStale, checkQueueCap, reconcileLockQueue, syncEpisodeSidecars, episodeFinalDir };

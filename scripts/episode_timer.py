@@ -226,14 +226,17 @@ def finish_timer(
                 updated.append(str(reg_path.relative_to(ROOT_DIR)))
             else:
                 skipped.append(f"data/episode_registry.json ({ep_low} not yet registered)")
-        meta_path = ROOT_DIR / "Final" / f"{ep_cap}_Metadata.json"
+        ep_num = int("".join(ch for ch in ep_low if ch.isdigit()) or "0")
+        sub_meta = ROOT_DIR / "Final" / f"Episode {ep_num:02d}" / f"{ep_cap}_Metadata.json"
+        flat_meta = ROOT_DIR / "Final" / f"{ep_cap}_Metadata.json"
+        meta_path = sub_meta if (ep_num > 0 and sub_meta.exists()) else flat_meta
         if meta_path.exists():
             meta = json.loads(meta_path.read_text(encoding="utf-8"))
             meta["productionTiming"] = timing
             meta_path.write_text(json.dumps(meta, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
             updated.append(str(meta_path.relative_to(ROOT_DIR)))
         else:
-            skipped.append(f"Final/{ep_cap}_Metadata.json (missing)")
+            skipped.append(f"Final/Episode {ep_num:02d}/{ep_cap}_Metadata.json (missing)")
         brain_meta_path = ROOT_DIR / "studio-brain" / "episodes" / f"{ep_cap}_Metadata.json"
         if brain_meta_path.exists():
             bmeta = json.loads(brain_meta_path.read_text(encoding="utf-8"))
