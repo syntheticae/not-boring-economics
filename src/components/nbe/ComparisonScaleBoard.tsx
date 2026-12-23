@@ -67,7 +67,7 @@ export const ComparisonScaleBoard: React.FC<ComparisonScaleBoardProps> = ({
   const { fps } = useVideoConfig();
   const local = Math.max(0, frame - startFrame);
   const count = Math.max(16, Math.min(100, unitCount));
-  const cols = count <= 25 ? 5 : count <= 64 ? 8 : 10;
+  const cols = count === 30 ? 6 : count <= 25 ? 5 : count <= 64 ? 8 : 10;
   const visible = Math.min(
     count,
     Math.floor(interpolate(local, [2, 30], [0, count], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.quad) })),
@@ -95,18 +95,18 @@ export const ComparisonScaleBoard: React.FC<ComparisonScaleBoardProps> = ({
         VS
       </div>
 
-      <div style={{ backgroundColor: NBE_COLORS.ink, border: `4px solid ${NBE_COLORS.red}`, padding: "32px 36px", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", alignItems: "center", textAlign: "center", transform: `scale(${0.92 + slam * 0.08}) translateY(${(1 - slam) * -32}px)`, opacity: Math.min(1, 0.25 + slam * 0.9), boxShadow: "0 26px 52px rgba(17,17,17,0.28)" }}>
-        <div style={{ fontFamily: NBE_FONTS.mono, fontSize: 16, fontWeight: 700, letterSpacing: 2.2, color: "rgba(255,255,255,0.78)" }}>{rightEyebrow}</div>
+      <div style={{ backgroundColor: NBE_COLORS.ink, border: `4px solid ${NBE_COLORS.red}`, padding: "36px 40px", height: "100%", display: "flex", flexDirection: "column", justifyContent: rightCutoutSrc ? "space-between" : "center", gap: rightCutoutSrc ? 0 : 48, alignItems: "center", textAlign: "center", transform: `scale(${0.92 + slam * 0.08}) translateY(${(1 - slam) * -32}px)`, opacity: Math.min(1, 0.25 + slam * 0.9), boxShadow: "0 26px 52px rgba(17,17,17,0.28)" }}>
+        <div style={{ fontFamily: NBE_FONTS.mono, fontSize: 18, fontWeight: 700, letterSpacing: 2.4, color: "rgba(255,255,255,0.82)" }}>{rightEyebrow}</div>
         {rightCutoutSrc && (
           <Img src={staticFile(rightCutoutSrc)} style={{ width: 340, height: "auto", maxHeight: 340, objectFit: "contain", filter: "drop-shadow(0 18px 28px rgba(0,0,0,0.45))" }} />
         )}
         <div>
-          <div style={{ fontFamily: NBE_FONTS.serif, fontSize: 108, fontWeight: 800, color: "#FFFFFF", lineHeight: 0.96 }}>
-            <RedPenWrap mode="circle" startFrame={startFrame + slamFrame + 8} durationFrames={14} strokeWidth={5.5} padX={20} padY={10}>
+          <div style={{ fontFamily: NBE_FONTS.serif, fontSize: rightCutoutSrc ? 108 : 124, fontWeight: 800, color: "#FFFFFF", lineHeight: 0.96 }}>
+            <RedPenWrap mode="circle" startFrame={startFrame + slamFrame + 8} durationFrames={14} strokeWidth={5.5} padX={30} padY={14}>
               {rightStat}
             </RedPenWrap>
           </div>
-          <div style={{ fontFamily: NBE_FONTS.hand, fontSize: 44, fontWeight: 700, color: "#FFFFFF", marginTop: 18 }}>{rightSub}</div>
+          <div style={{ fontFamily: NBE_FONTS.hand, fontSize: 48, fontWeight: 700, color: "#FFFFFF", marginTop: 26 }}>{rightSub}</div>
         </div>
       </div>
     </div>

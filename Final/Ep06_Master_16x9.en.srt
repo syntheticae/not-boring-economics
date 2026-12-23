@@ -1,0 +1,1142 @@
+1
+00:00:00,000 --> 00:00:04,200
+Walk into any big-box electronics aisle
+today and grab a crisp forty-three-inch
+
+2
+00:00:04,220 --> 00:00:06,540
+smart television for
+under two hundred dollars.
+
+3
+00:00:06,560 --> 00:00:10,890
+It has millions of pixels, Wi-Fi, and
+a microprocessor faster than a nineteen
+
+4
+00:00:10,910 --> 00:00:11,910
+eighties supercomputer.
+
+5
+00:00:12,460 --> 00:00:14,340
+Now drive three blocks to
+a neighborhood barbershop,
+
+6
+00:00:14,780 --> 00:00:18,500
+sit in a swivel chair for thirty minutes,
+hand over forty-five bucks plus tip,
+
+7
+00:00:18,920 --> 00:00:20,360
+and ask yourself a weird question.
+
+8
+00:00:20,840 --> 00:00:24,960
+Why did the glowing wall of silicon get
+ridiculously cheap while a human being with
+
+9
+00:00:24,980 --> 00:00:26,840
+steel scissors kept
+getting more expensive?
+
+10
+00:00:26,860 --> 00:00:29,020
+On May twelfth, twenty
+twenty-six, the U.S.
+
+11
+00:00:29,040 --> 00:00:32,960
+Bureau of Labor Statistics quietly rebased
+its long-running television price index
+
+12
+00:00:32,980 --> 00:00:35,720
+to December twenty twenty-four
+equals one hundred.
+
+13
+00:00:35,740 --> 00:00:38,380
+Pull the official numbers from nineteen
+eighty to twenty twenty-six and lay them
+
+14
+00:00:38,400 --> 00:00:39,060
+side by side.
+
+15
+00:00:39,080 --> 00:00:42,860
+Quality-adjusted television prices
+plunged ninety-nine point one percent.
+
+16
+00:00:42,880 --> 00:00:45,840
+Stretch it back to nineteen fifty and
+they dropped ninety-nine point three nine
+
+17
+00:00:45,860 --> 00:00:46,400
+percent.
+
+18
+00:00:46,420 --> 00:00:50,746
+One thousand dollars of nineteen eighty
+TV quality now buys the equivalent of nine
+
+19
+00:00:50,766 --> 00:00:52,620
+dollars and thirty-one cents.
+
+20
+00:00:52,640 --> 00:00:55,120
+Meanwhile, personal care
+services — haircuts, trims,
+
+21
+00:00:55,140 --> 00:00:57,720
+and salon chairs — jumped three
+hundred forty-five percent.
+
+22
+00:00:57,740 --> 00:00:58,420
+Do the division.
+
+23
+00:00:58,440 --> 00:01:02,299
+Four point four five divided by zero
+point zero zero nine three equals a four
+
+24
+00:01:02,319 --> 00:01:05,600
+hundred seventy-eight-fold price
+split inside the exact same economy,
+
+25
+00:01:05,620 --> 00:01:07,000
+using the exact same dollar.
+
+26
+00:01:07,340 --> 00:01:08,340
+It isn't just inflation.
+
+27
+00:01:08,460 --> 00:01:09,460
+It isn't greedy barbers.
+
+28
+00:01:09,840 --> 00:01:13,280
+It's a sixty-year-old economic
+trap called Baumol's Cost Disease —
+
+29
+00:01:13,300 --> 00:01:15,320
+and once you see it, you'll
+spot it on your college bill,
+
+30
+00:01:15,620 --> 00:01:16,620
+your hospital receipt,
+
+31
+00:01:16,840 --> 00:01:17,840
+and your paycheck.
+
+32
+00:01:19,000 --> 00:01:21,740
+To crack the paradox, rewind
+to nineteen sixty-six.
+
+33
+00:01:21,760 --> 00:01:22,760
+Two Princeton economists,
+
+34
+00:01:22,960 --> 00:01:26,400
+William Baumol and William Bowen,
+published a landmark study investigating a
+
+35
+00:01:26,420 --> 00:01:27,420
+stubborn complaint:
+
+36
+00:01:27,600 --> 00:01:31,100
+why do symphony orchestras, theater
+companies, and Broadway shows always look broke,
+
+37
+00:01:31,120 --> 00:01:32,780
+no matter how rich the country gets?
+
+38
+00:01:33,160 --> 00:01:34,760
+The answer turned out
+to be painfully simple.
+
+39
+00:01:35,060 --> 00:01:38,160
+A Mozart string quartet written in
+seventeen eighty-seven takes four musicians
+
+40
+00:01:38,180 --> 00:01:39,580
+roughly thirty minutes to play.
+
+41
+00:01:39,820 --> 00:01:42,380
+In nineteen sixty-six, it still
+took four musicians thirty minutes.
+
+42
+00:01:42,760 --> 00:01:45,600
+In twenty twenty-six, it still
+takes four musicians thirty minutes.
+
+43
+00:01:46,020 --> 00:01:49,440
+Try firing the viola player or ordering
+the violins to play twice as fast —
+
+44
+00:01:49,460 --> 00:01:51,460
+you don't boost productivity,
+you just ruin Mozart.
+
+45
+00:01:51,680 --> 00:01:54,220
+A year later, in the nineteen
+sixty-seven American Economic Review,
+
+46
+00:01:54,240 --> 00:01:58,340
+Baumol turned that concert hall
+observation into a universal law of unbalanced
+
+47
+00:01:58,360 --> 00:01:59,060
+growth.
+
+48
+00:01:59,080 --> 00:02:02,620
+Read his exact published warning word for
+word: If productivity per man hour rises
+
+49
+00:02:02,640 --> 00:02:06,320
+cumulatively in one sector relative to its
+rate of growth elsewhere in the economy,
+
+50
+00:02:06,640 --> 00:02:08,420
+while wages rise
+commensurately in all areas,
+
+51
+00:02:08,940 --> 00:02:11,880
+then relative costs in the nonprogressive
+sectors must inevitably rise,
+
+52
+00:02:11,900 --> 00:02:14,500
+and these costs will rise
+cumulatively and without limit.
+
+53
+00:02:14,520 --> 00:02:16,720
+Economists split the whole
+economy into two lanes.
+
+54
+00:02:17,220 --> 00:02:18,920
+The progressive lane
+scales output with silicon,
+
+55
+00:02:19,260 --> 00:02:21,561
+assembly lines, container
+ships, and factory robots —
+
+56
+00:02:21,581 --> 00:02:22,581
+televisions, laptops,
+
+57
+00:02:22,940 --> 00:02:23,940
+microwaves, plastic toys.
+
+58
+00:02:24,520 --> 00:02:27,960
+One automated factory team produces ten
+times more razor-sharp screens every decade.
+
+59
+00:02:28,320 --> 00:02:30,720
+The stagnant lane isn't
+lazy and it isn't broken —
+
+60
+00:02:30,740 --> 00:02:32,040
+the human time itself is the product.
+
+61
+00:02:32,600 --> 00:02:35,320
+Barbers, teachers, nurses,
+childcare workers, string quartets.
+
+62
+00:02:35,720 --> 00:02:38,240
+You cannot outsource a thirty-minute
+fade to an overseas chip fab,
+
+63
+00:02:38,260 --> 00:02:40,200
+and you cannot download
+a haircut from the cloud.
+
+64
+00:02:40,600 --> 00:02:42,120
+Same thirty minutes,
+century after century.
+
+65
+00:02:43,700 --> 00:02:44,200
+Wait a second.
+
+66
+00:02:44,220 --> 00:02:47,160
+Pause right here, because this is
+where most people miss the punchline.
+
+67
+00:02:47,500 --> 00:02:51,120
+If a barber cuts hair at the exact same
+speed in twenty twenty-six as a barber did
+
+68
+00:02:51,140 --> 00:02:54,020
+in nineteen eighty — still
+roughly two heads an hour —
+
+69
+00:02:54,040 --> 00:02:56,860
+why does the receipt cost four
+point four five times more?
+
+70
+00:02:57,180 --> 00:02:59,660
+Shouldn't stagnant jobs
+just have stagnant prices?
+
+71
+00:03:00,240 --> 00:03:02,720
+That's where the second gear
+of Baumol's machine snaps shut:
+
+72
+00:03:03,000 --> 00:03:04,260
+a single shared labor market.
+
+73
+00:03:04,640 --> 00:03:05,640
+Watch the loop spin.
+
+74
+00:03:06,020 --> 00:03:07,020
+Imagine electronics factories,
+
+75
+00:03:07,220 --> 00:03:08,220
+logistics warehouses,
+
+76
+00:03:08,440 --> 00:03:10,340
+and software firms get
+dramatically more productive.
+
+77
+00:03:10,760 --> 00:03:14,440
+Because each worker produces way more
+output, those firms can afford to pay higher
+
+78
+00:03:14,460 --> 00:03:16,620
+wages without raising
+the price of each TV.
+
+79
+00:03:16,960 --> 00:03:19,760
+Now imagine the barbershop across
+the street refuses to raise pay.
+
+80
+00:03:20,120 --> 00:03:20,820
+What happens?
+
+81
+00:03:20,840 --> 00:03:23,620
+Young workers look across the street,
+see better hourly checks in warehouses,
+
+82
+00:03:24,240 --> 00:03:27,960
+retail management, tech support, or
+clinics, and simply walk out the door.
+
+83
+00:03:28,300 --> 00:03:30,840
+To keep a skilled human being
+standing behind that barber chair,
+
+84
+00:03:31,180 --> 00:03:34,720
+the shop has to raise wages anyway — even
+though the scissors didn't get a single
+
+85
+00:03:34,740 --> 00:03:35,740
+second faster.
+
+86
+00:03:35,900 --> 00:03:37,100
+Check the Bureau of Labor Statistics
+
+87
+00:03:37,600 --> 00:03:38,600
+Occupational Employment
+
+88
+00:03:38,860 --> 00:03:41,000
+and Wage Statistics survey
+for May twenty twenty-five.
+
+89
+00:03:41,020 --> 00:03:42,640
+Median hourly pay for U.S.
+
+90
+00:03:42,660 --> 00:03:45,180
+barbers sits at eighteen
+dollars and thirty-seven cents —
+
+91
+00:03:45,200 --> 00:03:48,640
+ranging from under thirteen seventy-five
+at the bottom tenth percentile to over
+
+92
+00:03:48,660 --> 00:03:50,760
+thirty-six seventy-six at the top tenth.
+
+93
+00:03:50,780 --> 00:03:53,560
+Hairdressers and cosmetologists
+earn seventeen twenty-one median,
+
+94
+00:03:53,800 --> 00:03:56,840
+bringing the combined group to thirty-five
+thousand eight hundred eighty dollars a
+
+95
+00:03:56,860 --> 00:04:00,180
+year, still well below the fifty thousand
+nine hundred eighty dollar median across
+
+96
+00:04:00,200 --> 00:04:00,740
+all U.S.
+
+97
+00:04:00,760 --> 00:04:01,480
+workers.
+
+98
+00:04:01,500 --> 00:04:04,780
+Now break down an illustrative forty-five
+dollar neighborhood haircut receipt.
+
+99
+00:04:05,200 --> 00:04:07,160
+Roughly twenty-two dollars covers
+barber labor and commission.
+
+100
+00:04:07,180 --> 00:04:09,880
+Ten dollars pays chair rent
+and local commercial lease —
+
+101
+00:04:09,900 --> 00:04:12,960
+pulled up by higher-earning neighbors
+bidding for the same Main Street block.
+
+102
+00:04:12,980 --> 00:04:15,540
+Six dollars covers utilities,
+liability insurance,
+
+103
+00:04:15,920 --> 00:04:16,340
+and card fees.
+
+104
+00:04:16,360 --> 00:04:18,600
+Three dollars covers blades, capes,
+
+105
+00:04:18,660 --> 00:04:19,660
+and sanitation.
+
+106
+00:04:19,760 --> 00:04:20,760
+What's left for the shop owner?
+
+107
+00:04:21,060 --> 00:04:22,580
+About four dollars.
+
+108
+00:04:22,600 --> 00:04:24,900
+Nobody is hiding a yacht
+behind the shampoo sink.
+
+109
+00:04:25,520 --> 00:04:27,980
+Wages pull up costs — and
+costs push up the receipt.
+
+110
+00:04:29,567 --> 00:04:32,947
+Pull back from the barbershop and examine
+forty-six years of official Bureau of
+
+111
+00:04:32,967 --> 00:04:35,747
+Labor Statistics data from nineteen
+eighty through twenty twenty-six.
+
+112
+00:04:35,767 --> 00:04:38,947
+Anchor every category on a single
+starting line at index one hundred.
+
+113
+00:04:38,967 --> 00:04:42,767
+Overall consumer prices — the headline
+CPI-U inflation rate everybody argues about
+
+114
+00:04:43,687 --> 00:04:46,575
+— climbed three hundred eight percent,
+from eighty-two point four to three hundred
+
+115
+00:04:46,595 --> 00:04:47,287
+thirty-six.
+
+116
+00:04:47,307 --> 00:04:49,347
+Personal care services
+hugged right above that line,
+
+117
+00:04:49,527 --> 00:04:51,169
+climbing three hundred forty-five percent.
+
+118
+00:04:51,189 --> 00:04:54,165
+Stretch personal care back to nineteen
+fifty-two and it jumped one thousand four
+
+119
+00:04:54,185 --> 00:04:57,891
+hundred fifty-nine percent — turning a
+twenty-dollar bill into three hundred twelve
+
+120
+00:04:57,911 --> 00:04:58,367
+dollars.
+
+121
+00:04:58,387 --> 00:04:59,247
+And televisions?
+
+122
+00:04:59,267 --> 00:05:00,467
+Televisions fell off a cliff.
+
+123
+00:05:00,767 --> 00:05:02,587
+Down twenty-nine percent
+by nineteen ninety.
+
+124
+00:05:02,607 --> 00:05:04,427
+Down fifty-two percent by two thousand.
+
+125
+00:05:04,447 --> 00:05:05,787
+Then came the flat-screen avalanche:
+
+126
+00:05:06,307 --> 00:05:09,240
+down twenty-four percent in two thousand
+seven, twenty-four percent in two thousand
+
+127
+00:05:09,260 --> 00:05:11,307
+nine, and twenty-five
+percent in twenty ten alone!
+
+128
+00:05:11,767 --> 00:05:14,487
+Only a brief five point seven percent
+supply-chain bump in twenty twenty-one
+
+129
+00:05:14,507 --> 00:05:18,507
+interrupted the slide before prices
+slammed down ninety-nine point one percent by
+
+130
+00:05:18,527 --> 00:05:19,467
+twenty twenty-six.
+
+131
+00:05:19,487 --> 00:05:22,567
+Slide across the evidence desk and you'll
+realize this isn't a quirk about haircuts
+
+132
+00:05:22,587 --> 00:05:23,347
+and TVs.
+
+133
+00:05:23,367 --> 00:05:26,307
+Economist Mark Perry at the American
+Enterprise Institute popularized this exact
+
+134
+00:05:26,327 --> 00:05:27,947
+divergence as the Chart of the Century.
+
+135
+00:05:28,307 --> 00:05:31,567
+Open the nineteen eighty Sears catalog —
+one thousand five hundred sixty-six pages
+
+136
+00:05:31,587 --> 00:05:32,187
+thick.
+
+137
+00:05:32,207 --> 00:05:35,567
+The cheapest twenty-five-inch color
+television, with no remote control included,
+
+138
+00:05:35,747 --> 00:05:39,067
+carried a sticker price of four hundred
+sixty-nine dollars and ninety-five cents.
+
+139
+00:05:39,087 --> 00:05:41,916
+Adjust that for overall CPI inflation
+and it equals one thousand nine hundred
+
+140
+00:05:41,936 --> 00:05:43,107
+seventeen dollars today.
+
+141
+00:05:43,527 --> 00:05:45,687
+Want the deluxe twenty-five-inch
+console wrapped in oak,
+
+142
+00:05:45,707 --> 00:05:46,987
+pine, or pecan cabinetry?
+
+143
+00:05:47,007 --> 00:05:50,507
+Nine hundred forty-nine ninety-five —
+nearly three thousand nine hundred dollars in
+
+144
+00:05:50,527 --> 00:05:51,187
+today's money.
+
+145
+00:05:51,207 --> 00:05:53,067
+Now glide over to the
+human-service side of the desk.
+
+146
+00:05:53,087 --> 00:05:57,461
+Since nineteen eighty, college tuition
+and fees exploded one thousand two hundred
+
+147
+00:05:57,481 --> 00:06:00,187
+eighty-four percent — nearly
+fourteen times higher.
+
+148
+00:06:00,607 --> 00:06:02,667
+Medical care surged six
+hundred ninety-two percent.
+
+149
+00:06:02,687 --> 00:06:05,948
+Since nineteen ninety-six, hospital
+services climbed three hundred fifty-eight
+
+150
+00:06:05,968 --> 00:06:06,387
+percent.
+
+151
+00:06:06,407 --> 00:06:09,967
+Since nineteen ninety, day care and
+preschool jumped three hundred percent.
+
+152
+00:06:09,987 --> 00:06:12,487
+Meanwhile, toys — plastic, tradable,
+
+153
+00:06:12,507 --> 00:06:16,347
+factory-made goods — fell roughly
+sixty-two percent since nineteen seventy-eight.
+
+154
+00:06:16,367 --> 00:06:19,347
+Same country, same Federal
+Reserve, same currency —
+
+155
+00:06:19,367 --> 00:06:21,047
+two completely different price universes.
+
+156
+00:06:22,767 --> 00:06:26,607
+Put those two halves of the economy side
+by side in miniature and watch an eerie
+
+157
+00:06:26,627 --> 00:06:27,627
+side effect unfold.
+
+158
+00:06:28,147 --> 00:06:31,807
+In nineteen eighty, television assembly
+plants cranked out heavy glass cathode-ray
+
+159
+00:06:31,827 --> 00:06:35,067
+tubes using huge crews of factory
+workers and massive shipping volume.
+
+160
+00:06:35,527 --> 00:06:38,987
+As robotics, precision glass fabs, and
+global container networks took over,
+
+161
+00:06:39,287 --> 00:06:42,867
+fewer factory hands were needed to
+flood the planet with giant 4K screens.
+
+162
+00:06:43,327 --> 00:06:44,327
+So economists asked:
+
+163
+00:06:44,727 --> 00:06:47,867
+where did the displaced workers — and
+the extra dollars households saved on
+
+164
+00:06:47,887 --> 00:06:49,227
+electronics — actually go?
+
+165
+00:06:49,247 --> 00:06:50,987
+Straight into the stagnant sector.
+
+166
+00:06:51,007 --> 00:06:51,607
+Look at U.S.
+
+167
+00:06:51,627 --> 00:06:53,147
+workforce share over seven decades.
+
+168
+00:06:53,487 --> 00:06:56,607
+Back in nineteen fifty-three, roughly
+thirty-two percent of American workers worked
+
+169
+00:06:56,627 --> 00:06:57,487
+in manufacturing.
+
+170
+00:06:57,507 --> 00:06:57,907
+Today?
+
+171
+00:06:57,927 --> 00:06:59,207
+Barely eight percent.
+
+172
+00:06:59,227 --> 00:07:03,167
+Economist William Nordhaus empirically
+formalized this exact structural migration as
+
+173
+00:07:03,187 --> 00:07:04,187
+the Baumol Effect.
+
+174
+00:07:04,327 --> 00:07:06,327
+When progressive factories
+get wildly efficient,
+
+175
+00:07:06,787 --> 00:07:10,287
+manufactured goods shrink both as a slice
+of your household budget and as a slice of
+
+176
+00:07:10,307 --> 00:07:11,307
+total employment.
+
+177
+00:07:11,607 --> 00:07:13,847
+Meanwhile, human-touch services
+— healthcare, education,
+
+178
+00:07:14,387 --> 00:07:16,927
+childcare, dining, personal
+care, and live events —
+
+179
+00:07:16,947 --> 00:07:21,547
+soak up more workers and a larger share
+of nominal GDP every single decade.
+
+180
+00:07:21,827 --> 00:07:24,447
+That explains why your neighborhood
+haircut keeps quietly beating the headline
+
+181
+00:07:24,467 --> 00:07:25,407
+inflation rate.
+
+182
+00:07:25,427 --> 00:07:28,307
+Look at the dedicated BLS index for
+haircuts and other personal care services,
+
+183
+00:07:28,607 --> 00:07:30,387
+launched in December
+nineteen ninety-seven.
+
+184
+00:07:30,407 --> 00:07:33,207
+Through twenty twenty-six it climbed one
+hundred twenty-seven point four percent —
+
+185
+00:07:33,227 --> 00:07:36,374
+compounding at two point eight seven
+percent a year versus two point five five
+
+186
+00:07:36,394 --> 00:07:37,394
+percent for all items.
+
+187
+00:07:37,747 --> 00:07:39,947
+Zoom in on the last decade
+ending October twenty twenty-six:
+
+188
+00:07:39,967 --> 00:07:43,087
+haircuts rose forty-eight point six
+percent against thirty-nine point six percent
+
+189
+00:07:43,107 --> 00:07:46,027
+overall, outpacing headline inflation in
+seventy-seven out of one hundred eighteen
+
+190
+00:07:46,047 --> 00:07:47,047
+measured months.
+
+191
+00:07:47,227 --> 00:07:51,047
+That isn't a temporary spike — it's the
+structural tilt of a modern service economy.
+
+192
+00:07:52,567 --> 00:07:54,587
+Wait — before you walk away
+depressed, thinking healthcare,
+
+193
+00:07:54,867 --> 00:07:57,507
+college, and haircuts will eat your
+paycheck alive until nothing is left,
+
+194
+00:07:57,887 --> 00:08:00,927
+William Baumol dropped a jaw-dropping
+plot twist in his twenty twelve book,
+
+195
+00:08:01,147 --> 00:08:02,087
+The Cost Disease.
+
+196
+00:08:02,107 --> 00:08:05,487
+Think about the headline fear: if human
+services get relatively pricier every decade
+
+197
+00:08:05,507 --> 00:08:07,687
+forever, doesn't society
+eventually go broke?
+
+198
+00:08:08,127 --> 00:08:08,327
+No!
+
+199
+00:08:08,347 --> 00:08:10,367
+Baumol proved the exact opposite.
+
+200
+00:08:10,787 --> 00:08:14,427
+Because factories, semiconductors, and
+software make physical goods so absurdly
+
+201
+00:08:14,447 --> 00:08:18,027
+abundant and cheap, the entire economy
+gets dramatically richer in real terms.
+
+202
+00:08:18,507 --> 00:08:20,387
+Check that nineteen eighty
+Sears catalog one more time.
+
+203
+00:08:20,407 --> 00:08:24,458
+A basic twenty-five-inch color TV with
+zero remote cost nearly two thousand
+
+204
+00:08:24,478 --> 00:08:27,867
+inflation-adjusted dollars — weeks of
+budget planning for middle-class families.
+
+205
+00:08:28,307 --> 00:08:31,907
+Today, a sharper forty-three-inch smart
+screen costs under two hundred dollars,
+
+206
+00:08:31,927 --> 00:08:33,107
+a fraction of a single paycheck.
+
+207
+00:08:33,627 --> 00:08:36,947
+So even though a haircut or a hospital
+visit absorbs a bigger percentage slice of
+
+208
+00:08:36,967 --> 00:08:39,747
+total spending, rising
+productivity expands the whole pie.
+
+209
+00:08:39,767 --> 00:08:44,447
+In aggregate, society can actually afford
+more big televisions AND more healthcare,
+
+210
+00:08:44,947 --> 00:08:48,247
+more college seats, and more haircuts than
+nineteen eighty ever dreamed possible.
+
+211
+00:08:48,677 --> 00:08:51,987
+Now here's the sharp catch Baumol himself
+warned about right underneath that
+
+212
+00:08:52,007 --> 00:08:55,147
+optimistic math — and it explains why
+today's economy feels split in half.
+
+213
+00:08:55,567 --> 00:08:57,807
+Yes, total wealth rises
+for society on average.
+
+214
+00:08:58,107 --> 00:09:00,087
+But households do not
+share the gains evenly!
+
+215
+00:09:00,567 --> 00:09:03,747
+If your personal paycheck grows slower
+than productivity leaders in tech,
+
+216
+00:09:03,907 --> 00:09:07,887
+finance, or engineering, Baumol's cost
+disease hits you like a stealth personal tax.
+
+217
+00:09:08,347 --> 00:09:11,347
+The fun gadgets get effortless to buy,
+while the human pillars of a middle-class
+
+218
+00:09:11,367 --> 00:09:15,267
+life — childcare, tuition, hospital care,
+even a reliable thirty-minute trim —
+
+219
+00:09:15,287 --> 00:09:16,767
+feel heavier every single year.
+
+220
+00:09:16,787 --> 00:09:19,287
+Both stories are true
+at the exact same time.
+
+221
+00:09:20,767 --> 00:09:24,107
+Now fast-forward to what artificial
+intelligence means for your next haircut
+
+222
+00:09:24,127 --> 00:09:24,847
+receipt.
+
+223
+00:09:24,867 --> 00:09:26,847
+Whenever a breakthrough
+massively speeds up coding,
+
+224
+00:09:27,027 --> 00:09:29,107
+logistics, manufacturing,
+or white-collar drafting,
+
+225
+00:09:29,527 --> 00:09:32,167
+economists call that the ultimate
+progressive-sector shock.
+
+226
+00:09:32,567 --> 00:09:35,767
+Software and AI agents can push the
+marginal cost of generating code,
+
+227
+00:09:36,007 --> 00:09:38,647
+spreadsheets, marketing drafts,
+and customer emails toward zero.
+
+228
+00:09:39,207 --> 00:09:40,667
+What can AI not automate away?
+
+229
+00:09:41,087 --> 00:09:44,627
+It cannot stand behind a barbershop chair
+with steel clippers next to your ear,
+
+230
+00:09:44,647 --> 00:09:47,287
+hold a nervous hospital patient's
+hand, supervise a room of toddlers,
+
+231
+00:09:47,307 --> 00:09:49,827
+or carry real human
+accountability inside a classroom.
+
+232
+00:09:49,847 --> 00:09:52,987
+Flip back to our two official
+BLS tags one final time:
+
+233
+00:09:53,307 --> 00:09:56,307
+a nineteen eighty television quality
+index that plunged ninety-nine point one
+
+234
+00:09:56,327 --> 00:09:59,867
+percent, and a personal care receipt that
+climbed three hundred forty-five percent —
+
+235
+00:09:59,887 --> 00:10:01,887
+a four hundred seventy-eight-fold spread.
+
+236
+00:10:02,267 --> 00:10:04,207
+The cheaper machines make
+everything you can copy,
+
+237
+00:10:04,467 --> 00:10:06,287
+the more valuable scarce
+human minutes become.
+
+238
+00:10:06,707 --> 00:10:09,227
+Note clearly that this is
+pure economic explanation —
+
+239
+00:10:09,247 --> 00:10:11,207
+never financial, tax,
+or investment advice.
+
+240
+00:10:11,527 --> 00:10:13,467
+Next time a barber hands you
+a forty-five dollar receipt,
+
+241
+00:10:13,667 --> 00:10:15,967
+remember: you're not paying extra
+because the chair got worse.
+
+242
+00:10:16,367 --> 00:10:18,287
+You're paying because the
+rest of the world got faster.
+
+243
+00:10:18,307 --> 00:10:20,947
+Next: The six months
+Ireland closed its banks —
+
+244
+00:10:20,967 --> 00:10:22,387
+and pubs took over.

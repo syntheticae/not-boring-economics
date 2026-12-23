@@ -240,6 +240,7 @@ export const VerticalFullBleedBroll: React.FC<{
   contrast?: number;
   saturate?: number;
   headlineTop?: number;
+  objectPosition?: string;
   children?: React.ReactNode;
 }> = ({
   src,
@@ -255,6 +256,7 @@ export const VerticalFullBleedBroll: React.FC<{
   contrast = 1.08,
   saturate = 1.06,
   headlineTop = 420,
+  objectPosition = "center center",
   children,
 }) => {
   const frame = useCurrentFrame();
@@ -284,6 +286,7 @@ export const VerticalFullBleedBroll: React.FC<{
           width: "100%",
           height: "100%",
           objectFit: "cover",
+          objectPosition,
           transform: `scale(${zoom}) translateX(${panX}px)`,
           filter: `brightness(${brightness}) contrast(${contrast}) saturate(${saturate})`,
         }}

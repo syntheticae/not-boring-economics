@@ -1,6 +1,5 @@
-import React, { useMemo } from "react";
+import React from "react";
 import { Easing, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
-import rough from "roughjs";
 import { NBE_COLORS, NBE_FONTS } from "../../design/tokens";
 
 export interface EvidenceExcerptLine {
@@ -28,22 +27,10 @@ const HighlightedText: React.FC<{
   line: EvidenceExcerptLine;
   defaultFrame: number;
   seed: number;
-}> = ({ line, defaultFrame, seed }) => {
+}> = ({ line, defaultFrame }) => {
   const frame = useCurrentFrame();
   const phrase = line.highlightPhrase;
   const idx = phrase ? line.text.indexOf(phrase) : -1;
-
-  const markerPath = useMemo(() => {
-    const gen = rough.generator();
-    const r = gen.rectangle(2, 4, 196, 36, {
-      fill: line.highlightColor === "red" ? "rgba(215, 38, 30, 0.22)" : "rgba(255, 212, 59, 0.52)",
-      fillStyle: "solid",
-      stroke: "none",
-      roughness: 1.5,
-      seed,
-    });
-    return gen.toPaths(r).map((p) => p.d);
-  }, [line.highlightColor, seed]);
 
   if (!phrase || idx < 0) return <>{line.text}</>;
 
@@ -56,38 +43,30 @@ const HighlightedText: React.FC<{
 
   const before = line.text.slice(0, idx);
   const after = line.text.slice(idx + phrase.length);
+  const pct = (p * 100).toFixed(1);
+  const fillCol =
+    line.highlightColor === "red"
+      ? "rgba(215, 38, 30, 0.24)"
+      : "rgba(255, 212, 59, 0.56)";
 
   return (
     <>
       {before}
-      <span style={{ position: "relative", display: "inline", padding: "0 4px" }}>
-        {p > 0.01 && (
-          <svg
-            aria-hidden
-            viewBox="0 0 200 44"
-            preserveAspectRatio="none"
-            style={{
-              position: "absolute",
-              left: -3,
-              right: -3,
-              top: "8%",
-              width: "calc(100% + 6px)",
-              height: "88%",
-              clipPath: `inset(0 ${(1 - p) * 100}% 0 0)`,
-              zIndex: 0,
-              pointerEvents: "none",
-            }}
-          >
-            {markerPath.map((d, i) => (
-              <path
-                key={i}
-                d={d}
-                fill={line.highlightColor === "red" ? "rgba(215, 38, 30, 0.24)" : "rgba(255, 212, 59, 0.56)"}
-              />
-            ))}
-          </svg>
-        )}
-        <span style={{ position: "relative", zIndex: 1, fontWeight: 700 }}>{phrase}</span>
+      <span
+        style={{
+          fontWeight: 700,
+          padding: "2px 6px",
+          borderRadius: 4,
+          backgroundImage:
+            p > 0.01
+              ? `linear-gradient(90deg, ${fillCol} 0%, ${fillCol} ${pct}%, transparent ${pct}%, transparent 100%)`
+              : "none",
+          backgroundRepeat: "no-repeat",
+          boxDecorationBreak: "clone",
+          WebkitBoxDecorationBreak: "clone",
+        }}
+      >
+        {phrase}
       </span>
       {after}
     </>

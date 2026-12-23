@@ -639,13 +639,13 @@ export const MarkerFlowDiagram: React.FC<MarkerFlowDiagramProps> = ({
   const { boxMap, edgeData } = useMemo(() => {
     const gen = rough.generator();
     const list = nodes.slice(0, 4);
-    const boxW = 280;
+    const boxW = layout === "horizontal" ? 248 : 280;
     const boxH = 118;
     const coords: Record<string, { cx: number; cy: number }> = {};
     if (layout === "horizontal") {
-      const gap = (width - 120) / Math.max(1, list.length);
+      const gap = (width - 60) / Math.max(1, list.length);
       list.forEach((n, i) => {
-        coords[n.id] = { cx: 60 + gap * (i + 0.5), cy: height * 0.55 };
+        coords[n.id] = { cx: 30 + gap * (i + 0.5), cy: height * 0.58 };
       });
     } else if (layout === "triangle" && list.length === 3) {
       coords[list[0].id] = { cx: width * 0.5, cy: 250 };
@@ -704,7 +704,7 @@ export const MarkerFlowDiagram: React.FC<MarkerFlowDiagramProps> = ({
       const ey = isSkipReturn ? b.cy + b.boxH * 0.5 + 6 : b.cy - uy * tB;
       const mx = (sx + ex) / 2;
       const my = (sy + ey) / 2;
-      const bend = isSkipReturn ? -145 : layout === "horizontal" ? -56 : -68;
+      const bend = isSkipReturn ? -145 : layout === "horizontal" ? -96 : -68;
       const qx = mx - uy * bend;
       const qy = my + ux * bend;
       const d = `M ${sx.toFixed(1)} ${sy.toFixed(1)} Q ${qx.toFixed(1)} ${qy.toFixed(1)} ${ex.toFixed(1)} ${ey.toFixed(1)}`;
@@ -712,7 +712,7 @@ export const MarkerFlowDiagram: React.FC<MarkerFlowDiagramProps> = ({
       const hLen = 18;
       const head = `M ${(ex - hLen * Math.cos(ang - 0.52)).toFixed(1)} ${(ey - hLen * Math.sin(ang - 0.52)).toFixed(1)} L ${ex.toFixed(1)} ${ey.toFixed(1)} L ${(ex - hLen * Math.cos(ang + 0.52)).toFixed(1)} ${(ey - hLen * Math.sin(ang + 0.52)).toFixed(1)}`;
       const lx = 0.25 * sx + 0.5 * qx + 0.25 * ex;
-      const ly = 0.25 * sy + 0.5 * qy + 0.25 * ey;
+      const ly = isSkipReturn ? 0.25 * sy + 0.5 * qy + 0.25 * ey : (0.25 * sy + 0.5 * qy + 0.25 * ey) - (layout === "horizontal" ? 20 : 0);
       return { edge: e, d, head, lx, ly, idx: i };
     }).filter((v): v is NonNullable<typeof v> => v !== null);
 
@@ -733,11 +733,11 @@ export const MarkerFlowDiagram: React.FC<MarkerFlowDiagramProps> = ({
               {b.paths.map((pt, j) => (
                 <path key={j} d={pt.d} fill={pt.fill === "none" ? "none" : pt.fill} stroke={pt.stroke} strokeWidth={pt.strokeWidth} strokeLinecap="round" strokeLinejoin="round" />
               ))}
-              <text x={b.cx} y={b.cy - (b.node.sub ? 8 : -8)} textAnchor="middle" fontFamily={NBE_FONTS.condensed} fontSize={32} fontWeight={700} fill={b.node.isRed ? NBE_COLORS.red : NBE_COLORS.ink}>
+              <text x={b.cx} y={b.cy - (b.node.sub ? 8 : -8)} textAnchor="middle" fontFamily={NBE_FONTS.condensed} fontSize={layout === "horizontal" ? 29 : 32} fontWeight={700} fill={b.node.isRed ? NBE_COLORS.red : NBE_COLORS.ink}>
                 {b.node.label}
               </text>
               {b.node.sub && (
-                <text x={b.cx} y={b.cy + 26} textAnchor="middle" fontFamily={NBE_FONTS.mono} fontSize={16} fill={NBE_COLORS.muted}>
+                <text x={b.cx} y={b.cy + 26} textAnchor="middle" fontFamily={NBE_FONTS.mono} fontSize={layout === "horizontal" ? 14 : 16} fill={NBE_COLORS.muted}>
                   {b.node.sub}
                 </text>
               )}
@@ -761,8 +761,8 @@ export const MarkerFlowDiagram: React.FC<MarkerFlowDiagramProps> = ({
           const ep = interpolate(frame, [startFrame + 4 + ed.idx * 5, startFrame + 16 + ed.idx * 5], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
           if (!ed.edge.label || ep <= 0.45) return null;
           const color = ed.edge.isRed ? NBE_COLORS.red : NBE_COLORS.ink;
-          const pillW = Math.max(96, ed.edge.label.length * 10.8 + 24);
-          const pillH = 32;
+          const pillW = Math.max(82, ed.edge.label.length * 9.0 + 20);
+          const pillH = 28;
           return (
             <g key={`lbl-${ed.idx}`}>
               <rect
@@ -777,10 +777,10 @@ export const MarkerFlowDiagram: React.FC<MarkerFlowDiagramProps> = ({
               />
               <text
                 x={ed.lx}
-                y={ed.ly + 6}
+                y={ed.ly + 5}
                 textAnchor="middle"
                 fontFamily={NBE_FONTS.mono}
-                fontSize={16}
+                fontSize={14}
                 fontWeight={700}
                 fill={color}
               >

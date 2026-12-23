@@ -1,0 +1,139 @@
+{
+  "episode": "ep06",
+  "totalMB": 25.56,
+  "clipCount": 12,
+  "clips": [
+    {
+      "file": "broll_01_tv_livingroom.mp4",
+      "id": "pixabay_259050",
+      "source": "pixabay",
+      "license": "Pixabay Content License (free commercial, no attribution required)",
+      "sourceUrl": "https://pixabay.com/videos/id-259050/",
+      "query": "television screen living room",
+      "durationSec": 9.0,
+      "sizeMB": 0.75,
+      "evLift": 0.04
+    },
+    {
+      "file": "broll_02_barber_cut.mp4",
+      "id": "pixabay_378909",
+      "source": "pixabay",
+      "license": "Pixabay Content License (Free Commercial / No Attribution Required)",
+      "sourceUrl": "https://pixabay.com/videos/id-378909/",
+      "query": "barbershop haircut scissors",
+      "durationSec": 7.0,
+      "sizeMB": 2.56,
+      "evLift": 0.08
+    },
+    {
+      "file": "broll_03_barber_scissors.mp4",
+      "id": "pixabay_378921",
+      "source": "pixabay",
+      "license": "Pixabay Content License (Free Commercial / No Attribution Required)",
+      "sourceUrl": "https://pixabay.com/videos/id-378921/",
+      "query": "barbershop haircut scissors",
+      "durationSec": 9.0,
+      "sizeMB": 2.32,
+      "evLift": 0.08
+    },
+    {
+      "file": "broll_04_vintage_clippers.mp4",
+      "id": "pixabay_116192",
+      "source": "pixabay",
+      "license": "Pixabay Content License (Free Commercial / No Attribution Required)",
+      "sourceUrl": "https://pixabay.com/videos/id-116192/",
+      "query": "hair salon barbershop interior bright",
+      "durationSec": 9.0,
+      "sizeMB": 1.74,
+      "evLift": 0.1
+    },
+    {
+      "file": "broll_05_salon_styling.mp4",
+      "id": "pixabay_21147",
+      "source": "pixabay",
+      "license": "Pixabay Content License (Free Commercial / No Attribution Required)",
+      "sourceUrl": "https://pixabay.com/videos/id-21147/",
+      "query": "hair salon barbershop interior bright",
+      "durationSec": 9.0,
+      "sizeMB": 1.99,
+      "evLift": 0.08
+    },
+    {
+      "file": "broll_06_violin_quartet.mp4",
+      "id": "pixabay_123762",
+      "source": "pixabay",
+      "license": "Pixabay Content License (Free Commercial / No Attribution Required)",
+      "sourceUrl": "https://pixabay.com/videos/id-123762/",
+      "query": "string quartet violin classical",
+      "durationSec": 9.0,
+      "sizeMB": 2.35,
+      "evLift": 0.06
+    },
+    {
+      "file": "broll_07_factory_robot.mp4",
+      "id": "pixabay_88223",
+      "source": "pixabay",
+      "license": "Pixabay Content License (Free Commercial / No Attribution Required)",
+      "sourceUrl": "https://pixabay.com/videos/id-88223/",
+      "query": "automated factory robot manufacturing",
+      "durationSec": 9.0,
+      "sizeMB": 1.15,
+      "evLift": 0.08
+    },
+    {
+      "file": "broll_08_factory_line.mp4",
+      "id": "pixabay_267358",
+      "source": "pixabay",
+      "license": "Pixabay Content License (free commercial, no attribution required)",
+      "sourceUrl": "https://pixabay.com/videos/id-267358/",
+      "query": "boxes shipping warehouse",
+      "durationSec": 9.0,
+      "sizeMB": 1.57,
+      "evLift": 0.04
+    },
+    {
+      "file": "broll_09_circuit_pcb.mp4",
+      "id": "pixabay_47221",
+      "source": "pixabay",
+      "license": "Pixabay Content License (Free Commercial / No Attribution Required)",
+      "sourceUrl": "https://pixabay.com/videos/id-47221/",
+      "query": "microchip semiconductor circuit wafer",
+      "durationSec": 9.0,
+      "sizeMB": 2.95,
+      "evLift": 0.04
+    },
+    {
+      "file": "broll_10_university_campus.mp4",
+      "id": "pixabay_90907",
+      "source": "pixabay",
+      "license": "Pixabay Content License (Free Commercial / No Attribution Required)",
+      "sourceUrl": "https://pixabay.com/videos/id-90907/",
+      "query": "university lecture hall campus",
+      "durationSec": 9.0,
+      "sizeMB": 2.78,
+      "evLift": 0.02
+    },
+    {
+      "file": "broll_11_cash_dollars.mp4",
+      "id": "pixabay_20857",
+      "source": "pixabay",
+      "license": "Pixabay Content License (Free Commercial / No Attribution Required)",
+      "sourceUrl": "https://pixabay.com/videos/id-20857/",
+      "query": "cash register receipt store",
+      "durationSec": 9.0,
+      "sizeMB": 2.36,
+      "evLift": 0.04
+    },
+    {
+      "file": "broll_12_barber_trim.mp4",
+      "id": "pixabay_48969",
+      "source": "pixabay",
+      "license": "Pixabay Content License (Free Commercial / No Attribution Required)",
+      "sourceUrl": "https://pixabay.com/videos/id-48969/",
+      "query": "hair salon barbershop interior bright",
+      "durationSec": 9.0,
+      "sizeMB": 3.04,
+      "evLift": 0.06
+    }
+  ]
+}
