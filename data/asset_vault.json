@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-22T22:48:37Z",
+  "updatedUtc": "2026-12-23T02:26:53Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -16,11 +16,13 @@
     "src/components/nbe/ForensicStamp.tsx",
     "src/components/nbe/GraphPaperDesk.tsx",
     "src/components/nbe/IsoDiorama.tsx",
+    "src/components/nbe/LiveTicketDiorama.tsx",
     "src/components/nbe/MarkerChart.tsx",
     "src/components/nbe/MarkerCharts.tsx",
     "src/components/nbe/MultiAngleShotDirector.tsx",
     "src/components/nbe/NBEThumbnailV2.tsx",
     "src/components/nbe/NBETransitions.tsx",
+    "src/components/nbe/PerforatedStubTeardown.tsx",
     "src/components/nbe/PhotoCutout.tsx",
     "src/components/nbe/PnLStatement.tsx",
     "src/components/nbe/PrimeTollDiorama.tsx",
@@ -60,6 +62,12 @@
       "file": "src/components/nbe/PrimeTollDiorama.tsx",
       "meanLumaVerified": 225.85,
       "notes": "Dual-mode Bright Studio 3D (box_toll luma 231.06-231.18 & capex_vault luma 225.85; 9:16 teaser1 237.10 / short2 234.12; RoomEnvironment + ACESFilmic + Edges + camera projection callouts)."
+    },
+    {
+      "name": "LiveTicketDiorama",
+      "file": "src/components/nbe/LiveTicketDiorama.tsx",
+      "meanLumaVerified": 229.69,
+      "notes": "Dual-mode Bright Studio 3D (fee_split luma 229.69 / teaser1 235.66 & float_vault Signal Red vault luma 233.47 / short2 237.93; gold strictly inside CoinStream coins; RoomEnvironment + ACESFilmic + Edges)."
     }
   ],
   "audioGrooves": [
@@ -243,6 +251,38 @@
         "digital_ads",
         "marketing"
       ]
+    },
+    {
+      "path": "public/media/ep05/concert_ticket_cutout.png",
+      "tags": [
+        "concert",
+        "ticket",
+        "stub",
+        "ep05"
+      ],
+      "source": "ep05_magenta_keyed"
+    },
+    {
+      "path": "public/media/ep05/gavel_cutout.png",
+      "tags": [
+        "court",
+        "gavel",
+        "antitrust",
+        "legal",
+        "ep05"
+      ],
+      "source": "ep05_magenta_keyed"
+    },
+    {
+      "path": "public/media/ep05/pa_speaker_cutout.png",
+      "tags": [
+        "speaker",
+        "megaphone",
+        "audio",
+        "advertising",
+        "ep05"
+      ],
+      "source": "ep05_magenta_keyed"
     }
   ],
   "archivedBrollVaults": [
@@ -404,22 +444,22 @@
     },
     {
       "file": "broll_11_rotisserie.mp4",
-      "reason": "Ambiguous amber steam/glass macro close-up — replace with clear subject."
+      "reason": "Ambiguous amber steam/glass macro close-up \u2014 replace with clear subject."
     },
     {
       "file": "broll_04_card_tap.mp4",
       "pixabayId": "pixabay_269529",
-      "reason": "Contains Portuguese POS terminal text ('OPERAÇÃO ANULADA / RETIRE O CARTÃO') — spotted during EP03 zoomed screening (also previously archived in ep01 as broll_06_card.mp4)."
+      "reason": "Contains Portuguese POS terminal text ('OPERA\u00c7\u00c3O ANULADA / RETIRE O CART\u00c3O') \u2014 spotted during EP03 zoomed screening (also previously archived in ep01 as broll_06_card.mp4)."
     },
     {
       "file": "broll_08_office_charts.mp4 (retired)",
       "pixabayId": "pixabay_148867",
-      "reason": "Contains Korean Hangul Dubeolsik laptop keycaps across ~40% of frame — caught by EP05 Gate B R3 blind critic."
+      "reason": "Contains Korean Hangul Dubeolsik laptop keycaps across ~40% of frame \u2014 caught by EP05 Gate B R3 blind critic."
     },
     {
       "file": "broll_09_accounting_desk.mp4 (retired)",
       "pixabayId": "pixabay_293084",
-      "reason": "Contains Turkish keyboard keycaps (kntrl, Ö, Ç, Ş) — caught during EP05 full-res foreign-text audit."
+      "reason": "Contains Turkish keyboard keycaps (kntrl, \u00d6, \u00c7, \u015e) \u2014 caught during EP05 full-res foreign-text audit."
     }
   ]
 }

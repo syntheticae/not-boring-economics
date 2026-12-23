@@ -9,8 +9,8 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
-import { NBE_COLORS, NBE_FONTS } from "../../../design/tokens";
-import { RedPenWrap } from "../../../components/nbe/RedPen";
+import { NBE_COLORS, NBE_FONTS } from "../../design/tokens";
+import { RedPenWrap } from "./RedPen";
 
 export interface StubTeardownRow {
   label: string;

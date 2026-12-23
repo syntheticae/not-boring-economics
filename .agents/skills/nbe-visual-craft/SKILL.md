@@ -43,6 +43,7 @@ Keep **hard cuts at ~65%** so pacing stays crisp. Reserve tactile transitions (*
 - **`EvidenceHighlightCard.tsx`**: Archival 10-K / press excerpt with gentle optical settle and irregular `roughjs` marker sweeping **BEHIND** verified phrases (zero invented quotes).
 - **`ComparisonScaleBoard.tsx`**: Universal scale contrast (e.g., `80` tickets/boxes/coins/servers ticking in vs `1` slamming Signal Red card).
 - **`DeskCameraCanvas.tsx`**: Unbroken `2600×1480` archival graph-paper world where camera glides smoothly from Receipt → Chart → Cutout in one continuous shot (use **1–2 signature shots per episode**).
+- **`PerforatedStubTeardown.tsx`** *(promoted from EP05 Gate B `92/100`)*: Tactile physical tear-open reveal — ticket/receipt/boarding-pass splits along a serrated perforation seam (spring physics + `paper_snap.wav` foley) to expose a hidden stacked breakdown with DOM-anchored `<RedPenWrap>` callouts.
 
 ## 5. Visual-Action ↔ Foley Pairing
 - Chart draw / line reveal → `audio/sfx/sfx_pen_scratch.wav`

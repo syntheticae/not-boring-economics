@@ -14,7 +14,7 @@ import { PhotoCutout } from "../../../components/nbe/PhotoCutout";
 import { SplitFootageDesk } from "../../../components/nbe/SplitFootageDesk";
 import { ThermalReceipt } from "../../../components/nbe/ThermalReceipt";
 import { NBE_COLORS, NBE_FONTS } from "../../../design/tokens";
-import { PerforatedStubTeardown } from "../components/PerforatedStubTeardown";
+import { PerforatedStubTeardown } from "../../../components/nbe/PerforatedStubTeardown";
 import { ContrastPenTag, HeroMetricCard, SafeKicker, SourceBadge } from "../components/ep05Ui";
 import { getBeat, getEp05Chapter } from "./chapterHelpers";
 

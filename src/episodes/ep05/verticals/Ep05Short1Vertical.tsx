@@ -13,7 +13,7 @@ import {
   VerticalProgressBar,
 } from "../../../components/nbe/VerticalEditorialKit";
 import { NBE_COLORS, NBE_FONTS } from "../../../design/tokens";
-import { PerforatedStubTeardown } from "../components/PerforatedStubTeardown";
+import { PerforatedStubTeardown } from "../../../components/nbe/PerforatedStubTeardown";
 import { buildVerticalSfx, getEp05Vertical, getVBeat } from "./verticalHelpers";
 
 const CLIP = getEp05Vertical("short1");

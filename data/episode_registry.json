@@ -89,7 +89,7 @@
     {
       "id": "ep02",
       "status": "completed",
-      "title": "NVIDIA Prints $130B Profit — Then Pays Its Own Customers",
+      "title": "NVIDIA Prints $130B Profit \u2014 Then Pays Its Own Customers",
       "primaryFiling": "NVDA FY2026 Form 10-K (0001045810-26-000021)",
       "pillar": "Business Model / Forensic Accounting",
       "thumbnailFile": "Ep02_Thumb_A_v5.png",
@@ -254,7 +254,7 @@
     {
       "id": "ep04",
       "status": "completed",
-      "title": "Amazon Spent $103B on Free Shipping — and Made $80B",
+      "title": "Amazon Spent $103B on Free Shipping \u2014 and Made $80B",
       "primaryFiling": "AMZN FY2025 Form 10-K (0001018724-26-000004) & Q3 2026 10-Q (0001018724-26-000040) + WMT/GOOGL/META FY25/26 10-Ks",
       "pillar": "Business Model / Forensic Accounting",
       "thumbnailFile": "Ep04_Thumb_A_v5.png",
@@ -332,6 +332,122 @@
         },
         "topBottleneck": "stills_qa (31.6m) + script_vo (25.9m) + tsx (20.8m); master-16x9 fell to 9m44s!",
         "upgradeApplied": "Strip #FFD43B default in VerticalEditorialKit.tsx, lint 2D gold tokens in pre_flight_lint.py, add GH Actions archive-broll-vault.yml, fix srt_exporter.py short-cue merge"
+      }
+    },
+    {
+      "id": "ep05",
+      "status": "completed",
+      "title": "Why Your $90 Concert Ticket Becomes $135",
+      "primaryFiling": "LYV FY2025 Form 10-K (0001335258-26-000009) & Q3 2026 10-Q (0001335258-26-000053) + STUB/SEAT/MSGE/SPHR FY25/26 10-Ks",
+      "pillar": "Business Model / Forensic Accounting",
+      "thumbnailFile": "Ep05_Thumb_A_v5.png",
+      "openingArchetype": "PhysicalObjectTearDown",
+      "thumbnailArchetype": "TactilePhysicalMetaphor",
+      "cloudRunId": "51222025588",
+      "distinctiveEntities": [
+        "live nation",
+        "lyv",
+        "ticketmaster",
+        "concert",
+        "stubhub",
+        "stub",
+        "vivid seats",
+        "seat",
+        "msge",
+        "sphere",
+        "sphr",
+        "doj",
+        "ftc"
+      ],
+      "durationSec16x9": 645.0,
+      "verticalPack": {
+        "files": [
+          "Ep05_Teaser1_9x16.mp4",
+          "Ep05_Short1_9x16.mp4",
+          "Ep05_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          29.5,
+          31.5,
+          33.3
+        ],
+        "topBottleneck": "master-teasers completed in 1m30s; Remote skips local tempo.py",
+        "metrics": {
+          "lufs": [
+            -14.6,
+            -14.2,
+            -14.4
+          ],
+          "truePeak": [
+            -3.8,
+            -3.4,
+            -3.2
+          ],
+          "brollCoverageAvg": 45.67
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 64,
+          "finalScore": 76
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 4,
+          "r1Score": 71,
+          "r2Score": 67,
+          "r3Score": 76,
+          "finalScore": 92,
+          "rndVerdict": "PROMOTE"
+        },
+        "innovationBet": {
+          "name": "PerforatedStubTeardown",
+          "verdict": "PROMOTE",
+          "promotedPath": "src/components/nbe/PerforatedStubTeardown.tsx"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.6,
+        "truePeak16x9": -3.0,
+        "brollCoverage16x9": 47.43,
+        "dioramaLumaMin": 229.69
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v3.0",
+        "startedUtc": "2026-12-23T00:18:25Z",
+        "dispatchedUtc": "2026-12-23T01:49:10Z",
+        "completedUtc": "2026-12-23T02:26:54Z",
+        "totalCycleMinutes": 128.5,
+        "preProdMinutes": 90.8,
+        "cloudRenderMinutes": 33.5,
+        "proofQaMinutes": 3.2,
+        "deltaVsPrevMinutes": 15.2,
+        "tempoMedianPct": null,
+        "lufs": -14.6,
+        "truePeak": -3.0,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.5,
+          "topic_scout": 0.3,
+          "sec_research": 8.9,
+          "script_vo": 2.2,
+          "broll": 17.4,
+          "tsx": 3.7,
+          "stills_qa": 57.6,
+          "qa_handoff": 3.2,
+          "cloudRender": 33.5
+        },
+        "topBottleneck": "stills_qa (57.6m across 4 Blind Critic rounds incl. Hangul/Turkish keyboard replacement) + cloudRender (33.5m)",
+        "upgradeApplied": "Full-res screen laptop/keyboard B-roll for Hangul/Turkish keycaps in Step 1D before TSX; add +0.25-0.35 EV lift to concert/indoor B-roll; parameterize PerforatedStubTeardown serial/copy; add GH Actions archive-broll-vault.yml"
+      },
+      "mediaArchive": {
+        "status": "pending_laptop_release_upload",
+        "totalMb": 35.42,
+        "clipCount": 12,
+        "releaseTag": "asset-vault-ep05",
+        "reason": "Remote VM proxy returned HTTP 401 on uploads.github.com; release not created, raw MP4s kept intact in main."
       }
     }
   ]

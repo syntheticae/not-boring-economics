@@ -12,7 +12,7 @@ import { RedPenWrap } from "../../../components/nbe/RedPen";
 import { SplitFootageDesk } from "../../../components/nbe/SplitFootageDesk";
 import { NBE_COLORS, NBE_FONTS } from "../../../design/tokens";
 import { ContrastPenTag, HeroMetricCard, SafeKicker, SourceBadge } from "../components/ep05Ui";
-import { PerforatedStubTeardown, type StubTeardownRow } from "../components/PerforatedStubTeardown";
+import { PerforatedStubTeardown, type StubTeardownRow } from "../../../components/nbe/PerforatedStubTeardown";
 import { buildBeatSfx, getBeat, getEp05Chapter, sliceSubShots } from "./chapterHelpers";
 
 const CH07 = getEp05Chapter("ch07");
