@@ -727,6 +727,15 @@
         },
         "topBottleneck": "stills_qa (194.4m wall-clock incl. ~120m remote session pause + Gate A R1-R5 oscillation before Autonomous Round-3 Tiebreaker; active R1-R3 Gate B rebuilds ~45m) + cloud_render (28.1m, master-16x9 12m04s)",
         "upgradeApplied": "Codified permanent Autonomous Round-3 Gate A/B Tiebreaker (zero AFK deadlock); graduated EndorsedChequeChain to shared nbe/; hardened SplitFootageDesk (zero 2D gold) & ThermalReceipt (zero Costco defaults); extended pre_flight_lint 2D-gold scan to shared src/components/nbe/; EP08: fix RedPen preserveAspectRatio dash truncation on wide spans + ComparisonScaleBoard leftPrefix default"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 35.66,
+        "archiveMb": 35.65,
+        "clipCount": 12,
+        "releaseTag": "asset-vault-ep07",
+        "archiveSha256": "ef8c65c54e0f7cabf5f270c788be6865c1d2427588e3a621d0d0669a8d064469",
+        "archivedUtc": "2026-12-23T12:49:38Z"
       }
     }
   ]
