@@ -89,7 +89,7 @@
     {
       "id": "ep02",
       "status": "completed",
-      "title": "NVIDIA Prints $130B Profit \u2014 Then Pays Its Own Customers",
+      "title": "NVIDIA Prints $130B Profit — Then Pays Its Own Customers",
       "primaryFiling": "NVDA FY2026 Form 10-K (0001045810-26-000021)",
       "pillar": "Business Model / Forensic Accounting",
       "thumbnailFile": "Ep02_Thumb_A_v5.png",
@@ -163,6 +163,15 @@
         },
         "topBottleneck": "master-16x9 FFmpeg veryfast (20.9m) + SRT Gemini 3 thinking fix",
         "upgradeApplied": "Add python-dotenv to bootstrap_remote_env.sh, test superfast preset on master-16x9, +0.5dB gain trim to -14.3 LUFS, bare integer brollDurationFrames"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 30.76,
+        "archiveMb": 30.75,
+        "clipCount": 12,
+        "releaseTag": "asset-vault-ep02",
+        "archiveSha256": "f9fda47bfc3f51d62293543ff475776c676a28090dc4e137fbd53c8b57b8be70",
+        "archivedUtc": "2026-12-23T02:41:52Z"
       }
     },
     {
@@ -249,12 +258,21 @@
         },
         "topBottleneck": "stills_qa (28.2m) + script_vo (24.4m) + master-16x9 FFmpeg veryfast (14.1m)",
         "upgradeApplied": "Enforce chronological MarkerChart axis order in lint, test superfast on master-16x9, ban pixabay_269529 (Portuguese POS text), add GH Actions B-roll vault workflow"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 32.04,
+        "archiveMb": 32.02,
+        "clipCount": 12,
+        "releaseTag": "asset-vault-ep03",
+        "archiveSha256": "c731229a4e859b951de766e686b0d0322e4ce2b865968893227a52c6e2c8489a",
+        "archivedUtc": "2026-12-23T02:42:16Z"
       }
     },
     {
       "id": "ep04",
       "status": "completed",
-      "title": "Amazon Spent $103B on Free Shipping \u2014 and Made $80B",
+      "title": "Amazon Spent $103B on Free Shipping — and Made $80B",
       "primaryFiling": "AMZN FY2025 Form 10-K (0001018724-26-000004) & Q3 2026 10-Q (0001018724-26-000040) + WMT/GOOGL/META FY25/26 10-Ks",
       "pillar": "Business Model / Forensic Accounting",
       "thumbnailFile": "Ep04_Thumb_A_v5.png",
@@ -332,6 +350,15 @@
         },
         "topBottleneck": "stills_qa (31.6m) + script_vo (25.9m) + tsx (20.8m); master-16x9 fell to 9m44s!",
         "upgradeApplied": "Strip #FFD43B default in VerticalEditorialKit.tsx, lint 2D gold tokens in pre_flight_lint.py, add GH Actions archive-broll-vault.yml, fix srt_exporter.py short-cue merge"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 26.07,
+        "archiveMb": 26.06,
+        "clipCount": 12,
+        "releaseTag": "asset-vault-ep04",
+        "archiveSha256": "b1d500107a7bffbf371094faae6fc663b9ad07ab285647c11d67a8d4e232f41c",
+        "archivedUtc": "2026-12-23T02:42:38Z"
       }
     },
     {
@@ -443,11 +470,13 @@
         "upgradeApplied": "Full-res screen laptop/keyboard B-roll for Hangul/Turkish keycaps in Step 1D before TSX; add +0.25-0.35 EV lift to concert/indoor B-roll; parameterize PerforatedStubTeardown serial/copy; add GH Actions archive-broll-vault.yml"
       },
       "mediaArchive": {
-        "status": "pending_laptop_release_upload",
+        "status": "archived",
         "totalMb": 35.42,
+        "archiveMb": 35.4,
         "clipCount": 12,
         "releaseTag": "asset-vault-ep05",
-        "reason": "Remote VM proxy returned HTTP 401 on uploads.github.com; release not created, raw MP4s kept intact in main."
+        "archiveSha256": "e14c24b169e321c522162fa9cdeebbcf20a84c0916dcfc17fcaf2be0b5e1db04",
+        "archivedUtc": "2026-12-23T02:42:56Z"
       }
     }
   ]
