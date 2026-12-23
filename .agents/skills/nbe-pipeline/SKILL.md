@@ -15,17 +15,21 @@ description: Production playbook v3 for Not Boring Economics — Market-First hi
 
 ## 2. End-to-End Production Workflow v3 (Target `<= 85m` Combined Cycle)
 
-### Step 0 — Market-First High-View Topic Scout (Mandatory)
+### Step 0 — 4-Pillar Curated Slate & Market-First Visual R&D Scout (Mandatory)
 1. Start telemetry timer: `py scripts/episode_timer.py start --episode epXX`.
-2. Run live outlier scout: `py scripts/nbe_topic_scout.py --out out/topic_queue.json --limit 10 --mine-hooks`.
-   - Pulls 14 verified Tier-1 economics/business YouTube RSS feeds + Google Trends US + Reddit (`r/economics`, `r/business`, `r/stocks`, `r/investing`, `r/finance`).
-   - Ranks by `35% Velocity + 25% RPM + 20% SEC Checkability + 20% Visual Forensic Potential`, enforces `data/episode_registry.json` anti-duplication, and rotates `openingArchetype` + `thumbnailArchetype`.
+2. Run live scout + outlier board: `py scripts/nbe_topic_scout.py --out out/topic_queue.json --limit 10 --mine-hooks --rnd-board out/rnd_outlier_board.jpg`.
+   - Reads `data/curated_slate.json` (`2 Non-Company : 1 Company Forensics` across 4 pillars: `Company Forensics`, `Everyday Paradox`, `Wild Money & History`, `Economic Thought Experiments`). If `curatedAssignment` is present and `mode === "curated"`, honor that slot while still inspecting `out/rnd_outlier_board.jpg` for visual R&D.
+   - On `auto_scout_company` slots, pulls 14 verified Tier-1 economics/business YouTube RSS feeds + Google Trends US + Reddit ranked by `35% Velocity + 25% RPM + 20% SEC Checkability + 20% Visual Forensic Potential` with `data/episode_registry.json` anti-duplication.
 3. Validate chosen title + thumbnail text (`0–4` words, zero title duplication) via `.agents/skills/nbe-yt-package/title.py`.
 4. Optional on Remote Linux: supplement social sentiment with `last30days-skill` installed outside the repo.
 
-### Step 1 — SEC 10-K Forensics & Primary Sources
+### Step 1 — Primary Source Forensics (3 Tracks)
 - Call `py scripts/episode_timer.py mark --episode epXX --phase sec_research`.
-- Follow `.agents/skills/sec-10k-forensics/SKILL.md` (`edgartools`, `$0`) to verify every audited metric against Form 10-K / 20-F and save exact quotes + URLs to `data/<ep>_sources.md`. Separate audited filing numbers from reported press/executive commentary.
+- Execute the episode's assigned evidence track and save exact figures, quotes, and URLs to `data/<ep>_sources.md`:
+  - **Track 1 (`Company Forensics`):** Follow `.agents/skills/sec-10k-forensics/SKILL.md` (`edgartools`, `$0`) for Form 10-K / 10-Q / 20-F.
+  - **Track 2 (`Everyday Paradox` / `Wild Money & History`):** Official macro/institutional records (BLS, FRED, Central Bank archives, IMF/World Bank, Congressional hearings, DOC commissary sheets, peer-reviewed papers).
+  - **Track 3 (`Economic Thought Experiments`):** Formal economic model/mechanism paired with real empirical baseline data & historical precedent (zero partisan politics).
+- Separate primary audited/official figures from press commentary, and enforce any `yppGuardrail` from `data/curated_slate.json`.
 
 ### Step 2 — Script, Pre-TTS Lint, Unified VO & Active SRT
 - `py scripts/episode_timer.py mark --episode epXX --phase script_vo`.

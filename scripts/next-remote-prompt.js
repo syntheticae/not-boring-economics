@@ -26,6 +26,8 @@ function buildNextPrompt(rootDir = ROOT) {
   const evoPath = path.join(rootDir, ".agents", "skills", "nbe-pipeline", "references", "evolution-log.md");
 
   const reg = JSON.parse(fs.readFileSync(regPath, "utf8"));
+  const slatePath = path.join(rootDir, "data", "curated_slate.json");
+  const slate = fs.existsSync(slatePath) ? JSON.parse(fs.readFileSync(slatePath, "utf8")) : { queue: [] };
   const lock = fs.existsSync(lockPath)
     ? JSON.parse(fs.readFileSync(lockPath, "utf8"))
     : { maxParkedEpisodes: 3, parkedEpisodes: [], activeSession: null };
@@ -36,6 +38,8 @@ function buildNextPrompt(rootDir = ROOT) {
   const nextNum = String(lastNum + 1).padStart(2, "0");
   const nextId = `ep${nextNum}`;
   const nextCode = `EP${nextNum}`;
+  const slateEntry = (slate.queue || []).find((q) => String(q.episode || "").toLowerCase() === nextId) || null;
+  const isCurated = Boolean(slateEntry && slateEntry.mode === "curated");
 
   const pool = reg.openingArchetypes || [
     "LiveWarehouseReceiptHook",
@@ -72,11 +76,15 @@ function buildNextPrompt(rootDir = ROOT) {
     ? `⚠️ SMART QUEUE CAP REACHED (${cap.parkedCount}/${cap.maxParkedEpisodes} parked: ${lock.parkedEpisodes.join(", ")}). Run Syntheticae Studio Hub or node scripts/sync-to-laptop.js --clean-vps on laptop before starting!\n\n`
     : "";
 
+  const step2Line = isCurated
+    ? `2. **Role 1 — Curated 4-Pillar Slot + Visual R&D:** Slot **${nextCode}** terkunci di \`data/curated_slate.json\` — Pilar: **${slateEntry.pillar}** (${slateEntry.evidenceTrack}), Judul: **"${slateEntry.title}"**, Bukti Primer: ${slateEntry.primarySourceHint}, Artefak Visual: ${slateEntry.visualArtifact}, YPP Guardrail: ${slateEntry.yppGuardrail}. Tetap jalankan \`python3 scripts/nbe_topic_scout.py --out out/topic_queue.json --limit 10 --rnd-board out/rnd_outlier_board.jpg\`, inspeksi \`out/rnd_outlier_board.jpg\` + \`studio-brain/references/taste_anchor_board.jpg\`, kunci \`openingArchetype: ${nextArchetype}\` (prev: \`${lastEp.openingArchetype}\`) & \`thumbnailArchetype: ${nextThumbArchetype}\` (prev: \`${lastEp.thumbnailArchetype}\`), tulis \`out/${nextId}_rnd_brief.json\` (TEPAT 1 \`innovationBet\` kontekstual), lalu verifikasi semua angka lewat **${slateEntry.evidenceTrack}** ke \`data/${nextId}_sources.md\` (JANGAN paksa \`edgartools\` 10-K jika Track 2/3!).`
+    : `2. **Role 1 — R&D Scout & 1-Bet Brief (Company Forensics Track 1):** Jalankan \`python3 scripts/nbe_topic_scout.py --out out/topic_queue.json --limit 10 --mine-hooks --rnd-board out/rnd_outlier_board.jpg\`, inspeksi \`out/rnd_outlier_board.jpg\` + \`studio-brain/references/taste_anchor_board.jpg\`, kunci topik Company Forensics bebas duplikasi (\`title.py\` 0% overlap), \`openingArchetype: ${nextArchetype}\` (prev: \`${lastEp.openingArchetype}\`) & \`thumbnailArchetype: ${nextThumbArchetype}\` (prev: \`${lastEp.thumbnailArchetype}\`), tulis \`out/${nextId}_rnd_brief.json\` (TEPAT 1 \`innovationBet\` kontekstual), lalu audit SEC Form 10-K (\`edgartools\`) ke \`data/${nextId}_sources.md\`.`;
+
   const prompt = [
     `Jalankan siklus produksi flagship Not Boring Economics v4.1 **${nextCode}** (\`${nextId}\`) di sesi Remote (Neon XHigh) mengikuti \`studio-brain/runbook/cycle.md\` dan 100% aturan \`AGENTS.md\` + \`.agents/skills/nbe-pipeline/SKILL.md\` + \`.agents/skills/nbe-studio-roles/SKILL.md\`:`,
     ``,
     `1. **Pre-Flight, Bootstrap & Smart Queue Gate:** Pull \`syntheticae/not-boring-economics\` + \`studio-brain/\` (\`syntheticae/not-boring-economics-brain\`), jalankan \`bash scripts/bootstrap_remote_env.sh\`, cek \`studio-brain/state/lock.json\` (Smart Queue Cap \`${cap.parkedCount}/${cap.maxParkedEpisodes}\`), klaim \`activeSession\`, jalankan \`python3 scripts/episode_timer.py start --episode ${nextId}\`, lalu warisi pelajaran terbaru dari \`${lastEp.id.toUpperCase()}\` di \`evolution-log.md\`.`,
-    `2. **Role 1 — R&D Scout & 1-Bet Brief:** Jalankan \`python3 scripts/nbe_topic_scout.py --out out/topic_queue.json --limit 10 --mine-hooks --rnd-board out/rnd_outlier_board.jpg\`, inspeksi \`out/rnd_outlier_board.jpg\` + \`studio-brain/references/taste_anchor_board.jpg\`, kunci topik bebas duplikasi (\`title.py\` 0% overlap), \`openingArchetype: ${nextArchetype}\` (prev: \`${lastEp.openingArchetype}\`) & \`thumbnailArchetype: ${nextThumbArchetype}\` (prev: \`${lastEp.thumbnailArchetype}\`), tulis \`out/${nextId}_rnd_brief.json\` (TEPAT 1 \`innovationBet\` kontekstual), lalu audit SEC Form 10-K (\`edgartools\`).`,
+    step2Line,
     `3. **Thumbnail + Gate A Blind Critic (SEBELUM TSX):** Generate thumbnail langsung via Nano Banana (\`.agents/skills/nbe-thumbnail-art/SKILL.md\`: siluet utuh tidak terpotong, teks masif-lurus-solid, anti-slop) + \`scripts/qa_thumbnail.py\`, lalu WAJIB lolos **Gate A Blind Packaging Critic** (subagent \`research\` fresh-context, 5 VETO biner, max 2 rebuild) sebelum \`--install\`.`,
     `4. **Produksi Terpadu v4.1 (16:9 + 9:16) + Gate B Blind Craft Critic:** Tulis script 16:9 + 3 vertikal (1 Funnel Teaser + 2 Standalone Shorts), lolos \`pre_flight_lint.py --pre-tts\`, generate VO \`Puck\` (\`tts_polish.py\` + dengarkan via \`read_file\`) + dual SRT (\`gemini-3.8-flash\`), reuse \`data/asset_vault.json\`, screen daylight B-roll \`<= 40 MB\`, assembly Forensic Receipt (\`nbe-visual-craft\`: \`>= 3\` jenis chart \`MarkerCharts.tsx\`, \`>= 2\` transisi \`NBETransitions.tsx\`, \`CutoutStage\`, \`EvidenceHighlightCard\`, \`DeskCameraCanvas\`, \`<RedPenWrap>\`, Bright Studio 3D \`luma >= 165\`, + 1 prototipe \`innovationBet\`), simpan output lint/audit ke \`out/${nextId}_lint_report.txt\`, render stills, lalu WAJIB lolos **Gate B Blind Craft Critic** (\`>= 90/100\`, \`0\` Auto-Fail, vonis \`PROMOTE | EPISODE_ONLY | KILL\`).`,
     `5. **Preflight Zero-Leak & Unified Cloud Dispatch:** Wire \`<Ep${nextNum}Compositions />\` ke \`src/Root.tsx\`, WAJIB lolos \`node scripts/preflight-public-repo.js\` (0 leaks), push public repo, dispatch **SATU** run \`render-episode.yml\` (gabungan \`master_chapters\` + \`teasers\`, AES-256-GCM, \`veryfast\`, \`ebur128\` hard gate), dan catat \`runId\` di \`studio-brain/state/pending_runs.json\`.`,

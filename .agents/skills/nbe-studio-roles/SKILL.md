@@ -24,14 +24,14 @@ No single agent may invent, build, **and** approve its own visual work. Separate
    - `studio-brain/references/taste_anchor_board.jpg` (private user taste floor — never copy subjects/props)
    - Latest row in `.agents/skills/nbe-pipeline/references/evolution-log.md`
    - `data/asset_vault.json` (reuse before inventing)
-3. Write `out/<epXX>_rnd_brief.json` containing:
-   - `topic`, `ticker`, `primaryTwist` (1 sentence 10-K contradiction)
+3. Write `out/<epXX>_rnd_brief.json` containing (respecting `curatedAssignment` in `out/topic_queue.json` when present; otherwise picking live #1 `Company Forensics`):
+   - `pillar`, `evidenceTrack` (`Track 1 | Track 2 | Track 3`), `topic`, `ticker` (nullable on non-company), `primaryTwist` (1 sentence contradiction/paradox), `yppGuardrail`
    - `title`, `thumbText` (`0%` overlap verified via `title.py`)
    - `thumbnailBrief`: `{family, layoutGeometry, activeVerb, heroSilhouette, bgPalette}`
    - `innovationBet`: **EXACTLY `1`** scoped visual/editing/data-viz experiment tied directly to this episode's story (e.g., new chart variant, cutout choreography, or transition accent — zero random clutter!)
 
 ### Role 2 — Director / Builder (Main Agent)
-- Executes SEC 10-K forensics, script, `Puck` VO + `read_file` audio QA, screened daylight B-roll, direct Nano Banana thumbnail, TSX chapters/verticals, and prototypes the `1` `innovationBet` (verify isolated still before spreading across chapters).
+- Executes the assigned **Primary Evidence Track** (`Track 1`: SEC 10-K, `Track 2`: official macro/institutional/academic archives, or `Track 3`: formal mechanism + empirical baseline), enforces any `yppGuardrail` (zero dark cells, war footage, medical gore, or partisan framing), builds script, `Puck` VO + `read_file` audio QA, screened daylight B-roll, direct Nano Banana thumbnail, TSX chapters/verticals, and prototypes the `1` `innovationBet` (verify isolated still before spreading across chapters).
 - **FORBIDDEN** from self-approving thumbnails (`--install`) or cloud dispatch without passing Blind Critic Gate A and Gate B.
 
 ### Role 3 — Fresh-Context Blind Adversarial Critic

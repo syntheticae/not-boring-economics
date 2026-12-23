@@ -527,6 +527,7 @@ def run_scout(
     limit: int = 12,
     mine_hooks: bool = False,
     rnd_board_path: Path | None = None,
+    slate_path: Path | None = None,
 ) -> dict[str, Any]:
     reg = json.loads(registry_path.read_text(encoding="utf-8")) if registry_path.exists() else {}
     open_archs: list[str] = reg.get("openingArchetypes") or [
@@ -557,6 +558,38 @@ def run_scout(
     last_thumb = completed[-1].get("thumbnailArchetype", "") if completed else ""
     elig_open = [a for a in open_archs if a != last_open] or open_archs
     elig_thumb = [a for a in thumb_archs if a != last_thumb] or thumb_archs
+
+    # Resolve next episode ID & optional curated 4-pillar slate assignment
+    nums = [int(re.sub(r"\D+", "", cid)) for cid in completed_ids if re.search(r"\d+", cid)]
+    next_ep_id = f"ep{(max(nums) if nums else 0) + 1:02d}"
+    curated_assignment: dict[str, Any] | None = None
+    if slate_path is not None and slate_path.exists():
+        try:
+            slate = json.loads(slate_path.read_text(encoding="utf-8"))
+            entry = next(
+                (q for q in (slate.get("queue") or []) if str(q.get("episode", "")).lower() == next_ep_id),
+                None,
+            )
+            if entry is not None:
+                if entry.get("mode") == "curated":
+                    pkg = _score_packaging(str(entry.get("title") or ""), "")
+                    curated_assignment = {
+                        **entry,
+                        "nextEpisodeId": next_ep_id,
+                        "suggestedOpeningArchetype": elig_open[0],
+                        "suggestedThumbnailArchetype": elig_thumb[0],
+                        "packagingScore": pkg["packagingScore"],
+                    }
+                else:
+                    curated_assignment = {
+                        **entry,
+                        "nextEpisodeId": next_ep_id,
+                        "suggestedOpeningArchetype": elig_open[0],
+                        "suggestedThumbnailArchetype": elig_thumb[0],
+                        "useLiveScoutTopCandidate": True,
+                    }
+        except Exception:
+            curated_assignment = None
 
     yt_rows, yt_status = fetch_youtube_outliers()
     gt_rows, gt_status = fetch_google_trends_rising()
@@ -613,9 +646,11 @@ def run_scout(
     payload = {
         "schemaVersion": 1,
         "updatedUtc": datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
+        "nextEpisodeId": next_ep_id,
         "completedEpisodes": completed_ids,
         "lastOpeningArchetype": last_open,
         "lastThumbnailArchetype": last_thumb,
+        "curatedAssignment": curated_assignment,
         "preservedPriorCandidates": preserved_prior,
         "rndOutlierBoard": rnd_board_saved,
         "rankedCount": len(filtered),
@@ -636,6 +671,7 @@ def run_scout(
 def main() -> None:
     ap = argparse.ArgumentParser(description="Not Boring Economics v3 Market-First Topic Scout")
     ap.add_argument("--registry", type=Path, default=ROOT_DIR / "data" / "episode_registry.json")
+    ap.add_argument("--slate", type=Path, default=ROOT_DIR / "data" / "curated_slate.json")
     ap.add_argument("--out", type=Path, default=ROOT_DIR / "out" / "topic_queue.json")
     ap.add_argument("--limit", type=int, default=10)
     ap.add_argument("--mine-hooks", action="store_true")
@@ -648,6 +684,7 @@ def main() -> None:
         limit=max(1, args.limit),
         mine_hooks=args.mine_hooks,
         rnd_board_path=args.rnd_board,
+        slate_path=args.slate,
     )
     top5 = [
         {
@@ -661,7 +698,15 @@ def main() -> None:
         }
         for c in payload["rankedCandidates"][:5]
     ]
-    print(json.dumps({"out": str(args.out), "rankedCount": payload["rankedCount"], "top5": top5}, indent=2))
+    summary: dict[str, Any] = {
+        "out": str(args.out),
+        "nextEpisodeId": payload["nextEpisodeId"],
+        "rankedCount": payload["rankedCount"],
+        "top5": top5,
+    }
+    if payload.get("curatedAssignment"):
+        summary["curatedAssignment"] = payload["curatedAssignment"]
+    print(json.dumps(summary, indent=2))
 
 
 if __name__ == "__main__":

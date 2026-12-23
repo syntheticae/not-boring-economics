@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "channel": "Not Boring Economics",
+  "rotationRule": "2 Non-Company : 1 Company Forensics",
+  "pillars": [
+    {
+      "id": "Company Forensics",
+      "evidenceTrack": "Track 1",
+      "sourceStandard": "SEC Form 10-K / 10-Q / 20-F via edgartools + official IR filings",
+      "role": "High-RPM anchor retaining business/finance subscribers"
+    },
+    {
+      "id": "Everyday Paradox",
+      "evidenceTrack": "Track 2",
+      "sourceStandard": "BLS / FRED / official price, CPI, location, and commercial rent data",
+      "role": "Broad mass-appeal hooks from daily consumer receipts"
+    },
+    {
+      "id": "Wild Money & History",
+      "evidenceTrack": "Track 2",
+      "sourceStandard": "Central bank archives, IMF / World Bank, Congressional records, peer-reviewed papers",
+      "role": "Story-driven weird-money reach beyond corporate filings"
+    },
+    {
+      "id": "Economic Thought Experiments",
+      "evidenceTrack": "Track 3",
+      "sourceStandard": "Formal economic mechanism + empirical real-world baseline data and historical precedent (zero partisan framing)",
+      "role": "Shareable what-if & market-design explainers"
+    }
+  ],
+  "queue": [
+    {
+      "episode": "ep06",
+      "mode": "curated",
+      "pillar": "Everyday Paradox",
+      "evidenceTrack": "Track 2",
+      "title": "Why Your TV Got Cheaper but Your Haircut Didn't",
+      "primarySourceHint": "BLS CPI 1980-2026 (televisions vs haircuts, Baumol cost disease) + Baumol (1967)",
+      "visualArtifact": "Haircut receipt vs TV price tag + MarkerLineChart divergence gap",
+      "yppGuardrail": "Standard bright daylight editorial; zero financial advice framing.",
+      "targetScore": 91
+    },
+    {
+      "episode": "ep07",
+      "mode": "curated",
+      "pillar": "Wild Money & History",
+      "evidenceTrack": "Track 2",
+      "title": "Ireland Closed Its Banks for 6 Months. Pubs Took Over.",
+      "primarySourceHint": "Central Bank of Ireland 1970 bank strike archives + Antoin Murphy (1978) paper",
+      "visualArtifact": "Handwritten pub IOU ledger & stamped personal checks",
+      "yppGuardrail": "Standard bright daylight editorial; zero financial advice framing.",
+      "targetScore": 91
+    },
+    {
+      "episode": "ep08",
+      "mode": "auto_scout_company",
+      "pillar": "Company Forensics",
+      "evidenceTrack": "Track 1",
+      "title": "[Auto-Scout High-RPM 10-K Company]",
+      "primarySourceHint": "Live nbe_topic_scout.py #1 SEC Form 10-K candidate",
+      "visualArtifact": "Company Form 10-K + unit-economics receipt",
+      "yppGuardrail": "Zero financial advice framing.",
+      "targetScore": 85
+    },
+    {
+      "episode": "ep09",
+      "mode": "curated",
+      "pillar": "Economic Thought Experiments",
+      "evidenceTrack": "Track 3",
+      "title": "Adam Smith Becomes Amazon's CEO. Does He Break It Up?",
+      "primarySourceHint": "Adam Smith Wealth of Nations anti-monopoly passages + AMZN FY2025 Form 10-K",
+      "visualArtifact": "Annotated 1776 page vs modern 10-K segment table",
+      "yppGuardrail": "Zero financial advice framing.",
+      "targetScore": 91
+    },
+    {
+      "episode": "ep10",
+      "mode": "curated",
+      "pillar": "Economic Thought Experiments",
+      "evidenceTrack": "Track 3",
+      "title": "Your Money Expires in 30 Days. What Do You Do?",
+      "primarySourceHint": "Silvio Gesell demurrage + Worgl Austria 1932 stamp-scrip municipal records",
+      "visualArtifact": "Stamped expiring banknote + velocity MarkerFlowDiagram",
+      "yppGuardrail": "Standard bright daylight editorial; zero financial advice framing.",
+      "targetScore": 92
+    },
+    {
+      "episode": "ep11",
+      "mode": "auto_scout_company",
+      "pillar": "Company Forensics",
+      "evidenceTrack": "Track 1",
+      "title": "[Auto-Scout High-RPM 10-K Company]",
+      "primarySourceHint": "Live nbe_topic_scout.py #1 SEC Form 10-K candidate",
+      "visualArtifact": "Company Form 10-K + unit-economics receipt",
+      "yppGuardrail": "Zero financial advice framing.",
+      "targetScore": 85
+    },
+    {
+      "episode": "ep12",
+      "mode": "curated",
+      "pillar": "Everyday Paradox",
+      "evidenceTrack": "Track 3",
+      "title": "Why Smart People Pay $3 for a $1 Bill",
+      "primarySourceHint": "Martin Shubik Dollar Auction (1971) + real 3G/5G telecom spectrum bidding war filings",
+      "visualArtifact": "Auction paddle & payoff escalation MarkerWaterfallChart",
+      "yppGuardrail": "Standard bright daylight editorial; zero financial advice framing.",
+      "targetScore": 90
+    },
+    {
+      "episode": "ep13",
+      "mode": "curated",
+      "pillar": "Wild Money & History",
+      "evidenceTrack": "Track 2",
+      "title": "Brazil Beat Hyperinflation With Money You Couldn't Hold",
+      "primarySourceHint": "Banco Central do Brasil 1994 Plano Real / URV archives + IMF historical inflation data",
+      "visualArtifact": "Dual-price supermarket sticker (URV vs Cruzeiro Real) + hyperinflation line chart",
+      "yppGuardrail": "Standard bright daylight editorial; zero financial advice framing.",
+      "targetScore": 92
+    },
+    {
+      "episode": "ep14",
+      "mode": "auto_scout_company",
+      "pillar": "Company Forensics",
+      "evidenceTrack": "Track 1",
+      "title": "[Auto-Scout High-RPM 10-K Company]",
+      "primarySourceHint": "Live nbe_topic_scout.py #1 SEC Form 10-K candidate",
+      "visualArtifact": "Company Form 10-K + unit-economics receipt",
+      "yppGuardrail": "Zero financial advice framing.",
+      "targetScore": 85
+    },
+    {
+      "episode": "ep15",
+      "mode": "curated",
+      "pillar": "Wild Money & History",
+      "evidenceTrack": "Track 2",
+      "title": "Why Ramen Became Money Inside Prison",
+      "primarySourceHint": "State DOC commissary price sheets + Michael Gibson-Light (2018) study",
+      "visualArtifact": "Bright studio ramen pack + official commissary receipt ledger",
+      "yppGuardrail": "YPP Strict: bright daylight studio props & receipts ONLY — zero dark prison cells or violence.",
+      "targetScore": 92
+    },
+    {
+      "episode": "ep16",
+      "mode": "curated",
+      "pillar": "Everyday Paradox",
+      "evidenceTrack": "Track 2",
+      "title": "Why Do Rivals Open Right Next Door?",
+      "primarySourceHint": "Harold Hotelling (1929) + real US pharmacy/QSR street-corner location & commercial rent data",
+      "visualArtifact": "Map street-corner clustering + DeskCameraCanvas store-location math",
+      "yppGuardrail": "Standard bright daylight editorial; zero financial advice framing.",
+      "targetScore": 90
+    },
+    {
+      "episode": "ep17",
+      "mode": "auto_scout_company",
+      "pillar": "Company Forensics",
+      "evidenceTrack": "Track 1",
+      "title": "[Auto-Scout High-RPM 10-K Company]",
+      "primarySourceHint": "Live nbe_topic_scout.py #1 SEC Form 10-K candidate",
+      "visualArtifact": "Company Form 10-K + unit-economics receipt",
+      "yppGuardrail": "Zero financial advice framing.",
+      "targetScore": 85
+    },
+    {
+      "episode": "ep18",
+      "mode": "curated",
+      "pillar": "Economic Thought Experiments",
+      "evidenceTrack": "Track 3",
+      "title": "If Money Disappears, Who Gets the Beach House?",
+      "primarySourceHint": "Elon Musk Universal High Income quote (0-5s hook) + real coastal housing supply & positional-goods data",
+      "visualArtifact": "Coastal scarcity grid (ComparisonScaleBoard) + auction queue math",
+      "yppGuardrail": "Purely economic framing (scarcity & allocation); zero partisan attacks.",
+      "targetScore": 92
+    },
+    {
+      "episode": "ep19",
+      "mode": "curated",
+      "pillar": "Wild Money & History",
+      "evidenceTrack": "Track 2",
+      "title": "The Government Collapsed. The Money Didn't.",
+      "primarySourceHint": "World Bank / IMF Somali shilling studies + William Luther (2015) + Zaad/EVC Plus mobile money data",
+      "visualArtifact": "Physical banknote circulation diagram + mobile money ledger",
+      "yppGuardrail": "YPP Strict: crisp financial/currency editorial visuals ONLY — zero war, weapons, or conflict footage.",
+      "targetScore": 93
+    },
+    {
+      "episode": "ep20",
+      "mode": "auto_scout_company",
+      "pillar": "Company Forensics",
+      "evidenceTrack": "Track 1",
+      "title": "[Auto-Scout High-RPM 10-K Company]",
+      "primarySourceHint": "Live nbe_topic_scout.py #1 SEC Form 10-K candidate",
+      "visualArtifact": "Company Form 10-K + unit-economics receipt",
+      "yppGuardrail": "Zero financial advice framing.",
+      "targetScore": 85
+    },
+    {
+      "episode": "ep21",
+      "mode": "curated",
+      "pillar": "Economic Thought Experiments",
+      "evidenceTrack": "Track 2",
+      "title": "You Can't Buy a Kidney. So Economists Built This.",
+      "primarySourceHint": "Alvin Roth Nobel Prize market-design papers + UNOS paired-exchange chain data",
+      "visualArtifact": "Clean abstract donor-recipient swap chain (MarkerFlowDiagram)",
+      "yppGuardrail": "YPP Strict: clean editorial diagrams & typography ONLY — zero surgical/medical gore.",
+      "targetScore": 91
+    },
+    {
+      "episode": "ep22",
+      "mode": "curated",
+      "pillar": "Economic Thought Experiments",
+      "evidenceTrack": "Track 3",
+      "title": "Karl Marx Becomes a Startup CEO. Does It Survive?",
+      "primarySourceHint": "Das Kapital surplus-value mechanics vs real VC cap-table math + Mondragon co-op, Huawei ESOP, Valve data",
+      "visualArtifact": "Cap-table receipt vs co-op profit split (MarkerSplitBar)",
+      "yppGuardrail": "YPP Strict: apolitical startup/co-op unit-economics lens ONLY — zero US politics/election framing.",
+      "targetScore": 92
+    },
+    {
+      "episode": "ep23",
+      "mode": "auto_scout_company",
+      "pillar": "Company Forensics",
+      "evidenceTrack": "Track 1",
+      "title": "[Auto-Scout High-RPM 10-K Company]",
+      "primarySourceHint": "Live nbe_topic_scout.py #1 SEC Form 10-K candidate",
+      "visualArtifact": "Company Form 10-K + unit-economics receipt",
+      "yppGuardrail": "Zero financial advice framing.",
+      "targetScore": 85
+    },
+    {
+      "episode": "ep24",
+      "mode": "curated",
+      "pillar": "Wild Money & History",
+      "evidenceTrack": "Track 2",
+      "title": "Why It's Illegal to Trade Onion Futures",
+      "primarySourceHint": "1958 US Congress Onion Futures Act hearings + Chicago Mercantile Exchange historical price archive",
+      "visualArtifact": "Commodity contract slip + 1955-1956 price spike MarkerLineChart",
+      "yppGuardrail": "Standard bright daylight editorial; zero financial advice framing.",
+      "targetScore": 90
+    },
+    {
+      "episode": "ep25",
+      "mode": "curated",
+      "pillar": "Wild Money & History",
+      "evidenceTrack": "Track 2",
+      "title": "How Two Letters Made a Tiny Island $50M",
+      "primarySourceHint": "Tuvalu government budget / IMF Article IV reports + Verisign/GoDaddy .tv licensing deals (~10% gov revenue)",
+      "visualArtifact": ".tv domain contract receipt + GDP share MarkerDonutChart",
+      "yppGuardrail": "Standard bright daylight editorial; zero financial advice framing.",
+      "targetScore": 90
+    },
+    {
+      "episode": "ep26",
+      "mode": "curated",
+      "pillar": "Wild Money & History",
+      "evidenceTrack": "Track 2",
+      "title": "The $700M Lobster Cartel With Zero Laws",
+      "primarySourceHint": "Elinor Ostrom commons governance research + Maine Dept. of Marine Resources lobster landing data",
+      "visualArtifact": "Informal harbor territory map + trap-limit ComparisonScaleBoard",
+      "yppGuardrail": "Standard bright daylight editorial; zero financial advice framing.",
+      "targetScore": 92
+    }
+  ]
+}

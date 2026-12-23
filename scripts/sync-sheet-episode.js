@@ -416,10 +416,137 @@ function syncEpisodeToSheet(episodeId, options = {}) {
   return { synced: true, episode: epCode, ops: batchOps.length };
 }
 
+function syncTopicPipelineToSheet(options = {}) {
+  const dryRun = Boolean(options.dryRun);
+  const envCopy = { ...process.env };
+  loadDotEnvInto(envCopy, ROOT);
+  const sid = (envCopy.NBE_SHEET_ID || "").trim();
+  if (!sid) throw new Error("NBE_SHEET_ID is not set in environment or untracked .env");
+
+  const regPath = path.join(ROOT, "data", "episode_registry.json");
+  const slatePath = path.join(ROOT, "data", "curated_slate.json");
+  const lockPath = path.join(ROOT, "studio-brain", "state", "lock.json");
+  const reg = JSON.parse(fs.readFileSync(regPath, "utf8"));
+  const slate = fs.existsSync(slatePath) ? JSON.parse(fs.readFileSync(slatePath, "utf8")) : { queue: [] };
+  const lock = fs.existsSync(lockPath) ? JSON.parse(fs.readFileSync(lockPath, "utf8")) : {};
+
+  const openPool = reg.openingArchetypes || ["LiveWarehouseReceiptHook"];
+  const thumbPool = reg.thumbnailArchetypes || ["EditorialFlatLayForensics"];
+  const rows = [];
+  const seenIds = new Set();
+  let lastOpen = "";
+  let lastThumb = "";
+  let completedCount = 0;
+
+  for (const ep of reg.episodes || []) {
+    const id = String(ep.id || "").toLowerCase();
+    if (!id) continue;
+    seenIds.add(id);
+    const done = ep.status === "completed";
+    if (done) completedCount += 1;
+    lastOpen = ep.openingArchetype || lastOpen;
+    lastThumb = ep.thumbnailArchetype || lastThumb;
+    rows.push([
+      id.toUpperCase(),
+      ep.title || "",
+      ep.primaryFiling || "",
+      ep.pillar || "Company Forensics",
+      ep.metrics?.titleScore != null ? Number(ep.metrics.titleScore) : 95,
+      ep.openingArchetype || "",
+      ep.thumbnailArchetype || "",
+      done ? "Completed" : "In Progress",
+      done ? `Completed ${ep.durationSec16x9 || ""}s master` : "Active production",
+    ]);
+  }
+
+  const activeEp = String(lock.activeSession?.episode || "").toLowerCase();
+  if (activeEp && !seenIds.has(activeEp)) {
+    seenIds.add(activeEp);
+    rows.push([activeEp.toUpperCase(), `Active Remote Session (${activeEp.toUpperCase()})`, "TBD", "Company Forensics", 90, "", "", "In Progress", "Claimed by Remote session"]);
+  }
+
+  let openIdx = Math.max(0, openPool.indexOf(lastOpen));
+  let thumbIdx = Math.max(0, thumbPool.indexOf(lastThumb));
+  let queuedCount = 0;
+  for (const q of slate.queue || []) {
+    const id = String(q.episode || "").toLowerCase();
+    if (!id || seenIds.has(id)) continue;
+    seenIds.add(id);
+    openIdx = (openIdx + 1) % openPool.length;
+    thumbIdx = (thumbIdx + 1) % thumbPool.length;
+    queuedCount += 1;
+    const isCurated = q.mode === "curated";
+    rows.push([
+      id.toUpperCase(),
+      q.title || "",
+      `${q.evidenceTrack || "Track 1"}: ${q.primarySourceHint || ""}`,
+      q.pillar || "",
+      Number(q.targetScore || 90),
+      openPool[openIdx],
+      thumbPool[thumbIdx],
+      isCurated ? "Queued" : "Backlog",
+      `Visual: ${q.visualArtifact || ""} | YPP: ${q.yppGuardrail || "Standard"}`,
+    ]);
+  }
+
+  const endRow = 3 + rows.length;
+  const subBanner = `4-Pillar Slate (2 Non-Company : 1 Company Forensics)   •   Queued/Backlog: ${queuedCount}   •   Completed: ${completedCount}`;
+
+  if (dryRun) {
+    console.log(JSON.stringify({
+      dryRun: true,
+      range: `'Topic Pipeline'!A4:I${endRow}`,
+      totalRows: rows.length,
+      completedCount,
+      queuedCount,
+      preview: rows.slice(0, 10),
+    }, null, 2));
+    return { synced: false, dryRun: true, totalRows: rows.length };
+  }
+
+  const sheetIds = resolveSheetIds(sid);
+  const pId = sheetIds["Topic Pipeline"];
+  if (pId === undefined) throw new Error("Tab 'Topic Pipeline' not found in spreadsheet");
+
+  runJsonBatch(sid, "batch", [
+    { op: "clear", range: "'Topic Pipeline'!A4:I100" },
+    { op: "write", range: "'Topic Pipeline'!B2:B2", data: [[subBanner]] },
+    { op: "write", range: `'Topic Pipeline'!A4:I${endRow}`, data: rows },
+  ], "nbe-pipe-val-");
+
+  if (rows.length > 1) {
+    runJsonBatch(sid, "raw-batch", {
+      requests: [
+        {
+          copyPaste: {
+            source: { sheetId: pId, startRowIndex: 3, endRowIndex: 4, startColumnIndex: 0, endColumnIndex: 9 },
+            destination: { sheetId: pId, startRowIndex: 4, endRowIndex: endRow, startColumnIndex: 0, endColumnIndex: 9 },
+            pasteType: "PASTE_FORMAT",
+          },
+        },
+        {
+          copyPaste: {
+            source: { sheetId: pId, startRowIndex: 3, endRowIndex: 4, startColumnIndex: 0, endColumnIndex: 9 },
+            destination: { sheetId: pId, startRowIndex: 4, endRowIndex: endRow, startColumnIndex: 0, endColumnIndex: 9 },
+            pasteType: "PASTE_DATA_VALIDATION",
+          },
+        },
+      ],
+    }, "nbe-pipe-fmt-");
+  }
+
+  console.log(`[sync-sheet] Synced Topic Pipeline (${rows.length} rows: ${completedCount} completed, ${queuedCount} queued/backlog).`);
+  return { synced: true, totalRows: rows.length, completedCount, queuedCount };
+}
+
 function main() {
+  if (process.argv.includes("--sync-pipeline")) {
+    syncTopicPipelineToSheet({ dryRun: process.argv.includes("--dry-run") });
+    return;
+  }
   const epIdx = process.argv.indexOf("--episode");
   if (epIdx < 0 || !process.argv[epIdx + 1]) {
-    throw new Error("Usage: node scripts/sync-sheet-episode.js --episode <epXX> [--master-only] [--append-verticals] [--dry-run]");
+    throw new Error("Usage: node scripts/sync-sheet-episode.js --episode <epXX> [--master-only] [--append-verticals] [--dry-run] | --sync-pipeline [--dry-run]");
   }
   syncEpisodeToSheet(process.argv[epIdx + 1], {
     dryRun: process.argv.includes("--dry-run"),
@@ -437,4 +564,4 @@ if (require.main === module) {
   }
 }
 
-module.exports = { syncEpisodeToSheet, computeNextRotation, computeNextThumbRotation, buildEpisodeSheetCluster };
+module.exports = { syncEpisodeToSheet, syncTopicPipelineToSheet, computeNextRotation, computeNextThumbRotation, buildEpisodeSheetCluster };
