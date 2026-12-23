@@ -1,0 +1,131 @@
+name: Not Boring Economics — Archive Raw B-Roll to GitHub Release Vault
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode ID to archive (e.g. ep06)"
+        required: true
+      prune:
+        description: "Delete raw B-roll MP4s from main after verified Release upload"
+        required: false
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: archive-broll-${{ inputs.episode }}
+  cancel-in-progress: false
+
+jobs:
+  archive-vault:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 0
+
+      - name: Validate episode ID & check idempotency
+        id: check
+        env:
+          EP: ${{ inputs.episode }}
+        run: |
+          EP="$(echo "$EP" | tr '[:upper:]' '[:lower:]' | xargs)"
+          if [[ ! "$EP" =~ ^ep[0-9]{2,}$ ]]; then
+            echo "Invalid episode ID: '$EP' (expected epXX)" >&2
+            exit 1
+          fi
+          BROLL_DIR="public/media/${EP}/broll"
+          if [ ! -d "$BROLL_DIR" ]; then
+            echo "B-roll directory missing: $BROLL_DIR" >&2
+            exit 1
+          fi
+          COUNT=$(find "$BROLL_DIR" -maxdepth 1 -type f -name '*.mp4' | wc -l | tr -d ' ')
+          echo "ep=$EP" >> "$GITHUB_OUTPUT"
+          echo "mp4_count=$COUNT" >> "$GITHUB_OUTPUT"
+          if [ "$COUNT" -eq 0 ]; then
+            if [ -f "$BROLL_DIR/vault_manifest.json" ]; then
+              echo "skip=true" >> "$GITHUB_OUTPUT"
+              echo "[$EP] Already archived and pruned (vault_manifest.json present, 0 mp4s) — idempotent skip."
+            else
+              echo "No MP4s found in $BROLL_DIR and no vault_manifest.json present." >&2
+              exit 1
+            fi
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            echo "[$EP] Found $COUNT raw MP4 clip(s) ready to archive."
+          fi
+
+      - name: Archive B-roll to GitHub Release & update registry
+        if: steps.check.outputs.skip == 'false'
+        env:
+          EP: ${{ steps.check.outputs.ep }}
+          PRUNE: ${{ inputs.prune }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          ARGS=("archive" "--episode" "$EP" "--repo" "${{ github.repository }}")
+          if [ "$PRUNE" = "true" ]; then
+            ARGS+=("--prune")
+          fi
+          python3 scripts/archive_episode_media.py "${ARGS[@]}"
+          python3 - <<'PY'
+          import json, os
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          ep = os.environ["EP"]
+          vm_path = Path("public/media") / ep / "broll" / "vault_manifest.json"
+          reg_path = Path("data/episode_registry.json")
+          if vm_path.exists() and reg_path.exists():
+              vm = json.loads(vm_path.read_text(encoding="utf-8"))
+              reg = json.loads(reg_path.read_text(encoding="utf-8"))
+              now_iso = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+              updated = False
+              for row in reg.get("episodes", []):
+                  if str(row.get("id", "")).lower() == ep:
+                      row["mediaArchive"] = {
+                          "status": "archived",
+                          "totalMb": round(vm["rawTotalBytes"] / (1024 * 1024), 2),
+                          "archiveMb": round(vm["archiveBytes"] / (1024 * 1024), 2),
+                          "clipCount": vm["clipCount"],
+                          "releaseTag": vm["releaseTag"],
+                          "archiveSha256": vm["archiveSha256"],
+                          "archivedUtc": vm.get("archivedUtc", now_iso),
+                      }
+                      updated = True
+              if updated:
+                  reg_path.write_text(json.dumps(reg, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+                  print(f"Updated data/episode_registry.json mediaArchive for {ep}")
+          PY
+
+      - name: Public-repo zero-leak preflight
+        if: steps.check.outputs.skip == 'false'
+        run: node scripts/preflight-public-repo.js
+
+      - name: Commit & push vault manifest + pruned tree
+        if: steps.check.outputs.skip == 'false'
+        env:
+          EP: ${{ steps.check.outputs.ep }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "public/media/${EP}/broll" data/episode_registry.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(vault): archive ${EP} raw B-roll to GitHub Release & prune"
+          for attempt in 1 2 3; do
+            if git pull --rebase origin main && git push origin main; then
+              echo "Push succeeded on attempt $attempt"
+              exit 0
+            fi
+            echo "Push conflict on attempt $attempt; retrying in 3s..."
+            sleep 3
+          done
+          echo "Failed to push after 3 attempts." >&2
+          exit 1

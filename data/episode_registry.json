@@ -410,7 +410,13 @@
             -3.4,
             -3.2
           ],
-          "brollCoverageAvg": 45.67
+          "brollCoverageAvg": 45.67,
+          "tempoMedianAvg": 3.8,
+          "tempoMedians": [
+            4.5,
+            4.4,
+            2.5
+          ]
         }
       },
       "gateReviews": {
@@ -439,7 +445,9 @@
         "lufs16x9": -14.6,
         "truePeak16x9": -3.0,
         "brollCoverage16x9": 47.43,
-        "dioramaLumaMin": 229.69
+        "dioramaLumaMin": 229.69,
+        "tempoMedian16x9": 3.5,
+        "tempoMedianVerticalAvg": 3.8
       },
       "productionTiming": {
         "track": "16:9+9:16 Unified",
@@ -452,7 +460,7 @@
         "cloudRenderMinutes": 33.5,
         "proofQaMinutes": 3.2,
         "deltaVsPrevMinutes": 15.2,
-        "tempoMedianPct": null,
+        "tempoMedianPct": 3.5,
         "lufs": -14.6,
         "truePeak": -3.0,
         "phaseBreakdownMinutes": {
