@@ -121,7 +121,10 @@ def single_pass_encode(
         f":linear=true:print_format=summary"
     )
     parts.append(
-        f"{a_src}{ln},aresample=192000,alimiter=limit=0.62:attack=0.1:release=40:level=disabled,aresample=48000[aout]"
+        f"{a_src}{ln},aresample=192000,"
+        "alimiter=limit=0.58:attack=5:release=50:level=disabled:latency=1,"
+        "aresample=48000,"
+        "alimiter=limit=0.70:attack=2:release=40:level=disabled:latency=1[aout]"
     )
 
     crf = "18" if preset == "youtube" else "19"
@@ -156,6 +159,34 @@ def single_pass_encode(
     t0 = time.perf_counter()
     run_capture(cmd)
     return round(time.perf_counter() - t0, 2)
+
+
+def rescue_audio_true_peak(output: Path, measured_tp: float) -> dict:
+    """Fast -c:v copy audio-only trim + dual-stage lookahead limiter retry."""
+    trim_db = min(-1.5, round(-2.4 - measured_tp, 2))
+    tmp_out = output.with_suffix(".tpfix.mp4")
+    af = (
+        f"volume={trim_db}dB,aresample=192000,"
+        "alimiter=limit=0.55:attack=5:release=60:level=disabled:latency=1,"
+        "aresample=48000,"
+        "alimiter=limit=0.66:attack=2:release=40:level=disabled:latency=1"
+    )
+    print(
+        f"[master_v5_singlepass] WARN: Post-mastered true peak {measured_tp} dBFS > -1.0 dBTP; "
+        f"running -c:v copy audio rescue ({trim_db} dB trim + dual-stage limiter)...",
+        file=sys.stderr,
+    )
+    run_capture([
+        "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
+        "-i", str(output),
+        "-c:v", "copy",
+        "-af", af,
+        "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2",
+        "-movflags", "+faststart",
+        str(tmp_out),
+    ])
+    tmp_out.replace(output)
+    return verify_output_ebur128(output)
 
 
 def run_qa_if_available(output: Path, preset: str, qa_sheet: Path | None) -> dict:
@@ -238,14 +269,20 @@ def main() -> None:
         x264_preset=args.x264_preset,
     )
     output_ebur = verify_output_ebur128(output)
+    attempts = 0
+    while output_ebur["output_tp"] is not None and output_ebur["output_tp"] > -1.0 and attempts < 2:
+        attempts += 1
+        output_ebur = rescue_audio_true_peak(output, output_ebur["output_tp"])
+
     qa = run_qa_if_available(output, args.preset, qa_sheet)
     total_sec = round(time.perf_counter() - t_start, 2)
 
-    print(json.dumps({
+    summary = {
         "output": str(output),
         "sizeBytes": output.stat().st_size,
         "encodeSec": encode_sec,
         "totalSec": total_sec,
+        "audioRescueAttempts": attempts,
         "loudnormMeasured": {
             "input_i": measured_ln["input_i"],
             "input_tp": measured_ln["input_tp"],
@@ -253,14 +290,20 @@ def main() -> None:
         },
         "loudnormOutput": output_ebur,
         "qa": qa,
-    }, indent=2))
-
+    }
     if output_ebur["output_tp"] is not None and output_ebur["output_tp"] > -1.0:
+        print(json.dumps({
+            "loudnormMeasured": summary["loudnormMeasured"],
+            "loudnormOutput": summary["loudnormOutput"],
+            "audioRescueAttempts": attempts,
+        }, indent=2), file=sys.stderr)
         print(
             f"[master_v5_singlepass] FAIL: Post-mastered true peak {output_ebur['output_tp']} dBFS exceeds -1.0 dBTP ceiling!",
             file=sys.stderr,
         )
         sys.exit(2)
+
+    print(json.dumps(summary, indent=2))
 
 
 if __name__ == "__main__":
