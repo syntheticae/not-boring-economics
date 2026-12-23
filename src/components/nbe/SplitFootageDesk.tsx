@@ -208,8 +208,8 @@ export const SplitFootageDesk: React.FC<SplitFootageDeskProps> = ({
           <div
             style={{
               position: "absolute",
-              left: 44,
-              top: 44,
+              left: 56,
+              top: 112,
               backgroundColor: NBE_COLORS.red,
               color: "#FFFFFF",
               fontFamily: NBE_FONTS.mono,

@@ -410,6 +410,16 @@
       "file": "broll_04_card_tap.mp4",
       "pixabayId": "pixabay_269529",
       "reason": "Contains Portuguese POS terminal text ('OPERAÇÃO ANULADA / RETIRE O CARTÃO') — spotted during EP03 zoomed screening (also previously archived in ep01 as broll_06_card.mp4)."
+    },
+    {
+      "file": "broll_08_office_charts.mp4 (retired)",
+      "pixabayId": "pixabay_148867",
+      "reason": "Contains Korean Hangul Dubeolsik laptop keycaps across ~40% of frame — caught by EP05 Gate B R3 blind critic."
+    },
+    {
+      "file": "broll_09_accounting_desk.mp4 (retired)",
+      "pixabayId": "pixabay_293084",
+      "reason": "Contains Turkish keyboard keycaps (kntrl, Ö, Ç, Ş) — caught during EP05 full-res foreign-text audit."
     }
   ]
 }

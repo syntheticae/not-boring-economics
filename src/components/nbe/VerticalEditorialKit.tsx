@@ -300,7 +300,7 @@ export const VerticalFullBleedBroll: React.FC<{
         <div
           style={{
             position: "absolute",
-            left: SAFE_9X16.left,
+            left: SAFE_9X16.left + 26,
             top: 304,
             display: "inline-flex",
             alignItems: "center",
@@ -337,9 +337,9 @@ export const VerticalFullBleedBroll: React.FC<{
         <div
           style={{
             position: "absolute",
-            left: SAFE_9X16.left,
+            left: SAFE_9X16.left + 26,
             top: headlineTop,
-            width: SAFE_9X16.width,
+            width: SAFE_9X16.width - 56,
             transform: `translateY(${(1 - enter) * 32}px)`,
             opacity: Math.min(1, enter * 1.45),
           }}
@@ -348,7 +348,7 @@ export const VerticalFullBleedBroll: React.FC<{
             <div
               style={{
                 fontFamily: NBE_FONTS.serif,
-                fontSize: 82,
+                fontSize: 72,
                 fontWeight: 900,
                 color: "#FFFFFF",
                 lineHeight: 0.98,
@@ -361,7 +361,7 @@ export const VerticalFullBleedBroll: React.FC<{
                 startFrame={4}
                 durationFrames={12}
                 color="rgba(215, 38, 30, 0.92)"
-                padX={16}
+                padX={10}
                 padY={6}
               >
                 {headline}
@@ -373,12 +373,17 @@ export const VerticalFullBleedBroll: React.FC<{
               style={{
                 marginTop: 22,
                 fontFamily: NBE_FONTS.hand,
-                fontSize: 64,
+                fontSize: 54,
                 fontWeight: 700,
-                color: "#FFD43B",
+                color: "#FFFFFF",
+                backgroundColor: "rgba(17,19,22,0.96)",
+                borderLeft: "6px solid #D7261E",
+                padding: "6px 18px",
+                display: "inline-block",
+                maxWidth: SAFE_9X16.width - 56,
                 lineHeight: 0.95,
-                transform: "rotate(-2deg)",
-                textShadow: "0 4px 12px rgba(17,19,22,0.96), 0 0 6px rgba(17,19,22,0.92)",
+                transform: "rotate(-1deg)",
+                transformOrigin: "left center",
               }}
             >
               {markerSub}
@@ -484,9 +489,12 @@ export const VerticalSplitStack: React.FC<{
                 fontFamily: NBE_FONTS.hand,
                 fontSize: 58,
                 fontWeight: 700,
-                color: "#FFD43B",
+                color: "#FFFFFF",
+                backgroundColor: "rgba(17,19,22,0.88)",
+                borderLeft: "6px solid #D7261E",
+                padding: "4px 16px",
+                display: "inline-block",
                 transform: "rotate(-1.8deg)",
-                textShadow: "0 4px 16px rgba(17,19,22,0.72)",
               }}
             >
               {markerTag}

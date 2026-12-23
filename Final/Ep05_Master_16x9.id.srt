@@ -1,0 +1,1037 @@
+1
+00:00:00,000 --> 00:00:03,140
+Jangan salahkan artis atas tiket
+seharga $135 sampai Anda merobek
+
+2
+00:00:03,160 --> 00:00:06,840
+potongan $90 ini dan melihat siapa
+yang sebenarnya menyimpan $45.
+
+3
+00:00:06,860 --> 00:00:09,460
+Bayangkan layar pembayaran yang
+dibenci setiap penggemar konser.
+
+4
+00:00:09,720 --> 00:00:11,040
+Harga dasar tiket: $90.
+
+5
+00:00:11,060 --> 00:00:15,720
+Sekali klik, totalnya
+tiba-tiba menjadi $135 —
+
+6
+00:00:15,740 --> 00:00:16,740
+lonjakan sebesar 50%.
+
+7
+00:00:16,840 --> 00:00:20,180
+Sebagai kejelasan, $90 ke $135
+adalah contoh ilustrasi batas atas,
+
+8
+00:00:20,200 --> 00:00:23,600
+bukan rata-rata dalam dokumen SEC.
+
+9
+00:00:23,980 --> 00:00:25,118
+Data pemerintah dari U.S. GAO
+
+10
+00:00:25,138 --> 00:00:29,000
+menemukan biaya tiket utama
+rata-rata 27% dan bisa mencapai 58%,
+
+11
+00:00:29,020 --> 00:00:32,498
+sementara pelacak industri
+mencatat biaya tambahan 2025
+
+12
+00:00:32,518 --> 00:00:33,940
+sekitar 35%.
+
+13
+00:00:33,960 --> 00:00:37,470
+Kini lihat kejutan dalam audit
+Live Nation Entertainment
+
+14
+00:00:37,490 --> 00:00:39,140
+pada Form 10-K 2025.
+
+15
+00:00:39,160 --> 00:00:42,584
+Tahun lalu, Live Nation mempromosikan
+sekitar 55.000 acara langsung
+
+16
+00:00:42,604 --> 00:00:44,200
+untuk 159 juta penggemar.
+
+17
+00:00:44,760 --> 00:00:49,200
+Bisnis Konsernya meraup $20,86 B —
+
+18
+00:00:49,220 --> 00:00:50,220
+83% dari total seluruh perusahaan.
+
+19
+00:00:50,820 --> 00:00:55,029
+Lalu berapa laba operasional
+GAAP yang diraih Live Nation dari
+
+20
+00:00:55,049 --> 00:00:55,820
+55.000 pertunjukan tersebut?
+
+21
+00:00:55,840 --> 00:00:58,620
+$85,5 M.
+
+22
+00:00:58,860 --> 00:01:01,180
+Itu adalah margin operasional 0,4%.
+
+23
+00:01:01,600 --> 00:01:02,920
+Kurang dari setengah sen per dolar.
+
+24
+00:01:03,220 --> 00:01:06,740
+Pada 2023 dan 2024, divisi Konser
+justru rugi secara basis GAAP.
+
+25
+00:01:06,760 --> 00:01:07,700
+Namun pada 2026, juri federal
+
+26
+00:01:07,720 --> 00:01:11,680
+menyatakan Live Nation & Ticketmaster
+bersalah atas monopoli ilegal —
+
+27
+00:01:11,700 --> 00:01:15,284
+tepat setelah Departemen
+Kehakiman mengajukan penyelesaian
+
+28
+00:01:15,304 --> 00:01:16,960
+senilai $280 M.
+
+29
+00:01:17,400 --> 00:01:20,700
+Robek tiketnya, karena mesin uang
+asli tersembunyi di balik barcode.
+
+30
+00:01:22,300 --> 00:01:25,100
+Di atas kertas, Live Nation tampak
+seperti promotor terbesar di dunia.
+
+31
+00:01:25,400 --> 00:01:27,800
+Buka Form 10-K FY 2025 miliknya,
+
+32
+00:01:27,820 --> 00:01:29,840
+yang diajukan 19 Februari 2026.
+
+33
+00:01:29,860 --> 00:01:33,880
+Total pendapatan
+konsolidasi tembus $25.2 B,
+
+34
+00:01:33,900 --> 00:01:37,100
+naik hampir 9% dari $23.16
+B di tahun sebelumnya.
+
+35
+00:01:37,540 --> 00:01:40,440
+Bagi $25.2 B tersebut ke dalam
+tiga segmen pelaporannya.
+
+36
+00:01:40,940 --> 00:01:43,040
+Concerts meraup $20.86 B
+
+37
+00:01:43,940 --> 00:01:45,440
+— 82.8% dari setiap dolar yang masuk.
+
+38
+00:01:45,900 --> 00:01:47,080
+Ticketing, atau Ticketmaster,
+
+39
+00:01:47,600 --> 00:01:50,320
+mencatat $3.08 B — 12.2%.
+
+40
+00:01:50,340 --> 00:01:53,000
+Sponsorship and Advertising
+mencatat $1.33 B —
+
+41
+00:01:53,020 --> 00:01:54,380
+hanya 5.3%.
+
+42
+00:01:54,400 --> 00:01:58,280
+Kini beralih dari penjualan
+ke GAAP operating income,
+
+43
+00:01:58,300 --> 00:01:59,040
+dan gambaran besarnya berbalik.
+
+44
+00:01:59,060 --> 00:02:02,620
+Concerts membayar $17.44 B
+untuk biaya operasional langsung
+
+45
+00:02:02,640 --> 00:02:04,840
+— jaminan artis, sewa stadion, panggung,
+
+46
+00:02:05,320 --> 00:02:08,548
+kru, produksi — plus
+$2.91 B biaya overhead dan
+
+47
+00:02:08,568 --> 00:02:10,120
+445 M untuk depresiasi.
+
+48
+00:02:10,960 --> 00:02:11,600
+Apa sisanya?
+
+49
+00:02:11,620 --> 00:02:13,993
+Hanya $85.5 M.
+
+50
+00:02:14,013 --> 00:02:16,460
+Dan 2025 adalah tahun yang bagus!
+
+51
+00:02:16,700 --> 00:02:18,900
+Lihat riwayat pelaporan 3
+tahun secara kronologis.
+
+52
+00:02:18,920 --> 00:02:22,648
+Pada 2023, Concerts mencatat
+kerugian operasional GAAP
+
+53
+00:02:22,668 --> 00:02:23,668
+sebesar $68.7 M.
+
+54
+00:02:23,960 --> 00:02:27,640
+Pada 2024, akibat estimasi
+kontinjensi kerugian Astroworld,
+
+55
+00:02:28,020 --> 00:02:30,300
+Concerts rugi $381.9 M.
+
+56
+00:02:30,960 --> 00:02:34,326
+Lalu di 2025, mereka
+mengumpulkan $85.5 M —
+
+57
+00:02:34,346 --> 00:02:35,860
+0.4%.
+
+58
+00:02:35,880 --> 00:02:38,120
+Bahkan dengan metrik
+adjusted operating income,
+
+59
+00:02:38,420 --> 00:02:40,600
+margin Concerts hanya 3.3%.
+
+60
+00:02:41,040 --> 00:02:44,500
+Mengapa repot menggelar
+55.000 konser demi recehan?
+
+61
+00:02:44,880 --> 00:02:46,680
+Karena pertunjukan itu
+adalah penarik massa.
+
+62
+00:02:46,700 --> 00:02:50,680
+Saat fans datang, dua segmen
+kecil di baliknya memungut biaya.
+
+63
+00:02:50,700 --> 00:02:51,700
+Biaya tol.
+
+64
+00:02:52,400 --> 00:02:55,620
+Mari bedah tiket $90 kita dan lacak
+
+65
+00:02:55,640 --> 00:02:57,720
+tambahan $45 saat checkout.
+
+66
+00:02:57,740 --> 00:03:00,820
+Fans mengira Ticketmaster
+menelan semua biaya layanan,
+
+67
+00:03:01,060 --> 00:03:02,460
+fasilitas, dan pemrosesan pesanan.
+
+68
+00:03:02,960 --> 00:03:05,700
+Baca Form 10-K milik Live
+Nation dengan teliti —
+
+69
+00:03:05,720 --> 00:03:07,200
+ini mengungkap skema yang licik.
+
+70
+00:03:07,800 --> 00:03:11,051
+Ticketmaster menjual 346M
+tiket berbiaya pada 2025,
+
+71
+00:03:11,071 --> 00:03:14,404
+plus 300M tiket box-office tanpa biaya —
+
+72
+00:03:14,424 --> 00:03:17,020
+total 646M tiket melewati sistemnya,
+
+73
+00:03:17,340 --> 00:03:20,640
+mengalirkan $37.1B nilai
+transaksi bruto berbiaya.
+
+74
+00:03:20,660 --> 00:03:21,160
+Nilai transaksi bruto.
+
+75
+00:03:21,180 --> 00:03:24,980
+Bagi pendapatan Ticketing yang
+diaudit sebesar $3.08B dengan
+
+76
+00:03:25,000 --> 00:03:27,100
+346M tiket berbiaya tersebut.
+
+77
+00:03:27,500 --> 00:03:29,280
+Hasilnya adalah $8.91 per tiket.
+
+78
+00:03:29,540 --> 00:03:30,200
+Tunggu sebentar.
+
+79
+00:03:30,220 --> 00:03:33,365
+Jika rata-rata biaya tambahan
+tiket $90 adalah $25 sampai $45,
+
+80
+00:03:33,385 --> 00:03:35,580
+ke mana sisa biaya checkout-nya?
+
+81
+00:03:35,980 --> 00:03:40,220
+Baca kalimat di Form 10-K
+Live Nation tahun 2025:
+
+82
+00:03:40,240 --> 00:03:43,980
+Venue menetapkan biaya layanan
+tiket dan biasanya menyimpan
+
+83
+00:03:44,000 --> 00:03:45,180
+mayoritas dari biaya tersebut.
+
+84
+00:03:45,640 --> 00:03:48,640
+Itulah rahasia kotor
+industri ini — rabat biaya.
+
+85
+00:03:48,660 --> 00:03:51,620
+Ticketmaster mengembalikan sebagian
+besar biaya layanan ke stadion,
+
+86
+00:03:51,940 --> 00:03:55,780
+arena, atau promotor demi
+kontrak eksklusif multi-tahun,
+
+87
+00:03:56,320 --> 00:03:58,740
+biasanya 3 hingga 5 tahun,
+untuk mengunci rival.
+
+88
+00:03:59,260 --> 00:04:02,620
+Venue bisa mengiklankan
+harga murah sambil meraup
+
+89
+00:04:02,640 --> 00:04:03,880
+uang biaya di balik layar,
+
+90
+00:04:04,360 --> 00:04:07,580
+dan Ticketmaster tetap
+mengantongi hasil audit $899M.
+
+91
+00:04:07,600 --> 00:04:09,520
+dalam GAAP operating profit
+
+92
+00:04:10,480 --> 00:04:12,880
+— margin 29.2% — dari
+pendapatan sebesar 3.08 B.
+
+93
+00:04:12,900 --> 00:04:13,060
+Itu 10.5 kali lipat dari
+
+94
+00:04:13,080 --> 00:04:17,580
+GAAP operating profit
+seluruh divisi Concerts.
+
+95
+00:04:17,600 --> 00:04:18,600
+Semua orang terobsesi pada
+layar checkout Ticketmaster,
+
+96
+00:04:19,700 --> 00:04:23,300
+tapi melewatkan mesin laba
+yang jauh lebih menguntungkan.
+
+97
+00:04:23,320 --> 00:04:24,980
+Lihat batang terkecil di
+laporan laba rugi Live Nation:
+
+98
+00:04:25,180 --> 00:04:27,480
+Sponsorship and Advertising.
+
+99
+00:04:27,700 --> 00:04:28,880
+Pada tahun fiskal 2025, ia hanya
+menghasilkan 1.33 B dolar —
+
+100
+00:04:29,400 --> 00:04:32,420
+nyaris 5.3% dari total revenue.
+
+101
+00:04:32,440 --> 00:04:34,700
+Namun, ia mencetak 773.5 M dolar
+dalam GAAP operating profit.
+
+102
+00:04:34,720 --> 00:04:38,460
+Itu adalah operating margin
+sebesar 58.2% yang fantastis.
+
+103
+00:04:38,480 --> 00:04:39,480
+Berdasarkan basis penyesuaian
+manajemen, margin mencapai 63.6%.
+
+104
+00:04:39,700 --> 00:04:42,440
+Gabungkan Ticketing dan
+Sponsorship, lalu renungkan sejenak.
+
+105
+00:04:42,920 --> 00:04:46,500
+Keduanya hanya menyumbang 17.5%
+dari revenue Live Nation —
+
+106
+00:04:46,520 --> 00:04:49,020
+sebesar 4.41 B dolar.
+
+107
+00:04:49,040 --> 00:04:52,540
+Namun bersama-sama, mereka
+mencetak 1.67 B dolar
+
+108
+00:04:52,560 --> 00:04:54,600
+dalam GAAP operating profit.
+
+109
+00:04:54,620 --> 00:04:58,140
+Bandingkan dengan 85.5
+M milik divisi Concerts.
+
+110
+00:04:58,160 --> 00:04:58,780
+Ticketing dan Sponsorship hasilkan
+19.6 kali lipat operating profit
+
+111
+00:04:58,800 --> 00:05:00,880
+dibanding Concerts — 95% dari
+total operating income segmen
+
+112
+00:05:01,200 --> 00:05:04,820
+sebelum biaya korporat.
+
+113
+00:05:04,840 --> 00:05:08,680
+Dan pada 2026, mesin tersebut
+berakselerasi lebih cepat.
+
+114
+00:05:08,700 --> 00:05:09,700
+Buka Form 10-K Q3 2026,
+yang diajukan 5 November.
+
+115
+00:05:10,260 --> 00:05:12,860
+Revenue Sponsorship naik 14%
+YoY menjadi 505.7 M dolar
+
+116
+00:05:13,380 --> 00:05:16,220
+hanya dalam satu kuartal —
+
+117
+00:05:16,240 --> 00:05:19,836
+menghasilkan 325.8 M dalam
+GAAP operating profit,
+
+118
+00:05:19,856 --> 00:05:22,180
+dengan margin 64.4% yang
+sangat mencengangkan!
+
+119
+00:05:22,200 --> 00:05:25,660
+Angka ini membuktikan dominasi
+
+120
+00:05:25,860 --> 00:05:28,600
+struktur laba Live Nation.
+
+121
+00:05:28,980 --> 00:05:31,360
+Kartu kredit, minuman, hak nama festival,
+
+122
+00:05:31,380 --> 00:05:35,543
+papan iklan, dan sponsor pra-jual
+semuanya membayar sewa murni
+
+123
+00:05:35,563 --> 00:05:37,420
+demi menjangkau 159 juta
+penggemar setia tersebut.
+
+124
+00:05:37,860 --> 00:05:40,920
+Lihat alokasi anggaran modalnya:
+dari $1.09 B CapEx FY 2025,
+
+125
+00:05:40,940 --> 00:05:43,981
+$942 M —
+
+126
+00:05:44,001 --> 00:05:47,260
+87% — masuk langsung ke venue Concerts
+untuk memperluas corong fisik.
+
+127
+00:05:47,280 --> 00:05:47,900
+Hanya $31 M untuk Sponsorship.
+
+128
+00:05:47,920 --> 00:05:49,660
+Ingat bagaimana Costco menarik
+uang keanggotaan di muka,
+
+129
+00:05:51,100 --> 00:05:53,340
+dan maskapai memegang miliaran
+dolar tiket yang belum ditukar?
+
+130
+00:05:53,900 --> 00:05:55,960
+Live Nation memakai trik
+perbankan lintas waktu yang sama
+
+131
+00:05:56,420 --> 00:06:00,620
+dengan uang tur musim panas Anda.
+
+132
+00:06:00,640 --> 00:06:01,080
+Anda beli tiket stadion di November
+untuk konser Agustus mendatang.
+
+133
+00:06:01,100 --> 00:06:03,900
+Kartu kredit Anda langsung ditagih.
+
+134
+00:06:04,320 --> 00:06:05,720
+Tapi Live Nation belum membayar
+artis atau mengakui pendapatan itu
+
+135
+00:06:06,320 --> 00:06:09,880
+sampai band tersebut benar-benar
+naik panggung 9 bulan kemudian.
+
+136
+00:06:09,900 --> 00:06:12,480
+Sementara itu, tumpukan uang
+itu ada di neraca Live Nation
+
+137
+00:06:13,040 --> 00:06:16,160
+menghasilkan pendapatan bunga
+— $150 M pendapatan bunga
+
+138
+00:06:16,180 --> 00:06:20,080
+di tahun fiskal 2025 saja.
+
+139
+00:06:20,100 --> 00:06:21,280
+Cek neraca keuangan yang diaudit.
+
+140
+00:06:21,640 --> 00:06:22,640
+Pada 31 Desember 2025, Live
+Nation mencatat $4.46 B
+
+141
+00:06:22,980 --> 00:06:26,219
+dalam pendapatan ditangguhkan —
+
+142
+00:06:26,239 --> 00:06:28,540
+termasuk $4.0 B khusus
+untuk acara mendatang,
+
+143
+00:06:28,560 --> 00:06:31,280
+naik 21% year over year — plus $1.94 B
+
+144
+00:06:31,600 --> 00:06:35,240
+utang usaha klien kepada venue dan tim.
+
+145
+00:06:35,260 --> 00:06:37,800
+Per 30 September 2026, setelah musim
+panas yang menjual 133.6 juta fans
+
+146
+00:06:38,320 --> 00:06:41,715
+dalam 9 bulan,
+
+147
+00:06:41,735 --> 00:06:44,600
+pendapatan ditangguhkan
+tetap di rekor $4.41 B,
+
+148
+00:06:44,620 --> 00:06:48,220
+dan utang usaha klien
+melonjak menjadi $3.19 B.
+
+149
+00:06:48,240 --> 00:06:51,380
+Gabungkan kedua pos itu dan
+Anda mendapatkan $7.60 B
+
+150
+00:06:51,740 --> 00:06:55,500
+dalam bentuk kas menganggur.
+
+151
+00:06:55,520 --> 00:06:59,420
+float pelanggan dan klien — mendanai
+operasional sebelum Live Nation
+
+152
+00:06:59,440 --> 00:07:00,300
+mengeluarkan sepeser pun ekuitasnya.
+
+153
+00:07:00,320 --> 00:07:02,580
+Seberapa tipis ekuitas
+pemegang saham yang sebenarnya?
+
+154
+00:07:03,020 --> 00:07:06,580
+Hanya $457M per Q3 2026,
+
+155
+00:07:06,600 --> 00:07:09,780
+berdampingan dengan total
+utang sebesar $9.75B.
+
+156
+00:07:10,240 --> 00:07:12,520
+Kas utama terlihat masif di angka $8.26B,
+
+157
+00:07:12,780 --> 00:07:17,040
+itulah mengapa laporan Live Nation
+memperingatkan analis untuk mengurangi
+
+158
+00:07:17,060 --> 00:07:20,780
+kas klien dan pendapatan ditangguhkan
+sebelum menghitung kas bebas.
+
+159
+00:07:22,333 --> 00:07:26,181
+Kini Anda paham mengapa DOJ dan puluhan
+negara bagian menggugat Live Nation
+
+160
+00:07:26,201 --> 00:07:29,853
+pada Mei 2024 — atas dugaan
+flywheel monopoli tertutup.
+
+161
+00:07:30,113 --> 00:07:33,913
+Pertama, promosi tur besar memakai
+$15B yang dihabiskan tahunan
+
+162
+00:07:33,933 --> 00:07:34,933
+untuk artis dan pertunjukan.
+
+163
+00:07:35,253 --> 00:07:37,613
+Kedua, kontrol amfiteater besar
+— bagian dari 460 venue global
+
+164
+00:07:37,633 --> 00:07:38,933
+milik Live Nation.
+
+165
+00:07:39,573 --> 00:07:43,033
+Ketiga, ikat akses venue dan tur
+dengan kontrak eksklusif Ticketmaster
+
+166
+00:07:43,053 --> 00:07:44,813
+di 10,500 klien.
+
+167
+00:07:45,533 --> 00:07:49,213
+Keempat, beri rabat biaya checkout ke
+venue agar pesaing tak bisa menandingi.
+
+168
+00:07:49,233 --> 00:07:49,493
+pembayaran tersebut.
+
+169
+00:07:49,513 --> 00:07:52,133
+Kelima, jual sponsor bermargin
+tinggi di atas semuanya.
+
+170
+00:07:52,433 --> 00:07:53,433
+Angka pangsa pasar tersebut
+
+171
+00:07:53,993 --> 00:07:54,833
+— sekitar 60% promosi besar di AS
+
+172
+00:07:54,853 --> 00:07:57,413
+dan lebih dari 80% tiket primer —
+
+173
+00:07:57,433 --> 00:08:00,693
+adalah tuduhan pemerintah,
+bukan baris laporan GAAP.
+
+174
+00:08:01,073 --> 00:08:02,513
+Lalu tibalah tahun 2026.
+
+175
+00:08:02,533 --> 00:08:05,593
+Baca Catatan 6 dari Form
+10-Q kuartal ketiga 2026.
+
+176
+00:08:05,613 --> 00:08:08,713
+Pada 9 Maret, DOJ meneken
+kesepakatan di tengah persidangan
+
+177
+00:08:08,733 --> 00:08:12,173
+yang menjaga Ticketmaster tetap
+utuh dengan dana penyelesaian $280M,
+
+178
+00:08:12,433 --> 00:08:14,053
+tunduk pada tinjauan
+pengadilan di bawah Tunney Act.
+
+179
+00:08:14,073 --> 00:08:17,933
+Ringkasan analis hukum menyebut batas
+biaya 15% dan limit kontrak 4 tahun,
+
+180
+00:08:17,953 --> 00:08:20,733
+meski detailnya menunggu
+persetujuan akhir pengadilan.
+
+181
+00:08:21,073 --> 00:08:22,273
+Namun, 33 negara bagian dan D.C.
+
+182
+00:08:22,293 --> 00:08:23,293
+menolak untuk berdamai.
+
+183
+00:08:23,573 --> 00:08:26,673
+Pada 15 April 2026, juri federal
+
+184
+00:08:26,693 --> 00:08:29,173
+menyatakan Live Nation dan Ticketmaster
+
+185
+00:08:29,573 --> 00:08:33,053
+bersalah atas tuntutan antimonopoli,
+
+186
+00:08:33,073 --> 00:08:34,873
+ganti rugi per tiket mencapai $1,72
+
+187
+00:08:34,893 --> 00:08:38,133
+sebelum potensi penggandaan 3 kali lipat.
+
+188
+00:08:38,153 --> 00:08:41,833
+Alhasil, Live Nation mencatat dana
+
+189
+00:08:41,853 --> 00:08:46,233
+litigasi $450M dalam beban korporasi
+
+190
+00:08:46,253 --> 00:08:50,235
+selama sembilan bulan pertama 2026 —
+
+191
+00:08:50,255 --> 00:08:51,033
+di tengah gugatan FTC September 2025
+
+192
+00:08:51,053 --> 00:08:53,773
+terkait harga checkout yang menyesatkan,
+
+193
+00:08:54,273 --> 00:08:57,933
+yang penolakannya ditolak September 2026.
+
+194
+00:08:57,953 --> 00:09:01,993
+Bandingkan Live Nation dengan rivalnya
+
+195
+00:09:02,013 --> 00:09:04,333
+berdasarkan laporan keuangan teraudit.
+
+196
+00:09:04,673 --> 00:09:07,533
+Raksasa resale StubHub meraih
+
+197
+00:09:07,553 --> 00:09:10,936
+pendapatan $1,75B pada 2025;
+
+198
+00:09:10,956 --> 00:09:14,300
+rugi operasional GAAP sebesar $1,34B
+
+199
+00:09:14,320 --> 00:09:15,073
+mencakup kompensasi saham IPO $1,4B,
+
+200
+00:09:15,093 --> 00:09:18,041
+meninggalkan laba
+operasional sekitar $57M.
+
+201
+00:09:18,061 --> 00:09:20,773
+Vivid Seats mencatat pendapatan $571M
+
+202
+00:09:21,253 --> 00:09:24,273
+dan beban penurunan nilai $723M
+
+203
+00:09:24,293 --> 00:09:25,173
+setelah meraup $42M pada 2024.
+
+204
+00:09:25,193 --> 00:09:27,113
+Madison Square Garden Entertainment
+
+205
+00:09:28,533 --> 00:09:32,033
+meraup $142M dari pendapatan venue $1,06B
+
+206
+00:09:32,053 --> 00:09:35,453
+pada tahun fiskal 2026,
+
+207
+00:09:35,473 --> 00:09:38,734
+sementara Sphere Entertainment rugi $230M
+
+208
+00:09:38,754 --> 00:09:39,333
+dari total pendapatan $1,22B.
+
+209
+00:09:39,353 --> 00:09:40,613
+Tak ada yang bisa menandingi
+
+210
+00:09:40,953 --> 00:09:44,417
+flywheel terintegrasi milik Live Nation.
+
+211
+00:09:44,437 --> 00:09:46,913
+$0.91 per tiket berbiaya.
+
+212
+00:09:47,193 --> 00:09:49,233
+Meski kompetisi memangkas
+setengah margin korporasi itu,
+
+213
+00:09:49,613 --> 00:09:52,633
+porsi terbesar dari lonjakan $45
+saat checkout berasal dari venue,
+
+214
+00:09:52,853 --> 00:09:56,693
+promotor, dan utang stadion yang
+menuntut rabat biaya tersembunyi,
+
+215
+00:09:56,713 --> 00:09:57,193
+alih-alih menaikkan harga tiket.
+
+216
+00:09:57,213 --> 00:10:00,313
+Secara terpisah, bisnis Sponsorship
+Live Nation tetap meraup 64%
+
+217
+00:10:00,333 --> 00:10:02,913
+margin kuartalan dari menjual
+ruang iklan di tengah kerumunan.
+
+218
+00:10:03,293 --> 00:10:05,573
+Tiga risiko struktural nyata jauh
+lebih penting daripada headline.
+
+219
+00:10:06,153 --> 00:10:09,433
+Pertama, divestasi paksa atau
+aturan open-ticketing yang ketat
+
+220
+00:10:09,453 --> 00:10:11,673
+bisa melemahkan flywheel rabat yang
+menyokong margin 29% Ticketmaster.
+
+221
+00:10:12,293 --> 00:10:14,153
+Kedua, ganti rugi negara tiga
+kali lipat, penolakan Tunney Act,
+
+222
+00:10:14,653 --> 00:10:15,653
+atau denda FTC
+
+223
+00:10:15,833 --> 00:10:19,033
+bisa membuat pembayaran
+tunai melampaui akrual $450M.
+
+224
+00:10:19,053 --> 00:10:22,733
+Ketiga, Live Nation memiliki utang
+$9.75B saat membangun venue global
+
+225
+00:10:22,753 --> 00:10:25,673
+dengan CapEx tahunan sekitar $1.1B.
+
+226
+00:10:25,693 --> 00:10:27,873
+Hanya analisis edukasi —
+bukan nasihat keuangan.
+
+227
+00:10:28,513 --> 00:10:31,693
+Saat Anda menatap struk dan bingung
+di mana margin sebenarnya berada —
+
+228
+00:10:31,713 --> 00:10:35,433
+episode depan, kami audit mengapa
+bar menjual minuman seharga $12
+
+229
+00:10:35,453 --> 00:10:39,193
+dengan margin kotor 90%, namun
+tetap bangkrut secara masif.
+
+230
+00:10:39,573 --> 00:10:41,173
+Subscribe agar tidak melewatkan
+audit struk berikutnya.

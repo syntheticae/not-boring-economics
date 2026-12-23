@@ -27,7 +27,12 @@ from typing import Any
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 
-BANNED_CLIPS = ("broll_02_cart.mp4", "broll_12_grill.mp4")
+BANNED_CLIPS = (
+    "broll_02_cart.mp4",
+    "broll_12_grill.mp4",
+    "broll_11_rotisserie.mp4",
+    "broll_04_card_tap.mp4",
+)
 ADVICE_PATTERNS = (
     r"\bbuy this stock\b",
     r"\binvest in this\b",
@@ -155,10 +160,21 @@ def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
             if words and ("startSec" not in words[0] or "endSec" not in words[0]):
                 errors.append(f"Timeline {tl_path.name} chapter {ch.get('id')} uses legacy word keys (require startSec/endSec)")
 
-    # 5. Visual Craft v4 diversity warnings (EP05+, non-blocking)
+    # 5. Visual Craft v4 diversity warnings & EP05+ 2D gold / bare-int B-roll gates
     ep_match = re.match(r"ep(\d+)$", ep)
     ep_num = int(ep_match.group(1)) if ep_match else 0
     if ep_num >= 5 and tsx_files:
+        for fp in tsx_files:
+            rel = fp.relative_to(ROOT_DIR).as_posix()
+            raw_lines = fp.read_text(encoding="utf-8", errors="ignore").splitlines()
+            if "thumb" not in fp.name.lower():
+                for lineno, ln in enumerate(raw_lines, start=1):
+                    if re.search(r"#(ffd43b|f5b800)\b", ln, re.I) and "highlightColor" not in ln:
+                        errors.append(f"2D gold token prohibited in EP05+ ({rel}:{lineno}): {ln.strip()[:80]}")
+            if "chapters" in fp.parts or "verticals" in fp.parts:
+                joined = "\n".join(raw_lines)
+                if not re.search(r"export\s+const\s+brollDurationFrames\s*=\s*\d+\s*;", joined):
+                    warnings.append(f"Missing bare-integer 'export const brollDurationFrames = <INT>;' in {rel}")
         combined_code = "\n".join(fp.read_text(encoding="utf-8", errors="ignore") for fp in tsx_files)
         bar_uses = len(re.findall(r"<MarkerChart\b", combined_code))
         alt_charts = len(re.findall(r"<(MarkerLineChart|MarkerWaterfallChart|MarkerDonutChart|MarkerSplitBar|MarkerFlowDiagram)\b", combined_code))

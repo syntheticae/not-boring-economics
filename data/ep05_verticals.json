@@ -1,0 +1,28 @@
+{
+  "episode": "ep05",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "verticals": [
+    {
+      "id": "teaser1",
+      "compId": "Ep05Teaser1Vertical",
+      "title": "Why Your $90 Ticket Becomes $135 (0.4% Margin Twist)",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "text": "[[BEAT:hook_rip]] Stop blaming artists for your one hundred thirty-five dollar concert ticket until you rip this ninety dollar stub in half. [[BEAT:shock_stat]] Live Nation pulled in twenty point nine billion dollars putting on fifty-five thousand concerts in twenty twenty-five. Its GAAP operating profit? Just eighty-five point five million. A zero point four percent margin! [[BEAT:hidden_engine]] So where does the real money hide? Ticketmaster cleared eight hundred ninety-nine million on three point zero eight billion — and Sponsorship printed seven hundred seventy-three million at a fifty-eight percent margin. [[BEAT:cta]] Tap Related Video for our full audited Form ten K breakdown."
+    },
+    {
+      "id": "short1",
+      "compId": "Ep05Short1Vertical",
+      "title": "Ticketmaster Doesn't Keep Your Whole $45 Checkout Fee",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "text": "[[BEAT:hook_fee]] Think Ticketmaster keeps every cent of those brutal concert checkout fees? Check Live Nation's Form ten K. [[BEAT:ten_k_math]] In twenty twenty-five, Ticketmaster sold three hundred forty-six million fee-bearing tickets and booked three point zero eight billion dollars in revenue. Do the division: that is eight dollars and ninety-one cents per ticket. [[BEAT:rebate_twist]] Where does the rest of an upper-range twenty-five to forty-five dollar checkout jump go? The filing states venues typically retain the majority of the service fee — cash rebated back to stadiums in exchange for exclusive contracts. [[BEAT:close_note]] Splitting Ticketmaster off doesn't automatically erase venue economics. Educational analysis, not financial advice."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep05Short2Vertical",
+      "title": "How Live Nation Holds $7.6B of Fan Cash Interest-Free",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_float.mp3",
+      "text": "[[BEAT:hook_float]] You buy a concert ticket in November for a show next August — and accidentally become Live Nation's bank. [[BEAT:balance_sheet]] Pull up the September thirty, twenty twenty-six Form ten Q balance sheet. Deferred revenue sits at four point four one billion dollars, mostly prepaid future events. Add three point one nine billion in client accounts payable owed to venues and teams. [[BEAT:ratio_slam]] That is seven point six zero billion dollars in customer and client float sitting interest-free — nearly seventeen times Live Nation's four hundred fifty-seven million in stockholder equity! [[BEAT:interest_kicker]] In fiscal twenty twenty-five, headline cash earned one hundred fifty million dollars in interest income alone. Follow for more forensic filings."
+    }
+  ]
+}

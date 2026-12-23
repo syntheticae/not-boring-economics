@@ -60,6 +60,19 @@ import { Ep04Teaser1Vertical } from "./episodes/ep04/verticals/Ep04Teaser1Vertic
 import { Ep04Short1Vertical } from "./episodes/ep04/verticals/Ep04Short1Vertical";
 import { Ep04Short2Vertical } from "./episodes/ep04/verticals/Ep04Short2Vertical";
 import { getEp04Vertical } from "./episodes/ep04/verticals/verticalHelpers";
+import { Ep05ThumbA } from "./episodes/ep05/Ep05Thumbnails";
+import { Ep05Ch01ColdOpen } from "./episodes/ep05/chapters/Ep05Ch01ColdOpen";
+import { Ep05Ch02ConcertTrap } from "./episodes/ep05/chapters/Ep05Ch02ConcertTrap";
+import { Ep05Ch03FeeSplit } from "./episodes/ep05/chapters/Ep05Ch03FeeSplit";
+import { Ep05Ch04SponsorshipGold } from "./episodes/ep05/chapters/Ep05Ch04SponsorshipGold";
+import { Ep05Ch05FloatBank } from "./episodes/ep05/chapters/Ep05Ch05FloatBank";
+import { Ep05Ch06Antitrust2026 } from "./episodes/ep05/chapters/Ep05Ch06Antitrust2026";
+import { Ep05Ch07Verdict } from "./episodes/ep05/chapters/Ep05Ch07Verdict";
+import { getEp05Chapter } from "./episodes/ep05/chapters/chapterHelpers";
+import { Ep05Teaser1Vertical } from "./episodes/ep05/verticals/Ep05Teaser1Vertical";
+import { Ep05Short1Vertical } from "./episodes/ep05/verticals/Ep05Short1Vertical";
+import { Ep05Short2Vertical } from "./episodes/ep05/verticals/Ep05Short2Vertical";
+import { getEp05Vertical } from "./episodes/ep05/verticals/verticalHelpers";
 
 const EP01_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
   { id: "ch01", comp: Ep01Ch01ColdOpen },
@@ -123,6 +136,22 @@ const EP04_VERTICALS: Array<{ id: string; comp: React.FC }> = [
   { id: "teaser1", comp: Ep04Teaser1Vertical },
   { id: "short1", comp: Ep04Short1Vertical },
   { id: "short2", comp: Ep04Short2Vertical },
+];
+
+const EP05_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
+  { id: "ch01", comp: Ep05Ch01ColdOpen },
+  { id: "ch02", comp: Ep05Ch02ConcertTrap },
+  { id: "ch03", comp: Ep05Ch03FeeSplit },
+  { id: "ch04", comp: Ep05Ch04SponsorshipGold },
+  { id: "ch05", comp: Ep05Ch05FloatBank },
+  { id: "ch06", comp: Ep05Ch06Antitrust2026 },
+  { id: "ch07", comp: Ep05Ch07Verdict },
+];
+
+const EP05_VERTICALS: Array<{ id: string; comp: React.FC }> = [
+  { id: "teaser1", comp: Ep05Teaser1Vertical },
+  { id: "short1", comp: Ep05Short1Vertical },
+  { id: "short2", comp: Ep05Short2Vertical },
 ];
 
 export const RemotionRoot: React.FC = () => {
@@ -298,6 +327,44 @@ export const RemotionRoot: React.FC = () => {
         <Composition
           id="Ep04ThumbA"
           component={Ep04ThumbA}
+          durationInFrames={1}
+          fps={30}
+          width={1280}
+          height={720}
+        />
+      </Folder>
+      <Folder name="NotBoringEconomics-EP05">
+        {EP05_VERTICALS.map(({ id, comp }) => {
+          const v = getEp05Vertical(id);
+          return (
+            <Composition
+              key={v.compId}
+              id={v.compId}
+              component={comp}
+              durationInFrames={v.durationFrames}
+              fps={30}
+              width={1080}
+              height={1920}
+            />
+          );
+        })}
+        {EP05_FULL_CHAPTERS.map(({ id, comp }) => {
+          const ch = getEp05Chapter(id);
+          return (
+            <Composition
+              key={ch.compId}
+              id={ch.compId}
+              component={comp}
+              durationInFrames={ch.durationFrames}
+              fps={30}
+              width={1920}
+              height={1080}
+            />
+          );
+        })}
+        <Composition
+          id="Ep05ThumbA"
+          component={Ep05ThumbA}
           durationInFrames={1}
           fps={30}
           width={1280}

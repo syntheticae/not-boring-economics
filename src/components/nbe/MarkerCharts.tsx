@@ -77,7 +77,7 @@ export const MarkerLineChart: React.FC<MarkerLineChartProps> = ({
     };
   }, [series]);
 
-  const toX = (i: number, n: number) => cLeft + 26 + (n <= 1 ? (cW - 52) / 2 : (i / (n - 1)) * (cW - 52));
+  const toX = (i: number, n: number) => cLeft + 64 + (n <= 1 ? (cW - 128) / 2 : (i / (n - 1)) * (cW - 128));
   const toY = (v: number) => baseY - ((v - minV) / Math.max(1e-6, maxV - minV)) * cH;
 
   const { axes, gapPaths, lineDs } = useMemo(() => {
@@ -138,6 +138,23 @@ export const MarkerLineChart: React.FC<MarkerLineChartProps> = ({
         {axes.map((d, i) => (
           <path key={i} d={d} fill="none" stroke={NBE_COLORS.ink} strokeWidth={3.2} strokeLinecap="round" />
         ))}
+        {minV < 0 && maxV > 0 && (
+          <g>
+            <line
+              x1={cLeft}
+              y1={toY(0)}
+              x2={cLeft + cW}
+              y2={toY(0)}
+              stroke={NBE_COLORS.muted}
+              strokeWidth={2}
+              strokeDasharray="8 8"
+              opacity={0.72}
+            />
+            <text x={cLeft - 12} y={toY(0) + 6} textAnchor="end" fontFamily={NBE_FONTS.mono} fontSize={16} fontWeight={700} fill={NBE_COLORS.muted}>
+              $0
+            </text>
+          </g>
+        )}
         {gapPaths.length > 0 && (
           <g opacity={gapOp}>
             {gapPaths.map((p, i) => (
@@ -173,7 +190,19 @@ export const MarkerLineChart: React.FC<MarkerLineChartProps> = ({
                   <g key={pi} opacity={ptOp}>
                     <circle cx={px} cy={py} r={s.isRed ? 8.5 : 6.5} fill={NBE_COLORS.paper} stroke={color} strokeWidth={4} />
                     {pt.displayValue && (
-                      <text x={px} y={py - 18} textAnchor="middle" fontFamily={NBE_FONTS.mono} fontSize={20} fontWeight={700} fill={color}>
+                      <text
+                        x={px}
+                        y={py - 18}
+                        textAnchor="middle"
+                        fontFamily={NBE_FONTS.mono}
+                        fontSize={20}
+                        fontWeight={700}
+                        fill={color}
+                        stroke={NBE_COLORS.paper}
+                        strokeWidth={6}
+                        strokeLinejoin="round"
+                        style={{ paintOrder: "stroke" }}
+                      >
                         {pt.displayValue}
                       </text>
                     )}
@@ -545,7 +574,7 @@ export const MarkerSplitBar: React.FC<MarkerSplitBarProps> = ({
                   fontWeight={700}
                   fill={b.seg.isRed ? NBE_COLORS.red : NBE_COLORS.ink}
                   stroke={NBE_COLORS.receipt}
-                  strokeWidth={10}
+                  strokeWidth={14}
                   strokeLinejoin="round"
                   style={{ paintOrder: "stroke" }}
                 >
@@ -610,8 +639,8 @@ export const MarkerFlowDiagram: React.FC<MarkerFlowDiagramProps> = ({
   const { boxMap, edgeData } = useMemo(() => {
     const gen = rough.generator();
     const list = nodes.slice(0, 4);
-    const boxW = 310;
-    const boxH = 136;
+    const boxW = 280;
+    const boxH = 118;
     const coords: Record<string, { cx: number; cy: number }> = {};
     if (layout === "horizontal") {
       const gap = (width - 120) / Math.max(1, list.length);
@@ -624,9 +653,9 @@ export const MarkerFlowDiagram: React.FC<MarkerFlowDiagramProps> = ({
       coords[list[2].id] = { cx: width * 0.8, cy: height - 150 };
     } else {
       const cx = width * 0.5;
-      const cy = height * 0.56;
-      const rx = Math.min(width * 0.34, 480);
-      const ry = Math.min(height * 0.27, 175);
+      const cy = height * 0.57;
+      const rx = Math.min(width * 0.37, 560);
+      const ry = Math.min(height * 0.31, 205);
       list.forEach((n, i) => {
         const ang = (i / Math.max(1, list.length)) * Math.PI * 2 - Math.PI / 2;
         coords[n.id] = { cx: cx + Math.cos(ang) * rx, cy: cy + Math.sin(ang) * ry };
@@ -661,20 +690,30 @@ export const MarkerFlowDiagram: React.FC<MarkerFlowDiagramProps> = ({
       const aIdx = list.findIndex((n) => n.id === e.from);
       const bIdx = list.findIndex((n) => n.id === e.to);
       const isSkipReturn = layout === "horizontal" && Math.abs(bIdx - aIdx) > 1;
-      const sx = isSkipReturn ? a.cx : a.cx + ux * (a.boxW * 0.42);
-      const sy = isSkipReturn ? a.cy + a.boxH * 0.5 : a.cy + uy * (a.boxH * 0.56);
-      const ex = isSkipReturn ? b.cx : b.cx - ux * (b.boxW * 0.42);
-      const ey = isSkipReturn ? b.cy + b.boxH * 0.5 : b.cy - uy * (b.boxH * 0.56);
+      const tA = Math.min(
+        (a.boxW / 2 + 8) / Math.max(1e-3, Math.abs(ux)),
+        (a.boxH / 2 + 8) / Math.max(1e-3, Math.abs(uy)),
+      );
+      const tB = Math.min(
+        (b.boxW / 2 + 10) / Math.max(1e-3, Math.abs(ux)),
+        (b.boxH / 2 + 10) / Math.max(1e-3, Math.abs(uy)),
+      );
+      const sx = isSkipReturn ? a.cx : a.cx + ux * tA;
+      const sy = isSkipReturn ? a.cy + a.boxH * 0.5 + 6 : a.cy + uy * tA;
+      const ex = isSkipReturn ? b.cx : b.cx - ux * tB;
+      const ey = isSkipReturn ? b.cy + b.boxH * 0.5 + 6 : b.cy - uy * tB;
       const mx = (sx + ex) / 2;
       const my = (sy + ey) / 2;
-      const bend = isSkipReturn ? -145 : layout === "horizontal" ? -56 : 54;
+      const bend = isSkipReturn ? -145 : layout === "horizontal" ? -56 : -68;
       const qx = mx - uy * bend;
       const qy = my + ux * bend;
       const d = `M ${sx.toFixed(1)} ${sy.toFixed(1)} Q ${qx.toFixed(1)} ${qy.toFixed(1)} ${ex.toFixed(1)} ${ey.toFixed(1)}`;
       const ang = Math.atan2(ey - qy, ex - qx);
       const hLen = 18;
       const head = `M ${(ex - hLen * Math.cos(ang - 0.52)).toFixed(1)} ${(ey - hLen * Math.sin(ang - 0.52)).toFixed(1)} L ${ex.toFixed(1)} ${ey.toFixed(1)} L ${(ex - hLen * Math.cos(ang + 0.52)).toFixed(1)} ${(ey - hLen * Math.sin(ang + 0.52)).toFixed(1)}`;
-      return { edge: e, d, head, lx: (mx + qx) / 2, ly: (my + qy) / 2 - 12, idx: i };
+      const lx = 0.25 * sx + 0.5 * qx + 0.25 * ex;
+      const ly = 0.25 * sy + 0.5 * qy + 0.25 * ey;
+      return { edge: e, d, head, lx, ly, idx: i };
     }).filter((v): v is NonNullable<typeof v> => v !== null);
 
     return { boxMap: boxes, edgeData: ed };
@@ -686,22 +725,7 @@ export const MarkerFlowDiagram: React.FC<MarkerFlowDiagramProps> = ({
     <div style={{ position: "absolute", left: x, top: y, width, height, opacity: op }}>
       <ChartHeader title={title} subtitle={subtitle} />
       <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>
-        {edgeData.map((ed) => {
-          const ep = interpolate(frame, [startFrame + 4 + ed.idx * 5, startFrame + 16 + ed.idx * 5], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
-          const ev = evolvePath(ep, ed.d);
-          const color = ed.edge.isRed ? NBE_COLORS.red : NBE_COLORS.ink;
-          return (
-            <g key={ed.idx}>
-              <path d={ed.d} fill="none" stroke={color} strokeWidth={ed.edge.isRed ? 5 : 3.5} strokeLinecap="round" strokeDasharray={ev.strokeDasharray} strokeDashoffset={ev.strokeDashoffset} />
-              {ep > 0.75 && <path d={ed.head} fill="none" stroke={color} strokeWidth={ed.edge.isRed ? 5 : 3.5} strokeLinecap="round" strokeLinejoin="round" />}
-              {ed.edge.label && ep > 0.45 && (
-                <text x={ed.lx} y={ed.ly} textAnchor="middle" fontFamily={NBE_FONTS.mono} fontSize={18} fontWeight={700} fill={color} stroke={NBE_COLORS.paper} strokeWidth={7} strokeLinejoin="round" style={{ paintOrder: "stroke" }}>
-                  {ed.edge.label}
-                </text>
-              )}
-            </g>
-          );
-        })}
+        {/* Pass 1: Node boxes */}
         {boxMap.map((b, i) => {
           const bp = interpolate(frame, [startFrame + i * 5, startFrame + 12 + i * 5], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
           return (
@@ -717,6 +741,51 @@ export const MarkerFlowDiagram: React.FC<MarkerFlowDiagramProps> = ({
                   {b.node.sub}
                 </text>
               )}
+            </g>
+          );
+        })}
+        {/* Pass 2: Curved strokes + outer arrowheads (never occluded by boxes) */}
+        {edgeData.map((ed) => {
+          const ep = interpolate(frame, [startFrame + 4 + ed.idx * 5, startFrame + 16 + ed.idx * 5], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+          const ev = evolvePath(ep, ed.d);
+          const color = ed.edge.isRed ? NBE_COLORS.red : NBE_COLORS.ink;
+          return (
+            <g key={`edge-${ed.idx}`}>
+              <path d={ed.d} fill="none" stroke={color} strokeWidth={ed.edge.isRed ? 5 : 3.5} strokeLinecap="round" strokeDasharray={ev.strokeDasharray} strokeDashoffset={ev.strokeDashoffset} />
+              {ep > 0.75 && <path d={ed.head} fill="none" stroke={color} strokeWidth={ed.edge.isRed ? 5 : 3.5} strokeLinecap="round" strokeLinejoin="round" />}
+            </g>
+          );
+        })}
+        {/* Pass 3: Opaque paper-backed edge label pills */}
+        {edgeData.map((ed) => {
+          const ep = interpolate(frame, [startFrame + 4 + ed.idx * 5, startFrame + 16 + ed.idx * 5], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+          if (!ed.edge.label || ep <= 0.45) return null;
+          const color = ed.edge.isRed ? NBE_COLORS.red : NBE_COLORS.ink;
+          const pillW = Math.max(96, ed.edge.label.length * 10.8 + 24);
+          const pillH = 32;
+          return (
+            <g key={`lbl-${ed.idx}`}>
+              <rect
+                x={ed.lx - pillW / 2}
+                y={ed.ly - pillH / 2}
+                width={pillW}
+                height={pillH}
+                rx={5}
+                fill={NBE_COLORS.paper}
+                stroke={color}
+                strokeWidth={1.5}
+              />
+              <text
+                x={ed.lx}
+                y={ed.ly + 6}
+                textAnchor="middle"
+                fontFamily={NBE_FONTS.mono}
+                fontSize={16}
+                fontWeight={700}
+                fill={color}
+              >
+                {ed.edge.label}
+              </text>
             </g>
           );
         })}

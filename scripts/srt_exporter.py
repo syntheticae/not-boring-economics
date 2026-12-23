@@ -244,6 +244,7 @@ def _call_gemini_translate_batch(items: list[dict[str, Any]], api_key: str, mode
         "(Costco, Kirkland Signature, Jim Sinegal, Fremont, Nebraska, Walmart, Target, Kroger, "
         "NVIDIA, AMD, Intel, Broadcom, Alphabet, Groq, TSMC, CUDA, NVLink, Neocloud, Form 10-K) verbatim. "
         "Keep each line concise (<= 42 chars/line, max 2 lines). "
+        "NEVER merge cues or leave any id's text empty — every single input id must return non-empty Indonesian text. "
         "Return STRICT JSON array of objects: [{\"id\": <int>, \"text\": \"<indonesian>\"}].\n\n"
         + json.dumps(items, ensure_ascii=False)
     )
@@ -299,6 +300,9 @@ def translate_cues_to_indonesian(
                     cand = _call_gemini_translate_batch(req_items, k, model)
                     if not expected_ids.issubset(cand.keys()):
                         raise ValueError(f"Missing translated IDs: {sorted(expected_ids - set(cand.keys()))[:5]}")
+                    empty_ids = [cid for cid in expected_ids if not str(cand.get(cid, "")).strip()]
+                    if empty_ids:
+                        raise ValueError(f"Empty translated IDs (merged cues): {sorted(empty_ids)[:5]}")
                     mapping = cand
                     used_model = model
                     key_idx = (key_idx + offset + 1) % len(keys)
