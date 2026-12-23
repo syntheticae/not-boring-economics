@@ -12,7 +12,7 @@ import {
   VerticalStatCard,
 } from "../../../components/nbe/VerticalEditorialKit";
 import { NBE_COLORS, NBE_FONTS } from "../../../design/tokens";
-import { EndorsedChequeChain } from "../components/EndorsedChequeChain";
+import { EndorsedChequeChain } from "../../../components/nbe/EndorsedChequeChain";
 import { antiFreezeMotion, DarkLedgerGrid, VerticalEvidenceStrip } from "../components/ep07Ui";
 import { buildVerticalSfx, getEp07Vertical, getVBeat, sliceVSubShots } from "./verticalHelpers";
 

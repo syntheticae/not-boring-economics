@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-23T06:41:27.973630Z",
+  "updatedUtc": "2026-12-23T12:46:04.515950Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -13,6 +13,7 @@
     "src/components/nbe/ComparisonScaleBoard.tsx",
     "src/components/nbe/CutoutStage.tsx",
     "src/components/nbe/DeskCameraCanvas.tsx",
+    "src/components/nbe/EndorsedChequeChain.tsx",
     "src/components/nbe/EvidenceHighlightCard.tsx",
     "src/components/nbe/ForensicStamp.tsx",
     "src/components/nbe/GraphPaperDesk.tsx",
@@ -28,6 +29,7 @@
     "src/components/nbe/PnLStatement.tsx",
     "src/components/nbe/PriceTagFlipCompare.tsx",
     "src/components/nbe/PrimeTollDiorama.tsx",
+    "src/components/nbe/PubClearingDiorama.tsx",
     "src/components/nbe/RedPen.tsx",
     "src/components/nbe/SplitFootageDesk.tsx",
     "src/components/nbe/ThermalReceipt.tsx",
@@ -76,6 +78,12 @@
       "file": "src/components/nbe/BaumolSplitDiorama.tsx",
       "meanLumaVerified": 232.06,
       "notes": "Dual-mode Bright Studio 3D (factory_vs_chair luma 239.32 / teaser1 239.64 & workforce_shift luma 232.06 / short2 235.63; RoomEnvironment + ACESFilmic + Edges, helical barber pole CanvasTexture, collision-free gold coin stream)."
+    },
+    {
+      "name": "PubClearingDiorama",
+      "file": "src/components/nbe/PubClearingDiorama.tsx",
+      "meanLumaVerified": 232.73,
+      "notes": "Dual-mode Bright Studio 3D (vault_vs_pub luma 236.54 / teaser1 232.73 & clearing_mountain luma 237.50; RoomEnvironment + ACESFilmic + Edges, dark-iron padlock, coins-only gold, collision-free callouts)."
     }
   ],
   "audioGrooves": [
@@ -326,6 +334,39 @@
         "ep06"
       ],
       "source": "ep06_magenta_keyed"
+    },
+    {
+      "path": "public/media/ep07/pub_pint_cutout.png",
+      "tags": [
+        "pub",
+        "stout",
+        "pint",
+        "ireland",
+        "ep07"
+      ],
+      "source": "ep07_magenta_keyed"
+    },
+    {
+      "path": "public/media/ep07/bank_padlock_cutout.png",
+      "tags": [
+        "bank",
+        "padlock",
+        "lockout",
+        "vault",
+        "ep07"
+      ],
+      "source": "ep07_magenta_keyed"
+    },
+    {
+      "path": "public/media/ep07/rubber_stamp_cutout.png",
+      "tags": [
+        "stamp",
+        "endorsed",
+        "audit",
+        "clearing",
+        "ep07"
+      ],
+      "source": "ep07_magenta_keyed"
     }
   ],
   "archivedBrollVaults": [
@@ -517,12 +558,12 @@
     {
       "file": "broll_01_bank_columns.mp4 (retired)",
       "pixabayId": "pixabay_138379",
-      "reason": "Paris Pantheon carved French inscriptions ('AUX GRANDS HOMMES...', 'MAIRIE DU Ve...') & French flag — caught by EP07 Gate B R1 blind critic; replaced with pixabay_224333 (Galway, Ireland)."
+      "reason": "Paris Pantheon carved French inscriptions ('AUX GRANDS HOMMES...', 'MAIRIE DU Ve...') & French flag \u2014 caught by EP07 Gate B R1 blind critic; replaced with pixabay_224333 (Galway, Ireland)."
     },
     {
       "file": "broll_02_town_square.mp4 (retired)",
       "pixabayId": "pixabay_137375",
-      "reason": "Italian piazza (Asiago) with legible Italian signs 'Sala Giochi' and 'PELLICCE / CARTOLINE' — caught by EP07 Gate B R2 blind critic; replaced with pixabay_86774 (UK brick street)."
+      "reason": "Italian piazza (Asiago) with legible Italian signs 'Sala Giochi' and 'PELLICCE / CARTOLINE' \u2014 caught by EP07 Gate B R2 blind critic; replaced with pixabay_86774 (UK brick street)."
     }
   ]
 }

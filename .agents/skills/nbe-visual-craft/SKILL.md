@@ -45,6 +45,7 @@ Keep **hard cuts at ~65%** so pacing stays crisp. Reserve tactile transitions (*
 - **`DeskCameraCanvas.tsx`**: Unbroken `2600×1480` archival graph-paper world where camera glides smoothly from Receipt → Chart → Cutout in one continuous shot (use **1–2 signature shots per episode**).
 - **`PerforatedStubTeardown.tsx`** *(promoted from EP05 Gate B `92/100`)*: Tactile physical tear-open reveal — ticket/receipt/boarding-pass splits along a serrated perforation seam (spring physics + `paper_snap.wav` foley) to expose a hidden stacked breakdown with DOM-anchored `<RedPenWrap>` callouts.
 - **`PriceTagFlipCompare.tsx`** *(promoted from EP06 Gate B R6 `91/100`)*: Side-by-side die-cut hanging cardboard retail tag (SVG chamfered border + red string + spring pendulum sway) vs serrated thermal service receipt bridged by a Signal Red divergence-ratio badge, DOM-anchored `<RedPenWrap>` marks, zero 2D gold, and `compact` 9:16 mode. Reusable across inflation, markup, and price-paradox episodes.
+- **`EndorsedChequeChain.tsx`** *(promoted from EP07 Gate B R3 `89/100`)*: 3-card perforated cheque/ledger endorsement chain (`steps`, `amount`, `signatures`, `stampLabel`, `footerCaption`, `sourceNote`, plus `compact` 9:16 `780px` vertical stack with downward arrows strictly inside `SAFE_9X16`) with spring-slammed Signal Red rubber stamp above Card 03 and zero 2D gold. Reusable across clearing, shadow-money, and multi-party credit-chain episodes.
 
 ## 5. Visual-Action ↔ Foley Pairing
 - Chart draw / line reveal → `audio/sfx/sfx_pen_scratch.wav`

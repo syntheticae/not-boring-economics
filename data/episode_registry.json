@@ -611,6 +611,123 @@
         "archiveSha256": "3027247af72b918001781293c75e1ea444532670b702f8b6973e2eaa8bcbada8",
         "archivedUtc": "2026-12-23T06:44:09Z"
       }
+    },
+    {
+      "id": "ep07",
+      "status": "completed",
+      "title": "Ireland Closed Its Banks for 6 Months. Pubs Took Over.",
+      "evidenceTrack": "Track 2",
+      "primaryFiling": "Central Bank of Ireland (1971) Survey of Economic Effects of Bank Dispute 1970 + Fogarty (1971) Report of Banks Inquiry + Antoin E. Murphy (1978, Manchester School 46(1):41-50) + Norman & Zimmerman (2016, BoE Archive) + Malte Krueger (2018) + CORE Econ Unit 10 + World Bank/OECD 1968-1971 GDP",
+      "pillar": "Wild Money & History",
+      "thumbnailFile": "Ep07_Thumb_A.png",
+      "openingArchetype": "Form10KLineAuditSlam",
+      "thumbnailArchetype": "EditorialFlatLayForensics",
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "51329642857",
+      "distinctiveEntities": [
+        "ireland",
+        "1970 bank strike",
+        "associated banks",
+        "pubs",
+        "publicans",
+        "john dempsey",
+        "balbriggan",
+        "dunnes stores",
+        "antoin murphy",
+        "central bank of ireland",
+        "fogarty inquiry",
+        "endorsed cheques",
+        "irish pound"
+      ],
+      "durationSec16x9": 570.41,
+      "verticalPack": {
+        "files": [
+          "Ep07_Teaser1_9x16.mp4",
+          "Ep07_Short1_9x16.mp4",
+          "Ep07_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          30.71,
+          33.81,
+          32.21
+        ],
+        "topBottleneck": "master-teasers completed in 2m29s; Remote skips local tempo.py",
+        "metrics": {
+          "lufs": [
+            -14.6,
+            -14.4,
+            -14.8
+          ],
+          "truePeak": [
+            -4.3,
+            -4.2,
+            -4.2
+          ],
+          "brollCoverageAvg": 44.4
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "verdict": "USER_OVERRIDE_R4",
+          "rounds": 5,
+          "r1Score": 54,
+          "r2Score": 54,
+          "r3Score": 64,
+          "r4Score": 54,
+          "r5Score": 48,
+          "finalScore": 54,
+          "note": "Oscillating subjective Gate A vetoes led to user selecting R4 and mandating permanent Autonomous Round-3 Tiebreaker across AGENTS.md, nbe-studio-roles, and cycle.md."
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 3,
+          "r1Score": 54,
+          "r2Score": 74,
+          "finalScore": 89,
+          "rndVerdict": "PROMOTE"
+        },
+        "innovationBet": {
+          "name": "EndorsedChequeChain",
+          "verdict": "PROMOTE",
+          "promotedPath": "src/components/nbe/EndorsedChequeChain.tsx"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.7,
+        "truePeak16x9": -2.2,
+        "brollCoverage16x9": 36.3,
+        "dioramaLumaMin": 232.73
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v3.0",
+        "startedUtc": "2026-12-23T08:11:09Z",
+        "dispatchedUtc": "2026-12-23T12:14:43Z",
+        "completedUtc": "2026-12-23T12:46:29Z",
+        "totalCycleMinutes": 275.3,
+        "preProdMinutes": 243.6,
+        "cloudRenderMinutes": 28.1,
+        "proofQaMinutes": 2.9,
+        "deltaVsPrevMinutes": 67.7,
+        "tempoMedianPct": null,
+        "lufs": -14.7,
+        "truePeak": -2.2,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.3,
+          "topic_scout": 0.3,
+          "sec_research": 4.8,
+          "script_vo": 8.3,
+          "broll": 27.8,
+          "tsx": 7.7,
+          "stills_qa": 194.4,
+          "qa_handoff": 2.9,
+          "cloudRender": 28.1
+        },
+        "topBottleneck": "stills_qa (194.4m wall-clock incl. ~120m remote session pause + Gate A R1-R5 oscillation before Autonomous Round-3 Tiebreaker; active R1-R3 Gate B rebuilds ~45m) + cloud_render (28.1m, master-16x9 12m04s)",
+        "upgradeApplied": "Codified permanent Autonomous Round-3 Gate A/B Tiebreaker (zero AFK deadlock); graduated EndorsedChequeChain to shared nbe/; hardened SplitFootageDesk (zero 2D gold) & ThermalReceipt (zero Costco defaults); extended pre_flight_lint 2D-gold scan to shared src/components/nbe/; EP08: fix RedPen preserveAspectRatio dash truncation on wide spans + ComparisonScaleBoard leftPrefix default"
+      }
     }
   ]
 }

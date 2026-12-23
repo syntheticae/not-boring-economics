@@ -14,13 +14,34 @@
   "srtIdPath": null,
   "description": "In May 1970, Ireland's four main clearing banks locked their doors for 200 days, freezing roughly 85% of the clearing money supply. Without cards or ATMs, ~11,000 neighborhood pubs and ~12,000 local shops cleared an estimated £5 billion in uncleared personal cheques — and Ireland's real GDP still grew +2.66%.\n\nThis episode audits the primary Central Bank of Ireland (1971), Fogarty Inquiry (1971), Bank of England Archive, and peer-reviewed academic records behind the legend — including the brutal hidden bill (60% of surveyed firms diverting staff, stock trading down one-third, trapped land deeds, and 750 fraud inquiries).\n\nChapters:\n00:00 May 1, 1970: 85% of Money Disappeared\n00:56 How Four Banks Froze a Whole Country\n02:29 Why 11,000 Pubs Became Ireland's Central Bank\n03:55 How Handwritten Cheques Turned Into Cash\n05:22 Inside the £5 Billion Shadow Ledger\n06:41 The Real Bill Nobody Talks About\n08:14 What Money Actually Is (And Why 2026 Couldn't Copy It)\n\nPrimary Sources (Track 2):\n- Central Bank of Ireland (1971), Survey of Economic Effects of Bank Dispute 1970\n- Fogarty, M. P. (1971), Report of Banks Inquiry (1970 dispute)\n- Murphy, Antoin E. (1978), 'Money in an economy without banks: The case of Ireland', The Manchester School, 46(1): 41-50\n- Norman & Zimmerman (2016), Bank of England Bank Underground: https://bankunderground.co.uk/2016/01/20/the-cheque-republic-money-in-a-modern-economy-with-no-banks/\n- Krueger, Malte (2018), Credit and Capital Markets 51(4): 645-667: https://www.econstor.eu/bitstream/10419/187458/1/rome-wp-2017-13.pdf\n- CORE Econ Unit 10: https://books.core-econ.org/the-economy-v1/book/text/10.html\n- World Bank / OECD Ireland Real GDP Growth: https://www.theglobaleconomy.com/Ireland/economic_growth/\n\nDisclaimer: Historical economic education only — never financial, tax, or investment advice.\n\n#economics #history #banking #ireland #money",
   "chapters": [
-    { "timestamp": "00:00", "title": "May 1, 1970: 85% of Money Disappeared" },
-    { "timestamp": "00:56", "title": "How Four Banks Froze a Whole Country" },
-    { "timestamp": "02:29", "title": "Why 11,000 Pubs Became Ireland's Central Bank" },
-    { "timestamp": "03:55", "title": "How Handwritten Cheques Turned Into Cash" },
-    { "timestamp": "05:22", "title": "Inside the £5 Billion Shadow Ledger" },
-    { "timestamp": "06:41", "title": "The Real Bill Nobody Talks About" },
-    { "timestamp": "08:14", "title": "What Money Actually Is (And Why 2026 Couldn't Copy It)" }
+    {
+      "timestamp": "00:00",
+      "title": "May 1, 1970: 85% of Money Disappeared"
+    },
+    {
+      "timestamp": "00:56",
+      "title": "How Four Banks Froze a Whole Country"
+    },
+    {
+      "timestamp": "02:29",
+      "title": "Why 11,000 Pubs Became Ireland's Central Bank"
+    },
+    {
+      "timestamp": "03:55",
+      "title": "How Handwritten Cheques Turned Into Cash"
+    },
+    {
+      "timestamp": "05:22",
+      "title": "Inside the £5 Billion Shadow Ledger"
+    },
+    {
+      "timestamp": "06:41",
+      "title": "The Real Bill Nobody Talks About"
+    },
+    {
+      "timestamp": "08:14",
+      "title": "What Money Actually Is (And Why 2026 Couldn't Copy It)"
+    }
   ],
   "tags": [
     "ireland 1970 bank strike",
@@ -38,5 +59,33 @@
     "teaser1": "Ireland locked its 4 biggest banks for 200 days in 1970 — so 11,000 pubs took over and cleared £5 billion in cheques. Full forensic audit linked! #economics #history #money",
     "short1": "1 pub for every 190 adults turned bartenders into bankers in 1970 Ireland. John Dempsey's rule: regulars only. #economics #banking #history",
     "short2": "Running Ireland without banks wasn't free: 60% of firms diverted staff, stock volume fell 1/3, and 750 fraud cases hit police desks. #economics #history #ireland"
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v3.0",
+    "startedUtc": "2026-12-23T08:11:09Z",
+    "dispatchedUtc": "2026-12-23T12:14:43Z",
+    "completedUtc": "2026-12-23T12:46:29Z",
+    "totalCycleMinutes": 275.3,
+    "preProdMinutes": 243.6,
+    "cloudRenderMinutes": 28.1,
+    "proofQaMinutes": 2.9,
+    "deltaVsPrevMinutes": 67.7,
+    "tempoMedianPct": null,
+    "lufs": -14.7,
+    "truePeak": -2.2,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.3,
+      "topic_scout": 0.3,
+      "sec_research": 4.8,
+      "script_vo": 8.3,
+      "broll": 27.8,
+      "tsx": 7.7,
+      "stills_qa": 194.4,
+      "qa_handoff": 2.9,
+      "cloudRender": 28.1
+    },
+    "topBottleneck": "stills_qa (194.4m wall-clock incl. ~120m remote session pause + Gate A R1-R5 oscillation before Autonomous Round-3 Tiebreaker; active R1-R3 Gate B rebuilds ~45m) + cloud_render (28.1m, master-16x9 12m04s)",
+    "upgradeApplied": "Codified permanent Autonomous Round-3 Gate A/B Tiebreaker (zero AFK deadlock); graduated EndorsedChequeChain to shared nbe/; hardened SplitFootageDesk (zero 2D gold) & ThermalReceipt (zero Costco defaults); extended pre_flight_lint 2D-gold scan to shared src/components/nbe/; EP08: fix RedPen preserveAspectRatio dash truncation on wide spans + ComparisonScaleBoard leftPrefix default"
   }
 }

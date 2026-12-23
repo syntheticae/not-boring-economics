@@ -1,7 +1,7 @@
 import React from "react";
 import { Easing, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
-import { NBE_COLORS, NBE_FONTS } from "../../../design/tokens";
-import { RedPenWrap } from "../../../components/nbe/RedPen";
+import { NBE_COLORS, NBE_FONTS } from "../../design/tokens";
+import { RedPenWrap } from "./RedPen";
 
 export interface ChequeEndorsementStep {
   step: string;

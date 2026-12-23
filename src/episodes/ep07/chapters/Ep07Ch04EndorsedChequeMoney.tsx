@@ -11,7 +11,7 @@ import { RedPenWrap } from "../../../components/nbe/RedPen";
 import { SplitFootageDesk } from "../../../components/nbe/SplitFootageDesk";
 import { ThermalReceipt } from "../../../components/nbe/ThermalReceipt";
 import { NBE_COLORS, NBE_FONTS } from "../../../design/tokens";
-import { EndorsedChequeChain } from "../components/EndorsedChequeChain";
+import { EndorsedChequeChain } from "../../../components/nbe/EndorsedChequeChain";
 import {
   antiFreezeMotion,
   ContrastPenTag,
