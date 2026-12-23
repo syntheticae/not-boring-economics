@@ -59,7 +59,7 @@ def run_capture(cmd: list[str]) -> subprocess.CompletedProcess:
     return proc
 
 
-def measure_loudnorm(inputs: list[Path], target_i: float = -13.5, target_tp: float = -2.0, target_lra: float = 11.0) -> dict:
+def measure_loudnorm(inputs: list[Path], target_i: float = -13.1, target_tp: float = -2.0, target_lra: float = 11.0) -> dict:
     cmd = ["ffmpeg", "-hide_banner", "-nostats"]
     for p in inputs:
         cmd.extend(["-i", str(p)])
@@ -82,7 +82,7 @@ def single_pass_encode(
     output: Path,
     measured: dict,
     preset: str = "youtube",
-    target_i: float = -13.5,
+    target_i: float = -13.1,
     target_tp: float = -2.0,
     target_lra: float = 11.0,
     x264_preset: str = "medium",
@@ -252,6 +252,7 @@ def main() -> None:
         choices=["ultrafast", "superfast", "veryfast", "faster", "fast", "medium", "slow"],
         default="medium",
     )
+    parser.add_argument("--target-i", type=float, default=-13.1)
     parser.add_argument("--qa-sheet", default="")
     args = parser.parse_args()
 
@@ -260,12 +261,13 @@ def main() -> None:
     qa_sheet = Path(args.qa_sheet) if args.qa_sheet else None
 
     t_start = time.perf_counter()
-    measured_ln = measure_loudnorm(inputs)
+    measured_ln = measure_loudnorm(inputs, target_i=args.target_i)
     encode_sec = single_pass_encode(
         inputs,
         output,
         measured_ln,
         preset=args.preset,
+        target_i=args.target_i,
         x264_preset=args.x264_preset,
     )
     output_ebur = verify_output_ebur128(output)

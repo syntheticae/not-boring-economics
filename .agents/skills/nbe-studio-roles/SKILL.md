@@ -61,13 +61,20 @@ Required strict JSON reply:
 Max **2 forced regenerations** per episode. If Round 3 still receives `VETO`, **STOP and escalate to the user** — never force a 4th silent retry or override the Critic.
 
 #### Gate B — Pre-Render Craft & R&D Promotion Blind Critic (AFTER Stills QA, BEFORE Cloud Dispatch)
-Builder first saves `pre_flight_lint.py` + `audit_nbe_pacing.py` stdout to `out/<epXX>_lint_report.txt`. Pass **ONLY**:
+**Prerequisite:** `python3 scripts/pre_flight_lint.py --episode <epXX> --pre-still` **MUST exit `0`** (0 banned IDs, 0 bare `HeroMetricCard` beats, 0 tight `<RedPenWrap padY<8>`, fresh `broll_verify.jpg`) before invoking Gate B R1.
+
+Builder saves `pre_flight_lint.py` + `audit_nbe_pacing.py` stdout to `out/<epXX>_lint_report.txt` and renders stills with `python3 scripts/render_episode_stills.py --episode <epXX> --build`. Pass **ONLY**:
 - `chapters_grid.png`, `teasers_grid.png`, and the isolated `innovationBet` still
 - `out/<epXX>_lint_report.txt` and `luma_report.json`
 - `out/<epXX>_rnd_brief.json` (contract only — strip Builder notes)
 - Latest `N-1` row of `.agents/skills/nbe-pipeline/references/evolution-log.md`
 
 Pass Bar: **`score >= 90/100` AND `0` Auto-Fails** (0 plain text-only slides, `>= 3` distinct hand-drawn chart types on EP05+, 0 clipped labels / foreign signage, 0 `N-1` defect recurrences).
+
+**Round Cap & Delta Re-Render Discipline (Max 2 Forced Rebuilds = 3 Rounds Total):**
+- Batch **100%** of Critic findings into ONE fix pass per round (never fix 1 item at a time).
+- On **R2 / R3**, re-render **ONLY changed clips** via `python3 scripts/render_episode_stills.py --episode <epXX> --only <changed_clips> --build` (never re-render untouched chapters).
+- If **R3** scores **`>= 86/100` with `0` Auto-Fails** (minor polish only), proceed to cloud dispatch and log residual polish to `evolution-log.md`. **STOP and escalate to the user** only if R3 still contains an Auto-Fail.
 
 Required strict JSON reply including mandatory **R&D Verdict**:
 ```json

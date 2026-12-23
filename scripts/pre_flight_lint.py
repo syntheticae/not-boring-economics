@@ -33,6 +33,57 @@ BANNED_CLIPS = (
     "broll_11_rotisserie.mp4",
     "broll_04_card_tap.mp4",
 )
+VISUAL_ANCHOR_RE = re.compile(
+    r"(SplitFootageDesk|Diorama|Chart|Cutout|Receipt|Video|<Img\b|<svg\b|EvidenceHighlightCard|"
+    r"DeskCameraCanvas|ComparisonScaleBoard|PriceTagFlipCompare|"
+    r"PerforatedStubTeardown|ForensicStamp|VerticalFullBleedBroll|"
+    r"VerticalSplitStack|PnLStatement|VisualScaleGrid)"
+)
+
+
+def load_vault_bans() -> tuple[set[str], set[str]]:
+    """Load banned clip filenames (excluding '(retired)' reused slots) and banned pixabayIds."""
+    clips = set(BANNED_CLIPS)
+    pids: set[str] = set()
+    vault_path = ROOT_DIR / "data" / "asset_vault.json"
+    if not vault_path.exists():
+        return clips, pids
+    try:
+        vault = json.loads(vault_path.read_text(encoding="utf-8"))
+        for entry in vault.get("bannedClips") or []:
+            f = str(entry.get("file") or "").strip()
+            # Entries tagged "(retired)" had their filename replaced in-place; block them by pixabayId only.
+            if f and "(retired)" not in f.lower():
+                clips.add(f)
+            pid = str(entry.get("pixabayId") or "").strip().lower()
+            if pid:
+                pids.add(pid)
+    except Exception:
+        pass
+    return clips, pids
+
+
+def _enclosing_sequence_window(code: str, pos: int) -> str:
+    """Return enclosing <Sequence ...>...</Sequence> block around pos, else +-90 lines."""
+    seq_open = list(re.finditer(r"<Sequence\b", code[:pos]))
+    if seq_open:
+        start = seq_open[-1].start()
+        depth = 0
+        for m in re.finditer(r"<Sequence\b|</Sequence>", code[start:]):
+            if m.group(0) == "</Sequence>":
+                depth -= 1
+                if depth <= 0:
+                    end = start + m.end()
+                    if end >= pos:
+                        return code[start:end]
+                    break
+            else:
+                depth += 1
+    lines = code.splitlines()
+    lineno = code[:pos].count("\n")
+    lo = max(0, lineno - 90)
+    hi = min(len(lines), lineno + 91)
+    return "\n".join(lines[lo:hi])
 ADVICE_PATTERNS = (
     r"\bbuy this stock\b",
     r"\binvest in this\b",
@@ -110,6 +161,7 @@ def lint_pre_tts(ep: str, errors: list[str], warnings: list[str]) -> None:
 
 def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
     valid_fonts = parse_valid_nbe_fonts()
+    banned_clips, banned_pids = load_vault_bans()
     ep_dir = ROOT_DIR / "src" / "episodes" / ep
     if not ep_dir.exists():
         errors.append(f"Episode source directory missing: src/episodes/{ep}")
@@ -120,16 +172,19 @@ def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
         rel = fp.relative_to(ROOT_DIR).as_posix()
         txt = fp.read_text(encoding="utf-8", errors="ignore")
 
-        # 1. Banned B-roll clips (ignore comments!)
+        # 1. Banned B-roll clips & pixabay IDs (ignore comments!)
         code_no_comments = re.sub(r"//.*", "", txt)
         code_no_comments = re.sub(r"/\*.*?\*/", "", code_no_comments, flags=re.S)
-        for clip in BANNED_CLIPS:
+        for clip in sorted(banned_clips):
             if clip in code_no_comments:
                 msg = f"Banned clip '{clip}' referenced in {rel}"
                 if ep == "ep01":
                     warnings.append(f"[legacy-ep01] {msg}")
                 else:
                     errors.append(msg)
+        for pid in sorted(banned_pids):
+            if re.search(rf"\b{re.escape(pid)}\b", code_no_comments, re.I):
+                errors.append(f"Banned asset_vault ID '{pid}' referenced in {rel}")
 
         # 2. Valid NBE_FONTS keys
         for fk in sorted(set(re.findall(r"NBE_FONTS\.([A-Za-z_][A-Za-z0-9_]*)", code_no_comments))):
@@ -160,21 +215,42 @@ def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
             if words and ("startSec" not in words[0] or "endSec" not in words[0]):
                 errors.append(f"Timeline {tl_path.name} chapter {ch.get('id')} uses legacy word keys (require startSec/endSec)")
 
-    # 5. Visual Craft v4 diversity warnings & EP05+ 2D gold / bare-int B-roll gates
+    # 5. Visual Craft v4 diversity warnings & EP05+ 2D gold / bare-card / RedPen / B-roll gates
     ep_match = re.match(r"ep(\d+)$", ep)
     ep_num = int(ep_match.group(1)) if ep_match else 0
     if ep_num >= 5 and tsx_files:
         for fp in tsx_files:
             rel = fp.relative_to(ROOT_DIR).as_posix()
-            raw_lines = fp.read_text(encoding="utf-8", errors="ignore").splitlines()
+            raw_text = fp.read_text(encoding="utf-8", errors="ignore")
+            raw_lines = raw_text.splitlines()
             if "thumb" not in fp.name.lower():
                 for lineno, ln in enumerate(raw_lines, start=1):
                     if re.search(r"#(ffd43b|f5b800)\b", ln, re.I) and "highlightColor" not in ln:
                         errors.append(f"2D gold token prohibited in EP05+ ({rel}:{lineno}): {ln.strip()[:80]}")
+            code_clean = re.sub(r"/\*.*?\*/", "", re.sub(r"//.*", "", raw_text), flags=re.S)
             if "chapters" in fp.parts or "verticals" in fp.parts:
-                joined = "\n".join(raw_lines)
-                if not re.search(r"export\s+const\s+brollDurationFrames\s*=\s*\d+\s*;", joined):
+                if not re.search(r"export\s+const\s+brollDurationFrames\s*=\s*\d+\s*;", raw_text):
                     warnings.append(f"Missing bare-integer 'export const brollDurationFrames = <INT>;' in {rel}")
+                # Catch bare <HeroMetricCard beats with zero accompanying visual anchor
+                for hm in re.finditer(r"<HeroMetricCard\b", code_clean):
+                    win = _enclosing_sequence_window(code_clean, hm.start())
+                    if not VISUAL_ANCHOR_RE.search(win):
+                        ln_no = code_clean[: hm.start()].count("\n") + 1
+                        errors.append(f"Bare HeroMetricCard beat (no visual anchor in enclosing Sequence/beat) at {rel}:{ln_no}")
+            # Catch tight <RedPenWrap padY={<8}> causing stroke-over-text clipping (skip intentional x-strike)
+            for rp in re.finditer(r"<RedPenWrap\b[^>]*>", code_clean, re.S):
+                tag_src = rp.group(0)
+                if re.search(r'mode\s*=\s*["\']x-strike["\']', tag_src):
+                    continue
+                pm = re.search(r"\bpadY=\{(\d+)\}", tag_src)
+                if pm and int(pm.group(1)) < 8:
+                    pv = int(pm.group(1))
+                    ln_no = code_clean[: rp.start()].count("\n") + 1
+                    msg = f"RedPenWrap padY={pv} < 8 (risk of stroke-over-text clip) at {rel}:{ln_no}"
+                    if ep_num >= 7:
+                        errors.append(msg)
+                    else:
+                        warnings.append(f"[legacy-{ep}] {msg}")
         combined_code = "\n".join(fp.read_text(encoding="utf-8", errors="ignore") for fp in tsx_files)
         bar_uses = len(re.findall(r"<MarkerChart\b", combined_code))
         alt_charts = len(re.findall(r"<(MarkerLineChart|MarkerWaterfallChart|MarkerDonutChart|MarkerSplitBar|MarkerFlowDiagram)\b", combined_code))
@@ -183,18 +259,34 @@ def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
         if not re.search(r"(NBETransitions|TransitionSeries|BeatTransitionWrap|EvidenceHighlightCard)", combined_code):
             warnings.append("Visual diversity: no NBETransitions/TransitionSeries or EvidenceHighlightCard detected (EP05+ budget)")
 
-    # 6. B-roll manifest & active size ceiling
+    # 6. B-roll manifest, banned Pixabay IDs, freshness of broll_verify.jpg & active size ceiling
     broll_dir = ROOT_DIR / "public" / "media" / ep / "broll"
     manifest = broll_dir / "broll_manifest.json"
     vault_manifest = broll_dir / "vault_manifest.json"
     if not manifest.exists():
         warnings.append(f"Missing {manifest.relative_to(ROOT_DIR)}")
+    for meta_name in ("broll_manifest.json", "credits.json"):
+        meta_fp = broll_dir / meta_name
+        if meta_fp.exists():
+            meta_txt = meta_fp.read_text(encoding="utf-8", errors="ignore").lower()
+            for pid in sorted(banned_pids):
+                num_only = pid.replace("pixabay_", "")
+                if pid in meta_txt or (num_only.isdigit() and re.search(rf'"id"\s*:\s*"?{num_only}"?\b', meta_txt)):
+                    errors.append(f"Banned Pixabay ID '{pid}' found in {meta_fp.relative_to(ROOT_DIR).as_posix()}")
     if not vault_manifest.exists() and broll_dir.exists():
-        total_mb = sum(p.stat().st_size for p in broll_dir.glob("*.mp4")) / (1024 * 1024)
+        mp4s = list(broll_dir.glob("*.mp4"))
+        total_mb = sum(p.stat().st_size for p in mp4s) / (1024 * 1024)
         if total_mb > 45.0:
             errors.append(f"Active B-roll exceeds 45 MB cap: {total_mb:.2f} MB in {broll_dir.relative_to(ROOT_DIR)}")
         elif total_mb > 40.0:
             warnings.append(f"Active B-roll nearing 40 MB target: {total_mb:.2f} MB")
+        if mp4s:
+            verify_jpg = ROOT_DIR / "out" / f"{ep}_broll_verify.jpg"
+            newest_mp4 = max(p.stat().st_mtime for p in mp4s)
+            if not verify_jpg.exists():
+                warnings.append(f"Missing {verify_jpg.relative_to(ROOT_DIR)} (generate full-res B-roll screening sheet before Gate B)")
+            elif verify_jpg.stat().st_mtime < newest_mp4:
+                errors.append(f"Stale {verify_jpg.relative_to(ROOT_DIR)} (older than newest MP4 in {broll_dir.relative_to(ROOT_DIR)}) — regenerate after swapping clips")
 
 
 def main() -> None:

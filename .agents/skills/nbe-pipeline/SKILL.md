@@ -35,7 +35,7 @@ description: Production playbook v3 for Not Boring Economics — Market-First hi
 - `py scripts/episode_timer.py mark --episode epXX --phase script_vo`.
 - Draft **both** 16:9 chapters (`data/<ep>_chapters.json`, `1,900–2,800` words) and 9:16 vertical pack (`data/<ep>_verticals.json`, `1 Teaser + 2 Standalone Shorts`, `100–175` words each) in one pass using `.agents/skills/nbe-yt-hooks/hooks.json`.
 - Run static gate: `py scripts/pre_flight_lint.py --episode epXX --pre-tts` (checks UTF-8 BOM, word counts, zero financial-advice phrases).
-- Synthesize all VO via `scripts/gemini_tts_pool.py` (ONE locked voice `Puck`, `gemini-3.8-flash-tts`), polish via `scripts/tts_polish.py`, **LISTEN to every WAV/MP3 via `read_file`**, extract word timestamps (`startSec`/`endSec` via `scripts/word_timestamps.py`), and generate dual EN+ID subtitles via `scripts/srt_exporter.py` (`gemini-3.8-flash` default chain).
+- Synthesize all VO via `scripts/gemini_tts_pool.py` (STRICT single locked voice `Puck`, `gemini-3.8-flash-tts`; zero fallback to `edge-tts` or `gemini-3.8-flash-lite-tts` — if all keys exhaust, STOP, keep cached WAVs, release lock, and wait for the `15:00 WIB / 00:00 PST` daily reset), polish via `scripts/tts_polish.py`, **LISTEN to every WAV/MP3 via `read_file`**, extract word timestamps (`startSec`/`endSec` via `scripts/word_timestamps.py`), and generate subtitles via `scripts/srt_exporter.py` (`gemini-3.8-flash` default chain).
 
 ### Step 3 — Asset Vault Reuse & Screened Daylight B-Roll (`<= 40 MB`)
 - `py scripts/episode_timer.py mark --episode epXX --phase broll`.

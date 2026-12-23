@@ -1,12 +1,14 @@
-"""Not Boring Economics — 8-Account Rotated Gemini TTS + Edge-TTS Fallback Audio Engine.
+"""Not Boring Economics — Multi-Account Rotated Gemini TTS (Strict Single-Voice Lock).
 
 Loads API keys strictly from local untracked `.env` (`GEMINI_API_KEYS`),
 rotates across accounts on 429 / RESOURCE_EXHAUSTED, tracks per-key cooldown state
-in `out/tts_quota_state.json`, and falls back seamlessly to `edge-tts` if all keys
-exhaust or are unavailable.
+in `out/tts_quota_state.json`, and enforces NBE's locked narrator identity
+(`Puck` on `gemini-3.8-flash-tts`) — failing closed with `DailyQuotaExhaustedError`
+so the producer waits for the 15:00 WIB / 00:00 PST daily reset instead of switching
+to `edge-tts` or `gemini-3.8-flash-lite-tts`.
 
-Also supports `gemini-transcribe-1` verbatim word-level timestamp alignment with
-deterministic weighted fallback, plus radio/bandpass filtering for archival quotes.
+Also supports acoustic word-level alignment (faster-whisper -> NumPy VAD -> weighted)
+plus radio/bandpass filtering for archival quotes.
 """
 
 from __future__ import annotations
@@ -34,6 +36,22 @@ QUOTA_STATE_PATH = OUT_DIR / "tts_quota_state.json"
 QUOTA_LOCK_PATH = OUT_DIR / "tts_quota_state.lock"
 SAMPLE_RATE = 48000
 FPS = 30
+LOCKED_NBE_VOICE = "Puck"
+LOCKED_NBE_TTS_MODEL = "gemini-3.8-flash-tts"
+
+
+class DailyQuotaExhaustedError(RuntimeError):
+    """Raised when all Gemini TTS keys are exhausted under strict single-voice lock."""
+
+
+def _reset_countdown_str(now_utc: dt.datetime | None = None) -> str:
+    """Time remaining until next 00:00 PST (08:00 UTC / 15:00 WIB) daily quota reset."""
+    now = now_utc or dt.datetime.now(dt.timezone.utc)
+    reset_utc = now.replace(hour=8, minute=0, second=0, microsecond=0)
+    if reset_utc <= now:
+        reset_utc += dt.timedelta(days=1)
+    mins = max(1, int((reset_utc - now).total_seconds() // 60))
+    return f"{mins // 60}h {mins % 60}m"
 
 load_dotenv(ROOT_DIR / ".env")
 
@@ -140,8 +158,12 @@ def get_quota_summary(rpd_per_key: int = 10, calls_per_episode: int = 15) -> dic
     return {
         "pacificDate": state.get("date", _today_pacific()),
         "dailyResetWib": "15:00 WIB (00:00 PST)",
-        "primaryModel": os.getenv("GEMINI_TTS_MODEL", "gemini-3.8-flash-tts"),
-        "fallbackModel": os.getenv("GEMINI_TTS_FALLBACK_MODEL", "gemini-3.8-flash-lite-tts"),
+        "resetIn": _reset_countdown_str(),
+        "lockedVoice": LOCKED_NBE_VOICE,
+        "strictSingleVoice": True,
+        "edgeFallbackAllowed": False,
+        "primaryModel": os.getenv("GEMINI_TTS_MODEL", LOCKED_NBE_TTS_MODEL),
+        "fallbackModel": None,
         "totalKeys": len(keys),
         "rpdAssumptionPerKey": rpd_per_key,
         "callsPerEpisode": calls_per_episode,
@@ -817,17 +839,24 @@ def synthesize_segment(
     text: str,
     dst_wav: Path,
     speaker: str = "narrator",
-    voice: str = "Charon",
+    voice: str = LOCKED_NBE_VOICE,
     style: str = "Warm, authoritative US documentary narrator with clear, measured investigative pacing",
     archival_filter: bool = False,
     prefer_gemini: bool = True,
+    strict_single_voice: bool = True,
 ) -> dict[str, Any]:
-    """Synthesize a paragraph/segment using 8-account Gemini TTS rotation, falling back to edge-tts."""
+    """Synthesize a segment via multi-account Gemini TTS rotation (strict Puck lock by default)."""
+    if strict_single_voice and voice != LOCKED_NBE_VOICE:
+        raise ValueError(
+            f"NBE voice is hard-locked to '{LOCKED_NBE_VOICE}' (got '{voice}'). "
+            "Do not change narrator voice identity."
+        )
     clean_text, beat_markers = parse_beat_markers(text)
     dst_wav.parent.mkdir(parents=True, exist_ok=True)
     keys = _load_keys()
-    primary_model = os.getenv("GEMINI_TTS_MODEL", "gemini-3.8-flash-tts")
+    primary_model = os.getenv("GEMINI_TTS_MODEL", LOCKED_NBE_TTS_MODEL)
     secondary_model = os.getenv("GEMINI_TTS_FALLBACK_MODEL", "gemini-3.8-flash-lite-tts")
+    models_to_try = (primary_model,) if strict_single_voice else (primary_model, secondary_model)
     state = _load_quota_state()
 
     last_errors: list[str] = []
@@ -835,7 +864,7 @@ def synthesize_segment(
         modes_to_try = [state["vertex_mode"]] if state.get("vertex_mode") is not None else [False, True]
         start_idx = int(state.get("rr_index", 0)) % len(keys)
         ordered_indices = [(start_idx + offset) % len(keys) for offset in range(len(keys))]
-        for model in (primary_model, secondary_model):
+        for model in models_to_try:
             is_primary = model == primary_model
             for idx in ordered_indices:
                 api_key = keys[idx]
@@ -899,7 +928,15 @@ def synthesize_segment(
                         if "api key not valid" in low or "invalid_argument" in low or "permission_denied" in low:
                             continue
 
-    # Automatic edge-tts fallback
+    if strict_single_voice:
+        raise DailyQuotaExhaustedError(
+            f"All {len(keys)} Gemini TTS keys exhausted on locked voice '{LOCKED_NBE_VOICE}' ({primary_model}). "
+            f"STOP and wait for daily quota reset at 15:00 WIB / 00:00 PST (in ~{_reset_countdown_str()}). "
+            f"Cached WAVs in out/ are preserved; NEVER switch voice or fall back to edge-tts. "
+            f"Errors: {last_errors[:4]}"
+        )
+
+    # Automatic edge-tts fallback (only when caller explicitly passes strict_single_voice=False)
     edge_voice = (
         os.getenv("EDGE_TTS_ARCHIVAL_VOICE", "en-US-BrianMultilingualNeural")
         if archival_filter
@@ -978,7 +1015,7 @@ def self_test() -> None:
         text="Ninety-nine percent of the global internet does not travel through satellites in space. It runs through cables the width of a garden hose, eight kilometers beneath the ocean.",
         dst_wav=test_wav,
         speaker="narrator",
-        voice="Charon",
+        voice=LOCKED_NBE_VOICE,
     )
     elapsed = round(time.perf_counter() - t0, 2)
     print(
