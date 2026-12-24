@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep10",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep10",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep10",
+  "assetName": "ep10_broll_vault.tar.gz",
+  "archiveBytes": 40308797,
+  "archiveSha256": "407b32e0c8e59a5be089688e7d0b388e386b74104ac23d38060519c3ebba9536",
+  "rawTotalBytes": 40317401,
+  "clipCount": 12,
+  "archivedUtc": "2026-12-24T07:30:54Z",
+  "restoreCommand": "py scripts/archive_episode_media.py restore --episode ep10",
+  "files": [
+    {
+      "name": "broll_01_cash_hands.mp4",
+      "bytes": 2297428,
+      "sha256": "97351d05f690fd334979a65b7eaa8f45454c2599baf7d8b9b062268111462c4c"
+    },
+    {
+      "name": "broll_02_hundred_bills.mp4",
+      "bytes": 3300816,
+      "sha256": "d11e29df181643e1671220eb4b269cb0968dd958cca3d0ecd4331eb18a80e7d2"
+    },
+    {
+      "name": "broll_03_bakery_bread.mp4",
+      "bytes": 2334496,
+      "sha256": "5f1a4dc67aa841feb609368f38414ce89bb28dd21d521be879e7fd302fa8aa9f"
+    },
+    {
+      "name": "broll_04_wheat_harvest.mp4",
+      "bytes": 5397932,
+      "sha256": "edb0cb24aab6f5bce3a0f375c678c7114c32c67643dc30e36abb5d100e9f0cb1"
+    },
+    {
+      "name": "broll_05_austria_alpine.mp4",
+      "bytes": 3641580,
+      "sha256": "70ed7f44d6140f487810eaa033090a05533ce480fd60ec6803fc99380d51d1ff"
+    },
+    {
+      "name": "broll_06_brass_clocks.mp4",
+      "bytes": 2017790,
+      "sha256": "9460e87e92325acd98b0f6581980d98c25334c5e7165479b4198b4ab8b822da7"
+    },
+    {
+      "name": "broll_07_road_paving.mp4",
+      "bytes": 6511433,
+      "sha256": "a6f2ce3c5fa4adb0af6db371771cd64785121fc9b24dc1e44b60c55e40eebc6d"
+    },
+    {
+      "name": "broll_08_stone_paving.mp4",
+      "bytes": 2461477,
+      "sha256": "77a9c600eef40d8bcdbf215907bce31a29f21daea04ff7bed2410d5a336d6bfc"
+    },
+    {
+      "name": "broll_09_bank_colonnade.mp4",
+      "bytes": 3545842,
+      "sha256": "307008d1b2bbc527c2c359110ac01d88fa2c42ec524268c99cfcd3f95c0dd02e"
+    },
+    {
+      "name": "broll_10_mobile_voucher.mp4",
+      "bytes": 3947706,
+      "sha256": "f13245fdfe02cd2c5ef9d3d7143f5d21520f7e03295ad1a5703be01b753a0a61"
+    },
+    {
+      "name": "broll_11_euro_cash.mp4",
+      "bytes": 1641528,
+      "sha256": "6e50ca9ef34de51144cac5f6b333c2ad5749318dbe5ae762836b5efbce25da6b"
+    },
+    {
+      "name": "broll_12_small_bills_wallet.mp4",
+      "bytes": 3219373,
+      "sha256": "684f341e2a3223c7ca0b209bbc5e6904dd81a9f881ee71bc8e85b6628cae303c"
+    }
+  ]
+}

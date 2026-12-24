@@ -1099,6 +1099,15 @@
         },
         "topBottleneck": "stills_qa (42.2m incl. VM restart during initial stills batch + Gate B R1+R2 + Hallstatt B-roll swap) + cloud_render (23.3m ALL-TIME RECORD: Ch05 3D 12m57s, master-16x9 8m10s, master-teasers 1m51s)",
         "upgradeApplied": "Promoted StampScripDecayCard to src/components/nbe/ (Gate B R2 96/100 ALL-TIME RECORD, PROMOTE); parameterized DoctrineAuditDossier treatiseBadge/filingBadge + lifted verdict stamp; replaced hollow ComparisonScaleBoard boxes with solid Ink/Red tiles & clamped rightCutoutSrc height; snapped VerticalFullBleedBroll frame-0 opacity; banned pixabay_181518 (Hallstatt Hotel Gruner Baum); achieved 23.3m cloud render record via compact 63s Ch05 3D"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 38.45,
+        "archiveMb": 38.44,
+        "clipCount": 12,
+        "releaseTag": "asset-vault-ep10",
+        "archiveSha256": "407b32e0c8e59a5be089688e7d0b388e386b74104ac23d38060519c3ebba9536",
+        "archivedUtc": "2026-12-24T07:30:54Z"
       }
     }
   ],
