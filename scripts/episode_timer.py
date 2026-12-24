@@ -70,6 +70,20 @@ def _close_active_phase(state: dict[str, Any], at_utc: str) -> None:
         phases[cur] = round(float(phases.get(cur, 0.0)) + elapsed, 1)
 
 
+def _close_open_pause(state: dict[str, Any], at_utc: str) -> float:
+    paused_at = state.get("pausedUtc")
+    if not paused_at:
+        return 0.0
+    delta = minutes_between(paused_at, at_utc)
+    state["pausedMinutes"] = round(float(state.get("pausedMinutes", 0.0)) + delta, 1)
+    pauses = state.setdefault("pauses", [])
+    if pauses and pauses[-1].get("resumedUtc") is None:
+        pauses[-1]["resumedUtc"] = at_utc
+        pauses[-1]["minutes"] = delta
+    state["pausedUtc"] = None
+    return delta
+
+
 def start_timer(episode: str, started_utc: str | None = None, state_path: Path | None = None, force: bool = False) -> dict[str, Any]:
     ep_low, _ = canonical_episode(episode)
     path = state_path or default_state_path(ep_low)
@@ -77,7 +91,7 @@ def start_timer(episode: str, started_utc: str | None = None, state_path: Path |
         return json.loads(path.read_text(encoding="utf-8"))
     now = started_utc or utc_now_iso()
     state: dict[str, Any] = {
-        "schemaVersion": 1,
+        "schemaVersion": 2,
         "episode": ep_low,
         "startedUtc": now,
         "dispatchedUtc": None,
@@ -85,9 +99,58 @@ def start_timer(episode: str, started_utc: str | None = None, state_path: Path |
         "completedUtc": None,
         "currentPhase": "bootstrap",
         "currentPhaseStartedUtc": now,
+        "pausedUtc": None,
+        "pausedPhase": None,
+        "pausedMinutes": 0.0,
+        "pauses": [],
         "phases": {},
     }
     path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(state, indent=2) + "\n", encoding="utf-8")
+    return state
+
+
+def pause_timer(
+    episode: str,
+    at_utc: str | None = None,
+    reason: str = "",
+    state_path: Path | None = None,
+) -> dict[str, Any]:
+    ep_low, _ = canonical_episode(episode)
+    path = state_path or default_state_path(ep_low)
+    if not path.exists():
+        raise FileNotFoundError(f"Timing state file not found: {path}. Run 'start' first.")
+    now = at_utc or utc_now_iso()
+    state = json.loads(path.read_text(encoding="utf-8"))
+    if state.get("pausedUtc"):
+        return state
+    _close_active_phase(state, now)
+    state["pausedPhase"] = state.get("currentPhase")
+    state["currentPhase"] = None
+    state["currentPhaseStartedUtc"] = None
+    state["pausedUtc"] = now
+    state.setdefault("pauses", []).append({"pausedUtc": now, "resumedUtc": None, "reason": reason})
+    path.write_text(json.dumps(state, indent=2) + "\n", encoding="utf-8")
+    return state
+
+
+def resume_timer(
+    episode: str,
+    at_utc: str | None = None,
+    phase: str | None = None,
+    state_path: Path | None = None,
+) -> dict[str, Any]:
+    ep_low, _ = canonical_episode(episode)
+    path = state_path or default_state_path(ep_low)
+    if not path.exists():
+        raise FileNotFoundError(f"Timing state file not found: {path}. Run 'start' first.")
+    now = at_utc or utc_now_iso()
+    state = json.loads(path.read_text(encoding="utf-8"))
+    _close_open_pause(state, now)
+    restored = phase or state.get("pausedPhase") or state.get("currentPhase") or "stills_qa"
+    state["pausedPhase"] = None
+    state["currentPhase"] = restored
+    state["currentPhaseStartedUtc"] = now
     path.write_text(json.dumps(state, indent=2) + "\n", encoding="utf-8")
     return state
 
@@ -97,6 +160,9 @@ def mark_phase(episode: str, phase: str, at_utc: str | None = None, state_path: 
     path = state_path or default_state_path(ep_low)
     now = at_utc or utc_now_iso()
     state = json.loads(path.read_text(encoding="utf-8")) if path.exists() else start_timer(ep_low, started_utc=now, state_path=path)
+    if state.get("pausedUtc"):
+        _close_open_pause(state, now)
+        state["pausedPhase"] = None
     _close_active_phase(state, now)
     if phase == "cloud_dispatch":
         state["dispatchedUtc"] = now
@@ -119,7 +185,7 @@ def find_prev_cycle_minutes(registry: dict[str, Any], current_ep: str) -> tuple[
         if ep.get("id") == ep_low:
             break
         pt = ep.get("productionTiming") or {}
-        tot = pt.get("combinedCycleMinutes") or pt.get("totalCycleMinutes")
+        tot = pt.get("activeCycleMinutes") or pt.get("combinedCycleMinutes") or pt.get("totalCycleMinutes")
         if isinstance(tot, (int, float)) and tot > 0:
             prev_id = str(ep.get("id"))
             prev_min = float(tot)
@@ -132,6 +198,7 @@ def finish_timer(
     state_path: Path | None = None,
     completed_utc: str | None = None,
     cloud_sec: float | None = None,
+    idle_min: float = 0.0,
     tempo_median: float | None = None,
     lufs: float | None = None,
     true_peak: float | None = None,
@@ -146,6 +213,9 @@ def finish_timer(
         raise FileNotFoundError(f"Timing state file not found: {path}. Run 'start' first.")
     state = json.loads(path.read_text(encoding="utf-8"))
     now = completed_utc or utc_now_iso()
+    if state.get("pausedUtc"):
+        _close_open_pause(state, now)
+        state["pausedPhase"] = None
     _close_active_phase(state, now)
     state["completedUtc"] = now
     state["currentPhase"] = None
@@ -155,6 +225,8 @@ def finish_timer(
     dispatched = state.get("dispatchedUtc")
     cloud_done = state.get("cloudDoneUtc")
     total_min = minutes_between(started, now)
+    paused_min = round(float(state.get("pausedMinutes", 0.0)) + max(0.0, float(idle_min or 0.0)), 1)
+    active_min = round(max(0.0, total_min - paused_min), 1)
     phases = dict(state.get("phases") or {})
 
     if cloud_sec is not None and cloud_sec >= 0:
@@ -182,7 +254,7 @@ def finish_timer(
     if reg_path.exists():
         prev_ep, prev_min = find_prev_cycle_minutes(json.loads(reg_path.read_text(encoding="utf-8")), ep_low)
 
-    delta_vs_prev = round(total_min - prev_min, 1) if prev_min is not None else None
+    delta_vs_prev = round(active_min - prev_min, 1) if prev_min is not None else None
     if not top_bottleneck and phases:
         non_cloud = [(k, v) for k, v in phases.items() if k not in ("cloudRender", "cloud_render")]
         if non_cloud:
@@ -191,11 +263,13 @@ def finish_timer(
 
     timing: dict[str, Any] = {
         "track": track,
-        "pipelineVersion": "v3.0",
+        "pipelineVersion": "v4.2",
         "startedUtc": started,
         "dispatchedUtc": dispatched,
         "completedUtc": now,
         "totalCycleMinutes": total_min,
+        "pausedMinutes": paused_min,
+        "activeCycleMinutes": active_min,
         "preProdMinutes": pre_prod_min,
         "cloudRenderMinutes": cloud_min,
         "proofQaMinutes": proof_qa_min,
@@ -257,51 +331,74 @@ def finish_timer(
 
     ref = f" vs {prev_ep.upper()}" if prev_ep else ""
     d_str = f" | Delta: {delta_vs_prev:+.1f}m{ref}" if delta_vs_prev is not None else ""
+    pause_str = f" | Active: {active_min}m (Paused: {paused_min}m)" if paused_min > 0 else ""
     return {
         "episode": ep_low,
-        "summary": f"Total: {total_min}m (Pre {pre_prod_min}m | Cloud {cloud_min}m | QA {proof_qa_min}m){d_str}",
+        "summary": f"Total: {total_min}m{pause_str} (Pre {pre_prod_min}m | Cloud {cloud_min}m | QA {proof_qa_min}m){d_str}",
         "productionTiming": timing,
         "applied": {"updated": updated, "skipped": skipped},
     }
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="NBE v3 Episode Production-Duration Telemetry CLI")
+    ap = argparse.ArgumentParser(description="NBE v4.2 Episode Production-Duration Telemetry CLI")
     sub = ap.add_subparsers(dest="cmd", required=True)
 
     p_s = sub.add_parser("start")
     p_s.add_argument("--episode", required=True)
     p_s.add_argument("--started-utc", default="")
+    p_s.add_argument("--state", type=Path, default=None)
     p_s.add_argument("--force", action="store_true")
 
     p_m = sub.add_parser("mark")
     p_m.add_argument("--episode", required=True)
     p_m.add_argument("--phase", required=True, help=f"Standard phases: {', '.join(VALID_PHASES)}")
     p_m.add_argument("--at-utc", default="")
+    p_m.add_argument("--state", type=Path, default=None)
+
+    p_p = sub.add_parser("pause")
+    p_p.add_argument("--episode", required=True)
+    p_p.add_argument("--at-utc", default="")
+    p_p.add_argument("--reason", default="")
+    p_p.add_argument("--state", type=Path, default=None)
+
+    p_r = sub.add_parser("resume")
+    p_r.add_argument("--episode", required=True)
+    p_r.add_argument("--at-utc", default="")
+    p_r.add_argument("--phase", default="")
+    p_r.add_argument("--state", type=Path, default=None)
 
     p_f = sub.add_parser("finish")
     p_f.add_argument("--episode", required=True)
     p_f.add_argument("--completed-utc", default="")
     p_f.add_argument("--cloud-sec", type=float, default=None)
+    p_f.add_argument("--idle-min", type=float, default=0.0)
     p_f.add_argument("--tempo-median", type=float, default=None)
     p_f.add_argument("--lufs", type=float, default=None)
     p_f.add_argument("--true-peak", type=float, default=None)
     p_f.add_argument("--top-bottleneck", default="")
     p_f.add_argument("--upgrade-note", default="")
     p_f.add_argument("--track", default="16:9+9:16 Unified")
+    p_f.add_argument("--state", type=Path, default=None)
     p_f.add_argument("--apply", action="store_true")
 
     args = ap.parse_args()
     try:
         if args.cmd == "start":
-            print(json.dumps(start_timer(args.episode, started_utc=args.started_utc or None, force=args.force), indent=2))
+            print(json.dumps(start_timer(args.episode, started_utc=args.started_utc or None, state_path=args.state, force=args.force), indent=2))
         elif args.cmd == "mark":
-            print(json.dumps(mark_phase(args.episode, args.phase, at_utc=args.at_utc or None), indent=2))
+            print(json.dumps(mark_phase(args.episode, args.phase, at_utc=args.at_utc or None, state_path=args.state), indent=2))
+        elif args.cmd == "pause":
+            print(json.dumps(pause_timer(args.episode, at_utc=args.at_utc or None, reason=args.reason, state_path=args.state), indent=2))
+        elif args.cmd == "resume":
+            print(json.dumps(resume_timer(args.episode, at_utc=args.at_utc or None, phase=args.phase or None, state_path=args.state), indent=2))
         else:
             res = finish_timer(
                 args.episode,
+                state_path=args.state,
                 completed_utc=args.completed_utc or None,
                 cloud_sec=args.cloud_sec,
+                idle_min=args.idle_min,
                 tempo_median=args.tempo_median,
                 lufs=args.lufs,
                 true_peak=args.true_peak,

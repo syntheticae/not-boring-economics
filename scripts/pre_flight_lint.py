@@ -261,6 +261,31 @@ def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
                         errors.append(msg)
                     else:
                         warnings.append(f"[legacy-{ep}] {msg}")
+            # Catch multi-word / long-string <RedPenWrap mode="circle"> (use underline/highlighter instead; 0 false positives on dynamic {expr})
+            for rpm in re.finditer(r"<RedPenWrap\b([^>]*)>(.*?)</RedPenWrap>", code_clean, re.S):
+                attrs, inner = rpm.group(1), rpm.group(2)
+                mode_m = re.search(r'\bmode\s*=\s*["\']([^"\']+)["\']', attrs)
+                mode_val = mode_m.group(1).strip().lower() if mode_m else "circle"
+                if mode_val != "circle":
+                    continue
+                # Strip nested JSX tags & dynamic {expr} so only static literal text is measured
+                no_tags = re.sub(r"<[^>]+>", " ", inner)
+                no_expr = re.sub(r"\{[^{}]*\}", " ", no_tags)
+                literal = " ".join(no_expr.split())
+                if not literal:
+                    continue
+                word_cnt = len(re.findall(r"[A-Za-z]{2,}", literal))
+                if len(literal) > 18 or word_cnt >= 3:
+                    ln_no = code_clean[: rpm.start()].count("\n") + 1
+                    msg = (
+                        f"RedPenWrap mode='circle' wraps long/multi-word text "
+                        f"({len(literal)} chars, {word_cnt} words: '{literal[:32]}') at {rel}:{ln_no} "
+                        f"— use mode='underline' or mode='highlighter'"
+                    )
+                    if ep_num >= 8:
+                        errors.append(msg)
+                    else:
+                        warnings.append(f"[legacy-{ep}] {msg}")
         combined_code = "\n".join(fp.read_text(encoding="utf-8", errors="ignore") for fp in tsx_files)
         bar_uses = len(re.findall(r"<MarkerChart\b", combined_code))
         alt_charts = len(re.findall(r"<(MarkerLineChart|MarkerWaterfallChart|MarkerDonutChart|MarkerSplitBar|MarkerFlowDiagram)\b", combined_code))

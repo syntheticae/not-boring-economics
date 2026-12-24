@@ -34,18 +34,21 @@ No single agent may invent, build, **and** approve its own visual work. Separate
 - Executes the assigned **Primary Evidence Track** (`Track 1`: SEC 10-K, `Track 2`: official macro/institutional/academic archives, or `Track 3`: formal mechanism + empirical baseline), enforces any `yppGuardrail` (zero dark cells, war footage, medical gore, or partisan framing), builds script, `Puck` VO + `read_file` audio QA, screened daylight B-roll, direct Nano Banana thumbnail, TSX chapters/verticals, and prototypes the `1` `innovationBet` (verify isolated still before spreading across chapters).
 - **FORBIDDEN** from self-approving thumbnails (`--install`) or cloud dispatch without passing Blind Critic Gate A and Gate B.
 
-### Role 3 — Fresh-Context Blind Adversarial Critic
-Always invoke via **`invoke_subagent`** with `TypeName: "research"`, `Model: "inherit"` (read-only sandbox, **zero Builder chat history, zero Builder reasoning or excuses**).
+### Role 3 — Fresh-Context Blind Adversarial Critic (Hybrid 1C — v4.2)
+Always invoke via **`invoke_subagent`** with `TypeName: "research"` (read-only sandbox, **zero Builder chat history, zero Builder reasoning or excuses**):
+- **Gate A (Thumbnail)** & **Gate B R1 (Full Grid + R&D Verdict):** **`Model: "inherit"`** (maximum editorial rigor) with a **hard VISUAL-ONLY scope ban** (never read `.tsx`/`.ts` source files!).
+- **Gate B R2 / R3 (Delta Re-Check ONLY):** **`Model: "flash"`** (fast verification of R1's concrete fix checklist on updated contact sheets + lint/luma reports).
 
 #### Gate A — Early Packaging & Thumbnail Blind Critic (BEFORE TSX Assembly)
-Run right after Nano Banana generation + `scripts/qa_thumbnail.py`. Pass **ONLY**:
-- Exact video `title` + `thumbText` string
-- Raw paths: `1280x720`, `160x90`, and `safe_check` PNGs
-- Last 3 shipped thumbnails (`Final/Episode */Ep*_Thumb*.png`)
-- `studio-brain/references/taste_anchor_board.jpg`
+1. **Parallel 2-Candidate R1 Generation:** In R1, generate **2 contrasting Nano Banana concepts in parallel** (distinct composition/lighting emphasis within the assigned family — can run concurrently during primary source research), run `scripts/qa_thumbnail.py` on both, discard the weaker candidate locally, and pass **ONLY the stronger clean candidate** to Gate A R1 (`Model: "inherit"`).
+2. Pass **ONLY**:
+   - Exact video `title` + `thumbText` string
+   - Raw paths: `1280x720`, `160x90`, and `safe_check` PNGs
+   - Last 3 shipped thumbnails (`Final/Episode */Ep*_Thumb*.png`)
+   - `studio-brain/references/taste_anchor_board.jpg`
 
 Paste this adversarial framing verbatim:
-> *"Adversarial Gate A packaging audit. Assume the designer shipped AI slop. Find every reason a viewer scrolls past on mobile. Do NOT validate or summarize. Check all 5 binary VETO rules and compare honestly against taste_anchor_board.jpg and the previous 3 thumbnails."*
+> *"Adversarial Gate A packaging audit (VISUAL-ONLY — do not read code files). Assume the designer shipped AI slop. Find every reason a viewer scrolls past on mobile. Do NOT validate or summarize. Check all 5 binary VETO rules and compare honestly against taste_anchor_board.jpg and the previous 3 thumbnails."*
 
 **5 Hard Binary VETO Rules** (any `true` forces `"verdict": "VETO"`):
 1. **AI Slop / Chaos:** Messy floating collage, unanchored floating dollar rings/PCB scraps, neon CGI glow, or plastic clipart.
@@ -61,19 +64,23 @@ Required strict JSON reply:
 Max **2 forced regenerations** per episode (3 rounds total). **Autonomous Round-3 Tiebreaker (Zero AFK Deadlock):** If Round 3 still receives `VETO`, separate **Hard Objective Blockers** (gibberish/misspelled glyphs, `> 0%` title-word overlap, bottom-right `140×44` timestamp collision, cropped hero silhouette failing `< 0.2s` read, blatant AI slop/neon glow) from **Subjective / Oscillating Taste** (background vibe preferences, minor micro-copy opinions, conflicting R1–R3 notes). If **0 Hard Objective Blockers** remain across your candidates, **DO NOT pause or ask the user** — autonomously pick the highest-scoring / strongest clean candidate across R1–R3, run `--install`, log the tiebreaker transparently in `evolution-log.md`, and keep producing. Only hard-block and pause if an unrecoverable objective blocker or quota/credentials outage occurs.
 
 #### Gate B — Pre-Render Craft & R&D Promotion Blind Critic (AFTER Stills QA, BEFORE Cloud Dispatch)
-**Prerequisite:** `python3 scripts/pre_flight_lint.py --episode <epXX> --pre-still` **MUST exit `0`** (0 banned IDs, 0 bare `HeroMetricCard` beats, 0 tight `<RedPenWrap padY<8>`, fresh `broll_verify.jpg`) before invoking Gate B R1.
+**Prerequisite:** `python3 scripts/pre_flight_lint.py --episode <epXX> --pre-still` **MUST exit `0`** (0 banned IDs, 0 bare `HeroMetricCard` beats, 0 tight `<RedPenWrap padY<8>`, 0 multi-word `<RedPenWrap mode="circle">` on EP08+, fresh `broll_verify.jpg`) before invoking Gate B R1.
 
-Builder saves `pre_flight_lint.py` + `audit_nbe_pacing.py` stdout to `out/<epXX>_lint_report.txt` and renders stills with `python3 scripts/render_episode_stills.py --episode <epXX> --build`. Pass **ONLY**:
+Builder saves `pre_flight_lint.py` + `audit_nbe_pacing.py` stdout to `out/<epXX>_lint_report.txt` and renders stills with `python3 scripts/render_episode_stills.py --episode <epXX> --build` (persistent-browser `scripts/render_stills_batch.mjs`). Pass **ONLY**:
 - `chapters_grid.png`, `teasers_grid.png`, and the isolated `innovationBet` still
 - `out/<epXX>_lint_report.txt` and `luma_report.json`
 - `out/<epXX>_rnd_brief.json` (contract only — strip Builder notes)
 - Latest `N-1` row of `.agents/skills/nbe-pipeline/references/evolution-log.md`
+- *(On R2/R3 delta re-check ONLY: also pass the R1 `autoFails`/`fixes` checklist so `Model: "flash"` verifies every requested fix.)*
+
+Paste this **VISUAL-ONLY** constraint verbatim into every Gate B prompt:
+> *"VISUAL-ONLY adversarial craft audit. Inspect ONLY the provided PNG contact sheets (`chapters_grid.png`, `teasers_grid.png`, `innovation_bet_isolated.png`), `lint_report.txt`, `luma_report.json`, `rnd_brief.json`, and the `N-1` row of `evolution-log.md`. **FORBIDDEN: DO NOT open, search, or read any `.tsx` or `.ts` source files** — static lint and TypeScript checks are already verified."*
 
 Pass Bar: **`score >= 90/100` AND `0` Auto-Fails** (0 plain text-only slides, `>= 3` distinct hand-drawn chart types on EP05+, 0 clipped labels / foreign signage, 0 `N-1` defect recurrences).
 
-**Round Cap, Delta Re-Render & Autonomous Round-3 Tiebreaker (Max 2 Forced Rebuilds = 3 Rounds Total):**
-- Batch **100%** of Critic findings into ONE fix pass per round (never fix 1 item at a time).
-- On **R2 / R3**, re-render **ONLY changed clips** via `python3 scripts/render_episode_stills.py --episode <epXX> --only <changed_clips> --build` (never re-render untouched chapters unless a shared component changed).
+**Round Cap, Hybrid Model Split, Delta Re-Render & Autonomous Round-3 Tiebreaker (Max 2 Forced Rebuilds = 3 Rounds Total):**
+- **R1 (`Model: "inherit"`):** Full adversarial audit + R&D verdict (`PROMOTE | EPISODE_ONLY | KILL`).
+- **R2 / R3 (`Model: "flash"`):** Delta re-check verifying every fix from R1's list; batch **100%** of findings into ONE fix pass per round and re-render **ONLY changed clips** via `python3 scripts/render_episode_stills.py --episode <epXX> --only <changed_clips> --build` (`--only` automatically refreshes matching `--extra` stills; run full rebuild only if a shared component changed).
 - If **R3** scores **`>= 86/100` with `0` Auto-Fails** (minor polish only), proceed to cloud dispatch and log residual polish to `evolution-log.md`.
 - **Autonomous Round-3 Tiebreaker (Zero AFK Deadlock):** If R3 still returns `VETO` ONLY on subjective/oscillating polish while **0 Hard Objective Blockers** remain (`pre_flight_lint.py --pre-still` exit `0`, `tsc` exit `0`, `allDioramaGe165 = true`, `0` foreign signage, `0` hard text clipping/overlap, `0` 2D-gold or stale template leaks), **DO NOT stall asking the user** — autonomously ship to cloud dispatch, honor any `KILL` verdict by swapping out the prototype, and log the tiebreaker + residual polish transparently in `evolution-log.md`. Pause only on an unrecoverable objective blocker or quota/credentials outage.
 

@@ -23,48 +23,46 @@ description: Production playbook v3 for Not Boring Economics — Market-First hi
 3. Validate chosen title + thumbnail text (`0–4` words, zero title duplication) via `.agents/skills/nbe-yt-package/title.py`.
 4. Optional on Remote Linux: supplement social sentiment with `last30days-skill` installed outside the repo.
 
-### Step 1 — Primary Source Forensics (3 Tracks)
+### Step 1 — Primary Source Forensics (3 Tracks) + Parallel Gate A R1 Thumbnails
 - Call `py scripts/episode_timer.py mark --episode epXX --phase sec_research`.
 - Execute the episode's assigned evidence track and save exact figures, quotes, and URLs to `data/<ep>_sources.md`:
   - **Track 1 (`Company Forensics`):** Follow `.agents/skills/sec-10k-forensics/SKILL.md` (`edgartools`, `$0`) for Form 10-K / 10-Q / 20-F.
   - **Track 2 (`Everyday Paradox` / `Wild Money & History`):** Official macro/institutional records (BLS, FRED, Central Bank archives, IMF/World Bank, Congressional hearings, DOC commissary sheets, peer-reviewed papers).
   - **Track 3 (`Economic Thought Experiments`):** Formal economic model/mechanism paired with real empirical baseline data & historical precedent (zero partisan politics).
+- **Parallel Thumbnail Kickoff:** While primary research runs (once `out/<ep>_rnd_brief.json` is locked), generate **2 contrasting Nano Banana thumbnail candidates in parallel**, run `scripts/qa_thumbnail.py` on both, discard the weaker locally, and clear **Gate A Blind Critic** (`Model: "inherit"`, VISUAL-ONLY) BEFORE TSX assembly.
 - Separate primary audited/official figures from press commentary, and enforce any `yppGuardrail` from `data/curated_slate.json`.
 
-### Step 2 — Script, Pre-TTS Lint, Unified VO & Active SRT
+### Step 2 & 3 (Overlapped Parallel Pre-Prod Wave) — Script, Puck VO + Concurrent B-Roll & Cutouts (`<= 40 MB`)
 - `py scripts/episode_timer.py mark --episode epXX --phase script_vo`.
 - Draft **both** 16:9 chapters (`data/<ep>_chapters.json`, `1,900–2,800` words) and 9:16 vertical pack (`data/<ep>_verticals.json`, `1 Teaser + 2 Standalone Shorts`, `100–175` words each) in one pass using `.agents/skills/nbe-yt-hooks/hooks.json`.
 - Run static gate: `py scripts/pre_flight_lint.py --episode epXX --pre-tts` (checks UTF-8 BOM, word counts, zero financial-advice phrases).
-- Synthesize all VO via `scripts/gemini_tts_pool.py` (STRICT single locked voice `Puck`, `gemini-3.8-flash-tts`; zero fallback to `edge-tts` or `gemini-3.8-flash-lite-tts` — if all keys exhaust, STOP, keep cached WAVs, release lock, and wait for the `15:00 WIB / 00:00 PST` daily reset), polish via `scripts/tts_polish.py`, **LISTEN to every WAV/MP3 via `read_file`**, extract word timestamps (`startSec`/`endSec` via `scripts/word_timestamps.py`), and generate subtitles via `scripts/srt_exporter.py` (`gemini-3.8-flash` default chain).
+- **Parallel Execution:** Launch `scripts/gemini_tts_pool.py` (STRICT locked voice `Puck`, `gemini-3.8-flash-tts`, zero fallback to `edge-tts`/`lite-tts` — if all keys exhaust, STOP, keep cached WAVs, release lock, wait for `15:00 WIB` reset) in the background while **simultaneously**:
+  - Checking `data/asset_vault.json` FIRST (`public/audio/nbe_grooves/`, `public/audio/sfx/`, `public/media/nbe/` cutouts, reusable TSX/3D components).
+  - Running `scripts/broll_fetcher.py --mode search` (auto-filters `asset_vault.json` banned Pixabay IDs & renders sharp `640×360` candidate contact sheets) and generating any new hero cutouts on `#FF00FF` magenta (`scripts/key_magenta_cutout.py`).
+- Once TTS finishes, polish via `scripts/tts_polish.py`, **LISTEN to every WAV/MP3 via `read_file`**, extract word timestamps (`startSec`/`endSec` via `scripts/word_timestamps.py`), and generate subtitles via `scripts/srt_exporter.py` (`gemini-3.8-flash` default chain).
+- `py scripts/episode_timer.py mark --episode epXX --phase broll` — run `scripts/broll_fetcher.py --mode trim` (auto-lifts indoor clips `< 105` luma, auto-steps CRF `21 -> 23 -> 25` to stay `<= 40 MB`, and auto-emits `out/<ep>_broll_verify.jpg` with 3 frames @ 20%/50%/80% at `640×360`). Visually inspect `out/<ep>_broll_verify.jpg` via `read_file` for zero non-English signage BEFORE writing TSX.
 
-### Step 3 — Asset Vault Reuse & Screened Daylight B-Roll (`<= 40 MB`)
-- `py scripts/episode_timer.py mark --episode epXX --phase broll`.
-- Reuse shared assets from `data/asset_vault.json` FIRST (`public/audio/nbe_grooves/`, `public/audio/sfx/`, `public/media/nbe/` cutouts, `IsoDiorama`, `CashFloatDiorama`, `VerticalEditorialKit`).
-- Fetch only needed new 1080p daylight B-roll via `scripts/broll_fetcher.py`. Inspect candidate contact sheets via `read_file` for **non-English signage and clear macro subjects** (`broll_02_cart.mp4`, `broll_12_grill.mp4`, `broll_11_rotisserie.mp4` banned!). Trim active episode B-roll to **`<= 40 MB`**.
-- Generate any new hero cutouts on `#FF00FF` magenta (for green subjects like `$100` bills) via `scripts/key_magenta_cutout.py` and verify 50/50 light/dark halo sheets via `read_file`.
-
-### Step 4 — Visual Assembly, Pre-Still Lint & Stills/Thumbnail QA
+### Step 4 — Visual Assembly, Pre-Still Lint & Persistent-Browser Stills / Gate B QA
 - `py scripts/episode_timer.py mark --episode epXX --phase tsx`.
 - Assemble 16:9 chapters + 9:16 verticals in `src/episodes/<ep>/`:
   - Cold open `0–5s`: real daylight footage + kinetic `Fraunces`/`Caveat` hook (zero blank-paper open).
-  - DOM-anchored `<RedPenWrap>` ONLY (zero hardcoded screen coords).
+  - DOM-anchored `<RedPenWrap>` ONLY (zero hardcoded screen coords; never wrap `> 18` chars or `>= 3` words in `mode="circle"` — use `underline`/`highlighter`).
   - Bright Studio 3D (`mean_luma >= 165`, `RoomEnvironment` + `<Edges />`), `ForensicStamp width <= 680` on 9:16.
   - Alternate high-contrast surfaces (B-roll / crimson / ink / paper) so every cut triggers `< 4.0s` on 9:16.
   - Follow `.agents/skills/nbe-visual-craft/SKILL.md` (v4): pick the right chart (`MarkerChart`, `MarkerLineChart`, `MarkerWaterfallChart`, `MarkerDonutChart`, `MarkerSplitBar`, `MarkerFlowDiagram`), add `>= 2` tactile `NBETransitions.tsx` wipes + `CutoutStage` + `EvidenceHighlightCard` + `DeskCameraCanvas`, max `1 hero + 1 annotation` per beat, zero plain-text slides.
-  - Generate bespoke 16:9 episode thumbnail directly via Nano Banana (`image-generator`) following `.agents/skills/nbe-thumbnail-art/SKILL.md` (rotate across 6 visual families & 4 geometries, Pass-2 solidness, `0%` title overlap via `title.py`, never repeat color/motif within 3 episodes), verify `1280×720` + `160×90` + `140×44` safe zone via `scripts/qa_thumbnail.py` + `read_file`, then install with `--install`.
 - `py scripts/episode_timer.py mark --episode epXX --phase stills_qa`.
-- Run: `py scripts/pre_flight_lint.py --episode epXX --pre-still` → `npx tsc --noEmit` → render beat stills + thumbnails (`320x180` & `160x90` mobile scale) → inspect EVERY still via `read_file`.
+- Run: `py scripts/pre_flight_lint.py --episode epXX --pre-still` (exit `0`) → `npx tsc --noEmit` → `py scripts/render_episode_stills.py --episode epXX --build` (uses persistent-browser `scripts/render_stills_batch.mjs`; `--only` auto-refreshes matching `--extra` stills) → pass **Gate B Blind Critic** (R1 `Model: "inherit"` VISUAL-ONLY; R2/R3 delta re-check ONLY uses `Model: "flash"`).
 
 ### Step 5 — Single Unified Cloud Render Dispatch & Broadcast QA
 - `node scripts/preflight-public-repo.js` (must be `0 leaks`) → commit & push episode source/assets.
 - `py scripts/episode_timer.py mark --episode epXX --phase cloud_dispatch`.
-- Trigger **ONE** combined `.github/workflows/render-episode.yml` run passing both `master_chapters` and `teasers` (`--x264-preset veryfast`, `alimiter=limit=0.62:attack=0.1:release=40`, post-mastered `ebur128` gate `output_tp <= -1.0 dBTP`).
-- On completion: `py scripts/episode_timer.py mark --episode epXX --phase cloud_done` → pull encrypted artifacts via `scripts/pull_cloud_artifacts.py` → inspect proof sheets + run `scripts/tempo.py` & `scripts/audit_nbe_pacing.py` (target `tempo` median `>= 2.5%`, `5/5 PASS`).
+- Trigger **ONE** combined `.github/workflows/render-episode.yml` run passing both `master_chapters` and `teasers` (`--concurrency=3` on `render-matrix`, `--x264-preset superfast` on `master-16x9` & `master-teasers`, dual-stage lookahead `alimiter` `192 kHz 0.58 + 48 kHz 0.70, latency=1`, post-mastered `ebur128` gate `output_tp <= -1.0 dBTP`).
+- On completion: `py scripts/episode_timer.py mark --episode epXX --phase cloud_done` → pull lightweight proof sheets (`--proof-only --keep-cloud` in Remote) or encrypted artifacts locally via `scripts/pull_cloud_artifacts.py` → inspect proof sheets & manifests.
 
 ### Step 6 — Telemetry Close, 4-Tab Sheet Sync, Media Vault Archive & Self-Critique
-- Finalize timing: `py scripts/episode_timer.py finish --episode epXX --cloud-sec <sec> --tempo-median <pct> --lufs <lufs> --true-peak <tp> --top-bottleneck "..." --upgrade-note "..." --apply`.
-- Sync 4-tab Sheet: `node scripts/sync-sheet-episode.js --episode epXX` (`Link Live / Posting` stays blank for manual upload!).
-- Archive finalized raw B-roll out of `main`: `py scripts/archive_episode_media.py archive --episode epXX --prune`.
+- Use `py scripts/episode_timer.py pause --episode epXX` / `resume --episode epXX` whenever pausing for user wait or idle gaps; finalize timing: `py scripts/episode_timer.py finish --episode epXX --cloud-sec <sec> --tempo-median <pct> --lufs <lufs> --true-peak <tp> --top-bottleneck "..." --upgrade-note "..." --apply` (records `activeCycleMinutes`, `pausedMinutes`, and backward-compatible `totalCycleMinutes`).
+- Sync 4-tab Sheet (laptop): `node scripts/sync-sheet-episode.js --episode epXX` (`Link Live / Posting` stays blank for manual upload!).
+- Archive finalized raw B-roll out of `main`: `gh workflow run archive-broll-vault.yml -R syntheticae/not-boring-economics -f episode=epXX` (or local fallback `py scripts/archive_episode_media.py archive --episode epXX --prune`).
 - Run mandatory 4-Pillar Self-Critique → append to `references/evolution-log.md` + Engram (`project: "facebook"`, `topic_key: "pipeline/nbe-evolution"`).
 - Run `node scripts/preflight-public-repo.js` (`0 leaks`), commit & push cleanly.
 

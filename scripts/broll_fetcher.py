@@ -46,9 +46,33 @@ AI_SLOP_TAGS = (
 # Bright crisp daylight presets tailored for Not Boring Economics (NEVER moody dark navy!)
 GRADE_PRESETS: dict[str, str] = {
     "nbe-daylight": "eq=contrast=1.05:saturation=1.08:brightness=0.02",
+    "nbe-daylight-lift": "eq=contrast=1.08:saturation=1.10:brightness=0.14:gamma=1.18",
     "daylight": "eq=contrast=1.04:saturation=1.05:brightness=0.025",
     "balanced": "eq=contrast=1.06:saturation=1.02:brightness=0.01",
 }
+AUTO_LIFT_MIN_LUMA = 105.0
+
+
+def load_banned_pixabay_ids() -> set[str]:
+    """Load banned Pixabay IDs from data/asset_vault.json so banned clips never reappear in search."""
+    vault_path = ROOT_DIR / "data" / "asset_vault.json"
+    banned: set[str] = set()
+    if not vault_path.exists():
+        return banned
+    try:
+        vault = json.loads(vault_path.read_text(encoding="utf-8"))
+        for entry in vault.get("bannedClips") or []:
+            pid = str(entry.get("pixabayId") or "").strip().lower()
+            if not pid:
+                continue
+            banned.add(pid)
+            if pid.startswith("pixabay_"):
+                banned.add(pid.removeprefix("pixabay_"))
+            else:
+                banned.add(f"pixabay_{pid}")
+    except Exception:
+        pass
+    return banned
 
 
 def load_env_file(env_path: Path | None = None) -> dict[str, str]:
@@ -120,6 +144,7 @@ def is_wikimedia_license_allowed(license_name: str) -> bool:
 
 
 def _search_pixabay(query: str, limit: int, api_key: str) -> list[dict[str, Any]]:
+    banned_pids = load_banned_pixabay_ids()
     q = urllib.parse.quote_plus(query)
     url = (
         f"https://pixabay.com/api/videos/?key={api_key}&q={q}"
@@ -128,6 +153,10 @@ def _search_pixabay(query: str, limit: int, api_key: str) -> list[dict[str, Any]
     data = _fetch_json(url)
     out: list[dict[str, Any]] = []
     for hit in (data.get("hits") or []):
+        raw_id = str(hit.get("id") or "").strip()
+        pid = f"pixabay_{raw_id}"
+        if raw_id.lower() in banned_pids or pid.lower() in banned_pids:
+            continue
         tags = str(hit.get("tags") or "")
         if is_pixabay_ai_slop(tags):
             continue
@@ -140,7 +169,7 @@ def _search_pixabay(query: str, limit: int, api_key: str) -> list[dict[str, Any]
         if not v_url or w < MIN_SOURCE_WIDTH_LANDSCAPE or h < MIN_SOURCE_HEIGHT_LANDSCAPE or w < h:
             continue
         out.append({
-            "id": f"pixabay_{hit.get('id')}",
+            "id": pid,
             "source": "pixabay",
             "license": "Pixabay Content License (Free Commercial / No Attribution Required)",
             "title": tags or query,
@@ -455,6 +484,7 @@ def _build_contact_sheet(candidates: list[dict[str, Any]], out_dir: Path) -> Pat
         return None
     thumbs_dir = out_dir / "thumbs"
     thumbs_dir.mkdir(parents=True, exist_ok=True)
+    tile_w, tile_h, bar_h = 640, 360, 32
     tiles: list[tuple[str, Image.Image]] = []
     for idx, c in enumerate(candidates):
         t_url = c.get("thumbUrl")
@@ -464,25 +494,82 @@ def _build_contact_sheet(candidates: list[dict[str, Any]], out_dir: Path) -> Pat
         try:
             if not t_path.exists():
                 _download_file(t_url, t_path, timeout=20, max_bytes=10 * 1024 * 1024)
-            im = Image.open(t_path).convert("RGB").resize((384, 216))
-            tiles.append((f"[{idx}] {c['id']} ({c['width']}x{c['height']}, {c['durationSec']:.0f}s) | {c['title'][:26]}", im))
+            im = Image.open(t_path).convert("RGB").resize((tile_w, tile_h), Image.Resampling.LANCZOS)
+            tiles.append((f"[{idx}] {c['id']} ({c['width']}x{c['height']}, {c['durationSec']:.0f}s) | {c['title'][:42]}", im))
         except Exception:
             continue
     if not tiles:
         return None
     cols = 3
     rows = (len(tiles) + cols - 1) // cols
-    sheet = Image.new("RGB", (cols * 384, rows * 246), (20, 22, 26))
+    row_h = tile_h + bar_h
+    sheet = Image.new("RGB", (cols * tile_w, rows * row_h), (20, 22, 26))
     draw = ImageDraw.Draw(sheet)
     for idx, (label, im) in enumerate(tiles):
         r, col = divmod(idx, cols)
-        x, y = col * 384, r * 246
+        x, y = col * tile_w, r * row_h
         sheet.paste(im, (x, y))
-        draw.rectangle([x, y + 216, x + 384, y + 246], fill=(17, 19, 22))
-        draw.text((x + 8, y + 224), label[:58], fill=(250, 250, 247))
+        draw.rectangle([x, y + tile_h, x + tile_w, y + row_h], fill=(17, 19, 22))
+        draw.text((x + 10, y + tile_h + 9), label[:92], fill=(250, 250, 247))
     sheet_path = out_dir / "sheet.png"
     sheet.save(sheet_path)
     return sheet_path
+
+
+def _build_broll_verify_sheet(
+    episode: str,
+    clip_rows: list[tuple[Path, dict[str, Any]]],
+    out_path: Path | None = None,
+) -> Path | None:
+    """Emit out/<ep>_broll_verify.jpg with 3 frames (20%/50%/80%) per clip at 640x360."""
+    try:
+        from PIL import Image, ImageDraw
+    except ImportError:
+        return None
+    if not clip_rows:
+        return None
+
+    tile_w, tile_h, bar_h = 640, 360, 28
+    row_h = tile_h + bar_h
+    pcts = (0.20, 0.50, 0.80)
+    target = out_path or (ROOT_DIR / "out" / f"{episode}_broll_verify.jpg")
+    target.parent.mkdir(parents=True, exist_ok=True)
+
+    sheet = Image.new("RGB", (tile_w * len(pcts), row_h * len(clip_rows)), (18, 20, 24))
+    draw = ImageDraw.Draw(sheet)
+
+    with tempfile.TemporaryDirectory(prefix=f"nbe_verify_{episode}_") as tmp:
+        tmp_dir = Path(tmp)
+        for row_idx, (clip_path, meta) in enumerate(clip_rows):
+            dur = max(0.5, float(meta.get("durationSec") or 0.0))
+            luma = meta.get("meanLuma", 0.0)
+            crf = meta.get("crf", "")
+            lifted = " +LIFT" if meta.get("autoLifted") else ""
+            for col_idx, frac in enumerate(pcts):
+                ts = max(0.0, min(max(0.0, dur - 0.1), dur * frac))
+                frame_jpg = tmp_dir / f"r{row_idx:02d}_c{col_idx}.jpg"
+                subprocess.run(
+                    [
+                        "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
+                        "-ss", f"{ts:.2f}",
+                        "-i", str(clip_path),
+                        "-frames:v", "1",
+                        "-vf", f"scale={tile_w}:{tile_h}:force_original_aspect_ratio=decrease,pad={tile_w}:{tile_h}:(ow-iw)/2:(oh-ih)/2",
+                        "-q:v", "3",
+                        str(frame_jpg),
+                    ],
+                    check=False,
+                )
+                x, y = col_idx * tile_w, row_idx * row_h
+                if frame_jpg.exists():
+                    with Image.open(frame_jpg) as im:
+                        sheet.paste(im.convert("RGB"), (x, y))
+                draw.rectangle([x, y + tile_h, x + tile_w, y + row_h], fill=(17, 19, 22))
+                caption = f"{clip_path.name} @ {int(round(frac * 100))}% ({ts:.1f}s) | L{luma}{lifted} | CRF{crf}"
+                draw.text((x + 10, y + tile_h + 7), caption[:90], fill=(250, 250, 247))
+
+    sheet.save(target, format="JPEG", quality=90, optimize=True)
+    return target
 
 
 def run_search_mode(episode: str, queries: list[str], per_query: int) -> None:
@@ -531,29 +618,50 @@ def run_trim_mode(episode: str, selections_path: Path, out_subdir: str = "broll"
     with tempfile.TemporaryDirectory(prefix=f"nbe_broll_{episode}_") as tmp:
         stage_dir = Path(tmp)
 
-        def _work(item: tuple[int, dict[str, Any], str, Path]) -> tuple[Path, dict[str, Any]]:
+        def _work(item: tuple[int, dict[str, Any], str, Path]) -> dict[str, Any]:
             idx, sel, out_name, raw_path = item
             dst = stage_dir / out_name
+            active_grade = str(sel.get("grade", "nbe-daylight"))
+            active_crf = int(sel.get("crf", 21))
+            auto_crop = bool(sel.get("autoCropdetect", True))
             meta = trim_and_grade_clip(
                 src=raw_path,
                 dst=dst,
                 start_sec=float(sel.get("startSec", 0.0)),
                 duration_sec=float(sel.get("durationSec", 7.0)),
-                crf=int(sel.get("crf", 21)),
-                grade=str(sel.get("grade", "nbe-daylight")),
-                auto_cropdetect=bool(sel.get("autoCropdetect", True)),
+                crf=active_crf,
+                grade=active_grade,
+                auto_cropdetect=auto_crop,
             )
-            # Keep single clips compact for fast Remotion seeks
-            if meta["sizeBytes"] > 6.5 * 1024 * 1024:
+            auto_lifted = False
+            # Auto-lift dark indoor clips so they pass bright daylight editorial standards without manual rescue
+            if meta["meanLuma"] < AUTO_LIFT_MIN_LUMA and active_grade in ("nbe-daylight", "daylight"):
+                active_grade = "nbe-daylight-lift"
                 meta = trim_and_grade_clip(
-                    src=raw_path, dst=dst,
+                    src=raw_path,
+                    dst=dst,
                     start_sec=float(sel.get("startSec", 0.0)),
                     duration_sec=float(sel.get("durationSec", 7.0)),
-                    crf=24, grade=str(sel.get("grade", "nbe-daylight")),
-                    auto_cropdetect=bool(sel.get("autoCropdetect", True)),
+                    crf=active_crf,
+                    grade=active_grade,
+                    auto_cropdetect=auto_crop,
+                )
+                auto_lifted = True
+            # Keep single clips compact for fast Remotion seeks
+            if meta["sizeBytes"] > 6.5 * 1024 * 1024 and active_crf < 24:
+                active_crf = 24
+                meta = trim_and_grade_clip(
+                    src=raw_path,
+                    dst=dst,
+                    start_sec=float(sel.get("startSec", 0.0)),
+                    duration_sec=float(sel.get("durationSec", 7.0)),
+                    crf=active_crf,
+                    grade=active_grade,
+                    auto_cropdetect=auto_crop,
                 )
             row = {
                 **meta,
+                "autoLifted": auto_lifted,
                 "file": f"public/media/{episode}/{out_subdir}/{out_name}",
                 "staticPath": f"media/{episode}/{out_subdir}/{out_name}",
                 "id": sel.get("id", f"clip_{idx:02d}"),
@@ -562,26 +670,73 @@ def run_trim_mode(episode: str, selections_path: Path, out_subdir: str = "broll"
                 "sourceUrl": sel.get("sourceUrl", ""),
                 "query": sel.get("query", ""),
             }
-            return dst, row
+            return {"idx": idx, "sel": sel, "out_name": out_name, "raw_path": raw_path, "dst": dst, "grade": active_grade, "row": row}
 
         with ThreadPoolExecutor(max_workers=3) as pool:
-            results = list(pool.map(_work, prepared))
+            entries = list(pool.map(_work, prepared))
 
-        total_bytes = sum(r["sizeBytes"] for _, r in results)
-        total_mb = total_bytes / (1024 * 1024)
+        def _total_mb() -> float:
+            return sum(e["row"]["sizeBytes"] for e in entries) / (1024 * 1024)
+
+        total_mb = _total_mb()
+        # Auto-step CRF 21 -> 23 -> 25 largest-first when episode B-roll exceeds cap; abort only if still > max_mb after CRF 25
+        for step_crf in (23, 25):
+            if total_mb <= max_mb:
+                break
+            candidates = sorted(
+                [e for e in entries if int(e["row"].get("crf", 21)) < step_crf],
+                key=lambda e: int(e["row"]["sizeBytes"]),
+                reverse=True,
+            )
+            for entry in candidates:
+                if total_mb <= max_mb:
+                    break
+                sel = entry["sel"]
+                meta = trim_and_grade_clip(
+                    src=entry["raw_path"],
+                    dst=entry["dst"],
+                    start_sec=float(sel.get("startSec", 0.0)),
+                    duration_sec=float(sel.get("durationSec", 7.0)),
+                    crf=step_crf,
+                    grade=entry["grade"],
+                    auto_cropdetect=bool(sel.get("autoCropdetect", True)),
+                )
+                entry["row"].update(meta)
+                total_mb = _total_mb()
+
         if total_mb > max_mb:
-            raise ValueError(f"B-roll total {total_mb:.2f} MB exceeds {max_mb:.1f} MB cap!")
-        manifest_clips = []
-        for dst, row in results:
-            shutil.move(str(dst), str(media_dir / dst.name))
-            manifest_clips.append(row)
+            raise ValueError(f"B-roll total {total_mb:.2f} MB still exceeds {max_mb:.1f} MB cap after CRF 25 auto-step!")
 
+        manifest_clips = []
+        moved_pairs: list[tuple[Path, dict[str, Any]]] = []
+        for entry in entries:
+            final_dst = media_dir / entry["dst"].name
+            shutil.move(str(entry["dst"]), str(final_dst))
+            manifest_clips.append(entry["row"])
+            moved_pairs.append((final_dst, entry["row"]))
+
+    verify_sheet = _build_broll_verify_sheet(episode, moved_pairs)
     manifest_path = media_dir / "broll_manifest.json"
     manifest_path.write_text(
-        json.dumps({"episode": episode, "totalMB": round(total_mb, 2), "maxMB": max_mb, "clips": manifest_clips}, indent=2),
+        json.dumps(
+            {
+                "episode": episode,
+                "totalMB": round(total_mb, 2),
+                "maxMB": max_mb,
+                "verifySheet": str(verify_sheet.relative_to(ROOT_DIR)).replace("\\", "/") if verify_sheet and verify_sheet.is_relative_to(ROOT_DIR) else None,
+                "clips": manifest_clips,
+            },
+            indent=2,
+        ),
         encoding="utf-8",
     )
-    print(json.dumps({"manifest": str(manifest_path), "clipCount": len(manifest_clips), "totalMB": round(total_mb, 2), "clips": manifest_clips}, indent=2))
+    print(json.dumps({
+        "manifest": str(manifest_path),
+        "verifySheet": str(verify_sheet) if verify_sheet else None,
+        "clipCount": len(manifest_clips),
+        "totalMB": round(total_mb, 2),
+        "clips": manifest_clips,
+    }, indent=2))
 
 
 def main() -> None:

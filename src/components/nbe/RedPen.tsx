@@ -156,10 +156,10 @@ export const RedPenWrap: React.FC<RedPenWrapProps> = ({
             mode === "circle"
               ? {
                   position: "absolute",
-                  left: `calc(-16% - ${Math.round(padX * 0.4)}px)`,
-                  top: `calc(-22% - ${Math.round(padY * 0.5)}px)`,
-                  width: `calc(132% + ${Math.round(padX * 0.8)}px)`,
-                  height: `calc(144% + ${Math.round(padY)}px)`,
+                  left: `calc(-16% - ${Math.round(padX * 0.45)}px)`,
+                  top: `calc(-24% - ${Math.round(padY * 0.6)}px)`,
+                  width: `calc(132% + ${Math.round(padX * 0.9)}px)`,
+                  height: `calc(148% + ${Math.round(padY * 1.2)}px)`,
                   transform: `rotate(${rotationDeg}deg)`,
                   pointerEvents: "none",
                   overflow: "visible",
@@ -173,13 +173,20 @@ export const RedPenWrap: React.FC<RedPenWrapProps> = ({
                   height: `calc(100% + ${padY * 2}px)`,
                   pointerEvents: "none",
                   overflow: "visible",
+                  clipPath:
+                    (mode === "underline" || mode === "strike") && p < 0.999
+                      ? `inset(-24px ${((1 - p) * 100).toFixed(2)}% -24px -24px)`
+                      : undefined,
                   zIndex: 2,
                 }
           }
         >
           {paths.map((d, i) => {
+            const isLinear = mode === "underline" || mode === "strike";
             const segStart = startFrame <= -500 ? 0 : (i / Math.max(1, paths.length)) * 0.35;
             const segP = startFrame <= -500 ? 1 : Math.max(0, Math.min(1, (p - segStart) / (1 - segStart)));
+            // Avoid Skia wide-span stroke truncation by omitting dash attrs on linear modes and completed strokes
+            const useDash = !isLinear && startFrame > -500 && segP < 0.999;
             return (
               <path
                 key={i}
@@ -196,9 +203,9 @@ export const RedPenWrap: React.FC<RedPenWrapProps> = ({
                 strokeLinecap="round"
                 strokeLinejoin="round"
                 vectorEffect="non-scaling-stroke"
-                pathLength={startFrame <= -500 ? undefined : 1}
-                strokeDasharray={startFrame <= -500 ? undefined : 1}
-                strokeDashoffset={startFrame <= -500 ? undefined : 1 - segP}
+                pathLength={useDash ? 1000 : undefined}
+                strokeDasharray={useDash ? 1000 : undefined}
+                strokeDashoffset={useDash ? 1000 * (1 - segP) : undefined}
               />
             );
           })}

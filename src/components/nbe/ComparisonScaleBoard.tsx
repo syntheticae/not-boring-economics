@@ -46,9 +46,9 @@ const UnitGlyph: React.FC<{ shape: NonNullable<ComparisonScaleBoardProps["unitSh
 export const ComparisonScaleBoard: React.FC<ComparisonScaleBoardProps> = ({
   leftEyebrow,
   leftValue,
-  leftPrefix = "$",
-  leftSuffix = "B",
-  leftDecimals = 1,
+  leftPrefix = "",
+  leftSuffix = "",
+  leftDecimals,
   leftSub,
   unitCount = 80,
   unitShape = "ticket",
@@ -65,6 +65,7 @@ export const ComparisonScaleBoard: React.FC<ComparisonScaleBoardProps> = ({
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const resolvedDecimals = leftDecimals ?? (Number.isInteger(leftValue) ? 0 : 1);
   const local = Math.max(0, frame - startFrame);
   const count = Math.max(16, Math.min(100, unitCount));
   const cols = count === 30 ? 6 : count <= 25 ? 5 : count <= 64 ? 8 : 10;
@@ -80,7 +81,7 @@ export const ComparisonScaleBoard: React.FC<ComparisonScaleBoardProps> = ({
         <div>
           <div style={{ fontFamily: NBE_FONTS.mono, fontSize: 16, fontWeight: 700, letterSpacing: 2, color: NBE_COLORS.muted }}>{leftEyebrow}</div>
           <div style={{ fontFamily: NBE_FONTS.serif, fontSize: 78, fontWeight: 800, color: NBE_COLORS.ink, lineHeight: 1.0, marginTop: 8 }}>
-            <AnimatedNumberRoll from={0} to={leftValue} startFrame={startFrame + 2} durationFrames={26} decimals={leftDecimals} prefix={leftPrefix} suffix={leftSuffix} />
+            <AnimatedNumberRoll from={0} to={leftValue} startFrame={startFrame + 2} durationFrames={26} decimals={resolvedDecimals} prefix={leftPrefix} suffix={leftSuffix} />
           </div>
           <div style={{ fontFamily: NBE_FONTS.mono, fontSize: 18, color: NBE_COLORS.muted, marginTop: 6 }}>{leftSub}</div>
         </div>

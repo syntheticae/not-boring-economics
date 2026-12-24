@@ -158,7 +158,7 @@ jobs:
         run: |
           mkdir -p out/chunks
           npx remotion render out/shared_bundle "${{ matrix.item.comp }}" "out/chunks/${{ matrix.item.comp }}_raw.mp4" \
-            --gl=swangle --concurrency=2 --timeout=120000 --overwrite
+            --gl=swangle --concurrency=3 --timeout=120000 --overwrite
       - uses: actions/upload-artifact@v7
         with:
           name: chunk-${{ matrix.item.kind }}-${{ matrix.item.comp }}-${{ github.run_id }}
@@ -221,7 +221,7 @@ jobs:
               "--inputs", *ch_files,
               "--output", str(out_mp4),
               "--preset", "youtube",
-              "--x264-preset", "veryfast",
+              "--x264-preset", "superfast",
           ], text=True)
           print(master_out, end="" if master_out.endswith("\n") else "\n")
           ln = {}
@@ -369,7 +369,7 @@ jobs:
                   "--inputs", str(t_file),
                   "--output", str(out_mp4),
                   "--preset", "reels",
-                  "--x264-preset", "veryfast",
+                  "--x264-preset", "superfast",
               ], text=True)
               print(master_out, end="" if master_out.endswith("\n") else "\n")
               ln = {}

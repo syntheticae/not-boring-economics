@@ -176,11 +176,46 @@ def should_render(clip_id: str, comp: str, tag: str, out_png: Path, only_set: se
         return True
     if not out_png.exists():
         return True
-    return (
-        clip_id.lower() in only_set
-        or comp.lower() in only_set
-        or tag.lower() in only_set
-    )
+    cid_l = clip_id.lower()
+    comp_l = comp.lower()
+    tag_l = tag.lower()
+    for tok in only_set:
+        if tok in (cid_l, comp_l, tag_l):
+            return True
+        if tag_l.startswith(f"{tok}_") or re.search(rf"(?:^|[^a-z0-9]){re.escape(tok)}(?:$|[^a-z0-9])", tag_l):
+            return True
+        if re.search(rf"(?:^|ep\d{{2}}){re.escape(tok)}(?:$|[^0-9])", comp_l):
+            return True
+    return False
+
+
+def render_stills_batch(
+    bundle_dir: Path,
+    jobs: list[tuple[str, str, int, Path]],
+    out_dir: Path,
+    concurrency: int,
+) -> None:
+    batch_script = ROOT / "scripts" / "render_stills_batch.mjs"
+    jobs_json = out_dir / "_stills_jobs.json"
+    payload = [{"kind": k, "comp": c, "frame": f, "output": str(p)} for k, c, f, p in jobs]
+    jobs_json.write_text(json.dumps(payload, indent=2), encoding="utf-8")
+    try:
+        subprocess.run(
+            [
+                "node",
+                str(batch_script),
+                "--bundle",
+                str(bundle_dir),
+                "--jobs",
+                str(jobs_json),
+                "--concurrency",
+                str(max(1, concurrency)),
+            ],
+            cwd=str(ROOT),
+            check=True,
+        )
+    finally:
+        jobs_json.unlink(missing_ok=True)
 
 
 def main() -> None:
@@ -188,10 +223,11 @@ def main() -> None:
     ap.add_argument("--episode", required=True, help="Episode ID, e.g. ep07")
     ap.add_argument("--only", default="", help="Comma-separated clipIds/compIds/tags to re-render (delta mode)")
     ap.add_argument("--bundle", type=Path, default=None)
-    ap.add_argument("--workers", type=int, default=4)
+    ap.add_argument("--workers", type=int, default=2, help="Concurrent pages inside persistent Chromium (default: 2)")
     ap.add_argument("--build", action="store_true", help="Rebuild Remotion bundle before rendering stills")
     ap.add_argument("--extra", action="append", default=[], help="Extra frame COMP:FRAME:TAG (repeatable)")
     ap.add_argument("--bet-tag", default="", help="Tag PNG to copy to innovation_bet_isolated.png")
+    ap.add_argument("--legacy-cli", action="store_true", help="Fallback to spawning individual 'npx remotion still' processes")
     args = ap.parse_args()
 
     ep = args.episode.strip().lower()
@@ -256,18 +292,23 @@ def main() -> None:
         else:
             skipped += 1
 
+    use_batch = (not args.legacy_cli) and (ROOT / "scripts" / "render_stills_batch.mjs").exists()
     mode_label = f"delta(only={sorted(only_set)})" if only_set else "full"
-    print(f"[start] ep={ep} mode={mode_label} render={len(jobs)} skipped={skipped} workers={args.workers}", flush=True)
+    engine_label = "batch-browser" if use_batch else "legacy-cli"
+    print(f"[start] ep={ep} mode={mode_label} engine={engine_label} render={len(jobs)} skipped={skipped} workers={args.workers}", flush=True)
     failures: list[str] = []
     if jobs:
-        with ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
-            fmap = {pool.submit(render_still, bundle_dir, c, f, p): (k, c, f, p) for k, c, f, p in jobs}
-            for fut in as_completed(fmap):
-                k, c, f, p = fmap[fut]
-                try:
-                    fut.result()
-                except Exception as exc:
-                    failures.append(f"{k}:{c}@f{f} ({p.name}): {exc}")
+        if use_batch:
+            render_stills_batch(bundle_dir, jobs, out_dir, concurrency=args.workers)
+        else:
+            with ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
+                fmap = {pool.submit(render_still, bundle_dir, c, f, p): (k, c, f, p) for k, c, f, p in jobs}
+                for fut in as_completed(fmap):
+                    k, c, f, p = fmap[fut]
+                    try:
+                        fut.result()
+                    except Exception as exc:
+                        failures.append(f"{k}:{c}@f{f} ({p.name}): {exc}")
     if failures:
         print("[error] Failed stills:\n" + "\n".join(failures), flush=True)
         raise SystemExit(1)
