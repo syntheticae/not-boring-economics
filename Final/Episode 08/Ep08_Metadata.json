@@ -1,0 +1,63 @@
+{
+  "episode": "ep08",
+  "title": "Google Made $201B — Then Borrowed $85B",
+  "pillar": "Company Forensics",
+  "evidenceTrack": "Track 1",
+  "ticker": "GOOGL",
+  "thumbText": "CASH NEGATIVE",
+  "titleLintScore": 100,
+  "openingArchetype": "PriceTagParadoxSplit",
+  "thumbnailArchetype": "MixedMediaPhotoCollage",
+  "durationSec": 692.33,
+  "thumbnailPath": "Final/Episode 08/Ep08_Thumb_A.png",
+  "srtEnPath": "Final/Episode 08/Ep08_Master_16x9.en.srt",
+  "srtIdPath": null,
+  "description": "In the first nine months of 2026, Google's parent Alphabet reported $201.2 billion in GAAP net income — more than double the year before. Yet four pages later inside its exact same Q3 2026 Form 10-Q, free cash flow plunged to -$4.8 billion, stock buybacks dropped from $62.2 billion down to $0, and Alphabet raised $147.2 billion from outside markets ($85.2B in bonds across 7 currencies including 100-year GBP notes due 2126, $42.9B in new common stock, and $19.1B in 6.25% mandatory convertible preferred stock).\n\nThis forensic filing audit walks straight through Alphabet's audited SEC EDGAR statements (Form 10-K & Q1-Q3 2026 Form 10-Qs): the $126.8B non-cash equity markup (including $75.2B of restricted SpaceX shares in Note 3), the $132.0B AI server CapEx furnace, why Alphabet refused to guarantee Waymo's $5B SOFR + 5.25% loan, the $560.8B Google Cloud backlog counter-argument (including $16.8B with related-party JV Crux AI), and the 5-giant 2026 SEC peer scoreboard showing how AI transformed asset-light software monopolies into capital-heavy utilities.\n\nChapters:\n00:00 The $201 Billion Cash Paradox\n01:09 The $127 Billion Paper Mirage\n02:43 The $132 Billion AI Furnace\n04:34 100-Year Bonds and Zero Buybacks\n06:34 Why Google Wouldn't Guarantee Waymo's Loan\n08:11 The $561 Billion Counter-Argument\n09:46 The End of Asset-Light Big Tech\n\nPrimary Sources (Track 1 — SEC EDGAR Audited Filings):\n- Alphabet Inc. Q3 2026 Form 10-Q (filed Oct 29, 2026): https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.html\n- Alphabet Inc. Q2 2026 Form 10-Q (filed Jul 23, 2026): https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/0001652044-26-000071-index.html\n- Alphabet Inc. Q1 2026 Form 10-Q (filed Apr 30, 2026): https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/0001652044-26-000048-index.html\n- Alphabet Inc. FY2025 Form 10-K (CIK 0001652044): https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001652044&type=10-K\n- Apple Inc. FY2026 Form 10-K (0000320193-26-000026): https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html\n- Microsoft Corp. FY2026 Form 10-K (0001193125-26-323660): https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/0001193125-26-323660-index.html\n- Meta Platforms Q3 2026 Form 10-Q (0001628280-26-066773): https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.html\n- Amazon.com Inc. Q3 2026 Form 10-Q (0001018724-26-000040): https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.html\n- Waymo $16B Round Announcement (Feb 2, 2026, company press context): https://waymo.com/blog/2026/02/waymo-raises-usd16-billion-investment-round/\n\nDisclaimer: Forensic corporate accounting and economics education only — never financial, tax, or investment advice.\n\n#economics #google #alphabet #accounting #bigtech #ai",
+  "chapters": [
+    {
+      "timestamp": "00:00",
+      "title": "The $201 Billion Cash Paradox"
+    },
+    {
+      "timestamp": "01:09",
+      "title": "The $127 Billion Paper Mirage"
+    },
+    {
+      "timestamp": "02:43",
+      "title": "The $132 Billion AI Furnace"
+    },
+    {
+      "timestamp": "04:34",
+      "title": "100-Year Bonds and Zero Buybacks"
+    },
+    {
+      "timestamp": "06:34",
+      "title": "Why Google Wouldn't Guarantee Waymo's Loan"
+    },
+    {
+      "timestamp": "08:11",
+      "title": "The $561 Billion Counter-Argument"
+    },
+    {
+      "timestamp": "09:46",
+      "title": "The End of Asset-Light Big Tech"
+    }
+  ],
+  "tags": [
+    "alphabet 10q",
+    "google cash flow",
+    "ai capex",
+    "alphabet century bonds",
+    "waymo 5 billion loan",
+    "big tech economics",
+    "forensic accounting",
+    "not boring economics",
+    "google cloud backlog",
+    "spacex shares alphabet"
+  ],
+  "verticalCaptions": {
+    "teaser1": "Alphabet reported $201.2B in profit — yet free cash flow plunged to -$4.8B, buybacks hit $0, and Google borrowed $85.2B across 7 currencies. Full SEC 10-Q audit linked! #economics #google #accounting",
+    "short1": "Buried in Alphabet's Q3 2026 10-Q: Waymo's $5B SOFR + 5.25% loan is NOT guaranteed by Alphabet. Here is why AI CapEx forced Google's hand. #economics #waymo #google",
+    "short2": "One SEC ratio proves AI broke Big Tech: CapEx as a % of operating cash flow. Apple 6.2% vs Alphabet 103.8% vs Amazon 127.9%. Accounting education only. #economics #bigtech #ai"
+  }
+}

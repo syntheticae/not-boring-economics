@@ -1,0 +1,28 @@
+{
+  "episode": "ep08",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "verticals": [
+    {
+      "id": "teaser1",
+      "compId": "Ep08Teaser1Vertical",
+      "title": "Google Made $201B — Then Borrowed $85B",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "text": "[[BEAT:hook_paradox]] In nine months of twenty twenty-six, Google's parent Alphabet reported two hundred one point two billion dollars in profit — yet its free cash flow plunged to minus four point eight billion. [[BEAT:paper_vs_cash]] Why? Sixty-three percent of that profit was non-cash paper markups, including seventy-five point two billion dollars of restricted SpaceX shares. Meanwhile, AI server spending exploded to one hundred thirty-two billion dollars. [[BEAT:debt_blitz]] So Alphabet froze stock buybacks at zero, borrowed eighty-five point two billion across seven currencies — including hundred-year bonds due in twenty-one twenty-six — and sold sixty-one point nine billion in new stock. [[BEAT:cta]] Tap Related Video for the full Form ten-Q audit."
+    },
+    {
+      "id": "short1",
+      "compId": "Ep08Short1Vertical",
+      "title": "Why Google Refused to Guarantee Waymo's $5B Loan",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "text": "[[BEAT:hook_waymo]] Buried inside Alphabet's October twenty twenty-six Form ten-Q is one brutal sentence about Waymo. [[BEAT:clause_reveal]] Waymo signed a five-billion-dollar loan priced at floating Term Sofer plus five point two five percent — and the filing explicitly states: the obligations are not guaranteed by Alphabet or any of its other subsidiaries. [[BEAT:cash_crunch]] Why wouldn't Google back its own crown-jewel robotaxi? Because Other Bets lost five point nine five billion dollars on just one point one seven billion in sales, while AI data centers devoured one hundred thirty-two billion of Alphabet's cash in nine months — pushing Google itself to borrow eighty-five billion and freeze buybacks at zero. [[BEAT:close_note]] Follow for real SEC filing forensics."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep08Short2Vertical",
+      "title": "Apple vs Google: One Chart Shows AI Broke Big Tech",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_float.mp3",
+      "text": "[[BEAT:hook_chart]] One ratio from twenty twenty-six SEC filings proves AI just flipped Silicon Valley upside down: capital spending as a share of operating cash flow. [[BEAT:five_giants]] Apple still plays the classic asset-light software game — spending just six point two percent on equipment while buying back eighty-six point four billion dollars of stock. Microsoft jumped to sixty-three percent. Meta hit eighty-six percent and cut buybacks to zero. Alphabet crossed one hundred four percent into negative free cash flow. And Amazon hit one hundred twenty-eight percent. [[BEAT:railroad_shift]] Big Tech stopped acting like software and started financing like nineteenth-century railroads. [[BEAT:kicker]] Accounting education only, never investment advice. Follow for more."
+    }
+  ]
+}

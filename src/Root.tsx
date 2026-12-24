@@ -99,6 +99,19 @@ import { Ep07Teaser1Vertical } from "./episodes/ep07/verticals/Ep07Teaser1Vertic
 import { Ep07Short1Vertical } from "./episodes/ep07/verticals/Ep07Short1Vertical";
 import { Ep07Short2Vertical } from "./episodes/ep07/verticals/Ep07Short2Vertical";
 import { getEp07Vertical } from "./episodes/ep07/verticals/verticalHelpers";
+import { Ep08ThumbA } from "./episodes/ep08/Ep08Thumbnails";
+import { Ep08Ch01ColdOpen } from "./episodes/ep08/chapters/Ep08Ch01ColdOpen";
+import { Ep08Ch02PaperProfitMirage } from "./episodes/ep08/chapters/Ep08Ch02PaperProfitMirage";
+import { Ep08Ch03The200BillionFurnace } from "./episodes/ep08/chapters/Ep08Ch03The200BillionFurnace";
+import { Ep08Ch04BorrowingInSevenCurrencies } from "./episodes/ep08/chapters/Ep08Ch04BorrowingInSevenCurrencies";
+import { Ep08Ch05WaymoCutLoose3D } from "./episodes/ep08/chapters/Ep08Ch05WaymoCutLoose3D";
+import { Ep08Ch06The561BillionBet } from "./episodes/ep08/chapters/Ep08Ch06The561BillionBet";
+import { Ep08Ch07EndOfAssetLight } from "./episodes/ep08/chapters/Ep08Ch07EndOfAssetLight";
+import { getEp08Chapter } from "./episodes/ep08/chapters/chapterHelpers";
+import { Ep08Teaser1Vertical } from "./episodes/ep08/verticals/Ep08Teaser1Vertical";
+import { Ep08Short1Vertical } from "./episodes/ep08/verticals/Ep08Short1Vertical";
+import { Ep08Short2Vertical } from "./episodes/ep08/verticals/Ep08Short2Vertical";
+import { getEp08Vertical } from "./episodes/ep08/verticals/verticalHelpers";
 
 const EP01_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
   { id: "ch01", comp: Ep01Ch01ColdOpen },
@@ -210,6 +223,22 @@ const EP07_VERTICALS: Array<{ id: string; comp: React.FC }> = [
   { id: "teaser1", comp: Ep07Teaser1Vertical },
   { id: "short1", comp: Ep07Short1Vertical },
   { id: "short2", comp: Ep07Short2Vertical },
+];
+
+const EP08_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
+  { id: "ch01", comp: Ep08Ch01ColdOpen },
+  { id: "ch02", comp: Ep08Ch02PaperProfitMirage },
+  { id: "ch03", comp: Ep08Ch03The200BillionFurnace },
+  { id: "ch04", comp: Ep08Ch04BorrowingInSevenCurrencies },
+  { id: "ch05", comp: Ep08Ch05WaymoCutLoose3D },
+  { id: "ch06", comp: Ep08Ch06The561BillionBet },
+  { id: "ch07", comp: Ep08Ch07EndOfAssetLight },
+];
+
+const EP08_VERTICALS: Array<{ id: string; comp: React.FC }> = [
+  { id: "teaser1", comp: Ep08Teaser1Vertical },
+  { id: "short1", comp: Ep08Short1Vertical },
+  { id: "short2", comp: Ep08Short2Vertical },
 ];
 
 export const RemotionRoot: React.FC = () => {
@@ -499,6 +528,44 @@ export const RemotionRoot: React.FC = () => {
         <Composition
           id="Ep07ThumbA"
           component={Ep07ThumbA}
+          durationInFrames={1}
+          fps={30}
+          width={1280}
+          height={720}
+        />
+      </Folder>
+      <Folder name="NotBoringEconomics-EP08">
+        {EP08_VERTICALS.map(({ id, comp }) => {
+          const v = getEp08Vertical(id);
+          return (
+            <Composition
+              key={v.compId}
+              id={v.compId}
+              component={comp}
+              durationInFrames={v.durationFrames}
+              fps={30}
+              width={1080}
+              height={1920}
+            />
+          );
+        })}
+        {EP08_FULL_CHAPTERS.map(({ id, comp }) => {
+          const ch = getEp08Chapter(id);
+          return (
+            <Composition
+              key={ch.compId}
+              id={ch.compId}
+              component={comp}
+              durationInFrames={ch.durationFrames}
+              fps={30}
+              width={1920}
+              height={1080}
+            />
+          );
+        })}
+        <Composition
+          id="Ep08ThumbA"
+          component={Ep08ThumbA}
           durationInFrames={1}
           fps={30}
           width={1280}
