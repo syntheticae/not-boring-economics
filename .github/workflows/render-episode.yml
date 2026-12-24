@@ -154,11 +154,14 @@ jobs:
         with:
           name: shared-bundle-${{ github.run_id }}
           path: out/shared_bundle
-      - name: Render ${{ matrix.item.comp }} on 4-vCPU cloud runner
+      - name: Render ${{ matrix.item.comp }} on cloud runner
         run: |
           mkdir -p out/chunks
+          CPUS=$(nproc)
+          CONC=$(( CPUS < 3 ? CPUS : 3 ))
+          echo "Detected vCPUs=${CPUS} -> using Remotion --concurrency=${CONC}"
           npx remotion render out/shared_bundle "${{ matrix.item.comp }}" "out/chunks/${{ matrix.item.comp }}_raw.mp4" \
-            --gl=swangle --concurrency=3 --timeout=120000 --overwrite
+            --gl=swangle --concurrency="$CONC" --timeout=120000 --overwrite
       - uses: actions/upload-artifact@v7
         with:
           name: chunk-${{ matrix.item.kind }}-${{ matrix.item.comp }}-${{ github.run_id }}

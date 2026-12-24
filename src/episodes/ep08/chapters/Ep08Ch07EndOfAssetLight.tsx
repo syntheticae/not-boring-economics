@@ -287,7 +287,7 @@ export const Ep08Ch07EndOfAssetLight: React.FC = () => {
             <SafeKicker label="THE 25-YEAR RULE BROKEN" tone="ink" left={88} top={112} />
             <CutoutStage
               mode="z-depth-sandwich"
-              cutoutSrc="media/ep07/rubber_stamp_cutout.png"
+              cutoutSrc="media/nbe/rubber_stamp_cutout.png"
               backgroundWord="UTILITY"
               backgroundWordColor={NBE_COLORS.red}
               cutoutWidth={440}

@@ -500,7 +500,7 @@ export const Ep08Ch01ColdOpen: React.FC = () => {
             <SafeKicker label="OPEN THE FILING" tone="red" left={88} top={112} />
             <CutoutStage
               mode="z-depth-sandwich"
-              cutoutSrc="media/ep02/gpu_chip_cutout.png"
+              cutoutSrc="media/nbe/gpu_chip_cutout.png"
               backgroundWord="CAPEX"
               backgroundWordColor={NBE_COLORS.red}
               cutoutWidth={480}

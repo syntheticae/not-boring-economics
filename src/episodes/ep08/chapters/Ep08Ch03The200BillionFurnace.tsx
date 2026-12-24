@@ -571,7 +571,7 @@ export const Ep08Ch03The200BillionFurnace: React.FC = () => {
               </HeroMetricCard>
             </div>
             <Img
-              src={staticFile("media/ep02/server_rack_cutout.png")}
+              src={staticFile("media/nbe/server_rack_cutout.png")}
               style={{
                 position: "absolute",
                 left: 5180,

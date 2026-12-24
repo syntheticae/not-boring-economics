@@ -388,7 +388,7 @@ export const Ep08Ch04BorrowingInSevenCurrencies: React.FC = () => {
               rightEyebrow="AI SERVER LIFE"
               rightStat="5–6 yrs"
               rightSub="Depreciation hits way faster than maturity"
-              rightCutoutSrc="media/ep02/gpu_chip_cutout.png"
+              rightCutoutSrc="media/nbe/gpu_chip_cutout.png"
               startFrame={0}
               slamFrame={18}
               x={88}
