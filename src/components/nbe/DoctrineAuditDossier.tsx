@@ -1,8 +1,8 @@
 import React, { useMemo } from "react";
 import { Easing, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import rough from "roughjs";
-import { NBE_COLORS, NBE_FONTS } from "../../../design/tokens";
-import { RedPenWrap } from "../../../components/nbe/RedPen";
+import { NBE_COLORS, NBE_FONTS } from "../../design/tokens";
+import { RedPenWrap } from "./RedPen";
 
 export interface DoctrineAuditRow {
   label: string;

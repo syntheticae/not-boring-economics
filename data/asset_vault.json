@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-24T02:03:00Z",
+  "updatedUtc": "2026-12-24T04:11:00Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -14,6 +14,7 @@
     "src/components/nbe/ComparisonScaleBoard.tsx",
     "src/components/nbe/CutoutStage.tsx",
     "src/components/nbe/DeskCameraCanvas.tsx",
+    "src/components/nbe/DoctrineAuditDossier.tsx",
     "src/components/nbe/EndorsedChequeChain.tsx",
     "src/components/nbe/EvidenceHighlightCard.tsx",
     "src/components/nbe/ForensicStamp.tsx",
@@ -33,6 +34,7 @@
     "src/components/nbe/PrimeTollDiorama.tsx",
     "src/components/nbe/PubClearingDiorama.tsx",
     "src/components/nbe/RedPen.tsx",
+    "src/components/nbe/SmithMarketplaceDiorama.tsx",
     "src/components/nbe/SplitFootageDesk.tsx",
     "src/components/nbe/ThermalReceipt.tsx",
     "src/components/nbe/VerticalEditorialKit.tsx",
@@ -92,6 +94,12 @@
       "file": "src/components/nbe/AlphabetCashDiorama.tsx",
       "meanLumaVerified": 232.97,
       "notes": "Dual-mode Bright Studio 3D (waymo_ringfence luma 234.81-235.37 / short1 232.97 & cloud_backlog luma 236.09-236.65; RoomEnvironment + ACESFilmic + Edges, coins-only gold, collision-free projected callouts)."
+    },
+    {
+      "name": "SmithMarketplaceDiorama",
+      "file": "src/components/nbe/SmithMarketplaceDiorama.tsx",
+      "meanLumaVerified": 227.35,
+      "notes": "Dual-mode Bright Studio 3D (umpire_vs_trader luma 228.12 / short1 230.06 & surgical_split luma 227.35-228.59; RoomEnvironment + ACESFilmic + Edges, coins-only gold, collision-free projected callouts)."
     }
   ],
   "audioGrooves": [
@@ -431,6 +439,47 @@
         "ep08"
       ],
       "source": "ep08_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/prime_box_cutout.png",
+      "tags": [
+        "amazon",
+        "box",
+        "logistics",
+        "parcel",
+        "ecommerce"
+      ]
+    },
+    {
+      "path": "public/media/nbe/gavel_cutout.png",
+      "tags": [
+        "antitrust",
+        "law",
+        "regulation",
+        "verdict",
+        "ftc",
+        "doj"
+      ]
+    },
+    {
+      "path": "public/media/ep09/adam_smith_bust_cutout.png",
+      "tags": [
+        "adam_smith",
+        "classical_economics",
+        "bust",
+        "marble",
+        "1776"
+      ]
+    },
+    {
+      "path": "public/media/ep09/wealth_of_nations_book_cutout.png",
+      "tags": [
+        "adam_smith",
+        "treatise",
+        "book",
+        "1776",
+        "economics"
+      ]
     }
   ],
   "archivedBrollVaults": [
@@ -628,6 +677,11 @@
       "file": "broll_02_town_square.mp4 (retired)",
       "pixabayId": "pixabay_137375",
       "reason": "Italian piazza (Asiago) with legible Italian signs 'Sala Giochi' and 'PELLICCE / CARTOLINE' \u2014 caught by EP07 Gate B R2 blind critic; replaced with pixabay_86774 (UK brick street)."
+    },
+    {
+      "file": "broll_03_antique_books.mp4 (retired)",
+      "pixabayId": "pixabay_113407",
+      "reason": "Antique leather book spines carry readable non-English Slavic/Central-European embossed lettering ('...MACUSKA...') inside the 9:16 safe zone \u2014 caught by EP09 Gate B R1 blind critic; replaced with pixabay_46922 (English US $1 engraving)."
     }
   ]
 }

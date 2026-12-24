@@ -12,7 +12,7 @@ import {
   VerticalStatCard,
 } from "../../../components/nbe/VerticalEditorialKit";
 import { NBE_COLORS, NBE_FONTS } from "../../../design/tokens";
-import { DoctrineAuditDossier } from "../components/DoctrineAuditDossier";
+import { DoctrineAuditDossier } from "../../../components/nbe/DoctrineAuditDossier";
 import { antiFreezeMotion, DarkLedgerGrid, VerticalEvidenceStrip } from "../components/ep09Ui";
 import { buildVerticalSfx, getEp09Vertical, getVBeat, sliceVSubShots } from "./verticalHelpers";
 

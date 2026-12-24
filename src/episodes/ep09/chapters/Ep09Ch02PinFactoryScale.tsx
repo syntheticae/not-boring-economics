@@ -13,7 +13,7 @@ import { RedPenWrap } from "../../../components/nbe/RedPen";
 import { SplitFootageDesk } from "../../../components/nbe/SplitFootageDesk";
 import { ThermalReceipt } from "../../../components/nbe/ThermalReceipt";
 import { NBE_COLORS, NBE_FONTS } from "../../../design/tokens";
-import { DoctrineAuditDossier } from "../components/DoctrineAuditDossier";
+import { DoctrineAuditDossier } from "../../../components/nbe/DoctrineAuditDossier";
 import {
   antiFreezeMotion,
   ContrastPenTag,

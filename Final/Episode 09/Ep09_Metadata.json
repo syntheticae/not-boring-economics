@@ -59,5 +59,35 @@
     "teaser1": "Everyone thinks Adam Smith would applaud Amazon — yet his 1776 book mentions 'invisible hand' 3 times and attacks monopoly 150+ times. Full surgical verdict linked! #economics #adamsmith #amazon",
     "short1": "250 years before Big Tech, Adam Smith wrote one line that nails Amazon's $240.8B marketplace tollbooth: 'No two characters seem more inconsistent than those of trader and sovereign.' #economics #amazon #monopoly",
     "short2": "Why Adam Smith would actually SAVE AWS: Book V of The Wealth of Nations explicitly carved out 4 capital-heavy utilities — including navigable canals. Cloud servers are modern canals. #economics #aws #adamsmith"
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v4.2",
+    "startedUtc": "2026-12-24T02:38:51Z",
+    "dispatchedUtc": "2026-12-24T03:37:45Z",
+    "completedUtc": "2026-12-24T04:12:57Z",
+    "totalCycleMinutes": 94.1,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 94.1,
+    "preProdMinutes": 58.9,
+    "cloudRenderMinutes": 30.8,
+    "proofQaMinutes": 4.5,
+    "deltaVsPrevMinutes": -21.7,
+    "tempoMedianPct": null,
+    "lufs": -14.7,
+    "truePeak": -3.9,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 1.6,
+      "sec_research": 7.8,
+      "script_vo": 17.2,
+      "broll": 0.0,
+      "tsx": 6.4,
+      "stills_qa": 25.9,
+      "qa_handoff": 4.5,
+      "cloudRender": 30.8
+    },
+    "topBottleneck": "cloud_render (30.8m; Ch05 3D 15m50s + Ch07 14m53s + master-16x9 12m45s superfast) + stills_qa (25.9m across Gate B R1+R2; persistent-browser 49 stills 68.3s + 37-still delta 60s + flash R2 51s)",
+    "upgradeApplied": "Promoted DoctrineAuditDossier to src/components/nbe/ (Gate B R2 94/100 PROMOTE); hardened VerticalCaptionBand safe-zone clamping & long hyphenated number normalization; fixed ComparisonScaleBoard pre-slam low-contrast opacity; defaulted broll_fetcher trim to 6.5s/CRF 23; banned pixabay_113407 (Slavic book spines); next: retire z-depth-sandwich beside EvidenceHighlightCard & pre-screen dark macro server clips to meanLuma >= 120"
   }
 }
