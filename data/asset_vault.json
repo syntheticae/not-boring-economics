@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-24T04:11:00Z",
+  "updatedUtc": "2026-12-24T07:03:00Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -13,6 +13,7 @@
     "src/components/nbe/CircularBankDiorama.tsx",
     "src/components/nbe/ComparisonScaleBoard.tsx",
     "src/components/nbe/CutoutStage.tsx",
+    "src/components/nbe/DemurrageVelocityDiorama.tsx",
     "src/components/nbe/DeskCameraCanvas.tsx",
     "src/components/nbe/DoctrineAuditDossier.tsx",
     "src/components/nbe/EndorsedChequeChain.tsx",
@@ -36,6 +37,7 @@
     "src/components/nbe/RedPen.tsx",
     "src/components/nbe/SmithMarketplaceDiorama.tsx",
     "src/components/nbe/SplitFootageDesk.tsx",
+    "src/components/nbe/StampScripDecayCard.tsx",
     "src/components/nbe/ThermalReceipt.tsx",
     "src/components/nbe/VerticalEditorialKit.tsx",
     "src/components/nbe/VisualScaleGrid.tsx"
@@ -100,6 +102,12 @@
       "file": "src/components/nbe/SmithMarketplaceDiorama.tsx",
       "meanLumaVerified": 227.35,
       "notes": "Dual-mode Bright Studio 3D (umpire_vs_trader luma 228.12 / short1 230.06 & surgical_split luma 227.35-228.59; RoomEnvironment + ACESFilmic + Edges, coins-only gold, collision-free projected callouts)."
+    },
+    {
+      "name": "DemurrageVelocityDiorama",
+      "file": "src/components/nbe/DemurrageVelocityDiorama.tsx",
+      "meanLumaVerified": 213.87,
+      "notes": "Dual-mode Bright Studio 3D (hoard_vs_spend luma 213.87-214.12 / short1 224.53 & overheat_ceiling luma 211.19-212.86; RoomEnvironment + ACESFilmic + Edges, 140x140 studio floor, coins-only gold, collision-free projected callouts)."
     }
   ],
   "audioGrooves": [
@@ -480,6 +488,25 @@
         "1776",
         "economics"
       ]
+    },
+    {
+      "path": "public/media/ep10/stamp_note_cutout.png",
+      "tags": [
+        "money",
+        "scrip",
+        "demurrage",
+        "banknote",
+        "worgl"
+      ]
+    },
+    {
+      "path": "public/media/ep10/hourglass_cutout.png",
+      "tags": [
+        "time",
+        "expiration",
+        "decay",
+        "inflation"
+      ]
     }
   ],
   "archivedBrollVaults": [
@@ -682,6 +709,11 @@
       "file": "broll_03_antique_books.mp4 (retired)",
       "pixabayId": "pixabay_113407",
       "reason": "Antique leather book spines carry readable non-English Slavic/Central-European embossed lettering ('...MACUSKA...') inside the 9:16 safe zone \u2014 caught by EP09 Gate B R1 blind critic; replaced with pixabay_46922 (English US $1 engraving)."
+    },
+    {
+      "file": "broll_05_austria_alpine.mp4 (retired)",
+      "pixabayId": "pixabay_181518",
+      "reason": "Hallstatt lakeside yellow building carries legible German signage 'Hotel Gr\u00fcner Baum' in foreground \u2014 caught by EP10 Gate B R1 blind critic; replaced with pixabay_198280 (Wolfgangsee sunlit Austrian Alps, zero signage)."
     }
   ]
 }

@@ -985,6 +985,122 @@
         "archiveSha256": "2ac26bc7501328972c6a6606087d9fd97400295f93fb81490b63b433fe0cf344",
         "archivedUtc": "2026-12-24T04:15:34Z"
       }
+    },
+    {
+      "id": "ep10",
+      "status": "completed",
+      "title": "Your Money Expires in 30 Days. What Do You Do?",
+      "evidenceTrack": "Track 3",
+      "primaryFiling": "Silvio Gesell The Natural Economic Order (1916) + Keynes General Theory Ch. 23 (1936) + Unterguggenberger Institute / IJCCR Worgl Archive (1932-1933) + Fed. Reserve Bank of Cleveland (2008) + Deutsche Bundesbank (2014) / Rosl (2006) Chiemgauer Study + ECB (-0.50%) & SNB (-0.75%) Policy Decisions + Liu et al. (UChicago BFI / AEJ: Macroeconomics 2023) Hangzhou Coupons (>1M users) + NBER Working Paper w32376 + Coibion et al. (2020) CARES Act",
+      "pillar": "Economic Thought Experiments",
+      "thumbnailFile": "Ep10_Thumb_A.png",
+      "openingArchetype": "PhysicalObjectTearDown",
+      "thumbnailArchetype": "TactilePhysicalMetaphor",
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "51531691768",
+      "distinctiveEntities": [
+        "worgl",
+        "demurrage",
+        "expiring money",
+        "silvio gesell",
+        "freigeld",
+        "michael unterguggenberger",
+        "stamp scrip",
+        "irving fisher",
+        "chiemgauer",
+        "deutsche bundesbank",
+        "negative interest rates",
+        "ecb",
+        "swiss national bank",
+        "hangzhou digital coupons",
+        "cares act"
+      ],
+      "durationSec16x9": 582.61,
+      "verticalPack": {
+        "files": [
+          "Ep10_Teaser1_9x16.mp4",
+          "Ep10_Short1_9x16.mp4",
+          "Ep10_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          29.91,
+          35.71,
+          33.01
+        ],
+        "topBottleneck": "master-teasers completed in 1m51s (all-time record); Remote skips local tempo.py",
+        "metrics": {
+          "lufs": [
+            -14.4,
+            -14.7,
+            -14.7
+          ],
+          "truePeak": [
+            -4.2,
+            -4.3,
+            -4.2
+          ],
+          "brollCoverageAvg": 43.8
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 1,
+          "r1Score": 93,
+          "finalScore": 93
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 80,
+          "finalScore": 96,
+          "rndVerdict": "PROMOTE"
+        },
+        "innovationBet": {
+          "name": "StampScripDecayCard",
+          "verdict": "PROMOTE",
+          "promotedPath": "src/components/nbe/StampScripDecayCard.tsx"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.7,
+        "truePeak16x9": -3.7,
+        "brollCoverage16x9": 40.4,
+        "dioramaLumaMin": 211.19
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v4.2",
+        "startedUtc": "2026-12-24T05:49:05Z",
+        "dispatchedUtc": "2026-12-24T07:00:15Z",
+        "completedUtc": "2026-12-24T07:28:34Z",
+        "totalCycleMinutes": 99.5,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 99.5,
+        "preProdMinutes": 71.2,
+        "cloudRenderMinutes": 23.3,
+        "proofQaMinutes": 5.0,
+        "deltaVsPrevMinutes": 5.4,
+        "tempoMedianPct": null,
+        "lufs": -14.7,
+        "truePeak": -3.7,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 3.6,
+          "sec_research": 4.9,
+          "script_vo": 11.6,
+          "broll": 0.7,
+          "tsx": 8.2,
+          "stills_qa": 42.2,
+          "qa_handoff": 5.0,
+          "cloudRender": 23.3
+        },
+        "topBottleneck": "stills_qa (42.2m incl. VM restart during initial stills batch + Gate B R1+R2 + Hallstatt B-roll swap) + cloud_render (23.3m ALL-TIME RECORD: Ch05 3D 12m57s, master-16x9 8m10s, master-teasers 1m51s)",
+        "upgradeApplied": "Promoted StampScripDecayCard to src/components/nbe/ (Gate B R2 96/100 ALL-TIME RECORD, PROMOTE); parameterized DoctrineAuditDossier treatiseBadge/filingBadge + lifted verdict stamp; replaced hollow ComparisonScaleBoard boxes with solid Ink/Red tiles & clamped rightCutoutSrc height; snapped VerticalFullBleedBroll frame-0 opacity; banned pixabay_181518 (Hallstatt Hotel Gruner Baum); achieved 23.3m cloud render record via compact 63s Ch05 3D"
+      }
     }
-  ]
+  ],
+  "updatedUtc": "2026-12-24T07:26:00Z"
 }
