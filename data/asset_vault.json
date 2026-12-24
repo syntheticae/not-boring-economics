@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-23T12:46:04.515950Z",
+  "updatedUtc": "2026-12-24T02:03:00Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
+    "src/components/nbe/AlphabetCashDiorama.tsx",
     "src/components/nbe/AnimatedNumberRoll.tsx",
     "src/components/nbe/BaumolSplitDiorama.tsx",
     "src/components/nbe/CameraRig.tsx",
@@ -24,6 +25,7 @@
     "src/components/nbe/MultiAngleShotDirector.tsx",
     "src/components/nbe/NBEThumbnailV2.tsx",
     "src/components/nbe/NBETransitions.tsx",
+    "src/components/nbe/PaperVsCashReconciler.tsx",
     "src/components/nbe/PerforatedStubTeardown.tsx",
     "src/components/nbe/PhotoCutout.tsx",
     "src/components/nbe/PnLStatement.tsx",
@@ -84,6 +86,12 @@
       "file": "src/components/nbe/PubClearingDiorama.tsx",
       "meanLumaVerified": 232.73,
       "notes": "Dual-mode Bright Studio 3D (vault_vs_pub luma 236.54 / teaser1 232.73 & clearing_mountain luma 237.50; RoomEnvironment + ACESFilmic + Edges, dark-iron padlock, coins-only gold, collision-free callouts)."
+    },
+    {
+      "name": "AlphabetCashDiorama",
+      "file": "src/components/nbe/AlphabetCashDiorama.tsx",
+      "meanLumaVerified": 232.97,
+      "notes": "Dual-mode Bright Studio 3D (waymo_ringfence luma 234.81-235.37 / short1 232.97 & cloud_backlog luma 236.09-236.65; RoomEnvironment + ACESFilmic + Edges, coins-only gold, collision-free projected callouts)."
     }
   ],
   "audioGrooves": [
@@ -367,6 +375,62 @@
         "ep07"
       ],
       "source": "ep07_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/gpu_chip_cutout.png",
+      "tags": [
+        "gpu",
+        "ai",
+        "hardware",
+        "semiconductor",
+        "shared"
+      ],
+      "source": "hoisted_from_ep02_for_cloud_sparse_checkout"
+    },
+    {
+      "path": "public/media/nbe/server_rack_cutout.png",
+      "tags": [
+        "datacenter",
+        "server",
+        "cloud",
+        "capex",
+        "shared"
+      ],
+      "source": "hoisted_from_ep02_for_cloud_sparse_checkout"
+    },
+    {
+      "path": "public/media/nbe/rubber_stamp_cutout.png",
+      "tags": [
+        "stamp",
+        "audit",
+        "endorsed",
+        "accounting",
+        "shared"
+      ],
+      "source": "hoisted_from_ep07_for_cloud_sparse_checkout"
+    },
+    {
+      "path": "public/media/ep08/waymo_robotaxi_cutout.png",
+      "tags": [
+        "waymo",
+        "robotaxi",
+        "autonomous",
+        "alphabet",
+        "ep08"
+      ],
+      "source": "ep08_magenta_keyed"
+    },
+    {
+      "path": "public/media/ep08/century_bond_cutout.png",
+      "tags": [
+        "bond",
+        "debt",
+        "century_bond",
+        "scroll",
+        "treasury",
+        "ep08"
+      ],
+      "source": "ep08_magenta_keyed"
     }
   ],
   "archivedBrollVaults": [

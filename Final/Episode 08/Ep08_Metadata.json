@@ -59,5 +59,35 @@
     "teaser1": "Alphabet reported $201.2B in profit — yet free cash flow plunged to -$4.8B, buybacks hit $0, and Google borrowed $85.2B across 7 currencies. Full SEC 10-Q audit linked! #economics #google #accounting",
     "short1": "Buried in Alphabet's Q3 2026 10-Q: Waymo's $5B SOFR + 5.25% loan is NOT guaranteed by Alphabet. Here is why AI CapEx forced Google's hand. #economics #waymo #google",
     "short2": "One SEC ratio proves AI broke Big Tech: CapEx as a % of operating cash flow. Apple 6.2% vs Alphabet 103.8% vs Amazon 127.9%. Accounting education only. #economics #bigtech #ai"
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v4.2",
+    "startedUtc": "2026-12-24T00:08:29Z",
+    "dispatchedUtc": "2026-12-24T01:25:18Z",
+    "completedUtc": "2026-12-24T02:04:17Z",
+    "totalCycleMinutes": 115.8,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 115.8,
+    "preProdMinutes": 76.8,
+    "cloudRenderMinutes": 25.9,
+    "proofQaMinutes": 5.7,
+    "deltaVsPrevMinutes": -159.5,
+    "tempoMedianPct": null,
+    "lufs": -14.7,
+    "truePeak": -3.1,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 1.3,
+      "topic_scout": 3.3,
+      "sec_research": 13.9,
+      "script_vo": 11.6,
+      "broll": 7.2,
+      "tsx": 6.8,
+      "stills_qa": 32.7,
+      "qa_handoff": 5.7,
+      "cloudRender": 25.9
+    },
+    "topBottleneck": "stills_qa (32.7m across Gate B R1+R2; persistent-browser 50 stills in 72.3s + flash delta R2 46s) + cloud_render (33.3m window incl. 6m failed --concurrency=3 run 51482219993; clean run 51483187245 was 25.9m w/ superfast 10m55s)",
+    "upgradeApplied": "Clamped render-episode.yml concurrency to min(3, nproc) for 2-vCPU runners; hoisted shared cutouts to public/media/nbe/; promoted PaperVsCashReconciler to src/components/nbe/; verified v4.2 persistent-browser stills (50 stills in 72.3s), flash delta Gate B R2 (46s), & superfast master-16x9 (10m55s); next: default broll_fetcher trim to 6.5s/CRF 23 & avoid cross-chapter B-roll clip repeats"
   }
 }

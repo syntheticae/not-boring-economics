@@ -12,7 +12,7 @@ import {
   VerticalStatCard,
 } from "../../../components/nbe/VerticalEditorialKit";
 import { NBE_COLORS, NBE_FONTS } from "../../../design/tokens";
-import { PaperVsCashReconciler } from "../components/PaperVsCashReconciler";
+import { PaperVsCashReconciler } from "../../../components/nbe/PaperVsCashReconciler";
 import { antiFreezeMotion, DarkLedgerGrid, VerticalEvidenceStrip } from "../components/ep08Ui";
 import { buildVerticalSfx, getEp08Vertical, getVBeat, sliceVSubShots } from "./verticalHelpers";
 

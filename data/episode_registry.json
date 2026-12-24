@@ -737,6 +737,124 @@
         "archiveSha256": "ef8c65c54e0f7cabf5f270c788be6865c1d2427588e3a621d0d0669a8d064469",
         "archivedUtc": "2026-12-23T12:49:38Z"
       }
+    },
+    {
+      "id": "ep08",
+      "status": "completed",
+      "title": "Google Made $201B — Then Borrowed $85B",
+      "evidenceTrack": "Track 1",
+      "primaryFiling": "Alphabet Inc. Q3 2026 Form 10-Q (0001652044-26-000084, filed Oct 29 2026) + Q1/Q2 2026 Form 10-Qs + FY2025 Form 10-K + 2026 SEC Peer Filings (AAPL FY26 10-K, MSFT FY26 10-K, META Q3 2026 10-Q, AMZN Q3 2026 10-Q)",
+      "pillar": "Company Forensics",
+      "thumbnailFile": "Ep08_Thumb_A.png",
+      "openingArchetype": "PriceTagParadoxSplit",
+      "thumbnailArchetype": "MixedMediaPhotoCollage",
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "51483187245",
+      "distinctiveEntities": [
+        "alphabet",
+        "googl",
+        "google",
+        "waymo",
+        "spacex",
+        "wiz",
+        "gfiber",
+        "crux ai",
+        "berkshire hathaway",
+        "century bonds",
+        "google cloud",
+        "ai capex",
+        "apple",
+        "microsoft",
+        "meta",
+        "amazon"
+      ],
+      "durationSec16x9": 692.51,
+      "verticalPack": {
+        "files": [
+          "Ep08_Teaser1_9x16.mp4",
+          "Ep08_Short1_9x16.mp4",
+          "Ep08_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          32.81,
+          34.91,
+          32.0
+        ],
+        "topBottleneck": "master-teasers completed in 2m04s (superfast); Remote skips local tempo.py",
+        "metrics": {
+          "lufs": [
+            -14.2,
+            -14.7,
+            -14.2
+          ],
+          "truePeak": [
+            -3.8,
+            -4.1,
+            -4.4
+          ],
+          "brollCoverageAvg": 38.0
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 3,
+          "r1Score": 62,
+          "r2Score": 74,
+          "finalScore": 89
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 73,
+          "finalScore": 94,
+          "rndVerdict": "PROMOTE",
+          "r2Model": "flash"
+        },
+        "innovationBet": {
+          "name": "PaperVsCashReconciler",
+          "verdict": "PROMOTE",
+          "promotedPath": "src/components/nbe/PaperVsCashReconciler.tsx"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.7,
+        "truePeak16x9": -3.1,
+        "brollCoverage16x9": 35.9,
+        "dioramaLumaMin": 232.97
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v4.2",
+        "startedUtc": "2026-12-24T00:08:29Z",
+        "dispatchedUtc": "2026-12-24T01:25:18Z",
+        "completedUtc": "2026-12-24T02:04:17Z",
+        "totalCycleMinutes": 115.8,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 115.8,
+        "preProdMinutes": 76.8,
+        "cloudRenderMinutes": 25.9,
+        "proofQaMinutes": 5.7,
+        "deltaVsPrevMinutes": -159.5,
+        "tempoMedianPct": null,
+        "lufs": -14.7,
+        "truePeak": -3.1,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 1.3,
+          "topic_scout": 3.3,
+          "sec_research": 13.9,
+          "script_vo": 11.6,
+          "broll": 7.2,
+          "tsx": 6.8,
+          "stills_qa": 32.7,
+          "qa_handoff": 5.7,
+          "cloudRender": 25.9
+        },
+        "topBottleneck": "stills_qa (32.7m across Gate B R1+R2; persistent-browser 50 stills in 72.3s + flash delta R2 46s) + cloud_render (33.3m window incl. 6m failed --concurrency=3 run 51482219993; clean run 51483187245 was 25.9m w/ superfast 10m55s)",
+        "upgradeApplied": "Clamped render-episode.yml concurrency to min(3, nproc) for 2-vCPU runners; hoisted shared cutouts to public/media/nbe/; promoted PaperVsCashReconciler to src/components/nbe/; verified v4.2 persistent-browser stills (50 stills in 72.3s), flash delta Gate B R2 (46s), & superfast master-16x9 (10m55s); next: default broll_fetcher trim to 6.5s/CRF 23 & avoid cross-chapter B-roll clip repeats"
+      }
     }
   ]
 }

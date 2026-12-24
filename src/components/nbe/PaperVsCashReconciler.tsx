@@ -1,8 +1,8 @@
 import React, { useMemo } from "react";
 import { Easing, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import rough from "roughjs";
-import { NBE_COLORS, NBE_FONTS } from "../../../design/tokens";
-import { RedPenWrap } from "../../../components/nbe/RedPen";
+import { NBE_COLORS, NBE_FONTS } from "../../design/tokens";
+import { RedPenWrap } from "./RedPen";
 
 export interface ReconcilerRow {
   label: string;
@@ -45,11 +45,11 @@ const DEFAULT_RIGHT_ROWS: ReconcilerRow[] = [
 ];
 
 /**
- * EP08 Scoped Innovation Bet: PaperVsCashReconciler.
- * Two-column SEC Form 10-Q forensic ledger clipped by a flat-ink archival binder tab:
- * Left page = Paper GAAP Profit (non-cash markup slashed in red), bridged by an animated
- * roughjs red-ink transfer arrow to Right page = Real Cash Flow, finishing with a spring-slammed
- * Signal Red audit stamp ("CASH NEGATIVE"). Zero 2D gold; supports 16:9 and compact 9:16 layouts.
+ * Promoted from EP08 Gate B (94/100, PROMOTE): PaperVsCashReconciler.
+ * Two-column SEC forensic ledger comparing Paper GAAP Profit (non-cash markup slashed in red)
+ * bridged by an animated roughjs red-ink transfer arrow to Real Cash Flow, finishing with a
+ * spring-slammed Signal Red audit stamp ("CASH NEGATIVE"). Zero 2D gold; supports 16:9 and
+ * compact 9:16 layouts.
  */
 export const PaperVsCashReconciler: React.FC<PaperVsCashReconcilerProps> = ({
   filingTag = "SEC FORM 10-Q · ALPHABET INC. · 9M ENDED SEP 30, 2026",
