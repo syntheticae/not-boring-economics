@@ -112,6 +112,19 @@ import { Ep08Teaser1Vertical } from "./episodes/ep08/verticals/Ep08Teaser1Vertic
 import { Ep08Short1Vertical } from "./episodes/ep08/verticals/Ep08Short1Vertical";
 import { Ep08Short2Vertical } from "./episodes/ep08/verticals/Ep08Short2Vertical";
 import { getEp08Vertical } from "./episodes/ep08/verticals/verticalHelpers";
+import { Ep09ThumbA } from "./episodes/ep09/Ep09Thumbnails";
+import { Ep09Ch01ColdOpen } from "./episodes/ep09/chapters/Ep09Ch01ColdOpen";
+import { Ep09Ch02PinFactoryScale } from "./episodes/ep09/chapters/Ep09Ch02PinFactoryScale";
+import { Ep09Ch03JointStockCanals } from "./episodes/ep09/chapters/Ep09Ch03JointStockCanals";
+import { Ep09Ch04TraderVsSovereign } from "./episodes/ep09/chapters/Ep09Ch04TraderVsSovereign";
+import { Ep09Ch05MarketplaceToll3D } from "./episodes/ep09/chapters/Ep09Ch05MarketplaceToll3D";
+import { Ep09Ch06CounterArgument } from "./episodes/ep09/chapters/Ep09Ch06CounterArgument";
+import { Ep09Ch07SmithCEODecree } from "./episodes/ep09/chapters/Ep09Ch07SmithCEODecree";
+import { getEp09Chapter } from "./episodes/ep09/chapters/chapterHelpers";
+import { Ep09Teaser1Vertical } from "./episodes/ep09/verticals/Ep09Teaser1Vertical";
+import { Ep09Short1Vertical } from "./episodes/ep09/verticals/Ep09Short1Vertical";
+import { Ep09Short2Vertical } from "./episodes/ep09/verticals/Ep09Short2Vertical";
+import { getEp09Vertical } from "./episodes/ep09/verticals/verticalHelpers";
 
 const EP01_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
   { id: "ch01", comp: Ep01Ch01ColdOpen },
@@ -239,6 +252,22 @@ const EP08_VERTICALS: Array<{ id: string; comp: React.FC }> = [
   { id: "teaser1", comp: Ep08Teaser1Vertical },
   { id: "short1", comp: Ep08Short1Vertical },
   { id: "short2", comp: Ep08Short2Vertical },
+];
+
+const EP09_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
+  { id: "ch01", comp: Ep09Ch01ColdOpen },
+  { id: "ch02", comp: Ep09Ch02PinFactoryScale },
+  { id: "ch03", comp: Ep09Ch03JointStockCanals },
+  { id: "ch04", comp: Ep09Ch04TraderVsSovereign },
+  { id: "ch05", comp: Ep09Ch05MarketplaceToll3D },
+  { id: "ch06", comp: Ep09Ch06CounterArgument },
+  { id: "ch07", comp: Ep09Ch07SmithCEODecree },
+];
+
+const EP09_VERTICALS: Array<{ id: string; comp: React.FC }> = [
+  { id: "teaser1", comp: Ep09Teaser1Vertical },
+  { id: "short1", comp: Ep09Short1Vertical },
+  { id: "short2", comp: Ep09Short2Vertical },
 ];
 
 export const RemotionRoot: React.FC = () => {
@@ -566,6 +595,44 @@ export const RemotionRoot: React.FC = () => {
         <Composition
           id="Ep08ThumbA"
           component={Ep08ThumbA}
+          durationInFrames={1}
+          fps={30}
+          width={1280}
+          height={720}
+        />
+      </Folder>
+      <Folder name="NotBoringEconomics-EP09">
+        {EP09_VERTICALS.map(({ id, comp }) => {
+          const v = getEp09Vertical(id);
+          return (
+            <Composition
+              key={v.compId}
+              id={v.compId}
+              component={comp}
+              durationInFrames={v.durationFrames}
+              fps={30}
+              width={1080}
+              height={1920}
+            />
+          );
+        })}
+        {EP09_FULL_CHAPTERS.map(({ id, comp }) => {
+          const ch = getEp09Chapter(id);
+          return (
+            <Composition
+              key={ch.compId}
+              id={ch.compId}
+              component={comp}
+              durationInFrames={ch.durationFrames}
+              fps={30}
+              width={1920}
+              height={1080}
+            />
+          );
+        })}
+        <Composition
+          id="Ep09ThumbA"
+          component={Ep09ThumbA}
           durationInFrames={1}
           fps={30}
           width={1280}

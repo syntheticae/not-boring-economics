@@ -1,0 +1,1001 @@
+1
+00:00:00,000 --> 00:00:03,480
+Everyone assumes Adam Smith — the
+godfather of modern capitalism —
+
+2
+00:00:03,500 --> 00:00:07,460
+would walk into Amazon's Seattle
+headquarters and hand leadership a golden trophy.
+
+3
+00:00:07,940 --> 00:00:11,520
+That is because almost nobody has actually
+read his seventeen seventy-six book,
+
+4
+00:00:11,720 --> 00:00:12,720
+The Wealth of Nations.
+
+5
+00:00:12,960 --> 00:00:16,644
+The famous phrase invisible hand appears
+just three times across more than one
+
+6
+00:00:16,664 --> 00:00:17,664
+thousand pages.
+
+7
+00:00:17,820 --> 00:00:21,120
+Meanwhile, the word monopoly shows
+up over one hundred fifty times —
+
+8
+00:00:21,140 --> 00:00:23,100
+and Smith attacked almost
+every single one of them.
+
+9
+00:00:23,360 --> 00:00:25,320
+So let's run an actual
+economic thought experiment.
+
+10
+00:00:25,340 --> 00:00:29,800
+Drop Adam Smith straight into Amazon's
+CEO chair today and place Amazon's audited
+
+11
+00:00:29,820 --> 00:00:32,720
+fiscal twenty twenty-five
+Form ten-K on his oak desk.
+
+12
+00:00:32,740 --> 00:00:36,080
+Seven hundred sixteen point nine
+billion dollars in net sales —
+
+13
+00:00:36,100 --> 00:00:38,100
+the largest corporate
+revenue engine on Earth.
+
+14
+00:00:38,120 --> 00:00:39,920
+One point five eight million employees.
+
+15
+00:00:39,940 --> 00:00:42,700
+One hundred twenty-eight point
+seven billion in cloud computing.
+
+16
+00:00:43,180 --> 00:00:45,700
+And two hundred forty point eight billion
+dollars collected from independent
+
+17
+00:00:45,720 --> 00:00:47,620
+merchants through seller
+fees and advertising.
+
+18
+00:00:48,340 --> 00:00:49,820
+Most people jump to one of
+two cartoon predictions:
+
+19
+00:00:50,360 --> 00:00:52,440
+either Smith worships free
+markets and touches nothing,
+
+20
+00:00:52,880 --> 00:00:55,640
+or he smashes the entire
+empire into fifty tiny pieces.
+
+21
+00:00:55,660 --> 00:00:59,540
+Put his exact seventeen seventy-six rules
+side by side with Amazon's modern filings,
+
+22
+00:00:59,560 --> 00:01:04,360
+and a sharper verdict appears — CEO Adam
+Smith would fiercely defend half of Amazon,
+
+23
+00:01:04,380 --> 00:01:06,820
+and take a surgical knife
+straight to the other half.
+
+24
+00:01:07,160 --> 00:01:10,000
+This is forensic economic history
+paired with audited corporate numbers,
+
+25
+00:01:10,280 --> 00:01:11,280
+never investment advice.
+
+26
+00:01:12,967 --> 00:01:16,387
+Walk Adam Smith onto the floor of a
+modern Amazon fulfillment center first,
+
+27
+00:01:16,707 --> 00:01:18,567
+and watch his jaw hit the concrete.
+
+28
+00:01:19,007 --> 00:01:21,927
+Book One, Chapter One of The Wealth of
+Nations opens with his greatest obsession:
+
+29
+00:01:22,247 --> 00:01:24,607
+the division of labor
+inside a tiny pin factory.
+
+30
+00:01:24,947 --> 00:01:28,747
+Working alone, Smith observed, an
+untrained craftsman could barely make one pin a
+
+31
+00:01:28,767 --> 00:01:30,467
+day, and certainly not twenty.
+
+32
+00:01:30,487 --> 00:01:34,087
+Split that exact job into eighteen
+specialized operations across just ten workers,
+
+33
+00:01:34,487 --> 00:01:37,401
+and suddenly they crank out
+forty-eight thousand pins a day —
+
+34
+00:01:37,421 --> 00:01:40,611
+four thousand eight hundred pins per
+worker, multiplying output by more than two
+
+35
+00:01:40,631 --> 00:01:41,667
+hundred forty times.
+
+36
+00:01:42,077 --> 00:01:46,327
+Now scale Smith's eighteen-step pin
+factory to Amazon's audited Form ten-K.
+
+37
+00:01:46,347 --> 00:01:49,196
+Amazon coordinates roughly one point five
+eight million employees alongside three
+
+38
+00:01:49,216 --> 00:01:52,107
+hundred fifty-seven billion dollars
+of net property and equipment.
+
+39
+00:01:52,487 --> 00:01:55,867
+In fiscal twenty twenty-five alone, Amazon
+spent one hundred nine point one billion
+
+40
+00:01:55,887 --> 00:01:56,887
+dollars on fulfillment
+
+41
+00:01:57,127 --> 00:01:59,553
+and another one hundred two point
+seven billion on worldwide shipping —
+
+42
+00:01:59,573 --> 00:02:02,787
+two hundred eleven point eight billion
+dollars of relentless physical logistics
+
+43
+00:02:02,807 --> 00:02:05,367
+moving an estimated six
+point nine billion U.S.
+
+44
+00:02:05,387 --> 00:02:07,227
+parcels a year according to Pitney Bowes.
+
+45
+00:02:07,247 --> 00:02:10,787
+Now place Smith's own consumer test right
+next to Amazon's segment earnings sheet.
+
+46
+00:02:10,807 --> 00:02:13,427
+In Book Four, Chapter Eight, Smith
+wrote his absolute north star:
+
+47
+00:02:13,767 --> 00:02:15,907
+Consumption is the sole end
+and purpose of all production,
+
+48
+00:02:16,307 --> 00:02:19,427
+and the interest of the producer ought to
+be attended to only so far as it promotes
+
+49
+00:02:19,447 --> 00:02:20,447
+that of the consumer.
+
+50
+00:02:20,727 --> 00:02:23,463
+Check Amazon's retail operating margins
+in the twenty twenty-five ten-K:
+
+51
+00:02:23,483 --> 00:02:26,187
+six point nine percent in North
+America, and just two point nine percent
+
+52
+00:02:26,207 --> 00:02:27,207
+internationally.
+
+53
+00:02:27,247 --> 00:02:30,347
+That is a razor-thin distribution
+machine slashing friction for shoppers.
+
+54
+00:02:31,087 --> 00:02:32,707
+Verdict number one from CEO Adam Smith?
+
+55
+00:02:33,087 --> 00:02:35,347
+Keep the fulfillment pin
+factory completely intact.
+
+56
+00:02:35,847 --> 00:02:39,167
+Every warehouse scanner, conveyor belt,
+and delivery route is Smith's division of
+
+57
+00:02:39,187 --> 00:02:40,667
+labor running at planetary speed.
+
+58
+00:02:42,267 --> 00:02:45,767
+Next, Adam Smith rides the elevator up to
+the boardroom and reads Amazon's corporate
+
+59
+00:02:45,787 --> 00:02:48,087
+structure — and his smile vanishes fast.
+
+60
+00:02:48,587 --> 00:02:52,587
+Modern textbooks gloss over how deeply
+Smith distrusted giant publicly traded
+
+61
+00:02:52,607 --> 00:02:55,167
+corporations, which the eighteenth
+century called joint-stock companies.
+
+62
+00:02:55,607 --> 00:02:58,207
+In Book Five, Chapter One,
+Smith delivered a blunt warning:
+
+63
+00:02:58,487 --> 00:03:01,267
+because corporate directors manage other
+people's money rather than their own,
+
+64
+00:03:01,767 --> 00:03:04,407
+negligence and profusion must
+always prevail, more or less,
+
+65
+00:03:04,427 --> 00:03:05,687
+in the management of such a company.
+
+66
+00:03:05,967 --> 00:03:07,867
+Yet Smith wasn't a rigid dogmatist.
+
+67
+00:03:08,187 --> 00:03:11,267
+Right inside that same chapter, he carved
+out exactly four industries where gigantic
+
+68
+00:03:11,287 --> 00:03:13,987
+joint-stock capital actually
+beat small private firms:
+
+69
+00:03:14,227 --> 00:03:17,547
+banking, insurance, municipal
+water supply, and navigable canals.
+
+70
+00:03:17,807 --> 00:03:18,627
+Why those four?
+
+71
+00:03:18,647 --> 00:03:22,327
+Because each requires massive upfront
+fixed capital that no individual shopkeeper
+
+72
+00:03:22,347 --> 00:03:24,627
+could raise, and each
+runs on strict, uniform,
+
+73
+00:03:25,007 --> 00:03:27,367
+repeatable rules that serve
+the entire economy underneath.
+
+74
+00:03:27,767 --> 00:03:31,967
+Now flip straight to the AWS line in
+Amazon's fiscal twenty twenty-five Form ten-K.
+
+75
+00:03:31,987 --> 00:03:35,227
+Amazon Web Services pulled in one hundred
+twenty-eight point seven billion dollars
+
+76
+00:03:35,247 --> 00:03:38,107
+in sales and forty-five point
+six billion in operating income
+
+77
+00:03:39,547 --> 00:03:42,247
+— a thirty-five point four percent margin
+generating fifty-seven percent of Amazon's
+
+78
+00:03:42,267 --> 00:03:45,707
+entire eighty-billion-dollar operating
+profit from just eighteen percent of total
+
+79
+00:03:45,727 --> 00:03:46,387
+revenue.
+
+80
+00:03:46,407 --> 00:03:49,587
+By the first nine months of twenty
+twenty-six, AWS margins jumped again to
+
+81
+00:03:49,607 --> 00:03:52,647
+thirty-eight point six percent, backed
+by one hundred twenty-eight point three
+
+82
+00:03:52,667 --> 00:03:54,567
+billion dollars in annual
+company capital spending.
+
+83
+00:03:55,047 --> 00:03:57,447
+Cloud infrastructure is the
+twenty-first-century navigable canal.
+
+84
+00:03:57,847 --> 00:04:01,087
+Smith wouldn't shatter the canal — he
+would protect its capital scale while
+
+85
+00:04:01,107 --> 00:04:02,967
+forbidding artificial lock-in tolls.
+
+86
+00:04:02,987 --> 00:04:05,347
+When private infrastructure becomes
+the highway everyone else rides on,
+
+87
+00:04:05,547 --> 00:04:08,267
+the real economic question
+shifts from size to open access.
+
+88
+00:04:09,934 --> 00:04:12,894
+So far, Amazon has passed two
+of Adam Smith's toughest tests.
+
+89
+00:04:13,394 --> 00:04:15,574
+Then he turns to the revenue
+disaggregation table,
+
+90
+00:04:15,874 --> 00:04:19,034
+stops dead in his tracks, and
+slams a red seal onto the page.
+
+91
+00:04:19,374 --> 00:04:21,854
+Because Smith had already fought this
+exact corporate structure two hundred fifty
+
+92
+00:04:21,874 --> 00:04:25,174
+years ago — and he called it
+a nuisance in every respect:
+
+93
+00:04:25,554 --> 00:04:26,954
+the English East India Company.
+
+94
+00:04:27,254 --> 00:04:30,414
+Granted a royal charter in sixteen
+hundred, by seventeen seventy-three the company
+
+95
+00:04:30,434 --> 00:04:34,254
+had up to eighteen million pounds of
+unsold tea rotting in London warehouses,
+
+96
+00:04:34,974 --> 00:04:38,534
+begged the Bank of England for rescue
+credit, and yet simultaneously ruled entire
+
+97
+00:04:38,554 --> 00:04:41,954
+provinces in Bengal as both private
+merchant and government ruler.
+
+98
+00:04:42,374 --> 00:04:44,014
+In Book Five, Chapter Two
+of The Wealth of Nations,
+
+99
+00:04:44,434 --> 00:04:47,214
+Smith wrote the kill shot that reads
+like it was drafted for modern digital
+
+100
+00:04:47,234 --> 00:04:50,874
+platforms: No two characters seem more
+inconsistent than those of trader and
+
+101
+00:04:50,894 --> 00:04:51,534
+sovereign.
+
+102
+00:04:51,554 --> 00:04:52,054
+Why?
+
+103
+00:04:52,074 --> 00:04:54,734
+As sovereign — the umpire
+setting marketplace laws —
+
+104
+00:04:54,754 --> 00:04:57,974
+your duty is to keep trade open,
+transparent, and fair for every merchant.
+
+105
+00:04:58,434 --> 00:04:59,434
+As a competing trader,
+
+106
+00:04:59,674 --> 00:05:03,694
+your profit incentive is the direct
+opposite: widen your own share and narrow your
+
+107
+00:05:03,714 --> 00:05:04,434
+rivals.
+
+108
+00:05:04,454 --> 00:05:07,694
+Now match Smith's seventeen seventy-six
+doctrine straight against Amazon's audited
+
+109
+00:05:07,714 --> 00:05:08,374
+Form ten-K.
+
+110
+00:05:08,394 --> 00:05:11,714
+Independent third-party sellers supply
+sixty-one percent of all paid units on
+
+111
+00:05:11,734 --> 00:05:15,354
+Amazon's store — paying Amazon one hundred
+seventy-two point two billion dollars in
+
+112
+00:05:15,374 --> 00:05:18,894
+seller services plus a huge share of
+sixty-eight point six billion in advertising,
+
+113
+00:05:19,374 --> 00:05:22,934
+totaling two hundred forty point eight
+billion dollars in fiscal twenty twenty-five.
+
+114
+00:05:22,954 --> 00:05:26,014
+Yet inside that exact same arena
+where Amazon writes search algorithms,
+
+115
+00:05:26,434 --> 00:05:27,794
+Buy Box rules, and Prime eligibility,
+
+116
+00:05:28,254 --> 00:05:31,354
+Amazon ALSO sells two hundred sixty-nine
+point three billion dollars of its own
+
+117
+00:05:31,374 --> 00:05:32,914
+first-party online store goods
+
+118
+00:05:33,434 --> 00:05:35,194
+competing directly
+against its own tenants.
+
+119
+00:05:35,734 --> 00:05:40,114
+To Adam Smith, that isn't free enterprise
+— that is the East India Company packed in
+
+120
+00:05:40,134 --> 00:05:41,134
+corrugated cardboard.
+
+121
+00:05:41,454 --> 00:05:45,854
+That single structural flaw explains why
+independent merchants feel squeezed even
+
+122
+00:05:45,874 --> 00:05:47,794
+while shoppers celebrate two-day shipping.
+
+123
+00:05:49,401 --> 00:05:53,421
+Put Smith's sovereign-versus-trader trap
+in miniature 3D and you see how the math
+
+124
+00:05:53,441 --> 00:05:56,801
+warps incentives automatically — without
+needing a single cartoon villain.
+
+125
+00:05:57,101 --> 00:06:00,621
+Millions of outside merchants source
+products and ship inventory into Amazon's
+
+126
+00:06:00,641 --> 00:06:01,441
+warehouses.
+
+127
+00:06:01,461 --> 00:06:03,821
+To keep showing up on page one,
+they pay referral commissions,
+
+128
+00:06:04,241 --> 00:06:07,921
+fulfillment charges, and sponsored ad
+bids — pumping a river of coins into the
+
+129
+00:06:07,941 --> 00:06:11,581
+marketplace umpire's vault while competing
+shoulder to shoulder with the house brand
+
+130
+00:06:11,601 --> 00:06:12,601
+right next door.
+
+131
+00:06:12,881 --> 00:06:15,641
+Track the live numbers straight into
+Amazon's third-quarter twenty twenty-six Form
+
+132
+00:06:15,661 --> 00:06:16,301
+ten-Q.
+
+133
+00:06:16,321 --> 00:06:19,981
+In ninety days alone, third-party seller
+services reached forty-six point five
+
+134
+00:06:20,001 --> 00:06:23,279
+billion dollars and advertising
+hit nineteen point six billion —
+
+135
+00:06:23,299 --> 00:06:27,041
+sixty-six point one billion combined,
+equal to ninety-six point six percent of
+
+136
+00:06:27,061 --> 00:06:29,521
+Amazon's entire first-party
+online store sales.
+
+137
+00:06:29,921 --> 00:06:32,681
+Independent seller audits by
+Marketplace Pulse show referral fees,
+
+138
+00:06:32,901 --> 00:06:36,241
+fulfillment charges, and ads now consume
+more than fifty percent of a typical
+
+139
+00:06:36,261 --> 00:06:39,381
+seller's revenue, up from roughly
+forty percent five years earlier —
+
+140
+00:06:39,401 --> 00:06:42,225
+while active global sellers narrowed
+from two point four million in twenty
+
+141
+00:06:42,245 --> 00:06:46,061
+twenty-one down to roughly one point six
+five million by late twenty twenty-five.
+
+142
+00:06:46,081 --> 00:06:49,061
+Recall Smith's bluntest sentence
+in Book One, Chapter Eleven:
+
+143
+00:06:49,081 --> 00:06:52,441
+To widen the market and to narrow the
+competition is always the interest of the
+
+144
+00:06:52,461 --> 00:06:53,121
+dealers.
+
+145
+00:06:53,141 --> 00:06:56,541
+That exact tension sits at the core of
+the Federal Trade Commission and seventeen
+
+146
+00:06:56,561 --> 00:07:00,621
+state attorneys general's antitrust
+lawsuit targeting anti-discounting rules and
+
+147
+00:07:00,641 --> 00:07:04,161
+Prime-fulfillment tying — alongside a
+two-point-five-billion-dollar FTC settlement
+
+148
+00:07:04,181 --> 00:07:07,624
+charge booked in Amazon's twenty
+twenty-five ten-K and a twenty twenty-six
+
+149
+00:07:07,644 --> 00:07:10,661
+ad-auction complaint, all of which
+Amazon vigorously disputes in court.
+
+150
+00:07:11,001 --> 00:07:14,161
+Set aside courtroom politics, and Smith's
+seventeen seventy-six law still stands:
+
+151
+00:07:14,181 --> 00:07:16,761
+never let the rule-maker
+play inside the match.
+
+152
+00:07:17,081 --> 00:07:20,821
+Every time fees climb faster than unit
+volume, the marketplace looks less like a
+
+153
+00:07:20,841 --> 00:07:23,581
+free town square and more
+like a private toll road.
+
+154
+00:07:25,034 --> 00:07:27,594
+Hold on — before anyone
+cheers for a blunt breakup,
+
+155
+00:07:27,974 --> 00:07:31,914
+an honest Adam Smith audit must test
+Amazon's strongest counter-argument.
+
+156
+00:07:31,934 --> 00:07:33,954
+Unlike the seventeen
+seventy-three East India Company,
+
+157
+00:07:34,254 --> 00:07:37,254
+Amazon holds zero royal charter
+from Parliament outlawing rivals.
+
+158
+00:07:37,854 --> 00:07:40,674
+Industry estimates place Amazon
+near thirty-six percent of U.S.
+
+159
+00:07:40,694 --> 00:07:43,514
+e-commerce, which is still
+under ten percent of total U.S.
+
+160
+00:07:43,534 --> 00:07:46,254
+retail spending — facing aggressive
+competition from Walmart,
+
+161
+00:07:46,594 --> 00:07:47,914
+Costco, Target, Shopify,
+
+162
+00:07:48,374 --> 00:07:52,074
+and Temu in retail, while battling
+Microsoft Azure and Google Cloud for every
+
+163
+00:07:52,094 --> 00:07:53,114
+enterprise server contract.
+
+164
+00:07:53,134 --> 00:07:56,814
+Just as important, Smith warned that
+clumsy intervention often hurts the exact
+
+165
+00:07:56,834 --> 00:07:58,434
+public it claims to protect.
+
+166
+00:07:58,874 --> 00:08:01,594
+Take a sledgehammer to Amazon's
+two-hundred-eleven-point-eight-billion-dollar
+
+167
+00:08:01,614 --> 00:08:05,374
+fulfillment and shipping machine and chop
+it into twenty isolated regional firms,
+
+168
+00:08:05,874 --> 00:08:08,994
+and you destroy the division of labor
+that delivers household goods across the
+
+169
+00:08:09,014 --> 00:08:10,154
+country in twenty-four hours.
+
+170
+00:08:10,614 --> 00:08:13,934
+If a blind breakup forces consumer
+prices higher and slows every delivery,
+
+171
+00:08:14,294 --> 00:08:17,774
+it directly violates Book Four, Chapter
+Eight — consumption is the sole end of all
+
+172
+00:08:17,794 --> 00:08:18,554
+production.
+
+173
+00:08:18,574 --> 00:08:20,894
+Put both policy paths side by side in 3D:
+
+174
+00:08:20,914 --> 00:08:24,554
+a blunt breakup shatters the logistics
+pin factory and taxes everyday shoppers;
+
+175
+00:08:25,214 --> 00:08:28,114
+surgical separation preserves scale
+economies while stripping away the
+
+176
+00:08:28,134 --> 00:08:29,134
+sovereign-trader conflict.
+
+177
+00:08:29,574 --> 00:08:32,574
+Smith didn't hate big companies that
+earned scale through lower costs —
+
+178
+00:08:32,594 --> 00:08:36,074
+he hated exclusive choke points that
+blocked rivals from competing on a level field.
+
+179
+00:08:36,494 --> 00:08:38,934
+Consumers care about price,
+speed, and selection first —
+
+180
+00:08:38,954 --> 00:08:41,514
+and a sloppy breakup that wrecks
+logistics fails Smith's own test.
+
+181
+00:08:43,134 --> 00:08:46,734
+So after auditing seven hundred sixteen
+point nine billion dollars in revenue
+
+182
+00:08:46,754 --> 00:08:51,014
+through a seventeen seventy-six treatise,
+what executive order does CEO Adam Smith
+
+183
+00:08:51,034 --> 00:08:52,214
+sign on day one?
+
+184
+00:08:52,474 --> 00:08:54,494
+Not hands-off worship,
+and not blind demolition.
+
+185
+00:08:54,974 --> 00:08:58,114
+He signs a three-part structural
+separation straight from The Wealth of Nations.
+
+186
+00:08:58,654 --> 00:09:02,254
+Order one: keep the logistics fulfillment
+network and AWS cloud canals unified
+
+187
+00:09:02,794 --> 00:09:04,814
+so households keep low
+prices and massive scale.
+
+188
+00:09:05,254 --> 00:09:08,814
+Order two: structurally separate the
+marketplace umpire from the first-party retail
+
+189
+00:09:08,834 --> 00:09:12,434
+merchant — spin off or ring-fence the
+house brand so the platform setting search
+
+190
+00:09:12,454 --> 00:09:14,414
+rankings never competes
+against its own tenants.
+
+191
+00:09:14,974 --> 00:09:19,114
+Order three: unbundle the Prime badge from
+mandatory in-house warehouses and scrap
+
+192
+00:09:19,134 --> 00:09:22,954
+anti-discounting penalties so rival
+shippers and stores compete strictly on speed
+
+193
+00:09:22,974 --> 00:09:23,954
+and price.
+
+194
+00:09:23,974 --> 00:09:26,354
+Look how completely that shatters
+the cartoon version of Adam Smith.
+
+195
+00:09:26,594 --> 00:09:29,774
+Smith wasn't anti-scale, and he
+certainly wasn't pro-monopoly —
+
+196
+00:09:29,794 --> 00:09:31,934
+he was relentlessly pro-competition.
+
+197
+00:09:31,954 --> 00:09:35,194
+His invisible hand only converts
+self-interest into public wealth when barriers stay
+
+198
+00:09:35,214 --> 00:09:37,514
+low and nobody owns both the
+stadium and the scoreboard.
+
+199
+00:09:37,534 --> 00:09:41,414
+That exact seventeen seventy-six
+separation test reaches far beyond Amazon —
+
+200
+00:09:41,434 --> 00:09:43,794
+straight into mobile app
+stores, digital ad exchanges,
+
+201
+00:09:43,814 --> 00:09:45,814
+and cloud rails across the modern economy.
+
+202
+00:09:46,154 --> 00:09:48,774
+This is historical economic analysis
+only, never financial advice.
+
+203
+00:09:49,094 --> 00:09:52,574
+And speaking of wild economic thought
+experiments that actually jumped off the page
+
+204
+00:09:52,594 --> 00:09:56,074
+into real life: what would you do if your
+cash literally expired every thirty days
+
+205
+00:09:56,094 --> 00:09:57,094
+unless you spent it?
+
+206
+00:09:57,334 --> 00:09:59,994
+One European town actually ran that
+experiment during the Great Depression —
+
+207
+00:10:00,014 --> 00:10:01,934
+and the results stunned central bankers.
+
+208
+00:10:02,474 --> 00:10:03,274
+That's next.
+
+209
+00:10:03,294 --> 00:10:06,754
+Open competition only survives when the
+referee has zero financial stake in who wins
+
+210
+00:10:06,774 --> 00:10:07,774
+the game.

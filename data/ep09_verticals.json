@@ -1,0 +1,28 @@
+{
+  "episode": "ep09",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "verticals": [
+    {
+      "id": "teaser1",
+      "compId": "Ep09Teaser1Vertical",
+      "title": "Adam Smith Becomes Amazon's CEO. Does He Break It Up?",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "text": "[[BEAT:hook_myth]] Everyone assumes Adam Smith would applaud Amazon — yet his seventeen seventy-six book mentions the invisible hand just three times and attacks monopoly over one hundred fifty times. [[BEAT:doctrine_split]] Drop him in Amazon's CEO chair with the audited twenty twenty-five Form ten-K. He would actually keep the two-hundred-twelve-billion-dollar logistics pin factory and AWS cloud canal intact for consumers. [[BEAT:red_flag]] Where does he swing the knife? Amazon collects two hundred forty point eight billion dollars in third-party seller fees and ads while simultaneously competing with two hundred sixty-nine billion of its own retail goods inside the arena it rules. [[BEAT:cta]] Tap Related Video for Adam Smith's full surgical verdict."
+    },
+    {
+      "id": "short1",
+      "compId": "Ep09Short1Vertical",
+      "title": "The 1776 Quote That Predicted Big Tech",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "text": "[[BEAT:hook_quote]] Two hundred fifty years before Big Tech, Adam Smith wrote one sentence that explains modern platform monopolies: No two characters seem more inconsistent than those of trader and sovereign. [[BEAT:eic_to_amzn]] In seventeen seventy-six, he was blasting the East India Company for acting as both government umpire and competing merchant. Now check Amazon's audited Form ten-K. [[BEAT:toll_diorama]] Independent merchants supply sixty-one percent of paid units and pay Amazon two hundred forty point eight billion dollars a year in seller fees and ads — while Amazon runs a two-hundred-sixty-nine-billion-dollar first-party store right beside them and writes the search and Prime rules. [[BEAT:close_note]] Never let the umpire play in the match. Follow for real economics."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep09Short2Vertical",
+      "title": "Why Adam Smith Would Save AWS",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_float.mp3",
+      "text": "[[BEAT:hook_canal]] Most people think Adam Smith hated every giant corporation — yet he wrote an exact exception that explains why he would actually save Amazon Web Services. [[BEAT:four_rules]] In Book Five of The Wealth of Nations, Smith warned joint-stock corporations breed waste, except in four capital-heavy routinized utilities: banking, insurance, waterworks, and navigable canals. [[BEAT:aws_numbers]] Now check Amazon's fiscal twenty twenty-five Form ten-K: AWS pulled in one hundred twenty-eight point seven billion dollars in sales and forty-five point six billion in operating profit — fifty-seven percent of Amazon's entire profit, backed by one hundred twenty-eight billion in annual capital spending. [[BEAT:kicker]] Cloud servers are modern canals — keep the scale, open the tolls. Economic history only, never financial advice."
+    }
+  ]
+}

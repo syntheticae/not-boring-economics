@@ -81,11 +81,11 @@ export const ComparisonScaleBoard: React.FC<ComparisonScaleBoardProps> = ({
         <div>
           <div style={{ fontFamily: NBE_FONTS.mono, fontSize: 16, fontWeight: 700, letterSpacing: 2, color: NBE_COLORS.muted }}>{leftEyebrow}</div>
           <div style={{ fontFamily: NBE_FONTS.serif, fontSize: 78, fontWeight: 800, color: NBE_COLORS.ink, lineHeight: 1.0, marginTop: 8 }}>
-            <AnimatedNumberRoll from={0} to={leftValue} startFrame={startFrame + 2} durationFrames={26} decimals={resolvedDecimals} prefix={leftPrefix} suffix={leftSuffix} />
+            <AnimatedNumberRoll from={0} to={leftValue} startFrame={startFrame + 1} durationFrames={12} decimals={resolvedDecimals} prefix={leftPrefix} suffix={leftSuffix} />
           </div>
           <div style={{ fontFamily: NBE_FONTS.mono, fontSize: 18, color: NBE_COLORS.muted, marginTop: 6 }}>{leftSub}</div>
         </div>
-        <div style={{ flex: 1, display: "grid", gridTemplateColumns: `repeat(${cols}, 1fr)`, gap: 16, justifyItems: "center", alignContent: "center", padding: "20px 6px 8px 6px" }}>
+        <div style={{ flex: 1, display: "grid", gridTemplateColumns: `repeat(${cols}, 1fr)`, gap: 12, justifyItems: "center", alignContent: "center", padding: "14px 6px 6px 6px" }}>
           {Array.from({ length: count }, (_, i) => (
             <UnitGlyph key={i} shape={unitShape} active={i < visible} />
           ))}
@@ -96,14 +96,14 @@ export const ComparisonScaleBoard: React.FC<ComparisonScaleBoardProps> = ({
         VS
       </div>
 
-      <div style={{ backgroundColor: NBE_COLORS.ink, border: `4px solid ${NBE_COLORS.red}`, padding: "36px 40px", height: "100%", display: "flex", flexDirection: "column", justifyContent: rightCutoutSrc ? "space-between" : "center", gap: rightCutoutSrc ? 0 : 48, alignItems: "center", textAlign: "center", transform: `scale(${0.92 + slam * 0.08}) translateY(${(1 - slam) * -32}px)`, opacity: Math.min(1, 0.25 + slam * 0.9), boxShadow: "0 26px 52px rgba(17,17,17,0.28)" }}>
-        <div style={{ fontFamily: NBE_FONTS.mono, fontSize: 18, fontWeight: 700, letterSpacing: 2.4, color: "rgba(255,255,255,0.82)" }}>{rightEyebrow}</div>
+      <div style={{ backgroundColor: NBE_COLORS.ink, border: `4px solid ${NBE_COLORS.red}`, padding: "36px 40px", height: "100%", display: "flex", flexDirection: "column", justifyContent: rightCutoutSrc ? "space-between" : "center", gap: rightCutoutSrc ? 0 : 48, alignItems: "center", textAlign: "center", transform: `scale(${0.95 + slam * 0.05}) translateY(${(1 - slam) * -18}px)`, opacity: Math.min(1, 0.94 + slam * 0.06), boxShadow: "0 26px 52px rgba(17,17,17,0.28)" }}>
+        <div style={{ fontFamily: NBE_FONTS.mono, fontSize: 18, fontWeight: 700, letterSpacing: 2.4, color: "rgba(255,255,255,0.9)" }}>{rightEyebrow}</div>
         {rightCutoutSrc && (
           <Img src={staticFile(rightCutoutSrc)} style={{ width: 340, height: "auto", maxHeight: 340, objectFit: "contain", filter: "drop-shadow(0 18px 28px rgba(0,0,0,0.45))" }} />
         )}
         <div>
           <div style={{ fontFamily: NBE_FONTS.serif, fontSize: rightCutoutSrc ? 108 : 124, fontWeight: 800, color: "#FFFFFF", lineHeight: 0.96 }}>
-            <RedPenWrap mode="circle" startFrame={startFrame + slamFrame + 8} durationFrames={14} strokeWidth={5.5} padX={30} padY={14}>
+            <RedPenWrap mode="circle" startFrame={startFrame + slamFrame + 4} durationFrames={12} strokeWidth={5.5} padX={30} padY={14}>
               {rightStat}
             </RedPenWrap>
           </div>

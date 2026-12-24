@@ -1,0 +1,63 @@
+{
+  "episode": "ep09",
+  "title": "Adam Smith Becomes Amazon's CEO. Does He Break It Up?",
+  "pillar": "Economic Thought Experiments",
+  "evidenceTrack": "Track 3",
+  "ticker": "AMZN",
+  "thumbText": "MONOPOLY?",
+  "titleLintScore": 88,
+  "openingArchetype": "CounterintuitiveNumberReveal",
+  "thumbnailArchetype": "SurrealMaterialTransform",
+  "durationSec": 610.5,
+  "thumbnailPath": "Final/Episode 09/Ep09_Thumb_A.png",
+  "srtEnPath": "Final/Episode 09/Ep09_Master_16x9.en.srt",
+  "srtIdPath": null,
+  "description": "Everyone assumes Adam Smith — the godfather of modern capitalism — would walk into Amazon's Seattle headquarters and hand executives a golden trophy. Yet his 1776 book, The Wealth of Nations, mentions the 'invisible hand' just three times across 1,000+ pages while attacking 'monopoly' over 150 times.\n\nIn this Track 3 economic thought experiment, we drop Adam Smith straight into Amazon's CEO chair with Amazon's audited FY2025 Form 10-K ($716.9B net sales, $80.0B operating income, $128.7B AWS revenue, $240.8B combined 3P seller fees + advertising) and Q3 2026 Form 10-Q on his desk. Testing each division strictly against his printed 1776 rules — Book I's 18-step pin factory (240x+ output), Book IV's consumer north star, Book V's four joint-stock exceptions (banking, insurance, waterworks, navigable canals), and his 1773 East India Company warning ('No two characters seem more inconsistent than those of trader and sovereign') — produces a sharp, non-cartoon verdict: keep the $211.8B logistics pin factory and AWS cloud canals intact, and surgically separate the marketplace umpire from the $269.3B competing first-party store.\n\nChapters:\n00:00 The 1776 CEO Audit\n01:13 Verdict #1: The Pin Factory on Steroids\n02:42 Verdict #2: The Joint-Stock Canal Exception\n04:10 Verdict #3: Trader vs. Sovereign — The Red Flag\n05:49 The Tollbooth Squeeze in Live Numbers\n07:25 Why Smith Wouldn't Swing a Sledgehammer\n08:43 Adam Smith's Surgical CEO Decree\n\nPrimary Sources (Track 3 — 1776 Primary Treatise + Audited SEC EDGAR Baseline + Empirical Context):\n- Adam Smith, An Inquiry into the Nature and Causes of the Wealth of Nations (1776), Book I Ch. I & XI, Book IV Ch. VIII, Book V Ch. I–II: https://www.econlib.org/library/Smith/smWN.html\n- Amazon.com, Inc. FY2025 Form 10-K (Accession 0001018724-26-000004, filed Feb 6, 2026): https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/0001018724-26-000004-index.html\n- Amazon.com, Inc. Q3 2026 Form 10-Q (Accession 0001018724-26-000040, filed Oct 30, 2026): https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.html\n- Amazon Q3 2026 Earnings Release (61% 3P share of paid units): https://ir.aboutamazon.com/\n- FTC & 17 State Attorneys General Antitrust Complaint (Sept 26, 2023; disputed by Amazon): https://www.ftc.gov/news-events/news/press-releases/2023/09/ftc-sues-amazon-illegally-maintaining-monopoly-power\n- Marketplace Pulse (seller fee+FBA+ad burden >50% & active seller count trend): https://www.marketplacepulse.com/\n- Pitney Bowes Parcel Shipping Index (U.S. parcel volume benchmark): https://www.pitneybowes.com/us/shipping-index.html\n- UK Parliament Archives — East India Company Regulating Act & Tea Act (1773): https://www.parliament.uk/about/living-heritage/\n\nDisclaimer: Historical economic thought experiment paired with audited corporate filings for educational purposes only — never financial, legal, or investment advice.\n\n#economics #adamsmith #amazon #monopoly #antitrust #business",
+  "chapters": [
+    {
+      "timestamp": "00:00",
+      "title": "The 1776 CEO Audit"
+    },
+    {
+      "timestamp": "01:13",
+      "title": "Verdict #1: The Pin Factory on Steroids"
+    },
+    {
+      "timestamp": "02:42",
+      "title": "Verdict #2: The Joint-Stock Canal Exception"
+    },
+    {
+      "timestamp": "04:10",
+      "title": "Verdict #3: Trader vs. Sovereign — The Red Flag"
+    },
+    {
+      "timestamp": "05:49",
+      "title": "The Tollbooth Squeeze in Live Numbers"
+    },
+    {
+      "timestamp": "07:25",
+      "title": "Why Smith Wouldn't Swing a Sledgehammer"
+    },
+    {
+      "timestamp": "08:43",
+      "title": "Adam Smith's Surgical CEO Decree"
+    }
+  ],
+  "tags": [
+    "adam smith amazon",
+    "wealth of nations",
+    "amazon monopoly economics",
+    "amazon 10k analysis",
+    "economic thought experiment",
+    "trader vs sovereign",
+    "aws cloud monopoly",
+    "amazon third party sellers",
+    "east india company adam smith",
+    "not boring economics"
+  ],
+  "verticalCaptions": {
+    "teaser1": "Everyone thinks Adam Smith would applaud Amazon — yet his 1776 book mentions 'invisible hand' 3 times and attacks monopoly 150+ times. Full surgical verdict linked! #economics #adamsmith #amazon",
+    "short1": "250 years before Big Tech, Adam Smith wrote one line that nails Amazon's $240.8B marketplace tollbooth: 'No two characters seem more inconsistent than those of trader and sovereign.' #economics #amazon #monopoly",
+    "short2": "Why Adam Smith would actually SAVE AWS: Book V of The Wealth of Nations explicitly carved out 4 capital-heavy utilities — including navigable canals. Cloud servers are modern canals. #economics #aws #adamsmith"
+  }
+}

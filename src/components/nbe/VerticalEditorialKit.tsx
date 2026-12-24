@@ -145,6 +145,18 @@ function buildCaptionChunks(words: WordTiming[], maxWords = 3, maxChars = 20): C
  * Word-synced kinetic editorial captions strictly inside universal 9:16 safe box:
  * left: 72, width: 816, top: 1320, maxHeight: 145px (<= 1465px, well above 1498px bottom bar).
  */
+const normalizeCaptionToken = (raw: string): string => {
+  const s = raw.trim();
+  const low = s.toLowerCase().replace(/[^a-z0-9$-]/g, "");
+  if (low === "two-hundred-twelve-billion-dollar") return "$212B";
+  if (low === "two-hundred-sixty-nine-billion-dollar") return "$269B";
+  if (low === "two-hundred-eleven-point-eight-billion-dollar") return "$211.8B";
+  if (s.length > 16 && s.includes("-")) {
+    return s.replace(/-/g, " ");
+  }
+  return s;
+};
+
 export const VerticalCaptionBand: React.FC<{
   words: WordTiming[];
   top?: number;
@@ -153,7 +165,11 @@ export const VerticalCaptionBand: React.FC<{
   const { fps } = useVideoConfig();
   const t = frame / fps;
 
-  const chunks = React.useMemo(() => buildCaptionChunks(words, 3, 21), [words]);
+  const cleanWords = React.useMemo(
+    () => words.map((w) => ({ ...w, word: normalizeCaptionToken(w.word) })),
+    [words],
+  );
+  const chunks = React.useMemo(() => buildCaptionChunks(cleanWords, 3, 21), [cleanWords]);
   const activeIdx = chunks.findIndex((c, i) => {
     const nextStart = chunks[i + 1]?.startSec ?? c.endSec + 0.45;
     return t >= c.startSec - 0.06 && t < Math.min(c.endSec + 0.55, nextStart);
@@ -161,6 +177,8 @@ export const VerticalCaptionBand: React.FC<{
 
   if (activeIdx < 0) return null;
   const chunk = chunks[activeIdx];
+  const chunkChars = chunk.words.map((w) => w.word).join(" ").length;
+  const dynFontSize = chunkChars > 22 ? 34 : chunkChars > 17 ? 38 : 44;
   const chunkEnter = spring({
     frame: Math.max(0, Math.round((t - (chunk.startSec - 0.05)) * fps)),
     fps,
@@ -180,6 +198,7 @@ export const VerticalCaptionBand: React.FC<{
         alignItems: "center",
         zIndex: 50,
         pointerEvents: "none",
+        overflow: "hidden",
       }}
     >
       <div
@@ -188,13 +207,14 @@ export const VerticalCaptionBand: React.FC<{
           flexWrap: "wrap",
           justifyContent: "center",
           alignItems: "center",
-          gap: "6px 14px",
+          gap: "6px 12px",
           backgroundColor: NBE_COLORS.paper,
           border: `3.5px solid ${NBE_COLORS.ink}`,
-          padding: "12px 24px",
+          padding: "10px 20px",
+          boxSizing: "border-box",
           boxShadow: "0 12px 28px rgba(17,19,22,0.28), 6px 6px 0px #111316",
           transform: `translateY(${(1 - chunkEnter) * 14}px) scale(${0.95 + chunkEnter * 0.05})`,
-          maxWidth: SAFE_9X16.width,
+          maxWidth: SAFE_9X16.width - 20,
         }}
       >
         {chunk.words.map((w, idx) => {
@@ -205,16 +225,19 @@ export const VerticalCaptionBand: React.FC<{
               key={`${activeIdx}-${idx}-${w.word}`}
               style={{
                 fontFamily: NBE_FONTS.condensed,
-                fontSize: 44,
+                fontSize: dynFontSize,
                 fontWeight: 700,
-                lineHeight: 1.02,
-                letterSpacing: 0.8,
+                lineHeight: 1.04,
+                letterSpacing: 0.6,
                 textTransform: "uppercase",
                 color: isSpoken ? "#FFFFFF" : isPast ? NBE_COLORS.ink : "rgba(17,19,22,0.58)",
                 backgroundColor: isSpoken ? NBE_COLORS.red : "transparent",
                 padding: isSpoken ? "2px 10px" : "2px 2px",
-                transform: isSpoken ? "scale(1.06)" : "scale(1)",
+                transform: isSpoken ? "scale(1.05)" : "scale(1)",
                 display: "inline-block",
+                maxWidth: SAFE_9X16.width - 68,
+                overflowWrap: "break-word",
+                textAlign: "center",
               }}
             >
               {w.word}
