@@ -854,6 +854,15 @@
         },
         "topBottleneck": "stills_qa (32.7m across Gate B R1+R2; persistent-browser 50 stills in 72.3s + flash delta R2 46s) + cloud_render (33.3m window incl. 6m failed --concurrency=3 run 51482219993; clean run 51483187245 was 25.9m w/ superfast 10m55s)",
         "upgradeApplied": "Clamped render-episode.yml concurrency to min(3, nproc) for 2-vCPU runners; hoisted shared cutouts to public/media/nbe/; promoted PaperVsCashReconciler to src/components/nbe/; verified v4.2 persistent-browser stills (50 stills in 72.3s), flash delta Gate B R2 (46s), & superfast master-16x9 (10m55s); next: default broll_fetcher trim to 6.5s/CRF 23 & avoid cross-chapter B-roll clip repeats"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 36.93,
+        "archiveMb": 36.92,
+        "clipCount": 12,
+        "releaseTag": "asset-vault-ep08",
+        "archiveSha256": "4eae351b7528a9af5ab6de9617b0fa1f502dea34bcbac32c0f4898bd770596ef",
+        "archivedUtc": "2026-12-24T02:06:10Z"
       }
     }
   ]
