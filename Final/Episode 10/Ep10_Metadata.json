@@ -1,0 +1,42 @@
+{
+  "episode": "ep10",
+  "title": "Your Money Expires in 30 Days. What Do You Do?",
+  "pillar": "Economic Thought Experiments",
+  "evidenceTrack": "Track 3",
+  "ticker": null,
+  "thumbText": "SPEND OR LOSE",
+  "titleLintScore": 100,
+  "openingArchetype": "PhysicalObjectTearDown",
+  "thumbnailArchetype": "TactilePhysicalMetaphor",
+  "durationSec": 582.4,
+  "thumbnailPath": "Final/Episode 10/Ep10_Thumb_A.png",
+  "srtEnPath": "Final/Episode 10/Ep10_Master_16x9.en.srt",
+  "srtIdPath": null,
+  "description": "Imagine opening your wallet tomorrow and seeing a 30-day expiration stamp on every banknote. Hold a bill past month-end without buying a 1% renewal stamp, and it loses value. Would you hoard it — or race to spend it before midnight?\n\nIn this Track 3 economic thought experiment, we open the real 1932–1933 ledgers of Wörgl, Austria — a broke Alpine railway town of 4,216 people that actually tested Silvio Gesell's expiring money ('Freigeld') in the depths of the Great Depression. Backing 32,000 Schillings of local Labor Certificates requiring a 1% monthly relief stamp (12%/year), Wörgl's notes circulated 9–10x faster than regular Schillings, funded over 100,000 Schillings in public works, and cut local unemployment by 16% while national Austrian unemployment climbed 19% — before the Austrian National Bank banned the currency in court in September 1933.\n\nThen we stress-test the exact equation of exchange (M x V = P x Q) in 3D and audit three real modern experiments: Bavaria's Chiemgauer regional currency (6%/yr demurrage, 2.5–3x velocity, <0.002% of Bavarian GDP, Deutsche Bundesbank €130/person welfare cost critique), ECB (-0.50%) and SNB (-0.75%) negative deposit rates, and Hangzhou's 2020 expiring digital consumption coupons (¥3.4–¥5.8 extra spending per ¥1 across >1M users vs. ~40% immediate spending on U.S. CARES Act cash checks).\n\nChapters:\n00:00 The Bill That Rots in Your Pocket\n01:08 Why Normal Money Freezes in a Crash\n02:35 The Miracle of Wörgl, 1932\n04:06 Nine Times Faster — Then Banned\n05:35 Inside the Velocity Machine\n06:38 The Modern Ghosts of Expiring Money\n08:24 The Two Jobs Money Can't Do at Once\n\nPrimary Sources (Track 3 — Formal Mechanism + Historical Archives + Modern Empirical Baselines):\n- Silvio Gesell, The Natural Economic Order (1916) & EconStor Demurrage Review (2018): https://www.econstor.eu/bitstream/10419/180662/1/102667364X.pdf\n- John Maynard Keynes, The General Theory of Employment, Interest, and Money (1936), Chapter 23: https://www.files.ethz.ch/isn/125515/1366_keynestheoryofemployment.pdf\n- Unterguggenberger Institute — The Free Economy Experiment of Wörgl (1932–1933): https://unterguggenberger.org/the-free-economy-experiment-of-woergl-1932-1933/\n- International Journal of Community Currency Research (IJCCR) — Wörgl Labor Certificates Analysis: https://www.ijccr.net/article/download/9551/9197/26316\n- Federal Reserve Bank of Cleveland — Stamp Scrip: Money People Paid to Use (2008): https://www.clevelandfed.org/publications/economic-commentary/2008/ec-20080401-stamp-scrip-money-people-paid-to-use\n- Deutsche Bundesbank — The Future of Community Currencies (2014) & Rösl (2006) Chiemgauer Welfare Analysis: https://www.bundesbank.de/resource/blob/635110/82037fb76367f51215e749eec95330d6/472B63F073F071307366337C94F8C870/2014-09-16-the-future-of-community-currencies-data.pdf\n- European Central Bank (ECB) Key Interest Rates (-0.50% Deposit Facility Rate): https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html\n- Swiss National Bank (SNB) Monetary Policy Decisions (-0.75% Sight Deposit Rate): https://www.snb.ch/en/the-snb/mandates-goals/monetary-policy/decisions\n- Liu, Shen, Li & Chen (UChicago BFI / AEJ: Macroeconomics, 2023) — Hangzhou Digital Consumption Coupons (>1M users, ¥3.4–¥5.8 multiplier): https://bfi.uchicago.edu/wp-content/uploads/China-coupon-experiment-full-version-V2.pdf\n- NBER Working Paper w32376 — Multi-City Expiring Digital Coupons Replication (3.1x–3.3x): https://www.nber.org/system/files/working_papers/w32376/w32376.pdf\n\nDisclaimer: Forensic monetary history and economic theory for educational purposes only — never financial, legal, or investment advice.\n\n#economics #money #monetarypolicy #worgl #inflation #macroeconomics",
+  "chapters": [
+    { "timestamp": "00:00", "title": "The Bill That Rots in Your Pocket" },
+    { "timestamp": "01:08", "title": "Why Normal Money Freezes in a Crash" },
+    { "timestamp": "02:35", "title": "The Miracle of Wörgl, 1932" },
+    { "timestamp": "04:06", "title": "Nine Times Faster — Then Banned" },
+    { "timestamp": "05:35", "title": "Inside the Velocity Machine" },
+    { "timestamp": "06:38", "title": "The Modern Ghosts of Expiring Money" },
+    { "timestamp": "08:24", "title": "The Two Jobs Money Can't Do at Once" }
+  ],
+  "tags": [
+    "expiring money economics",
+    "worgl experiment 1932",
+    "demurrage currency",
+    "silvio gesell freigeld",
+    "velocity of money",
+    "negative interest rates ecb snb",
+    "hangzhou digital coupons",
+    "economic thought experiment",
+    "monetary policy explained",
+    "not boring economics"
+  ],
+  "verticalCaptions": {
+    "teaser1": "What happens if every bill in your wallet expires in 30 days? One Austrian town ran this exact experiment in 1932 — circulation jumped 9–10x before the central bank banned it. Full 90-year audit linked! #economics #money #worgl",
+    "short1": "In 1932, a broke Alpine town of 4,216 people beat the Great Depression by making its money rot 1% every month. Unemployment dropped 16% while Austria climbed 19% — until the central bank shut it down. #economics #history #money",
+    "short2": "Why tiny expiring digital coupons outperformed giant cash stimulus checks by >7x: UChicago researchers tracked 1M+ users in Hangzhou (¥3.4–¥5.8 per ¥1) vs ~40% immediate spend on U.S. CARES checks. #economics #stimulus #macroeconomics"
+  }
+}

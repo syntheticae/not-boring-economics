@@ -125,6 +125,19 @@ import { Ep09Teaser1Vertical } from "./episodes/ep09/verticals/Ep09Teaser1Vertic
 import { Ep09Short1Vertical } from "./episodes/ep09/verticals/Ep09Short1Vertical";
 import { Ep09Short2Vertical } from "./episodes/ep09/verticals/Ep09Short2Vertical";
 import { getEp09Vertical } from "./episodes/ep09/verticals/verticalHelpers";
+import { Ep10ThumbA } from "./episodes/ep10/Ep10Thumbnails";
+import { Ep10Ch01ColdOpen } from "./episodes/ep10/chapters/Ep10Ch01ColdOpen";
+import { Ep10Ch02WhyMoneyFreezes } from "./episodes/ep10/chapters/Ep10Ch02WhyMoneyFreezes";
+import { Ep10Ch03MiracleOfWorgl } from "./episodes/ep10/chapters/Ep10Ch03MiracleOfWorgl";
+import { Ep10Ch04NineTimesFaster } from "./episodes/ep10/chapters/Ep10Ch04NineTimesFaster";
+import { Ep10Ch05VelocityMachine3D } from "./episodes/ep10/chapters/Ep10Ch05VelocityMachine3D";
+import { Ep10Ch06ModernGhosts } from "./episodes/ep10/chapters/Ep10Ch06ModernGhosts";
+import { Ep10Ch07TwoJobsVerdict } from "./episodes/ep10/chapters/Ep10Ch07TwoJobsVerdict";
+import { getEp10Chapter } from "./episodes/ep10/chapters/chapterHelpers";
+import { Ep10Teaser1Vertical } from "./episodes/ep10/verticals/Ep10Teaser1Vertical";
+import { Ep10Short1Vertical } from "./episodes/ep10/verticals/Ep10Short1Vertical";
+import { Ep10Short2Vertical } from "./episodes/ep10/verticals/Ep10Short2Vertical";
+import { getEp10Vertical } from "./episodes/ep10/verticals/verticalHelpers";
 
 const EP01_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
   { id: "ch01", comp: Ep01Ch01ColdOpen },
@@ -268,6 +281,22 @@ const EP09_VERTICALS: Array<{ id: string; comp: React.FC }> = [
   { id: "teaser1", comp: Ep09Teaser1Vertical },
   { id: "short1", comp: Ep09Short1Vertical },
   { id: "short2", comp: Ep09Short2Vertical },
+];
+
+const EP10_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
+  { id: "ch01", comp: Ep10Ch01ColdOpen },
+  { id: "ch02", comp: Ep10Ch02WhyMoneyFreezes },
+  { id: "ch03", comp: Ep10Ch03MiracleOfWorgl },
+  { id: "ch04", comp: Ep10Ch04NineTimesFaster },
+  { id: "ch05", comp: Ep10Ch05VelocityMachine3D },
+  { id: "ch06", comp: Ep10Ch06ModernGhosts },
+  { id: "ch07", comp: Ep10Ch07TwoJobsVerdict },
+];
+
+const EP10_VERTICALS: Array<{ id: string; comp: React.FC }> = [
+  { id: "teaser1", comp: Ep10Teaser1Vertical },
+  { id: "short1", comp: Ep10Short1Vertical },
+  { id: "short2", comp: Ep10Short2Vertical },
 ];
 
 export const RemotionRoot: React.FC = () => {
@@ -633,6 +662,44 @@ export const RemotionRoot: React.FC = () => {
         <Composition
           id="Ep09ThumbA"
           component={Ep09ThumbA}
+          durationInFrames={1}
+          fps={30}
+          width={1280}
+          height={720}
+        />
+      </Folder>
+      <Folder name="NotBoringEconomics-EP10">
+        {EP10_VERTICALS.map(({ id, comp }) => {
+          const v = getEp10Vertical(id);
+          return (
+            <Composition
+              key={v.compId}
+              id={v.compId}
+              component={comp}
+              durationInFrames={v.durationFrames}
+              fps={30}
+              width={1080}
+              height={1920}
+            />
+          );
+        })}
+        {EP10_FULL_CHAPTERS.map(({ id, comp }) => {
+          const ch = getEp10Chapter(id);
+          return (
+            <Composition
+              key={ch.compId}
+              id={ch.compId}
+              component={comp}
+              durationInFrames={ch.durationFrames}
+              fps={30}
+              width={1920}
+              height={1080}
+            />
+          );
+        })}
+        <Composition
+          id="Ep10ThumbA"
+          component={Ep10ThumbA}
           durationInFrames={1}
           fps={30}
           width={1280}

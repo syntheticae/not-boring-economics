@@ -366,8 +366,8 @@ export const VerticalFullBleedBroll: React.FC<{
             left: SAFE_9X16.left + 38,
             top: headlineTop,
             width: SAFE_9X16.width - 76,
-            transform: `translateY(${(1 - enter) * 32}px)`,
-            opacity: Math.min(1, enter * 1.45),
+            transform: `translateY(${(1 - enter) * 20}px)`,
+            opacity: Math.max(0.92, Math.min(1, enter * 1.65)),
           }}
         >
           {headline && (
@@ -384,9 +384,9 @@ export const VerticalFullBleedBroll: React.FC<{
             >
               <RedPenWrap
                 mode="highlighter"
-                startFrame={4}
-                durationFrames={12}
-                color="rgba(215, 38, 30, 0.92)"
+                startFrame={0}
+                durationFrames={10}
+                color="rgba(215, 38, 30, 0.94)"
                 padX={8}
                 padY={6}
               >

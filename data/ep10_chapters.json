@@ -1,0 +1,71 @@
+{
+  "episode": "ep10",
+  "title": "Your Money Expires in 30 Days. What Do You Do?",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "chapters": [
+    {
+      "id": "ch01",
+      "compId": "Ep10Ch01ColdOpen",
+      "title": "The Bill That Rots in Your Pocket",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "parts": [
+        "[[BEAT:wallet_shock]] Imagine waking up tomorrow, opening your wallet, and seeing an expiration date stamped across every single banknote. Hold a hundred-dollar bill past day thirty without paying a one-percent renewal stamp, and the note goes completely void. What do you do in the next forty-eight hours? You do not park it in a drawer. You buy groceries, pay the barber, settle your hardware bill, and clear overdue tabs before the clock hits midnight — and the moment the baker takes your note, she races to spend it too. [[BEAT:worgl_tease]] That sounds like a dystopian sci-fi plot, except one desperate Alpine town actually tried it in the depths of the Great Depression. In July nineteen thirty-two, Wörgl, Austria printed expiring local money that lost one percent of its value every month. Within thirteen and a half months, unemployment in Wörgl fell sixteen percent while the rest of Austria surged nineteen percent higher — and over one hundred seventy other towns lined up to copy the blueprint. [[BEAT:central_paradox]] Then the Austrian National Bank dragged the town into court and killed the currency overnight. Why did rotting money jump-start a frozen town, and why would putting a thirty-day fuse on every modern paycheck wreck a normal economy? Let's open the real nineteen thirty-two ledgers, modern central-bank data, and a million-person digital coupon experiment to find out. As always, this is forensic monetary history and economic theory, never financial advice."
+      ]
+    },
+    {
+      "id": "ch02",
+      "compId": "Ep10Ch02WhyMoneyFreezes",
+      "title": "Why Normal Money Freezes in a Crash",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "parts": [
+        "[[BEAT:gesell_asymmetry]] To understand expiring money, start with a strange flaw that German-Argentine merchant Silvio Gesell spotted in nineteen sixteen in his book, The Natural Economic Order. Look at every physical thing humans trade. A farmer's wheat rots in the silo. Fresh milk sours in days. Shoes go out of style, and idle machines rust. Every real good has a carrying cost — wait too long to sell it, and nature taxes you. [[BEAT:equation_exchange]] Cash is the one giant exception. Paper money sits in a vault with zero physical decay. During a deflationary crash, when prices drop every month, holding idle cash actually hands you a guaranteed risk-free return. Now plug that into Irving Fisher's classic equation of exchange: M times V equals P times Q — money supply times circulation velocity equals prices times real output. An economy does not need money to disappear for trade to die; it only needs velocity to freeze while everyone hoards bills waiting for lower prices tomorrow. [[BEAT:gesell_keynes]] Gesell's radical cure was called Freigeld — shrinking money carrying a demurrage fee of zero point one percent per week, or five point two percent per year. Put a tiny rot tax on idle bills, he argued, and cash loses its unfair superpower over real goods. People either spend it immediately or deposit it at a bank, which must lend it out fast to avoid paying the stamp itself. Even John Maynard Keynes praised the math in Chapter Twenty-Three of The General Theory in nineteen thirty-six, writing that the idea behind stamped money is sound — and that the future would learn more from the spirit of Gesell than from Marx. Yet one tiny town tested Gesell's theory four years before Keynes ever published a word."
+      ]
+    },
+    {
+      "id": "ch03",
+      "compId": "Ep10Ch03MiracleOfWorgl",
+      "title": "The Miracle of Wörgl, 1932",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "parts": [
+        "[[BEAT:worgl_crisis]] Step into Wörgl, Austria in the summer of nineteen thirty-two — an Alpine railway town of four thousand two hundred sixteen people watching its entire livelihood collapse. The local cellulose factory had slashed payroll from roughly four hundred workers down to four men guarding silent machines. The nearby cement plant shrank from roughly fifty workers to two. Between three hundred fifty and four hundred residents inside town were jobless, with fifteen hundred unemployed across the surrounding valley. The town hall owed one point three million schillings in debt against nineteen thirty-one municipal revenue of just fifty-five thousand one hundred eleven schillings. [[BEAT:stamp_scrip_card]] On July eighth, nineteen thirty-two, Mayor Michael Unterguggenberger won unanimous town-council approval for an emergency experiment. Instead of spending the town's remaining Austrian schillings once and watching them vanish out of the valley, he parked national schillings in the local Raiffeisen savings bank as full backing and printed thirty-two thousand schillings of local Labor Certificates in one, five, and ten schilling bills. Roughly twelve thousand schillings were released, with about five thousand five hundred to eight thousand schillings actively circulating — around four thousand were actually hoarded as souvenirs. [[BEAT:one_percent_rule]] Here was the hook printed right on the bill's right margin: twelve monthly stamp boxes. At the end of every month, each certificate lost one percent of its face value — twelve percent a year — unless the holder walked to the Parish Hall and bought a one-percent adhesive relief stamp paid in national schillings. Converting a certificate back into regular Austrian schillings carried a two-percent redemption fee. Suddenly, holding a bill on the thirty-first felt like holding a burning match. Nobody wanted to buy that stamp — so every single worker and merchant passed the note along the same day."
+      ]
+    },
+    {
+      "id": "ch04",
+      "compId": "Ep10Ch04NineTimesFaster",
+      "title": "Nine Times Faster — Then Banned",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_float.mp3",
+      "parts": [
+        "[[BEAT:velocity_ledger]] Open the thirteen-and-a-half-month audit of Wörgl's stamp scrip, and the velocity jump leaps off the paper. According to Unterguggenberger Institute records, those roughly seven to eight thousand actively circulating schillings changed hands nine to ten times faster than ordinary Austrian schillings. Residents did not just buy bread and repair roofs — they lined up at town hall to pay overdue taxes and even pre-pay future local taxes just to hand the bills off before month-end. [[BEAT:public_works_spread]] That single revolving pool of backed certificates financed more than one hundred thousand schillings in real municipal projects: seven rebuilt streets stretching four miles, a concrete bridge, upgraded waterworks, and even a ski jump — putting roughly one hundred people back to work directly and through local suppliers. Now compare the employment scoreboard: over those thirteen and a half months, unemployment in Wörgl fell sixteen percent while national Austrian unemployment climbed nineteen percent — a thirty-five-percentage-point divergence inside the exact same depression. [[BEAT:central_bank_ban]] News exploded across Europe and America. Over one hundred seventy to two hundred Austrian mayors prepared to launch identical stamp-scrip bills. Yale economist Irving Fisher sent an investigator to Wörgl, published Stamp Scrip in nineteen thirty-three, and helped draft the Bankhead-Pettengill Bill proposing up to one billion dollars in United States dated scrip. Both waves hit a brick wall. President Roosevelt banned further local United States scrip issues in March nineteen thirty-three, and in September nineteen thirty-three the Austrian National Bank enforced its legal banknote monopoly through the courts, shutting Wörgl's currency down. The experiment ended on a high note — which hides the exact economic traps that trigger if you scale expiring money to an entire country."
+      ]
+    },
+    {
+      "id": "ch05",
+      "compId": "Ep10Ch05VelocityMachine3D",
+      "title": "Inside the Velocity Machine",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "parts": [
+        "[[BEAT:diorama_hoard_vs_spend]] Put two identical mini-economies side by side in 3D with the exact same supply of money on the table. On the left, zero-decay cash piles into a motionless vault — velocity stalls near one, leaving workers and workshops idle. On the right, a one-percent monthly stamp forces every note back onto the street nine times faster. When factories are sitting empty and labor is unemployed, cranking velocity unlocks real output without lighting a price fire. [[BEAT:diorama_overheat]] Now switch that exact same machine to a healthy economy already running near full employment. Every baker, factory shift, and delivery truck is already booked solid, so real output Q hits a hard ceiling. Plug rising velocity V back into M times V equals P times Q: if output cannot expand, forcing everyone to dump cash before day thirty simply pushes prices P straight up into hot-potato inflation. [[BEAT:escape_hatch]] Even John Maynard Keynes spotted the second failure mode back in nineteen thirty-six. If your paycheck rots every thirty days while gold, foreign dollars, stocks, and durable goods do not, rational people will not passively eat a twelve-percent annual tax. On day twenty-nine, everyone dumps expiring bills into non-expiring substitutes — starving cash circulation while inflating asset bubbles."
+      ]
+    },
+    {
+      "id": "ch06",
+      "compId": "Ep10Ch06ModernGhosts",
+      "title": "The Modern Ghosts of Expiring Money",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "parts": [
+        "[[BEAT:chiemgauer_test]] Think expiring money vanished in nineteen thirty-three? Three real-world modern experiments quietly ran Gesell's exact math at scale — and their data settles the debate. First, drive just across the Austrian border into Bavaria, Germany, where the Chiemgauer regional currency has operated since two thousand three, pegged one-to-one to the euro. After a ninety-day grace window, bills carry a six-percent annual demurrage — three percent every six months, or zero point zero one six percent per day digitally. It circulates roughly two and a half to three times faster than the euro, generating about seven million euros in annual turnover. Yet a Deutsche Bundesbank study noted Chiemgauer volume equals under zero point zero zero two percent of Bavarian GDP — and cited economist Gerhard Rösl's estimate that forcing demurrage universally onto the euro would inflict a one-hundred-thirty-euro per-person annual welfare cost, acting like a permanent tax on cash holders. [[BEAT:negative_rates]] Second, look at modern central banks during the last decade's near-zero slump. The European Central Bank pushed its deposit facility rate down to negative zero point five zero percent from twenty nineteen to twenty twenty-two, while the Swiss National Bank held negative zero point seven five percent from twenty fifteen to twenty twenty-two. That was digital demurrage on commercial bank reserves — yet banks refused to pass negative rates onto ordinary savers, because zero-percent paper banknotes offered an immediate escape hatch. [[BEAT:digital_coupons]] Third, look at what actually worked without breaking savings: targeted expiring digital vouchers. In twenty twenty, Hangzhou issued short-window use-it-or-lose-it digital consumption coupons. Analyzing over one million users, economists at the University of Chicago and Peking University found every one yuan of expiring subsidy triggered three point four to five point eight yuan in extra spending — replicated at three point one to three point three times across multiple cities in NBER working paper three two three seven six. Compare that with non-expiring United States CARES Act cash checks, where Coibion and coauthors found roughly forty percent went to immediate spending while sixty percent was saved or paid off debt."
+      ]
+    },
+    {
+      "id": "ch07",
+      "compId": "Ep10Ch07TwoJobsVerdict",
+      "title": "The Two Jobs Money Can't Do at Once",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_float.mp3",
+      "parts": [
+        "[[BEAT:two_jobs_split]] Put all ninety years of evidence onto one closing ledger, and the whole puzzle snaps into focus. We ask every currency to perform two jobs that pull in opposite directions: act as a fast medium of exchange today, and act as a reliable store of value for tomorrow. Putting a thirty-day expiration stamp on all money supercharges job number one by blowing up job number two. [[BEAT:regressive_trap]] Worse, universal expiring cash hits unevenly. Wealthy households effortlessly dodge a twelve-percent rot tax by parking savings in stocks, bonds, and real estate that never need a monthly stamp. Working families holding emergency rent cash, small shop registers, and unbanked households absorb the full decay. That is why permanent demurrage failed to conquer modern monetary systems — even while central banks quietly rely on mild two-percent target inflation as a gentle, non-confiscatory nudge against infinite hoarding. [[BEAT:closing_verdict]] So what really happens if your money expires in thirty days? Inside a frozen depression town with idle hands and zero inflation, it acts like a defibrillator — jolting circulation nine times faster and putting roofs over heads. Inside a full-employment modern economy, running that defibrillator twenty-four hours a day triggers flight into real assets, punishes cash savers, and bids up prices. Modern economics solved the paradox by separating the two tools: keep paychecks durable, and reserve expiration dates strictly for targeted crisis vouchers. Next episode, we are cracking open another corporate Form ten-K to audit a billion-dollar illusion hiding in plain sight. Subscribe if you like your economics with receipts."
+      ]
+    }
+  ]
+}

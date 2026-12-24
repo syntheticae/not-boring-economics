@@ -14,6 +14,7 @@ export interface DoctrineAuditRow {
 export interface DoctrineAuditDossierProps {
   dossierTag?: string;
   treatiseRef?: string;
+  treatiseBadge?: string;
   treatiseTitle?: string;
   quoteLead?: string;
   quoteEmphasis?: string;
@@ -21,6 +22,7 @@ export interface DoctrineAuditDossierProps {
   treatiseNote?: string;
   bridgeLabel?: string;
   filingRef?: string;
+  filingBadge?: string;
   filingTitle?: string;
   filingRows?: DoctrineAuditRow[];
   bottomMetricLabel?: string;
@@ -42,14 +44,15 @@ const DEFAULT_FILING_ROWS: DoctrineAuditRow[] = [
 
 /**
  * EP09 Scoped Innovation Bet: DoctrineAuditDossier.
- * Archival split forensic exhibit pairing an annotated 1776 treatise leaf (verbatim quote with
- * animated roughjs Signal Red margin bracket & underline) against a modern SEC Form 10-K segment
+ * Archival split forensic exhibit pairing an annotated treatise leaf (verbatim quote with
+ * animated roughjs Signal Red margin bracket & underline) against a modern empirical or SEC
  * audit sheet bridged by a hand-drawn red-ink transfer line and spring-slammed verdict stamp.
  * Zero 2D gold; DOM-anchored RedPenWrap; supports 16:9 side-by-side and compact 9:16 vertical stack.
  */
 export const DoctrineAuditDossier: React.FC<DoctrineAuditDossierProps> = ({
   dossierTag = "DOCTRINE VS. FILING · 1776 WEALTH OF NATIONS × AMZN FY2025 FORM 10-K",
   treatiseRef = "BOOK V · CHAPTER II · 1776",
+  treatiseBadge = "1776",
   treatiseTitle = "THE WEALTH OF NATIONS",
   quoteLead = "No two characters seem more inconsistent than those of ",
   quoteEmphasis = "trader and sovereign.",
@@ -57,6 +60,7 @@ export const DoctrineAuditDossier: React.FC<DoctrineAuditDossierProps> = ({
   treatiseNote = "Adam Smith's East India Company test: never let the rule-maker compete inside the market.",
   bridgeLabel = "AUDIT TEST",
   filingRef = "SEC FORM 10-K · FY2025",
+  filingBadge = "10-K",
   filingTitle = "AMAZON MARKETPLACE",
   filingRows = DEFAULT_FILING_ROWS,
   bottomMetricLabel = "SELLER FEES + ADS",
@@ -223,7 +227,7 @@ export const DoctrineAuditDossier: React.FC<DoctrineAuditDossierProps> = ({
                 padding: "3px 10px",
               }}
             >
-              1776
+              {treatiseBadge}
             </div>
           </div>
 
@@ -265,12 +269,12 @@ export const DoctrineAuditDossier: React.FC<DoctrineAuditDossierProps> = ({
                 fontSize: compact ? 27 : 26,
                 fontStyle: "italic",
                 fontWeight: 600,
-                lineHeight: 1.34,
+                lineHeight: 1.5,
                 color: NBE_COLORS.ink,
               }}
             >
               “{quoteLead}
-              <RedPenWrap mode="underline" startFrame={startFrame + 16} durationFrames={14} padX={4} padY={10} strokeWidth={4.5}>
+              <RedPenWrap mode="underline" startFrame={startFrame + 16} durationFrames={14} padX={4} padY={8} strokeWidth={4.2}>
                 <span style={{ fontStyle: "normal", fontWeight: 800, color: NBE_COLORS.red }}>{quoteEmphasis}</span>
               </RedPenWrap>
               {quoteTail}”
@@ -346,7 +350,7 @@ export const DoctrineAuditDossier: React.FC<DoctrineAuditDossierProps> = ({
           </svg>
         </div>
 
-        {/* RIGHT SHEET: MODERN SEC 10-K AUDIT */}
+        {/* RIGHT SHEET: MODERN AUDIT LEDGER */}
         <div
           style={{
             position: "relative",
@@ -406,7 +410,7 @@ export const DoctrineAuditDossier: React.FC<DoctrineAuditDossierProps> = ({
                 padding: "3px 10px",
               }}
             >
-              10-K
+              {filingBadge}
             </div>
           </div>
 
@@ -489,12 +493,12 @@ export const DoctrineAuditDossier: React.FC<DoctrineAuditDossierProps> = ({
             </span>
           </div>
 
-          {/* Slammed Verdict Stamp positioned cleanly left of the 10-K badge */}
+          {/* Slammed Verdict Stamp positioned cleanly above eyebrow with zero overlap */}
           {stampVisible && (
             <div
               style={{
                 position: "absolute",
-                top: compact ? -26 : -30,
+                top: compact ? -38 : -46,
                 right: compact ? 84 : 108,
                 border: `4.5px solid ${stampColor}`,
                 backgroundColor: NBE_COLORS.receipt,
