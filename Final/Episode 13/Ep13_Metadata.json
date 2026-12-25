@@ -41,5 +41,33 @@
       "title": "How 4 Months of Fake Money Killed Hyperinflation",
       "description": "In 1994, Brazil split money's two jobs apart—running a virtual accounting ruler (URV) with zero bills for 122 days before swapping into the Real on July 1. Monthly inflation fell from 47.4% to 1.86% in 60 days. Forensic economic history, never financial advice."
     }
-  ]
+  ],
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v4.2",
+    "startedUtc": "2026-12-25T12:39:43Z",
+    "dispatchedUtc": "2026-12-25T14:51:52Z",
+    "completedUtc": "2026-12-25T15:14:16Z",
+    "totalCycleMinutes": 154.6,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 154.6,
+    "preProdMinutes": 132.2,
+    "cloudRenderMinutes": 12.3,
+    "proofQaMinutes": 9.4,
+    "deltaVsPrevMinutes": -192.9,
+    "tempoMedianPct": null,
+    "lufs": -14.9,
+    "truePeak": -1.9,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.5,
+      "topic_scout": 5.0,
+      "sec_research": 42.2,
+      "tsx": 12.2,
+      "stills_qa": 72.2,
+      "qa_handoff": 9.4,
+      "cloudRender": 12.3
+    },
+    "topBottleneck": "stills_qa (72.2m incl. ~22m stuck inherit Gate B R1 -2010 server stall + Gate B R1->R2 B-roll/circle fixes) & sec_research/script_vo (42.2m incl. Gate A R1-R3 + Ch04 Cruzeiro re-synth) — cloud_render 12.3m (738s) w/ NEW RECORDS: Ch05 3D 4m36s, master-16x9 3m40s, master-teasers 1m20s!",
+    "upgradeApplied": "Promoted DualPriceStickerTicker to src/components/nbe/ (Gate B R2 95/100, PROMOTE 24/25); built bright studio PlanoRealDiorama (luma 231.4-235.18, seamless shadowMaterial); widened VerticalFullBleedBroll left safe inset (+44px); banned pixabay_91679 (Euro coins) & pixabay_68062 (mirrored clock); set new cloud mastering records (master-16x9 3m40s, master-teasers 1m20s, Ch05 3D 4m36s)"
+  }
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-25T12:04:02Z",
+  "updatedUtc": "2026-12-25T14:59:39Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -95,6 +95,34 @@
         "coins_only_gold",
         "shadow_catcher"
       ]
+    },
+    {
+      "path": "src/components/nbe/DualPriceStickerTicker.tsx",
+      "episode": "ep13",
+      "verdict": "PROMOTE (Gate B R2 95/100, 24/25)",
+      "tags": [
+        "inflation",
+        "hyperinflation",
+        "dual_currency",
+        "price_sticker",
+        "fx_devaluation",
+        "roughjs",
+        "compact_9x16"
+      ]
+    },
+    {
+      "path": "src/components/nbe/PlanoRealDiorama.tsx",
+      "episode": "ep13",
+      "verdict": "Bright Studio 3D (luma 231.4-235.18, seamless shadowMaterial floor)",
+      "tags": [
+        "3d",
+        "inflation",
+        "dual_clock",
+        "vault_swap",
+        "central_bank",
+        "coins_only_gold",
+        "shadow_catcher"
+      ]
     }
   ],
   "dioramas3D": [
@@ -169,6 +197,12 @@
       "file": "src/components/nbe/DollarAuctionDiorama.tsx",
       "meanLumaVerified": 217.97,
       "notes": "Dual-mode Bright Studio 3D (bidder_trap 16:9 223.82 / 9:16 217.97 & spectrum_overpay 16:9 224.88 / 9:16 219.18; RoomEnvironment + ACESFilmic + light Edges on dark blocks + Studio Gold coins + seamless shadowMaterial floor with zero horizon seam + compact 9:16 floating data pills)."
+    },
+    {
+      "name": "PlanoRealDiorama",
+      "file": "src/components/nbe/PlanoRealDiorama.tsx",
+      "meanLumaVerified": 231.4,
+      "notes": "Dual-mode Bright Studio 3D (dual_clock 16:9 231.40 / 9:16 232.04 & vault_swap 16:9 235.18; RoomEnvironment + ACESFilmic + Edges + un-tinted #FFFFFF CanvasTexture plaques + Studio Gold coins + seamless shadowMaterial floor + SAFE_9X16 clamped compact pills)."
     }
   ],
   "audioGrooves": [
@@ -610,6 +644,26 @@
         "ep12"
       ],
       "source": "ep12_magenta_keyed"
+    },
+    {
+      "path": "public/media/ep13/price_gun_cutout.png",
+      "tags": [
+        "retail",
+        "inflation",
+        "price_gun",
+        "supermarket",
+        "ep13"
+      ]
+    },
+    {
+      "path": "public/media/ep13/empty_cash_till_cutout.png",
+      "tags": [
+        "cash_register",
+        "empty_till",
+        "currency",
+        "monetary",
+        "ep13"
+      ]
     }
   ],
   "archivedBrollVaults": [
@@ -817,6 +871,16 @@
       "file": "broll_05_austria_alpine.mp4 (retired)",
       "pixabayId": "pixabay_181518",
       "reason": "Hallstatt lakeside yellow building carries legible German signage 'Hotel Gr\u00fcner Baum' in foreground \u2014 caught by EP10 Gate B R1 blind critic; replaced with pixabay_198280 (Wolfgangsee sunlit Austrian Alps, zero signage)."
+    },
+    {
+      "file": "broll_05_coins_macro.mp4 (retired)",
+      "pixabayId": "pixabay_91679",
+      "reason": "Anachronistic readable '10 EURO CENT' / '20 EURO CENT' coin text \u2014 caught by EP13 Gate B R1 blind critic; replaced with pixabay_81241 (factory production line)."
+    },
+    {
+      "file": "broll_09_dual_clocks.mp4 (retired)",
+      "pixabayId": "pixabay_68062",
+      "reason": "Mirrored/reversed clock numerals (2,3,4,5 backwards) and dark 9:16 crop (L69) \u2014 caught by EP13 Gate B R1 blind critic; replaced with pixabay_212001 (brass clockwork gears)."
     }
   ],
   "bannedPixabayIds": [
@@ -827,6 +891,14 @@
     {
       "id": "pixabay_239967",
       "reason": "EP11: Georgian '\u10dc\u10d8\u10e3 \u10d5\u10d4\u10d8\u10d5' / NEW WAVE Batumi hotel facade signage"
+    },
+    {
+      "id": "pixabay_91679",
+      "reason": "EP13: Readable '10/20 EURO CENT' coins (currency anachronism)"
+    },
+    {
+      "id": "pixabay_68062",
+      "reason": "EP13: Reversed/mirrored analog clock numerals + dark 9:16 crop"
     }
   ]
 }

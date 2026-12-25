@@ -1339,7 +1339,126 @@
         "archiveSha256": "8d7abbf0f61ccec44dfb89b9fb179d3c3f1b37c6d5bc7a963d6c38f3ba829734",
         "archivedUtc": "2026-12-25T12:06:43Z"
       }
+    },
+    {
+      "id": "ep13",
+      "status": "completed",
+      "title": "Brazil Beat 2,477% Inflation With Money You Couldn't Hold",
+      "primaryFiling": "Banco Central do Brasil (BCB) Real Plan Archive & Monetary Standards Synthesis (1942-1994); IBGE/BCB SGS Series 433 Monthly & Annual IPCA (1990-1995); BCB Working Paper #163 (Collor Plan I); Law 8,880/1994 (URV); Provisional Measure 542/1994 (Real); Edmar Bacha (2025, IEPE/CdG); Gustavo Franco (Princeton Essays in International Finance #217)",
+      "pillar": "Wild Money & History",
+      "evidenceTrack": "Track 2",
+      "thumbnailFile": "Ep13_Thumb_A.png",
+      "openingArchetype": "CounterintuitiveNumberReveal",
+      "thumbnailArchetype": "MixedMediaPhotoCollage",
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "51802610784",
+      "distinctiveEntities": [
+        "brazil",
+        "plano real",
+        "urv",
+        "unidade real de valor",
+        "real",
+        "cruzeiro real",
+        "hyperinflation",
+        "collor plan",
+        "banco central do brasil",
+        "ibge",
+        "ipca",
+        "edmar bacha",
+        "gustavo franco",
+        "pedro malan",
+        "andre lara resende",
+        "persio arida",
+        "inertial inflation",
+        "virtual currency"
+      ],
+      "durationSec16x9": 584.11,
+      "verticalPack": {
+        "files": [
+          "Ep13_Teaser1_9x16.mp4",
+          "Ep13_Short1_9x16.mp4",
+          "Ep13_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          36.91,
+          38.01,
+          36.01
+        ],
+        "metrics": {
+          "lufs": [
+            -14.6,
+            -14.8,
+            -14.4
+          ],
+          "truePeak": [
+            -4.3,
+            -4.2,
+            -4.3
+          ],
+          "brollCoverageAvg": 37.7
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 3,
+          "r1Score": 54,
+          "r2Score": 58,
+          "finalScore": 90
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 76,
+          "finalScore": 95,
+          "rndVerdict": "PROMOTE",
+          "model": "flash"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.9,
+        "truePeak16x9": -1.9,
+        "brollCoverage16x9": 32.0,
+        "dioramaLumaMin": 231.4
+      },
+      "innovationBet": {
+        "name": "DualPriceStickerTicker",
+        "gateBScore": 95,
+        "betScore": 24,
+        "verdict": "PROMOTE",
+        "promotedPath": "src/components/nbe/DualPriceStickerTicker.tsx"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v4.2",
+        "startedUtc": "2026-12-25T12:39:43Z",
+        "dispatchedUtc": "2026-12-25T14:51:52Z",
+        "completedUtc": "2026-12-25T15:14:16Z",
+        "totalCycleMinutes": 154.6,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 154.6,
+        "preProdMinutes": 132.2,
+        "cloudRenderMinutes": 12.3,
+        "proofQaMinutes": 9.4,
+        "deltaVsPrevMinutes": -192.9,
+        "tempoMedianPct": null,
+        "lufs": -14.9,
+        "truePeak": -1.9,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.5,
+          "topic_scout": 5.0,
+          "sec_research": 42.2,
+          "tsx": 12.2,
+          "stills_qa": 72.2,
+          "qa_handoff": 9.4,
+          "cloudRender": 12.3
+        },
+        "topBottleneck": "stills_qa (72.2m incl. ~22m stuck inherit Gate B R1 -2010 server stall + Gate B R1->R2 B-roll/circle fixes) & sec_research/script_vo (42.2m incl. Gate A R1-R3 + Ch04 Cruzeiro re-synth) — cloud_render 12.3m (738s) w/ NEW RECORDS: Ch05 3D 4m36s, master-16x9 3m40s, master-teasers 1m20s!",
+        "upgradeApplied": "Promoted DualPriceStickerTicker to src/components/nbe/ (Gate B R2 95/100, PROMOTE 24/25); built bright studio PlanoRealDiorama (luma 231.4-235.18, seamless shadowMaterial); widened VerticalFullBleedBroll left safe inset (+44px); banned pixabay_91679 (Euro coins) & pixabay_68062 (mirrored clock); set new cloud mastering records (master-16x9 3m40s, master-teasers 1m20s, Ch05 3D 4m36s)"
+      }
     }
   ],
-  "updatedUtc": "2026-12-25T12:04:02Z"
+  "updatedUtc": "2026-12-25T15:14:00Z"
 }
