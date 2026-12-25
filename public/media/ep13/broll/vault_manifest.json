@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep13",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep13",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep13",
+  "assetName": "ep13_broll_vault.tar.gz",
+  "archiveBytes": 39687452,
+  "archiveSha256": "565bfe53b3b0ef24284974bafdcf87c101fbe5359e41837e420413b242e5a413",
+  "rawTotalBytes": 39696754,
+  "clipCount": 12,
+  "archivedUtc": "2026-12-25T15:20:27Z",
+  "restoreCommand": "py scripts/archive_episode_media.py restore --episode ep13",
+  "files": [
+    {
+      "name": "broll_01_grocery_market.mp4",
+      "bytes": 2495647,
+      "sha256": "f37909b9e8ad0760f989f8fcbab3d1b4398c9d39e1fc128bf9d8e801a35565c9"
+    },
+    {
+      "name": "broll_02_rio_bay.mp4",
+      "bytes": 2893055,
+      "sha256": "e7daabf6213f52bdbbd07ba6f9ed452bac34b7d928fa145886167fffc935566e"
+    },
+    {
+      "name": "broll_03_brazil_plaza.mp4",
+      "bytes": 7157848,
+      "sha256": "b8d5b38ff78aa625ecdcc9a81c1c7821fde283832123064f4c0704f00e2690e3"
+    },
+    {
+      "name": "broll_04_counting_bills.mp4",
+      "bytes": 3464878,
+      "sha256": "9c44d110a7d5fb5ee863d2c75c6b9c8dd3c7092b008179da798fa90d99e3792e"
+    },
+    {
+      "name": "broll_05_factory_line.mp4",
+      "bytes": 2714634,
+      "sha256": "9e02420c407c7f37ed2705ba78925671d075e25bd8c184e2d5ae95af944e267a"
+    },
+    {
+      "name": "broll_06_banknote_fan.mp4",
+      "bytes": 3300816,
+      "sha256": "d11e29df181643e1671220eb4b269cb0968dd958cca3d0ecd4331eb18a80e7d2"
+    },
+    {
+      "name": "broll_07_desk_policy.mp4",
+      "bytes": 2359496,
+      "sha256": "4431d5327cd721a3d24e8341334f993d193a202dc7acb4c39dbe8461f604146d"
+    },
+    {
+      "name": "broll_08_minimal_desk.mp4",
+      "bytes": 1900314,
+      "sha256": "615eda3c280fef0974730eb6c62589a7a5d57a7407630791e7dc7b95478e8b41"
+    },
+    {
+      "name": "broll_09_clock_gears.mp4",
+      "bytes": 2847585,
+      "sha256": "31dc7f42a1810702b745237efccd4eb82e97715a17b82998a3d8aa735eb2d41d"
+    },
+    {
+      "name": "broll_10_red_clock.mp4",
+      "bytes": 4083213,
+      "sha256": "780dc7a1b46681c3dd7ebc73c214013c3e163b493e020262c6de5252b19bb5b4"
+    },
+    {
+      "name": "broll_11_printing_press.mp4",
+      "bytes": 1217445,
+      "sha256": "62ae34791bd6ca7bf0abc85898e1ffbcd28aafbb362db30a77f38f34eec5e0ec"
+    },
+    {
+      "name": "broll_12_cargo_port.mp4",
+      "bytes": 5261823,
+      "sha256": "584492df9dfd50ce99aa038996391e83d1241d57a3ff979ad3595699d9c106be"
+    }
+  ]
+}

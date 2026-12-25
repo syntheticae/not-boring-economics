@@ -1457,6 +1457,15 @@
         },
         "topBottleneck": "stills_qa (72.2m incl. ~22m stuck inherit Gate B R1 -2010 server stall + Gate B R1->R2 B-roll/circle fixes) & sec_research/script_vo (42.2m incl. Gate A R1-R3 + Ch04 Cruzeiro re-synth) — cloud_render 12.3m (738s) w/ NEW RECORDS: Ch05 3D 4m36s, master-16x9 3m40s, master-teasers 1m20s!",
         "upgradeApplied": "Promoted DualPriceStickerTicker to src/components/nbe/ (Gate B R2 95/100, PROMOTE 24/25); built bright studio PlanoRealDiorama (luma 231.4-235.18, seamless shadowMaterial); widened VerticalFullBleedBroll left safe inset (+44px); banned pixabay_91679 (Euro coins) & pixabay_68062 (mirrored clock); set new cloud mastering records (master-16x9 3m40s, master-teasers 1m20s, Ch05 3D 4m36s)"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 37.86,
+        "archiveMb": 37.85,
+        "clipCount": 12,
+        "releaseTag": "asset-vault-ep13",
+        "archiveSha256": "565bfe53b3b0ef24284974bafdcf87c101fbe5359e41837e420413b242e5a413",
+        "archivedUtc": "2026-12-25T15:20:27Z"
       }
     }
   ],
