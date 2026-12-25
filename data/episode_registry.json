@@ -1329,6 +1329,15 @@
         },
         "topBottleneck": "script_vo wall-clock (204.5m incl. ~150m remote session pause/compaction gap; active pre-prod ~145m incl. Gate A R1-R2 + Gate B R1-R2 65.5m) — ALL-TIME STUDIO RECORD cloud_render 11.95m / 717s (Ch05 3D 4m59s, master-16x9 4m18s, master-teasers 1m26s)!",
         "upgradeApplied": "Promoted EscalationBidLadder to src/components/nbe/ (Gate B R2 95/100, PROMOTE 23/25); pioneered seamless shadowMaterial floor on DollarAuctionDiorama (zero 9:16 horizon cutoff seam, luma 217.97-224.88) + un-tinted #FFFFFF CanvasTexture paddle material + Studio Gold coins + compact 9:16 floating data pills; hardened SplitFootageDesk top=108px safe margin & graph-grid split desk; added steep-drop auto-nudge to MarkerLineChart; shattered ALL-TIME cloud render record at 11m57s (-24.8% vs EP11)!"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 35.07,
+        "archiveMb": 35.06,
+        "clipCount": 12,
+        "releaseTag": "asset-vault-ep12",
+        "archiveSha256": "8d7abbf0f61ccec44dfb89b9fb179d3c3f1b37c6d5bc7a963d6c38f3ba829734",
+        "archivedUtc": "2026-12-25T12:06:43Z"
       }
     }
   ],
