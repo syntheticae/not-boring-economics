@@ -34,8 +34,9 @@ description: Production playbook v3 for Not Boring Economics — Market-First hi
 
 ### Step 2 & 3 (Overlapped Parallel Pre-Prod Wave) — Script, Puck VO + Concurrent B-Roll & Cutouts (`<= 40 MB`)
 - `py scripts/episode_timer.py mark --episode epXX --phase script_vo`.
-- Draft **both** 16:9 chapters (`data/<ep>_chapters.json`, `1,900–2,800` words) and 9:16 vertical pack (`data/<ep>_verticals.json`, `1 Teaser + 2 Standalone Shorts`, `100–175` words each) in one pass using `.agents/skills/nbe-yt-hooks/hooks.json`.
-- Run static gate: `py scripts/pre_flight_lint.py --episode epXX --pre-tts` (checks UTF-8 BOM, word counts, zero financial-advice phrases).
+- Draft **both** 16:9 chapters (`data/<ep>_chapters.json`, `1,900–2,800` words) and 9:16 vertical pack (`data/<ep>_verticals.json`, `1 Teaser + 2 Standalone Shorts`, `100–175` words each) in one pass using `.agents/skills/nbe-yt-hooks/hooks.json` and [references/voice.md](references/voice.md). **Ban `"— Launch Teaser"`** on `T1` Short titles — use standalone concrete-paradox hooks (`<= 65` chars).
+- Score the Ch01 opening sentence via `py .agents/skills/nbe-yt-hooks/hookscore.py --hook "..."` (check `CURIOSITY`/`STAKES` before numbers), then run a **selective `humanizer` Pass-2** (§1,2,3,4,6,8,12,15 ONLY — keep contractions `>= 60%`, `12–18w` sentences, and `but/therefore` tension; never flatten into Wikipedia prose).
+- Run static gate: `py scripts/pre_flight_lint.py --episode epXX --pre-tts` (checks UTF-8 BOM, word counts, zero financial-advice phrases, Spoken-Ear `avgW`/`emDash`/`contractions`/`numsFirst60w`, zero `"Launch Teaser"` suffix on EP12+).
 - **Parallel Execution:** Launch `scripts/gemini_tts_pool.py` (STRICT locked voice `Puck`, `gemini-3.8-flash-tts`, zero fallback to `edge-tts`/`lite-tts` — if all keys exhaust, STOP, keep cached WAVs, release lock, wait for `15:00 WIB` reset) in the background while **simultaneously**:
   - Checking `data/asset_vault.json` FIRST (`public/audio/nbe_grooves/`, `public/audio/sfx/`, `public/media/nbe/` cutouts, reusable TSX/3D components).
   - Running `scripts/broll_fetcher.py --mode search` (auto-filters `asset_vault.json` banned Pixabay IDs & renders sharp `640×360` candidate contact sheets) and generating any new hero cutouts on `#FF00FF` magenta (`scripts/key_magenta_cutout.py`).

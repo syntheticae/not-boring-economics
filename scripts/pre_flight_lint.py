@@ -127,7 +127,12 @@ def lint_pre_tts(ep: str, errors: list[str], warnings: list[str]) -> None:
         errors.append(f"Missing both data/{ep}_chapters.json and data/{ep}_full_script.md")
         return
 
+    ep_match = re.match(r"ep(\d+)$", ep)
+    ep_num = int(ep_match.group(1)) if ep_match else 0
+    spoken_errors_active = ep_num >= 12
+
     text_blobs: list[tuple[str, str]] = []
+    chapter_narration_parts: list[str] = []
     if full_script.exists():
         txt = full_script.read_text(encoding="utf-8", errors="ignore")
         text_blobs.append((f"data/{ep}_full_script.md", txt))
@@ -138,17 +143,29 @@ def lint_pre_tts(ep: str, errors: list[str], warnings: list[str]) -> None:
     if chapters_json.exists():
         data = json.loads(chapters_json.read_text(encoding="utf-8"))
         for ch in data.get("chapters") or []:
-            body = str(ch.get("narration") or ch.get("script") or "")
-            if body:
-                text_blobs.append((f"{ep}:{ch.get('id')}", body))
+            parts = ch.get("parts") or []
+            if parts:
+                body = " ".join(str(p) for p in parts if p)
+            else:
+                body = str(ch.get("narration") or ch.get("script") or "")
+            clean_body = re.sub(r"\[\[[^\]]+\]\]", "", body).strip()
+            if clean_body:
+                text_blobs.append((f"{ep}:{ch.get('id')}", clean_body))
+                chapter_narration_parts.append(clean_body)
 
     if verticals_json.exists():
         vdata = json.loads(verticals_json.read_text(encoding="utf-8"))
         for item in vdata.get("clips") or vdata.get("verticals") or []:
-            body = str(item.get("narration") or item.get("script") or "")
-            if body:
-                wc = len(body.split())
-                text_blobs.append((f"{ep}:vertical:{item.get('id')}", body))
+            vtitle = str(item.get("title") or "")
+            if "launch teaser" in vtitle.lower():
+                msg = f"Vertical {item.get('id')} title uses banned 'Launch Teaser' suffix (use standalone paradox hook)"
+                (errors if spoken_errors_active else warnings).append(msg)
+            vparts = item.get("parts") or []
+            body = " ".join(str(p) for p in vparts if p) if vparts else str(item.get("narration") or item.get("script") or "")
+            clean_v = re.sub(r"\[\[[^\]]+\]\]", "", body).strip()
+            if clean_v:
+                wc = len(clean_v.split())
+                text_blobs.append((f"{ep}:vertical:{item.get('id')}", clean_v))
                 if wc < 85 or wc > 190:
                     warnings.append(f"Vertical {item.get('id')} word count {wc} outside 100-175 target")
 
@@ -157,6 +174,38 @@ def lint_pre_tts(ep: str, errors: list[str], warnings: list[str]) -> None:
         for pat in ADVICE_PATTERNS:
             if re.search(pat, low):
                 errors.append(f"Financial-advice trigger '{pat}' found in {src}")
+
+    # Spoken-Ear Readability & Selective Humanizer Gate (warn <= ep11, hard errors ep12+)
+    joined = " ".join(chapter_narration_parts).strip()
+    if joined:
+        sents = [s.strip() for s in re.split(r"(?<=[.!?])\s+", joined) if s.strip()]
+        wc_list = [len(s.split()) for s in sents]
+        avg_w = sum(wc_list) / max(1, len(wc_list))
+        pct_gt25 = 100.0 * sum(1 for w in wc_list if w > 25) / max(1, len(wc_list))
+        em_dashes = joined.count("\u2014") + joined.count(" -- ")
+        contr = len(re.findall(r"\b(don't|doesn't|didn't|won't|wouldn't|can't|couldn't|isn't|aren't|wasn't|weren't|it's|that's|here's|there's|you're|we're|they're)\b", joined, re.I))
+        uncontr = len(re.findall(r"\b(do not|does not|did not|will not|would not|cannot|could not|is not|are not|was not|were not|it is|that is|here is|there is|you are|we are|they are)\b", joined, re.I))
+        contr_rate = 100.0 * contr / max(1, contr + uncontr)
+        first60 = " ".join(joined.split()[:60])
+        nums_first60 = len(re.findall(r"(\$\d[\d,\.]*|\b\d[\d,\.]*%?\b|\b(?:billion|million|trillion|thousand|hundred|percent)\b)", first60, re.I))
+        stock_hits = re.findall(r"\b(delve|tapestry|fundamentally|at its core|underscores?|testament|pivotal|here is the part|slam open|pause and compare)\b", joined, re.I)
+
+        if avg_w > 22.0:
+            (errors if spoken_errors_active else warnings).append(f"Spoken-Ear: avg sentence length {avg_w:.1f}w > 22.0w max (target 12-18w)")
+        elif avg_w > 19.0:
+            warnings.append(f"Spoken-Ear: avg sentence length {avg_w:.1f}w above 19.0w target (aim 12-18w)")
+        if pct_gt25 > 25.0:
+            warnings.append(f"Spoken-Ear: {pct_gt25:.1f}% of sentences exceed 25 words (target <= 20%)")
+        if em_dashes > 10:
+            (errors if spoken_errors_active else warnings).append(f"Spoken-Ear: {em_dashes} em-dashes > 10 max (target <= 6/ep)")
+        elif em_dashes > 6:
+            warnings.append(f"Spoken-Ear: {em_dashes} em-dashes above 6/ep target")
+        if (contr + uncontr) >= 6 and contr_rate < 40.0:
+            warnings.append(f"Spoken-Ear: contraction rate {contr_rate:.0f}% ({contr}/{contr + uncontr}) < 40% (target >= 60% for Puck)")
+        if nums_first60 > 4:
+            (errors if spoken_errors_active else warnings).append(f"Spoken-Ear: {nums_first60} number tokens in first 60 words > 4 max (hook before number wall)")
+        if len(stock_hits) >= 2:
+            warnings.append(f"Spoken-Ear: {len(stock_hits)} stock AI phrase(s) detected: {sorted({h.lower() for h in stock_hits})}")
 
 
 def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
