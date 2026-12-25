@@ -12,7 +12,7 @@ on:
         required: false
         default: ""
       teasers:
-        description: "Optional comma-separated 9:16 vertical comp IDs (e.g. Ep15Teaser1Vertical,Ep15Short1Vertical,Ep15Short2Vertical)"
+        description: "Optional comma-separated 9:16 vertical comp IDs (e.g. Ep14Short1Vertical,Ep14Short2Vertical)"
         required: false
         default: ""
 

@@ -145,10 +145,13 @@ function resolveSheetIds(sid) {
 function buildEpisodeSheetCluster({ epCode, epCap, lastNo, meta = {}, finalDir, masterOnly = false }) {
   const safeFinalDir = finalDir || path.join(ROOT, "Final");
   const masterMin = ffprobeDurationMin(resolveEpisodeFile(epCode, `${epCap}_Master_16x9.mp4`, safeFinalDir), Number(meta.durationSec || 800));
-  const hasShortFiles =
-    !masterOnly &&
-    (fs.existsSync(resolveEpisodeFile(epCode, `${epCap}_Short1_9x16.mp4`, safeFinalDir)) ||
-      fs.existsSync(resolveEpisodeFile(epCode, `${epCap}_Short2_9x16.mp4`, safeFinalDir)));
+  const hasTeaser1File =
+    !masterOnly && fs.existsSync(resolveEpisodeFile(epCode, `${epCap}_Teaser1_9x16.mp4`, safeFinalDir));
+  const hasShort1File =
+    !masterOnly && fs.existsSync(resolveEpisodeFile(epCode, `${epCap}_Short1_9x16.mp4`, safeFinalDir));
+  const hasShort2File =
+    !masterOnly && fs.existsSync(resolveEpisodeFile(epCode, `${epCap}_Short2_9x16.mp4`, safeFinalDir));
+  const hasShortFiles = hasTeaser1File || hasShort1File || hasShort2File;
   const title = meta.primaryTitle || `${epCode} Documentary`;
   const thumbFile = meta.thumbnailFile || `${epCap}_Thumb_A.png`;
   const desc = meta.facebookLongCaption || meta.youtubeDescription || "";
@@ -164,14 +167,31 @@ function buildEpisodeSheetCluster({ epCode, epCap, lastNo, meta = {}, finalDir, 
   ];
 
   if (hasShortFiles) {
-    const t1Min = ffprobeDurationMin(resolveEpisodeFile(epCode, `${epCap}_Teaser1_9x16.mp4`, safeFinalDir), 42);
-    const s1Min = ffprobeDurationMin(resolveEpisodeFile(epCode, `${epCap}_Short1_9x16.mp4`, safeFinalDir), 56);
-    const s2Min = ffprobeDurationMin(resolveEpisodeFile(epCode, `${epCap}_Short2_9x16.mp4`, safeFinalDir), 51);
-    rows.push(
-      [lastNo + 2, `${epCode}-T1`, `${epCap}_Teaser1_9x16.mp4`, "9:16 Funnel Teaser", t1Min, "YT Shorts, IG & FB Reels", `${title} — Launch Teaser`, meta.facebookReelsCaption1 || "", thumbFile, "Siap Upload", "Siap Upload", "", "Launch Funnel Teaser (link Related Video to Master)."],
-      [lastNo + 3, `${epCode}-S1`, `${epCap}_Short1_9x16.mp4`, "9:16 Explainer Short", s1Min, "YT Shorts, IG & FB Reels", meta.short1Title || `${title} — Short 1`, meta.short1Caption || "", thumbFile, "Siap Upload", "Siap Upload", "", "Standalone Explainer Short 1."],
-      [lastNo + 4, `${epCode}-S2`, `${epCap}_Short2_9x16.mp4`, "9:16 Explainer Short", s2Min, "YT Shorts, IG & FB Reels", meta.short2Title || `${title} — Short 2`, meta.short2Caption || "", thumbFile, "Siap Upload", "Siap Upload", "", "Standalone Explainer Short 2."],
-    );
+    let nextNo = lastNo + 2;
+    if (hasTeaser1File) {
+      const t1Min = ffprobeDurationMin(resolveEpisodeFile(epCode, `${epCap}_Teaser1_9x16.mp4`, safeFinalDir), 42);
+      rows.push([
+        nextNo++, `${epCode}-T1`, `${epCap}_Teaser1_9x16.mp4`, "9:16 Funnel Teaser", t1Min,
+        "YT Shorts, IG & FB Reels", `${title} — Launch Teaser`, meta.facebookReelsCaption1 || "",
+        thumbFile, "Siap Upload", "Siap Upload", "", "Launch Funnel Teaser (link Related Video to Master).",
+      ]);
+    }
+    if (hasShort1File) {
+      const s1Min = ffprobeDurationMin(resolveEpisodeFile(epCode, `${epCap}_Short1_9x16.mp4`, safeFinalDir), 56);
+      rows.push([
+        nextNo++, `${epCode}-S1`, `${epCap}_Short1_9x16.mp4`, "9:16 Explainer Short", s1Min,
+        "YT Shorts, IG & FB Reels", meta.short1Title || `${title} — Short 1`, meta.short1Caption || "",
+        thumbFile, "Siap Upload", "Siap Upload", "", "Standalone Explainer Short 1.",
+      ]);
+    }
+    if (hasShort2File) {
+      const s2Min = ffprobeDurationMin(resolveEpisodeFile(epCode, `${epCap}_Short2_9x16.mp4`, safeFinalDir), 51);
+      rows.push([
+        nextNo++, `${epCode}-S2`, `${epCap}_Short2_9x16.mp4`, "9:16 Explainer Short", s2Min,
+        "YT Shorts, IG & FB Reels", meta.short2Title || `${title} — Short 2`, meta.short2Caption || "",
+        thumbFile, "Siap Upload", "Siap Upload", "", "Standalone Explainer Short 2.",
+      ]);
+    }
   }
   return { rows, masterMin, thumbFile };
 }

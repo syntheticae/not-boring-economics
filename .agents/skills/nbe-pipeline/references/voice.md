@@ -25,7 +25,7 @@ Clean ONLY these patterns from `blader/humanizer` (override its flat Wikipedia t
 
 ## Packaging & Shorts hook law
 - **Score Ch01 opening sentence** with `python3 .agents/skills/nbe-yt-hooks/hookscore.py --hook "..."` before TTS. Aim for concrete `CURIOSITY` + `STAKES`, not plain descriptive setup.
-- **Shorts titles (`<= 65` chars):** **BAN `"— Launch Teaser"`** on `T1` Shorts (data proved teasers swipe away at `76–81%` vs `40%` on standalone paradox Shorts!). Every Short title must stand alone with a concrete contradiction/number.
+- **Shorts titles (`<= 65` chars):** **`Teaser1` is retired (`EP14+`) — produce 2 standalone Shorts only**; **BAN `"— Launch Teaser"`** (data proved teasers swipe away at `76–81%` vs `40%` on standalone paradox Shorts!). Every Short title must stand alone with a concrete contradiction/number.
 
 ## What we never claim
 - Zero financial, tax, or stock-picking advice.
