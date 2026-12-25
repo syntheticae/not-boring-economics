@@ -1215,7 +1215,122 @@
         "archiveSha256": "edd6464f1c0289a3ceda2f4f41962100bf094d8fcf46c25f511be48cbc0537a3",
         "archivedUtc": "2026-12-25T05:30:28Z"
       }
+    },
+    {
+      "id": "ep12",
+      "status": "completed",
+      "title": "Why Smart People Pay $3 for a $1 Bill",
+      "primaryFiling": "Shubik (1971) JCR 15(1):109-111; Teger (1980); O'Neill (1986) JCR 30(1):33-50; Murnighan (2002) JME 26(1):56-69; Augenblick (2016) ReStud 83(1):58-86; Morone et al. (2019); UK NAO (2001) & Binmore-Klemperer (2002); CESifo WP 584 (Germany €50.8B); U.S. FCC Auction 107 ($81.17B)",
+      "pillar": "Everyday Paradox",
+      "evidenceTrack": "Track 3",
+      "thumbnailFile": "Ep12_Thumb_A.png",
+      "openingArchetype": "PriceTagParadoxSplit",
+      "thumbnailArchetype": "EditorialFlatLayForensics",
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "51779498788",
+      "distinctiveEntities": [
+        "dollar auction",
+        "martin shubik",
+        "all-pay auction",
+        "sunk cost fallacy",
+        "allan teger",
+        "keith murnighan",
+        "barry o'neill",
+        "backward induction",
+        "ned augenblick",
+        "swoopo",
+        "penny auction",
+        "uk 3g spectrum",
+        "germany umts",
+        "fcc auction 107",
+        "verizon c-band"
+      ],
+      "durationSec16x9": 568.61,
+      "verticalPack": {
+        "files": [
+          "Ep12_Teaser1_9x16.mp4",
+          "Ep12_Short1_9x16.mp4",
+          "Ep12_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          35.11,
+          38.11,
+          38.01
+        ],
+        "metrics": {
+          "lufs": [
+            -14.7,
+            -14.8,
+            -14.7
+          ],
+          "truePeak": [
+            -4.1,
+            -4.3,
+            -4.2
+          ],
+          "brollCoverageAvg": 40.6
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 76,
+          "finalScore": 94
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 78,
+          "finalScore": 95,
+          "rndVerdict": "PROMOTE"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.6,
+        "truePeak16x9": -2.4,
+        "brollCoverage16x9": 39.5,
+        "dioramaLumaMin": 217.97
+      },
+      "innovationBet": {
+        "name": "EscalationBidLadder",
+        "gateBScore": 95,
+        "betScore": 23,
+        "verdict": "PROMOTE",
+        "promotedPath": "src/components/nbe/EscalationBidLadder.tsx"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v4.2",
+        "startedUtc": "2026-12-25T06:16:34Z",
+        "dispatchedUtc": "2026-12-25T11:41:44Z",
+        "completedUtc": "2026-12-25T12:04:02Z",
+        "totalCycleMinutes": 347.5,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 347.5,
+        "preProdMinutes": 325.2,
+        "cloudRenderMinutes": 11.9,
+        "proofQaMinutes": 9.4,
+        "deltaVsPrevMinutes": 221.3,
+        "tempoMedianPct": null,
+        "lufs": -14.6,
+        "truePeak": -2.4,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 15.7,
+          "sec_research": 30.7,
+          "script_vo": 204.5,
+          "tsx": 8.8,
+          "stills_qa": 65.5,
+          "qa_handoff": 9.4,
+          "cloudRender": 11.9
+        },
+        "topBottleneck": "script_vo wall-clock (204.5m incl. ~150m remote session pause/compaction gap; active pre-prod ~145m incl. Gate A R1-R2 + Gate B R1-R2 65.5m) — ALL-TIME STUDIO RECORD cloud_render 11.95m / 717s (Ch05 3D 4m59s, master-16x9 4m18s, master-teasers 1m26s)!",
+        "upgradeApplied": "Promoted EscalationBidLadder to src/components/nbe/ (Gate B R2 95/100, PROMOTE 23/25); pioneered seamless shadowMaterial floor on DollarAuctionDiorama (zero 9:16 horizon cutoff seam, luma 217.97-224.88) + un-tinted #FFFFFF CanvasTexture paddle material + Studio Gold coins + compact 9:16 floating data pills; hardened SplitFootageDesk top=108px safe margin & graph-grid split desk; added steep-drop auto-nudge to MarkerLineChart; shattered ALL-TIME cloud render record at 11m57s (-24.8% vs EP11)!"
+      }
     }
   ],
-  "updatedUtc": "2026-12-24T07:26:00Z"
+  "updatedUtc": "2026-12-25T12:04:02Z"
 }

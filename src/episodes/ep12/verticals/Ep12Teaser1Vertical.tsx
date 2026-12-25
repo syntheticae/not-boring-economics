@@ -12,7 +12,7 @@ import {
   VerticalProgressBar,
 } from "../../../components/nbe/VerticalEditorialKit";
 import { NBE_COLORS, NBE_FONTS } from "../../../design/tokens";
-import { EscalationBidLadder } from "../components/EscalationBidLadder";
+import { EscalationBidLadder } from "../../../components/nbe/EscalationBidLadder";
 import { antiFreezeMotion, DarkLedgerGrid, VerticalEvidenceStrip } from "../components/ep12Ui";
 import { buildVerticalSfx, getEp12Vertical, getVBeat, sliceVSubShots } from "./verticalHelpers";
 

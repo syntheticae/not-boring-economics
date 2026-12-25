@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-24T07:03:00Z",
+  "updatedUtc": "2026-12-25T12:04:02Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -66,6 +66,34 @@
         "loyalty_float",
         "asset_light",
         "coins_only_gold"
+      ]
+    },
+    {
+      "path": "src/components/nbe/EscalationBidLadder.tsx",
+      "episode": "ep12",
+      "verdict": "PROMOTE (Gate B R2 95/100, 23/25)",
+      "tags": [
+        "escalation",
+        "all_pay",
+        "auction",
+        "game_theory",
+        "sunk_cost",
+        "roughjs",
+        "compact_9x16"
+      ]
+    },
+    {
+      "path": "src/components/nbe/DollarAuctionDiorama.tsx",
+      "episode": "ep12",
+      "verdict": "Bright Studio 3D (luma 217.97-224.88, seamless shadowMaterial floor)",
+      "tags": [
+        "3d",
+        "auction",
+        "paddles",
+        "spectrum",
+        "escalation",
+        "coins_only_gold",
+        "shadow_catcher"
       ]
     }
   ],
@@ -135,6 +163,12 @@
       "file": "src/components/nbe/DemurrageVelocityDiorama.tsx",
       "meanLumaVerified": 213.87,
       "notes": "Dual-mode Bright Studio 3D (hoard_vs_spend luma 213.87-214.12 / short1 224.53 & overheat_ceiling luma 211.19-212.86; RoomEnvironment + ACESFilmic + Edges, 140x140 studio floor, coins-only gold, collision-free projected callouts)."
+    },
+    {
+      "name": "DollarAuctionDiorama",
+      "file": "src/components/nbe/DollarAuctionDiorama.tsx",
+      "meanLumaVerified": 217.97,
+      "notes": "Dual-mode Bright Studio 3D (bidder_trap 16:9 223.82 / 9:16 217.97 & spectrum_overpay 16:9 224.88 / 9:16 219.18; RoomEnvironment + ACESFilmic + light Edges on dark blocks + Studio Gold coins + seamless shadowMaterial floor with zero horizon seam + compact 9:16 floating data pills)."
     }
   ],
   "audioGrooves": [
@@ -554,6 +588,28 @@
         "real_estate",
         "ep11"
       ]
+    },
+    {
+      "path": "public/media/ep12/dollar_bill_cutout.png",
+      "tags": [
+        "dollar",
+        "cash",
+        "currency",
+        "auction",
+        "ep12"
+      ],
+      "source": "ep12_magenta_keyed"
+    },
+    {
+      "path": "public/media/ep12/auction_paddle_cutout.png",
+      "tags": [
+        "auction",
+        "paddle",
+        "bidding",
+        "game_theory",
+        "ep12"
+      ],
+      "source": "ep12_magenta_keyed"
     }
   ],
   "archivedBrollVaults": [

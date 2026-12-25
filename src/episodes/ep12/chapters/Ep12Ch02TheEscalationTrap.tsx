@@ -20,7 +20,7 @@ import {
   SafeKicker,
   SourceBadge,
 } from "../components/ep12Ui";
-import { EscalationBidLadder } from "../components/EscalationBidLadder";
+import { EscalationBidLadder } from "../../../components/nbe/EscalationBidLadder";
 import { buildBeatSfx, getBeat, getEp12Chapter, sliceSubShots } from "./chapterHelpers";
 
 const CH02 = getEp12Chapter("ch02");

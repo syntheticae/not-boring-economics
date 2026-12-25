@@ -60,5 +60,34 @@
     "teaser1": "Auction a $1 bill with ONE tiny twist: the runner-up ALSO pays their bid and gets $0. Suddenly rational adults pay $3–$5 for a single dollar — and penny auctions sold cash for 204% of face value. Full forensic breakdown linked! #economics #gametheory #sunkcost",
     "short1": "Across 2,000+ online auctions for literal cash, shoppers paid $2.04 for every $1.00 bill. UC Berkeley economist Ned Augenblick audited 166,000 Swoopo penny auctions to expose the non-refundable 75¢ click trap. #economics #behavioraleconomics #pennyauctions",
     "short2": "In 2000, Britain expected £1B–£3B for its 3G mobile airwaves. 150 rounds later, telecom giants paid £22.5B (7.5× forecast) — before bids plunged 94% in 5G once boards wrote down a hard stop-loss. #economics #telecom #gametheory"
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v4.2",
+    "startedUtc": "2026-12-25T06:16:34Z",
+    "dispatchedUtc": "2026-12-25T11:41:44Z",
+    "completedUtc": "2026-12-25T12:04:02Z",
+    "totalCycleMinutes": 347.5,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 347.5,
+    "preProdMinutes": 325.2,
+    "cloudRenderMinutes": 11.9,
+    "proofQaMinutes": 9.4,
+    "deltaVsPrevMinutes": 221.3,
+    "tempoMedianPct": null,
+    "lufs": -14.6,
+    "truePeak": -2.4,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 15.7,
+      "sec_research": 30.7,
+      "script_vo": 204.5,
+      "tsx": 8.8,
+      "stills_qa": 65.5,
+      "qa_handoff": 9.4,
+      "cloudRender": 11.9
+    },
+    "topBottleneck": "script_vo wall-clock (204.5m incl. ~150m remote session pause/compaction gap; active pre-prod ~145m incl. Gate A R1-R2 + Gate B R1-R2 65.5m) — ALL-TIME STUDIO RECORD cloud_render 11.95m / 717s (Ch05 3D 4m59s, master-16x9 4m18s, master-teasers 1m26s)!",
+    "upgradeApplied": "Promoted EscalationBidLadder to src/components/nbe/ (Gate B R2 95/100, PROMOTE 23/25); pioneered seamless shadowMaterial floor on DollarAuctionDiorama (zero 9:16 horizon cutoff seam, luma 217.97-224.88) + un-tinted #FFFFFF CanvasTexture paddle material + Studio Gold coins + compact 9:16 floating data pills; hardened SplitFootageDesk top=108px safe margin & graph-grid split desk; added steep-drop auto-nudge to MarkerLineChart; shattered ALL-TIME cloud render record at 11m57s (-24.8% vs EP11)!"
   }
 }
