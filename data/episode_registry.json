@@ -1205,6 +1205,15 @@
         },
         "topBottleneck": "stills_qa (55.1m across Gate B R1+R2 incl. Cyrillic/Georgian B-roll purge) + script_vo (20.9m incl. Gate A R1-R3 thumbnail rebuilds) — ALL-TIME RECORD cloud_render 15.9m (Ch05 3D 7m21s, master-16x9 7m16s, master-teasers 1m25s)",
         "upgradeApplied": "Promoted FranchiseFeeSplitCard to src/components/nbe/ (Gate B R2 93/100, PROMOTE 23/25); lifted PaperVsCashReconciler stamp above card border; enforced HotelFranchiseDiorama >=100px 16:9 top safe margin + silver EMV card detail; banned pixabay_42701 (Cyrillic blueprints) & pixabay_239967 (Georgian Batumi hotel sign); shattered cloud render record at 15m53s (-31.8% vs EP10)"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 30.97,
+        "archiveMb": 30.96,
+        "clipCount": 10,
+        "releaseTag": "asset-vault-ep11",
+        "archiveSha256": "edd6464f1c0289a3ceda2f4f41962100bf094d8fcf46c25f511be48cbc0537a3",
+        "archivedUtc": "2026-12-25T05:30:28Z"
       }
     }
   ],
