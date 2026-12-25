@@ -1,0 +1,31 @@
+{
+  "episode": "ep11",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "verticals": [
+    {
+      "id": "teaser1",
+      "compId": "Ep11Teaser1Vertical",
+      "kind": "funnel_teaser",
+      "title": "Marriott Runs 10,241 Hotels — and Owns Just 50",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "text": "[[BEAT:hook]] Marriott runs ten thousand two hundred forty-one hotels across the planet — yet owns or leases just fifty of them. That is less than half of one percent! [[BEAT:decoy]] Open its audited SEC Form ten-K and nearly three-quarters of Marriott's twenty-six billion dollar revenue is pass-through owner reimbursements that actually lose two hundred ninety-nine million dollars. [[BEAT:split]] The real engine? Five point four four billion dollars in off-the-top franchise, management, and credit-card fees printing a fifty-nine percent operating margin while separate landlords pay the mortgage and renovations. [[BEAT:cta]] Full forensic breakdown of the zero-brick hotel empire — link pinned below."
+    },
+    {
+      "id": "short1",
+      "compId": "Ep11Short1Vertical",
+      "kind": "standalone_short",
+      "title": "Why 5 Marriott Brands Sit on the Same Street",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "text": "[[BEAT:hook]] Ever wonder why a Courtyard, a Fairfield, a Residence Inn, and an AC Hotel sit at the exact same highway exit? Every single one belongs to Marriott — which operates thirty-seven distinct hotel brands. [[BEAT:loophole]] The secret sits inside Marriott's Form ten-K risk factors: territorial restrictions. When a developer builds a Courtyard, the franchise contract blocks Marriott from planting another Courtyard across the street. [[BEAT:scale]] The workaround? Launch or buy a different brand flag! In twenty twenty-five alone, Marriott paid three hundred fifty million dollars just for citizenM's brand and franchise pipeline — buying the logo, not the buildings — powering four thousand one hundred pipeline hotels without a construction loan."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep11Short2Vertical",
+      "kind": "standalone_short",
+      "title": "Why Marriott & Hilton Have Negative Equity",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_float.mp3",
+      "text": "[[BEAT:hook]] Open Marriott's and Hilton's audited twenty twenty-five Form ten-Ks and both hotel giants have negative net worth — negative three point seven seven billion for Marriott, and negative five point three nine billion for Hilton! [[BEAT:mirror]] Neither company is broke. Hilton owns zero wholly-owned hotels and spent just one hundred one million dollars on physical property spending all year, while Marriott spent six hundred four million. Meanwhile Host Hotels — the landlord owning seventy-six buildings, forty-eight of them Marriott-branded — carries ten point six four billion dollars in real estate. [[BEAT:buybacks]] With almost zero bricks to fund, Marriott borrowed cheap debt and bought back eleven billion dollars of its own shares in three years — pushing book equity straight below zero."
+    }
+  ]
+}

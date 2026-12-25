@@ -715,5 +715,15 @@
       "pixabayId": "pixabay_181518",
       "reason": "Hallstatt lakeside yellow building carries legible German signage 'Hotel Gr\u00fcner Baum' in foreground \u2014 caught by EP10 Gate B R1 blind critic; replaced with pixabay_198280 (Wolfgangsee sunlit Austrian Alps, zero signage)."
     }
+  ],
+  "bannedPixabayIds": [
+    {
+      "id": "pixabay_42701",
+      "reason": "EP11: Ukrainian/Russian Cyrillic blueprint labels ('\u044f\u043d\u0432\u0430\u0440\u044c', '\u0422\u0440\u043e\u0442\u0443\u0430\u0440', '\u041f\u0440\u043e\u0457\u0437\u0434')"
+    },
+    {
+      "id": "pixabay_239967",
+      "reason": "EP11: Georgian '\u10dc\u10d8\u10e3 \u10d5\u10d4\u10d8\u10d5' / NEW WAVE Batumi hotel facade signage"
+    }
   ]
 }

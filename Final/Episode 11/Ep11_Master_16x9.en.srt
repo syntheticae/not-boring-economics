@@ -1,0 +1,1047 @@
+1
+00:00:00,000 --> 00:00:03,676
+Next time you tap a plastic keycard on a
+Marriott hotel door and pay one hundred
+
+2
+00:00:03,696 --> 00:00:06,240
+ninety dollars for the night,
+look closely at the sign outside.
+
+3
+00:00:06,800 --> 00:00:10,480
+Marriott operates ten thousand two hundred
+forty-one hotels and over one point eight
+
+4
+00:00:10,500 --> 00:00:13,140
+million rooms across one hundred
+forty-five countries and territories.
+
+5
+00:00:13,800 --> 00:00:17,860
+Yet open its audited SEC Form ten-K and
+third-quarter twenty twenty-six Form ten-Q,
+
+6
+00:00:17,880 --> 00:00:21,280
+and Marriott owns or leases
+just fifty properties —
+
+7
+00:00:21,300 --> 00:00:23,340
+less than half of one
+percent of its entire system.
+
+8
+00:00:23,720 --> 00:00:26,680
+Item One of Marriott's own annual
+filing admits it in plain English:
+
+9
+00:00:27,100 --> 00:00:29,280
+we own or lease very few
+of our lodging properties —
+
+10
+00:00:29,300 --> 00:00:30,820
+less than one percent of our system.
+
+11
+00:00:31,180 --> 00:00:34,060
+When you swipe your card at the front
+desk, Marriott did not build the concrete
+
+12
+00:00:34,080 --> 00:00:36,580
+tower, buy the mattresses,
+pay the property taxes,
+
+13
+00:00:36,880 --> 00:00:37,900
+or sign the construction mortgage.
+
+14
+00:00:38,360 --> 00:00:42,000
+A separate third-party landlord owns the
+bricks and eats every dollar of real-estate
+
+15
+00:00:42,020 --> 00:00:45,900
+risk, while Marriott skims pure royalty
+and loyalty fees right off the top of your
+
+16
+00:00:45,920 --> 00:00:46,460
+bill.
+
+17
+00:00:46,480 --> 00:00:48,940
+And the deeper you read the
+filing, the wilder the math gets.
+
+18
+00:00:49,380 --> 00:00:52,880
+Almost three-quarters of Marriott's
+twenty-six point two billion dollars in reported
+
+19
+00:00:52,900 --> 00:00:57,040
+revenue actually loses money on paper —
+yet corporate book equity sits at negative
+
+20
+00:00:57,060 --> 00:01:00,870
+three point seven seven billion dollars
+while operating profit hits four point one
+
+21
+00:01:00,890 --> 00:01:01,780
+four billion.
+
+22
+00:01:01,800 --> 00:01:04,340
+How did the world's largest hotel
+empire escape owning hotels,
+
+23
+00:01:04,840 --> 00:01:08,180
+and why does one company need thirty-seven
+different hotel brands to keep growing?
+
+24
+00:01:08,840 --> 00:01:11,140
+Let's audit the real SEC
+filings for Marriott, Hilton,
+
+25
+00:01:11,280 --> 00:01:12,280
+Hyatt, and their biggest landlord.
+
+26
+00:01:12,700 --> 00:01:14,740
+As always, this is forensic
+business-model analysis,
+
+27
+00:01:15,180 --> 00:01:16,180
+never financial advice.
+
+28
+00:01:17,433 --> 00:01:19,953
+To see why Marriott barely
+owns a single hotel today,
+
+29
+00:01:20,133 --> 00:01:22,873
+rewind to a near-death crisis
+in the early nineteen nineties —
+
+30
+00:01:22,893 --> 00:01:25,253
+documented corporate history
+that rewrote modern hospitality.
+
+31
+00:01:26,013 --> 00:01:28,313
+For decades, Marriott
+actually built hotels itself,
+
+32
+00:01:28,533 --> 00:01:31,013
+planning to sell the buildings later
+while keeping management contracts.
+
+33
+00:01:31,673 --> 00:01:34,933
+Then the nineteen eighty-six United
+States tax reform gutted real-estate tax
+
+34
+00:01:34,953 --> 00:01:37,433
+shelters right in the middle
+of a hotel construction boom.
+
+35
+00:01:37,453 --> 00:01:41,373
+Buyers vanished, leaving Marriott
+Corporation stuck with roughly three point four
+
+36
+00:01:41,393 --> 00:01:43,813
+billion dollars in heavy real-estate debt.
+
+37
+00:01:44,093 --> 00:01:47,313
+In October nineteen ninety-three, Bill
+Marriott and chief financial officer Stephen
+
+38
+00:01:47,333 --> 00:01:51,313
+Bollenbach pulled off an audacious
+corporate divorce nicknamed Project Chariot.
+
+39
+00:01:51,593 --> 00:01:54,873
+They sliced one company straight down the
+middle into two separate public stocks.
+
+40
+00:01:55,353 --> 00:01:57,673
+Host Marriott — known today
+as Host Hotels and Resorts —
+
+41
+00:01:57,693 --> 00:02:01,213
+inherited almost all the physical hotel
+buildings and billions in property debt.
+
+42
+00:02:01,453 --> 00:02:05,093
+Meanwhile, the newly minted Marriott
+International walked away virtually debt-free
+
+43
+00:02:05,113 --> 00:02:08,553
+with the crown jewels: the brand
+trademarks and twenty-to-thirty-year management
+
+44
+00:02:08,573 --> 00:02:09,073
+contracts.
+
+45
+00:02:09,093 --> 00:02:12,953
+Fast-forward thirty-three years and put
+their audited fiscal twenty twenty-five Form
+
+46
+00:02:12,973 --> 00:02:14,173
+ten-Ks side by side.
+
+47
+00:02:14,393 --> 00:02:17,353
+Host Hotels owns just seventy-six
+properties — and forty-eight of them,
+
+48
+00:02:17,493 --> 00:02:19,793
+generating sixty-two point
+nine percent of Host's revenue,
+
+49
+00:02:20,233 --> 00:02:22,913
+carry Marriott flags like
+Ritz-Carlton, Westin,
+
+50
+00:02:22,933 --> 00:02:23,833
+and JW Marriott.
+
+51
+00:02:23,853 --> 00:02:26,893
+To own those seventy-six buildings, Host
+carries ten point six four billion dollars
+
+52
+00:02:26,913 --> 00:02:30,753
+of net property and equipment, absorbs
+seven hundred ninety-five million dollars in
+
+53
+00:02:30,773 --> 00:02:34,113
+annual depreciation, and spends six
+hundred forty-four million dollars a year
+
+54
+00:02:34,133 --> 00:02:37,233
+renovating rooms — earning eight hundred
+fifty-five million dollars in operating
+
+55
+00:02:37,253 --> 00:02:38,833
+profit, a fourteen percent margin.
+
+56
+00:02:39,613 --> 00:02:42,953
+Marriott International controls nine
+thousand eight hundred five year-end hotels
+
+57
+00:02:42,973 --> 00:02:46,303
+with just one point nine five billion
+dollars of net property and equipment —
+
+58
+00:02:46,323 --> 00:02:49,993
+five point four times less real estate
+than a single landlord owning seventy-six of
+
+59
+00:02:50,013 --> 00:02:53,533
+its buildings — while pulling in four
+point one four billion dollars in operating
+
+60
+00:02:53,553 --> 00:02:54,553
+profit.
+
+61
+00:02:55,400 --> 00:02:58,900
+Open Marriott's fiscal twenty twenty-five
+income statement and you might get fooled
+
+62
+00:02:58,920 --> 00:02:59,940
+in five seconds.
+
+63
+00:03:00,300 --> 00:03:03,980
+Total revenue reads twenty-six billion
+one hundred eighty-six million dollars
+
+64
+00:03:04,000 --> 00:03:07,400
+against four billion one hundred forty-one
+million dollars of operating income —
+
+65
+00:03:07,420 --> 00:03:10,220
+a headline fifteen point eight
+percent margin that looks respectable,
+
+66
+00:03:10,880 --> 00:03:11,880
+not extraordinary.
+
+67
+00:03:12,000 --> 00:03:14,760
+Now look one inch higher at the
+line labeled Reimbursements.
+
+68
+00:03:14,780 --> 00:03:18,760
+Nineteen billion two hundred
+four million dollars —
+
+69
+00:03:18,780 --> 00:03:20,300
+seventy-three point three percent
+of Marriott's entire top line —
+
+70
+00:03:20,320 --> 00:03:24,136
+is Cost Reimbursement Revenue, matched
+against nineteen billion five hundred three
+
+71
+00:03:24,156 --> 00:03:27,860
+million dollars in Reimbursed Expenses,
+producing a net loss of two hundred
+
+72
+00:03:27,880 --> 00:03:29,100
+ninety-nine million dollars.
+
+73
+00:03:29,120 --> 00:03:31,720
+That nineteen-point-two-billion-dollar
+block is basically an accounting
+
+74
+00:03:31,740 --> 00:03:32,740
+pass-through.
+
+75
+00:03:32,760 --> 00:03:36,200
+Under management contracts, hotel owners
+contractually reimburse Marriott for hotel
+
+76
+00:03:36,220 --> 00:03:38,920
+payroll, marketing funds, and
+centralized booking systems.
+
+77
+00:03:39,280 --> 00:03:42,680
+Strip those pass-through reimbursements
+out, and Marriott's true operating revenue
+
+78
+00:03:42,700 --> 00:03:45,560
+is just six billion nine hundred
+eighty-two million dollars.
+
+79
+00:03:45,580 --> 00:03:48,680
+Look at what drives it: five billion four
+hundred thirty-eight million dollars in
+
+80
+00:03:48,700 --> 00:03:51,700
+gross fee revenues — three billion three
+hundred twenty-five million in franchise
+
+81
+00:03:51,720 --> 00:03:54,880
+fees, one billion three hundred twenty-two
+million in base management fees,
+
+82
+00:03:55,120 --> 00:03:57,860
+and seven hundred ninety-one million
+in incentive management fees.
+
+83
+00:03:58,200 --> 00:03:59,500
+Those fifty-one owned and leased hotels?
+
+84
+00:04:00,000 --> 00:04:03,135
+They brought in one point six eight
+billion in revenue and only two hundred eighteen
+
+85
+00:04:03,155 --> 00:04:04,580
+million after direct costs.
+
+86
+00:04:05,000 --> 00:04:07,520
+Corporate overhead was just eight
+hundred seventy million dollars.
+
+87
+00:04:07,540 --> 00:04:10,860
+Divide four point one four billion of
+operating profit by six point nine eight
+
+88
+00:04:10,880 --> 00:04:15,220
+billion of ex-reimbursement revenue, and
+Marriott's real operating margin jumps to
+
+89
+00:04:15,240 --> 00:04:17,760
+fifty-nine point three percent
+— software-grade profitability
+
+90
+00:04:18,220 --> 00:04:19,420
+disguised as a hotel chain.
+
+91
+00:04:19,640 --> 00:04:23,060
+Put that split onto an actual guest folio
+at Marriott's fiscal twenty twenty-five
+
+92
+00:04:23,080 --> 00:04:26,021
+United States and Canada systemwide
+average rate of one hundred ninety dollars and
+
+93
+00:04:26,041 --> 00:04:27,220
+thirty-three cents per night.
+
+94
+00:04:27,460 --> 00:04:30,758
+Standard franchise contracts run ten to
+twenty-five years and collect four to seven
+
+95
+00:04:30,778 --> 00:04:33,380
+percent of gross room revenue —
+plus system and loyalty fees —
+
+96
+00:04:33,400 --> 00:04:36,880
+straight off the top line, before the
+hotel owner pays a single dime toward
+
+97
+00:04:36,900 --> 00:04:38,100
+housekeepers, electricity,
+
+98
+00:04:38,580 --> 00:04:39,580
+renovation reserves,
+
+99
+00:04:39,700 --> 00:04:40,700
+or the bank mortgage.
+
+100
+00:04:42,167 --> 00:04:45,787
+Next time you drive off an interstate
+exit, count the hotel logos clustered around
+
+101
+00:04:45,807 --> 00:04:48,347
+the same intersection: a
+Courtyard, a Fairfield,
+
+102
+00:04:48,367 --> 00:04:50,847
+a Residence Inn, a SpringHill
+Suites, and an AC Hotel.
+
+103
+00:04:51,327 --> 00:04:54,047
+It looks like five bitter rivals
+fighting for highway travelers.
+
+104
+00:04:54,067 --> 00:04:58,747
+Flip to Item One of Marriott's fiscal
+twenty twenty-five Form ten-K and every single
+
+105
+00:04:58,767 --> 00:05:03,027
+one belongs to the same parent portfolio —
+thirty-seven distinct open lodging brands
+
+106
+00:05:03,047 --> 00:05:05,247
+spanning everything from Ritz-Carlton,
+
+107
+00:05:05,267 --> 00:05:05,487
+St.
+
+108
+00:05:05,507 --> 00:05:08,067
+Regis, and W Hotels down to Moxy,
+
+109
+00:05:08,087 --> 00:05:10,127
+City Express, citizenM, and StudioRes.
+
+110
+00:05:10,147 --> 00:05:14,367
+Why would one corporation maintain
+thirty-seven different brand manuals instead of
+
+111
+00:05:14,387 --> 00:05:15,507
+simply calling them all Marriott?
+
+112
+00:05:16,147 --> 00:05:19,727
+The answer hides inside Item One-A
+Risk Factors in just six words:
+
+113
+00:05:20,087 --> 00:05:22,747
+territorial restrictions in our
+agreements with hotel owners.
+
+114
+00:05:23,087 --> 00:05:26,287
+When a local real-estate developer spends
+tens of millions building a Courtyard by
+
+115
+00:05:26,307 --> 00:05:30,327
+Marriott, the franchise agreement
+typically protects a geographic radius so Marriott
+
+116
+00:05:30,347 --> 00:05:32,887
+cannot license a competing
+Courtyard right across the street.
+
+117
+00:05:33,227 --> 00:05:34,227
+The legal growth hack?
+
+118
+00:05:34,247 --> 00:05:36,087
+Invent or acquire a brand-new flag!
+
+119
+00:05:36,507 --> 00:05:38,727
+A different brand sits outside
+the Courtyard radius clause,
+
+120
+00:05:38,747 --> 00:05:42,607
+letting Marriott sell another twenty-year
+franchise license on the exact same city
+
+121
+00:05:42,627 --> 00:05:43,207
+block.
+
+122
+00:05:43,227 --> 00:05:44,867
+Look at how aggressively
+Marriott runs that playbook
+
+123
+00:05:45,367 --> 00:05:48,707
+in twenty twenty-five: it paid three
+hundred fifty million dollars to acquire the
+
+124
+00:05:48,727 --> 00:05:51,827
+citizenM brand and franchise pipeline
+— buying the intellectual property,
+
+125
+00:05:52,027 --> 00:05:55,367
+not the buildings — while in third-quarter
+twenty twenty-six it already marked the
+
+126
+00:05:55,387 --> 00:05:58,867
+Sheraton Grand Chicago hotel it briefly
+held as two hundred twelve million dollars
+
+127
+00:05:58,887 --> 00:06:00,367
+of assets held for sale.
+
+128
+00:06:00,767 --> 00:06:04,238
+That thirty-seven-brand umbrella fuels a
+global development pipeline of roughly four
+
+129
+00:06:04,258 --> 00:06:07,747
+thousand one hundred properties and
+over six hundred thousand rooms —
+
+130
+00:06:07,767 --> 00:06:11,025
+with two hundred sixty-five thousand rooms
+already under construction at year-end
+
+131
+00:06:11,045 --> 00:06:14,567
+twenty twenty-five, financed almost
+entirely by third-party developers' loans.
+
+132
+00:06:15,107 --> 00:06:17,307
+Look at Marriott's balance sheet
+to see what it really owns:
+
+133
+00:06:17,327 --> 00:06:20,467
+nineteen point two four
+billion dollars in brands,
+
+134
+00:06:20,807 --> 00:06:24,647
+goodwill, and contract intangibles —
+nearly ten times its one point nine five
+
+135
+00:06:24,667 --> 00:06:26,327
+billion dollars of physical property.
+
+136
+00:06:27,867 --> 00:06:31,187
+Put the two halves of modern hospitality
+side by side in three dimensions.
+
+137
+00:06:31,747 --> 00:06:35,387
+On the left, the heavy landlord — like
+Host Hotels carrying ten point six four
+
+138
+00:06:35,407 --> 00:06:39,167
+billion dollars of real estate and six
+hundred forty-four million dollars in annual
+
+139
+00:06:39,187 --> 00:06:41,767
+capital spending — stacks
+physical concrete, debt,
+
+140
+00:06:41,787 --> 00:06:44,927
+and maintenance risk to squeeze out
+a fourteen percent operating margin.
+
+141
+00:06:45,487 --> 00:06:49,007
+On the right, the asset-light brand
+owner plants thirty-seven flags on other
+
+142
+00:06:49,027 --> 00:06:53,067
+people's roofs and collects four to seven
+percent gross royalty coins with zero
+
+143
+00:06:53,087 --> 00:06:56,627
+construction mortgage and a fifty-nine
+point three percent operating margin.
+
+144
+00:06:57,217 --> 00:06:59,767
+Now spin the machine around
+to its second hidden vault:
+
+145
+00:07:00,167 --> 00:07:01,667
+the Marriott Bonvoy loyalty bank.
+
+146
+00:07:01,927 --> 00:07:05,567
+Company investor releases put membership
+past two hundred seventy million travelers
+
+147
+00:07:05,587 --> 00:07:09,567
+— and across eleven countries, including
+multi-year United States deals with
+
+148
+00:07:09,587 --> 00:07:11,247
+JPMorgan Chase and American Express,
+
+149
+00:07:11,727 --> 00:07:14,867
+banks wire cash upfront for points
+every time cardholders swipe.
+
+150
+00:07:15,327 --> 00:07:18,180
+On Marriott's audited balance sheet,
+that creates a seven billion nine hundred
+
+151
+00:07:18,200 --> 00:07:22,507
+ninety-two million dollar guest loyalty
+liability plus one point four one billion
+
+152
+00:07:22,527 --> 00:07:26,667
+dollars in deferred revenue — a nine point
+four billion dollar zero-interest cash
+
+153
+00:07:26,687 --> 00:07:29,667
+float collected long before
+guests redeem a single free night.
+
+154
+00:07:31,067 --> 00:07:34,327
+Scroll to the bottom of Marriott's fiscal
+twenty twenty-five balance sheet and one
+
+155
+00:07:34,347 --> 00:07:39,046
+number stops every accounting student
+cold: Stockholders' Deficit of negative three
+
+156
+00:07:39,066 --> 00:07:42,387
+billion seven hundred
+seventy-one million dollars.
+
+157
+00:07:42,407 --> 00:07:46,267
+How can a profitable
+twenty-six-billion-dollar giant have negative net worth on
+
+158
+00:07:46,287 --> 00:07:46,967
+paper?
+
+159
+00:07:46,987 --> 00:07:47,987
+Look at the cash flow statement.
+
+160
+00:07:48,267 --> 00:07:50,727
+Because franchisors barely
+spend on physical buildings —
+
+161
+00:07:50,747 --> 00:07:54,186
+just six hundred four million dollars in
+capital and technology spending in twenty
+
+162
+00:07:54,206 --> 00:07:57,927
+twenty-five — Marriott paired three point
+two one billion dollars of operating cash
+
+163
+00:07:57,947 --> 00:08:02,467
+flow with sixteen point two billion
+dollars in total debt to buy back eleven billion
+
+164
+00:08:02,487 --> 00:08:06,427
+dollars of its own stock in just three
+years, piling up twenty-seven point nine
+
+165
+00:08:06,447 --> 00:08:08,327
+billion dollars in
+cumulative treasury stock.
+
+166
+00:08:08,587 --> 00:08:12,027
+In fiscal twenty twenty-five alone,
+Marriott returned four point zero two billion
+
+167
+00:08:12,047 --> 00:08:15,607
+dollars in buybacks and dividends on two
+point six zero billion of net income,
+
+168
+00:08:15,887 --> 00:08:18,107
+mathematically pushing
+accounting equity below zero.
+
+169
+00:08:18,527 --> 00:08:22,187
+Audit the entire peer group's fiscal
+twenty twenty-five Form ten-Ks and the pattern
+
+170
+00:08:22,207 --> 00:08:23,207
+gets even sharper.
+
+171
+00:08:23,627 --> 00:08:26,707
+Hilton Worldwide pushes the zero-brick
+model to its logical extreme:
+
+172
+00:08:26,727 --> 00:08:30,527
+nine thousand one hundred fifty-eight
+hotels, two hundred forty-three million Hilton
+
+173
+00:08:30,547 --> 00:08:33,527
+Honors members, and zero
+wholly-owned hotels —
+
+174
+00:08:33,547 --> 00:08:36,907
+all forty-six properties in its ownership
+segment are leased or minority joint
+
+175
+00:08:36,927 --> 00:08:37,607
+ventures!
+
+176
+00:08:37,627 --> 00:08:40,607
+Hilton carries just six hundred
+eighty-four million dollars of net property and
+
+177
+00:08:40,627 --> 00:08:43,627
+equipment, spent only one hundred one
+million dollars on physical capital
+
+178
+00:08:43,647 --> 00:08:47,347
+expenditures, prints a fifty-four point
+four percent ex-reimbursement operating
+
+179
+00:08:47,367 --> 00:08:51,247
+margin, and sits at negative five point
+three nine billion dollars in stockholders'
+
+180
+00:08:51,447 --> 00:08:54,540
+deficit after buying back three point one
+eight billion dollars of stock in twenty
+
+181
+00:08:54,560 --> 00:08:55,327
+twenty-five.
+
+182
+00:08:55,347 --> 00:08:59,586
+Meanwhile Hyatt, still unwinding a heavier
+owned-hotel legacy with one point five
+
+183
+00:08:59,606 --> 00:09:03,147
+eight billion in property and one point
+three eight billion in owned revenue,
+
+184
+00:09:03,307 --> 00:09:06,427
+posted a fifty-two million dollar
+net loss in twenty twenty-five —
+
+185
+00:09:06,447 --> 00:09:10,567
+showing why Wall Street rewarded chains
+that ditched concrete for fee contracts.
+
+186
+00:09:11,227 --> 00:09:14,627
+Still, the asset-light machine carries
+real pressure points spelled out in Item
+
+187
+00:09:14,647 --> 00:09:15,647
+One-A.
+
+188
+00:09:15,667 --> 00:09:18,927
+Marriott holds sixteen point two billion
+dollars in debt costing eight hundred nine
+
+189
+00:09:18,947 --> 00:09:20,707
+million dollars a year in interest.
+
+190
+00:09:20,727 --> 00:09:23,447
+If high borrowing costs
+squeeze franchisee landlords,
+
+191
+00:09:23,907 --> 00:09:26,327
+hotel openings slow and
+managed-hotel profits shrink
+
+192
+00:09:28,107 --> 00:09:29,827
+— in twenty twenty-five, only thirty-two
+percent of Marriott's United States and
+
+193
+00:09:29,847 --> 00:09:33,987
+Canada managed hotels even cleared
+owner-return hurdles to pay incentive management
+
+194
+00:09:34,007 --> 00:09:34,807
+fees.
+
+195
+00:09:34,827 --> 00:09:38,367
+And while co-branded credit card fees
+surged another two hundred million dollars in
+
+196
+00:09:38,387 --> 00:09:41,327
+the first nine months of twenty twenty-six
+under renewed Chase and Amex deals,
+
+197
+00:09:41,827 --> 00:09:45,267
+any future downturn in travel spending
+hits top-line royalties immediately.
+
+198
+00:09:47,000 --> 00:09:50,660
+Spread all four audited SEC Form
+ten-Ks across one closing ledger,
+
+199
+00:09:50,680 --> 00:09:52,820
+and the whole illusion
+snaps into crystal focus.
+
+200
+00:09:53,280 --> 00:09:56,980
+The glowing hotel brand logo on the
+skyline is rarely a real-estate company at all.
+
+201
+00:09:57,320 --> 00:10:00,980
+It is an intellectual-property tollbooth,
+a thirty-seven-flag distribution network,
+
+202
+00:10:01,240 --> 00:10:05,200
+and a nine-point-four-billion-dollar
+loyalty points bank sitting cleanly on top of
+
+203
+00:10:05,220 --> 00:10:06,220
+somebody else's mortgage.
+
+204
+00:10:06,420 --> 00:10:09,840
+That split exposes one of the sharpest
+structural laws in modern business economics:
+
+205
+00:10:10,400 --> 00:10:14,040
+inside the exact same lobby, two totally
+different industries share one front desk.
+
+206
+00:10:14,320 --> 00:10:18,020
+Owning the concrete walls is a
+capital-heavy, cyclical fourteen-percent-margin
+
+207
+00:10:18,040 --> 00:10:20,200
+business tied to interest
+rates and roof repairs.
+
+208
+00:10:20,640 --> 00:10:23,600
+Owning the brand keycard, booking
+engine, and loyalty database is a
+
+209
+00:10:23,620 --> 00:10:27,520
+fifty-nine-percent-margin fee tollbooth
+that scales to ten thousand properties
+
+210
+00:10:27,540 --> 00:10:28,680
+without buying a single brick.
+
+211
+00:10:29,140 --> 00:10:32,460
+So the next time you tap your keycard at
+a Marriott or Hilton and wonder how one
+
+212
+00:10:32,480 --> 00:10:35,600
+brand runs ten thousand hotels in
+one hundred forty-five countries,
+
+213
+00:10:35,820 --> 00:10:39,300
+remember the Form ten-K math: ninety-nine
+point five percent of the buildings belong
+
+214
+00:10:39,320 --> 00:10:42,360
+to someone else — corporate just owns
+the sign, the credit-card database,
+
+215
+00:10:42,840 --> 00:10:44,020
+and the first cut of your folio.
+
+216
+00:10:44,040 --> 00:10:47,300
+Next episode, we leave corporate filings
+behind for one of game theory's wildest
+
+217
+00:10:47,320 --> 00:10:51,740
+psychological traps: why perfectly smart
+people routinely pay three dollars to win a
+
+218
+00:10:51,760 --> 00:10:52,760
+single one-dollar bill.
+
+219
+00:10:52,980 --> 00:10:54,480
+Subscribe if you like your
+economics with receipts.

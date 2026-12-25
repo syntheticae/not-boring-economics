@@ -1,0 +1,1941 @@
+{
+  "episode": "ep11",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "verticals": [
+    {
+      "id": "teaser1",
+      "compId": "Ep11Teaser1Vertical",
+      "title": "Marriott Runs 10,241 Hotels \u2014 and Owns Just 50",
+      "voSrc": "audio/ep11/vertical/ep11_teaser1_vo.mp3",
+      "bgmSrc": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "voDurationSec": 29.542,
+      "durationFrames": 917,
+      "durationSec": 30.567,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.2,
+      "maxBeatSec": 9.53,
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 217,
+          "durationFrames": 217,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 107
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 107,
+              "durationFrames": 110
+            }
+          ]
+        },
+        {
+          "id": "b02_decoy",
+          "role": "decoy",
+          "startFrame": 217,
+          "endFrame": 503,
+          "durationFrames": 286,
+          "subBeats": [
+            {
+              "id": "b02_decoy_s01",
+              "startFrame": 0,
+              "durationFrames": 95
+            },
+            {
+              "id": "b02_decoy_s02",
+              "startFrame": 95,
+              "durationFrames": 96
+            },
+            {
+              "id": "b02_decoy_s03",
+              "startFrame": 191,
+              "durationFrames": 95
+            }
+          ]
+        },
+        {
+          "id": "b03_split",
+          "role": "split",
+          "startFrame": 503,
+          "endFrame": 789,
+          "durationFrames": 286,
+          "subBeats": [
+            {
+              "id": "b03_split_s01",
+              "startFrame": 0,
+              "durationFrames": 90
+            },
+            {
+              "id": "b03_split_s02",
+              "startFrame": 90,
+              "durationFrames": 101
+            },
+            {
+              "id": "b03_split_s03",
+              "startFrame": 191,
+              "durationFrames": 95
+            }
+          ]
+        },
+        {
+          "id": "b04_cta",
+          "role": "cta",
+          "startFrame": 789,
+          "endFrame": 917,
+          "durationFrames": 128,
+          "subBeats": [
+            {
+              "id": "b04_cta_s01",
+              "startFrame": 0,
+              "durationFrames": 128
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Marriott",
+          "startSec": 0.0,
+          "endSec": 0.24
+        },
+        {
+          "word": "runs",
+          "startSec": 0.24,
+          "endSec": 0.54
+        },
+        {
+          "word": "ten",
+          "startSec": 0.54,
+          "endSec": 0.67
+        },
+        {
+          "word": "thousand",
+          "startSec": 0.67,
+          "endSec": 1.018
+        },
+        {
+          "word": "two",
+          "startSec": 1.018,
+          "endSec": 1.148
+        },
+        {
+          "word": "hundred",
+          "startSec": 1.148,
+          "endSec": 1.452
+        },
+        {
+          "word": "forty-one",
+          "startSec": 1.452,
+          "endSec": 1.8
+        },
+        {
+          "word": "hotels",
+          "startSec": 1.8,
+          "endSec": 2.44
+        },
+        {
+          "word": "across",
+          "startSec": 2.44,
+          "endSec": 2.92
+        },
+        {
+          "word": "the",
+          "startSec": 2.92,
+          "endSec": 3.14
+        },
+        {
+          "word": "planet",
+          "startSec": 3.14,
+          "endSec": 3.38
+        },
+        {
+          "word": "\u2014",
+          "startSec": 3.38,
+          "endSec": 3.56
+        },
+        {
+          "word": "yet",
+          "startSec": 3.56,
+          "endSec": 3.72
+        },
+        {
+          "word": "owns",
+          "startSec": 3.72,
+          "endSec": 3.96
+        },
+        {
+          "word": "or",
+          "startSec": 3.96,
+          "endSec": 4.14
+        },
+        {
+          "word": "leases",
+          "startSec": 4.14,
+          "endSec": 4.32
+        },
+        {
+          "word": "just",
+          "startSec": 4.68,
+          "endSec": 4.74
+        },
+        {
+          "word": "fifty",
+          "startSec": 4.74,
+          "endSec": 5.12
+        },
+        {
+          "word": "of",
+          "startSec": 5.12,
+          "endSec": 5.42
+        },
+        {
+          "word": "them.",
+          "startSec": 5.42,
+          "endSec": 5.54
+        },
+        {
+          "word": "That",
+          "startSec": 5.74,
+          "endSec": 5.82
+        },
+        {
+          "word": "is",
+          "startSec": 5.82,
+          "endSec": 5.96
+        },
+        {
+          "word": "less",
+          "startSec": 5.96,
+          "endSec": 6.08
+        },
+        {
+          "word": "than",
+          "startSec": 6.08,
+          "endSec": 6.24
+        },
+        {
+          "word": "half",
+          "startSec": 6.24,
+          "endSec": 6.48
+        },
+        {
+          "word": "of",
+          "startSec": 6.48,
+          "endSec": 6.68
+        },
+        {
+          "word": "one",
+          "startSec": 6.68,
+          "endSec": 6.798
+        },
+        {
+          "word": "percent!",
+          "startSec": 6.798,
+          "endSec": 7.24
+        },
+        {
+          "word": "Open",
+          "startSec": 7.24,
+          "endSec": 7.6
+        },
+        {
+          "word": "its",
+          "startSec": 7.6,
+          "endSec": 7.76
+        },
+        {
+          "word": "audited",
+          "startSec": 7.76,
+          "endSec": 8.12
+        },
+        {
+          "word": "SEC",
+          "startSec": 8.12,
+          "endSec": 8.38
+        },
+        {
+          "word": "Form",
+          "startSec": 8.38,
+          "endSec": 8.74
+        },
+        {
+          "word": "ten-K",
+          "startSec": 8.74,
+          "endSec": 9.32
+        },
+        {
+          "word": "and",
+          "startSec": 9.32,
+          "endSec": 9.36
+        },
+        {
+          "word": "nearly",
+          "startSec": 9.36,
+          "endSec": 9.5
+        },
+        {
+          "word": "three-quarters",
+          "startSec": 9.5,
+          "endSec": 10.28
+        },
+        {
+          "word": "of",
+          "startSec": 10.28,
+          "endSec": 10.44
+        },
+        {
+          "word": "Marriott's",
+          "startSec": 10.44,
+          "endSec": 10.82
+        },
+        {
+          "word": "twenty-six",
+          "startSec": 10.82,
+          "endSec": 11.1
+        },
+        {
+          "word": "billion",
+          "startSec": 11.1,
+          "endSec": 11.58
+        },
+        {
+          "word": "dollar",
+          "startSec": 11.58,
+          "endSec": 11.74
+        },
+        {
+          "word": "revenue",
+          "startSec": 11.58,
+          "endSec": 12.06
+        },
+        {
+          "word": "is",
+          "startSec": 12.06,
+          "endSec": 12.34
+        },
+        {
+          "word": "pass-through",
+          "startSec": 12.34,
+          "endSec": 12.8
+        },
+        {
+          "word": "owner",
+          "startSec": 12.8,
+          "endSec": 13.1
+        },
+        {
+          "word": "reimbursements",
+          "startSec": 13.1,
+          "endSec": 13.74
+        },
+        {
+          "word": "that",
+          "startSec": 13.74,
+          "endSec": 14.2
+        },
+        {
+          "word": "actually",
+          "startSec": 14.2,
+          "endSec": 14.6
+        },
+        {
+          "word": "lose",
+          "startSec": 14.6,
+          "endSec": 14.94
+        },
+        {
+          "word": "two",
+          "startSec": 14.94,
+          "endSec": 14.988
+        },
+        {
+          "word": "hundred",
+          "startSec": 14.988,
+          "endSec": 15.1
+        },
+        {
+          "word": "ninety-nine",
+          "startSec": 15.1,
+          "endSec": 15.26
+        },
+        {
+          "word": "million",
+          "startSec": 15.26,
+          "endSec": 16.08
+        },
+        {
+          "word": "dollars.",
+          "startSec": 16.08,
+          "endSec": 16.78
+        },
+        {
+          "word": "The",
+          "startSec": 16.78,
+          "endSec": 16.82
+        },
+        {
+          "word": "real",
+          "startSec": 16.82,
+          "endSec": 16.92
+        },
+        {
+          "word": "engine?",
+          "startSec": 16.92,
+          "endSec": 17.16
+        },
+        {
+          "word": "Five",
+          "startSec": 17.16,
+          "endSec": 17.386
+        },
+        {
+          "word": "point",
+          "startSec": 17.386,
+          "endSec": 17.668
+        },
+        {
+          "word": "four",
+          "startSec": 17.668,
+          "endSec": 17.894
+        },
+        {
+          "word": "four",
+          "startSec": 17.894,
+          "endSec": 18.12
+        },
+        {
+          "word": "billion",
+          "startSec": 18.12,
+          "endSec": 18.46
+        },
+        {
+          "word": "dollars",
+          "startSec": 18.46,
+          "endSec": 18.62
+        },
+        {
+          "word": "in",
+          "startSec": 18.46,
+          "endSec": 18.98
+        },
+        {
+          "word": "off-the-top",
+          "startSec": 18.98,
+          "endSec": 19.54
+        },
+        {
+          "word": "franchise,",
+          "startSec": 19.54,
+          "endSec": 19.76
+        },
+        {
+          "word": "management,",
+          "startSec": 19.76,
+          "endSec": 20.3
+        },
+        {
+          "word": "and",
+          "startSec": 20.3,
+          "endSec": 20.72
+        },
+        {
+          "word": "credit-card",
+          "startSec": 20.72,
+          "endSec": 21.08
+        },
+        {
+          "word": "fees",
+          "startSec": 21.08,
+          "endSec": 21.3
+        },
+        {
+          "word": "printing",
+          "startSec": 21.64,
+          "endSec": 21.76
+        },
+        {
+          "word": "a",
+          "startSec": 21.76,
+          "endSec": 22.0
+        },
+        {
+          "word": "fifty-nine",
+          "startSec": 22.0,
+          "endSec": 22.495
+        },
+        {
+          "word": "percent",
+          "startSec": 22.495,
+          "endSec": 22.88
+        },
+        {
+          "word": "operating",
+          "startSec": 22.88,
+          "endSec": 23.22
+        },
+        {
+          "word": "margin",
+          "startSec": 23.22,
+          "endSec": 23.52
+        },
+        {
+          "word": "while",
+          "startSec": 23.52,
+          "endSec": 23.82
+        },
+        {
+          "word": "separate",
+          "startSec": 23.82,
+          "endSec": 24.08
+        },
+        {
+          "word": "landlords",
+          "startSec": 24.08,
+          "endSec": 24.36
+        },
+        {
+          "word": "pay",
+          "startSec": 24.36,
+          "endSec": 24.74
+        },
+        {
+          "word": "the",
+          "startSec": 24.74,
+          "endSec": 24.88
+        },
+        {
+          "word": "mortgage",
+          "startSec": 24.88,
+          "endSec": 25.1
+        },
+        {
+          "word": "and",
+          "startSec": 25.1,
+          "endSec": 25.38
+        },
+        {
+          "word": "renovations.",
+          "startSec": 25.38,
+          "endSec": 25.6
+        },
+        {
+          "word": "Full",
+          "startSec": 26.3,
+          "endSec": 26.34
+        },
+        {
+          "word": "forensic",
+          "startSec": 26.3,
+          "endSec": 26.52
+        },
+        {
+          "word": "breakdown",
+          "startSec": 26.52,
+          "endSec": 26.76
+        },
+        {
+          "word": "of",
+          "startSec": 26.76,
+          "endSec": 27.12
+        },
+        {
+          "word": "the",
+          "startSec": 27.12,
+          "endSec": 27.22
+        },
+        {
+          "word": "zero-brick",
+          "startSec": 27.22,
+          "endSec": 27.66
+        },
+        {
+          "word": "hotel",
+          "startSec": 27.66,
+          "endSec": 27.86
+        },
+        {
+          "word": "empire",
+          "startSec": 27.86,
+          "endSec": 28.28
+        },
+        {
+          "word": "\u2014",
+          "startSec": 28.28,
+          "endSec": 28.58
+        },
+        {
+          "word": "link",
+          "startSec": 28.58,
+          "endSec": 28.66
+        },
+        {
+          "word": "pinned",
+          "startSec": 28.66,
+          "endSec": 28.9
+        },
+        {
+          "word": "below.",
+          "startSec": 28.9,
+          "endSec": 29.08
+        }
+      ]
+    },
+    {
+      "id": "short1",
+      "compId": "Ep11Short1Vertical",
+      "title": "Why 5 Marriott Brands Sit on the Same Street",
+      "voSrc": "audio/ep11/vertical/ep11_short1_vo.mp3",
+      "bgmSrc": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "voDurationSec": 31.749,
+      "durationFrames": 983,
+      "durationSec": 32.767,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.2,
+      "maxBeatSec": 13.7,
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 288,
+          "durationFrames": 288,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 83
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 83,
+              "durationFrames": 129
+            },
+            {
+              "id": "b01_hook_s03",
+              "startFrame": 212,
+              "durationFrames": 76
+            }
+          ]
+        },
+        {
+          "id": "b02_loophole",
+          "role": "loophole",
+          "startFrame": 288,
+          "endFrame": 572,
+          "durationFrames": 284,
+          "subBeats": [
+            {
+              "id": "b02_loophole_s01",
+              "startFrame": 0,
+              "durationFrames": 79
+            },
+            {
+              "id": "b02_loophole_s02",
+              "startFrame": 79,
+              "durationFrames": 88
+            },
+            {
+              "id": "b02_loophole_s03",
+              "startFrame": 167,
+              "durationFrames": 117
+            }
+          ]
+        },
+        {
+          "id": "b03_scale",
+          "role": "scale",
+          "startFrame": 572,
+          "endFrame": 983,
+          "durationFrames": 411,
+          "subBeats": [
+            {
+              "id": "b03_scale_s01",
+              "startFrame": 0,
+              "durationFrames": 99
+            },
+            {
+              "id": "b03_scale_s02",
+              "startFrame": 99,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_scale_s03",
+              "startFrame": 174,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_scale_s04",
+              "startFrame": 249,
+              "durationFrames": 80
+            },
+            {
+              "id": "b03_scale_s05",
+              "startFrame": 329,
+              "durationFrames": 82
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Ever",
+          "startSec": 0.0,
+          "endSec": 0.12
+        },
+        {
+          "word": "wonder",
+          "startSec": 0.12,
+          "endSec": 0.3
+        },
+        {
+          "word": "why",
+          "startSec": 0.3,
+          "endSec": 0.48
+        },
+        {
+          "word": "a",
+          "startSec": 0.48,
+          "endSec": 0.6
+        },
+        {
+          "word": "Courtyard,",
+          "startSec": 0.6,
+          "endSec": 0.94
+        },
+        {
+          "word": "a",
+          "startSec": 1.34,
+          "endSec": 1.38
+        },
+        {
+          "word": "Fairfield,",
+          "startSec": 1.38,
+          "endSec": 2.02
+        },
+        {
+          "word": "a",
+          "startSec": 2.02,
+          "endSec": 2.06
+        },
+        {
+          "word": "Residence",
+          "startSec": 2.02,
+          "endSec": 2.24
+        },
+        {
+          "word": "Inn,",
+          "startSec": 2.24,
+          "endSec": 2.76
+        },
+        {
+          "word": "and",
+          "startSec": 2.76,
+          "endSec": 2.82
+        },
+        {
+          "word": "an",
+          "startSec": 2.82,
+          "endSec": 2.92
+        },
+        {
+          "word": "AC",
+          "startSec": 2.92,
+          "endSec": 3.14
+        },
+        {
+          "word": "Hotel",
+          "startSec": 3.14,
+          "endSec": 3.4
+        },
+        {
+          "word": "sit",
+          "startSec": 3.4,
+          "endSec": 3.82
+        },
+        {
+          "word": "at",
+          "startSec": 3.82,
+          "endSec": 3.94
+        },
+        {
+          "word": "the",
+          "startSec": 3.94,
+          "endSec": 4.04
+        },
+        {
+          "word": "exact",
+          "startSec": 4.04,
+          "endSec": 4.3
+        },
+        {
+          "word": "same",
+          "startSec": 4.3,
+          "endSec": 4.62
+        },
+        {
+          "word": "highway",
+          "startSec": 4.62,
+          "endSec": 4.88
+        },
+        {
+          "word": "exit?",
+          "startSec": 4.88,
+          "endSec": 5.12
+        },
+        {
+          "word": "Every",
+          "startSec": 5.46,
+          "endSec": 5.62
+        },
+        {
+          "word": "single",
+          "startSec": 5.62,
+          "endSec": 5.84
+        },
+        {
+          "word": "one",
+          "startSec": 5.84,
+          "endSec": 6.12
+        },
+        {
+          "word": "belongs",
+          "startSec": 6.12,
+          "endSec": 6.32
+        },
+        {
+          "word": "to",
+          "startSec": 6.32,
+          "endSec": 6.56
+        },
+        {
+          "word": "Marriott",
+          "startSec": 6.56,
+          "endSec": 6.78
+        },
+        {
+          "word": "\u2014",
+          "startSec": 6.78,
+          "endSec": 7.06
+        },
+        {
+          "word": "which",
+          "startSec": 7.06,
+          "endSec": 7.1
+        },
+        {
+          "word": "operates",
+          "startSec": 7.1,
+          "endSec": 7.4
+        },
+        {
+          "word": "thirty-seven",
+          "startSec": 7.4,
+          "endSec": 7.8
+        },
+        {
+          "word": "distinct",
+          "startSec": 7.8,
+          "endSec": 8.52
+        },
+        {
+          "word": "hotel",
+          "startSec": 8.52,
+          "endSec": 8.72
+        },
+        {
+          "word": "brands.",
+          "startSec": 8.72,
+          "endSec": 9.1
+        },
+        {
+          "word": "The",
+          "startSec": 9.6,
+          "endSec": 9.64
+        },
+        {
+          "word": "secret",
+          "startSec": 9.64,
+          "endSec": 9.84
+        },
+        {
+          "word": "sits",
+          "startSec": 9.84,
+          "endSec": 10.08
+        },
+        {
+          "word": "inside",
+          "startSec": 10.08,
+          "endSec": 10.46
+        },
+        {
+          "word": "Marriott's",
+          "startSec": 10.46,
+          "endSec": 10.9
+        },
+        {
+          "word": "Form",
+          "startSec": 10.9,
+          "endSec": 11.08
+        },
+        {
+          "word": "ten-K",
+          "startSec": 11.08,
+          "endSec": 11.58
+        },
+        {
+          "word": "risk",
+          "startSec": 11.58,
+          "endSec": 11.82
+        },
+        {
+          "word": "factors:",
+          "startSec": 11.82,
+          "endSec": 12.22
+        },
+        {
+          "word": "territorial",
+          "startSec": 12.58,
+          "endSec": 12.78
+        },
+        {
+          "word": "restrictions.",
+          "startSec": 12.78,
+          "endSec": 13.6
+        },
+        {
+          "word": "When",
+          "startSec": 14.12,
+          "endSec": 14.18
+        },
+        {
+          "word": "a",
+          "startSec": 14.18,
+          "endSec": 14.24
+        },
+        {
+          "word": "developer",
+          "startSec": 14.24,
+          "endSec": 14.42
+        },
+        {
+          "word": "builds",
+          "startSec": 14.42,
+          "endSec": 14.8
+        },
+        {
+          "word": "a",
+          "startSec": 14.8,
+          "endSec": 14.86
+        },
+        {
+          "word": "Courtyard,",
+          "startSec": 14.86,
+          "endSec": 15.16
+        },
+        {
+          "word": "the",
+          "startSec": 15.48,
+          "endSec": 15.52
+        },
+        {
+          "word": "franchise",
+          "startSec": 15.5,
+          "endSec": 15.68
+        },
+        {
+          "word": "contract",
+          "startSec": 15.68,
+          "endSec": 16.08
+        },
+        {
+          "word": "blocks",
+          "startSec": 16.08,
+          "endSec": 16.46
+        },
+        {
+          "word": "Marriott",
+          "startSec": 16.46,
+          "endSec": 16.84
+        },
+        {
+          "word": "from",
+          "startSec": 16.84,
+          "endSec": 17.04
+        },
+        {
+          "word": "planting",
+          "startSec": 17.04,
+          "endSec": 17.28
+        },
+        {
+          "word": "another",
+          "startSec": 17.28,
+          "endSec": 17.58
+        },
+        {
+          "word": "Courtyard",
+          "startSec": 17.58,
+          "endSec": 17.86
+        },
+        {
+          "word": "across",
+          "startSec": 17.86,
+          "endSec": 18.2
+        },
+        {
+          "word": "the",
+          "startSec": 18.2,
+          "endSec": 18.48
+        },
+        {
+          "word": "street.",
+          "startSec": 18.48,
+          "endSec": 18.72
+        },
+        {
+          "word": "The",
+          "startSec": 19.06,
+          "endSec": 19.1
+        },
+        {
+          "word": "workaround?",
+          "startSec": 19.08,
+          "endSec": 19.2
+        },
+        {
+          "word": "Launch",
+          "startSec": 19.88,
+          "endSec": 19.92
+        },
+        {
+          "word": "or",
+          "startSec": 19.88,
+          "endSec": 20.04
+        },
+        {
+          "word": "buy",
+          "startSec": 20.04,
+          "endSec": 20.18
+        },
+        {
+          "word": "a",
+          "startSec": 20.18,
+          "endSec": 20.36
+        },
+        {
+          "word": "different",
+          "startSec": 20.36,
+          "endSec": 20.6
+        },
+        {
+          "word": "brand",
+          "startSec": 20.6,
+          "endSec": 20.94
+        },
+        {
+          "word": "flag!",
+          "startSec": 20.94,
+          "endSec": 21.2
+        },
+        {
+          "word": "In",
+          "startSec": 21.6,
+          "endSec": 21.64
+        },
+        {
+          "word": "twenty",
+          "startSec": 21.64,
+          "endSec": 21.82
+        },
+        {
+          "word": "twenty-five",
+          "startSec": 21.82,
+          "endSec": 22.12
+        },
+        {
+          "word": "alone,",
+          "startSec": 22.12,
+          "endSec": 22.36
+        },
+        {
+          "word": "Marriott",
+          "startSec": 22.52,
+          "endSec": 22.7
+        },
+        {
+          "word": "paid",
+          "startSec": 22.7,
+          "endSec": 22.92
+        },
+        {
+          "word": "three",
+          "startSec": 22.92,
+          "endSec": 22.996
+        },
+        {
+          "word": "hundred",
+          "startSec": 22.996,
+          "endSec": 23.104
+        },
+        {
+          "word": "fifty",
+          "startSec": 23.104,
+          "endSec": 23.18
+        },
+        {
+          "word": "million",
+          "startSec": 23.18,
+          "endSec": 23.94
+        },
+        {
+          "word": "dollars",
+          "startSec": 23.94,
+          "endSec": 24.1
+        },
+        {
+          "word": "just",
+          "startSec": 23.94,
+          "endSec": 24.46
+        },
+        {
+          "word": "for",
+          "startSec": 24.46,
+          "endSec": 24.64
+        },
+        {
+          "word": "citizenM's",
+          "startSec": 24.64,
+          "endSec": 25.22
+        },
+        {
+          "word": "brand",
+          "startSec": 25.22,
+          "endSec": 25.38
+        },
+        {
+          "word": "and",
+          "startSec": 25.38,
+          "endSec": 25.56
+        },
+        {
+          "word": "franchise",
+          "startSec": 25.56,
+          "endSec": 25.88
+        },
+        {
+          "word": "pipeline",
+          "startSec": 25.88,
+          "endSec": 26.24
+        },
+        {
+          "word": "\u2014",
+          "startSec": 26.24,
+          "endSec": 26.58
+        },
+        {
+          "word": "buying",
+          "startSec": 26.58,
+          "endSec": 26.7
+        },
+        {
+          "word": "the",
+          "startSec": 26.7,
+          "endSec": 26.86
+        },
+        {
+          "word": "logo,",
+          "startSec": 26.86,
+          "endSec": 27.1
+        },
+        {
+          "word": "not",
+          "startSec": 27.38,
+          "endSec": 27.46
+        },
+        {
+          "word": "the",
+          "startSec": 27.46,
+          "endSec": 27.58
+        },
+        {
+          "word": "buildings",
+          "startSec": 27.58,
+          "endSec": 27.8
+        },
+        {
+          "word": "\u2014",
+          "startSec": 27.8,
+          "endSec": 27.96
+        },
+        {
+          "word": "powering",
+          "startSec": 27.8,
+          "endSec": 28.48
+        },
+        {
+          "word": "four",
+          "startSec": 28.48,
+          "endSec": 28.684
+        },
+        {
+          "word": "thousand",
+          "startSec": 28.684,
+          "endSec": 29.091
+        },
+        {
+          "word": "one",
+          "startSec": 29.091,
+          "endSec": 29.244
+        },
+        {
+          "word": "hundred",
+          "startSec": 29.244,
+          "endSec": 29.6
+        },
+        {
+          "word": "pipeline",
+          "startSec": 29.6,
+          "endSec": 29.8
+        },
+        {
+          "word": "hotels",
+          "startSec": 29.8,
+          "endSec": 30.24
+        },
+        {
+          "word": "without",
+          "startSec": 30.24,
+          "endSec": 30.6
+        },
+        {
+          "word": "a",
+          "startSec": 30.6,
+          "endSec": 30.74
+        },
+        {
+          "word": "construction",
+          "startSec": 30.74,
+          "endSec": 30.92
+        },
+        {
+          "word": "loan.",
+          "startSec": 30.92,
+          "endSec": 31.52
+        }
+      ]
+    },
+    {
+      "id": "short2",
+      "compId": "Ep11Short2Vertical",
+      "title": "Why Marriott & Hilton Have Negative Equity",
+      "voSrc": "audio/ep11/vertical/ep11_short2_vo.mp3",
+      "bgmSrc": "audio/nbe_grooves/bgm_groove_float.mp3",
+      "voDurationSec": 35.135,
+      "durationFrames": 1085,
+      "durationSec": 36.167,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.24,
+      "maxBeatSec": 16.3,
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 323,
+          "durationFrames": 323,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 81
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 81,
+              "durationFrames": 81
+            },
+            {
+              "id": "b01_hook_s03",
+              "startFrame": 162,
+              "durationFrames": 77
+            },
+            {
+              "id": "b01_hook_s04",
+              "startFrame": 239,
+              "durationFrames": 84
+            }
+          ]
+        },
+        {
+          "id": "b02_mirror",
+          "role": "mirror",
+          "startFrame": 323,
+          "endFrame": 812,
+          "durationFrames": 489,
+          "subBeats": [
+            {
+              "id": "b02_mirror_s01",
+              "startFrame": 0,
+              "durationFrames": 82
+            },
+            {
+              "id": "b02_mirror_s02",
+              "startFrame": 82,
+              "durationFrames": 81
+            },
+            {
+              "id": "b02_mirror_s03",
+              "startFrame": 163,
+              "durationFrames": 94
+            },
+            {
+              "id": "b02_mirror_s04",
+              "startFrame": 257,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_mirror_s05",
+              "startFrame": 332,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_mirror_s06",
+              "startFrame": 407,
+              "durationFrames": 82
+            }
+          ]
+        },
+        {
+          "id": "b03_buybacks",
+          "role": "buybacks",
+          "startFrame": 812,
+          "endFrame": 1085,
+          "durationFrames": 273,
+          "subBeats": [
+            {
+              "id": "b03_buybacks_s01",
+              "startFrame": 0,
+              "durationFrames": 91
+            },
+            {
+              "id": "b03_buybacks_s02",
+              "startFrame": 91,
+              "durationFrames": 93
+            },
+            {
+              "id": "b03_buybacks_s03",
+              "startFrame": 184,
+              "durationFrames": 89
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Open",
+          "startSec": 0.0,
+          "endSec": 0.2
+        },
+        {
+          "word": "Marriott's",
+          "startSec": 0.2,
+          "endSec": 0.68
+        },
+        {
+          "word": "and",
+          "startSec": 0.68,
+          "endSec": 0.74
+        },
+        {
+          "word": "Hilton's",
+          "startSec": 0.74,
+          "endSec": 1.14
+        },
+        {
+          "word": "audited",
+          "startSec": 1.14,
+          "endSec": 1.52
+        },
+        {
+          "word": "twenty",
+          "startSec": 1.52,
+          "endSec": 1.723
+        },
+        {
+          "word": "twenty-five",
+          "startSec": 1.723,
+          "endSec": 2.06
+        },
+        {
+          "word": "Form",
+          "startSec": 2.06,
+          "endSec": 2.1
+        },
+        {
+          "word": "ten-Ks",
+          "startSec": 2.1,
+          "endSec": 3.44
+        },
+        {
+          "word": "and",
+          "startSec": 3.44,
+          "endSec": 3.52
+        },
+        {
+          "word": "both",
+          "startSec": 3.52,
+          "endSec": 3.78
+        },
+        {
+          "word": "hotel",
+          "startSec": 3.78,
+          "endSec": 3.98
+        },
+        {
+          "word": "giants",
+          "startSec": 3.98,
+          "endSec": 4.42
+        },
+        {
+          "word": "have",
+          "startSec": 4.42,
+          "endSec": 4.66
+        },
+        {
+          "word": "negative",
+          "startSec": 4.66,
+          "endSec": 5.18
+        },
+        {
+          "word": "net",
+          "startSec": 5.18,
+          "endSec": 5.5
+        },
+        {
+          "word": "worth",
+          "startSec": 5.5,
+          "endSec": 5.76
+        },
+        {
+          "word": "\u2014",
+          "startSec": 5.76,
+          "endSec": 6.08
+        },
+        {
+          "word": "negative",
+          "startSec": 6.08,
+          "endSec": 6.2
+        },
+        {
+          "word": "three",
+          "startSec": 6.2,
+          "endSec": 6.47
+        },
+        {
+          "word": "point",
+          "startSec": 6.47,
+          "endSec": 6.74
+        },
+        {
+          "word": "seven",
+          "startSec": 6.74,
+          "endSec": 7.01
+        },
+        {
+          "word": "seven",
+          "startSec": 7.01,
+          "endSec": 7.28
+        },
+        {
+          "word": "billion",
+          "startSec": 7.28,
+          "endSec": 7.5
+        },
+        {
+          "word": "for",
+          "startSec": 7.5,
+          "endSec": 7.7
+        },
+        {
+          "word": "Marriott,",
+          "startSec": 7.7,
+          "endSec": 7.98
+        },
+        {
+          "word": "and",
+          "startSec": 8.24,
+          "endSec": 8.28
+        },
+        {
+          "word": "negative",
+          "startSec": 8.28,
+          "endSec": 8.5
+        },
+        {
+          "word": "five",
+          "startSec": 8.5,
+          "endSec": 8.727
+        },
+        {
+          "word": "point",
+          "startSec": 8.727,
+          "endSec": 9.01
+        },
+        {
+          "word": "three",
+          "startSec": 9.01,
+          "endSec": 9.293
+        },
+        {
+          "word": "nine",
+          "startSec": 9.293,
+          "endSec": 9.52
+        },
+        {
+          "word": "billion",
+          "startSec": 9.52,
+          "endSec": 9.8
+        },
+        {
+          "word": "for",
+          "startSec": 9.8,
+          "endSec": 10.12
+        },
+        {
+          "word": "Hilton!",
+          "startSec": 10.12,
+          "endSec": 10.3
+        },
+        {
+          "word": "Neither",
+          "startSec": 10.76,
+          "endSec": 10.88
+        },
+        {
+          "word": "company",
+          "startSec": 10.88,
+          "endSec": 11.16
+        },
+        {
+          "word": "is",
+          "startSec": 11.16,
+          "endSec": 11.4
+        },
+        {
+          "word": "broke.",
+          "startSec": 11.4,
+          "endSec": 11.56
+        },
+        {
+          "word": "Hilton",
+          "startSec": 12.18,
+          "endSec": 12.22
+        },
+        {
+          "word": "owns",
+          "startSec": 12.22,
+          "endSec": 12.36
+        },
+        {
+          "word": "zero",
+          "startSec": 12.36,
+          "endSec": 12.84
+        },
+        {
+          "word": "wholly-owned",
+          "startSec": 12.84,
+          "endSec": 13.42
+        },
+        {
+          "word": "hotels",
+          "startSec": 13.42,
+          "endSec": 13.74
+        },
+        {
+          "word": "and",
+          "startSec": 13.74,
+          "endSec": 14.02
+        },
+        {
+          "word": "spent",
+          "startSec": 14.02,
+          "endSec": 14.18
+        },
+        {
+          "word": "just",
+          "startSec": 14.18,
+          "endSec": 14.4
+        },
+        {
+          "word": "one",
+          "startSec": 14.4,
+          "endSec": 14.469
+        },
+        {
+          "word": "hundred",
+          "startSec": 14.469,
+          "endSec": 14.631
+        },
+        {
+          "word": "one",
+          "startSec": 14.631,
+          "endSec": 14.7
+        },
+        {
+          "word": "million",
+          "startSec": 14.7,
+          "endSec": 15.52
+        },
+        {
+          "word": "dollars",
+          "startSec": 15.52,
+          "endSec": 15.68
+        },
+        {
+          "word": "on",
+          "startSec": 15.52,
+          "endSec": 16.0
+        },
+        {
+          "word": "physical",
+          "startSec": 16.0,
+          "endSec": 16.2
+        },
+        {
+          "word": "property",
+          "startSec": 16.2,
+          "endSec": 16.58
+        },
+        {
+          "word": "spending",
+          "startSec": 16.58,
+          "endSec": 16.88
+        },
+        {
+          "word": "all",
+          "startSec": 16.88,
+          "endSec": 17.26
+        },
+        {
+          "word": "year,",
+          "startSec": 17.26,
+          "endSec": 17.58
+        },
+        {
+          "word": "while",
+          "startSec": 17.76,
+          "endSec": 17.86
+        },
+        {
+          "word": "Marriott",
+          "startSec": 17.86,
+          "endSec": 18.12
+        },
+        {
+          "word": "spent",
+          "startSec": 18.12,
+          "endSec": 18.44
+        },
+        {
+          "word": "six",
+          "startSec": 18.44,
+          "endSec": 18.504
+        },
+        {
+          "word": "hundred",
+          "startSec": 18.504,
+          "endSec": 18.654
+        },
+        {
+          "word": "four",
+          "startSec": 18.654,
+          "endSec": 18.74
+        },
+        {
+          "word": "million.",
+          "startSec": 18.74,
+          "endSec": 19.34
+        },
+        {
+          "word": "Meanwhile",
+          "startSec": 19.86,
+          "endSec": 19.9
+        },
+        {
+          "word": "Host",
+          "startSec": 19.94,
+          "endSec": 20.2
+        },
+        {
+          "word": "Hotels",
+          "startSec": 20.2,
+          "endSec": 20.56
+        },
+        {
+          "word": "\u2014",
+          "startSec": 20.56,
+          "endSec": 20.88
+        },
+        {
+          "word": "the",
+          "startSec": 20.88,
+          "endSec": 20.94
+        },
+        {
+          "word": "landlord",
+          "startSec": 20.94,
+          "endSec": 21.12
+        },
+        {
+          "word": "owning",
+          "startSec": 21.12,
+          "endSec": 21.5
+        },
+        {
+          "word": "seventy-six",
+          "startSec": 21.5,
+          "endSec": 21.9
+        },
+        {
+          "word": "buildings,",
+          "startSec": 21.9,
+          "endSec": 22.48
+        },
+        {
+          "word": "forty-eight",
+          "startSec": 22.48,
+          "endSec": 22.9
+        },
+        {
+          "word": "of",
+          "startSec": 22.9,
+          "endSec": 23.26
+        },
+        {
+          "word": "them",
+          "startSec": 23.26,
+          "endSec": 23.443
+        },
+        {
+          "word": "Marriott-branded",
+          "startSec": 23.443,
+          "endSec": 24.128
+        },
+        {
+          "word": "\u2014",
+          "startSec": 24.128,
+          "endSec": 24.32
+        },
+        {
+          "word": "carries",
+          "startSec": 24.32,
+          "endSec": 24.42
+        },
+        {
+          "word": "ten",
+          "startSec": 24.42,
+          "endSec": 24.596
+        },
+        {
+          "word": "point",
+          "startSec": 24.596,
+          "endSec": 24.889
+        },
+        {
+          "word": "six",
+          "startSec": 24.889,
+          "endSec": 25.065
+        },
+        {
+          "word": "four",
+          "startSec": 25.065,
+          "endSec": 25.3
+        },
+        {
+          "word": "billion",
+          "startSec": 25.3,
+          "endSec": 25.78
+        },
+        {
+          "word": "dollars",
+          "startSec": 25.78,
+          "endSec": 25.94
+        },
+        {
+          "word": "in",
+          "startSec": 25.78,
+          "endSec": 26.38
+        },
+        {
+          "word": "real",
+          "startSec": 26.38,
+          "endSec": 26.5
+        },
+        {
+          "word": "estate.",
+          "startSec": 26.5,
+          "endSec": 26.78
+        },
+        {
+          "word": "With",
+          "startSec": 27.06,
+          "endSec": 27.12
+        },
+        {
+          "word": "almost",
+          "startSec": 27.12,
+          "endSec": 27.28
+        },
+        {
+          "word": "zero",
+          "startSec": 27.28,
+          "endSec": 27.78
+        },
+        {
+          "word": "bricks",
+          "startSec": 27.78,
+          "endSec": 28.08
+        },
+        {
+          "word": "to",
+          "startSec": 28.08,
+          "endSec": 28.34
+        },
+        {
+          "word": "fund,",
+          "startSec": 28.34,
+          "endSec": 28.52
+        },
+        {
+          "word": "Marriott",
+          "startSec": 28.52,
+          "endSec": 29.02
+        },
+        {
+          "word": "borrowed",
+          "startSec": 29.02,
+          "endSec": 29.3
+        },
+        {
+          "word": "cheap",
+          "startSec": 29.3,
+          "endSec": 29.64
+        },
+        {
+          "word": "debt",
+          "startSec": 29.64,
+          "endSec": 29.94
+        },
+        {
+          "word": "and",
+          "startSec": 29.94,
+          "endSec": 30.1
+        },
+        {
+          "word": "bought",
+          "startSec": 30.1,
+          "endSec": 30.24
+        },
+        {
+          "word": "back",
+          "startSec": 30.24,
+          "endSec": 30.42
+        },
+        {
+          "word": "eleven",
+          "startSec": 30.42,
+          "endSec": 30.84
+        },
+        {
+          "word": "billion",
+          "startSec": 30.84,
+          "endSec": 31.28
+        },
+        {
+          "word": "dollars",
+          "startSec": 31.28,
+          "endSec": 31.44
+        },
+        {
+          "word": "of",
+          "startSec": 31.28,
+          "endSec": 31.8
+        },
+        {
+          "word": "its",
+          "startSec": 31.8,
+          "endSec": 31.92
+        },
+        {
+          "word": "own",
+          "startSec": 31.92,
+          "endSec": 32.06
+        },
+        {
+          "word": "shares",
+          "startSec": 32.06,
+          "endSec": 32.26
+        },
+        {
+          "word": "in",
+          "startSec": 32.26,
+          "endSec": 32.48
+        },
+        {
+          "word": "three",
+          "startSec": 32.48,
+          "endSec": 32.68
+        },
+        {
+          "word": "years",
+          "startSec": 32.68,
+          "endSec": 32.96
+        },
+        {
+          "word": "\u2014",
+          "startSec": 32.96,
+          "endSec": 33.2
+        },
+        {
+          "word": "pushing",
+          "startSec": 33.2,
+          "endSec": 33.34
+        },
+        {
+          "word": "book",
+          "startSec": 33.34,
+          "endSec": 33.56
+        },
+        {
+          "word": "equity",
+          "startSec": 33.56,
+          "endSec": 33.7
+        },
+        {
+          "word": "straight",
+          "startSec": 33.7,
+          "endSec": 34.26
+        },
+        {
+          "word": "below",
+          "startSec": 34.26,
+          "endSec": 34.5
+        },
+        {
+          "word": "zero.",
+          "startSec": 34.5,
+          "endSec": 34.84
+        }
+      ]
+    }
+  ]
+}

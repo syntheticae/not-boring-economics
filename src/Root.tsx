@@ -138,6 +138,19 @@ import { Ep10Teaser1Vertical } from "./episodes/ep10/verticals/Ep10Teaser1Vertic
 import { Ep10Short1Vertical } from "./episodes/ep10/verticals/Ep10Short1Vertical";
 import { Ep10Short2Vertical } from "./episodes/ep10/verticals/Ep10Short2Vertical";
 import { getEp10Vertical } from "./episodes/ep10/verticals/verticalHelpers";
+import { Ep11ThumbA } from "./episodes/ep11/Ep11Thumbnails";
+import { Ep11Ch01ColdOpen } from "./episodes/ep11/chapters/Ep11Ch01ColdOpen";
+import { Ep11Ch02The1993Split } from "./episodes/ep11/chapters/Ep11Ch02The1993Split";
+import { Ep11Ch03The19BillionDecoy } from "./episodes/ep11/chapters/Ep11Ch03The19BillionDecoy";
+import { Ep11Ch04Why37Brands } from "./episodes/ep11/chapters/Ep11Ch04Why37Brands";
+import { Ep11Ch05AssetLightMachine3D } from "./episodes/ep11/chapters/Ep11Ch05AssetLightMachine3D";
+import { Ep11Ch06NegativeEquityPeerAudit } from "./episodes/ep11/chapters/Ep11Ch06NegativeEquityPeerAudit";
+import { Ep11Ch07TheFlagVerdict } from "./episodes/ep11/chapters/Ep11Ch07TheFlagVerdict";
+import { getEp11Chapter } from "./episodes/ep11/chapters/chapterHelpers";
+import { Ep11Teaser1Vertical } from "./episodes/ep11/verticals/Ep11Teaser1Vertical";
+import { Ep11Short1Vertical } from "./episodes/ep11/verticals/Ep11Short1Vertical";
+import { Ep11Short2Vertical } from "./episodes/ep11/verticals/Ep11Short2Vertical";
+import { getEp11Vertical } from "./episodes/ep11/verticals/verticalHelpers";
 
 const EP01_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
   { id: "ch01", comp: Ep01Ch01ColdOpen },
@@ -297,6 +310,22 @@ const EP10_VERTICALS: Array<{ id: string; comp: React.FC }> = [
   { id: "teaser1", comp: Ep10Teaser1Vertical },
   { id: "short1", comp: Ep10Short1Vertical },
   { id: "short2", comp: Ep10Short2Vertical },
+];
+
+const EP11_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
+  { id: "ch01", comp: Ep11Ch01ColdOpen },
+  { id: "ch02", comp: Ep11Ch02The1993Split },
+  { id: "ch03", comp: Ep11Ch03The19BillionDecoy },
+  { id: "ch04", comp: Ep11Ch04Why37Brands },
+  { id: "ch05", comp: Ep11Ch05AssetLightMachine3D },
+  { id: "ch06", comp: Ep11Ch06NegativeEquityPeerAudit },
+  { id: "ch07", comp: Ep11Ch07TheFlagVerdict },
+];
+
+const EP11_VERTICALS: Array<{ id: string; comp: React.FC }> = [
+  { id: "teaser1", comp: Ep11Teaser1Vertical },
+  { id: "short1", comp: Ep11Short1Vertical },
+  { id: "short2", comp: Ep11Short2Vertical },
 ];
 
 export const RemotionRoot: React.FC = () => {
@@ -700,6 +729,44 @@ export const RemotionRoot: React.FC = () => {
         <Composition
           id="Ep10ThumbA"
           component={Ep10ThumbA}
+          durationInFrames={1}
+          fps={30}
+          width={1280}
+          height={720}
+        />
+      </Folder>
+      <Folder name="NotBoringEconomics-EP11">
+        {EP11_VERTICALS.map(({ id, comp }) => {
+          const v = getEp11Vertical(id);
+          return (
+            <Composition
+              key={v.compId}
+              id={v.compId}
+              component={comp}
+              durationInFrames={v.durationFrames}
+              fps={30}
+              width={1080}
+              height={1920}
+            />
+          );
+        })}
+        {EP11_FULL_CHAPTERS.map(({ id, comp }) => {
+          const ch = getEp11Chapter(id);
+          return (
+            <Composition
+              key={ch.compId}
+              id={ch.compId}
+              component={comp}
+              durationInFrames={ch.durationFrames}
+              fps={30}
+              width={1920}
+              height={1080}
+            />
+          );
+        })}
+        <Composition
+          id="Ep11ThumbA"
+          component={Ep11ThumbA}
           durationInFrames={1}
           fps={30}
           width={1280}

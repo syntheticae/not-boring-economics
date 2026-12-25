@@ -326,8 +326,8 @@ export const PaperVsCashReconciler: React.FC<PaperVsCashReconcilerProps> = ({
             <div
               style={{
                 position: "absolute",
-                top: compact ? -24 : -30,
-                right: compact ? 114 : 126,
+                top: compact ? -38 : -48,
+                right: compact ? 24 : 28,
                 border: `4.5px solid ${NBE_COLORS.red}`,
                 backgroundColor: NBE_COLORS.receipt,
                 color: NBE_COLORS.red,
