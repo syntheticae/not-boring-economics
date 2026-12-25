@@ -40,7 +40,34 @@
     "src/components/nbe/StampScripDecayCard.tsx",
     "src/components/nbe/ThermalReceipt.tsx",
     "src/components/nbe/VerticalEditorialKit.tsx",
-    "src/components/nbe/VisualScaleGrid.tsx"
+    "src/components/nbe/VisualScaleGrid.tsx",
+    {
+      "path": "src/components/nbe/FranchiseFeeSplitCard.tsx",
+      "episode": "ep11",
+      "verdict": "PROMOTE (Gate B R2 93/100, 23/25)",
+      "tags": [
+        "franchise",
+        "fee_split",
+        "keycard",
+        "folio",
+        "roughjs",
+        "compact_9x16",
+        "marketplace"
+      ]
+    },
+    {
+      "path": "src/components/nbe/HotelFranchiseDiorama.tsx",
+      "episode": "ep11",
+      "verdict": "Bright Studio 3D (luma 199.1-224.1)",
+      "tags": [
+        "3d",
+        "hotel",
+        "franchise",
+        "loyalty_float",
+        "asset_light",
+        "coins_only_gold"
+      ]
+    }
   ],
   "dioramas3D": [
     {
@@ -506,6 +533,26 @@
         "expiration",
         "decay",
         "inflation"
+      ]
+    },
+    {
+      "path": "public/media/ep11/hotel_keycard_cutout.png",
+      "tags": [
+        "hotel",
+        "keycard",
+        "marriott",
+        "franchise",
+        "ep11"
+      ]
+    },
+    {
+      "path": "public/media/ep11/hotel_facade_cutout.png",
+      "tags": [
+        "hotel",
+        "facade",
+        "hollow_set",
+        "real_estate",
+        "ep11"
       ]
     }
   ],

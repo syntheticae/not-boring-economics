@@ -1109,6 +1109,103 @@
         "archiveSha256": "407b32e0c8e59a5be089688e7d0b388e386b74104ac23d38060519c3ebba9536",
         "archivedUtc": "2026-12-24T07:30:54Z"
       }
+    },
+    {
+      "id": "ep11",
+      "status": "completed",
+      "title": "Marriott Runs 10,000 Hotels. It Owns Under 1%.",
+      "primaryFiling": "MAR FY2025 Form 10-K (0001048286-26-000007) & Q3 2026 10-Q (0001048286-26-000043) + HLT/H/HST FY25 10-Ks",
+      "pillar": "Company Forensics",
+      "evidenceTrack": "Track 1",
+      "thumbnailFile": "Ep11_Thumb_A.png",
+      "openingArchetype": "LiveWarehouseReceiptHook",
+      "thumbnailArchetype": "MonumentalScaleDepth",
+      "distinctiveEntities": [
+        "marriott",
+        "mar",
+        "bonvoy",
+        "hilton",
+        "hlt",
+        "hilton honors",
+        "hyatt",
+        "host hotels",
+        "hst",
+        "project chariot",
+        "stephen bollenbach",
+        "citizenm",
+        "courtyard",
+        "ritz-carlton",
+        "franchise"
+      ],
+      "durationSec16x9": 658.11,
+      "verticalPack": {
+        "files": [
+          "Ep11_Teaser1_9x16.mp4",
+          "Ep11_Short1_9x16.mp4",
+          "Ep11_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          30.61,
+          32.81,
+          36.21
+        ],
+        "metrics": {
+          "lufs": [
+            -14.7,
+            -14.9,
+            -14.2
+          ],
+          "truePeak": [
+            -4.2,
+            -4.4,
+            -3.7
+          ],
+          "brollCoverageAvg": 43.0
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.6,
+        "truePeak16x9": -4.0,
+        "brollCoverage16x9": 37.3,
+        "dioramaLumaMin": 199.13
+      },
+      "innovationBet": {
+        "name": "FranchiseFeeSplitCard",
+        "gateBScore": 93,
+        "betScore": 23,
+        "verdict": "PROMOTE",
+        "promotedPath": "src/components/nbe/FranchiseFeeSplitCard.tsx"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v4.2",
+        "startedUtc": "2026-12-25T03:21:19Z",
+        "dispatchedUtc": "2026-12-25T05:05:10Z",
+        "completedUtc": "2026-12-25T05:27:34Z",
+        "totalCycleMinutes": 126.2,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 126.2,
+        "preProdMinutes": 103.8,
+        "cloudRenderMinutes": 15.9,
+        "proofQaMinutes": 6.1,
+        "deltaVsPrevMinutes": 26.7,
+        "tempoMedianPct": null,
+        "lufs": -14.6,
+        "truePeak": -4.0,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 10.6,
+          "sec_research": 5.3,
+          "script_vo": 20.9,
+          "broll": 0.0,
+          "tsx": 11.8,
+          "stills_qa": 55.1,
+          "qa_handoff": 6.1,
+          "cloudRender": 15.9
+        },
+        "topBottleneck": "stills_qa (55.1m across Gate B R1+R2 incl. Cyrillic/Georgian B-roll purge) + script_vo (20.9m incl. Gate A R1-R3 thumbnail rebuilds) — ALL-TIME RECORD cloud_render 15.9m (Ch05 3D 7m21s, master-16x9 7m16s, master-teasers 1m25s)",
+        "upgradeApplied": "Promoted FranchiseFeeSplitCard to src/components/nbe/ (Gate B R2 93/100, PROMOTE 23/25); lifted PaperVsCashReconciler stamp above card border; enforced HotelFranchiseDiorama >=100px 16:9 top safe margin + silver EMV card detail; banned pixabay_42701 (Cyrillic blueprints) & pixabay_239967 (Georgian Batumi hotel sign); shattered cloud render record at 15m53s (-31.8% vs EP10)"
+      }
     }
   ],
   "updatedUtc": "2026-12-24T07:26:00Z"

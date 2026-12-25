@@ -4,7 +4,11 @@
   "pillar": "Company Forensics",
   "evidenceTrack": "Track 1",
   "ticker": "MAR",
-  "peerTickers": ["HLT", "H", "HST"],
+  "peerTickers": [
+    "HLT",
+    "H",
+    "HST"
+  ],
   "thumbText": "NO BUILDINGS",
   "titleLintScore": 98,
   "openingArchetype": "LiveWarehouseReceiptHook",
@@ -15,13 +19,34 @@
   "srtIdPath": null,
   "description": "Marriott International operates 10,241 hotels across 145 countries and territories — from Ritz-Carlton and St. Regis to Courtyard and Fairfield — yet its audited Q3 2026 SEC Form 10-Q reveals it owns or leases only 50 properties: 0.49% of its system. Less than half of one percent.\n\nIn this Track 1 Company Forensics audit, we open the audited SEC Form 10-K filings of Marriott (MAR), Hilton (HLT), Hyatt (H), and Host Hotels & Resorts (HST) — the real estate spinoff created in Marriott's 1993 Project Chariot split — to uncover how modern hospitality separates the hotel logo from the concrete walls.\n\nInside the filings:\n- Why 73.3% ($19.20B) of Marriott's $26.19B FY2025 GAAP revenue is pass-through cost reimbursement that actually loses $299M — masking a $5.44B fee tollbooth printing a 59.3% ex-reimbursement operating margin.\n- How territorial radius restrictions inside franchise contracts explain why 37+ different Marriott hotel flags cluster around the exact same highway exit.\n- How Marriott's $9.40B loyalty & deferred-revenue float (Marriott Bonvoy + Chase/Amex co-brand card fees) and $11.0B of three-year share buybacks push GAAP stockholders' equity to -$3.77B (and Hilton to -$5.39B with zero wholly-owned hotels) while Host Hotels carries $10.64B of physical real estate and $644M in annual CapEx at a 14.0% operating margin.\n\nChapters:\n00:00 The Keycard Illusion\n01:17 Project Chariot: The 1993 Split\n02:55 The $19.2 Billion Revenue Decoy\n04:42 Why One Company Needs 37 Hotel Brands\n06:28 Inside the Zero-Brick Machine\n07:31 Negative Equity & The Hidden Catch\n09:47 Who Really Owns Your Hotel?\n\nPrimary Sources (Track 1 — Audited SEC EDGAR Filings):\n- Marriott International, Inc. (MAR) FY2025 Form 10-K (Accession 0001048286-26-000007): https://www.sec.gov/Archives/edgar/data/1048286/000104828626000007/mar-20251231.htm\n- Marriott International, Inc. (MAR) Q3 2026 Form 10-Q (Accession 0001048286-26-000043): https://www.sec.gov/Archives/edgar/data/1048286/000104828626000043/mar-20260930.htm\n- Hilton Worldwide Holdings Inc. (HLT) FY2025 Form 10-K (Accession 0001585689-26-000007): https://www.sec.gov/Archives/edgar/data/1585689/000158568926000007/hlt-20251231.htm\n- Hyatt Hotels Corporation (H) FY2025 Form 10-K (Accession 0001468174-26-000007): https://www.sec.gov/Archives/edgar/data/1468174/000146817426000007/h-20251231.htm\n- Host Hotels & Resorts, Inc. (HST) FY2025 Form 10-K (Accession 0001070750-26-000054): https://www.sec.gov/Archives/edgar/data/1070750/000107075026000054/hst-20251231.htm\n\nDisclaimer: Forensic corporate filing and business-model explanation for educational purposes only — never financial, tax, or investment advice.\n\n#economics #marriott #hotels #businessmodel #franchise #sec10k #notboringeconomics",
   "chapters": [
-    { "timestamp": "00:00", "title": "The Keycard Illusion" },
-    { "timestamp": "01:17", "title": "Project Chariot: The 1993 Split" },
-    { "timestamp": "02:55", "title": "The $19.2 Billion Revenue Decoy" },
-    { "timestamp": "04:42", "title": "Why One Company Needs 37 Hotel Brands" },
-    { "timestamp": "06:28", "title": "Inside the Zero-Brick Machine" },
-    { "timestamp": "07:31", "title": "Negative Equity & The Hidden Catch" },
-    { "timestamp": "09:47", "title": "Who Really Owns Your Hotel?" }
+    {
+      "timestamp": "00:00",
+      "title": "The Keycard Illusion"
+    },
+    {
+      "timestamp": "01:17",
+      "title": "Project Chariot: The 1993 Split"
+    },
+    {
+      "timestamp": "02:55",
+      "title": "The $19.2 Billion Revenue Decoy"
+    },
+    {
+      "timestamp": "04:42",
+      "title": "Why One Company Needs 37 Hotel Brands"
+    },
+    {
+      "timestamp": "06:28",
+      "title": "Inside the Zero-Brick Machine"
+    },
+    {
+      "timestamp": "07:31",
+      "title": "Negative Equity & The Hidden Catch"
+    },
+    {
+      "timestamp": "09:47",
+      "title": "Who Really Owns Your Hotel?"
+    }
   ],
   "tags": [
     "marriott business model",
@@ -39,5 +64,35 @@
     "teaser1": "Marriott runs 10,241 hotels across the planet — yet owns or leases just 50 of them (0.49%). Open its audited Form 10-K and the 59% fee tollbooth snaps into focus. Full forensic audit linked! #economics #marriott #hotels",
     "short1": "Why a Courtyard, Fairfield, Residence Inn, and AC Hotel all sit at the same highway exit: all four belong to Marriott — and the secret is hiding inside its Form 10-K territorial radius clauses. #economics #hotels #businessmodel",
     "short2": "Both Marriott (-$3.77B) and Hilton (-$5.39B) report negative net worth on their audited 2025 Form 10-Ks — yet neither is broke. Here's how the asset-light buyback engine works. #economics #accounting #marriott #hilton"
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v4.2",
+    "startedUtc": "2026-12-25T03:21:19Z",
+    "dispatchedUtc": "2026-12-25T05:05:10Z",
+    "completedUtc": "2026-12-25T05:27:34Z",
+    "totalCycleMinutes": 126.2,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 126.2,
+    "preProdMinutes": 103.8,
+    "cloudRenderMinutes": 15.9,
+    "proofQaMinutes": 6.1,
+    "deltaVsPrevMinutes": 26.7,
+    "tempoMedianPct": null,
+    "lufs": -14.6,
+    "truePeak": -4.0,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 10.6,
+      "sec_research": 5.3,
+      "script_vo": 20.9,
+      "broll": 0.0,
+      "tsx": 11.8,
+      "stills_qa": 55.1,
+      "qa_handoff": 6.1,
+      "cloudRender": 15.9
+    },
+    "topBottleneck": "stills_qa (55.1m across Gate B R1+R2 incl. Cyrillic/Georgian B-roll purge) + script_vo (20.9m incl. Gate A R1-R3 thumbnail rebuilds) — ALL-TIME RECORD cloud_render 15.9m (Ch05 3D 7m21s, master-16x9 7m16s, master-teasers 1m25s)",
+    "upgradeApplied": "Promoted FranchiseFeeSplitCard to src/components/nbe/ (Gate B R2 93/100, PROMOTE 23/25); lifted PaperVsCashReconciler stamp above card border; enforced HotelFranchiseDiorama >=100px 16:9 top safe margin + silver EMV card detail; banned pixabay_42701 (Cyrillic blueprints) & pixabay_239967 (Georgian Batumi hotel sign); shattered cloud render record at 15m53s (-31.8% vs EP10)"
   }
 }
