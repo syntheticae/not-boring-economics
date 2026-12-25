@@ -228,16 +228,18 @@ export const SplitFootageDesk: React.FC<SplitFootageDeskProps> = ({
             style={{
               position: "absolute",
               left: 44,
+              right: 48,
               bottom: 52,
+              maxWidth: 850,
               fontFamily: NBE_FONTS.hand,
-              fontSize: 50,
+              fontSize: 44,
               fontWeight: 700,
               color: "#FFFFFF",
               backgroundColor: "rgba(17,17,17,0.90)",
               borderLeft: "6px solid #D7261E",
               padding: "8px 20px 10px 18px",
-              lineHeight: 0.96,
-              transform: "rotate(-2.2deg)",
+              lineHeight: 0.98,
+              transform: "rotate(-1.8deg)",
               boxShadow: "0 12px 26px rgba(17,17,17,0.34)",
             }}
           >
@@ -254,6 +256,13 @@ export const SplitFootageDesk: React.FC<SplitFootageDeskProps> = ({
           width: "50%",
           height: "100%",
           backgroundColor: NBE_COLORS.paper,
+          backgroundImage: [
+            `linear-gradient(to right, ${NBE_COLORS.gridMajor} 1px, transparent 1px)`,
+            `linear-gradient(to bottom, ${NBE_COLORS.gridMajor} 1px, transparent 1px)`,
+            `linear-gradient(to right, ${NBE_COLORS.gridMinor} 1px, transparent 1px)`,
+            `linear-gradient(to bottom, ${NBE_COLORS.gridMinor} 1px, transparent 1px)`,
+          ].join(", "),
+          backgroundSize: "160px 160px, 160px 160px, 32px 32px, 32px 32px",
           overflow: "hidden",
         }}
       >
@@ -307,7 +316,7 @@ export const SplitFootageDesk: React.FC<SplitFootageDeskProps> = ({
           style={{
             position: "absolute",
             left: 88,
-            top: 66,
+            top: 108,
             display: "flex",
             alignItems: "center",
             gap: 14,

@@ -1,0 +1,64 @@
+{
+  "episode": "ep12",
+  "title": "Why Smart People Pay $3 for a $1 Bill",
+  "pillar": "Everyday Paradox",
+  "evidenceTrack": "Track 3",
+  "ticker": null,
+  "peerTickers": [],
+  "thumbText": "THE BID TRAP",
+  "titleLintScore": 100,
+  "openingArchetype": "PriceTagParadoxSplit",
+  "thumbnailArchetype": "EditorialFlatLayForensics",
+  "durationSec": 568.5,
+  "thumbnailPath": "Final/Episode 12/Ep12_Thumb_A.png",
+  "srtEnPath": "Final/Episode 12/Ep12_Master_16x9.en.srt",
+  "srtIdPath": null,
+  "description": "Imagine an economist holding up a crisp $1 bill and auctioning it off in 5-cent steps — with ONE tiny twist: the second-highest bidder ALSO pays their bid and walks away with nothing. Suddenly sharp, rational adults routinely pay $3 to $5 for a single dollar bill — and in one documented Kellogg executive MBA class, bidding for a $20 bill spiraled all the way to $2,000.\n\nIn this Track 3 Everyday Paradox forensic breakdown, we audit the formal game-theory math of Martin Shubik's 1971 Dollar Auction, UC Berkeley's study of 166,000 real-world penny auctions, and official telecom spectrum ledgers from Britain's £22.5B 3G auction to the FCC's $81.17B 5G C-Band war.\n\nInside the audit:\n- The $0.95 Mathematical Snare: Why bidding $1.05 for a $1 bill cuts your certain loss from -$0.95 to -$0.05 (saving 90¢) — making every outrageous raise locally rational while handing the auctioneer a +$5.75 windfall.\n- From MBA Classrooms to Penny Auctions: Allan Teger's (1980) 3-stage flip (profit -> loss control -> interpersonal spite), Keith Murnighan's (2002) $2,000 classroom $20 bill, and Ned Augenblick's (2016) Review of Economic Studies audit of 166,000 Swoopo auctions (>50% profit margins, 204% revenue on pure cash prizes).\n- The $81 Billion Spectrum War: How already-sunk cell networks pushed UK 3G licenses 7.5× above Treasury forecasts to £22.5B, Germany UMTS to €50.8B, and U.S. FCC Auction 107 to $81.17B (Verizon $45.45B, AT&T $23.4B, T-Mobile $9.3B).\n- The Game-Theory Escape Hatch: Barry O'Neill's (1986) $0.60 backward-induction equilibrium, Morone et al.'s (2019) group-discipline effect, and Britain's 94% spectrum price drop from 3G (£22.5B) to 5G (£1.38B).\n\nChapters:\n00:00 The $3 Dollar Bill\n01:22 The $0.95 Mathematical Trap\n02:39 From MBA Classrooms to Penny Auctions\n04:15 The $81 Billion Spectrum War\n06:02 Inside the Escalation Machine\n06:55 The Game-Theory Escape Hatch\n08:25 How to Spot an All-Pay Trap\n\nPrimary Sources (Track 3 — Formal Mechanism, Peer-Reviewed Studies & Official Telecom Records):\n- Martin Shubik (1971), 'The Dollar Auction Game: A Paradox in Noncooperative Behavior and Escalation', Journal of Conflict Resolution 15(1):109-111: https://ideas.repec.org/a/sae/jocore/v15y1971i1p109-111.html\n- Allan I. Teger (1980), 'Too Much Invested to Quit' (Pergamon Press)\n- Barry O'Neill (1986), 'International Escalation and the Dollar Auction', Journal of Conflict Resolution 30(1):33-50: https://ideas.repec.org/a/sae/jocore/v30y1986i1p33-50.html\n- J. Keith Murnighan (2002), 'A Very Extreme Case of the Dollar Auction', Journal of Management Education 26(1):56-69: https://www.researchgate.net/publication/240696817_A_Very_Extreme_Case_of_the_Dollar_Auction\n- Ned Augenblick (2016), 'The Sunk-Cost Fallacy in Penny Auctions', Review of Economic Studies 83(1):58-86: https://ideas.repec.org/a/oup/restud/v83y2016i1p58-86..html\n- Morone, Nuzzo & Caferra (2019), 'The Dollar Auction Game: A Laboratory Comparison Between Individuals and Groups', Group Decision and Negotiation 28(1):79-98\n- Ken Binmore & Paul Klemperer (2002), 'The Biggest Auction Ever: The Sale of the British 3G Telecom Licences', The Economic Journal 112(478):C74-C96: https://ideas.repec.org/a/ecj/econjl/v112y2002i478pc74-c96.html\n- UK National Audit Office (2001), 3G Mobile Spectrum Auction Report: https://www.nao.org.uk/reports/radiocommunications-agency-the-auction-of-radio-spectrum-for-the-third-generation-of-mobile-telephones/\n- Grimm, Riedel & Wolfstetter (2001), CESifo Working Paper No. 584 (Germany €50.8B 3G UMTS): https://www.econstor.eu/bitstream/10419/75740/1/cesifo_wp584.pdf\n- U.S. Federal Communications Commission (2021), FCC Auction 107 Lower C-Band Results ($81.17B): https://www.fcc.gov/auction/107\n\nDisclaimer: Forensic economic and game-theory explanation for educational purposes only — never financial, investment, or gambling advice.\n\n#economics #gametheory #dollarauction #sunkcost #behavioralEconomics #auctions #notboringeconomics",
+  "chapters": [
+    {
+      "timestamp": "00:00",
+      "title": "The $3 Dollar Bill"
+    },
+    {
+      "timestamp": "01:22",
+      "title": "The $0.95 Mathematical Trap"
+    },
+    {
+      "timestamp": "02:39",
+      "title": "From MBA Classrooms to Penny Auctions"
+    },
+    {
+      "timestamp": "04:15",
+      "title": "The $81 Billion Spectrum War"
+    },
+    {
+      "timestamp": "06:02",
+      "title": "Inside the Escalation Machine"
+    },
+    {
+      "timestamp": "06:55",
+      "title": "The Game-Theory Escape Hatch"
+    },
+    {
+      "timestamp": "08:25",
+      "title": "How to Spot an All-Pay Trap"
+    }
+  ],
+  "tags": [
+    "dollar auction game theory",
+    "why people pay $3 for a $1 bill",
+    "martin shubik dollar auction",
+    "sunk cost fallacy economics",
+    "penny auction swoopo study",
+    "fcc c-band 81 billion auction",
+    "uk 3g spectrum auction 22.5 billion",
+    "all pay auction explained",
+    "behavioral economics paradox",
+    "not boring economics"
+  ],
+  "verticalCaptions": {
+    "teaser1": "Auction a $1 bill with ONE tiny twist: the runner-up ALSO pays their bid and gets $0. Suddenly rational adults pay $3–$5 for a single dollar — and penny auctions sold cash for 204% of face value. Full forensic breakdown linked! #economics #gametheory #sunkcost",
+    "short1": "Across 2,000+ online auctions for literal cash, shoppers paid $2.04 for every $1.00 bill. UC Berkeley economist Ned Augenblick audited 166,000 Swoopo penny auctions to expose the non-refundable 75¢ click trap. #economics #behavioraleconomics #pennyauctions",
+    "short2": "In 2000, Britain expected £1B–£3B for its 3G mobile airwaves. 150 rounds later, telecom giants paid £22.5B (7.5× forecast) — before bids plunged 94% in 5G once boards wrote down a hard stop-loss. #economics #telecom #gametheory"
+  }
+}

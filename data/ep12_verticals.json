@@ -1,0 +1,31 @@
+{
+  "episode": "ep12",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "verticals": [
+    {
+      "id": "teaser1",
+      "compId": "Ep12Teaser1Vertical",
+      "kind": "funnel_teaser",
+      "title": "Why Smart People Pay $3 for a $1 Bill",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "text": "[[BEAT:hook]] Auction off a crisp one-dollar bill with ONE tiny rule change: the second-highest bidder ALSO pays their bid and gets nothing. Suddenly smart adults routinely pay three to five dollars for a single dollar! [[BEAT:trap]] Here is why: at ninety-five cents versus one dollar, quitting guarantees a ninety-five-cent loss — while bidding one-oh-five cuts your loss to just five cents. Every nickel past a dollar becomes mathematically rational! [[BEAT:scale]] UC Berkeley audited one hundred sixty-six thousand online penny auctions and found people paid two hundred four percent of face value for literal cash — and U.S. telecoms spent eighty-one billion dollars fighting for 5G airwaves. [[BEAT:cta]] Full forensic breakdown of the Dollar Auction trap — link pinned below."
+    },
+    {
+      "id": "short1",
+      "compId": "Ep12Short1Vertical",
+      "kind": "standalone_short",
+      "title": "The Online Auctions That Sold Cash for 204%",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "text": "[[BEAT:hook]] Would you ever pay two dollars and four cents to buy a single one-dollar bill? Across more than two thousand real online auctions for literal cash, smart shoppers did exactly that! [[BEAT:mechanism]] It is called a penny auction. Every click raises the item price by one penny, resets the countdown clock, and charges a non-refundable seventy-five-cent bid fee — win or lose. Once you sink twenty dollars into clicks, quitting locks in a loss, so you click one more time. [[BEAT:audit]] UC Berkeley economist Ned Augenblick audited one hundred sixty-six thousand Swoopo penny auctions in the Review of Economic Studies. Theory predicted zero percent profit; reality delivered over fifty percent average profit margins — and two hundred four percent revenue on pure cash prizes!"
+    },
+    {
+      "id": "short2",
+      "compId": "Ep12Short2Vertical",
+      "kind": "standalone_short",
+      "title": "How Telecoms Paid £22.5B for £3B Airwaves",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_float.mp3",
+      "text": "[[BEAT:hook]] In the year two thousand, Britain auctioned five 3G mobile licenses expecting at most three billion pounds. One hundred fifty frantic rounds later, telecom giants paid twenty-two point five billion pounds — seven and a half times the forecast! [[BEAT:trap]] Months later, Germany shattered the record again at fifty point eight billion euros. Why did billion-dollar boards escalate like classroom Dollar Auction players? Because walking away stranded tens of billions in already-built cell towers and customers. [[BEAT:hangover]] The aftermath? European telecom valuations plunged sixty percent. When Britain later auctioned 4G and 5G spectrum, total bids collapsed ninety-four percent to one point three eight billion pounds — proof that writing down a hard stop-loss before round one is the only way out."
+    }
+  ]
+}

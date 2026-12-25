@@ -186,14 +186,17 @@ export const MarkerLineChart: React.FC<MarkerLineChartProps> = ({
                 });
                 const px = toX(pi, s.points.length);
                 const py = toY(pt.value);
+                const steepDropLeft = pi > 0 && s.points[pi - 1].value > pt.value * 2 && pt.value >= 0;
+                const labelX = steepDropLeft ? px + 26 : px;
+                const labelY = steepDropLeft ? py - 22 : py - 18;
                 return (
                   <g key={pi} opacity={ptOp}>
                     <circle cx={px} cy={py} r={s.isRed ? 8.5 : 6.5} fill={NBE_COLORS.paper} stroke={color} strokeWidth={4} />
                     {pt.displayValue && (
                       <text
-                        x={px}
-                        y={py - 18}
-                        textAnchor="middle"
+                        x={labelX}
+                        y={labelY}
+                        textAnchor={steepDropLeft ? "start" : "middle"}
                         fontFamily={NBE_FONTS.mono}
                         fontSize={20}
                         fontWeight={700}

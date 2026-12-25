@@ -151,6 +151,19 @@ import { Ep11Teaser1Vertical } from "./episodes/ep11/verticals/Ep11Teaser1Vertic
 import { Ep11Short1Vertical } from "./episodes/ep11/verticals/Ep11Short1Vertical";
 import { Ep11Short2Vertical } from "./episodes/ep11/verticals/Ep11Short2Vertical";
 import { getEp11Vertical } from "./episodes/ep11/verticals/verticalHelpers";
+import { Ep12ThumbA } from "./episodes/ep12/Ep12Thumbnails";
+import { Ep12Ch01ColdOpen } from "./episodes/ep12/chapters/Ep12Ch01ColdOpen";
+import { Ep12Ch02TheEscalationTrap } from "./episodes/ep12/chapters/Ep12Ch02TheEscalationTrap";
+import { Ep12Ch03ClassroomToPennyAuctions } from "./episodes/ep12/chapters/Ep12Ch03ClassroomToPennyAuctions";
+import { Ep12Ch04SpectrumBiddingWars } from "./episodes/ep12/chapters/Ep12Ch04SpectrumBiddingWars";
+import { Ep12Ch05DollarTrapMachine3D } from "./episodes/ep12/chapters/Ep12Ch05DollarTrapMachine3D";
+import { Ep12Ch06TheMathExit } from "./episodes/ep12/chapters/Ep12Ch06TheMathExit";
+import { Ep12Ch07TheVerdict } from "./episodes/ep12/chapters/Ep12Ch07TheVerdict";
+import { getEp12Chapter } from "./episodes/ep12/chapters/chapterHelpers";
+import { Ep12Teaser1Vertical } from "./episodes/ep12/verticals/Ep12Teaser1Vertical";
+import { Ep12Short1Vertical } from "./episodes/ep12/verticals/Ep12Short1Vertical";
+import { Ep12Short2Vertical } from "./episodes/ep12/verticals/Ep12Short2Vertical";
+import { getEp12Vertical } from "./episodes/ep12/verticals/verticalHelpers";
 
 const EP01_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
   { id: "ch01", comp: Ep01Ch01ColdOpen },
@@ -326,6 +339,22 @@ const EP11_VERTICALS: Array<{ id: string; comp: React.FC }> = [
   { id: "teaser1", comp: Ep11Teaser1Vertical },
   { id: "short1", comp: Ep11Short1Vertical },
   { id: "short2", comp: Ep11Short2Vertical },
+];
+
+const EP12_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
+  { id: "ch01", comp: Ep12Ch01ColdOpen },
+  { id: "ch02", comp: Ep12Ch02TheEscalationTrap },
+  { id: "ch03", comp: Ep12Ch03ClassroomToPennyAuctions },
+  { id: "ch04", comp: Ep12Ch04SpectrumBiddingWars },
+  { id: "ch05", comp: Ep12Ch05DollarTrapMachine3D },
+  { id: "ch06", comp: Ep12Ch06TheMathExit },
+  { id: "ch07", comp: Ep12Ch07TheVerdict },
+];
+
+const EP12_VERTICALS: Array<{ id: string; comp: React.FC }> = [
+  { id: "teaser1", comp: Ep12Teaser1Vertical },
+  { id: "short1", comp: Ep12Short1Vertical },
+  { id: "short2", comp: Ep12Short2Vertical },
 ];
 
 export const RemotionRoot: React.FC = () => {
@@ -767,6 +796,44 @@ export const RemotionRoot: React.FC = () => {
         <Composition
           id="Ep11ThumbA"
           component={Ep11ThumbA}
+          durationInFrames={1}
+          fps={30}
+          width={1280}
+          height={720}
+        />
+      </Folder>
+      <Folder name="NotBoringEconomics-EP12">
+        {EP12_VERTICALS.map(({ id, comp }) => {
+          const v = getEp12Vertical(id);
+          return (
+            <Composition
+              key={v.compId}
+              id={v.compId}
+              component={comp}
+              durationInFrames={v.durationFrames}
+              fps={30}
+              width={1080}
+              height={1920}
+            />
+          );
+        })}
+        {EP12_FULL_CHAPTERS.map(({ id, comp }) => {
+          const ch = getEp12Chapter(id);
+          return (
+            <Composition
+              key={ch.compId}
+              id={ch.compId}
+              component={comp}
+              durationInFrames={ch.durationFrames}
+              fps={30}
+              width={1920}
+              height={1080}
+            />
+          );
+        })}
+        <Composition
+          id="Ep12ThumbA"
+          component={Ep12ThumbA}
           durationInFrames={1}
           fps={30}
           width={1280}
