@@ -1,0 +1,45 @@
+{
+  "episode": "ep13",
+  "title": "Brazil Beat 2,477% Inflation With Money You Couldn't Hold",
+  "pillar": "Wild Money & History",
+  "evidenceTrack": "Track 2",
+  "thumbnailText": "GHOST CASH",
+  "thumbnailFile": "Final/Episode 13/Ep13_Thumb_A.png",
+  "srtEnFile": "Final/Episode 13/Ep13_Master_16x9.en.srt",
+  "description": "In 1993, Brazil's consumer inflation hit 2,477% (and 4,922% trailing 12-month by June 1994). Six emergency price freezes and five currency renames had already failed—including freezing 80% of bank accounts overnight in 1990. Then four economists pulled off one of the boldest monetary experiments in history: separating money's unit of account from physical bills via a virtual currency with zero paper notes or coins (the URV) for 122 days before launching the Brazilian Real on July 1, 1994. Within 60 days, monthly inflation plunged 96%—from 47.43% to 1.86%—without freezing a single price.\n\nDisclaimer: Forensic economic history and macro-monetary analysis only—never financial, investment, or tax advice.\n\nChapters:\n0:00 The Price Tag That Changed Twice a Day\n1:17 Six Plans, Five Currencies, Eighteen Zeros\n2:49 The Hidden Budget Trap Before the Money\n4:15 The Money Nobody Could Hold (URV)\n5:46 Inside the Virtual Currency Engine (3D)\n6:34 July 1, 1994: The 60-Day Inflation Cliff\n8:12 The Real Bill and Why It Lasted 30 Years\n\nPrimary Track 2 Sources:\n- Banco Central do Brasil (BCB) — The Real Plan Official Archive: https://www.bcb.gov.br/en/about/realplan\n- BCB Monetary Standards Synthesis (1942–1994): https://www.bcb.gov.br/en/banknotesandcoins/monetarystandards\n- IBGE / BCB SGS Series 433 (Official Monthly & Annual IPCA Consumer Inflation): https://www3.bcb.gov.br/sgspub/\n- Banco Central Working Paper #163 (Collor Plan I Liquidity Freeze & 1990 GDP): https://www.bcb.gov.br/pec/wps/ingl/wps163.pdf\n- Edmar Bacha (2025) — Antecedents of the Real Plan / The Guardia Effect (IEPE/CdG)\n- Gustavo Franco — The Real Plan and the Exchange Rate (Princeton Essays in International Finance #217)",
+  "tags": [
+    "Brazil hyperinflation",
+    "Plano Real",
+    "URV virtual currency",
+    "Brazilian Real 1994",
+    "inertial inflation",
+    "Collor Plan",
+    "monetary history",
+    "Not Boring Economics",
+    "macroeconomics explained",
+    "Banco Central do Brasil"
+  ],
+  "verticals": [
+    {
+      "id": "teaser1",
+      "compId": "Ep13Teaser1Vertical",
+      "role": "funnel_teaser",
+      "title": "Brazil Beat 2,477% Inflation With Zero Bills",
+      "description": "Six price freezes crashed and burned—so Brazil invented a virtual currency with zero bills or coins for 122 days. Monthly inflation plunged 96% in 60 days. Full forensic breakdown linked below! Forensic economic history, never financial advice."
+    },
+    {
+      "id": "short1",
+      "compId": "Ep13Short1Vertical",
+      "role": "standalone_short",
+      "title": "Why Brazil Froze 80% of Bank Accounts Overnight",
+      "description": "On March 16, 1990, Brazil froze roughly 80% of all bank savings for 18 months to fight 82.4% monthly inflation. GDP crashed -4.35% and inflation roared right back to 2,477%. Forensic economic history, never financial advice."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep13Short2Vertical",
+      "role": "standalone_short",
+      "title": "How 4 Months of Fake Money Killed Hyperinflation",
+      "description": "In 1994, Brazil split money's two jobs apart—running a virtual accounting ruler (URV) with zero bills for 122 days before swapping into the Real on July 1. Monthly inflation fell from 47.4% to 1.86% in 60 days. Forensic economic history, never financial advice."
+    }
+  ]
+}

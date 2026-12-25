@@ -37,7 +37,8 @@ VISUAL_ANCHOR_RE = re.compile(
     r"(SplitFootageDesk|Diorama|Chart|MarkerSplitBar|MarkerFlowDiagram|Cutout|Receipt|Video|<Img\b|<svg\b|"
     r"EvidenceHighlightCard|DeskCameraCanvas|ComparisonScaleBoard|PriceTagFlipCompare|"
     r"PerforatedStubTeardown|ForensicStamp|VerticalFullBleedBroll|"
-    r"VerticalSplitStack|PnLStatement|VisualScaleGrid|EndorsedChequeChain)"
+    r"VerticalSplitStack|PnLStatement|VisualScaleGrid|EndorsedChequeChain|"
+    r"DoctrineAuditDossier|EscalationBidLadder|DualPriceStickerTicker)"
 )
 
 

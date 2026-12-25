@@ -1,0 +1,1033 @@
+1
+00:00:00,000 --> 00:00:03,980
+You lose half your paycheck every few
+weeks unless you sprint straight to the
+
+2
+00:00:04,000 --> 00:00:05,600
+supermarket the moment payday hits.
+
+3
+00:00:06,040 --> 00:00:07,940
+You grab coffee off the shelf,
+stand in line for lunch,
+
+4
+00:00:08,120 --> 00:00:11,100
+and watch store clerks chase right
+behind your cart with sticker guns.
+
+5
+00:00:11,480 --> 00:00:14,480
+Before the cashier even scans your
+milk, the price tag climbs again.
+
+6
+00:00:14,840 --> 00:00:16,120
+That wasn't a movie dystopia.
+
+7
+00:00:16,400 --> 00:00:17,760
+That was everyday shopping in Brazil.
+
+8
+00:00:18,380 --> 00:00:21,260
+Open the official Brazilian Central
+Bank archive for nineteen ninety-three,
+
+9
+00:00:21,280 --> 00:00:25,540
+and consumer inflation hit two thousand
+four hundred seventy-seven percent.
+
+10
+00:00:25,560 --> 00:00:28,744
+By June nineteen ninety-four, trailing
+twelve-month inflation blew past four
+
+11
+00:00:28,764 --> 00:00:30,740
+thousand nine hundred twenty-two percent.
+
+12
+00:00:30,760 --> 00:00:34,240
+Six emergency stabilization plans
+had already crashed and burned.
+
+13
+00:00:34,580 --> 00:00:37,320
+One president had even frozen eighty
+percent of the country's bank deposits
+
+14
+00:00:37,340 --> 00:00:40,640
+overnight, sparking the deepest
+recession in modern Brazilian history.
+
+15
+00:00:40,960 --> 00:00:44,440
+Families hoarded freezers full of meat
+just to protect their rent money for two
+
+16
+00:00:44,460 --> 00:00:45,200
+weeks.
+
+17
+00:00:45,220 --> 00:00:48,880
+Then four economists pulled off the
+weirdest monetary trick ever recorded.
+
+18
+00:00:49,260 --> 00:00:50,460
+They didn't freeze a single price.
+
+19
+00:00:50,900 --> 00:00:52,100
+They didn't raid a single bank account.
+
+20
+00:00:52,500 --> 00:00:56,420
+Instead, they invented a virtual currency
+with zero paper bills and zero coins.
+
+21
+00:00:56,440 --> 00:00:58,880
+You couldn't hold it, spend
+it, or put it in your wallet.
+
+22
+00:00:59,240 --> 00:01:01,480
+Yet within sixty days
+of flipping one switch,
+
+23
+00:01:01,700 --> 00:01:05,400
+monthly inflation collapsed from
+forty-seven percent down to under two percent.
+
+24
+00:01:05,420 --> 00:01:08,100
+Let's audit the exact Central
+Bank ledgers, budget math,
+
+25
+00:01:08,400 --> 00:01:12,060
+and supermarket price tags behind
+Brazil's nineteen ninety-four Real Plan.
+
+26
+00:01:12,440 --> 00:01:15,260
+As always, this is forensic economic
+history, never financial advice.
+
+27
+00:01:16,867 --> 00:01:19,287
+To see why nobody in Brazil
+trusted another government promise,
+
+28
+00:01:19,727 --> 00:01:21,627
+check the Central Bank's
+official currency ledger.
+
+29
+00:01:21,947 --> 00:01:24,007
+Between nineteen eighty-six
+and nineteen ninety-four,
+
+30
+00:01:24,027 --> 00:01:25,247
+Brazil didn't just fight inflation.
+
+31
+00:01:25,927 --> 00:01:28,287
+It burned through five different
+currencies in eight years!
+
+32
+00:01:28,307 --> 00:01:30,867
+Cruzeiros became Cruzados,
+chopping three zeros.
+
+33
+00:01:31,167 --> 00:01:33,527
+Cruzados became Cruzados
+Novos, chopping three more.
+
+34
+00:01:34,007 --> 00:01:37,807
+Then back to Cruzeiros, then Cruzeiros
+Reais, slicing twelve zeros in under a
+
+35
+00:01:37,827 --> 00:01:38,447
+decade.
+
+36
+00:01:38,467 --> 00:01:41,667
+Go all the way back to nineteen forty-two,
+and Brazil had wiped out eighteen zeros
+
+37
+00:01:41,687 --> 00:01:42,227
+from its money.
+
+38
+00:01:42,247 --> 00:01:46,227
+Two point seven five quintillion
+old reis equaled a single new Real.
+
+39
+00:01:46,247 --> 00:01:49,287
+Each time prices exploded, Brasília
+reached for bigger hammers.
+
+40
+00:01:49,527 --> 00:01:52,892
+Six separate stabilization plans launched
+between nineteen eighty-five and nineteen
+
+41
+00:01:52,912 --> 00:01:55,247
+ninety-one: Cruzado One,
+Cruzado Two, Bresser,
+
+42
+00:01:55,467 --> 00:01:57,127
+Summer, Collor One, and Collor Two.
+
+43
+00:01:57,147 --> 00:01:59,727
+The most notorious struck on
+March sixteenth, nineteen ninety.
+
+44
+00:01:59,747 --> 00:02:03,307
+President Fernando Collor froze roughly
+eighty percent of all financial liquidity in
+
+45
+00:02:03,327 --> 00:02:04,427
+Brazil for eighteen months,
+
+46
+00:02:04,907 --> 00:02:07,167
+capping bank withdrawals at
+fifty thousand Cruzados Novos.
+
+47
+00:02:07,347 --> 00:02:08,667
+Families couldn't touch their own savings.
+
+48
+00:02:09,367 --> 00:02:10,367
+Businesses couldn't make payroll.
+
+49
+00:02:10,627 --> 00:02:12,707
+According to Central Bank
+Working Paper one sixty-three,
+
+50
+00:02:12,727 --> 00:02:15,687
+Brazil's economy plunged four point three
+five percent that year while monthly
+
+51
+00:02:15,707 --> 00:02:19,107
+inflation still hit an all-time record
+of eighty-two point four percent in March
+
+52
+00:02:19,127 --> 00:02:19,947
+nineteen ninety.
+
+53
+00:02:19,967 --> 00:02:22,487
+So why did six shock
+freezes fail back-to-back?
+
+54
+00:02:22,507 --> 00:02:24,247
+Economists call the
+culprit inertial inflation.
+
+55
+00:02:24,767 --> 00:02:28,267
+After years of chaos, every contract in
+Brazil carried automatic backward-looking
+
+56
+00:02:28,287 --> 00:02:29,027
+adjustment.
+
+57
+00:02:29,047 --> 00:02:30,747
+Rent reset to last month's
+inflation on the first.
+
+58
+00:02:31,287 --> 00:02:32,727
+Factory wages reset on the fifteenth.
+
+59
+00:02:32,747 --> 00:02:34,447
+Electric bills reset on the twenty-fifth.
+
+60
+00:02:34,467 --> 00:02:36,007
+Now freeze every price
+on a random Tuesday.
+
+61
+00:02:36,407 --> 00:02:38,807
+Whoever just raised prices
+yesterday locks in a fat windfall,
+
+62
+00:02:39,027 --> 00:02:41,467
+while whoever was scheduled to adjust
+tomorrow gets crushed underwater.
+
+63
+00:02:41,487 --> 00:02:43,827
+Store shelves empty, black markets erupt,
+
+64
+00:02:44,127 --> 00:02:47,227
+and the second controls lift, everyone
+hikes prices together to catch up.
+
+65
+00:02:48,700 --> 00:02:51,920
+By May nineteen ninety-three, Brazil's
+president was already burning through his
+
+66
+00:02:51,940 --> 00:02:53,660
+fourth finance minister in eight months.
+
+67
+00:02:54,080 --> 00:02:56,360
+That fourth pick was
+Fernando Henrique Cardoso,
+
+68
+00:02:56,380 --> 00:02:57,580
+who brought in a tight crew of economists:
+
+69
+00:02:58,140 --> 00:03:01,000
+Edmar Bacha, Persio
+Arida, Andre Lara Resende,
+
+70
+00:03:01,020 --> 00:03:02,780
+Gustavo Franco, and Pedro Malan.
+
+71
+00:03:02,800 --> 00:03:05,640
+Every previous team had started with
+a dramatic midnight price freeze.
+
+72
+00:03:05,660 --> 00:03:07,480
+Cardoso's team didn't.
+
+73
+00:03:07,680 --> 00:03:11,380
+Before they designed a single banknote,
+Edmar Bacha spotted a ticking time bomb
+
+74
+00:03:11,400 --> 00:03:13,000
+buried inside Brazil's federal budget.
+
+75
+00:03:13,300 --> 00:03:15,440
+On paper, Brazil's government
+didn't look wildly broke.
+
+76
+00:03:15,460 --> 00:03:18,020
+Official operational deficits
+sat below two percent of G-D-P.
+
+77
+00:03:18,480 --> 00:03:22,200
+Yet researcher Eduardo Guardia had just
+uncovered a shocking optical illusion that
+
+78
+00:03:22,220 --> 00:03:23,780
+economists still call the Guardia Effect.
+
+79
+00:03:24,160 --> 00:03:27,200
+Congress routinely approved federal
+spending worth roughly twenty-six percent of
+
+80
+00:03:27,220 --> 00:03:30,420
+G-D-P, even though tax revenues only
+brought in about seventeen percent.
+
+81
+00:03:30,440 --> 00:03:32,540
+That left a hidden nine percent hole!
+
+82
+00:03:32,920 --> 00:03:34,300
+How did the Treasury
+avoid instant collapse?
+
+83
+00:03:34,740 --> 00:03:36,440
+Because taxes were indexed
+daily to inflation,
+
+84
+00:03:36,900 --> 00:03:39,660
+while government spending bills
+sat fixed in paper Cruzeiros.
+
+85
+00:03:39,680 --> 00:03:41,220
+By the time ministries
+actually got their checks,
+
+86
+00:03:41,540 --> 00:03:44,740
+hyperinflation had melted away roughly
+forty percent of their real buying power!
+
+87
+00:03:44,760 --> 00:03:46,360
+Think about how lethal that trap was.
+
+88
+00:03:46,760 --> 00:03:49,480
+If Cardoso stopped inflation overnight
+without fixing the budget first,
+
+89
+00:03:49,780 --> 00:03:52,300
+that forty percent inflation
+haircut would vanish immediately.
+
+90
+00:03:52,680 --> 00:03:55,520
+Real government spending would snap
+back up, blow open a massive deficit,
+
+91
+00:03:55,900 --> 00:03:58,020
+and force the Central Bank straight
+back to the printing press.
+
+92
+00:03:58,460 --> 00:04:02,020
+So on December seventh, nineteen
+ninety-three, Cardoso announced Phase One in plain
+
+93
+00:04:02,040 --> 00:04:02,740
+daylight.
+
+94
+00:04:02,760 --> 00:04:03,920
+No midnight decrees.
+
+95
+00:04:03,940 --> 00:04:06,920
+His team passed a constitutional amendment
+creating the Emergency Social Fund,
+
+96
+00:04:07,100 --> 00:04:10,380
+or F-S-E, unlinking twenty percent of
+earmarked federal revenues so the Treasury
+
+97
+00:04:10,400 --> 00:04:13,560
+could actually balance the nineteen
+ninety-four budget before touching the currency.
+
+98
+00:04:15,233 --> 00:04:19,253
+With the fiscal hole plugged, Phase Two
+unleashed an idea Persio Arida and Andre
+
+99
+00:04:19,273 --> 00:04:22,133
+Lara Resende had first drafted
+back in nineteen eighty-four.
+
+100
+00:04:22,153 --> 00:04:24,093
+Every normal currency
+performs two jobs at once.
+
+101
+00:04:24,473 --> 00:04:27,473
+First, it's a unit of account, the ruler
+printed on price tags and pay stubs.
+
+102
+00:04:27,773 --> 00:04:30,773
+Second, it's a means of payment, the
+physical bills you hand across a counter.
+
+103
+00:04:31,293 --> 00:04:34,213
+Brazil's radical move under Law eight
+thousand eight hundred eighty was ripping
+
+104
+00:04:34,233 --> 00:04:35,413
+those two jobs apart.
+
+105
+00:04:35,953 --> 00:04:39,353
+On March first, nineteen ninety-four, the
+Central Bank launched the Unidade Real de
+
+106
+00:04:39,373 --> 00:04:41,513
+Valor, known across Brazil as the U-R-V.
+
+107
+00:04:41,753 --> 00:04:45,613
+Here's the twist: the U-R-V had
+zero paper bills and zero coins.
+
+108
+00:04:46,153 --> 00:04:47,273
+You couldn't withdraw one from an A-T-M.
+
+109
+00:04:47,833 --> 00:04:51,293
+Instead, the Central Bank published one
+official daily conversion rate between the
+
+110
+00:04:51,313 --> 00:04:54,333
+U-R-V and the old Cruzeiro, anchored
+roughly one-to-one with the U.S.
+
+111
+00:04:54,353 --> 00:04:54,913
+dollar.
+
+112
+00:04:54,933 --> 00:04:59,033
+On Day One, one U-R-V equaled six
+hundred forty-seven point five Cruzeiros.
+
+113
+00:04:59,053 --> 00:05:02,175
+Over the next four months, that daily
+rate climbed nonstop all the way to two
+
+114
+00:05:02,195 --> 00:05:04,853
+thousand seven hundred fifty
+Cruzeiros on June thirtieth,
+
+115
+00:05:04,873 --> 00:05:07,813
+a three hundred twenty-five percent
+jump in one hundred twenty-two days!
+
+116
+00:05:08,193 --> 00:05:10,633
+Yet look at the other half of
+the supermarket price sticker.
+
+117
+00:05:10,653 --> 00:05:12,593
+While the Cruzeiro price
+tag spun wild every morning,
+
+118
+00:05:12,833 --> 00:05:16,473
+the U-R-V price right beside it stayed
+dead still at one point zero zero.
+
+119
+00:05:16,493 --> 00:05:17,493
+Why was that pure genius?
+
+120
+00:05:18,073 --> 00:05:19,353
+Because nobody forced a price freeze!
+
+121
+00:05:19,833 --> 00:05:22,593
+Wages converted into U-R-Vs using
+their four-month real average,
+
+122
+00:05:22,613 --> 00:05:25,533
+avoiding the thirty percent peak-wage
+spike that blew up earlier plans.
+
+123
+00:05:25,973 --> 00:05:29,453
+Stores voluntarily printed dual tags:
+Cruzeiros for paying at checkout,
+
+124
+00:05:29,473 --> 00:05:30,933
+U-R-Vs for measuring real value.
+
+125
+00:05:31,213 --> 00:05:34,413
+Within weeks, shoppers stopped staring
+at four-digit Cruzeiro chaos and started
+
+126
+00:05:34,433 --> 00:05:35,773
+thinking in calm U-R-Vs.
+
+127
+00:05:36,113 --> 00:05:38,453
+All across Brazil, millions
+of staggered rents,
+
+128
+00:05:38,793 --> 00:05:42,593
+wages, and supply contracts synced onto
+the exact same daily clock while the dying
+
+129
+00:05:42,613 --> 00:05:44,853
+old bills absorbed every
+last drop of panic.
+
+130
+00:05:46,500 --> 00:05:50,000
+Put Brazil's two-track system in three
+dimensions and you can watch inertial
+
+131
+00:05:50,020 --> 00:05:51,380
+inflation run out of fuel.
+
+132
+00:05:51,800 --> 00:05:54,660
+On the left, old paper Cruzeiros
+climb faster every morning,
+
+133
+00:05:54,840 --> 00:05:58,420
+jumping from six hundred forty-seven to
+two thousand seven hundred fifty in four
+
+134
+00:05:58,440 --> 00:06:01,460
+months and soaking up every
+scrap of backward-looking panic.
+
+135
+00:06:01,940 --> 00:06:05,420
+On the right, the virtual U-R-V balance
+beam holds steady at one dollar,
+
+136
+00:06:05,440 --> 00:06:06,440
+locking wages,
+
+137
+00:06:06,700 --> 00:06:10,000
+rent, and groceries onto one shared
+clock without a single price freeze.
+
+138
+00:06:10,380 --> 00:06:12,360
+Now slide inside the Central Bank vault.
+
+139
+00:06:12,380 --> 00:06:14,480
+While families got comfortable
+reading U-R-V price tags,
+
+140
+00:06:14,500 --> 00:06:18,440
+Brazil built a forty-two point nine
+billion dollar foreign reserve war chest,
+
+141
+00:06:18,920 --> 00:06:21,760
+up from twenty-three point seven
+billion in nineteen ninety-two,
+
+142
+00:06:21,780 --> 00:06:25,220
+and shipped nine hundred forty million
+fresh banknotes plus six hundred eighty-eight
+
+143
+00:06:25,240 --> 00:06:26,380
+million coins nationwide.
+
+144
+00:06:27,120 --> 00:06:31,120
+On July first, two thousand seven hundred
+fifty dying Cruzeiros compressed cleanly
+
+145
+00:06:31,140 --> 00:06:32,320
+into one brand-new Real.
+
+146
+00:06:33,933 --> 00:06:37,253
+Turning an invisible accounting ruler
+into real pocket cash took an intense
+
+147
+00:06:37,273 --> 00:06:38,273
+logistical sprint.
+
+148
+00:06:38,573 --> 00:06:41,853
+Normally, designing and engraving a
+brand-new national currency takes two full
+
+149
+00:06:41,873 --> 00:06:42,693
+years.
+
+150
+00:06:42,713 --> 00:06:43,713
+Brazil had four months.
+
+151
+00:06:43,993 --> 00:06:45,953
+According to the Central Bank's
+official Real Plan archive,
+
+152
+00:06:46,353 --> 00:06:49,109
+Brazil's national mint adapted the graphic
+plate from an older nineteen eighty-nine
+
+153
+00:06:49,129 --> 00:06:51,033
+two-hundred Cruzados note to save time.
+
+154
+00:06:51,353 --> 00:06:53,233
+Because domestic presses
+couldn't print fast enough alone,
+
+155
+00:06:53,473 --> 00:06:55,713
+Brazil contracted partner
+security printers in Germany,
+
+156
+00:06:55,933 --> 00:06:58,133
+England, and France to
+help manufacture the five,
+
+157
+00:06:58,153 --> 00:06:59,233
+ten, and fifty Real bills.
+
+158
+00:06:59,253 --> 00:07:02,433
+Starting in April nineteen ninety-four,
+armored trucks and planes moved more than
+
+159
+00:07:02,453 --> 00:07:05,853
+nine hundred forty million banknotes and
+six hundred eighty-eight million coins into
+
+160
+00:07:05,873 --> 00:07:07,373
+bank vaults across the entire country.
+
+161
+00:07:07,893 --> 00:07:10,353
+Then came Friday, July
+first, nineteen ninety-four.
+
+162
+00:07:10,373 --> 00:07:13,473
+The U-R-V vanished as a virtual ruler and
+reappeared in wallets as the Brazilian
+
+163
+00:07:13,493 --> 00:07:17,653
+Real, locked at one Real for two thousand
+seven hundred fifty Cruzeiros Reais.
+
+164
+00:07:17,673 --> 00:07:20,993
+Law nine thousand sixty-nine also banned
+contract indexation shorter than twelve
+
+165
+00:07:21,013 --> 00:07:21,733
+months.
+
+166
+00:07:21,753 --> 00:07:24,802
+Now trace IBGE's official monthly
+consumer inflation line across nineteen
+
+167
+00:07:24,822 --> 00:07:25,173
+ninety-four.
+
+168
+00:07:25,193 --> 00:07:27,413
+January ran forty-one point three percent.
+
+169
+00:07:27,433 --> 00:07:28,953
+March hit forty-two point eight percent.
+
+170
+00:07:28,973 --> 00:07:30,553
+May climbed to forty-four percent.
+
+171
+00:07:30,573 --> 00:07:33,553
+June peaked at forty-seven point
+four percent in a single month!
+
+172
+00:07:33,933 --> 00:07:34,933
+Then July first hit.
+
+173
+00:07:35,113 --> 00:07:38,193
+July dropped straight to six point eight
+four percent from transition carryover.
+
+174
+00:07:38,213 --> 00:07:41,795
+By August nineteen ninety-four, monthly
+inflation plunged to one point eight six
+
+175
+00:07:41,815 --> 00:07:42,413
+percent!
+
+176
+00:07:42,433 --> 00:07:44,833
+That's a ninety-six percent
+collapse in sixty days!
+
+177
+00:07:45,373 --> 00:07:47,793
+Zoom out to full-year numbers
+and the cliff looks even crazier.
+
+178
+00:07:47,813 --> 00:07:51,052
+Annual consumer inflation crashed from
+two thousand four hundred seventy-seven
+
+179
+00:07:51,072 --> 00:07:54,428
+percent in nineteen ninety-three down to
+twenty-two point four percent in nineteen
+
+180
+00:07:54,448 --> 00:07:56,413
+ninety-five, nine point six
+percent in nineteen ninety-six,
+
+181
+00:07:56,433 --> 00:07:58,778
+and five point two percent
+in nineteen ninety-seven.
+
+182
+00:07:58,798 --> 00:07:59,513
+Shelves stayed full.
+
+183
+00:07:59,533 --> 00:08:00,573
+Banks stayed open.
+
+184
+00:08:01,313 --> 00:08:02,313
+Nobody's savings were seized.
+
+185
+00:08:02,893 --> 00:08:06,413
+Even the International Monetary Fund had
+sat on the sidelines back in ninety-three,
+
+186
+00:08:06,433 --> 00:08:10,913
+skeptical that a transparent voluntary
+plan could ever beat four-digit inflation.
+
+187
+00:08:12,600 --> 00:08:13,100
+Hold on.
+
+188
+00:08:13,120 --> 00:08:16,460
+Don't mistake the U-R-V for a
+magic wand with zero side effects.
+
+189
+00:08:16,740 --> 00:08:18,940
+Stabilizing a giant economy
+carries a steep bill,
+
+190
+00:08:18,960 --> 00:08:20,660
+and Brazil paid it in real time.
+
+191
+00:08:20,920 --> 00:08:23,180
+Backed by forty-two point nine
+billion dollars in reserves,
+
+192
+00:08:23,620 --> 00:08:26,080
+the new Real actually
+strengthened past one dollar,
+
+193
+00:08:26,100 --> 00:08:28,260
+trading near eighty-three
+cents per dollar early on.
+
+194
+00:08:28,540 --> 00:08:30,980
+To cool consumer booms and
+keep foreign cash flowing in,
+
+195
+00:08:31,200 --> 00:08:34,060
+the Central Bank held overnight
+Selic interest rates brutally high:
+
+196
+00:08:34,080 --> 00:08:37,663
+fifty-three point one percent in nineteen
+ninety-five and twenty-seven point four
+
+197
+00:08:37,683 --> 00:08:39,360
+percent in nineteen ninety-six.
+
+198
+00:08:39,380 --> 00:08:42,550
+Cheap imports flooded store shelves,
+flipping Brazil's trade balance from a ten
+
+199
+00:08:42,570 --> 00:08:45,860
+point four billion dollar surplus in
+nineteen ninety-four to a three point three
+
+200
+00:08:45,880 --> 00:08:48,080
+billion dollar deficit
+in nineteen ninety-five.
+
+201
+00:08:48,100 --> 00:08:51,960
+Then global storms rolled in: Mexico's
+peso crisis in nineteen ninety-five,
+
+202
+00:08:51,980 --> 00:08:55,140
+Asia in nineteen ninety-seven, and
+Russia's default in nineteen ninety-eight.
+
+203
+00:08:55,160 --> 00:08:58,500
+Defending that tight exchange-rate band
+cost Brazil more than forty-five billion
+
+204
+00:08:58,520 --> 00:09:01,320
+dollars in reserves in a
+single brutal half-year.
+
+205
+00:09:01,340 --> 00:09:04,300
+In January nineteen ninety-nine, the
+Central Bank made the toughest call of the
+
+206
+00:09:04,320 --> 00:09:04,820
+decade.
+
+207
+00:09:04,840 --> 00:09:08,000
+It let the Real float freely,
+adopted formal inflation targeting,
+
+208
+00:09:08,020 --> 00:09:09,840
+and anchored fiscal rules alongside it.
+
+209
+00:09:09,860 --> 00:09:12,200
+Economists call that trio
+the Macroeconomic Tripod,
+
+210
+00:09:12,600 --> 00:09:14,160
+and it saved the currency from collapse.
+
+211
+00:09:14,700 --> 00:09:17,380
+More than thirty years later, the
+Brazilian Real is still standing,
+
+212
+00:09:17,640 --> 00:09:21,060
+with annual inflation near four point
+three percent in twenty twenty-five instead of
+
+213
+00:09:21,080 --> 00:09:22,920
+two thousand four hundred
+seventy-seven percent.
+
+214
+00:09:22,940 --> 00:09:25,160
+That's the lasting lesson
+of Brazil's ghost currency.
+
+215
+00:09:25,740 --> 00:09:27,120
+The U-R-V didn't cheat fiscal math.
+
+216
+00:09:27,460 --> 00:09:30,860
+It solved a massive coordination trap,
+letting one hundred fifty million people
+
+217
+00:09:30,880 --> 00:09:33,560
+agree on stable prices before
+handing them fresh paper.
+
+218
+00:09:33,920 --> 00:09:37,660
+Next episode, we audit a public company's
+ten-K hiding a billion-dollar engine in
+
+219
+00:09:37,680 --> 00:09:38,120
+plain sight.
+
+220
+00:09:38,140 --> 00:09:40,320
+Subscribe if you like your
+economics with receipts.

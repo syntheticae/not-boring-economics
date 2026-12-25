@@ -326,7 +326,7 @@ export const VerticalFullBleedBroll: React.FC<{
         <div
           style={{
             position: "absolute",
-            left: SAFE_9X16.left + 38,
+            left: SAFE_9X16.left + 44,
             top: 304,
             display: "inline-flex",
             alignItems: "center",
@@ -363,9 +363,9 @@ export const VerticalFullBleedBroll: React.FC<{
         <div
           style={{
             position: "absolute",
-            left: SAFE_9X16.left + 38,
+            left: SAFE_9X16.left + 44,
             top: headlineTop,
-            width: SAFE_9X16.width - 76,
+            width: SAFE_9X16.width - 88,
             transform: `translateY(${(1 - enter) * 20}px)`,
             opacity: Math.max(0.92, Math.min(1, enter * 1.65)),
           }}
@@ -374,12 +374,13 @@ export const VerticalFullBleedBroll: React.FC<{
             <div
               style={{
                 fontFamily: NBE_FONTS.serif,
-                fontSize: 72,
+                fontSize: 70,
                 fontWeight: 900,
                 color: "#FFFFFF",
                 lineHeight: 0.98,
                 letterSpacing: -2,
                 textShadow: "0 8px 28px rgba(17,19,22,0.72)",
+                paddingLeft: 8,
               }}
             >
               <RedPenWrap
@@ -406,7 +407,7 @@ export const VerticalFullBleedBroll: React.FC<{
                 borderLeft: "6px solid #D7261E",
                 padding: "6px 18px",
                 display: "inline-block",
-                maxWidth: SAFE_9X16.width - 76,
+                maxWidth: SAFE_9X16.width - 88,
                 lineHeight: 0.95,
                 transform: "rotate(-1deg)",
                 transformOrigin: "left center",

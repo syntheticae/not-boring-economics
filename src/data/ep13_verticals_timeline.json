@@ -1,0 +1,2121 @@
+{
+  "episode": "ep13",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "verticals": [
+    {
+      "id": "teaser1",
+      "compId": "Ep13Teaser1Vertical",
+      "title": "Brazil Beat 2,477% Inflation With Zero Bills",
+      "voSrc": "audio/ep13/vertical/ep13_teaser1_vo.mp3",
+      "bgmSrc": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "voDurationSec": 35.827,
+      "durationFrames": 1105,
+      "durationSec": 36.833,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.2,
+      "maxBeatSec": 13.53,
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 344,
+          "durationFrames": 344,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 86
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 86,
+              "durationFrames": 86
+            },
+            {
+              "id": "b01_hook_s03",
+              "startFrame": 172,
+              "durationFrames": 84
+            },
+            {
+              "id": "b01_hook_s04",
+              "startFrame": 256,
+              "durationFrames": 88
+            }
+          ]
+        },
+        {
+          "id": "b02_mechanism",
+          "role": "mechanism",
+          "startFrame": 344,
+          "endFrame": 750,
+          "durationFrames": 406,
+          "subBeats": [
+            {
+              "id": "b02_mechanism_s01",
+              "startFrame": 0,
+              "durationFrames": 81
+            },
+            {
+              "id": "b02_mechanism_s02",
+              "startFrame": 81,
+              "durationFrames": 87
+            },
+            {
+              "id": "b02_mechanism_s03",
+              "startFrame": 168,
+              "durationFrames": 76
+            },
+            {
+              "id": "b02_mechanism_s04",
+              "startFrame": 244,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_mechanism_s05",
+              "startFrame": 319,
+              "durationFrames": 87
+            }
+          ]
+        },
+        {
+          "id": "b03_cliff",
+          "role": "cliff",
+          "startFrame": 750,
+          "endFrame": 995,
+          "durationFrames": 245,
+          "subBeats": [
+            {
+              "id": "b03_cliff_s01",
+              "startFrame": 0,
+              "durationFrames": 82
+            },
+            {
+              "id": "b03_cliff_s02",
+              "startFrame": 82,
+              "durationFrames": 81
+            },
+            {
+              "id": "b03_cliff_s03",
+              "startFrame": 163,
+              "durationFrames": 82
+            }
+          ]
+        },
+        {
+          "id": "b04_cta",
+          "role": "cta",
+          "startFrame": 995,
+          "endFrame": 1105,
+          "durationFrames": 110,
+          "subBeats": [
+            {
+              "id": "b04_cta_s01",
+              "startFrame": 0,
+              "durationFrames": 110
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "In",
+          "startSec": 0.0,
+          "endSec": 0.04
+        },
+        {
+          "word": "nineteen",
+          "startSec": 0.04,
+          "endSec": 0.334
+        },
+        {
+          "word": "ninety-three,",
+          "startSec": 0.334,
+          "endSec": 0.82
+        },
+        {
+          "word": "Brazil's",
+          "startSec": 0.82,
+          "endSec": 1.16
+        },
+        {
+          "word": "inflation",
+          "startSec": 1.16,
+          "endSec": 1.26
+        },
+        {
+          "word": "hit",
+          "startSec": 1.26,
+          "endSec": 1.74
+        },
+        {
+          "word": "two",
+          "startSec": 1.74,
+          "endSec": 1.905
+        },
+        {
+          "word": "thousand",
+          "startSec": 1.905,
+          "endSec": 2.344
+        },
+        {
+          "word": "four",
+          "startSec": 2.344,
+          "endSec": 2.563
+        },
+        {
+          "word": "hundred",
+          "startSec": 2.563,
+          "endSec": 2.947
+        },
+        {
+          "word": "seventy-seven",
+          "startSec": 2.947,
+          "endSec": 3.605
+        },
+        {
+          "word": "percent.",
+          "startSec": 3.605,
+          "endSec": 4.22
+        },
+        {
+          "word": "Store",
+          "startSec": 4.22,
+          "endSec": 4.56
+        },
+        {
+          "word": "clerks",
+          "startSec": 4.56,
+          "endSec": 4.72
+        },
+        {
+          "word": "chased",
+          "startSec": 4.72,
+          "endSec": 5.02
+        },
+        {
+          "word": "shoppers",
+          "startSec": 5.02,
+          "endSec": 5.44
+        },
+        {
+          "word": "down",
+          "startSec": 5.44,
+          "endSec": 5.66
+        },
+        {
+          "word": "aisles",
+          "startSec": 5.66,
+          "endSec": 5.98
+        },
+        {
+          "word": "with",
+          "startSec": 5.98,
+          "endSec": 6.08
+        },
+        {
+          "word": "sticker",
+          "startSec": 6.08,
+          "endSec": 6.32
+        },
+        {
+          "word": "guns",
+          "startSec": 6.32,
+          "endSec": 6.62
+        },
+        {
+          "word": "changing",
+          "startSec": 6.66,
+          "endSec": 6.9
+        },
+        {
+          "word": "milk",
+          "startSec": 6.9,
+          "endSec": 7.18
+        },
+        {
+          "word": "prices",
+          "startSec": 7.18,
+          "endSec": 7.44
+        },
+        {
+          "word": "twice",
+          "startSec": 7.44,
+          "endSec": 7.82
+        },
+        {
+          "word": "before",
+          "startSec": 7.82,
+          "endSec": 8.1
+        },
+        {
+          "word": "lunch.",
+          "startSec": 8.1,
+          "endSec": 8.54
+        },
+        {
+          "word": "Six",
+          "startSec": 8.9,
+          "endSec": 8.98
+        },
+        {
+          "word": "emergency",
+          "startSec": 8.98,
+          "endSec": 9.32
+        },
+        {
+          "word": "price",
+          "startSec": 9.32,
+          "endSec": 9.86
+        },
+        {
+          "word": "freezes",
+          "startSec": 9.86,
+          "endSec": 10.1
+        },
+        {
+          "word": "had",
+          "startSec": 10.1,
+          "endSec": 10.3
+        },
+        {
+          "word": "already",
+          "startSec": 10.3,
+          "endSec": 10.5
+        },
+        {
+          "word": "crashed",
+          "startSec": 10.5,
+          "endSec": 10.78
+        },
+        {
+          "word": "and",
+          "startSec": 10.78,
+          "endSec": 11.0
+        },
+        {
+          "word": "burned.",
+          "startSec": 11.0,
+          "endSec": 11.14
+        },
+        {
+          "word": "So",
+          "startSec": 11.48,
+          "endSec": 11.58
+        },
+        {
+          "word": "four",
+          "startSec": 11.58,
+          "endSec": 11.8
+        },
+        {
+          "word": "economists",
+          "startSec": 11.8,
+          "endSec": 12.18
+        },
+        {
+          "word": "invented",
+          "startSec": 12.18,
+          "endSec": 12.56
+        },
+        {
+          "word": "a",
+          "startSec": 12.56,
+          "endSec": 12.78
+        },
+        {
+          "word": "virtual",
+          "startSec": 12.78,
+          "endSec": 13.12
+        },
+        {
+          "word": "currency",
+          "startSec": 13.12,
+          "endSec": 13.72
+        },
+        {
+          "word": "with",
+          "startSec": 13.72,
+          "endSec": 13.98
+        },
+        {
+          "word": "zero",
+          "startSec": 13.98,
+          "endSec": 14.22
+        },
+        {
+          "word": "paper",
+          "startSec": 14.22,
+          "endSec": 14.38
+        },
+        {
+          "word": "bills",
+          "startSec": 14.38,
+          "endSec": 14.7
+        },
+        {
+          "word": "and",
+          "startSec": 14.7,
+          "endSec": 14.88
+        },
+        {
+          "word": "zero",
+          "startSec": 14.88,
+          "endSec": 15.16
+        },
+        {
+          "word": "coins,",
+          "startSec": 15.16,
+          "endSec": 15.42
+        },
+        {
+          "word": "called",
+          "startSec": 15.62,
+          "endSec": 15.72
+        },
+        {
+          "word": "the",
+          "startSec": 15.72,
+          "endSec": 15.9
+        },
+        {
+          "word": "U-R-V.",
+          "startSec": 15.9,
+          "endSec": 16.38
+        },
+        {
+          "word": "For",
+          "startSec": 16.62,
+          "endSec": 16.7
+        },
+        {
+          "word": "four",
+          "startSec": 16.7,
+          "endSec": 16.88
+        },
+        {
+          "word": "months,",
+          "startSec": 16.88,
+          "endSec": 17.06
+        },
+        {
+          "word": "stores",
+          "startSec": 17.26,
+          "endSec": 17.32
+        },
+        {
+          "word": "posted",
+          "startSec": 17.32,
+          "endSec": 17.74
+        },
+        {
+          "word": "two",
+          "startSec": 17.74,
+          "endSec": 17.96
+        },
+        {
+          "word": "tags:",
+          "startSec": 17.96,
+          "endSec": 18.26
+        },
+        {
+          "word": "dying",
+          "startSec": 18.7,
+          "endSec": 18.74
+        },
+        {
+          "word": "Cruzeiros",
+          "startSec": 18.74,
+          "endSec": 19.06
+        },
+        {
+          "word": "spinning",
+          "startSec": 19.06,
+          "endSec": 19.44
+        },
+        {
+          "word": "from",
+          "startSec": 19.44,
+          "endSec": 19.66
+        },
+        {
+          "word": "six",
+          "startSec": 19.66,
+          "endSec": 19.753
+        },
+        {
+          "word": "hundred",
+          "startSec": 19.753,
+          "endSec": 19.97
+        },
+        {
+          "word": "forty-seven",
+          "startSec": 19.97,
+          "endSec": 20.28
+        },
+        {
+          "word": "to",
+          "startSec": 20.28,
+          "endSec": 20.66
+        },
+        {
+          "word": "two",
+          "startSec": 20.66,
+          "endSec": 20.803
+        },
+        {
+          "word": "thousand",
+          "startSec": 20.803,
+          "endSec": 21.185
+        },
+        {
+          "word": "seven",
+          "startSec": 21.185,
+          "endSec": 21.423
+        },
+        {
+          "word": "hundred",
+          "startSec": 21.423,
+          "endSec": 21.757
+        },
+        {
+          "word": "fifty,",
+          "startSec": 21.757,
+          "endSec": 22.1
+        },
+        {
+          "word": "right",
+          "startSec": 22.1,
+          "endSec": 22.16
+        },
+        {
+          "word": "beside",
+          "startSec": 22.16,
+          "endSec": 22.36
+        },
+        {
+          "word": "a",
+          "startSec": 22.36,
+          "endSec": 22.62
+        },
+        {
+          "word": "calm",
+          "startSec": 22.62,
+          "endSec": 22.92
+        },
+        {
+          "word": "U-R-V",
+          "startSec": 22.92,
+          "endSec": 23.64
+        },
+        {
+          "word": "tag",
+          "startSec": 23.64,
+          "endSec": 23.88
+        },
+        {
+          "word": "that",
+          "startSec": 23.88,
+          "endSec": 24.1
+        },
+        {
+          "word": "never",
+          "startSec": 24.1,
+          "endSec": 24.4
+        },
+        {
+          "word": "budged.",
+          "startSec": 24.4,
+          "endSec": 24.84
+        },
+        {
+          "word": "On",
+          "startSec": 25.0,
+          "endSec": 25.1
+        },
+        {
+          "word": "July",
+          "startSec": 25.1,
+          "endSec": 25.18
+        },
+        {
+          "word": "first,",
+          "startSec": 25.18,
+          "endSec": 25.459
+        },
+        {
+          "word": "nineteen",
+          "startSec": 25.459,
+          "endSec": 25.768
+        },
+        {
+          "word": "ninety-four,",
+          "startSec": 25.768,
+          "endSec": 26.24
+        },
+        {
+          "word": "that",
+          "startSec": 26.24,
+          "endSec": 26.38
+        },
+        {
+          "word": "virtual",
+          "startSec": 26.38,
+          "endSec": 26.66
+        },
+        {
+          "word": "ruler",
+          "startSec": 26.66,
+          "endSec": 27.18
+        },
+        {
+          "word": "became",
+          "startSec": 27.18,
+          "endSec": 27.56
+        },
+        {
+          "word": "real",
+          "startSec": 27.56,
+          "endSec": 27.86
+        },
+        {
+          "word": "cash.",
+          "startSec": 27.86,
+          "endSec": 28.2
+        },
+        {
+          "word": "Monthly",
+          "startSec": 28.2,
+          "endSec": 28.84
+        },
+        {
+          "word": "inflation",
+          "startSec": 28.84,
+          "endSec": 28.98
+        },
+        {
+          "word": "plunged",
+          "startSec": 28.98,
+          "endSec": 29.4
+        },
+        {
+          "word": "from",
+          "startSec": 29.4,
+          "endSec": 29.64
+        },
+        {
+          "word": "forty-seven",
+          "startSec": 29.64,
+          "endSec": 30.134
+        },
+        {
+          "word": "percent",
+          "startSec": 30.134,
+          "endSec": 30.48
+        },
+        {
+          "word": "down",
+          "startSec": 30.48,
+          "endSec": 30.66
+        },
+        {
+          "word": "to",
+          "startSec": 30.66,
+          "endSec": 30.8
+        },
+        {
+          "word": "under",
+          "startSec": 30.8,
+          "endSec": 30.96
+        },
+        {
+          "word": "two",
+          "startSec": 30.96,
+          "endSec": 31.17
+        },
+        {
+          "word": "percent",
+          "startSec": 31.17,
+          "endSec": 31.66
+        },
+        {
+          "word": "in",
+          "startSec": 31.66,
+          "endSec": 31.84
+        },
+        {
+          "word": "sixty",
+          "startSec": 31.84,
+          "endSec": 32.12
+        },
+        {
+          "word": "days!",
+          "startSec": 32.12,
+          "endSec": 32.62
+        },
+        {
+          "word": "Full",
+          "startSec": 33.16,
+          "endSec": 33.2
+        },
+        {
+          "word": "forensic",
+          "startSec": 33.16,
+          "endSec": 33.38
+        },
+        {
+          "word": "breakdown",
+          "startSec": 33.38,
+          "endSec": 33.66
+        },
+        {
+          "word": "of",
+          "startSec": 33.66,
+          "endSec": 33.92
+        },
+        {
+          "word": "Brazil's",
+          "startSec": 33.92,
+          "endSec": 34.26
+        },
+        {
+          "word": "ghost",
+          "startSec": 34.26,
+          "endSec": 34.36
+        },
+        {
+          "word": "currency,",
+          "startSec": 34.36,
+          "endSec": 34.74
+        },
+        {
+          "word": "link",
+          "startSec": 34.98,
+          "endSec": 35.08
+        },
+        {
+          "word": "pinned",
+          "startSec": 35.08,
+          "endSec": 35.24
+        },
+        {
+          "word": "below.",
+          "startSec": 35.08,
+          "endSec": 35.52
+        }
+      ]
+    },
+    {
+      "id": "short1",
+      "compId": "Ep13Short1Vertical",
+      "title": "Why Brazil Froze 80% of Bank Accounts Overnight",
+      "voSrc": "audio/ep13/vertical/ep13_short1_vo.mp3",
+      "bgmSrc": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "voDurationSec": 36.944,
+      "durationFrames": 1139,
+      "durationSec": 37.967,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.18,
+      "maxBeatSec": 15.83,
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 253,
+          "durationFrames": 253,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 84
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 84,
+              "durationFrames": 85
+            },
+            {
+              "id": "b01_hook_s03",
+              "startFrame": 169,
+              "durationFrames": 84
+            }
+          ]
+        },
+        {
+          "id": "b02_shock",
+          "role": "shock",
+          "startFrame": 253,
+          "endFrame": 664,
+          "durationFrames": 411,
+          "subBeats": [
+            {
+              "id": "b02_shock_s01",
+              "startFrame": 0,
+              "durationFrames": 82
+            },
+            {
+              "id": "b02_shock_s02",
+              "startFrame": 82,
+              "durationFrames": 82
+            },
+            {
+              "id": "b02_shock_s03",
+              "startFrame": 164,
+              "durationFrames": 76
+            },
+            {
+              "id": "b02_shock_s04",
+              "startFrame": 240,
+              "durationFrames": 83
+            },
+            {
+              "id": "b02_shock_s05",
+              "startFrame": 323,
+              "durationFrames": 88
+            }
+          ]
+        },
+        {
+          "id": "b03_aftermath",
+          "role": "aftermath",
+          "startFrame": 664,
+          "endFrame": 1139,
+          "durationFrames": 475,
+          "subBeats": [
+            {
+              "id": "b03_aftermath_s01",
+              "startFrame": 0,
+              "durationFrames": 79
+            },
+            {
+              "id": "b03_aftermath_s02",
+              "startFrame": 79,
+              "durationFrames": 79
+            },
+            {
+              "id": "b03_aftermath_s03",
+              "startFrame": 158,
+              "durationFrames": 80
+            },
+            {
+              "id": "b03_aftermath_s04",
+              "startFrame": 238,
+              "durationFrames": 79
+            },
+            {
+              "id": "b03_aftermath_s05",
+              "startFrame": 317,
+              "durationFrames": 79
+            },
+            {
+              "id": "b03_aftermath_s06",
+              "startFrame": 396,
+              "durationFrames": 79
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Imagine",
+          "startSec": 0.0,
+          "endSec": 0.26
+        },
+        {
+          "word": "waking",
+          "startSec": 0.26,
+          "endSec": 0.46
+        },
+        {
+          "word": "up",
+          "startSec": 0.46,
+          "endSec": 0.74
+        },
+        {
+          "word": "on",
+          "startSec": 0.74,
+          "endSec": 0.84
+        },
+        {
+          "word": "a",
+          "startSec": 0.84,
+          "endSec": 0.9
+        },
+        {
+          "word": "Friday",
+          "startSec": 0.9,
+          "endSec": 1.06
+        },
+        {
+          "word": "morning",
+          "startSec": 1.06,
+          "endSec": 1.32
+        },
+        {
+          "word": "and",
+          "startSec": 1.32,
+          "endSec": 1.56
+        },
+        {
+          "word": "discovering",
+          "startSec": 1.56,
+          "endSec": 1.94
+        },
+        {
+          "word": "the",
+          "startSec": 1.94,
+          "endSec": 2.1
+        },
+        {
+          "word": "government",
+          "startSec": 2.1,
+          "endSec": 2.34
+        },
+        {
+          "word": "just",
+          "startSec": 2.34,
+          "endSec": 2.56
+        },
+        {
+          "word": "locked",
+          "startSec": 2.56,
+          "endSec": 2.78
+        },
+        {
+          "word": "eighty",
+          "startSec": 2.78,
+          "endSec": 3.214
+        },
+        {
+          "word": "percent",
+          "startSec": 3.214,
+          "endSec": 3.72
+        },
+        {
+          "word": "of",
+          "startSec": 3.72,
+          "endSec": 3.92
+        },
+        {
+          "word": "your",
+          "startSec": 3.92,
+          "endSec": 4.0
+        },
+        {
+          "word": "bank",
+          "startSec": 4.0,
+          "endSec": 4.12
+        },
+        {
+          "word": "savings",
+          "startSec": 4.12,
+          "endSec": 4.42
+        },
+        {
+          "word": "for",
+          "startSec": 4.42,
+          "endSec": 4.78
+        },
+        {
+          "word": "eighteen",
+          "startSec": 4.78,
+          "endSec": 4.98
+        },
+        {
+          "word": "months!",
+          "startSec": 4.98,
+          "endSec": 5.28
+        },
+        {
+          "word": "That",
+          "startSec": 5.7,
+          "endSec": 5.74
+        },
+        {
+          "word": "actually",
+          "startSec": 5.72,
+          "endSec": 6.04
+        },
+        {
+          "word": "happened",
+          "startSec": 6.04,
+          "endSec": 6.34
+        },
+        {
+          "word": "in",
+          "startSec": 6.34,
+          "endSec": 6.46
+        },
+        {
+          "word": "Brazil",
+          "startSec": 6.46,
+          "endSec": 6.56
+        },
+        {
+          "word": "on",
+          "startSec": 6.56,
+          "endSec": 6.88
+        },
+        {
+          "word": "March",
+          "startSec": 6.88,
+          "endSec": 7.06
+        },
+        {
+          "word": "sixteenth,",
+          "startSec": 7.06,
+          "endSec": 7.578
+        },
+        {
+          "word": "nineteen",
+          "startSec": 7.578,
+          "endSec": 7.948
+        },
+        {
+          "word": "ninety.",
+          "startSec": 7.948,
+          "endSec": 8.42
+        },
+        {
+          "word": "Monthly",
+          "startSec": 8.42,
+          "endSec": 8.6
+        },
+        {
+          "word": "inflation",
+          "startSec": 8.6,
+          "endSec": 9.0
+        },
+        {
+          "word": "had",
+          "startSec": 9.0,
+          "endSec": 9.18
+        },
+        {
+          "word": "just",
+          "startSec": 9.18,
+          "endSec": 9.32
+        },
+        {
+          "word": "hit",
+          "startSec": 9.32,
+          "endSec": 9.48
+        },
+        {
+          "word": "an",
+          "startSec": 9.48,
+          "endSec": 9.6
+        },
+        {
+          "word": "all-time",
+          "startSec": 9.6,
+          "endSec": 10.1
+        },
+        {
+          "word": "record",
+          "startSec": 10.1,
+          "endSec": 10.44
+        },
+        {
+          "word": "of",
+          "startSec": 10.44,
+          "endSec": 10.78
+        },
+        {
+          "word": "eighty-two",
+          "startSec": 10.78,
+          "endSec": 11.285
+        },
+        {
+          "word": "point",
+          "startSec": 11.285,
+          "endSec": 11.566
+        },
+        {
+          "word": "four",
+          "startSec": 11.566,
+          "endSec": 11.791
+        },
+        {
+          "word": "percent.",
+          "startSec": 11.791,
+          "endSec": 12.42
+        },
+        {
+          "word": "President",
+          "startSec": 12.42,
+          "endSec": 12.74
+        },
+        {
+          "word": "Fernando",
+          "startSec": 12.74,
+          "endSec": 13.04
+        },
+        {
+          "word": "Collor",
+          "startSec": 13.04,
+          "endSec": 13.46
+        },
+        {
+          "word": "froze",
+          "startSec": 13.46,
+          "endSec": 13.64
+        },
+        {
+          "word": "roughly",
+          "startSec": 13.64,
+          "endSec": 13.96
+        },
+        {
+          "word": "three-quarters",
+          "startSec": 13.96,
+          "endSec": 14.76
+        },
+        {
+          "word": "of",
+          "startSec": 14.76,
+          "endSec": 14.96
+        },
+        {
+          "word": "Brazil's",
+          "startSec": 14.96,
+          "endSec": 15.28
+        },
+        {
+          "word": "entire",
+          "startSec": 15.28,
+          "endSec": 15.54
+        },
+        {
+          "word": "money",
+          "startSec": 15.54,
+          "endSec": 15.84
+        },
+        {
+          "word": "supply",
+          "startSec": 15.84,
+          "endSec": 16.1
+        },
+        {
+          "word": "overnight,",
+          "startSec": 16.1,
+          "endSec": 16.42
+        },
+        {
+          "word": "capping",
+          "startSec": 16.86,
+          "endSec": 17.0
+        },
+        {
+          "word": "bank",
+          "startSec": 17.0,
+          "endSec": 17.14
+        },
+        {
+          "word": "withdrawals",
+          "startSec": 17.14,
+          "endSec": 17.38
+        },
+        {
+          "word": "at",
+          "startSec": 17.38,
+          "endSec": 17.66
+        },
+        {
+          "word": "fifty",
+          "startSec": 17.66,
+          "endSec": 17.937
+        },
+        {
+          "word": "thousand",
+          "startSec": 17.937,
+          "endSec": 18.38
+        },
+        {
+          "word": "Cruzados",
+          "startSec": 18.38,
+          "endSec": 18.74
+        },
+        {
+          "word": "Novos.",
+          "startSec": 18.74,
+          "endSec": 19.2
+        },
+        {
+          "word": "Families",
+          "startSec": 19.52,
+          "endSec": 19.56
+        },
+        {
+          "word": "couldn't",
+          "startSec": 19.52,
+          "endSec": 19.84
+        },
+        {
+          "word": "pay",
+          "startSec": 19.84,
+          "endSec": 19.96
+        },
+        {
+          "word": "rent.",
+          "startSec": 19.96,
+          "endSec": 20.16
+        },
+        {
+          "word": "Factories",
+          "startSec": 20.74,
+          "endSec": 20.78
+        },
+        {
+          "word": "couldn't",
+          "startSec": 20.74,
+          "endSec": 21.2
+        },
+        {
+          "word": "make",
+          "startSec": 21.2,
+          "endSec": 21.32
+        },
+        {
+          "word": "payroll.",
+          "startSec": 21.32,
+          "endSec": 21.58
+        },
+        {
+          "word": "According",
+          "startSec": 22.12,
+          "endSec": 22.16
+        },
+        {
+          "word": "to",
+          "startSec": 22.12,
+          "endSec": 22.28
+        },
+        {
+          "word": "Central",
+          "startSec": 22.28,
+          "endSec": 22.42
+        },
+        {
+          "word": "Bank",
+          "startSec": 22.42,
+          "endSec": 22.64
+        },
+        {
+          "word": "records,",
+          "startSec": 22.64,
+          "endSec": 22.94
+        },
+        {
+          "word": "Brazil's",
+          "startSec": 23.26,
+          "endSec": 23.38
+        },
+        {
+          "word": "economy",
+          "startSec": 23.38,
+          "endSec": 23.64
+        },
+        {
+          "word": "plunged",
+          "startSec": 23.64,
+          "endSec": 23.9
+        },
+        {
+          "word": "four",
+          "startSec": 23.9,
+          "endSec": 24.14
+        },
+        {
+          "word": "point",
+          "startSec": 24.14,
+          "endSec": 24.44
+        },
+        {
+          "word": "three",
+          "startSec": 24.44,
+          "endSec": 24.74
+        },
+        {
+          "word": "five",
+          "startSec": 24.74,
+          "endSec": 24.98
+        },
+        {
+          "word": "percent",
+          "startSec": 24.98,
+          "endSec": 25.4
+        },
+        {
+          "word": "that",
+          "startSec": 25.4,
+          "endSec": 25.58
+        },
+        {
+          "word": "year,",
+          "startSec": 25.58,
+          "endSec": 25.76
+        },
+        {
+          "word": "its",
+          "startSec": 25.88,
+          "endSec": 25.98
+        },
+        {
+          "word": "deepest",
+          "startSec": 25.98,
+          "endSec": 26.24
+        },
+        {
+          "word": "modern",
+          "startSec": 26.24,
+          "endSec": 26.58
+        },
+        {
+          "word": "recession,",
+          "startSec": 26.58,
+          "endSec": 26.86
+        },
+        {
+          "word": "and",
+          "startSec": 27.2,
+          "endSec": 27.32
+        },
+        {
+          "word": "hyperinflation",
+          "startSec": 27.32,
+          "endSec": 27.9
+        },
+        {
+          "word": "roared",
+          "startSec": 27.9,
+          "endSec": 28.32
+        },
+        {
+          "word": "straight",
+          "startSec": 28.32,
+          "endSec": 28.8
+        },
+        {
+          "word": "back",
+          "startSec": 28.8,
+          "endSec": 29.0
+        },
+        {
+          "word": "to",
+          "startSec": 29.0,
+          "endSec": 29.16
+        },
+        {
+          "word": "two",
+          "startSec": 29.16,
+          "endSec": 29.299
+        },
+        {
+          "word": "thousand",
+          "startSec": 29.299,
+          "endSec": 29.67
+        },
+        {
+          "word": "four",
+          "startSec": 29.67,
+          "endSec": 29.855
+        },
+        {
+          "word": "hundred",
+          "startSec": 29.855,
+          "endSec": 30.18
+        },
+        {
+          "word": "seventy-seven",
+          "startSec": 30.18,
+          "endSec": 30.736
+        },
+        {
+          "word": "percent",
+          "startSec": 30.736,
+          "endSec": 31.06
+        },
+        {
+          "word": "by",
+          "startSec": 31.06,
+          "endSec": 31.24
+        },
+        {
+          "word": "nineteen",
+          "startSec": 31.24,
+          "endSec": 31.571
+        },
+        {
+          "word": "ninety-three!",
+          "startSec": 31.571,
+          "endSec": 32.2
+        },
+        {
+          "word": "That",
+          "startSec": 32.2,
+          "endSec": 32.24
+        },
+        {
+          "word": "disaster",
+          "startSec": 32.22,
+          "endSec": 32.46
+        },
+        {
+          "word": "taught",
+          "startSec": 32.46,
+          "endSec": 32.86
+        },
+        {
+          "word": "Brazil",
+          "startSec": 32.86,
+          "endSec": 33.1
+        },
+        {
+          "word": "a",
+          "startSec": 33.1,
+          "endSec": 33.38
+        },
+        {
+          "word": "priceless",
+          "startSec": 33.38,
+          "endSec": 33.6
+        },
+        {
+          "word": "lesson:",
+          "startSec": 33.6,
+          "endSec": 34.12
+        },
+        {
+          "word": "you",
+          "startSec": 34.38,
+          "endSec": 34.42
+        },
+        {
+          "word": "can't",
+          "startSec": 34.4,
+          "endSec": 34.68
+        },
+        {
+          "word": "beat",
+          "startSec": 34.68,
+          "endSec": 34.78
+        },
+        {
+          "word": "inflation",
+          "startSec": 34.78,
+          "endSec": 35.08
+        },
+        {
+          "word": "by",
+          "startSec": 35.08,
+          "endSec": 35.54
+        },
+        {
+          "word": "confiscating",
+          "startSec": 35.54,
+          "endSec": 36.18
+        },
+        {
+          "word": "trust.",
+          "startSec": 36.18,
+          "endSec": 36.44
+        }
+      ]
+    },
+    {
+      "id": "short2",
+      "compId": "Ep13Short2Vertical",
+      "title": "How 4 Months of Fake Money Killed Hyperinflation",
+      "voSrc": "audio/ep13/vertical/ep13_short2_vo.mp3",
+      "bgmSrc": "audio/nbe_grooves/bgm_groove_float.mp3",
+      "voDurationSec": 34.888,
+      "durationFrames": 1077,
+      "durationSec": 35.9,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.2,
+      "maxBeatSec": 15.83,
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 228,
+          "durationFrames": 228,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 76
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 76,
+              "durationFrames": 76
+            },
+            {
+              "id": "b01_hook_s03",
+              "startFrame": 152,
+              "durationFrames": 76
+            }
+          ]
+        },
+        {
+          "id": "b02_urv_split",
+          "role": "urv_split",
+          "startFrame": 228,
+          "endFrame": 703,
+          "durationFrames": 475,
+          "subBeats": [
+            {
+              "id": "b02_urv_split_s01",
+              "startFrame": 0,
+              "durationFrames": 98
+            },
+            {
+              "id": "b02_urv_split_s02",
+              "startFrame": 98,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_urv_split_s03",
+              "startFrame": 173,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_urv_split_s04",
+              "startFrame": 248,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_urv_split_s05",
+              "startFrame": 323,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_urv_split_s06",
+              "startFrame": 398,
+              "durationFrames": 77
+            }
+          ]
+        },
+        {
+          "id": "b03_swap",
+          "role": "swap",
+          "startFrame": 703,
+          "endFrame": 1077,
+          "durationFrames": 374,
+          "subBeats": [
+            {
+              "id": "b03_swap_s01",
+              "startFrame": 0,
+              "durationFrames": 94
+            },
+            {
+              "id": "b03_swap_s02",
+              "startFrame": 94,
+              "durationFrames": 99
+            },
+            {
+              "id": "b03_swap_s03",
+              "startFrame": 193,
+              "durationFrames": 87
+            },
+            {
+              "id": "b03_swap_s04",
+              "startFrame": 280,
+              "durationFrames": 94
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "How",
+          "startSec": 0.0,
+          "endSec": 0.14
+        },
+        {
+          "word": "do",
+          "startSec": 0.14,
+          "endSec": 0.22
+        },
+        {
+          "word": "you",
+          "startSec": 0.22,
+          "endSec": 0.28
+        },
+        {
+          "word": "stop",
+          "startSec": 0.28,
+          "endSec": 0.46
+        },
+        {
+          "word": "four",
+          "startSec": 0.46,
+          "endSec": 0.695
+        },
+        {
+          "word": "thousand",
+          "startSec": 0.695,
+          "endSec": 1.164
+        },
+        {
+          "word": "nine",
+          "startSec": 1.164,
+          "endSec": 1.399
+        },
+        {
+          "word": "hundred",
+          "startSec": 1.399,
+          "endSec": 1.809
+        },
+        {
+          "word": "percent",
+          "startSec": 1.809,
+          "endSec": 2.22
+        },
+        {
+          "word": "inflation",
+          "startSec": 2.22,
+          "endSec": 2.48
+        },
+        {
+          "word": "without",
+          "startSec": 2.48,
+          "endSec": 2.98
+        },
+        {
+          "word": "freezing",
+          "startSec": 2.98,
+          "endSec": 3.3
+        },
+        {
+          "word": "a",
+          "startSec": 3.3,
+          "endSec": 3.58
+        },
+        {
+          "word": "single",
+          "startSec": 3.58,
+          "endSec": 3.92
+        },
+        {
+          "word": "price?",
+          "startSec": 3.92,
+          "endSec": 4.2
+        },
+        {
+          "word": "In",
+          "startSec": 4.56,
+          "endSec": 4.6
+        },
+        {
+          "word": "nineteen",
+          "startSec": 4.6,
+          "endSec": 4.909
+        },
+        {
+          "word": "ninety-four,",
+          "startSec": 4.909,
+          "endSec": 5.38
+        },
+        {
+          "word": "Brazil",
+          "startSec": 5.38,
+          "endSec": 5.48
+        },
+        {
+          "word": "split",
+          "startSec": 5.48,
+          "endSec": 5.98
+        },
+        {
+          "word": "money's",
+          "startSec": 5.98,
+          "endSec": 6.38
+        },
+        {
+          "word": "two",
+          "startSec": 6.38,
+          "endSec": 6.6
+        },
+        {
+          "word": "jobs",
+          "startSec": 6.6,
+          "endSec": 6.92
+        },
+        {
+          "word": "apart!",
+          "startSec": 6.92,
+          "endSec": 7.3
+        },
+        {
+          "word": "Normally,",
+          "startSec": 7.6,
+          "endSec": 7.78
+        },
+        {
+          "word": "your",
+          "startSec": 7.78,
+          "endSec": 7.98
+        },
+        {
+          "word": "currency",
+          "startSec": 7.98,
+          "endSec": 8.22
+        },
+        {
+          "word": "is",
+          "startSec": 8.22,
+          "endSec": 8.5
+        },
+        {
+          "word": "both",
+          "startSec": 8.5,
+          "endSec": 8.68
+        },
+        {
+          "word": "the",
+          "startSec": 8.68,
+          "endSec": 8.8
+        },
+        {
+          "word": "ruler",
+          "startSec": 8.8,
+          "endSec": 9.0
+        },
+        {
+          "word": "on",
+          "startSec": 9.0,
+          "endSec": 9.24
+        },
+        {
+          "word": "price",
+          "startSec": 9.24,
+          "endSec": 9.4
+        },
+        {
+          "word": "tags",
+          "startSec": 9.4,
+          "endSec": 9.68
+        },
+        {
+          "word": "and",
+          "startSec": 9.68,
+          "endSec": 9.96
+        },
+        {
+          "word": "the",
+          "startSec": 9.96,
+          "endSec": 10.06
+        },
+        {
+          "word": "paper",
+          "startSec": 10.06,
+          "endSec": 10.18
+        },
+        {
+          "word": "cash",
+          "startSec": 10.18,
+          "endSec": 10.42
+        },
+        {
+          "word": "in",
+          "startSec": 10.42,
+          "endSec": 10.58
+        },
+        {
+          "word": "your",
+          "startSec": 10.58,
+          "endSec": 10.64
+        },
+        {
+          "word": "wallet.",
+          "startSec": 10.64,
+          "endSec": 10.88
+        },
+        {
+          "word": "For",
+          "startSec": 11.26,
+          "endSec": 11.3
+        },
+        {
+          "word": "one",
+          "startSec": 11.3,
+          "endSec": 11.344
+        },
+        {
+          "word": "hundred",
+          "startSec": 11.344,
+          "endSec": 11.447
+        },
+        {
+          "word": "twenty-two",
+          "startSec": 11.447,
+          "endSec": 11.58
+        },
+        {
+          "word": "days,",
+          "startSec": 11.58,
+          "endSec": 12.42
+        },
+        {
+          "word": "Brazil",
+          "startSec": 12.6,
+          "endSec": 12.68
+        },
+        {
+          "word": "created",
+          "startSec": 12.68,
+          "endSec": 13.12
+        },
+        {
+          "word": "a",
+          "startSec": 13.12,
+          "endSec": 13.34
+        },
+        {
+          "word": "virtual",
+          "startSec": 13.34,
+          "endSec": 13.62
+        },
+        {
+          "word": "ruler",
+          "startSec": 13.62,
+          "endSec": 14.22
+        },
+        {
+          "word": "called",
+          "startSec": 14.22,
+          "endSec": 14.48
+        },
+        {
+          "word": "the",
+          "startSec": 14.48,
+          "endSec": 14.62
+        },
+        {
+          "word": "U-R-V",
+          "startSec": 14.62,
+          "endSec": 15.16
+        },
+        {
+          "word": "with",
+          "startSec": 15.16,
+          "endSec": 15.5
+        },
+        {
+          "word": "zero",
+          "startSec": 15.5,
+          "endSec": 15.66
+        },
+        {
+          "word": "bills",
+          "startSec": 15.66,
+          "endSec": 15.92
+        },
+        {
+          "word": "and",
+          "startSec": 15.92,
+          "endSec": 16.26
+        },
+        {
+          "word": "zero",
+          "startSec": 16.26,
+          "endSec": 16.44
+        },
+        {
+          "word": "coins.",
+          "startSec": 16.44,
+          "endSec": 16.68
+        },
+        {
+          "word": "Shoppers",
+          "startSec": 17.06,
+          "endSec": 17.24
+        },
+        {
+          "word": "still",
+          "startSec": 17.24,
+          "endSec": 17.48
+        },
+        {
+          "word": "paid",
+          "startSec": 17.48,
+          "endSec": 17.62
+        },
+        {
+          "word": "in",
+          "startSec": 17.62,
+          "endSec": 17.8
+        },
+        {
+          "word": "dying",
+          "startSec": 17.8,
+          "endSec": 18.0
+        },
+        {
+          "word": "Cruzeiros",
+          "startSec": 18.0,
+          "endSec": 18.54
+        },
+        {
+          "word": "that",
+          "startSec": 18.54,
+          "endSec": 18.68
+        },
+        {
+          "word": "jumped",
+          "startSec": 18.68,
+          "endSec": 18.8
+        },
+        {
+          "word": "three",
+          "startSec": 18.8,
+          "endSec": 18.986
+        },
+        {
+          "word": "hundred",
+          "startSec": 18.986,
+          "endSec": 19.247
+        },
+        {
+          "word": "twenty-five",
+          "startSec": 19.247,
+          "endSec": 19.619
+        },
+        {
+          "word": "percent",
+          "startSec": 19.619,
+          "endSec": 19.88
+        },
+        {
+          "word": "in",
+          "startSec": 19.88,
+          "endSec": 20.06
+        },
+        {
+          "word": "four",
+          "startSec": 20.06,
+          "endSec": 20.22
+        },
+        {
+          "word": "months,",
+          "startSec": 20.22,
+          "endSec": 20.46
+        },
+        {
+          "word": "yet",
+          "startSec": 20.82,
+          "endSec": 20.94
+        },
+        {
+          "word": "every",
+          "startSec": 20.94,
+          "endSec": 21.22
+        },
+        {
+          "word": "price",
+          "startSec": 21.22,
+          "endSec": 21.42
+        },
+        {
+          "word": "tag",
+          "startSec": 21.42,
+          "endSec": 21.68
+        },
+        {
+          "word": "stayed",
+          "startSec": 21.68,
+          "endSec": 21.84
+        },
+        {
+          "word": "frozen",
+          "startSec": 21.84,
+          "endSec": 22.2
+        },
+        {
+          "word": "in",
+          "startSec": 22.2,
+          "endSec": 22.6
+        },
+        {
+          "word": "U-R-Vs!",
+          "startSec": 22.6,
+          "endSec": 23.0
+        },
+        {
+          "word": "Meanwhile,",
+          "startSec": 23.44,
+          "endSec": 23.5
+        },
+        {
+          "word": "mints",
+          "startSec": 23.92,
+          "endSec": 24.14
+        },
+        {
+          "word": "in",
+          "startSec": 24.14,
+          "endSec": 24.2
+        },
+        {
+          "word": "Brazil,",
+          "startSec": 24.2,
+          "endSec": 24.32
+        },
+        {
+          "word": "Germany,",
+          "startSec": 24.68,
+          "endSec": 24.8
+        },
+        {
+          "word": "England,",
+          "startSec": 25.16,
+          "endSec": 25.28
+        },
+        {
+          "word": "and",
+          "startSec": 25.54,
+          "endSec": 25.58
+        },
+        {
+          "word": "France",
+          "startSec": 25.54,
+          "endSec": 25.76
+        },
+        {
+          "word": "secretly",
+          "startSec": 25.76,
+          "endSec": 26.38
+        },
+        {
+          "word": "printed",
+          "startSec": 26.38,
+          "endSec": 26.74
+        },
+        {
+          "word": "nine",
+          "startSec": 26.74,
+          "endSec": 26.925
+        },
+        {
+          "word": "hundred",
+          "startSec": 26.925,
+          "endSec": 27.249
+        },
+        {
+          "word": "forty",
+          "startSec": 27.249,
+          "endSec": 27.48
+        },
+        {
+          "word": "million",
+          "startSec": 27.48,
+          "endSec": 27.9
+        },
+        {
+          "word": "fresh",
+          "startSec": 27.9,
+          "endSec": 28.26
+        },
+        {
+          "word": "banknotes.",
+          "startSec": 28.26,
+          "endSec": 28.7
+        },
+        {
+          "word": "On",
+          "startSec": 28.7,
+          "endSec": 29.08
+        },
+        {
+          "word": "July",
+          "startSec": 29.08,
+          "endSec": 29.2
+        },
+        {
+          "word": "first,",
+          "startSec": 29.2,
+          "endSec": 29.88
+        },
+        {
+          "word": "one",
+          "startSec": 29.88,
+          "endSec": 29.92
+        },
+        {
+          "word": "U-R-V",
+          "startSec": 29.92,
+          "endSec": 30.34
+        },
+        {
+          "word": "became",
+          "startSec": 30.34,
+          "endSec": 30.7
+        },
+        {
+          "word": "one",
+          "startSec": 30.7,
+          "endSec": 30.96
+        },
+        {
+          "word": "Brazilian",
+          "startSec": 30.96,
+          "endSec": 31.26
+        },
+        {
+          "word": "Real,",
+          "startSec": 31.26,
+          "endSec": 31.58
+        },
+        {
+          "word": "cutting",
+          "startSec": 31.94,
+          "endSec": 32.1
+        },
+        {
+          "word": "monthly",
+          "startSec": 32.1,
+          "endSec": 32.28
+        },
+        {
+          "word": "inflation",
+          "startSec": 32.28,
+          "endSec": 32.78
+        },
+        {
+          "word": "ninety-six",
+          "startSec": 32.78,
+          "endSec": 33.275
+        },
+        {
+          "word": "percent",
+          "startSec": 33.275,
+          "endSec": 33.66
+        },
+        {
+          "word": "in",
+          "startSec": 33.66,
+          "endSec": 33.86
+        },
+        {
+          "word": "sixty",
+          "startSec": 33.86,
+          "endSec": 34.16
+        },
+        {
+          "word": "days!",
+          "startSec": 34.16,
+          "endSec": 34.54
+        }
+      ]
+    }
+  ]
+}
