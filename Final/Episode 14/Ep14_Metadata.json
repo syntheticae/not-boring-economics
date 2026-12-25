@@ -1,0 +1,39 @@
+{
+  "episode": "ep14",
+  "title": "Where Your $30 Uber Fare Actually Goes",
+  "pillar": "Company Forensics",
+  "evidenceTrack": "Track 1",
+  "ticker": "UBER",
+  "thumbnailText": "SECRET VAULT",
+  "thumbnailFile": "Final/Episode 14/Ep14_Thumb_A.png",
+  "srtEnFile": "Final/Episode 14/Ep14_Master_16x9.en.srt",
+  "description": "Your $30 Uber ride costs double what you remember—while your driver swears their cut keeps shrinking. Open Uber Technologies, Inc.'s FY2025 Form 10-K ($193.45B Gross Bookings, $52.02B GAAP Revenue) and Q3 2026 Form 10-Q, and you discover both of you are looking in the wrong place. Seventy-three percent ($141.44B) passes straight to drivers and merchants, real GAAP operating profit averages $0.86 on a proportional $30 checkout receipt ($5.57B total), and commercial auto insurance deductions feed a $12.46B–$13.71B captive insurance vault backed by $11.42B in restricted cash and bonds—right alongside a $4.35B non-cash tax allowance release that made Q3 2026 net income drop 92% even while real operating profit surged 30%.\n\nDisclaimer: Forensic business and SEC filing analysis only—never financial, investment, or tax advice.\n\nChapters:\n0:00 The Backseat Argument Over Your $30 Fare\n1:15 Anatomy of a $30 Ride ($193.5B Gross Bookings)\n2:44 The Hidden $12.5B Captive Insurance Vault\n4:26 How $5.6B Operating Profit Became $10.1B Net Profit\n6:04 Inside Uber's Asset-Light Float Machine (3D)\n6:45 46M Uber One Members, Ads & Why Lyft Lost Money\n8:15 The Robotaxi Paradox: Superpower or Trap?\n\nPrimary Track 1 SEC EDGAR Sources:\n- Uber Technologies, Inc. (UBER, CIK 0001543151) FY2025 Form 10-K (filed Feb 13, 2026, Accession 0001543151-26-000015): https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/uber-20251231.htm\n- Uber Technologies, Inc. (UBER, CIK 0001543151) Q3 2026 Form 10-Q (filed Nov 4, 2026, Accession 0001543151-26-000041): https://www.sec.gov/Archives/edgar/data/1543151/000154315126000041/uber-20260930.htm\n- Lyft, Inc. (LYFT, CIK 0001759509) FY2025 Form 10-K (filed Feb 17, 2026, Accession 0001628280-26-006960): https://www.sec.gov/edgar/browse/?CIK=0001759509\n- DoorDash, Inc. (DASH, CIK 0001792789) FY2025 Form 10-K (filed Feb 19, 2026, Accession 0001792789-26-000035): https://www.sec.gov/edgar/browse/?CIK=0001792789",
+  "tags": [
+    "Uber business model",
+    "where Uber fare goes",
+    "Uber Form 10-K",
+    "Uber insurance float",
+    "Uber vs Lyft",
+    "Uber One economics",
+    "rideshare unit economics",
+    "Waymo vs Uber",
+    "Not Boring Economics",
+    "forensic economics"
+  ],
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep14Short1Vertical",
+      "role": "standalone_short",
+      "title": "Where Your $30 Uber Ride Actually Goes",
+      "description": "Across $193.5B of Uber platform bookings, 73.1% ($21.93 on a proportional $30 receipt) passes straight to drivers and merchants, $4.86 vanishes into Cost of Revenue led by commercial auto insurance, and Uber keeps $0.86 in operating profit—while holding $13.7B inside its own captive insurance vault. Forensic SEC 10-K analysis, never financial advice."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep14Short2Vertical",
+      "role": "standalone_short",
+      "title": "Why Uber's Profit Dropped 92% While Cash Surged",
+      "description": "In Q3 2026, Uber's headline GAAP net profit fell 92% ($6.63B to $512M) while real operating profit surged 30% to $1.45B—because FY25 included a non-cash $4.35B tax benefit from unlocking a $5B Netherlands deferred-tax shield. Forensic SEC 10-K/10-Q analysis, never financial advice."
+    }
+  ]
+}

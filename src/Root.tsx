@@ -177,6 +177,18 @@ import { Ep13Teaser1Vertical } from "./episodes/ep13/verticals/Ep13Teaser1Vertic
 import { Ep13Short1Vertical } from "./episodes/ep13/verticals/Ep13Short1Vertical";
 import { Ep13Short2Vertical } from "./episodes/ep13/verticals/Ep13Short2Vertical";
 import { getEp13Vertical } from "./episodes/ep13/verticals/verticalHelpers";
+import { Ep14ThumbA } from "./episodes/ep14/Ep14Thumbnails";
+import { Ep14Ch01ColdOpen } from "./episodes/ep14/chapters/Ep14Ch01ColdOpen";
+import { Ep14Ch02TheThirtyDollarSplit } from "./episodes/ep14/chapters/Ep14Ch02TheThirtyDollarSplit";
+import { Ep14Ch03TheCaptiveInsuranceVault } from "./episodes/ep14/chapters/Ep14Ch03TheCaptiveInsuranceVault";
+import { Ep14Ch04TheFiveBillionTaxIllusion } from "./episodes/ep14/chapters/Ep14Ch04TheFiveBillionTaxIllusion";
+import { Ep14Ch05TheFloatEngine3D } from "./episodes/ep14/chapters/Ep14Ch05TheFloatEngine3D";
+import { Ep14Ch06UberOneVsRivals } from "./episodes/ep14/chapters/Ep14Ch06UberOneVsRivals";
+import { Ep14Ch07TheRobotaxiParadox } from "./episodes/ep14/chapters/Ep14Ch07TheRobotaxiParadox";
+import { getEp14Chapter } from "./episodes/ep14/chapters/chapterHelpers";
+import { Ep14Short1Vertical } from "./episodes/ep14/verticals/Ep14Short1Vertical";
+import { Ep14Short2Vertical } from "./episodes/ep14/verticals/Ep14Short2Vertical";
+import { getEp14Vertical } from "./episodes/ep14/verticals/verticalHelpers";
 
 const EP01_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
   { id: "ch01", comp: Ep01Ch01ColdOpen },
@@ -384,6 +396,21 @@ const EP13_VERTICALS: Array<{ id: string; comp: React.FC }> = [
   { id: "teaser1", comp: Ep13Teaser1Vertical },
   { id: "short1", comp: Ep13Short1Vertical },
   { id: "short2", comp: Ep13Short2Vertical },
+];
+
+const EP14_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
+  { id: "ch01", comp: Ep14Ch01ColdOpen },
+  { id: "ch02", comp: Ep14Ch02TheThirtyDollarSplit },
+  { id: "ch03", comp: Ep14Ch03TheCaptiveInsuranceVault },
+  { id: "ch04", comp: Ep14Ch04TheFiveBillionTaxIllusion },
+  { id: "ch05", comp: Ep14Ch05TheFloatEngine3D },
+  { id: "ch06", comp: Ep14Ch06UberOneVsRivals },
+  { id: "ch07", comp: Ep14Ch07TheRobotaxiParadox },
+];
+
+const EP14_VERTICALS: Array<{ id: string; comp: React.FC }> = [
+  { id: "short1", comp: Ep14Short1Vertical },
+  { id: "short2", comp: Ep14Short2Vertical },
 ];
 
 export const RemotionRoot: React.FC = () => {
@@ -901,6 +928,44 @@ export const RemotionRoot: React.FC = () => {
         <Composition
           id="Ep13ThumbA"
           component={Ep13ThumbA}
+          durationInFrames={1}
+          fps={30}
+          width={1280}
+          height={720}
+        />
+      </Folder>
+      <Folder name="NotBoringEconomics-EP14">
+        {EP14_VERTICALS.map(({ id, comp }) => {
+          const v = getEp14Vertical(id);
+          return (
+            <Composition
+              key={v.compId}
+              id={v.compId}
+              component={comp}
+              durationInFrames={v.durationFrames}
+              fps={30}
+              width={1080}
+              height={1920}
+            />
+          );
+        })}
+        {EP14_FULL_CHAPTERS.map(({ id, comp }) => {
+          const ch = getEp14Chapter(id);
+          return (
+            <Composition
+              key={ch.compId}
+              id={ch.compId}
+              component={comp}
+              durationInFrames={ch.durationFrames}
+              fps={30}
+              width={1920}
+              height={1080}
+            />
+          );
+        })}
+        <Composition
+          id="Ep14ThumbA"
+          component={Ep14ThumbA}
           durationInFrames={1}
           fps={30}
           width={1280}

@@ -160,7 +160,7 @@ const normalizeCaptionToken = (raw: string): string => {
 export const VerticalCaptionBand: React.FC<{
   words: WordTiming[];
   top?: number;
-}> = ({ words, top = 1322 }) => {
+}> = ({ words, top = 1314 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = frame / fps;
@@ -192,13 +192,14 @@ export const VerticalCaptionBand: React.FC<{
         left: SAFE_9X16.left,
         top,
         width: SAFE_9X16.width,
-        maxHeight: 144,
+        maxHeight: 168,
+        padding: "4px 12px 22px 12px",
+        boxSizing: "border-box",
         display: "flex",
         justifyContent: "center",
         alignItems: "center",
         zIndex: 50,
         pointerEvents: "none",
-        overflow: "hidden",
       }}
     >
       <div
@@ -212,9 +213,9 @@ export const VerticalCaptionBand: React.FC<{
           border: `3.5px solid ${NBE_COLORS.ink}`,
           padding: "10px 20px",
           boxSizing: "border-box",
-          boxShadow: "0 12px 28px rgba(17,19,22,0.28), 6px 6px 0px #111316",
-          transform: `translateY(${(1 - chunkEnter) * 14}px) scale(${0.95 + chunkEnter * 0.05})`,
-          maxWidth: SAFE_9X16.width - 20,
+          boxShadow: "0 10px 22px rgba(17,19,22,0.24), 6px 6px 0px #111316",
+          transform: `translateY(${(1 - chunkEnter) * 10}px) scale(${0.95 + chunkEnter * 0.05})`,
+          maxWidth: SAFE_9X16.width - 28,
         }}
       >
         {chunk.words.map((w, idx) => {

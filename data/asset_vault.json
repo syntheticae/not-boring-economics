@@ -881,6 +881,16 @@
       "file": "broll_09_dual_clocks.mp4 (retired)",
       "pixabayId": "pixabay_68062",
       "reason": "Mirrored/reversed clock numerals (2,3,4,5 backwards) and dark 9:16 crop (L69) \u2014 caught by EP13 Gate B R1 blind critic; replaced with pixabay_212001 (brass clockwork gears)."
+    },
+    {
+      "file": "broll_13_finance_desk.mp4 (retired)",
+      "pixabayId": "pixabay_349089",
+      "reason": "Laptop screen displays Spanish Binance crypto exchange UI ('Comprar ETH', 'Vender ETH') \u2014 caught by EP14 Gate B R1 blind critic; replaced with pixabay_203260 (screenless hands typing on laptop)."
+    },
+    {
+      "file": "broll_02_sedan_highway.mp4 (retired)",
+      "pixabayId": "pixabay_132849",
+      "reason": "Highway cars display European blue-band license plates ('AA 8592 AA') \u2014 caught by EP14 Gate B R1 blind critic; replaced with pixabay_62367 (high-altitude cloverleaf aerial, zero readable plates)."
     }
   ],
   "bannedPixabayIds": [
@@ -899,6 +909,14 @@
     {
       "id": "pixabay_68062",
       "reason": "EP13: Reversed/mirrored analog clock numerals + dark 9:16 crop"
+    },
+    {
+      "id": "pixabay_349089",
+      "reason": "EP14: Spanish Binance crypto UI ('Comprar ETH' / 'Vender ETH') on laptop monitor"
+    },
+    {
+      "id": "pixabay_132849",
+      "reason": "EP14: European blue-band highway license plates ('AA 8592 AA')"
     }
   ]
 }
