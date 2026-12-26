@@ -1698,6 +1698,15 @@
         },
         "topBottleneck": "stills_qa (45.1m across Gate B R1+R2 converting SplitFootageDesk split->fullbleed & yellow->red EvidenceHighlightCard wash) — cloud_render 12.7m (763s, 14/14 green first try: bundle 44s, Ch05 3D 4m52s, master-16x9 4m32s, master-teasers 1m33s)!",
         "upgradeApplied": "Promoted CommodityBarterRateBoard to src/components/nbe/ (Gate B R2 95/100, PROMOTE); built bright studio PrisonCommissaryDiorama (luma 235.50-236.49, elevated pedestal above GoldCoinStream); standardized SplitFootageDesk mode=fullbleed + EvidenceHighlightCard highlightColor=red; cleared Gate A in 1 round (92/100); banned pixabay_117216, pixabay_21117 & pixabay_142755"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 27.1,
+        "archiveMb": 27.09,
+        "clipCount": 18,
+        "releaseTag": "asset-vault-ep15",
+        "archiveSha256": "5a58198a32fa18f5a7d44bfea3f2f79ce43b9a6abc477009152ccf802151e282",
+        "archivedUtc": "2026-12-26T02:20:36Z"
       }
     }
   ],
