@@ -1467,7 +1467,118 @@
         "archiveSha256": "565bfe53b3b0ef24284974bafdcf87c101fbe5359e41837e420413b242e5a413",
         "archivedUtc": "2026-12-25T15:20:27Z"
       }
+    },
+    {
+      "id": "ep14",
+      "status": "completed",
+      "title": "Where Your $30 Uber Fare Actually Goes",
+      "evidenceTrack": "Track 1",
+      "primaryFiling": "Uber Technologies, Inc. FY2025 Form 10-K (0001543151-26-000015, filed Feb 13 2026) + Q3 2026 Form 10-Q (0001543151-26-000041, filed Nov 4 2026) + Lyft FY2025 Form 10-K (0001628280-26-006960) + DoorDash FY2025 Form 10-K (0001792789-26-000035)",
+      "pillar": "Company Forensics",
+      "thumbnailFile": "Ep14_Thumb_A.png",
+      "openingArchetype": "Form10KLineAuditSlam",
+      "thumbnailArchetype": "SurrealMaterialTransform",
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "51867428141",
+      "distinctiveEntities": [
+        "uber",
+        "uber technologies",
+        "uber eats",
+        "uber one",
+        "lyft",
+        "doordash",
+        "waymo",
+        "aurora",
+        "waabi",
+        "captive insurance",
+        "insurance reserves",
+        "gross bookings",
+        "robotaxi"
+      ],
+      "durationSec16x9": 585.61,
+      "verticalPack": {
+        "files": [
+          "Ep14_Short1_9x16.mp4",
+          "Ep14_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          42.01,
+          37.91
+        ],
+        "metrics": {
+          "lufs": [
+            -14.6,
+            -14.7
+          ],
+          "truePeak": [
+            -4.0,
+            -4.4
+          ],
+          "brollCoverageAvg": 40.3
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 64,
+          "finalScore": 91
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 78,
+          "finalScore": 95,
+          "rndVerdict": "PROMOTE",
+          "r2Model": "flash"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.7,
+        "truePeak16x9": -3.3,
+        "brollCoverage16x9": 29.6,
+        "dioramaLumaMin": 235.84
+      },
+      "innovationBet": {
+        "name": "MarketplaceFloatSiphonCard",
+        "gateBScore": 95,
+        "betScore": 24,
+        "verdict": "PROMOTE",
+        "promotedPath": "src/components/nbe/MarketplaceFloatSiphonCard.tsx"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v4.2",
+        "startedUtc": "2026-12-25T22:11:33Z",
+        "dispatchedUtc": "2026-12-25T23:56:53Z",
+        "completedUtc": "2026-12-26T00:15:35Z",
+        "totalCycleMinutes": 124.0,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 124.0,
+        "preProdMinutes": 105.3,
+        "cloudRenderMinutes": 14.0,
+        "proofQaMinutes": 4.5,
+        "deltaVsPrevMinutes": -30.6,
+        "tempoMedianPct": null,
+        "lufs": -14.7,
+        "truePeak": -3.3,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 8.1,
+          "sec_research": 10.2,
+          "script_vo": 4.8,
+          "broll": 13.9,
+          "tsx": 11.7,
+          "stills_qa": 56.6,
+          "qa_handoff": 4.5,
+          "cloudRender": 14.0
+        },
+        "topBottleneck": "stills_qa (56.6m across Gate B R1+R2 incl. 18-clip CRF-26 B-roll re-trim & context compaction) — cloud_render 14.0m (842s) w/ NEW ALL-TIME RECORDS: Ch05 3D 4m15s & master-teasers 1m06s!",
+        "upgradeApplied": "Retired Teaser1 on EP14+ (2 Standalone Shorts, 9 Puck TTS calls, 14/14 cloud jobs green); promoted MarketplaceFloatSiphonCard to src/components/nbe/ (Gate B R2 95/100, PROMOTE 24/25); fixed VerticalCaptionBand overflow shadow clip permanently; built UberFloatDiorama (luma 235.84-236.21); banned pixabay_349089 (Spanish Binance UI) & pixabay_132849 (Euro plates)"
+      }
     }
   ],
-  "updatedUtc": "2026-12-25T15:14:00Z"
+  "updatedUtc": "2026-12-26T00:15:35Z"
 }

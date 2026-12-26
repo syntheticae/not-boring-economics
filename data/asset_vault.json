@@ -123,6 +123,34 @@
         "coins_only_gold",
         "shadow_catcher"
       ]
+    },
+    {
+      "path": "src/components/nbe/MarketplaceFloatSiphonCard.tsx",
+      "episode": "ep14",
+      "verdict": "PROMOTE (Gate B R2 95/100, 24/25)",
+      "tags": [
+        "marketplace",
+        "float",
+        "captive_insurance",
+        "take_rate",
+        "fare_split",
+        "roughjs",
+        "compact_9x16"
+      ]
+    },
+    {
+      "path": "src/components/nbe/UberFloatDiorama.tsx",
+      "episode": "ep14",
+      "verdict": "Bright Studio 3D (luma 235.84-236.21, seamless shadowMaterial floor)",
+      "tags": [
+        "3d",
+        "rideshare",
+        "marketplace",
+        "captive_insurance",
+        "float_vault",
+        "coins_only_gold",
+        "shadow_catcher"
+      ]
     }
   ],
   "dioramas3D": [
@@ -203,6 +231,12 @@
       "file": "src/components/nbe/PlanoRealDiorama.tsx",
       "meanLumaVerified": 231.4,
       "notes": "Dual-mode Bright Studio 3D (dual_clock 16:9 231.40 / 9:16 232.04 & vault_swap 16:9 235.18; RoomEnvironment + ACESFilmic + Edges + un-tinted #FFFFFF CanvasTexture plaques + Studio Gold coins + seamless shadowMaterial floor + SAFE_9X16 clamped compact pills)."
+    },
+    {
+      "name": "UberFloatDiorama",
+      "file": "src/components/nbe/UberFloatDiorama.tsx",
+      "meanLumaVerified": 235.84,
+      "notes": "Dual-mode Bright Studio 3D (fare_siphon 16:9 235.84 / 9:16 236.21 & cash_flywheel 16:9 235.96; RoomEnvironment + ACESFilmic + Edges + un-tinted #FFFFFF CanvasTexture plaques + Studio Gold coins + seamless shadowMaterial floor + SAFE_9X16 clamped compact header/pills)."
     }
   ],
   "audioGrooves": [

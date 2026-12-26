@@ -35,5 +35,35 @@
       "title": "Why Uber's Profit Dropped 92% While Cash Surged",
       "description": "In Q3 2026, Uber's headline GAAP net profit fell 92% ($6.63B to $512M) while real operating profit surged 30% to $1.45B—because FY25 included a non-cash $4.35B tax benefit from unlocking a $5B Netherlands deferred-tax shield. Forensic SEC 10-K/10-Q analysis, never financial advice."
     }
-  ]
+  ],
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v4.2",
+    "startedUtc": "2026-12-25T22:11:33Z",
+    "dispatchedUtc": "2026-12-25T23:56:53Z",
+    "completedUtc": "2026-12-26T00:15:35Z",
+    "totalCycleMinutes": 124.0,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 124.0,
+    "preProdMinutes": 105.3,
+    "cloudRenderMinutes": 14.0,
+    "proofQaMinutes": 4.5,
+    "deltaVsPrevMinutes": -30.6,
+    "tempoMedianPct": null,
+    "lufs": -14.7,
+    "truePeak": -3.3,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 8.1,
+      "sec_research": 10.2,
+      "script_vo": 4.8,
+      "broll": 13.9,
+      "tsx": 11.7,
+      "stills_qa": 56.6,
+      "qa_handoff": 4.5,
+      "cloudRender": 14.0
+    },
+    "topBottleneck": "stills_qa (56.6m across Gate B R1+R2 incl. 18-clip CRF-26 B-roll re-trim & context compaction) — cloud_render 14.0m (842s) w/ NEW ALL-TIME RECORDS: Ch05 3D 4m15s & master-teasers 1m06s!",
+    "upgradeApplied": "Retired Teaser1 on EP14+ (2 Standalone Shorts, 9 Puck TTS calls, 14/14 cloud jobs green); promoted MarketplaceFloatSiphonCard to src/components/nbe/ (Gate B R2 95/100, PROMOTE 24/25); fixed VerticalCaptionBand overflow shadow clip permanently; built UberFloatDiorama (luma 235.84-236.21); banned pixabay_349089 (Spanish Binance UI) & pixabay_132849 (Euro plates)"
+  }
 }
