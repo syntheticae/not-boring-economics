@@ -1912,10 +1912,13 @@
         "promotedPath": "src/components/nbe/RazorBladeLockInBoard.tsx"
       },
       "mediaArchive": {
-        "status": "dispatched_cloud_vault",
+        "status": "archived",
         "totalMb": 28.67,
+        "archiveMb": 28.66,
         "clipCount": 18,
-        "releaseTag": "asset-vault-ep17"
+        "releaseTag": "asset-vault-ep17",
+        "archiveSha256": "fcaf72ed1735e7c3a1593d50d74212cddbdf563c3146abdb9c931f3aa381e69d",
+        "archivedUtc": "2026-12-26T11:00:16Z"
       },
       "productionTiming": {
         "track": "16:9+9:16 Unified",
