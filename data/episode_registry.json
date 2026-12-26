@@ -1950,7 +1950,128 @@
         "topBottleneck": "stills_qa (33.8m incl. pre-Gate-B polygon cutout recolor & PriceTagFlipCompare inputRange guard -> paid off w/ ALL-TIME RECORD Gate B R1 PASS 97/100 in 1 round!) + script_vo (24.2m across 9 Puck TTS calls + full audio QA) — cloud_render 14.7m (14/14 green first try, NEW ALL-TIME 3D RECORD Ch05 3m58s!)",
         "upgradeApplied": "Promoted RazorBladeLockInBoard to src/components/nbe/ (ALL-TIME RECORD Gate B R1 97/100 PASS, PROMOTE in 1 round!) + ToastCounterDiorama (luma 231.78-234.99, ALL-TIME 3D CLOUD RECORD 3m58s); hardened PriceTagFlipCompare negative-startFrame stringDraw guard; full-res screened 18 daylight B-roll clips (28.67 MB) catching & banning pixabay_33256 (CLASSICO/GALLO bottle) + 5 Asian street-signage IDs pre-TSX"
       }
+    },
+    {
+      "id": "ep18",
+      "status": "completed",
+      "title": "In a $0 World, Who Gets the Beach House?",
+      "evidenceTrack": "Track 3",
+      "primaryFiling": "Fred Hirsch (1976) Social Limits to Growth (Harvard Univ. Press) + Yoram Barzel (1974) JLE 17(1):73-95 + Bostadsförmedlingen i Stockholm AB Annual Queue Report (Jan 19, 2026: 894,592 queued, 21.0-yr Innerstaden wait) + U.S. Census Bureau (134M households) & NOAA Shoreline Mileage (~900 sandy residential miles / ~45,000 lots) + Alvin E. Roth (2015) & BLM Paria Canyon The Wave Lottery (64/day vs 168,317 entries) + R.A. Radford (1945) Economica 12(48):189-201 + János Kornai (1980) & Mikhail Voslensky (1984) + Henry George (1879) + William Vickrey (1961) Journal of Finance 16(1):8-37 + Posner & Weyl (2018) + Singapore HDB/SLA (~90% state land, 88.9% homeownership) + Alaska Permanent Fund FY2026 Annual Report ($91.9B fund, $1,200 PFD)",
+      "pillar": "Economic Thought Experiments",
+      "thumbnailFile": "Ep18_Thumb_A.png",
+      "openingArchetype": "CounterintuitiveNumberReveal",
+      "thumbnailArchetype": "MonumentalScaleDepth",
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "51958011691",
+      "distinctiveEntities": [
+        "positional goods",
+        "fred hirsch",
+        "social limits to growth",
+        "universal high income",
+        "post-scarcity",
+        "malibu beach house",
+        "yoram barzel",
+        "rationing by waiting",
+        "stockholm housing queue",
+        "bostadsformedlingen",
+        "nomenklatura",
+        "soviet dacha",
+        "henry george",
+        "william vickrey",
+        "second-price auction",
+        "alaska permanent fund",
+        "land value capture"
+      ],
+      "durationSec16x9": 600.41,
+      "verticalPack": {
+        "files": [
+          "Ep18_Short1_9x16.mp4",
+          "Ep18_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          43.41,
+          45.61
+        ],
+        "metrics": {
+          "lufs": [
+            -14.6,
+            -14.7
+          ],
+          "truePeak": [
+            -4.4,
+            -4.1
+          ],
+          "brollCoverageAvg": 39.8
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "verdict": "PASS_TIEBREAKER",
+          "rounds": 3,
+          "r1Score": 62,
+          "r2Score": 74,
+          "finalScore": 78
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 82,
+          "finalScore": 95,
+          "rndVerdict": "PROMOTE",
+          "r2Model": "flash"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.8,
+        "truePeak16x9": -3.5,
+        "brollCoverage16x9": 33.7,
+        "dioramaLumaMin": 233.52
+      },
+      "innovationBet": {
+        "name": "PositionalScarcityBoard",
+        "gateBScore": 95,
+        "verdict": "PROMOTE",
+        "promotedPath": "src/components/nbe/PositionalScarcityBoard.tsx"
+      },
+      "mediaArchive": {
+        "status": "archiving_via_gh_workflow",
+        "totalMb": 38.87,
+        "clipCount": 18,
+        "releaseTag": "asset-vault-ep18"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v4.2",
+        "startedUtc": "2026-12-26T11:15:25Z",
+        "dispatchedUtc": "2026-12-26T14:00:36Z",
+        "completedUtc": "2026-12-26T14:22:21Z",
+        "totalCycleMinutes": 186.9,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 186.9,
+        "preProdMinutes": 165.2,
+        "cloudRenderMinutes": 15.2,
+        "proofQaMinutes": 5.0,
+        "deltaVsPrevMinutes": 44.8,
+        "tempoMedianPct": null,
+        "lufs": -14.8,
+        "truePeak": -3.5,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 5.6,
+          "sec_research": 31.7,
+          "script_vo": 11.6,
+          "broll": 23.1,
+          "tsx": 26.8,
+          "stills_qa": 66.3,
+          "qa_handoff": 5.0,
+          "cloudRender": 15.2
+        },
+        "topBottleneck": "stills_qa (66.3m across pre-critic self-QA + Gate B R1->R2 + context compaction; persistent-browser 44 stills in ALL-TIME RECORD 46.7s & 21-still flash delta 14.2s) + sec_research/Gate A R1-R3 (31.7m) — cloud_render 15.2m (14/14 green first try: NEW RECORDS bundle 38s, Short1 2m41s, master-teasers 1m01s, cleanup 8s!)",
+        "upgradeApplied": "Promoted PositionalScarcityBoard (Gate B R2 95/100, PROMOTE) & PositionalCoastDiorama (luma 233.52-236.74) to src/components/nbe/; calibrated 16:9 transition SFX <= 0.22 landing Master 16:9 right on -14.8 LUFS / -3.5 dBTP (fixing EP17 -17.3 LUFS); increased PnLStatement row padding 13->18px & eliminated yellow row wash; extended broll_fetcher CRF auto-step to 29 for high-entropy surf footage; set new all-time stills batch (44 stills in 46.7s, 21-still delta 14.2s) & cloud mastering records (bundle 38s, Short1 2m41s, master-teasers 1m01s)"
+      }
     }
   ],
-  "updatedUtc": "2026-12-26T10:54:35Z"
+  "updatedUtc": "2026-12-26T14:22:20Z"
 }

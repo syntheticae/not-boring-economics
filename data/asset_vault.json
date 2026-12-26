@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-26T10:54:35Z",
+  "updatedUtc": "2026-12-26T14:22:20Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -235,6 +235,34 @@
         "coins_only_gold",
         "shadow_catcher"
       ]
+    },
+    {
+      "path": "src/components/nbe/PositionalScarcityBoard.tsx",
+      "episode": "ep18",
+      "verdict": "PROMOTE (Gate B R2 95/100)",
+      "tags": [
+        "positional_goods",
+        "scarcity",
+        "rationing",
+        "housing_queue",
+        "elasticity",
+        "roughjs",
+        "compact_9x16"
+      ]
+    },
+    {
+      "path": "src/components/nbe/PositionalCoastDiorama.tsx",
+      "episode": "ep18",
+      "verdict": "Bright Studio 3D (luma 233.52-236.74, seamless shadowMaterial floor)",
+      "tags": [
+        "3d",
+        "positional_goods",
+        "coastal_scarcity",
+        "georgist_dividend",
+        "vickrey_auction",
+        "coins_only_gold",
+        "shadow_catcher"
+      ]
     }
   ],
   "dioramas3D": [
@@ -339,6 +367,12 @@
       "file": "src/components/nbe/ToastCounterDiorama.tsx",
       "meanLumaVerified": 231.78,
       "notes": "Dual-mode Bright Studio 3D (counter_siphon 16:9 232.12 / 9:16 234.67 & daily_loan_skim 16:9 231.78 / 9:16 234.99; RoomEnvironment + ACESFilmic + Edges + un-tinted #FFFFFF CanvasTexture plaques on elevated posts + Studio Gold coins + seamless shadowMaterial floor + SAFE_9X16 clamped compact header/pills)."
+    },
+    {
+      "name": "PositionalCoastDiorama",
+      "file": "src/components/nbe/PositionalCoastDiorama.tsx",
+      "meanLumaVerified": 233.52,
+      "notes": "Dual-mode Bright Studio 3D (scarcity_funnel 16:9 234.78 / 9:16 236.74 & dividend_recycle 16:9 233.52 / 9:16 235.77; RoomEnvironment + ACESFilmic + Edges + un-tinted #FFFFFF CanvasTexture plaques + Studio Gold coins + seamless shadowMaterial floor + SAFE_9X16 clamped compact header/pills)."
     }
   ],
   "audioGrooves": [
@@ -884,6 +918,36 @@
         "coins",
         "cafe",
         "hospitality"
+      ]
+    },
+    {
+      "path": "public/media/nbe/beach_house_cutout.png",
+      "tags": [
+        "beach_house",
+        "real_estate",
+        "coastal",
+        "positional_goods",
+        "ep18_promoted"
+      ]
+    },
+    {
+      "path": "public/media/nbe/queue_dispenser_cutout.png",
+      "tags": [
+        "queue",
+        "waitlist",
+        "ticket_dispenser",
+        "rationing",
+        "ep18_promoted"
+      ]
+    },
+    {
+      "path": "public/media/nbe/house_key_cutout.png",
+      "tags": [
+        "key",
+        "house_key",
+        "lease",
+        "real_estate",
+        "ep18_promoted"
       ]
     }
   ],

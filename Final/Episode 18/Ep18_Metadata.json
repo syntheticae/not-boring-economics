@@ -37,5 +37,92 @@
     }
   ],
   "openingArchetype": "CounterintuitiveNumberReveal",
-  "thumbnailArchetype": "MonumentalScaleDepth"
+  "thumbnailArchetype": "MonumentalScaleDepth",
+  "cloudRunId": "51958011691",
+  "durationSec": 600.41,
+  "gateReviews": {
+    "gateA": {
+      "verdict": "PASS_TIEBREAKER",
+      "rounds": 3,
+      "r1Score": 62,
+      "r2Score": 74,
+      "finalScore": 78,
+      "tiebreakerNote": "Autonomous Round-3 Tiebreaker (0 Hard Objective Blockers; R2/R3 subjective red-box oscillation)"
+    },
+    "gateB": {
+      "verdict": "PASS",
+      "rounds": 2,
+      "r1Score": 82,
+      "finalScore": 95,
+      "rndVerdict": "PROMOTE",
+      "r2Model": "flash"
+    },
+    "innovationBet": {
+      "name": "PositionalScarcityBoard",
+      "gateBScore": 95,
+      "verdict": "PROMOTE",
+      "promotedPath": "src/components/nbe/PositionalScarcityBoard.tsx"
+    }
+  },
+  "outputs": {
+    "master16x9": {
+      "file": "Ep18_Master_16x9.mp4",
+      "durationSec": 600.41,
+      "bytes": 814720534,
+      "sha256": "778522b632349b946c1ac1a57ac44f4a0372481c469e80ce57f54b3633bcfa36",
+      "lufs": -14.8,
+      "truePeak": -3.5,
+      "lra": 2.5
+    },
+    "verticals": [
+      {
+        "file": "Ep18_Short1_9x16.mp4",
+        "durationSec": 43.41,
+        "bytes": 31603056,
+        "sha256": "34ef78a4503891ec93074881de476ee2c3b878422011fa571537f676c2143796",
+        "lufs": -14.6,
+        "truePeak": -4.4,
+        "lra": 2.0
+      },
+      {
+        "file": "Ep18_Short2_9x16.mp4",
+        "durationSec": 45.61,
+        "bytes": 31070803,
+        "sha256": "a82984ac97d3d81d303065a53811a5489e168daa9dfde16c34680498710b4e2e",
+        "lufs": -14.7,
+        "truePeak": -4.1,
+        "lra": 1.7
+      }
+    ]
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v4.2",
+    "startedUtc": "2026-12-26T11:15:25Z",
+    "dispatchedUtc": "2026-12-26T14:00:36Z",
+    "completedUtc": "2026-12-26T14:22:21Z",
+    "totalCycleMinutes": 186.9,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 186.9,
+    "preProdMinutes": 165.2,
+    "cloudRenderMinutes": 15.2,
+    "proofQaMinutes": 5.0,
+    "deltaVsPrevMinutes": 44.8,
+    "tempoMedianPct": null,
+    "lufs": -14.8,
+    "truePeak": -3.5,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 5.6,
+      "sec_research": 31.7,
+      "script_vo": 11.6,
+      "broll": 23.1,
+      "tsx": 26.8,
+      "stills_qa": 66.3,
+      "qa_handoff": 5.0,
+      "cloudRender": 15.2
+    },
+    "topBottleneck": "stills_qa (66.3m across pre-critic self-QA + Gate B R1->R2 + context compaction; persistent-browser 44 stills in ALL-TIME RECORD 46.7s & 21-still flash delta 14.2s) + sec_research/Gate A R1-R3 (31.7m) — cloud_render 15.2m (14/14 green first try: NEW RECORDS bundle 38s, Short1 2m41s, master-teasers 1m01s, cleanup 8s!)",
+    "upgradeApplied": "Promoted PositionalScarcityBoard (Gate B R2 95/100, PROMOTE) & PositionalCoastDiorama (luma 233.52-236.74) to src/components/nbe/; calibrated 16:9 transition SFX <= 0.22 landing Master 16:9 right on -14.8 LUFS / -3.5 dBTP (fixing EP17 -17.3 LUFS); increased PnLStatement row padding 13->18px & eliminated yellow row wash; extended broll_fetcher CRF auto-step to 29 for high-entropy surf footage; set new all-time stills batch (44 stills in 46.7s, 21-still delta 14.2s) & cloud mastering records (bundle 38s, Short1 2m41s, master-teasers 1m01s)"
+  }
 }
