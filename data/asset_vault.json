@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-25T14:59:39Z",
+  "updatedUtc": "2026-12-26T02:18:11Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -151,6 +151,34 @@
         "coins_only_gold",
         "shadow_catcher"
       ]
+    },
+    {
+      "path": "src/components/nbe/CommodityBarterRateBoard.tsx",
+      "episode": "ep15",
+      "verdict": "PROMOTE (Gate B R2 95/100)",
+      "tags": [
+        "commodity_money",
+        "barter",
+        "dual_price",
+        "purchasing_power",
+        "exchange_board",
+        "roughjs",
+        "compact_9x16"
+      ]
+    },
+    {
+      "path": "src/components/nbe/PrisonCommissaryDiorama.tsx",
+      "episode": "ep15",
+      "verdict": "Bright Studio 3D (luma 235.50-236.49, seamless shadowMaterial floor)",
+      "tags": [
+        "3d",
+        "commissary",
+        "seigniorage",
+        "monopoly_mint",
+        "commodity_money",
+        "coins_only_gold",
+        "shadow_catcher"
+      ]
     }
   ],
   "dioramas3D": [
@@ -237,6 +265,12 @@
       "file": "src/components/nbe/UberFloatDiorama.tsx",
       "meanLumaVerified": 235.84,
       "notes": "Dual-mode Bright Studio 3D (fare_siphon 16:9 235.84 / 9:16 236.21 & cash_flywheel 16:9 235.96; RoomEnvironment + ACESFilmic + Edges + un-tinted #FFFFFF CanvasTexture plaques + Studio Gold coins + seamless shadowMaterial floor + SAFE_9X16 clamped compact header/pills)."
+    },
+    {
+      "name": "PrisonCommissaryDiorama",
+      "file": "src/components/nbe/PrisonCommissaryDiorama.tsx",
+      "meanLumaVerified": 235.5,
+      "notes": "Dual-mode Bright Studio 3D (monopoly_mint 16:9 236.49 / 9:16 236.14 & seigniorage_siphon 16:9 235.50 / 9:16 235.98; RoomEnvironment + ACESFilmic + Edges + un-tinted #FFFFFF CanvasTexture plaques on elevated pedestal above GoldCoinStream + seamless shadowMaterial floor + SAFE_9X16 clamped compact header/pills)."
     }
   ],
   "audioGrooves": [
@@ -698,6 +732,26 @@
         "monetary",
         "ep13"
       ]
+    },
+    {
+      "path": "public/media/nbe/noodle_brick_cutout.png",
+      "tags": [
+        "ramen",
+        "noodle_brick",
+        "commodity_money",
+        "food",
+        "ep15_promoted"
+      ]
+    },
+    {
+      "path": "public/media/nbe/ramen_pack_cutout.png",
+      "tags": [
+        "ramen",
+        "commissary",
+        "commodity_money",
+        "food",
+        "ep15_promoted"
+      ]
     }
   ],
   "archivedBrollVaults": [
@@ -859,82 +913,97 @@
     },
     {
       "file": "broll_11_rotisserie.mp4",
-      "reason": "Ambiguous amber steam/glass macro close-up \u2014 replace with clear subject."
+      "reason": "Ambiguous amber steam/glass macro close-up — replace with clear subject."
     },
     {
       "file": "broll_04_card_tap.mp4",
       "pixabayId": "pixabay_269529",
-      "reason": "Contains Portuguese POS terminal text ('OPERA\u00c7\u00c3O ANULADA / RETIRE O CART\u00c3O') \u2014 spotted during EP03 zoomed screening (also previously archived in ep01 as broll_06_card.mp4)."
+      "reason": "Contains Portuguese POS terminal text ('OPERAÇÃO ANULADA / RETIRE O CARTÃO') — spotted during EP03 zoomed screening (also previously archived in ep01 as broll_06_card.mp4)."
     },
     {
       "file": "broll_08_office_charts.mp4 (retired)",
       "pixabayId": "pixabay_148867",
-      "reason": "Contains Korean Hangul Dubeolsik laptop keycaps across ~40% of frame \u2014 caught by EP05 Gate B R3 blind critic."
+      "reason": "Contains Korean Hangul Dubeolsik laptop keycaps across ~40% of frame — caught by EP05 Gate B R3 blind critic."
     },
     {
       "file": "broll_09_accounting_desk.mp4 (retired)",
       "pixabayId": "pixabay_293084",
-      "reason": "Contains Turkish keyboard keycaps (kntrl, \u00d6, \u00c7, \u015e) \u2014 caught during EP05 full-res foreign-text audit."
+      "reason": "Contains Turkish keyboard keycaps (kntrl, Ö, Ç, Ş) — caught during EP05 full-res foreign-text audit."
     },
     {
       "file": "broll_01_tv_livingroom.mp4 (retired)",
       "pixabayId": "pixabay_47601",
-      "reason": "Contains Turkish signage \u2014 caught during EP06 Step 1D full-res screening and replaced with pixabay_259050."
+      "reason": "Contains Turkish signage — caught during EP06 Step 1D full-res screening and replaced with pixabay_259050."
     },
     {
       "file": "broll_08_factory_line.mp4 (retired)",
       "pixabayId": "pixabay_141581",
-      "reason": "Contains Chinese signage ('\u5e86\u6866') \u2014 caught during EP06 Step 1D full-res screening (also archived in ep01 as broll_08_factory.mp4); replaced with pixabay_267358."
+      "reason": "Contains Chinese signage ('庆桦') — caught during EP06 Step 1D full-res screening (also archived in ep01 as broll_08_factory.mp4); replaced with pixabay_267358."
     },
     {
       "file": "broll_01_bank_columns.mp4 (retired)",
       "pixabayId": "pixabay_138379",
-      "reason": "Paris Pantheon carved French inscriptions ('AUX GRANDS HOMMES...', 'MAIRIE DU Ve...') & French flag \u2014 caught by EP07 Gate B R1 blind critic; replaced with pixabay_224333 (Galway, Ireland)."
+      "reason": "Paris Pantheon carved French inscriptions ('AUX GRANDS HOMMES...', 'MAIRIE DU Ve...') & French flag — caught by EP07 Gate B R1 blind critic; replaced with pixabay_224333 (Galway, Ireland)."
     },
     {
       "file": "broll_02_town_square.mp4 (retired)",
       "pixabayId": "pixabay_137375",
-      "reason": "Italian piazza (Asiago) with legible Italian signs 'Sala Giochi' and 'PELLICCE / CARTOLINE' \u2014 caught by EP07 Gate B R2 blind critic; replaced with pixabay_86774 (UK brick street)."
+      "reason": "Italian piazza (Asiago) with legible Italian signs 'Sala Giochi' and 'PELLICCE / CARTOLINE' — caught by EP07 Gate B R2 blind critic; replaced with pixabay_86774 (UK brick street)."
     },
     {
       "file": "broll_03_antique_books.mp4 (retired)",
       "pixabayId": "pixabay_113407",
-      "reason": "Antique leather book spines carry readable non-English Slavic/Central-European embossed lettering ('...MACUSKA...') inside the 9:16 safe zone \u2014 caught by EP09 Gate B R1 blind critic; replaced with pixabay_46922 (English US $1 engraving)."
+      "reason": "Antique leather book spines carry readable non-English Slavic/Central-European embossed lettering ('...MACUSKA...') inside the 9:16 safe zone — caught by EP09 Gate B R1 blind critic; replaced with pixabay_46922 (English US $1 engraving)."
     },
     {
       "file": "broll_05_austria_alpine.mp4 (retired)",
       "pixabayId": "pixabay_181518",
-      "reason": "Hallstatt lakeside yellow building carries legible German signage 'Hotel Gr\u00fcner Baum' in foreground \u2014 caught by EP10 Gate B R1 blind critic; replaced with pixabay_198280 (Wolfgangsee sunlit Austrian Alps, zero signage)."
+      "reason": "Hallstatt lakeside yellow building carries legible German signage 'Hotel Grüner Baum' in foreground — caught by EP10 Gate B R1 blind critic; replaced with pixabay_198280 (Wolfgangsee sunlit Austrian Alps, zero signage)."
     },
     {
       "file": "broll_05_coins_macro.mp4 (retired)",
       "pixabayId": "pixabay_91679",
-      "reason": "Anachronistic readable '10 EURO CENT' / '20 EURO CENT' coin text \u2014 caught by EP13 Gate B R1 blind critic; replaced with pixabay_81241 (factory production line)."
+      "reason": "Anachronistic readable '10 EURO CENT' / '20 EURO CENT' coin text — caught by EP13 Gate B R1 blind critic; replaced with pixabay_81241 (factory production line)."
     },
     {
       "file": "broll_09_dual_clocks.mp4 (retired)",
       "pixabayId": "pixabay_68062",
-      "reason": "Mirrored/reversed clock numerals (2,3,4,5 backwards) and dark 9:16 crop (L69) \u2014 caught by EP13 Gate B R1 blind critic; replaced with pixabay_212001 (brass clockwork gears)."
+      "reason": "Mirrored/reversed clock numerals (2,3,4,5 backwards) and dark 9:16 crop (L69) — caught by EP13 Gate B R1 blind critic; replaced with pixabay_212001 (brass clockwork gears)."
     },
     {
       "file": "broll_13_finance_desk.mp4 (retired)",
       "pixabayId": "pixabay_349089",
-      "reason": "Laptop screen displays Spanish Binance crypto exchange UI ('Comprar ETH', 'Vender ETH') \u2014 caught by EP14 Gate B R1 blind critic; replaced with pixabay_203260 (screenless hands typing on laptop)."
+      "reason": "Laptop screen displays Spanish Binance crypto exchange UI ('Comprar ETH', 'Vender ETH') — caught by EP14 Gate B R1 blind critic; replaced with pixabay_203260 (screenless hands typing on laptop)."
     },
     {
       "file": "broll_02_sedan_highway.mp4 (retired)",
       "pixabayId": "pixabay_132849",
-      "reason": "Highway cars display European blue-band license plates ('AA 8592 AA') \u2014 caught by EP14 Gate B R1 blind critic; replaced with pixabay_62367 (high-altitude cloverleaf aerial, zero readable plates)."
+      "reason": "Highway cars display European blue-band license plates ('AA 8592 AA') — caught by EP14 Gate B R1 blind critic; replaced with pixabay_62367 (high-altitude cloverleaf aerial, zero readable plates)."
+    },
+    {
+      "file": "broll_01_ramen_cup.mp4 (retired pre-TSX)",
+      "pixabayId": "pixabay_117216",
+      "reason": "Japanese cup-noodle lid prints legible kanji/katakana ('金ちゃん ヌードル') — caught during EP15 Step 1D broll_verify.jpg screening and replaced with pixabay_11716."
+    },
+    {
+      "file": "candidate_tobacco_kiosk (screened out)",
+      "pixabayId": "pixabay_21117",
+      "reason": "Storefront neon displays Cyrillic 'ТАБАК' signage — screened out during EP15 Step 1D candidate review."
+    },
+    {
+      "file": "candidate_bus_transit (screened out)",
+      "pixabayId": "pixabay_142755",
+      "reason": "Bus interior header displays Korean Hangul signage — screened out during EP15 Step 1D candidate review."
     }
   ],
   "bannedPixabayIds": [
     {
       "id": "pixabay_42701",
-      "reason": "EP11: Ukrainian/Russian Cyrillic blueprint labels ('\u044f\u043d\u0432\u0430\u0440\u044c', '\u0422\u0440\u043e\u0442\u0443\u0430\u0440', '\u041f\u0440\u043e\u0457\u0437\u0434')"
+      "reason": "EP11: Ukrainian/Russian Cyrillic blueprint labels ('январь', 'Тротуар', 'Проїзд')"
     },
     {
       "id": "pixabay_239967",
-      "reason": "EP11: Georgian '\u10dc\u10d8\u10e3 \u10d5\u10d4\u10d8\u10d5' / NEW WAVE Batumi hotel facade signage"
+      "reason": "EP11: Georgian 'ნიუ ვეივ' / NEW WAVE Batumi hotel facade signage"
     },
     {
       "id": "pixabay_91679",
@@ -951,6 +1020,18 @@
     {
       "id": "pixabay_132849",
       "reason": "EP14: European blue-band highway license plates ('AA 8592 AA')"
+    },
+    {
+      "id": "pixabay_117216",
+      "reason": "EP15: Japanese cup-noodle lid kanji/katakana ('金ちゃん ヌードル')"
+    },
+    {
+      "id": "pixabay_21117",
+      "reason": "EP15: Cyrillic 'ТАБАК' storefront neon signage"
+    },
+    {
+      "id": "pixabay_142755",
+      "reason": "EP15: Korean Hangul bus interior signage"
     }
   ]
 }

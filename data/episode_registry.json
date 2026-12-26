@@ -1587,7 +1587,119 @@
         "archiveSha256": "a2e6e4de1cab401defbb0629094d8a414e64ccd56958cc37b94f54c07b568a9b",
         "archivedUtc": "2026-12-26T00:17:11Z"
       }
+    },
+    {
+      "id": "ep15",
+      "status": "completed",
+      "title": "Why 59¢ Ramen Became Money Inside Prison",
+      "evidenceTrack": "Track 2",
+      "primaryFiling": "Michael Gibson-Light (2018) Qualitative Sociology 41(2):199-220 (18-month Sunbelt state prison audit & Table 2) + R. A. Radford (1945) Economica 12(48):189-201 + Federal BOP 2004 Smoking Ban & TRUFACS Commissary Lists + The Appeal 46-State Prison Commissary Database (April 2024, Florida $1.06 soup & 35.6% Keefe $175M site commission) + Prison Policy Initiative (Raher 2018, $947/yr canteen spend) + ACLU & UChicago Captive Labor Report (2022, $0.14-$0.63/hr wages & 7 zero-wage states)",
+      "pillar": "Wild Money & History",
+      "thumbnailFile": "Ep15_Thumb_A.png",
+      "openingArchetype": "PhysicalObjectTearDown",
+      "thumbnailArchetype": "RippedPaperMacroReveal",
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "51880805453",
+      "distinctiveEntities": [
+        "ramen",
+        "instant ramen",
+        "prison commissary",
+        "gibson-light",
+        "radford",
+        "cigarette standard",
+        "pow camp",
+        "mackerel",
+        "keefe group",
+        "tkc holdings",
+        "trinity services",
+        "site commissions",
+        "prison wages",
+        "commodity money",
+        "seigniorage"
+      ],
+      "durationSec16x9": 535.01,
+      "verticalPack": {
+        "files": [
+          "Ep15_Short1_9x16.mp4",
+          "Ep15_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          40.51,
+          40.71
+        ],
+        "metrics": {
+          "lufs": [
+            -14.3,
+            -14.3
+          ],
+          "truePeak": [
+            -4.3,
+            -4.4
+          ],
+          "brollCoverageAvg": 39.5
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 1,
+          "r1Score": 92,
+          "finalScore": 92
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 76,
+          "finalScore": 95,
+          "rndVerdict": "PROMOTE",
+          "r2Model": "flash"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.7,
+        "truePeak16x9": -3.9,
+        "brollCoverage16x9": 31.86,
+        "dioramaLumaMin": 235.5
+      },
+      "innovationBet": {
+        "name": "CommodityBarterRateBoard",
+        "gateBScore": 95,
+        "verdict": "PROMOTE",
+        "promotedPath": "src/components/nbe/CommodityBarterRateBoard.tsx"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v4.2",
+        "startedUtc": "2026-12-26T00:35:03Z",
+        "dispatchedUtc": "2026-12-26T01:58:48Z",
+        "completedUtc": "2026-12-26T02:18:12Z",
+        "totalCycleMinutes": 103.2,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 103.2,
+        "preProdMinutes": 83.8,
+        "cloudRenderMinutes": 12.7,
+        "proofQaMinutes": 5.3,
+        "deltaVsPrevMinutes": -20.8,
+        "tempoMedianPct": null,
+        "lufs": -14.7,
+        "truePeak": -3.9,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 2.9,
+          "sec_research": 4.3,
+          "script_vo": 12.8,
+          "broll": 4.8,
+          "tsx": 13.7,
+          "stills_qa": 45.1,
+          "qa_handoff": 5.3,
+          "cloudRender": 12.7
+        },
+        "topBottleneck": "stills_qa (45.1m across Gate B R1+R2 converting SplitFootageDesk split->fullbleed & yellow->red EvidenceHighlightCard wash) — cloud_render 12.7m (763s, 14/14 green first try: bundle 44s, Ch05 3D 4m52s, master-16x9 4m32s, master-teasers 1m33s)!",
+        "upgradeApplied": "Promoted CommodityBarterRateBoard to src/components/nbe/ (Gate B R2 95/100, PROMOTE); built bright studio PrisonCommissaryDiorama (luma 235.50-236.49, elevated pedestal above GoldCoinStream); standardized SplitFootageDesk mode=fullbleed + EvidenceHighlightCard highlightColor=red; cleared Gate A in 1 round (92/100); banned pixabay_117216, pixabay_21117 & pixabay_142755"
+      }
     }
   ],
-  "updatedUtc": "2026-12-26T00:15:35Z"
+  "updatedUtc": "2026-12-26T02:18:11Z"
 }

@@ -35,5 +35,35 @@
       "title": "Why One 35¢ Ramen Costs 4 Hours of Work Inside",
       "description": "Outside at Target, a pack of instant ramen costs about 35¢. Inside a Florida state prison, The Appeal's 46-state commissary audit found the same packet priced at $1.06 under a 35.6% state site-commission contract—while regular prison wages average 14–63¢/hr nationwide (0¢/hr in 7 states). Forensic institutional analysis, never financial advice."
     }
-  ]
+  ],
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v4.2",
+    "startedUtc": "2026-12-26T00:35:03Z",
+    "dispatchedUtc": "2026-12-26T01:58:48Z",
+    "completedUtc": "2026-12-26T02:18:12Z",
+    "totalCycleMinutes": 103.2,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 103.2,
+    "preProdMinutes": 83.8,
+    "cloudRenderMinutes": 12.7,
+    "proofQaMinutes": 5.3,
+    "deltaVsPrevMinutes": -20.8,
+    "tempoMedianPct": null,
+    "lufs": -14.7,
+    "truePeak": -3.9,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 2.9,
+      "sec_research": 4.3,
+      "script_vo": 12.8,
+      "broll": 4.8,
+      "tsx": 13.7,
+      "stills_qa": 45.1,
+      "qa_handoff": 5.3,
+      "cloudRender": 12.7
+    },
+    "topBottleneck": "stills_qa (45.1m across Gate B R1+R2 converting SplitFootageDesk split->fullbleed & yellow->red EvidenceHighlightCard wash) — cloud_render 12.7m (763s, 14/14 green first try: bundle 44s, Ch05 3D 4m52s, master-16x9 4m32s, master-teasers 1m33s)!",
+    "upgradeApplied": "Promoted CommodityBarterRateBoard to src/components/nbe/ (Gate B R2 95/100, PROMOTE); built bright studio PrisonCommissaryDiorama (luma 235.50-236.49, elevated pedestal above GoldCoinStream); standardized SplitFootageDesk mode=fullbleed + EvidenceHighlightCard highlightColor=red; cleared Gate A in 1 round (92/100); banned pixabay_117216, pixabay_21117 & pixabay_142755"
+  }
 }
