@@ -1577,6 +1577,15 @@
         },
         "topBottleneck": "stills_qa (56.6m across Gate B R1+R2 incl. 18-clip CRF-26 B-roll re-trim & context compaction) — cloud_render 14.0m (842s) w/ NEW ALL-TIME RECORDS: Ch05 3D 4m15s & master-teasers 1m06s!",
         "upgradeApplied": "Retired Teaser1 on EP14+ (2 Standalone Shorts, 9 Puck TTS calls, 14/14 cloud jobs green); promoted MarketplaceFloatSiphonCard to src/components/nbe/ (Gate B R2 95/100, PROMOTE 24/25); fixed VerticalCaptionBand overflow shadow clip permanently; built UberFloatDiorama (luma 235.84-236.21); banned pixabay_349089 (Spanish Binance UI) & pixabay_132849 (Euro plates)"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 36.35,
+        "archiveMb": 36.34,
+        "clipCount": 18,
+        "releaseTag": "asset-vault-ep14",
+        "archiveSha256": "a2e6e4de1cab401defbb0629094d8a414e64ccd56958cc37b94f54c07b568a9b",
+        "archivedUtc": "2026-12-26T00:17:11Z"
       }
     }
   ],
