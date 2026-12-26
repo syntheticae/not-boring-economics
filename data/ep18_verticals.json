@@ -1,0 +1,23 @@
+{
+  "episode": "ep18",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep18Short1Vertical",
+      "kind": "standalone_short",
+      "title": "In a $0 AI World, Who Gets the Malibu Beach House?",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "text": "[[BEAT:hook]] Elon Musk says AI and humanoid robots will make goods so abundant you won't even need to save money. Suppose he's right and factory prices hit zero tomorrow. Who gets the Malibu beach house? [[BEAT:positional_wall]] Robots can print ten billion living rooms inland, yet they can't print one extra inch of Pacific shoreline. Per U.S. Census and NOAA data, one hundred thirty-four million American households share roughly forty-five thousand prime sandy oceanfront home lots nationwide. That's one beach house per three thousand families! Economist Fred Hirsch called these positional goods, where supply sits frozen at zero elasticity. [[BEAT:stockholm_wait]] And killing dollar prices doesn't make scarce places free. In Stockholm, where strict rent caps replace market bidding with a public waitlist, nearly eight hundred ninety-five thousand people stand in line, and prime waterfront island apartments take twenty-one years to get! Abolish cash, and you just pay with decades of your youth!"
+    },
+    {
+      "id": "short2",
+      "compId": "Ep18Short2Vertical",
+      "kind": "standalone_short",
+      "title": "Why Abolishing Money Recreates It in 24 Hours",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "text": "[[BEAT:hook]] Suppose AI kills human paychecks and society bans money completely. How do you decide which family gets a scarce Malibu beach house without creating a new elite? [[BEAT:lottery_and_dacha_trap]] Try a committee or social score, and history shows what happens: in the Soviet Union, state Black Sea villas cost near zero rubles, yet Party insiders grabbed every single key. Try a random lottery, and you hit a two-way trap. Ban winners from trading, and someone who hates sand gets Malibu while a lifelong surfer stays locked inland. Allow winners to trade their beach week for concert seats or compute time, and shadow prices re-invent money within twenty-four hours! [[BEAT:dividend_fix]] Economists Henry George and Nobel laureate William Vickrey showed the real fix: give every citizen an equal annual Commons Credit, auction fixed beachfront leases openly, and recycle one hundred percent of that rent straight back into everyone else's wallet!"
+    }
+  ]
+}

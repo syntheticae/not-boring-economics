@@ -1,0 +1,41 @@
+{
+  "episode": "ep18",
+  "title": "In a $0 World, Who Gets the Beach House?",
+  "pillar": "Economic Thought Experiments",
+  "evidenceTrack": "Track 3",
+  "ticker": null,
+  "thumbnailText": "WAIT IN LINE",
+  "thumbnailFile": "Final/Episode 18/Ep18_Thumb_A.png",
+  "srtEnFile": "Final/Episode 18/Ep18_Master_16x9.en.srt",
+  "description": "What happens to a Malibu beach house if AI and humanoid robots drive factory costs and human paychecks to $0? At VivaTech 2024 and Davos 2026, Elon Musk predicted universal high income and abundance so extreme you won't even need to save money. Yet in 1976, economist Fred Hirsch exposed the wall no robot can print past: positional goods. Per U.S. Census Bureau (134M American households) and NOAA shoreline surveys (~45,000 prime sandy oceanfront home lots nationwide), roughly 3,000 families compete for every prime beachfront lot (0.034% coastal share). Abolishing dollar prices never abolishes scarcity—it just swaps cash for three worse rationing currencies: (1) Time in queues (Yoram Barzel 1974; Stockholm Bostadsförmedlingen's Jan 2026 report showing 894,592 people in line and a 21.0-year wait for prime Innerstaden island apartments), (2) Lotteries & instant shadow money (Alvin Roth 2015; BLM's The Wave 64/day permit lottery; R.A. Radford's 1945 POW camp), or (3) Insider committee rank (János Kornai 1980 & Mikhail Voslensky on zero-ruble Soviet Nomenklatura Black Sea dachas). The formal mechanism fix—combining Henry George's 1879 zero-deadweight land rent, Nobel laureate William Vickrey's 1961 second-price auction, and Posner & Weyl's periodic lease model—keeps money alive as an equal annual citizen dividend while recycling 100% of positional lease bids back to everyone who stepped aside, with real-world fiscal pillars already operating in Singapore (90% state land, 88.9% homeownership) and the Alaska Permanent Fund ($91.9B fund paying unconditional resident dividends).\n\nDisclaimer: Forensic economic theory, mechanism design, and empirical archival explanation only—never financial, investment, legal, or tax advice.\n\nChapters:\n0:00 The $0 Paycheck Paradox & The Malibu Beach House\n1:03 Keynes (1930) vs. Fred Hirsch's 1976 Positional Wall (1 in 3,000)\n2:43 Currency #1 — Time: Barzel (1974) & Stockholm's 21-Year Waitlist\n4:20 Currency #2 & #3 — Lotteries, Shadow Cash & Soviet Dacha Rank\n6:08 Inside the 3D Positional Bottleneck & Commons Dividend Loop\n6:48 Currency #4 — George (1879), Vickrey Auctions & Alaska's $91.9B Proof\n8:32 Score All 4 Worlds: What Money Actually Is\n\nPrimary Track 3 Economic & Empirical Sources:\n- Fred Hirsch (1976), \"Social Limits to Growth\", Harvard University Press: https://www.hup.harvard.edu/books/9780674813656\n- Yoram Barzel (1974), \"A Theory of Rationing by Waiting\", Journal of Law and Economics 17(1):73–95: https://www.journals.uchicago.edu/doi/10.1086/466785\n- Bostadsförmedlingen i Stockholm AB (Jan 19, 2026), Annual Housing Queue Statistics 2025 (894,592 queued; 21.0-yr Innerstaden wait): https://bostad.stockholm.se/nyheter/2026/01/rekordmanga-bostader-formedlades-under-2025/\n- U.S. Census Bureau Population & Household Estimates (2025–2026) & NOAA Office for Coastal Management Shoreline Mileage: https://coast.noaa.gov/data/docs/states/shoreline.pdf\n- Alvin E. Roth (2015), \"Who Gets What — and Why\", Houghton Mifflin Harcourt & U.S. BLM Paria Canyon \"The Wave\" Lottery (Recreation.gov): https://www.recreation.gov/permits/274309\n- R.A. Radford (1945), \"The Economic Organisation of a P.O.W. Camp\", Economica 12(48):189–201: https://doi.org/10.2307/2550133\n- János Kornai (1980), \"Economics of Shortage\", North-Holland & Mikhail Voslensky (1984), \"Nomenklatura\"\n- Henry George (1879), \"Progress and Poverty\" & William Vickrey (1961), \"Counterspeculation, Auctions, and Competitive Sealed Tenders\", Journal of Finance 16(1):8–37: https://doi.org/10.1111/j.1540-6261.1961.tb02789.x\n- Eric A. Posner & E. Glen Weyl (2018), \"Radical Markets\", Princeton University Press\n- Sock-Yong Phang (Singapore Management University), Georgist Land Value Capture & HDB Studies; Singapore Dept of Statistics Homeownership (88.9%): https://www.singstat.gov.sg/\n- Alaska Permanent Fund Corporation FY2026 Annual Report ($91.9B fund; Oct 2026 PFD $1,200): https://apfc.org/annual-reports/",
+  "tags": [
+    "post scarcity economics",
+    "positional goods explained",
+    "universal high income Elon Musk",
+    "if AI replaces jobs",
+    "what happens when money disappears",
+    "Stockholm 20 year apartment queue",
+    "Henry George land value tax",
+    "Vickrey auction explained",
+    "Not Boring Economics",
+    "economic thought experiment"
+  ],
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep18Short1Vertical",
+      "role": "standalone_short",
+      "title": "If AI Makes Everything Free, Who Gets the Beach House?",
+      "description": "Robots can print 10 billion living rooms inland—yet zero extra inches of Pacific shoreline. Per U.S. Census and NOAA data, 134M American households share ~45,000 prime sandy oceanfront home lots (1 in 3,000), and Stockholm's 894,592-person rent-controlled waitlist proves killing dollar prices turns into a 21-year wait. Forensic economics, never financial advice."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep18Short2Vertical",
+      "role": "standalone_short",
+      "title": "Why Banning Money Backfires Within 24 Hours",
+      "description": "Ban money in an AI post-paycheck world and how do you ration scarce Malibu beach houses? Soviet zero-ruble Black Sea dachas went straight to party insiders, untradeable lotteries trap surfers inland, and tradeable permits reinvent shadow cash overnight—unless society pairs equal citizen credits with Henry George & William Vickrey lease auctions. Forensic economics, never financial advice."
+    }
+  ],
+  "openingArchetype": "CounterintuitiveNumberReveal",
+  "thumbnailArchetype": "MonumentalScaleDepth"
+}

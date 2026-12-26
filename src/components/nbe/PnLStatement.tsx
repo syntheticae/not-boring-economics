@@ -186,14 +186,14 @@ export const PnLStatement: React.FC<PnLStatementProps> = ({
                 display: "grid",
                 gridTemplateColumns: "1fr 220px 140px",
                 alignItems: "baseline",
-                padding: row.isTotal ? "16px 10px" : "13px 10px",
+                padding: row.isTotal ? "20px 10px" : "18px 10px",
                 borderTop: row.isSubtotal || row.isTotal ? `2px solid ${NBE_COLORS.ink}` : `1px solid ${NBE_COLORS.rule}`,
                 borderBottom: row.isTotal ? `4px double ${NBE_COLORS.ink}` : "none",
                 backgroundColor:
                   row.highlightRed
                     ? `rgba(215, 38, 30, ${0.11 * p})`
                     : activeRowIndex === idx
-                      ? `rgba(255, 212, 59, ${0.22 * p})`
+                      ? `rgba(215, 38, 30, ${0.08 * p})`
                       : "transparent",
                 opacity: p * dimFactor,
                 transform: `translateX(${(1 - p) * -18}px) scale(${activeRowIndex === idx ? 1.015 : 1})`,
@@ -228,7 +228,7 @@ export const PnLStatement: React.FC<PnLStatementProps> = ({
                     color={circleColor}
                     strokeWidth={4.5}
                     padX={16}
-                    padY={6}
+                    padY={8}
                   >
                     {renderedValue}
                   </RedPenWrap>

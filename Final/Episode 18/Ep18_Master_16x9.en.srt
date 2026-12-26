@@ -1,0 +1,1038 @@
+1
+00:00:00,000 --> 00:00:02,600
+If AI makes your paycheck
+dead at zero dollars,
+
+2
+00:00:02,620 --> 00:00:06,620
+why would a Malibu beach house still cost
+you twenty-one years before you move in?
+
+3
+00:00:06,880 --> 00:00:09,440
+Listen to the boldest promise coming
+out of Silicon Valley right now.
+
+4
+00:00:09,680 --> 00:00:13,820
+At VivaTech in Paris, Elon Musk predicted
+that AI and humanoid robots won't bring
+
+5
+00:00:13,840 --> 00:00:14,980
+universal basic income.
+
+6
+00:00:15,380 --> 00:00:19,180
+He called it universal high income,
+with no shortage of goods or services,
+
+7
+00:00:19,200 --> 00:00:21,300
+and eventually no need
+to save money at all.
+
+8
+00:00:21,620 --> 00:00:24,580
+For the next ten minutes, let's grant
+that technology dream completely.
+
+9
+00:00:25,060 --> 00:00:28,400
+Suppose solar-powered robots
+mine raw ore, run automated fabs,
+
+10
+00:00:28,420 --> 00:00:30,020
+and drop the marginal cost of cars,
+
+11
+00:00:30,640 --> 00:00:33,200
+groceries, OLED screens,
+and prefab homes near zero.
+
+12
+00:00:33,520 --> 00:00:35,740
+Every family gets a robot
+chef and a luxury kitchen.
+
+13
+00:00:36,180 --> 00:00:40,280
+Then three thousand families drive down
+to the Pacific Ocean and point at the same
+
+14
+00:00:40,300 --> 00:00:42,200
+wooden stilt house on Malibu's sand.
+
+15
+00:00:42,560 --> 00:00:44,680
+Robots can print ten
+billion living rooms inland,
+
+16
+00:00:45,080 --> 00:00:48,280
+yet they can't print one extra inch
+of natural California shoreline.
+
+17
+00:00:48,480 --> 00:00:51,060
+When money disappears, scarcity
+doesn't vanish with it.
+
+18
+00:00:51,280 --> 00:00:52,720
+It mutates into four hidden currencies.
+
+19
+00:00:53,340 --> 00:00:57,040
+Let's test all four using real economic
+archives and empirical housing ledgers.
+
+20
+00:00:57,060 --> 00:01:01,020
+As always, this is pure economic
+analysis, zero partisan politics and never
+
+21
+00:01:01,040 --> 00:01:02,040
+financial advice.
+
+22
+00:01:03,267 --> 00:01:06,487
+Economists spotted this abundance trap
+nearly a century before modern AI.
+
+23
+00:01:06,847 --> 00:01:09,767
+In nineteen thirty, John Maynard Keynes
+split human wants into two buckets:
+
+24
+00:01:10,187 --> 00:01:12,207
+absolute material needs
+that technology can satisfy,
+
+25
+00:01:12,227 --> 00:01:15,107
+and relative status needs
+that stay insatiable forever.
+
+26
+00:01:15,127 --> 00:01:18,487
+Forty-six years later, British economist
+Fred Hirsch gave that bottleneck its formal
+
+27
+00:01:18,507 --> 00:01:21,487
+name in his nineteen seventy-six
+classic, Social Limits to Growth.
+
+28
+00:01:21,507 --> 00:01:24,927
+Hirsch divided the world into the material
+economy and the positional economy.
+
+29
+00:01:25,207 --> 00:01:27,087
+In the material economy,
+factories scale horizontally.
+
+30
+00:01:27,527 --> 00:01:30,547
+If ten million more people want a
+television, robots stamp out ten million more
+
+31
+00:01:30,567 --> 00:01:30,717
+screens.
+
+32
+00:01:30,727 --> 00:01:33,667
+In the positional economy,
+supply sits frozen vertically.
+
+33
+00:01:34,167 --> 00:01:37,447
+You can't mass-produce an original
+Rembrandt, a front-row Game Seven seat,
+
+34
+00:01:37,707 --> 00:01:39,087
+or an uncrowded ocean bluff.
+
+35
+00:01:39,427 --> 00:01:40,027
+Put hard U.S.
+
+36
+00:01:40,047 --> 00:01:41,607
+government numbers on that shoreline wall.
+
+37
+00:01:41,867 --> 00:01:42,167
+Per U.S.
+
+38
+00:01:42,187 --> 00:01:45,227
+Census Bureau twenty twenty-six estimates,
+three hundred forty-two point three
+
+39
+00:01:45,247 --> 00:01:47,987
+million Americans form roughly one
+hundred thirty-four million households.
+
+40
+00:01:48,527 --> 00:01:49,567
+Now open NOAA's official U.S.
+
+41
+00:01:49,587 --> 00:01:50,467
+coastline survey.
+
+42
+00:01:50,487 --> 00:01:52,687
+Across the entire contiguous
+Lower Forty-Eight states,
+
+43
+00:01:53,087 --> 00:01:55,847
+general ocean coastline measures just
+four thousand nine hundred ninety-three
+
+44
+00:01:55,867 --> 00:01:56,707
+statute miles.
+
+45
+00:01:56,727 --> 00:01:59,367
+California's whole Pacific coast
+is eight hundred forty miles,
+
+46
+00:01:59,647 --> 00:02:01,867
+mostly rocky cliffs, public
+state beaches, ports,
+
+47
+00:02:02,047 --> 00:02:02,847
+and Highway One.
+
+48
+00:02:02,867 --> 00:02:05,987
+The City of Malibu hugs twenty-one miles
+of shoreline with roughly twelve hundred
+
+49
+00:02:06,007 --> 00:02:09,467
+direct beachfront home lots, where median
+oceanfront listings sit between seven and
+
+50
+00:02:09,487 --> 00:02:10,967
+eight point five million dollars.
+
+51
+00:02:10,987 --> 00:02:13,747
+Run the illustrative geometry across all
+four thousand nine hundred ninety-three
+
+52
+00:02:13,767 --> 00:02:15,267
+Lower Forty-Eight coastal miles.
+
+53
+00:02:15,627 --> 00:02:17,907
+Once you subtract public
+parks, wetlands, naval bases,
+
+54
+00:02:18,147 --> 00:02:21,327
+and steep bluffs, prime sandy
+single-family oceanfront lots number roughly
+
+55
+00:02:21,347 --> 00:02:22,787
+forty-five thousand nationwide.
+
+56
+00:02:22,807 --> 00:02:25,947
+Divide forty-five thousand beach houses
+by one hundred thirty-four million
+
+57
+00:02:25,967 --> 00:02:26,747
+households.
+
+58
+00:02:26,767 --> 00:02:30,667
+That's zero point zero three four percent,
+or roughly one prime beach house for
+
+59
+00:02:30,687 --> 00:02:32,387
+every three thousand American families!
+
+60
+00:02:32,867 --> 00:02:35,287
+Handing everyone infinite cash,
+or deleting money tomorrow,
+
+61
+00:02:35,307 --> 00:02:37,747
+can't put three thousand
+families on one deck.
+
+62
+00:02:38,147 --> 00:02:40,227
+As Hirsch warned, when
+everyone stands on tiptoe,
+
+63
+00:02:40,487 --> 00:02:41,507
+nobody sees any better.
+
+64
+00:02:43,100 --> 00:02:44,860
+So kill dollar prices right now.
+
+65
+00:02:45,100 --> 00:02:47,660
+Set the rent on every beach
+house to zero dollars,
+
+66
+00:02:47,680 --> 00:02:50,020
+and try Allocation Rule
+Number One: first come,
+
+67
+00:02:50,360 --> 00:02:51,200
+first served.
+
+68
+00:02:51,220 --> 00:02:52,800
+Open a fair public waitlist.
+
+69
+00:02:52,820 --> 00:02:56,480
+In April nineteen seventy-four, economist
+Yoram Barzel published the formal math of
+
+70
+00:02:56,500 --> 00:02:58,260
+queues in the Journal
+of Law and Economics,
+
+71
+00:02:58,720 --> 00:03:00,400
+titled A Theory of Rationing by Waiting.
+
+72
+00:03:00,420 --> 00:03:02,180
+Barzel proved a brutal law.
+
+73
+00:03:02,660 --> 00:03:05,360
+Setting the money price of a scarce
+good to zero never makes it free.
+
+74
+00:03:05,820 --> 00:03:08,060
+Buyers simply bid the price
+up in a different currency:
+
+75
+00:03:08,340 --> 00:03:09,260
+wasted time.
+
+76
+00:03:09,280 --> 00:03:13,100
+The queue grows until waiting burns
+away the exact value of the prize.
+
+77
+00:03:13,120 --> 00:03:14,900
+You don't have to guess how
+long that housing line gets,
+
+78
+00:03:14,920 --> 00:03:17,740
+because Stockholm runs a real-world
+version every single day.
+
+79
+00:03:17,920 --> 00:03:21,520
+Sweden caps apartment rents well below
+market clearing under utility-value rules,
+
+80
+00:03:21,540 --> 00:03:25,640
+so Stockholm's Municipal Housing Agency
+allocates leases strictly by years spent
+
+81
+00:03:25,660 --> 00:03:26,940
+registered in a public queue.
+
+82
+00:03:27,220 --> 00:03:30,660
+Open Bostadsformedlingen's official
+January twenty twenty-six annual summary for
+
+83
+00:03:30,680 --> 00:03:31,540
+twenty twenty-five.
+
+84
+00:03:31,560 --> 00:03:34,940
+By December thirty-first, eight hundred
+ninety-four thousand five hundred ninety-two
+
+85
+00:03:34,960 --> 00:03:37,160
+people stood registered in
+Stockholm's housing queue!
+
+86
+00:03:37,440 --> 00:03:41,040
+Yet only twenty thousand eight hundred
+sixty-one apartments were allocated all year.
+
+87
+00:03:41,360 --> 00:03:43,060
+Check the official wait-time
+clock across districts.
+
+88
+00:03:43,500 --> 00:03:46,540
+Across greater Stockholm, the average
+wait hit nine point zero years.
+
+89
+00:03:46,960 --> 00:03:49,560
+Inside Stockholm City, it climbed
+to twelve point four years.
+
+90
+00:03:49,940 --> 00:03:53,520
+And for prime inner-city waterfront island
+districts like Sodermalm and Ostermalm,
+
+91
+00:03:53,540 --> 00:03:55,820
+average queue times hit twenty-one years!
+
+92
+00:03:55,840 --> 00:03:59,380
+Five hundred forty-six leases in twenty
+twenty-five went to applicants who'd waited
+
+93
+00:03:59,400 --> 00:04:00,520
+over two decades.
+
+94
+00:04:00,940 --> 00:04:03,060
+Notice the hidden tragedy
+of rationing by time.
+
+95
+00:04:03,320 --> 00:04:06,860
+When someone pays dollars for a scarce
+view, those dollars transfer to a seller or a
+
+96
+00:04:06,880 --> 00:04:09,040
+public tax fund that can
+build roads or schools.
+
+97
+00:04:09,060 --> 00:04:11,800
+When you pay twenty-one years
+of your youth sitting in line,
+
+98
+00:04:12,160 --> 00:04:13,520
+nobody collects those twenty-one years.
+
+99
+00:04:13,920 --> 00:04:16,240
+They evaporate as pure
+economic deadweight loss,
+
+100
+00:04:16,260 --> 00:04:18,460
+while locking young
+outsiders out completely.
+
+101
+00:04:20,167 --> 00:04:21,827
+Okay, scratch the
+twenty-one-year waitlist.
+
+102
+00:04:22,067 --> 00:04:25,987
+Try Currency Number Two: a pure random
+lottery where every citizen gets an equal
+
+103
+00:04:26,007 --> 00:04:26,927
+digital ticket.
+
+104
+00:04:26,947 --> 00:04:30,527
+America already uses lotteries whenever
+cash prices feel unfair on scarce natural
+
+105
+00:04:30,547 --> 00:04:31,247
+wonders.
+
+106
+00:04:31,267 --> 00:04:34,067
+On Recreation dot gov, Arizona's
+sandstone canyon The Wave
+
+107
+00:04:34,527 --> 00:04:38,587
+caps fragile access at sixty-four hikers
+a day against over one hundred sixty-eight
+
+108
+00:04:38,607 --> 00:04:42,487
+thousand annual online entries, giving
+summer applicants roughly two percent odds.
+
+109
+00:04:42,927 --> 00:04:46,147
+New York City waterfront
+affordable-housing lotteries routinely draw over eighty
+
+110
+00:04:46,167 --> 00:04:48,727
+thousand applications for
+fewer than one hundred units.
+
+111
+00:04:48,747 --> 00:04:51,787
+As Nobel laureate Alvin Roth
+explains in Who Gets What and Why,
+
+112
+00:04:52,047 --> 00:04:55,147
+random lotteries look fair on day one,
+but they're completely blind to preference
+
+113
+00:04:55,167 --> 00:04:56,167
+intensity.
+
+114
+00:04:56,327 --> 00:04:57,987
+That creates an inescapable two-way trap.
+
+115
+00:04:58,427 --> 00:05:00,527
+Suppose you ban lottery winners
+from trading their Malibu lease.
+
+116
+00:05:00,887 --> 00:05:04,527
+Now a lifelong surfer who'd gladly live
+in a tiny room just to surf at dawn loses
+
+117
+00:05:04,547 --> 00:05:06,927
+out to an inland winner who
+hates sand in their shoes,
+
+118
+00:05:07,267 --> 00:05:08,367
+yet keeps the free house anyway.
+
+119
+00:05:08,787 --> 00:05:11,827
+So suppose you fix that mismatch by
+letting winners swap their beach week with other
+
+120
+00:05:11,847 --> 00:05:12,667
+citizens.
+
+121
+00:05:12,687 --> 00:05:14,327
+The instant you allow trades, economist R.
+
+122
+00:05:14,347 --> 00:05:14,507
+A.
+
+123
+00:05:14,527 --> 00:05:17,987
+Radford's nineteen forty-five
+prisoner-of-war camp theorem fires up.
+
+124
+00:05:18,007 --> 00:05:21,387
+Somebody offers three concert front-row
+passes, extra AI compute priority,
+
+125
+00:05:21,407 --> 00:05:23,647
+or rare vintage wine for
+your July beach week.
+
+126
+00:05:24,087 --> 00:05:27,807
+Within twenty-four hours, secondary
+trading re-invents shadow prices and money from
+
+127
+00:05:27,827 --> 00:05:28,647
+scratch!
+
+128
+00:05:28,667 --> 00:05:31,347
+That leaves Currency Number Three:
+ban trading and let a merit board,
+
+129
+00:05:31,527 --> 00:05:34,907
+government ministry, or social-score
+algorithm decide who deserves the ocean view.
+
+130
+00:05:35,267 --> 00:05:38,647
+Hungarian economist Janos Kornai audited
+that exact system in his nineteen eighty
+
+131
+00:05:38,667 --> 00:05:42,567
+classic, Economics of Shortage, alongside
+historian Mikhail Voslensky's study of the
+
+132
+00:05:42,587 --> 00:05:43,787
+Soviet Nomenklatura.
+
+133
+00:05:43,807 --> 00:05:45,827
+In the Soviet Union, private
+land markets were illegal,
+
+134
+00:05:45,847 --> 00:05:49,927
+and state Black Sea villas in Crimea or
+pine dachas in Peredelkino carried symbolic
+
+135
+00:05:49,947 --> 00:05:51,427
+near-zero ruble rent.
+
+136
+00:05:51,687 --> 00:05:53,827
+Factory welders didn't
+get the beachfront villas.
+
+137
+00:05:54,007 --> 00:05:57,707
+Senior ministry officials, favored
+generals, and connected insiders got them,
+
+138
+00:05:57,727 --> 00:06:00,487
+and lost the keys the afternoon
+they fell out of political favor.
+
+139
+00:06:00,787 --> 00:06:02,447
+Abolishing cash didn't abolish elites.
+
+140
+00:06:02,467 --> 00:06:06,467
+It just replaced transparent bank
+balances with opaque bureaucratic rank.
+
+141
+00:06:07,967 --> 00:06:11,447
+Step onto our three-dimensional coastal
+studio desk to see why three of those four
+
+142
+00:06:11,467 --> 00:06:12,467
+systems jam.
+
+143
+00:06:12,707 --> 00:06:16,647
+On the left, an automated AI factory belt
+stamps out limitless zero-dollar material
+
+144
+00:06:16,667 --> 00:06:18,787
+goods, clearing one
+hundred percent of demand.
+
+145
+00:06:19,067 --> 00:06:22,067
+On the right sits one fixed
+twenty-one-mile shoreline parcel
+
+146
+00:06:22,587 --> 00:06:24,307
+facing three thousand households per lot.
+
+147
+00:06:24,627 --> 00:06:28,647
+Blocking cash prices simply piles families
+behind a twenty-one-year waitlist gate or
+
+148
+00:06:28,667 --> 00:06:29,787
+an insider velvet rope.
+
+149
+00:06:30,207 --> 00:06:33,807
+Now flip the diorama to the fourth
+mechanism: an open positional lease dividend.
+
+150
+00:06:34,287 --> 00:06:36,867
+Every citizen starts each year with
+an equal pool of Commons Credits.
+
+151
+00:06:36,887 --> 00:06:40,087
+Whoever wants the beach house most
+bids their credits on a seasonal lease,
+
+152
+00:06:40,567 --> 00:06:44,007
+and one hundred percent of that rent
+streams right back out to boost the wallets of
+
+153
+00:06:44,027 --> 00:06:46,327
+the two thousand nine hundred
+ninety-nine families living inland!
+
+154
+00:06:48,067 --> 00:06:50,367
+That fourth mechanism
+isn't futuristic guesswork.
+
+155
+00:06:50,607 --> 00:06:53,247
+It's a synthesis of two classic
+breakthroughs in economic design.
+
+156
+00:06:53,547 --> 00:06:57,027
+In eighteen seventy-nine, American
+economist Henry George published Progress and
+
+157
+00:06:57,047 --> 00:06:59,067
+Poverty, building on David
+Ricardo's Law of Rent.
+
+158
+00:06:59,387 --> 00:07:00,967
+George noticed a crucial asymmetry.
+
+159
+00:07:01,227 --> 00:07:04,487
+If you tax factories, code, or
+labor, people build and work less.
+
+160
+00:07:04,907 --> 00:07:08,507
+Yet if you charge full market rent on the
+unimproved location value of scarce land,
+
+161
+00:07:08,807 --> 00:07:11,227
+the supply of land drops
+by zero point zero percent!
+
+162
+00:07:11,247 --> 00:07:15,227
+Nobody manufactured the Pacific coastline,
+and nobody can hide a Malibu beach lot in
+
+163
+00:07:15,247 --> 00:07:16,287
+a Cayman Islands shell company.
+
+164
+00:07:16,307 --> 00:07:19,667
+Pair Henry George's land rent with
+nineteen ninety-six Nobel laureate William
+
+165
+00:07:19,687 --> 00:07:21,847
+Vickrey's nineteen sixty-one
+second-price auction,
+
+166
+00:07:22,227 --> 00:07:25,687
+plus economists Eric Posner and Glen
+Weyl's periodic lease model in Radical Markets.
+
+167
+00:07:26,087 --> 00:07:28,447
+Here's how that solves an AI
+world without human paychecks.
+
+168
+00:07:28,807 --> 00:07:32,907
+Wages can hit zero, yet money survives
+as an equal annual Citizen Compute and
+
+169
+00:07:32,927 --> 00:07:35,447
+Commons Dividend deposited
+into every adult's account.
+
+170
+00:07:35,707 --> 00:07:37,447
+When you order robot-grown
+groceries, healthcare,
+
+171
+00:07:37,927 --> 00:07:39,807
+or a spacious automated
+home in Austin or Denver,
+
+172
+00:07:40,247 --> 00:07:43,487
+competitive marginal cost sits near
+zero, so it barely touches your credits.
+
+173
+00:07:43,887 --> 00:07:45,727
+Only when you claim a fixed
+positional bottleneck,
+
+174
+00:07:45,747 --> 00:07:48,407
+like a Malibu oceanfront lot
+or a Manhattan penthouse,
+
+175
+00:07:48,647 --> 00:07:50,927
+do you bid your annual credits
+in an open lease auction.
+
+176
+00:07:51,327 --> 00:07:54,727
+And every single credit you pay recycles
+equally to everyone who didn't get the
+
+177
+00:07:54,747 --> 00:07:55,387
+beach house!
+
+178
+00:07:55,407 --> 00:07:58,167
+Two real economies already prove
+key halves of this ledger at scale.
+
+179
+00:07:58,587 --> 00:08:01,767
+Look at Singapore, audited in Singapore
+Management University economist Sock-Yong
+
+180
+00:08:01,787 --> 00:08:03,427
+Phang's Georgist land-rent studies.
+
+181
+00:08:03,447 --> 00:08:06,327
+Singapore's state holds roughly
+ninety percent of national land,
+
+182
+00:08:06,567 --> 00:08:08,987
+auctions ninety-nine-year leases
+to capture prime location value,
+
+183
+00:08:09,007 --> 00:08:11,882
+and recycles those revenues into public
+infrastructure and housing with an
+
+184
+00:08:11,902 --> 00:08:14,487
+eighty-eight point nine percent
+resident homeownership rate!
+
+185
+00:08:14,507 --> 00:08:18,027
+Then open the June twenty twenty-six
+Annual Report of the Alaska Permanent Fund
+
+186
+00:08:18,047 --> 00:08:18,807
+Corporation.
+
+187
+00:08:18,827 --> 00:08:20,787
+Built on fixed natural-resource
+lease royalties,
+
+188
+00:08:21,167 --> 00:08:24,747
+Alaska's sovereign fund now holds
+ninety-one point nine billion dollars,
+
+189
+00:08:24,767 --> 00:08:27,887
+paying every eligible resident an
+equal unconditional annual dividend,
+
+190
+00:08:28,287 --> 00:08:30,787
+including twelve hundred dollars per
+person in October twenty twenty-six.
+
+191
+00:08:32,400 --> 00:08:35,440
+Put all four post-abundance
+worlds on one forensic scoreboard.
+
+192
+00:08:35,900 --> 00:08:39,660
+Kill money and use waitlists, and you
+burn twenty-one years of human life in
+
+193
+00:08:39,680 --> 00:08:40,680
+Stockholm-style queues.
+
+194
+00:08:41,100 --> 00:08:44,860
+Use non-tradable lotteries, and surfers
+lose beaches to people who hate sand,
+
+195
+00:08:45,360 --> 00:08:48,000
+while tradable lotteries re-invent
+shadow cash before sunset.
+
+196
+00:08:48,540 --> 00:08:52,220
+Use merit boards or committees, and
+connected insiders quietly hand themselves
+
+197
+00:08:52,240 --> 00:08:53,700
+Crimea dachas for free.
+
+198
+00:08:54,020 --> 00:08:57,980
+Keep money alive as an equal Citizen
+Dividend paired with recycled land leases,
+
+199
+00:08:58,000 --> 00:08:59,640
+and two wins happen at once.
+
+200
+00:09:00,020 --> 00:09:03,220
+The oceanfront deck goes to the person
+willing to give up the most other luxuries
+
+201
+00:09:03,240 --> 00:09:06,840
+for the waves, while the other two
+thousand nine hundred ninety-nine families get
+
+202
+00:09:06,860 --> 00:09:08,560
+paid directly for stepping aside.
+
+203
+00:09:09,120 --> 00:09:11,020
+That flips how most
+people think about money.
+
+204
+00:09:11,360 --> 00:09:14,880
+We grow up assuming money exists only
+because goods are hard to build and bosses pay
+
+205
+00:09:14,900 --> 00:09:15,620
+wages.
+
+206
+00:09:15,640 --> 00:09:17,620
+In reality, money isn't a factory receipt.
+
+207
+00:09:17,960 --> 00:09:21,800
+Money is a decentralized priority protocol
+whenever two humans want the same scarce
+
+208
+00:09:21,820 --> 00:09:22,980
+thing at the same time.
+
+209
+00:09:23,280 --> 00:09:27,040
+AI and humanoid robots may wipe out
+repetitive drudgery and crash the cost of
+
+210
+00:09:27,060 --> 00:09:28,260
+physical stuff toward zero.
+
+211
+00:09:28,620 --> 00:09:31,940
+Yet as long as Earth has limited
+coastlines, twenty-four hours in a day,
+
+212
+00:09:31,960 --> 00:09:34,880
+and one front row at tip-off,
+price signals won't disappear.
+
+213
+00:09:35,360 --> 00:09:36,520
+They'll matter more than ever.
+
+214
+00:09:36,840 --> 00:09:39,480
+So when tech founders promise a
+world where money becomes obsolete,
+
+215
+00:09:39,960 --> 00:09:42,200
+ask them one simple question:
+who gets the beach house,
+
+216
+00:09:42,220 --> 00:09:43,600
+and who pays the wait?
+
+217
+00:09:43,620 --> 00:09:47,100
+Next episode, we audit the wildest
+natural experiment in monetary history:
+
+218
+00:09:47,380 --> 00:09:50,480
+in nineteen ninety-one, an entire national
+government and central bank collapsed
+
+219
+00:09:50,500 --> 00:09:54,360
+overnight, yet its orphan paper banknotes
+kept working for twenty-five years.
+
+220
+00:09:54,780 --> 00:09:56,640
+Subscribe if you like your
+economics with receipts.

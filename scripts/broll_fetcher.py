@@ -679,8 +679,8 @@ def run_trim_mode(episode: str, selections_path: Path, out_subdir: str = "broll"
             return sum(e["row"]["sizeBytes"] for e in entries) / (1024 * 1024)
 
         total_mb = _total_mb()
-        # Auto-step CRF 21 -> 23 -> 25 largest-first when episode B-roll exceeds cap; abort only if still > max_mb after CRF 25
-        for step_crf in (23, 25):
+        # Auto-step CRF 21 -> 23 -> 25 -> 27 -> 29 largest-first when episode B-roll exceeds cap; abort only if still > max_mb after CRF 29
+        for step_crf in (23, 25, 27, 29):
             if total_mb <= max_mb:
                 break
             candidates = sorted(
@@ -705,7 +705,7 @@ def run_trim_mode(episode: str, selections_path: Path, out_subdir: str = "broll"
                 total_mb = _total_mb()
 
         if total_mb > max_mb:
-            raise ValueError(f"B-roll total {total_mb:.2f} MB still exceeds {max_mb:.1f} MB cap after CRF 25 auto-step!")
+            raise ValueError(f"B-roll total {total_mb:.2f} MB still exceeds {max_mb:.1f} MB cap after CRF 29 auto-step!")
 
         manifest_clips = []
         moved_pairs: list[tuple[Path, dict[str, Any]]] = []
