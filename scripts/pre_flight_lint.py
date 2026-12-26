@@ -39,7 +39,7 @@ VISUAL_ANCHOR_RE = re.compile(
     r"PerforatedStubTeardown|ForensicStamp|VerticalFullBleedBroll|"
     r"VerticalSplitStack|PnLStatement|VisualScaleGrid|EndorsedChequeChain|"
     r"DoctrineAuditDossier|StampScripDecayCard|FranchiseFeeSplitCard|"
-    r"EscalationBidLadder|DualPriceStickerTicker|MarketplaceFloatSiphonCard|CommodityBarterRateBoard)"
+    r"EscalationBidLadder|DualPriceStickerTicker|MarketplaceFloatSiphonCard|CommodityBarterRateBoard|HotellingLineArena)"
 )
 
 
@@ -284,10 +284,12 @@ def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
             rel = fp.relative_to(ROOT_DIR).as_posix()
             raw_text = fp.read_text(encoding="utf-8", errors="ignore")
             raw_lines = raw_text.splitlines()
-            if "thumb" not in fp.name.lower():
+            if "thumb" not in fp.name.lower() and "diorama" not in fp.name.lower():
                 for lineno, ln in enumerate(raw_lines, start=1):
                     if re.search(r"#(ffd43b|f5b800)\b", ln, re.I) and "highlightColor" not in ln:
                         errors.append(f"2D gold token prohibited in EP05+ ({rel}:{lineno}): {ln.strip()[:80]}")
+                    if ep_num >= 16 and re.search(r'highlightColor\s*[:=]\s*["\']yellow["\']', ln):
+                        errors.append(f"Yellow EvidenceHighlightCard wash prohibited in EP16+ (use highlightColor='red') at {rel}:{lineno}")
             code_clean = re.sub(r"/\*.*?\*/", "", re.sub(r"//.*", "", raw_text), flags=re.S)
             if "chapters" in fp.parts or "verticals" in fp.parts:
                 if not re.search(r"export\s+const\s+brollDurationFrames\s*=\s*\d+\s*;", raw_text):

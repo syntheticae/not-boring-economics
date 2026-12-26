@@ -39,8 +39,9 @@ def ensure_bundle(entry: Path, bundle_dir: Path, force_build: bool = False) -> N
         print(f"[bundle] reusing {bundle_dir}", flush=True)
         return
     print(f"[bundle] building {entry.relative_to(ROOT)} -> {bundle_dir}", flush=True)
+    npx_bin = shutil.which("npx") or "npx"
     subprocess.run(
-        ["npx", "remotion", "bundle", str(entry), "--out-dir", str(bundle_dir), "--loglevel=error"],
+        [npx_bin, "remotion", "bundle", str(entry), "--out-dir", str(bundle_dir), "--loglevel=error"],
         cwd=str(ROOT),
         check=True,
     )
@@ -48,9 +49,10 @@ def ensure_bundle(entry: Path, bundle_dir: Path, force_build: bool = False) -> N
 
 def render_still(bundle_dir: Path, comp: str, frame: int, out_png: Path) -> Path:
     print(f"[still] {out_png.name} ({comp} f{frame})", flush=True)
+    npx_bin = shutil.which("npx") or "npx"
     subprocess.run(
         [
-            "npx", "remotion", "still", str(bundle_dir), comp, str(out_png),
+            npx_bin, "remotion", "still", str(bundle_dir), comp, str(out_png),
             f"--frame={frame}", "--gl=swangle", "--loglevel=error",
         ],
         cwd=str(ROOT),

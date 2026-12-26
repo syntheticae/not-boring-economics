@@ -201,6 +201,18 @@ import { EP15_CHAPTER_COMP_IDS, getEp15Chapter } from "./episodes/ep15/chapters/
 import { Ep15Short1Vertical } from "./episodes/ep15/verticals/Ep15Short1Vertical";
 import { Ep15Short2Vertical } from "./episodes/ep15/verticals/Ep15Short2Vertical";
 import { EP15_VERTICAL_COMP_IDS, getEp15Vertical } from "./episodes/ep15/verticals/verticalHelpers";
+import { Ep16ThumbA } from "./episodes/ep16/Ep16Thumbnails";
+import { Ep16Ch01ColdOpen } from "./episodes/ep16/chapters/Ep16Ch01ColdOpen";
+import { Ep16Ch02The1929BeachTrap } from "./episodes/ep16/chapters/Ep16Ch02The1929BeachTrap";
+import { Ep16Ch03The1979PlotTwist } from "./episodes/ep16/chapters/Ep16Ch03The1979PlotTwist";
+import { Ep16Ch04WhyStoresStillCluster } from "./episodes/ep16/chapters/Ep16Ch04WhyStoresStillCluster";
+import { Ep16Ch05TheCornerTrap3D } from "./episodes/ep16/chapters/Ep16Ch05TheCornerTrap3D";
+import { Ep16Ch06ThePharmacyReckoning } from "./episodes/ep16/chapters/Ep16Ch06ThePharmacyReckoning";
+import { Ep16Ch07BeyondTheStreetCorner } from "./episodes/ep16/chapters/Ep16Ch07BeyondTheStreetCorner";
+import { EP16_CHAPTER_COMP_IDS, getEp16Chapter } from "./episodes/ep16/chapters/chapterHelpers";
+import { Ep16Short1Vertical } from "./episodes/ep16/verticals/Ep16Short1Vertical";
+import { Ep16Short2Vertical } from "./episodes/ep16/verticals/Ep16Short2Vertical";
+import { EP16_VERTICAL_COMP_IDS, getEp16Vertical } from "./episodes/ep16/verticals/verticalHelpers";
 
 const EP01_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
   { id: "ch01", comp: Ep01Ch01ColdOpen },
@@ -438,6 +450,21 @@ const EP15_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
 const EP15_VERTICALS: Array<{ id: string; comp: React.FC }> = [
   { id: "short1", comp: Ep15Short1Vertical },
   { id: "short2", comp: Ep15Short2Vertical },
+];
+
+const EP16_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
+  { id: "ch01", comp: Ep16Ch01ColdOpen },
+  { id: "ch02", comp: Ep16Ch02The1929BeachTrap },
+  { id: "ch03", comp: Ep16Ch03The1979PlotTwist },
+  { id: "ch04", comp: Ep16Ch04WhyStoresStillCluster },
+  { id: "ch05", comp: Ep16Ch05TheCornerTrap3D },
+  { id: "ch06", comp: Ep16Ch06ThePharmacyReckoning },
+  { id: "ch07", comp: Ep16Ch07BeyondTheStreetCorner },
+];
+
+const EP16_VERTICALS: Array<{ id: string; comp: React.FC }> = [
+  { id: "short1", comp: Ep16Short1Vertical },
+  { id: "short2", comp: Ep16Short2Vertical },
 ];
 
 export const RemotionRoot: React.FC = () => {
@@ -1033,6 +1060,46 @@ export const RemotionRoot: React.FC = () => {
         <Composition
           id="Ep15ThumbA"
           component={Ep15ThumbA}
+          durationInFrames={1}
+          fps={30}
+          width={1280}
+          height={720}
+        />
+      </Folder>
+      <Folder name="NotBoringEconomics-EP16">
+        {EP16_VERTICALS.map(({ id, comp }) => {
+          const v = getEp16Vertical(id);
+          const compId = v.compId || EP16_VERTICAL_COMP_IDS[id];
+          return (
+            <Composition
+              key={compId}
+              id={compId}
+              component={comp}
+              durationInFrames={v.durationFrames}
+              fps={30}
+              width={1080}
+              height={1920}
+            />
+          );
+        })}
+        {EP16_FULL_CHAPTERS.map(({ id, comp }) => {
+          const ch = getEp16Chapter(id);
+          const compId = ch.compId || EP16_CHAPTER_COMP_IDS[id];
+          return (
+            <Composition
+              key={compId}
+              id={compId}
+              component={comp}
+              durationInFrames={ch.durationFrames}
+              fps={30}
+              width={1920}
+              height={1080}
+            />
+          );
+        })}
+        <Composition
+          id="Ep16ThumbA"
+          component={Ep16ThumbA}
           durationInFrames={1}
           fps={30}
           width={1280}

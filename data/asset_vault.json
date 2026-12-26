@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-26T02:18:11Z",
+  "updatedUtc": "2026-12-26T05:39:46Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -179,6 +179,34 @@
         "coins_only_gold",
         "shadow_catcher"
       ]
+    },
+    {
+      "path": "src/components/nbe/HotellingLineArena.tsx",
+      "episode": "ep16",
+      "verdict": "PROMOTE (Gate B R2 96/100)",
+      "tags": [
+        "hotelling",
+        "spatial_competition",
+        "duopoly",
+        "nash_equilibrium",
+        "linear_city",
+        "roughjs",
+        "compact_9x16"
+      ]
+    },
+    {
+      "path": "src/components/nbe/HotellingCornerDiorama.tsx",
+      "episode": "ep16",
+      "verdict": "Bright Studio 3D (luma 231.39-234.56, seamless shadowMaterial floor)",
+      "tags": [
+        "3d",
+        "hotelling",
+        "pharmacy",
+        "corner_cluster",
+        "lease_siphon",
+        "coins_only_gold",
+        "shadow_catcher"
+      ]
     }
   ],
   "dioramas3D": [
@@ -271,6 +299,12 @@
       "file": "src/components/nbe/PrisonCommissaryDiorama.tsx",
       "meanLumaVerified": 235.5,
       "notes": "Dual-mode Bright Studio 3D (monopoly_mint 16:9 236.49 / 9:16 236.14 & seigniorage_siphon 16:9 235.50 / 9:16 235.98; RoomEnvironment + ACESFilmic + Edges + un-tinted #FFFFFF CanvasTexture plaques on elevated pedestal above GoldCoinStream + seamless shadowMaterial floor + SAFE_9X16 clamped compact header/pills)."
+    },
+    {
+      "name": "HotellingCornerDiorama",
+      "file": "src/components/nbe/HotellingCornerDiorama.tsx",
+      "meanLumaVerified": 231.39,
+      "notes": "Dual-mode Bright Studio 3D (hard_corner_cluster 16:9 234.56 & lease_siphon 16:9 231.39 / 9:16 234.45; RoomEnvironment + ACESFilmic + Edges + auto-scaled un-tinted #FFFFFF CanvasTexture plaques on elevated posts + Studio Gold coins + seamless shadowMaterial floor + SAFE_9X16 clamped compact header/pills)."
     }
   ],
   "audioGrooves": [
@@ -752,6 +786,41 @@
         "food",
         "ep15_promoted"
       ]
+    },
+    {
+      "path": "public/media/nbe/red_storefront_cutout.png",
+      "tags": [
+        "pharmacy",
+        "retail",
+        "storefront",
+        "red",
+        "corner",
+        "cvs",
+        "ep16_promoted"
+      ]
+    },
+    {
+      "path": "public/media/nbe/blue_storefront_cutout.png",
+      "tags": [
+        "pharmacy",
+        "retail",
+        "storefront",
+        "blue",
+        "rival",
+        "walgreens",
+        "ep16_promoted"
+      ]
+    },
+    {
+      "path": "public/media/nbe/steel_clamp_cutout.png",
+      "tags": [
+        "clamp",
+        "vise",
+        "squeeze",
+        "pressure",
+        "hardware",
+        "ep16_promoted"
+      ]
     }
   ],
   "archivedBrollVaults": [
@@ -994,6 +1063,26 @@
       "file": "candidate_bus_transit (screened out)",
       "pixabayId": "pixabay_142755",
       "reason": "Bus interior header displays Korean Hangul signage — screened out during EP15 Step 1D candidate review."
+    },
+    {
+      "file": "candidate_taiwan_street (screened out)",
+      "pixabayId": "pixabay_163554",
+      "reason": "EP16 Step 1D: Street signage displays Traditional Chinese characters (Taiwan)."
+    },
+    {
+      "file": "candidate_kaohsiung_aerial (screened out)",
+      "pixabayId": "pixabay_174984",
+      "reason": "EP16 Step 1D: Kaohsiung intersection signage in Traditional Chinese."
+    },
+    {
+      "file": "candidate_vietnam_traffic (screened out)",
+      "pixabayId": "pixabay_181829",
+      "reason": "EP16 Step 1D: Vietnamese storefront signage."
+    },
+    {
+      "file": "candidate_osaka_night (screened out)",
+      "pixabayId": "pixabay_180386",
+      "reason": "EP16 Step 1D: Osaka night neon & Japanese signage."
     }
   ],
   "bannedPixabayIds": [
@@ -1032,6 +1121,22 @@
     {
       "id": "pixabay_142755",
       "reason": "EP15: Korean Hangul bus interior signage"
+    },
+    {
+      "id": "pixabay_163554",
+      "reason": "EP16 Step 1D: Street signage displays Traditional Chinese characters (Taiwan)."
+    },
+    {
+      "id": "pixabay_174984",
+      "reason": "EP16 Step 1D: Kaohsiung intersection signage in Traditional Chinese."
+    },
+    {
+      "id": "pixabay_181829",
+      "reason": "EP16 Step 1D: Vietnamese storefront signage."
+    },
+    {
+      "id": "pixabay_180386",
+      "reason": "EP16 Step 1D: Osaka night neon & Japanese signage."
     }
   ]
 }
