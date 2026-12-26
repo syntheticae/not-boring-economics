@@ -2036,10 +2036,13 @@
         "promotedPath": "src/components/nbe/PositionalScarcityBoard.tsx"
       },
       "mediaArchive": {
-        "status": "archiving_via_gh_workflow",
+        "status": "archived",
         "totalMb": 38.87,
+        "archiveMb": 38.86,
         "clipCount": 18,
-        "releaseTag": "asset-vault-ep18"
+        "releaseTag": "asset-vault-ep18",
+        "archiveSha256": "781006d4d1e29f43b5b6f4c43aee60f70a31cd88795d8aae5206d0aed609c9de",
+        "archivedUtc": "2026-12-26T14:24:11Z"
       },
       "productionTiming": {
         "track": "16:9+9:16 Unified",

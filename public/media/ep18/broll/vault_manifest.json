@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep18",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep18",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep18",
+  "assetName": "ep18_broll_vault.tar.gz",
+  "archiveBytes": 40749389,
+  "archiveSha256": "781006d4d1e29f43b5b6f4c43aee60f70a31cd88795d8aae5206d0aed609c9de",
+  "rawTotalBytes": 40762034,
+  "clipCount": 18,
+  "archivedUtc": "2026-12-26T14:24:11Z",
+  "restoreCommand": "py scripts/archive_episode_media.py restore --episode ep18",
+  "files": [
+    {
+      "name": "broll_01_coast_aerial.mp4",
+      "bytes": 3672182,
+      "sha256": "63cd2b5b4a5b70ca424bf117dd0cf33178bfb91bc91cc7b11cf051e4f0a8a31b"
+    },
+    {
+      "name": "broll_02_sandy_shore.mp4",
+      "bytes": 1934295,
+      "sha256": "ffc63e939046e18c9cb7f1ca2e108a207a1454c9944cccbc2983d84f355465ea"
+    },
+    {
+      "name": "broll_03_turquoise_cove.mp4",
+      "bytes": 5443500,
+      "sha256": "5f17bdffb21490c6e6add4ffb74b41ab1e43bdc4d84cb7110b3f596ea92b3cd3"
+    },
+    {
+      "name": "broll_04_robot_arm.mp4",
+      "bytes": 1114824,
+      "sha256": "bd640d0be03fdb797bbfd536580d89191d0264cc1c4a8b06265ece15ffd207a5"
+    },
+    {
+      "name": "broll_05_factory_line.mp4",
+      "bytes": 1428767,
+      "sha256": "2adb787532d88ea1a8cd86fb4f3128f66330d58664510c655aae4427c24168b5"
+    },
+    {
+      "name": "broll_06_solar_array.mp4",
+      "bytes": 1112658,
+      "sha256": "9d731235ef5b9db92bbb316856955e92fec969b17549c324e214ca8af3849e62"
+    },
+    {
+      "name": "broll_07_california_sand.mp4",
+      "bytes": 3927985,
+      "sha256": "963e8379493bd1165388952bdc34c596be574ebea5a4d016e0723aaa7dd7814e"
+    },
+    {
+      "name": "broll_08_beach_umbrellas.mp4",
+      "bytes": 1882390,
+      "sha256": "9b1097fb82a1f9ac8bb2bb70c5405653559883cc0c89f82c47a61bc3d6854ad6"
+    },
+    {
+      "name": "broll_09_waterfront_homes.mp4",
+      "bytes": 1806579,
+      "sha256": "6da4e517ac1087060f6d1c5ad330a14afd41d50bacd8c17bc892b0075672e9da"
+    },
+    {
+      "name": "broll_10_suburban_roofs.mp4",
+      "bytes": 1704704,
+      "sha256": "97337d4b3ff56b038c6fc7b0f9459b97fb30a67c4b84699af7cef0125a770e91"
+    },
+    {
+      "name": "broll_11_ocean_waves_calm.mp4",
+      "bytes": 2556859,
+      "sha256": "c5cf9268c9e096018b54f336cbbcd68456051cedbdf4cf1d0661e769817489af"
+    },
+    {
+      "name": "broll_12_coastal_hourglass.mp4",
+      "bytes": 2010481,
+      "sha256": "39306b0315d7e11ed92d91509d5cea3149685cd24f5c0af6430cac12ddb8d52a"
+    },
+    {
+      "name": "broll_13_desk_clock.mp4",
+      "bytes": 1187253,
+      "sha256": "3837a16020cc4a33a5d4807570a3ad2effd1ca13737b2484b320a75131e07409"
+    },
+    {
+      "name": "broll_14_waterfront_apartments.mp4",
+      "bytes": 2286931,
+      "sha256": "e56e4a387612486042d531bf9bd1ca254da9ff27f7e31837b2cef76a2192aaca"
+    },
+    {
+      "name": "broll_15_skyline_towers.mp4",
+      "bytes": 2413100,
+      "sha256": "02576f5cd7a64a3a7b9af871a50919167e02c77b6abf8433ffdf837297775cae"
+    },
+    {
+      "name": "broll_16_canyon_cliffs.mp4",
+      "bytes": 1294867,
+      "sha256": "089fd1ef9e9b983b953726765702dab8b02d82589c6ea5db9661fb14837b26c4"
+    },
+    {
+      "name": "broll_17_key_handover.mp4",
+      "bytes": 849522,
+      "sha256": "5eaefabe20b0331cfa2601c5c5bb7bbf6a54a61922b8bb96ef456d6d5367c3bf"
+    },
+    {
+      "name": "broll_18_coastal_cliffs.mp4",
+      "bytes": 4135137,
+      "sha256": "8d4e3ed855a957baa78c5de0a34bf034cc0d745374a43cd8b7ec0fe845a10134"
+    }
+  ]
+}
