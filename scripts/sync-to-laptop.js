@@ -31,7 +31,7 @@ function episodeFinalDir(episodeId, baseFinalDir = FINAL_DIR) {
   const m = String(episodeId || "").trim().match(/(\d+)/);
   return m ? path.join(baseFinalDir, `Episode ${m[1].padStart(2, "0")}`) : baseFinalDir;
 }
-const STALE_LOCK_MS = 3 * 3600 * 1000;
+const STALE_LOCK_MS = 5 * 3600 * 1000;
 const SYNC_LOCK_PATH = path.join(BRAIN_DIR, "state", ".sync.lock");
 const SYNC_LOCK_STALE_MS = 30 * 60 * 1000;
 
@@ -283,11 +283,71 @@ async function downloadResumableFile({ host, remotePath, destPath, expectedBytes
   return { skipped: false };
 }
 
+function normalizeRunForCompare(r) {
+  return [
+    String(r?.episode || "").toLowerCase(),
+    String(r?.status || ""),
+    String(r?.syncedUtc || ""),
+    String(r?.sheetStatus || ""),
+    String(r?.sheetPendingReason || ""),
+  ];
+}
+
+function hasMaterialStateChange(prevLock, nextLock, prevPending, nextPending) {
+  const prevParked = JSON.stringify([...new Set((prevLock?.parkedEpisodes || []).map((s) => String(s).trim().toLowerCase()).filter(Boolean))].sort());
+  const nextParked = JSON.stringify([...new Set((nextLock?.parkedEpisodes || []).map((s) => String(s).trim().toLowerCase()).filter(Boolean))].sort());
+  if (prevParked !== nextParked) return true;
+  if (JSON.stringify(prevLock?.activeSession || null) !== JSON.stringify(nextLock?.activeSession || null)) return true;
+  if (String(prevLock?.lastSyncUtc || "") !== String(nextLock?.lastSyncUtc || "")) return true;
+
+  const prevRuns = (prevPending?.runs || []).map(normalizeRunForCompare);
+  const nextRuns = (nextPending?.runs || []).map(normalizeRunForCompare);
+  if (JSON.stringify(prevRuns) !== JSON.stringify(nextRuns)) return true;
+  return false;
+}
+
+function abortStuckGitOperations(repoDir) {
+  const gitDir = path.join(repoDir, ".git");
+  if (fs.existsSync(path.join(gitDir, "rebase-merge")) || fs.existsSync(path.join(gitDir, "rebase-apply"))) {
+    try { execFileSync("git", ["-C", repoDir, "rebase", "--abort"], { stdio: "pipe" }); } catch {}
+  }
+  if (fs.existsSync(path.join(gitDir, "MERGE_HEAD"))) {
+    try { execFileSync("git", ["-C", repoDir, "merge", "--abort"], { stdio: "pipe" }); } catch {}
+  }
+}
+
+function isStateOnlyDiff(repoDir) {
+  const allowed = new Set(["state/lock.json", "state/pending_runs.json"]);
+  const diffOut = execFileSync("git", ["-C", repoDir, "diff", "--name-only", "origin/main"], { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }).trim();
+  const diffFiles = diffOut ? diffOut.split(/\r?\n/).map((s) => s.trim()).filter(Boolean) : [];
+  if (diffFiles.some((f) => !allowed.has(f))) return false;
+
+  const statusOut = execFileSync("git", ["-C", repoDir, "status", "--porcelain"], { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }).trim();
+  const statusLines = statusOut ? statusOut.split(/\r?\n/).filter(Boolean) : [];
+  for (const line of statusLines) {
+    const filePath = line.slice(3).trim().split(" -> ").pop().replace(/^"|"$/g, "");
+    if (filePath && !allowed.has(filePath)) return false;
+  }
+  return true;
+}
+
 function pullBrainRepo() {
   if (!fs.existsSync(path.join(BRAIN_DIR, ".git"))) {
     throw new Error(`Private brain repo not cloned at ${BRAIN_DIR}.`);
   }
-  execFileSync("git", ["-C", BRAIN_DIR, "pull", "--rebase", "--autostash", "origin", "main"], { stdio: "inherit" });
+  abortStuckGitOperations(BRAIN_DIR);
+  execFileSync("git", ["-C", BRAIN_DIR, "fetch", "origin", "main"], { stdio: "pipe" });
+  try {
+    execFileSync("git", ["-C", BRAIN_DIR, "pull", "--rebase", "--autostash", "origin", "main"], { stdio: "inherit" });
+  } catch (err) {
+    abortStuckGitOperations(BRAIN_DIR);
+    if (isStateOnlyDiff(BRAIN_DIR)) {
+      console.warn("[sync-to-laptop] WARN: Rebase conflict on state JSON only; resetting cleanly to origin/main.");
+      execFileSync("git", ["-C", BRAIN_DIR, "reset", "--hard", "origin/main"], { stdio: "pipe" });
+      return;
+    }
+    throw err;
+  }
 }
 
 function syncEpisodeSidecars(episodeId, opts = {}) {
@@ -343,18 +403,34 @@ function syncEpisodeSidecars(episodeId, opts = {}) {
   return { copied };
 }
 
-function pushBrainState(message) {
-  execFileSync("git", ["-C", BRAIN_DIR, "add", "state/lock.json", "state/pending_runs.json"], { stdio: "pipe" });
-  const staged = execFileSync("git", ["-C", BRAIN_DIR, "diff", "--cached", "--name-only"], { encoding: "utf8" }).trim();
-  if (!staged) return false;
-  execFileSync("git", ["-C", BRAIN_DIR, "commit", "-m", message], { stdio: "inherit" });
-  try {
-    execFileSync("git", ["-C", BRAIN_DIR, "push", "origin", "main"], { stdio: "inherit" });
-  } catch {
-    execFileSync("git", ["-C", BRAIN_DIR, "pull", "--rebase", "--autostash", "origin", "main"], { stdio: "inherit" });
-    execFileSync("git", ["-C", BRAIN_DIR, "push", "origin", "main"], { stdio: "inherit" });
+function pushBrainStateWithMerge(mutateFn, message, maxAttempts = 3) {
+  const lockPath = path.join(BRAIN_DIR, "state", "lock.json");
+  const pendingPath = path.join(BRAIN_DIR, "state", "pending_runs.json");
+  for (let attempt = 1; attempt <= maxAttempts; attempt += 1) {
+    pullBrainRepo();
+    const freshLock = readJson(lockPath);
+    const freshPending = readJson(pendingPath);
+    const updated = mutateFn(freshLock, freshPending);
+    if (!updated) return false;
+
+    writeJson(lockPath, updated.lock);
+    writeJson(pendingPath, updated.pendingRuns);
+    execFileSync("git", ["-C", BRAIN_DIR, "add", "state/lock.json", "state/pending_runs.json"], { stdio: "pipe" });
+    const staged = execFileSync("git", ["-C", BRAIN_DIR, "diff", "--cached", "--name-only"], { encoding: "utf8" }).trim();
+    if (!staged) return false;
+
+    execFileSync("git", ["-C", BRAIN_DIR, "commit", "-m", message], { stdio: "inherit" });
+    try {
+      execFileSync("git", ["-C", BRAIN_DIR, "push", "origin", "main"], { stdio: "inherit" });
+      return true;
+    } catch (err) {
+      if (attempt >= maxAttempts) throw err;
+      console.warn(`[sync-to-laptop] WARN: Push rejected (attempt ${attempt}/${maxAttempts}); resetting to fresh origin/main and retrying merge.`);
+      execFileSync("git", ["-C", BRAIN_DIR, "fetch", "origin", "main"], { stdio: "pipe" });
+      execFileSync("git", ["-C", BRAIN_DIR, "reset", "--hard", "origin/main"], { stdio: "pipe" });
+    }
   }
-  return true;
+  return false;
 }
 
 async function main() {
@@ -406,10 +482,15 @@ async function main() {
   }
 
   if (refreshOnly && !targetEp && vpsState.episodes.length === 0) {
-    writeJson(lockPath, reconciled.lock);
-    writeJson(pendingPath, reconciled.pendingRuns);
-    pushBrainState("sync: refresh-queue reconciled lock.json");
-    console.log(`[sync-to-laptop] Queue refreshed: 0 parked episodes (VPS free ${vpsState.freeGb} GB).`);
+    if (hasMaterialStateChange(lock, reconciled.lock, pending, reconciled.pendingRuns)) {
+      pushBrainStateWithMerge((freshLock, freshPending) => {
+        const next = reconcileLockQueue(freshLock, freshPending, stagedIds);
+        return hasMaterialStateChange(freshLock, next.lock, freshPending, next.pendingRuns) ? next : null;
+      }, "sync: refresh-queue reconciled lock.json");
+      console.log(`[sync-to-laptop] Queue refreshed: 0 parked episodes (VPS free ${vpsState.freeGb} GB).`);
+    } else {
+      console.log(`[sync-to-laptop] Queue refreshed: 0 parked episodes (VPS free ${vpsState.freeGb} GB; state unchanged).`);
+    }
     return;
   }
 
@@ -425,14 +506,22 @@ async function main() {
     : vpsState.episodes;
 
   if (toSync.length === 0) {
-    writeJson(lockPath, reconciled.lock);
-    writeJson(pendingPath, reconciled.pendingRuns);
-    pushBrainState("sync: refresh-queue (0 episodes pending)");
-    console.log(`[sync-to-laptop] No parked episodes to sync (VPS free ${vpsState.freeGb} GB).`);
+    if (hasMaterialStateChange(lock, reconciled.lock, pending, reconciled.pendingRuns)) {
+      pushBrainStateWithMerge((freshLock, freshPending) => {
+        const next = reconcileLockQueue(freshLock, freshPending, stagedIds);
+        return hasMaterialStateChange(freshLock, next.lock, freshPending, next.pendingRuns) ? next : null;
+      }, "sync: refresh-queue (0 episodes pending)");
+      console.log(`[sync-to-laptop] No parked episodes to sync (VPS free ${vpsState.freeGb} GB).`);
+    } else {
+      console.log(`[sync-to-laptop] No parked episodes to sync (VPS free ${vpsState.freeGb} GB; state unchanged).`);
+    }
     return;
   }
 
   const remainingStaged = new Set(stagedIds);
+  const cleanedEps = new Set();
+  const syncedMap = new Map();
+  let lastSyncUtc = null;
   for (const manifest of toSync) {
     const ep = String(manifest.episode).toLowerCase();
     const epCap = ep.charAt(0).toUpperCase() + ep.slice(1);
@@ -475,38 +564,60 @@ async function main() {
       const safeEpDir = `${stagingDir}/${ep}`.replace(/'/g, "'\\''");
       sshExec(host, `rm -rf '${safeEpDir}'`);
       remainingStaged.delete(ep);
+      cleanedEps.add(ep);
       console.log(`  [vps]  Cleaned ${stagingDir}/${ep} after local SHA-256 + ffprobe verification.`);
     }
 
     const nowIso = new Date().toISOString();
-    reconciled.lock.lastSyncUtc = nowIso;
-    for (const r of reconciled.pendingRuns.runs) {
-      if (String(r.episode).toLowerCase() === ep) {
-        r.status = "synced_to_laptop";
-        r.syncedUtc = nowIso;
-        if (sheetPendingReason) {
-          r.sheetStatus = "pending_cli";
-          r.sheetPendingReason = sheetPendingReason;
-        } else if (!skipSheet) {
-          r.sheetStatus = "synced";
-        }
-      }
-    }
+    lastSyncUtc = nowIso;
+    syncedMap.set(ep, {
+      syncedUtc: nowIso,
+      sheetStatus: sheetPendingReason ? "pending_cli" : (!skipSheet ? "synced" : null),
+      sheetPendingReason,
+    });
   }
 
-  try {
-    pullBrainRepo();
-    const freshLock = readJson(lockPath);
-    if (freshLock && freshLock.activeSession) {
-      reconciled.lock.activeSession = freshLock.activeSession;
-    }
-  } catch {}
-  reconciled.lock.parkedEpisodes = [...remainingStaged].sort();
-  reconciled.lock.lastRefreshUtc = new Date().toISOString();
-  writeJson(lockPath, reconciled.lock);
-  writeJson(pendingPath, reconciled.pendingRuns);
-  pushBrainState(`sync: synced [${toSync.map((e) => e.episode).join(",")}] to laptop${cleanVps ? " + cleaned VPS" : ""}`);
-  console.log(`\n[sync-to-laptop] DONE. Remaining VPS parked queue: ${reconciled.lock.parkedEpisodes.length}/${reconciled.lock.maxParkedEpisodes}`);
+  let finalParkedCount = remainingStaged.size;
+  let finalMaxParked = Number(reconciled.lock.maxParkedEpisodes || 10);
+  pushBrainStateWithMerge((freshLock, freshPending) => {
+    const nowIso = new Date().toISOString();
+    const mergedParked = new Set((freshLock?.parkedEpisodes || []).map((s) => String(s).trim().toLowerCase()).filter(Boolean));
+    for (const s of remainingStaged) mergedParked.add(s);
+    for (const c of cleanedEps) mergedParked.delete(c);
+    const nextLock = {
+      schemaVersion: freshLock?.schemaVersion || 1,
+      maxParkedEpisodes: Number(freshLock?.maxParkedEpisodes || 10),
+      activeSession: freshLock?.activeSession && !isLockStale(freshLock.activeSession, Date.parse(nowIso))
+        ? freshLock.activeSession
+        : null,
+      parkedEpisodes: [...mergedParked].sort(),
+      lastRefreshUtc: nowIso,
+      lastSyncUtc: lastSyncUtc || freshLock?.lastSyncUtc || null,
+    };
+    const nextPending = {
+      schemaVersion: freshPending?.schemaVersion || 1,
+      runs: (freshPending?.runs || []).map((r) => {
+        const copy = { ...r };
+        const epKey = String(copy.episode || "").toLowerCase();
+        if (syncedMap.has(epKey)) {
+          const info = syncedMap.get(epKey);
+          copy.status = "synced_to_laptop";
+          copy.syncedUtc = info.syncedUtc;
+          if (info.sheetStatus === "pending_cli") {
+            copy.sheetStatus = "pending_cli";
+            copy.sheetPendingReason = info.sheetPendingReason;
+          } else if (info.sheetStatus === "synced") {
+            copy.sheetStatus = "synced";
+          }
+        }
+        return copy;
+      }),
+    };
+    finalParkedCount = nextLock.parkedEpisodes.length;
+    finalMaxParked = nextLock.maxParkedEpisodes;
+    return { lock: nextLock, pendingRuns: nextPending };
+  }, `sync: synced [${toSync.map((e) => e.episode).join(",")}] to laptop${cleanVps ? " + cleaned VPS" : ""}`);
+  console.log(`\n[sync-to-laptop] DONE. Remaining VPS parked queue: ${finalParkedCount}/${finalMaxParked}`);
 }
 
 if (require.main === module) {
@@ -525,4 +636,4 @@ if (require.main === module) {
     });
 }
 
-module.exports = { isLockStale, checkQueueCap, reconcileLockQueue, syncEpisodeSidecars, episodeFinalDir };
+module.exports = { isLockStale, checkQueueCap, reconcileLockQueue, hasMaterialStateChange, syncEpisodeSidecars, episodeFinalDir };
