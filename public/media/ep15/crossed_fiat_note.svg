@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220">
+  <g transform="translate(36, 44) rotate(-3)">
+    <rect x="0" y="0" width="288" height="132" rx="6" fill="#E4ECE2" stroke="#111111" stroke-width="4"/>
+    <rect x="14" y="14" width="260" height="104" rx="3" fill="none" stroke="#2D4A36" stroke-width="2.5" stroke-dasharray="8 4"/>
+    <circle cx="144" cy="66" r="34" fill="#FDFDFB" stroke="#2D4A36" stroke-width="3"/>
+    <text x="144" y="77" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="32" fill="#111111">$20</text>
+    <text x="42" y="44" text-anchor="middle" font-family="monospace" font-weight="800" font-size="18" fill="#2D4A36">20</text>
+    <text x="246" y="102" text-anchor="middle" font-family="monospace" font-weight="800" font-size="18" fill="#2D4A36">FIAT</text>
+  </g>
+  <path d="M 52 34 L 308 186" stroke="#D7261E" stroke-width="14" stroke-linecap="round"/>
+  <path d="M 306 36 L 54 184" stroke="#D7261E" stroke-width="14" stroke-linecap="round"/>
+</svg>

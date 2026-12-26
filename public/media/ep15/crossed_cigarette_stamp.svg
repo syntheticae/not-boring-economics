@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220">
+  <!-- Perforated 50c Postage Stamp (left) -->
+  <g transform="translate(34, 46) rotate(-6)">
+    <rect x="0" y="0" width="112" height="128" rx="4" fill="#F4EFE4" stroke="#111111" stroke-width="4" stroke-dasharray="7 5"/>
+    <rect x="12" y="12" width="88" height="104" fill="#FDFDFB" stroke="#111111" stroke-width="2.5"/>
+    <text x="56" y="54" text-anchor="middle" font-family="monospace" font-weight="800" font-size="16" fill="#6B6B6B">POSTAGE</text>
+    <text x="56" y="92" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="34" fill="#111111">50¢</text>
+  </g>
+  <!-- Factory Filter Cigarette Stick (right) -->
+  <g transform="translate(154, 92) rotate(11)">
+    <rect x="0" y="0" width="128" height="30" rx="4" fill="#FDFDFB" stroke="#111111" stroke-width="3.5"/>
+    <rect x="128" y="0" width="48" height="30" rx="3" fill="#C97A40" stroke="#111111" stroke-width="3.5"/>
+    <line x1="128" y1="0" x2="128" y2="30" stroke="#111111" stroke-width="3"/>
+    <rect x="-8" y="2" width="8" height="26" rx="2" fill="#6B6B6B" stroke="#111111" stroke-width="2.5"/>
+  </g>
+  <!-- Bold Signal Red Marker X-Strike (0 KCAL non-edible) -->
+  <path d="M 48 36 L 312 186" stroke="#D7261E" stroke-width="14" stroke-linecap="round"/>
+  <path d="M 308 38 L 52 184" stroke="#D7261E" stroke-width="14" stroke-linecap="round"/>
+</svg>

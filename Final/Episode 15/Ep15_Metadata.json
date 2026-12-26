@@ -1,0 +1,39 @@
+{
+  "episode": "ep15",
+  "title": "Why 59¢ Ramen Became Money Inside Prison",
+  "pillar": "Wild Money & History",
+  "evidenceTrack": "Track 2",
+  "ticker": null,
+  "thumbnailText": "NEW DOLLAR",
+  "thumbnailFile": "Final/Episode 15/Ep15_Thumb_A.png",
+  "srtEnFile": "Final/Episode 15/Ep15_Master_16x9.en.srt",
+  "description": "Why would anyone trade a brand-new $10.81 winter sweatshirt for two 59-cent packets of instant ramen—inside a U.S. state prison where cigarettes were never banned? Sociologist Michael Gibson-Light spent 18 months conducting 82 interviews inside a Sunbelt men's state prison (Qualitative Sociology, 2018) and uncovered a deeper monetary shock: when cafeteria dining was outsourced and per-meal tray spending fell 37.5% ($2.00 down to $1.25 per tray), captive currency flipped from a luxury escape token (tobacco, documented since R. A. Radford's 1945 WWII POW paper) to a 380-calorie survival floor. Pair that two-price yard exchange board (9.2x purchasing power) with 14–63¢/hr prison wages (0¢/hr in 7 states) and The Appeal's 46-state commissary audit ($0.35 at Target vs. $1.06 inside Florida prisons under a 35.6% state commission contract), and a 59-cent block of dry wheat noodles exposes how real commodity money, seigniorage, and 100%-per-week informal credit actually work.\n\nDisclaimer: Forensic economic and institutional archival analysis only—never financial, investment, legal, or tax advice.\n\nChapters:\n0:00 The 59-Cent Packet That Beat Tobacco\n1:17 How Cigarettes Ruled Captive Money (1945–2004)\n2:43 The $1.25 Tray Cut & The 9.2× Soup Multiplier\n4:09 14 Cents an Hour: Why One Soup Takes 4 Hours of Work\n5:31 Inside the Monopoly Commissary Mint (3D)\n6:03 The 46-State Audit: 35¢ at Target vs. $1.06 Inside\n7:32 What a 59¢ Noodle Brick Proves About Real Money\n\nPrimary Track 2 Academic & Institutional Sources:\n- Michael Gibson-Light (2018), \"Ramen Politics: Informal Money and Logics of Resistance in the Contemporary American Prison\", Qualitative Sociology 41(2):199–220: https://doi.org/10.1007/s11133-018-9376-0\n- American Sociological Association / University of Arizona Research Summary (Aug 22, 2016): https://news.arizona.edu/news/noodles-supplant-cigarettes-prison-currency-choice\n- R. A. Radford (Nov 1945), \"The Economic Organisation of a P.O.W. Camp\", Economica 12(48):189–201: https://www.jstor.org/stable/2550133\n- The Appeal 46-State Commissary Price Audit (\"Locked In, Priced Out\", Apr 17, 2024): https://theappeal.org/locked-in-priced-out-how-much-prison-commissary-prices/ & https://theappeal.org/commissary-database/\n- Federal Bureau of Prisons TRUFACS Official Commissary Lists (FCI Englewood & USP Big Sandy): https://www.bop.gov/locations/institutions/eng/eng_commlist.pdf & https://www.bop.gov/locations/institutions/big/big_spc_commlist.pdf\n- ACLU & UChicago Global Human Rights Clinic, \"Captive Labor: Exploitation of Incarcerated Workers\" (Jun 15, 2022): https://assets.aclu.org/live/uploads/publications/2022-06-15-captivelaborresearchreport.pdf\n- Prison Policy Initiative, \"The Company Store: A Deeper Look at Prison Commissaries\" (Stephen Raher, May 2018) & State Prison Wage Survey: https://www.prisonpolicy.org/reports/commissary.html & https://www.prisonpolicy.org/blog/2017/04/10/wages/",
+  "tags": [
+    "prison ramen currency",
+    "why ramen is money in prison",
+    "commodity money explained",
+    "prison economics",
+    "Michael Gibson-Light ramen",
+    "Radford POW camp cigarettes",
+    "prison commissary prices",
+    "what is money economics",
+    "Not Boring Economics",
+    "forensic economics"
+  ],
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep15Short1Vertical",
+      "role": "standalone_short",
+      "title": "Why Two 59¢ Ramen Packs Buy an $11 Sweatshirt",
+      "description": "Even inside a Sunbelt state prison where cigarettes stayed 100% legal, a 37.5% cafeteria budget cut ($2.00 down to $1.25 per meal tray) dethroned tobacco—turning two 59¢ packs of 380-calorie instant ramen ($1.18) into $10.81 of purchasing power on the yard (9.2x). Forensic economics from Qualitative Sociology (2018), never financial advice."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep15Short2Vertical",
+      "role": "standalone_short",
+      "title": "Why One 35¢ Ramen Costs 4 Hours of Work Inside",
+      "description": "Outside at Target, a pack of instant ramen costs about 35¢. Inside a Florida state prison, The Appeal's 46-state commissary audit found the same packet priced at $1.06 under a 35.6% state site-commission contract—while regular prison wages average 14–63¢/hr nationwide (0¢/hr in 7 states). Forensic institutional analysis, never financial advice."
+    }
+  ]
+}

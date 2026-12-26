@@ -1,0 +1,23 @@
+{
+  "episode": "ep15",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep15Short1Vertical",
+      "kind": "standalone_short",
+      "title": "Why Two 59¢ Ramen Packs Buy an $11 Sweatshirt",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "text": "[[BEAT:hook]] Why would anyone trade a brand-new eleven-dollar winter sweatshirt for two fifty-nine-cent packs of instant ramen? Everyone assumes prisons switched to ramen money because wardens banned cigarettes. They're wrong! [[BEAT:tray_shock]] Sociologist Michael Gibson-Light spent eighteen months auditing a Sunbelt state prison where tobacco wasn't banned at all. Cigarettes still sold legally at the canteen, yet ramen wiped them out as currency! Why? When the prison privatized its dining hall, per-meal spending dropped thirty-seven percent, from two dollars a tray down to a dollar twenty-five, and weekend lunch vanished. [[BEAT:nine_x_board]] Hungry people can't eat a cigarette, while one dry ramen brick holds three hundred eighty warm calories that last a year! On the yard's exchange board, two fifty-nine-cent soups costing one dollar eighteen bought a ten-dollar-eighty-one sweatshirt, a nine-point-two-times jump in value!"
+    },
+    {
+      "id": "short2",
+      "compId": "Ep15Short2Vertical",
+      "kind": "standalone_short",
+      "title": "Why One 35¢ Ramen Costs 4 Hours of Work Inside",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "text": "[[BEAT:hook]] Outside at Target, a pack of instant ramen costs thirty-five cents. Inside a Florida state prison, that exact same noodle packet costs one dollar and six cents, more than triple! And wait until you convert that price into work hours. [[BEAT:wage_squeeze]] Across America, regular prison jobs pay fourteen to sixty-three cents an hour, and seven states, including Florida and Texas, pay zero cents for most regular jobs! Even at fourteen cents an hour, buying one fifty-nine-cent soup takes over four hours of mopping floors. [[BEAT:monopoly_cut]] Why are monopoly canteen prices so high? A forty-six-state audit by The Appeal found private commissary vendors pay states huge site commissions, including a thirty-five point six percent kickback to Florida's prison agency! When ramen is the yard's currency, the store effectively taxes the money supply itself!"
+    }
+  ]
+}

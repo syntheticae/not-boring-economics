@@ -189,6 +189,18 @@ import { getEp14Chapter } from "./episodes/ep14/chapters/chapterHelpers";
 import { Ep14Short1Vertical } from "./episodes/ep14/verticals/Ep14Short1Vertical";
 import { Ep14Short2Vertical } from "./episodes/ep14/verticals/Ep14Short2Vertical";
 import { getEp14Vertical } from "./episodes/ep14/verticals/verticalHelpers";
+import { Ep15ThumbA } from "./episodes/ep15/Ep15Thumbnails";
+import { Ep15Ch01ColdOpen } from "./episodes/ep15/chapters/Ep15Ch01ColdOpen";
+import { Ep15Ch02The1945CigaretteStandard } from "./episodes/ep15/chapters/Ep15Ch02The1945CigaretteStandard";
+import { Ep15Ch03TheTrayCutAndNineXBoard } from "./episodes/ep15/chapters/Ep15Ch03TheTrayCutAndNineXBoard";
+import { Ep15Ch04TheFourHourNoodle } from "./episodes/ep15/chapters/Ep15Ch04TheFourHourNoodle";
+import { Ep15Ch05TheClosedLoopMint3D } from "./episodes/ep15/chapters/Ep15Ch05TheClosedLoopMint3D";
+import { Ep15Ch06The46StateMarkupAudit } from "./episodes/ep15/chapters/Ep15Ch06The46StateMarkupAudit";
+import { Ep15Ch07WhatSoupTeachesAboutMoney } from "./episodes/ep15/chapters/Ep15Ch07WhatSoupTeachesAboutMoney";
+import { EP15_CHAPTER_COMP_IDS, getEp15Chapter } from "./episodes/ep15/chapters/chapterHelpers";
+import { Ep15Short1Vertical } from "./episodes/ep15/verticals/Ep15Short1Vertical";
+import { Ep15Short2Vertical } from "./episodes/ep15/verticals/Ep15Short2Vertical";
+import { EP15_VERTICAL_COMP_IDS, getEp15Vertical } from "./episodes/ep15/verticals/verticalHelpers";
 
 const EP01_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
   { id: "ch01", comp: Ep01Ch01ColdOpen },
@@ -411,6 +423,21 @@ const EP14_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
 const EP14_VERTICALS: Array<{ id: string; comp: React.FC }> = [
   { id: "short1", comp: Ep14Short1Vertical },
   { id: "short2", comp: Ep14Short2Vertical },
+];
+
+const EP15_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
+  { id: "ch01", comp: Ep15Ch01ColdOpen },
+  { id: "ch02", comp: Ep15Ch02The1945CigaretteStandard },
+  { id: "ch03", comp: Ep15Ch03TheTrayCutAndNineXBoard },
+  { id: "ch04", comp: Ep15Ch04TheFourHourNoodle },
+  { id: "ch05", comp: Ep15Ch05TheClosedLoopMint3D },
+  { id: "ch06", comp: Ep15Ch06The46StateMarkupAudit },
+  { id: "ch07", comp: Ep15Ch07WhatSoupTeachesAboutMoney },
+];
+
+const EP15_VERTICALS: Array<{ id: string; comp: React.FC }> = [
+  { id: "short1", comp: Ep15Short1Vertical },
+  { id: "short2", comp: Ep15Short2Vertical },
 ];
 
 export const RemotionRoot: React.FC = () => {
@@ -966,6 +993,46 @@ export const RemotionRoot: React.FC = () => {
         <Composition
           id="Ep14ThumbA"
           component={Ep14ThumbA}
+          durationInFrames={1}
+          fps={30}
+          width={1280}
+          height={720}
+        />
+      </Folder>
+      <Folder name="NotBoringEconomics-EP15">
+        {EP15_VERTICALS.map(({ id, comp }) => {
+          const v = getEp15Vertical(id);
+          const compId = v.compId || EP15_VERTICAL_COMP_IDS[id];
+          return (
+            <Composition
+              key={compId}
+              id={compId}
+              component={comp}
+              durationInFrames={v.durationFrames}
+              fps={30}
+              width={1080}
+              height={1920}
+            />
+          );
+        })}
+        {EP15_FULL_CHAPTERS.map(({ id, comp }) => {
+          const ch = getEp15Chapter(id);
+          const compId = ch.compId || EP15_CHAPTER_COMP_IDS[id];
+          return (
+            <Composition
+              key={compId}
+              id={compId}
+              component={comp}
+              durationInFrames={ch.durationFrames}
+              fps={30}
+              width={1920}
+              height={1080}
+            />
+          );
+        })}
+        <Composition
+          id="Ep15ThumbA"
+          component={Ep15ThumbA}
           durationInFrames={1}
           fps={30}
           width={1280}
