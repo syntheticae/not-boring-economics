@@ -1,0 +1,990 @@
+1
+00:00:00,000 --> 00:00:04,560
+Why are you staring at a twenty-five
+percent tip screen that Toast lost millions to
+
+2
+00:00:04,580 --> 00:00:05,520
+put on that counter?
+
+3
+00:00:05,540 --> 00:00:09,040
+Walk into almost any neighborhood coffee
+shop today and order a plain iced coffee.
+
+4
+00:00:09,540 --> 00:00:10,760
+Nobody brings a menu to your booth.
+
+5
+00:00:11,220 --> 00:00:12,440
+Nobody refills your water glass.
+
+6
+00:00:12,920 --> 00:00:15,520
+A barista grabs a plastic
+cup, pours cold brew over ice,
+
+7
+00:00:15,540 --> 00:00:16,540
+and snaps on a lid.
+
+8
+00:00:16,860 --> 00:00:18,000
+It takes twelve seconds flat.
+
+9
+00:00:18,440 --> 00:00:20,140
+Then comes the move you
+already know by heart.
+
+10
+00:00:20,640 --> 00:00:24,460
+The cashier grips a matte-black
+touchscreen and spins it straight toward your chest.
+
+11
+00:00:24,940 --> 00:00:27,520
+They smile and say it's just
+going to ask you a quick question.
+
+12
+00:00:27,880 --> 00:00:30,740
+Three giant buttons light up in
+front of the whole line behind you.
+
+13
+00:00:30,760 --> 00:00:31,711
+Twenty percent.
+
+14
+00:00:31,731 --> 00:00:32,909
+Twenty-five percent.
+
+15
+00:00:32,929 --> 00:00:33,880
+Thirty percent.
+
+16
+00:00:33,900 --> 00:00:37,000
+Hunting for the tiny no-tip button
+feels like a public confession.
+
+17
+00:00:37,740 --> 00:00:40,580
+So millions of people tap twenty-five
+percent and walk out annoyed.
+
+18
+00:00:41,020 --> 00:00:43,760
+Most customers assume local
+cafe owners suddenly got greedy.
+
+19
+00:00:44,240 --> 00:00:46,180
+Yet if you trace the cable
+under that wood counter,
+
+20
+00:00:46,460 --> 00:00:47,460
+you'll find a different player.
+
+21
+00:00:47,640 --> 00:00:51,400
+A public Boston tech company named
+Toast now sits inside one of every five
+
+22
+00:00:51,420 --> 00:00:52,300
+restaurants in America.
+
+23
+00:00:52,320 --> 00:00:55,660
+Open Toast's audited twenty
+twenty-five SEC Form 10-K,
+
+24
+00:00:55,680 --> 00:00:57,900
+and a wild loss jumps off the page.
+
+25
+00:00:57,920 --> 00:01:01,400
+Toast took in one hundred eighty million
+dollars selling terminals and installation.
+
+26
+00:01:01,820 --> 00:01:04,380
+Yet it spent four hundred
+million dollars delivering them.
+
+27
+00:01:04,700 --> 00:01:08,320
+That's a deliberate
+two-hundred-twenty-million-dollar loss on hardware in a single
+
+28
+00:01:08,340 --> 00:01:08,980
+year!
+
+29
+00:01:09,000 --> 00:01:11,940
+Why would any company burn hundreds of
+millions putting screens on counters?
+
+30
+00:01:12,520 --> 00:01:15,340
+Let's audit the SEC filings to
+follow every cent of your swipe.
+
+31
+00:01:15,800 --> 00:01:17,080
+As always, this is forensic economics,
+
+32
+00:01:17,800 --> 00:01:18,800
+never financial advice.
+
+33
+00:01:20,400 --> 00:01:22,120
+Start on line three of
+Toast's income statement:
+
+34
+00:01:22,340 --> 00:01:23,780
+hardware and professional services.
+
+35
+00:01:24,140 --> 00:01:26,540
+Commercial restaurant gear isn't
+a cheap living-room tablet.
+
+36
+00:01:27,000 --> 00:01:28,880
+A busy dining room needs
+spill-proof swivel screens,
+
+37
+00:01:29,320 --> 00:01:31,840
+tap readers, handhelds, and
+heat-proof kitchen printers.
+
+38
+00:01:32,360 --> 00:01:35,800
+Building, shipping, and installing that
+hardware cost Toast four hundred million
+
+39
+00:01:35,820 --> 00:01:37,300
+dollars in twenty twenty-five.
+
+40
+00:01:37,320 --> 00:01:40,680
+Yet Toast charged restaurants just one
+hundred eighty million dollars for all of it.
+
+41
+00:01:40,920 --> 00:01:41,620
+Run the math.
+
+42
+00:01:41,640 --> 00:01:45,120
+Toast booked a negative one hundred
+twenty-two percent gross margin on its own
+
+43
+00:01:45,140 --> 00:01:45,980
+hardware!
+
+44
+00:01:46,000 --> 00:01:47,520
+That wasn't a one-year
+supply mistake either.
+
+45
+00:01:47,540 --> 00:01:50,260
+Check Toast's Form 10-K and
+Q3 twenty twenty-six filings.
+
+46
+00:01:50,580 --> 00:01:53,266
+Toast lost one hundred eighty-one
+million dollars on hardware in twenty
+
+47
+00:01:53,286 --> 00:01:53,940
+twenty-three.
+
+48
+00:01:53,960 --> 00:01:55,925
+It lost one hundred seventy
+million in twenty twenty-four,
+
+49
+00:01:55,945 --> 00:01:58,540
+and two hundred twenty
+million in twenty twenty-five.
+
+50
+00:01:58,560 --> 00:02:01,960
+Then it lost another two hundred
+twenty-five million in just the first nine months
+
+51
+00:02:01,980 --> 00:02:03,120
+of twenty twenty-six!
+
+52
+00:02:03,140 --> 00:02:06,420
+That's nearly eight hundred million
+dollars of subsidized hardware in under four
+
+53
+00:02:06,440 --> 00:02:07,240
+years.
+
+54
+00:02:07,260 --> 00:02:08,420
+Toast isn't bad at pricing electronics.
+
+55
+00:02:09,180 --> 00:02:12,600
+It's running King Camp Gillette's
+classic razor-and-blade trap inside a hot
+
+56
+00:02:12,620 --> 00:02:13,620
+commercial kitchen.
+
+57
+00:02:13,660 --> 00:02:15,880
+Once a restaurant wires
+its menus, timecards,
+
+58
+00:02:15,900 --> 00:02:17,660
+delivery apps, and grill
+printers into one system,
+
+59
+00:02:18,140 --> 00:02:18,840
+it's stuck.
+
+60
+00:02:18,860 --> 00:02:21,360
+Ripping out your point-of-sale on a
+Friday night is like doing heart surgery
+
+61
+00:02:21,380 --> 00:02:22,180
+mid-sprint.
+
+62
+00:02:22,200 --> 00:02:25,480
+Subsidizing the counter screen bought
+Toast massive real-estate lock-in.
+
+63
+00:02:25,500 --> 00:02:28,620
+By December twenty twenty-five, Toast
+powered one hundred sixty-four thousand
+
+64
+00:02:28,640 --> 00:02:29,640
+restaurant locations.
+
+65
+00:02:29,840 --> 00:02:32,720
+That's roughly twenty percent of
+every restaurant in the United States!
+
+66
+00:02:33,080 --> 00:02:36,131
+By September twenty twenty-six, its
+footprint climbed to one hundred eighty-nine
+
+67
+00:02:36,151 --> 00:02:37,151
+thousand locations.
+
+68
+00:02:37,420 --> 00:02:40,160
+Once a counter locks in, two
+recurring profit engines switch on.
+
+69
+00:02:40,400 --> 00:02:43,300
+In twenty twenty-five, Toast booked nine
+hundred thirty-six million dollars in
+
+70
+00:02:43,320 --> 00:02:46,280
+software subscriptions at a seventy-one
+point eight percent gross margin.
+
+71
+00:02:46,640 --> 00:02:50,240
+On top of that, it pulled in over five
+billion dollars in fintech revenue.
+
+72
+00:02:50,640 --> 00:02:53,960
+Together, those two recurring streams
+generated one point eight two billion dollars
+
+73
+00:02:53,980 --> 00:02:55,240
+in gross profit.
+
+74
+00:02:55,520 --> 00:02:58,760
+That's more than eight times what Toast
+lost putting the screens on the counter!
+
+75
+00:03:00,300 --> 00:03:03,360
+Look closer at Toast's six point one five
+billion dollars in twenty twenty-five
+
+76
+00:03:03,380 --> 00:03:04,340
+revenue.
+
+77
+00:03:04,360 --> 00:03:06,220
+Software subscriptions
+aren't even the main event.
+
+78
+00:03:06,680 --> 00:03:09,040
+Nearly eighty-two percent
+of Toast's entire revenue,
+
+79
+00:03:09,060 --> 00:03:11,240
+five billion thirty-seven million dollars,
+
+80
+00:03:11,260 --> 00:03:13,720
+comes from one line: financial
+technology solutions.
+
+81
+00:03:14,280 --> 00:03:16,640
+On the counter, Toast looks like
+a gadget and software vendor.
+
+82
+00:03:17,060 --> 00:03:20,500
+On its Form 10-K, Toast is
+a massive payment tollbooth.
+
+83
+00:03:20,520 --> 00:03:24,060
+In twenty twenty-five alone, diners swiped
+one hundred ninety-five point one billion
+
+84
+00:03:24,080 --> 00:03:27,040
+dollars in Gross Payment
+Volume across Toast screens.
+
+85
+00:03:27,600 --> 00:03:29,640
+Over the twelve months ended
+September twenty twenty-six,
+
+86
+00:03:29,660 --> 00:03:32,848
+that volume hit two hundred
+twenty-five billion dollars!
+
+87
+00:03:32,868 --> 00:03:36,510
+Trace a one-hundred-dollar dinner tab
+swiped on Toast using its audited twenty
+
+88
+00:03:36,530 --> 00:03:37,530
+twenty-five ratios.
+
+89
+00:03:37,800 --> 00:03:41,140
+Out of every hundred dollars swiped, Toast
+records two dollars and fifty-eight cents
+
+90
+00:03:41,160 --> 00:03:42,520
+in gross fintech revenue.
+
+91
+00:03:42,920 --> 00:03:44,420
+Toast doesn't keep all of that cut.
+
+92
+00:03:44,440 --> 00:03:47,880
+One dollar and ninety-nine cents flows
+straight out as fintech cost of revenue.
+
+93
+00:03:48,280 --> 00:03:51,820
+That pays interchange fees to your
+credit-card bank plus network tolls to Visa or
+
+94
+00:03:51,840 --> 00:03:52,680
+Mastercard.
+
+95
+00:03:52,700 --> 00:03:55,940
+After paying the banks and card rails,
+Toast keeps fifty-nine cents per hundred in
+
+96
+00:03:55,960 --> 00:03:57,320
+pure fintech gross profit.
+
+97
+00:03:57,340 --> 00:04:00,060
+Fifty-nine basis points
+sounds tiny on one taco order.
+
+98
+00:04:00,400 --> 00:04:03,040
+Multiply it across nearly two
+hundred billion dollars of meals,
+
+99
+00:04:03,060 --> 00:04:06,920
+and Toast nets one point one five
+billion dollars in fintech gross profit!
+
+100
+00:04:07,120 --> 00:04:10,200
+Now read the exact sentence inside
+Item Seven of Toast's Form 10-K.
+
+101
+00:04:10,420 --> 00:04:14,120
+Gross Payment Volume is the sum of total
+dollars processed across Toast locations.
+
+102
+00:04:14,740 --> 00:04:17,940
+And as restaurants process more G-P-V,
+Toast earns higher fintech revenue.
+
+103
+00:04:18,260 --> 00:04:20,120
+Catch what sits inside
+total dollars processed.
+
+104
+00:04:20,740 --> 00:04:22,200
+It isn't just the burger and sales tax.
+
+105
+00:04:22,640 --> 00:04:25,340
+Every time you tap a digital tip
+instead of dropping cash in a jar,
+
+106
+00:04:25,360 --> 00:04:26,980
+total card volume jumps.
+
+107
+00:04:27,460 --> 00:04:29,940
+And every percentage toll on the
+rail scales right up with your tip!
+
+108
+00:04:31,400 --> 00:04:34,760
+Walk through an illustrative five-dollar
+iced coffee order to see how default
+
+109
+00:04:34,780 --> 00:04:36,120
+buttons move billions.
+
+110
+00:04:36,140 --> 00:04:39,700
+Ten years ago, you paid with a five-dollar
+bill and dropped a quarter in a glass
+
+111
+00:04:39,720 --> 00:04:40,300
+jar.
+
+112
+00:04:40,320 --> 00:04:42,860
+Card processors got zero
+percent of that cash jar.
+
+113
+00:04:43,220 --> 00:04:45,980
+Now spin a touchscreen forward
+showing twenty, twenty-five,
+
+114
+00:04:46,000 --> 00:04:47,000
+and thirty percent tiles.
+
+115
+00:04:47,340 --> 00:04:50,560
+In a landmark twenty fourteen American
+Economic Journal study of New York taxi
+
+116
+00:04:50,580 --> 00:04:54,640
+screens, economists Kareem Haggag and
+Giovanni Paci proved something powerful.
+
+117
+00:04:55,120 --> 00:04:59,100
+Simply showing higher preset buttons
+boosted average tips by over ten percent!
+
+118
+00:04:59,120 --> 00:05:02,060
+When a rushed buyer taps twenty-five
+percent on a five-dollar coffee,
+
+119
+00:05:02,480 --> 00:05:04,100
+that adds a dollar twenty-five.
+
+120
+00:05:04,120 --> 00:05:07,042
+The card swipe instantly jumps twenty-five
+percent to six dollars and twenty-five
+
+121
+00:05:07,062 --> 00:05:09,760
+cents, without brewing
+one extra drop of coffee!
+
+122
+00:05:10,300 --> 00:05:11,560
+That raises an obvious question.
+
+123
+00:05:11,580 --> 00:05:13,840
+Cafe owners control their
+own tablet settings,
+
+124
+00:05:14,040 --> 00:05:17,020
+and card fees clip roughly two and
+a half percent off every tip too.
+
+125
+00:05:17,360 --> 00:05:19,560
+So why don't restaurant owners
+switch the tip prompt off?
+
+126
+00:05:20,140 --> 00:05:21,140
+Follow the payroll math.
+
+127
+00:05:21,420 --> 00:05:21,620
+Under U.S.
+
+128
+00:05:21,640 --> 00:05:25,634
+Department of Labor rules, the federal
+tipped cash wage floor has sat frozen at two
+
+129
+00:05:25,654 --> 00:05:28,760
+dollars and thirteen cents an
+hour since nineteen ninety-one.
+
+130
+00:05:28,780 --> 00:05:32,320
+Even in full-wage cities, coffee shops
+face fierce hourly wage inflation.
+
+131
+00:05:32,960 --> 00:05:36,340
+Printing six twenty-five for an iced
+coffee on the wall menu scares customers out
+
+132
+00:05:36,360 --> 00:05:37,120
+the door.
+
+133
+00:05:37,140 --> 00:05:40,820
+Letting a swivel screen collect that extra
+dollar twenty-five at checkout solves the
+
+134
+00:05:40,840 --> 00:05:41,820
+owner's problem.
+
+135
+00:05:41,840 --> 00:05:44,160
+They can advertise twenty-four
+dollars an hour with tips included,
+
+136
+00:05:44,560 --> 00:05:46,540
+while keeping menu
+prices artificially low!
+
+137
+00:05:46,940 --> 00:05:50,540
+Toast also learned the hard way that
+invisible percentage tolls beat visible fees.
+
+138
+00:05:51,080 --> 00:05:53,760
+In summer twenty twenty-four, per
+company releases and trade press,
+
+139
+00:05:54,060 --> 00:05:58,029
+Toast tested a visible ninety-nine-cent
+consumer fee on online orders over ten
+
+140
+00:05:58,049 --> 00:05:58,660
+dollars.
+
+141
+00:05:58,680 --> 00:06:02,151
+Diners and restaurant owners erupted
+so furiously that Toast killed the
+
+142
+00:06:02,171 --> 00:06:03,600
+ninety-nine-cent fee within weeks.
+
+143
+00:06:04,260 --> 00:06:08,580
+Yet an invisible two-point-five-eight
+percent gross toll inside restaurant swipes
+
+144
+00:06:08,600 --> 00:06:12,600
+collects over five billion dollars
+a year without a single protest.
+
+145
+00:06:14,267 --> 00:06:17,627
+Step inside a three-dimensional coffee
+counter to watch the whole flywheel spin at
+
+146
+00:06:17,647 --> 00:06:18,227
+once.
+
+147
+00:06:18,247 --> 00:06:22,147
+Up top, a terminal sold at a
+two-hundred-twenty-million-dollar annual loss nudges
+
+148
+00:06:22,167 --> 00:06:23,167
+card swipes higher.
+
+149
+00:06:23,467 --> 00:06:25,927
+Every hundred dollars swiped routes
+one dollar ninety-nine to card banks,
+
+150
+00:06:25,947 --> 00:06:29,747
+while fifty-nine cents of fintech spread
+and seventy-two-percent-margin software
+
+151
+00:06:29,767 --> 00:06:31,667
+fees drop straight into Toast's vault.
+
+152
+00:06:32,107 --> 00:06:34,807
+Now rotate beneath the counter
+to Toast's second fintech hook:
+
+153
+00:06:35,047 --> 00:06:36,027
+Toast Capital.
+
+154
+00:06:36,047 --> 00:06:38,667
+Because Toast sees every latte
+and taco sold in real time,
+
+155
+00:06:38,947 --> 00:06:41,932
+its industrial bank partner wires
+restaurants working-capital loans up to three
+
+156
+00:06:41,952 --> 00:06:44,187
+hundred thousand dollars
+the next business day.
+
+157
+00:06:44,627 --> 00:06:48,067
+Then Toast skims repayment automatically
+out of every card swipe before the owner's
+
+158
+00:06:48,087 --> 00:06:49,087
+payout ever lands!
+
+159
+00:06:50,600 --> 00:06:54,000
+Verify how that lending loop works inside
+Note Four of Toast's twenty twenty-five
+
+160
+00:06:54,020 --> 00:06:55,020
+Form 10-K.
+
+161
+00:06:55,160 --> 00:06:58,540
+Traditional banks hate lending to
+independent restaurants because paper tax returns
+
+162
+00:06:58,560 --> 00:06:59,560
+look shaky.
+
+163
+00:06:59,580 --> 00:07:01,820
+Toast doesn't guess what a
+bistro earned last April.
+
+164
+00:07:02,140 --> 00:07:04,160
+It watches tonight's dinner rush live.
+
+165
+00:07:04,680 --> 00:07:06,960
+Through an FDIC-insured Utah
+industrial bank partner,
+
+166
+00:07:06,980 --> 00:07:10,720
+Toast Capital markets restaurant loans
+up to three hundred thousand dollars.
+
+167
+00:07:10,740 --> 00:07:14,260
+Toast collects origination and servicing
+fees inside its five-billion-dollar fintech
+
+168
+00:07:14,280 --> 00:07:18,820
+segment, and deducts a fixed slice of
+every card transaction automatically until the
+
+169
+00:07:18,840 --> 00:07:19,340
+loan is repaid.
+
+170
+00:07:19,360 --> 00:07:22,680
+Even after ninety-one million
+dollars in credit-loss expense and a
+
+171
+00:07:22,700 --> 00:07:26,280
+forty-six-million-dollar loan reserve,
+Toast's balance sheet is a fortress.
+
+172
+00:07:26,820 --> 00:07:29,060
+It ended twenty twenty-five
+with zero long-term bank debt,
+
+173
+00:07:29,080 --> 00:07:32,060
+one point nine nine billion dollars
+in cash and marketable securities,
+
+174
+00:07:32,620 --> 00:07:35,100
+and six hundred eight million
+dollars in free cash flow!
+
+175
+00:07:35,380 --> 00:07:38,220
+Watch how fast GAAP profits flipped
+once enough counters locked in.
+
+176
+00:07:38,500 --> 00:07:41,440
+In twenty twenty-three, Toast lost two
+hundred forty-six million dollars net.
+
+177
+00:07:41,740 --> 00:07:44,840
+In twenty twenty-four, it turned
+profitable at nineteen million dollars.
+
+178
+00:07:44,860 --> 00:07:48,140
+In twenty twenty-five, net income jumped
+to three hundred forty-two million dollars.
+
+179
+00:07:48,160 --> 00:07:50,880
+And in just the first nine
+months of twenty twenty-six,
+
+180
+00:07:50,900 --> 00:07:53,700
+net profit hit four hundred
+forty-nine million dollars!
+
+181
+00:07:53,720 --> 00:07:55,880
+Toast isn't running this
+countertop playbook alone either.
+
+182
+00:07:56,360 --> 00:07:59,700
+Compare the twenty twenty-five Form 10-K
+filings of its three giant POS rivals.
+
+183
+00:07:59,720 --> 00:08:04,140
+Block's Square processed two hundred
+fifty-nine point six billion dollars in G-P-V
+
+184
+00:08:04,160 --> 00:08:07,220
+across four and a half million sellers,
+earning one point seven one billion dollars
+
+185
+00:08:07,240 --> 00:08:08,380
+in operating income.
+
+186
+00:08:08,400 --> 00:08:12,140
+Shift4 deploys subsidized SkyTab
+restaurant stations to book four point one eight
+
+187
+00:08:12,160 --> 00:08:13,600
+billion dollars in gross revenue.
+
+188
+00:08:13,900 --> 00:08:16,120
+And Fiserv, owner of Clover
+terminals and Clover Capital,
+
+189
+00:08:16,140 --> 00:08:19,666
+generated twenty-one point one nine
+billion dollars in revenue and five point eight
+
+190
+00:08:19,686 --> 00:08:21,280
+two billion dollars in operating profit!
+
+191
+00:08:22,833 --> 00:08:25,853
+Step back from the espresso bar and
+score all four players at that counter.
+
+192
+00:08:26,073 --> 00:08:29,093
+Baristas and counter staff get real
+hourly pay bumps without counting on a
+
+193
+00:08:29,113 --> 00:08:29,973
+loose-change jar.
+
+194
+00:08:29,993 --> 00:08:33,373
+Restaurant owners get commercial hardware
+at less than half its manufacturing cost.
+
+195
+00:08:33,693 --> 00:08:36,693
+They also get next-day loans repaid
+automatically on slow Tuesdays,
+
+196
+00:08:36,713 --> 00:08:40,353
+while shifting wage inflation off the
+wall menu and onto the checkout screen.
+
+197
+00:08:40,973 --> 00:08:43,611
+Customers absorb the awkwardness,
+paying twenty to twenty-five percent
+
+198
+00:08:43,631 --> 00:08:46,693
+social-pressure surcharges on
+twelve-second counter handoffs.
+
+199
+00:08:47,073 --> 00:08:50,473
+Yet the biggest winner in the room
+never steams milk or wipes down a booth.
+
+200
+00:08:50,493 --> 00:08:52,973
+Behind the glass sit card
+networks, issuing banks,
+
+201
+00:08:53,233 --> 00:08:54,573
+and POS platforms like Toast.
+
+202
+00:08:54,953 --> 00:08:58,153
+They've turned two hundred twenty-five
+billion dollars of trailing meals and digital
+
+203
+00:08:58,173 --> 00:09:01,233
+tips into an automated toll
+road that collects on every tap.
+
+204
+00:09:01,553 --> 00:09:04,473
+Next time a matte-black tablet swivels
+toward you after a five-dollar coffee,
+
+205
+00:09:04,873 --> 00:09:06,313
+look past the awkward tip buttons.
+
+206
+00:09:06,793 --> 00:09:10,200
+You're looking at a
+two-hundred-twenty-million-dollar hardware loss leader built to
+
+207
+00:09:10,220 --> 00:09:13,713
+bolt a five-billion-dollar tollbooth
+onto one in five restaurants in America.
+
+208
+00:09:14,073 --> 00:09:16,033
+Next episode, we run an
+economic thought experiment:
+
+209
+00:09:16,053 --> 00:09:18,973
+if AI creates universal
+abundance and money disappears,
+
+210
+00:09:19,393 --> 00:09:20,813
+who actually gets the beach house?
+
+211
+00:09:21,313 --> 00:09:22,833
+Subscribe if you like your
+economics with receipts.

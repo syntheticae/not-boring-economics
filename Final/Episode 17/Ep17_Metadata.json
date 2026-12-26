@@ -1,0 +1,41 @@
+{
+  "episode": "ep17",
+  "title": "Why Tip Screens Are Sold at a $220M Loss",
+  "pillar": "Company Forensics",
+  "evidenceTrack": "Track 1",
+  "ticker": "TOST",
+  "thumbnailText": "SWIPE TRAP",
+  "thumbnailFile": "Final/Episode 17/Ep17_Thumb_A.png",
+  "srtEnFile": "Final/Episode 17/Ep17_Master_16x9.en.srt",
+  "description": "Why does a $5 iced coffee suddenly swivel around to ask for a 20%, 25%, or 30% tip—and why does the tech company behind that screen lose $220 million a year selling the hardware? Inside Toast, Inc.'s (NYSE: TOST) audited FY2025 SEC Form 10-K and Q3 2026 Form 10-Q sits a modern King Camp Gillette razor-and-blades machine stretched across 164,000+ restaurant counters (~1 in 5 U.S. restaurants, rising to 189,000 by Q3 2026). In FY2025, Toast collected $180 million for hardware and professional installation while spending $400 million delivering it—a -$220 million gross loss (-122.2% hardware margin, -$796 million cumulative over 3.75 years). Once menus, payroll, and kitchen ticket printers wire into Toast's ecosystem, switching out mid-dinner rush becomes nearly impossible—unlocking $936 million in software subscriptions (71.8% gross margin) and $5,037 million in fintech payment fees ($1,818 million combined recurring gross profit, 8.3× the annual hardware subsidy) across $195.1 billion in Gross Payment Volume ($225B TTM by Q3 2026). Because GPV counts total card dollars swiped—food, tax, AND digital tip—every 25% default tap expands percentage fee volume, while Note 4 of Toast's Form 10-K reveals Toast Capital: restaurant loans up to $300,000 repaid automatically via a fixed slice of daily card swipes.\n\nDisclaimer: Forensic business, economic, and SEC Form 10-K archival analysis only—never financial, investment, legal, or tax advice.\n\nChapters:\n0:00 The $5 Coffee & The -$220M Tip Screen\n1:20 Default-Option Psychology & The 1-Second Guilt Tax\n3:00 The -122% Razor-and-Blades Countertop Trap\n4:31 Inside Every $100 Card Swipe (258 bps vs. 59 bps)\n6:14 Inside the 3D Countertop Fee & Loan Siphon\n6:51 Note 4: Toast Capital, $342M Net Profit & POS Rivals\n8:23 Score All 4 Players at the Counter\n\nPrimary Track 1 SEC EDGAR & Academic Sources:\n- Toast, Inc. (NYSE: TOST) FY2025 Form 10-K (CIK 0001650164, Accession 0001650164-26-000057): https://www.sec.gov/edgar/browse/?CIK=0001650164\n- Toast, Inc. Q3 2026 Form 10-Q (Period ended Sept 30, 2026, Accession 0001650164-26-000216): https://www.sec.gov/edgar/browse/?CIK=0001650164\n- Block, Inc. (NYSE: XYZ / Square) FY2025 Form 10-K (CIK 0001512673, Accession 0001628280-26-012254): https://www.sec.gov/edgar/browse/?CIK=0001512673\n- Shift4 Payments, Inc. (NYSE: FOUR / SkyTab) FY2025 Form 10-K (CIK 0001794669, Accession 0001794669-26-000010): https://www.sec.gov/edgar/browse/?CIK=0001794669\n- Fiserv, Inc. (NYSE: FISV / Clover) FY2025 Form 10-K (CIK 0000798354, Accession 0000798354-26-000009): https://www.sec.gov/edgar/browse/?CIK=0000798354\n- Kareem Haggag & Giovanni Paci (2014), \"Default Tips\", American Economic Journal: Applied Economics 6(3):1–19: https://doi.org/10.1257/app.6.3.1\n- Pew Research Center (Nov 2023), \"Tipping Culture in America: Public Sees a Changed Landscape\": https://www.pewresearch.org/2023/11/09/tipping-culture-in-america-public-sees-a-changed-landscape/",
+  "tags": [
+    "tipping culture explained",
+    "why tip screens are everywhere",
+    "Toast POS business model",
+    "Toast 10-K analysis",
+    "Square vs Toast",
+    "razor and blades business model",
+    "tipflation economics",
+    "payment processing fees explained",
+    "Not Boring Economics",
+    "forensic economics"
+  ],
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep17Short1Vertical",
+      "role": "standalone_short",
+      "title": "Why That 25% Tip Screen Is Sold at a $220M Loss",
+      "description": "Why does Toast lose $220 million a year (-122.2% hardware margin) putting checkout tablets onto 1 in 5 U.S. restaurant counters? Inside Toast's FY2025 SEC Form 10-K sits a razor-and-blades lock-in generating $5.04B in fintech fees across $195.1B of swipes—including your digital tip. Forensic economics, never financial advice."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep17Short2Vertical",
+      "role": "standalone_short",
+      "title": "Why Cafe Owners Never Turn Off the 25% Tip Screen",
+      "description": "Restaurant owners control their own tablet tip presets—so why keep 20%–30% buttons turned on? Menu-board price psychology shifts wage hikes onto checkout screens, while Note 4 of Toast's Form 10-K reveals next-day loans up to $300K repaid straight off every daily card swipe. Forensic economics, never financial advice."
+    }
+  ],
+  "openingArchetype": "PriceTagParadoxSplit",
+  "thumbnailArchetype": "EditorialFlatLayForensics"
+}

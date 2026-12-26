@@ -125,7 +125,8 @@ export const PriceTagFlipCompare: React.FC<PriceTagFlipCompareProps> = ({
     Math.cos((frame - startFrame) * 0.055) * 3.8;
   const receiptTilt = (compact ? 0.8 : 1.2) + Math.sin((frame - startFrame) * 0.048) * 0.8;
   const badgePulse = 1 + Math.sin((frame - startFrame) * 0.095) * 0.025;
-  const stringDraw = interpolate(frame, [Math.max(0, startFrame - 6), startFrame + 10], [0, 1], {
+  const strStart = Math.max(0, startFrame - 6);
+  const stringDraw = interpolate(frame, [strStart, Math.max(strStart + 1, startFrame + 10)], [0, 1], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: Easing.out(Easing.cubic),
