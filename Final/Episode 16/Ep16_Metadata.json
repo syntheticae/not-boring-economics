@@ -35,5 +35,92 @@
       "title": "How Burger King Free-Rides on McDonald's Homework",
       "description": "If standing next door triggers price wars (Econometrica, 1979), why do Burger King and car dealers still pack onto one block? A 2005 RAND Journal study proved followers free-ride on a rival's expensive traffic research, while Konishi (2005) showed multi-store clusters act as a fair-price magnet. Forensic economics, never financial advice."
     }
-  ]
+  ],
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v4.2",
+    "startedUtc": "2026-12-26T04:38:05Z",
+    "dispatchedUtc": "2026-12-26T05:41:12Z",
+    "completedUtc": "2026-12-26T06:29:39Z",
+    "totalCycleMinutes": 111.6,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 111.6,
+    "preProdMinutes": 63.1,
+    "cloudRenderMinutes": 13.9,
+    "proofQaMinutes": 33.7,
+    "deltaVsPrevMinutes": 8.4,
+    "tempoMedianPct": null,
+    "lufs": -14.8,
+    "truePeak": -3.7,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 1.9,
+      "sec_research": 6.8,
+      "script_vo": 9.4,
+      "broll": 15.2,
+      "tsx": 5.3,
+      "stills_qa": 24.6,
+      "qa_handoff": 33.7,
+      "cloudRender": 13.9
+    },
+    "topBottleneck": "qa_handoff 826MB home download + stills_qa (24.6m across Gate B R1->R2) & broll (15.2m) — preProd 63.2m & cloud_render 13.95m (837s, 14/14 green first try: bundle 45s, master-teasers 1m13s)!",
+    "upgradeApplied": "Mode Lokal Hybrid takeover after Remote limit; promoted HotellingLineArena (Gate B R2 96/100, PROMOTE) + HotellingCornerDiorama (luma 231.39-234.56) to src/components/nbe/; cleared Gate A in 1 round (86/100); added chunk-resume & Azure SAS token refresh to pull_cloud_artifacts.py; enforced highlightColor=yellow ban in pre_flight_lint.py & Windows npx resolution in render_episode_stills.py"
+  },
+  "cloudRunId": "51904349806",
+  "durationSec": 607.51,
+  "openingArchetype": "LiveWarehouseReceiptHook",
+  "thumbnailArchetype": "TactilePhysicalMetaphor",
+  "gateReviews": {
+    "gateA": {
+      "verdict": "PASS",
+      "rounds": 1,
+      "r1Score": 86,
+      "finalScore": 86
+    },
+    "gateB": {
+      "verdict": "PASS",
+      "rounds": 2,
+      "r1Score": 84,
+      "finalScore": 96,
+      "rndVerdict": "PROMOTE",
+      "r2Model": "flash"
+    },
+    "innovationBet": {
+      "name": "HotellingLineArena",
+      "gateBScore": 96,
+      "verdict": "PROMOTE",
+      "promotedPath": "src/components/nbe/HotellingLineArena.tsx"
+    }
+  },
+  "outputs": {
+    "master16x9": {
+      "file": "Ep16_Master_16x9.mp4",
+      "durationSec": 607.51,
+      "bytes": 825866802,
+      "sha256": "4befa1705d504eb1cd85e2ab61fdf5b0ac8d108e2ba61fb0fe13bfedea68cb0b",
+      "lufs": -14.8,
+      "truePeak": -3.7,
+      "lra": 2.4
+    },
+    "verticals": [
+      {
+        "file": "Ep16_Short1_9x16.mp4",
+        "durationSec": 41.01,
+        "bytes": 29948887,
+        "sha256": "c3c7dac49a0fc7a66eda878138ae9e234936c6633a536fc4e190859710fafdd1",
+        "lufs": -14.5,
+        "truePeak": -4.4,
+        "lra": 1.8
+      },
+      {
+        "file": "Ep16_Short2_9x16.mp4",
+        "durationSec": 40.71,
+        "bytes": 30666308,
+        "sha256": "e03bf81f3b0b308b5aafc1287e158f826638b174369c45c698840c591eb3cfe1",
+        "lufs": -14.5,
+        "truePeak": -4.3,
+        "lra": 1.8
+      }
+    ]
+  }
 }

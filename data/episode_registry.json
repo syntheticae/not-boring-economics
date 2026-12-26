@@ -1708,7 +1708,129 @@
         "archiveSha256": "5a58198a32fa18f5a7d44bfea3f2f79ce43b9a6abc477009152ccf802151e282",
         "archivedUtc": "2026-12-26T02:20:36Z"
       }
+    },
+    {
+      "id": "ep16",
+      "status": "completed",
+      "title": "Why Do Rivals Open Right Next Door?",
+      "evidenceTrack": "Track 2",
+      "primaryFiling": "Harold Hotelling (March 1929) The Economic Journal 39(153):41-57 + d'Aspremont, Gabszewicz & Thisse (Sept 1979) Econometrica 47(5):1145-1150 + Netz & Taylor (Feb 2002) Review of Economics and Statistics 84(1):162-175 + Toivanen & Waterson (Autumn 2005) RAND Journal of Economics 36(3):680-699 + Konishi (Sept 2005) Journal of Urban Economics 58(3):488-512 + Borenstein & Netz (July 1999) IJIO 17(5):611-640 + CVS Health FY2025 Form 10-K ($15.38B lease liabilities, $2.40B/yr cost) + Walgreens Boots Alliance FY2024 Form 10-K & Q3 FY25 Form 10-Q ($23.30B/$21.66B lease liabilities, $3.47B/yr cost)",
+      "pillar": "Everyday Paradox",
+      "thumbnailFile": "Ep16_Thumb_A.png",
+      "openingArchetype": "LiveWarehouseReceiptHook",
+      "thumbnailArchetype": "TactilePhysicalMetaphor",
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "51904349806",
+      "distinctiveEntities": [
+        "hotelling",
+        "hotelling's law",
+        "spatial competition",
+        "cvs",
+        "walgreens",
+        "rite aid",
+        "burger king",
+        "mcdonald's",
+        "diamond district",
+        "auto row",
+        "d'aspremont",
+        "toivanen waterson",
+        "konishi",
+        "netz taylor",
+        "borenstein netz",
+        "triple-net lease"
+      ],
+      "durationSec16x9": 607.51,
+      "verticalPack": {
+        "files": [
+          "Ep16_Short1_9x16.mp4",
+          "Ep16_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          41.01,
+          40.71
+        ],
+        "metrics": {
+          "lufs": [
+            -14.5,
+            -14.5
+          ],
+          "truePeak": [
+            -4.4,
+            -4.3
+          ],
+          "brollCoverageAvg": 39.85
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 1,
+          "r1Score": 86,
+          "finalScore": 86
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 84,
+          "finalScore": 96,
+          "rndVerdict": "PROMOTE",
+          "r2Model": "flash"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.8,
+        "truePeak16x9": -3.7,
+        "brollCoverage16x9": 31.95,
+        "dioramaLumaMin": 231.39
+      },
+      "innovationBet": {
+        "name": "HotellingLineArena",
+        "gateBScore": 96,
+        "verdict": "PROMOTE",
+        "promotedPath": "src/components/nbe/HotellingLineArena.tsx"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v4.2",
+        "startedUtc": "2026-12-26T04:38:05Z",
+        "dispatchedUtc": "2026-12-26T05:41:12Z",
+        "completedUtc": "2026-12-26T06:29:39Z",
+        "totalCycleMinutes": 111.6,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 111.6,
+        "preProdMinutes": 63.1,
+        "cloudRenderMinutes": 13.9,
+        "proofQaMinutes": 33.7,
+        "deltaVsPrevMinutes": 8.4,
+        "tempoMedianPct": null,
+        "lufs": -14.8,
+        "truePeak": -3.7,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 1.9,
+          "sec_research": 6.8,
+          "script_vo": 9.4,
+          "broll": 15.2,
+          "tsx": 5.3,
+          "stills_qa": 24.6,
+          "qa_handoff": 33.7,
+          "cloudRender": 13.9
+        },
+        "topBottleneck": "qa_handoff 826MB home download + stills_qa (24.6m across Gate B R1->R2) & broll (15.2m) — preProd 63.2m & cloud_render 13.95m (837s, 14/14 green first try: bundle 45s, master-teasers 1m13s)!",
+        "upgradeApplied": "Mode Lokal Hybrid takeover after Remote limit; promoted HotellingLineArena (Gate B R2 96/100, PROMOTE) + HotellingCornerDiorama (luma 231.39-234.56) to src/components/nbe/; cleared Gate A in 1 round (86/100); added chunk-resume & Azure SAS token refresh to pull_cloud_artifacts.py; enforced highlightColor=yellow ban in pre_flight_lint.py & Windows npx resolution in render_episode_stills.py"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 33.32,
+        "archiveMb": 33.3,
+        "clipCount": 18,
+        "releaseTag": "asset-vault-ep16",
+        "archiveSha256": "dbb718298bc3f0e6be72959d3f53a11ad552f3b20e7d0aea3f2411c5647d29f9",
+        "archivedUtc": "2026-12-26T05:56:44Z"
+      }
     }
   ],
-  "updatedUtc": "2026-12-26T02:18:11Z"
+  "updatedUtc": "2026-12-26T06:31:17Z"
 }

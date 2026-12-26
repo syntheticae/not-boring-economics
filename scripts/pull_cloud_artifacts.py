@@ -112,15 +112,23 @@ def _download_single_artifact(art: dict[str, Any], out_dir: Path, streams: int =
         if s > e:
             pfile.write_bytes(b"")
             return pfile
+        expected_len = e - s + 1
+        if pfile.exists() and pfile.stat().st_size == expected_len:
+            return pfile
+        cur_loc = loc
         for attempt in range(5):
             try:
-                req = urllib.request.Request(loc, headers={"Range": f"bytes={s}-{e}"})
-                with urllib.request.urlopen(req, timeout=120) as resp, open(pfile, "wb") as fh:
+                if attempt > 0:
+                    cur_loc = get_redirect_url(int(art["id"]))
+                req = urllib.request.Request(cur_loc, headers={"Range": f"bytes={s}-{e}"})
+                with urllib.request.urlopen(req, timeout=180) as resp, open(pfile, "wb") as fh:
                     while True:
                         buf = resp.read(262144)
                         if not buf:
                             break
                         fh.write(buf)
+                if pfile.stat().st_size != expected_len:
+                    raise RuntimeError(f"Short read {pfile.stat().st_size} != {expected_len}")
                 return pfile
             except Exception as exc:
                 if attempt == 4:
