@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-26T05:39:46Z",
+  "updatedUtc": "2026-12-26T10:54:35Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -207,6 +207,34 @@
         "coins_only_gold",
         "shadow_catcher"
       ]
+    },
+    {
+      "path": "src/components/nbe/RazorBladeLockInBoard.tsx",
+      "episode": "ep17",
+      "verdict": "PROMOTE (Gate B R1 97/100 — ALL-TIME R1 RECORD)",
+      "tags": [
+        "razor_and_blades",
+        "loss_leader",
+        "hardware_subsidy",
+        "cohort_harvest",
+        "pos",
+        "roughjs",
+        "compact_9x16"
+      ]
+    },
+    {
+      "path": "src/components/nbe/ToastCounterDiorama.tsx",
+      "episode": "ep17",
+      "verdict": "Bright Studio 3D (luma 231.78-234.99, seamless shadowMaterial floor)",
+      "tags": [
+        "3d",
+        "pos",
+        "toast",
+        "counter_siphon",
+        "daily_loan_skim",
+        "coins_only_gold",
+        "shadow_catcher"
+      ]
     }
   ],
   "dioramas3D": [
@@ -305,6 +333,12 @@
       "file": "src/components/nbe/HotellingCornerDiorama.tsx",
       "meanLumaVerified": 231.39,
       "notes": "Dual-mode Bright Studio 3D (hard_corner_cluster 16:9 234.56 & lease_siphon 16:9 231.39 / 9:16 234.45; RoomEnvironment + ACESFilmic + Edges + auto-scaled un-tinted #FFFFFF CanvasTexture plaques on elevated posts + Studio Gold coins + seamless shadowMaterial floor + SAFE_9X16 clamped compact header/pills)."
+    },
+    {
+      "name": "ToastCounterDiorama",
+      "file": "src/components/nbe/ToastCounterDiorama.tsx",
+      "meanLumaVerified": 231.78,
+      "notes": "Dual-mode Bright Studio 3D (counter_siphon 16:9 232.12 / 9:16 234.67 & daily_loan_skim 16:9 231.78 / 9:16 234.99; RoomEnvironment + ACESFilmic + Edges + un-tinted #FFFFFF CanvasTexture plaques on elevated posts + Studio Gold coins + seamless shadowMaterial floor + SAFE_9X16 clamped compact header/pills)."
     }
   ],
   "audioGrooves": [
@@ -821,6 +855,36 @@
         "hardware",
         "ep16_promoted"
       ]
+    },
+    {
+      "path": "public/media/nbe/pos_tip_screen_cutout.png",
+      "tags": [
+        "pos",
+        "tip_screen",
+        "toast",
+        "payment_terminal",
+        "25_percent"
+      ]
+    },
+    {
+      "path": "public/media/nbe/iced_coffee_cup_cutout.png",
+      "tags": [
+        "coffee",
+        "cafe",
+        "cup",
+        "retail",
+        "food_service"
+      ]
+    },
+    {
+      "path": "public/media/nbe/tip_jar_cutout.png",
+      "tags": [
+        "tip_jar",
+        "cash",
+        "coins",
+        "cafe",
+        "hospitality"
+      ]
     }
   ],
   "archivedBrollVaults": [
@@ -1083,6 +1147,36 @@
       "file": "candidate_osaka_night (screened out)",
       "pixabayId": "pixabay_180386",
       "reason": "EP16 Step 1D: Osaka night neon & Japanese signage."
+    },
+    {
+      "file": "candidate_chef_pasta (screened out)",
+      "pixabayId": "pixabay_33256",
+      "reason": "EP17 Step 1D full-res screening: olive oil bottle displays Portuguese/Italian 'CLÁSSICO / GALLO' label."
+    },
+    {
+      "file": "candidate_bangkok_metro (screened out)",
+      "pixabayId": "pixabay_31782",
+      "reason": "EP17 Step 1D candidate review: Bangkok BTS metro turnstile signage."
+    },
+    {
+      "file": "candidate_taipei_night_1 (screened out)",
+      "pixabayId": "pixabay_88921",
+      "reason": "EP17 Step 1D candidate review: Taipei night traffic & Traditional Chinese signage."
+    },
+    {
+      "file": "candidate_taipei_night_2 (screened out)",
+      "pixabayId": "pixabay_88922",
+      "reason": "EP17 Step 1D candidate review: Taipei night traffic & Traditional Chinese signage."
+    },
+    {
+      "file": "candidate_seoul_market (screened out)",
+      "pixabayId": "pixabay_23258",
+      "reason": "EP17 Step 1D candidate review: Seoul street market Korean Hangul signage."
+    },
+    {
+      "file": "candidate_shanghai_neon (screened out)",
+      "pixabayId": "pixabay_177347",
+      "reason": "EP17 Step 1D candidate review: Shanghai Pudong Chinese neon signage."
     }
   ],
   "bannedPixabayIds": [
@@ -1137,6 +1231,30 @@
     {
       "id": "pixabay_180386",
       "reason": "EP16 Step 1D: Osaka night neon & Japanese signage."
+    },
+    {
+      "id": "pixabay_33256",
+      "reason": "EP17 Step 1D full-res screening: olive oil bottle displays Portuguese/Italian 'CLÁSSICO / GALLO' label."
+    },
+    {
+      "id": "pixabay_31782",
+      "reason": "EP17 Step 1D candidate review: Bangkok BTS metro turnstile signage."
+    },
+    {
+      "id": "pixabay_88921",
+      "reason": "EP17 Step 1D candidate review: Taipei night traffic & Traditional Chinese signage."
+    },
+    {
+      "id": "pixabay_88922",
+      "reason": "EP17 Step 1D candidate review: Taipei night traffic & Traditional Chinese signage."
+    },
+    {
+      "id": "pixabay_23258",
+      "reason": "EP17 Step 1D candidate review: Seoul street market Korean Hangul signage."
+    },
+    {
+      "id": "pixabay_177347",
+      "reason": "EP17 Step 1D candidate review: Shanghai Pudong Chinese neon signage."
     }
   ]
 }

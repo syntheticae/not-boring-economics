@@ -37,5 +37,89 @@
     }
   ],
   "openingArchetype": "PriceTagParadoxSplit",
-  "thumbnailArchetype": "EditorialFlatLayForensics"
+  "thumbnailArchetype": "EditorialFlatLayForensics",
+  "cloudRunId": "51934920969",
+  "durationSec": 566.51,
+  "gateReviews": {
+    "gateA": {
+      "verdict": "PASS",
+      "rounds": 2,
+      "r1Score": 64,
+      "finalScore": 94
+    },
+    "gateB": {
+      "verdict": "PASS",
+      "rounds": 1,
+      "r1Score": 97,
+      "finalScore": 97,
+      "rndVerdict": "PROMOTE"
+    },
+    "innovationBet": {
+      "name": "RazorBladeLockInBoard",
+      "gateBScore": 97,
+      "verdict": "PROMOTE",
+      "promotedPath": "src/components/nbe/RazorBladeLockInBoard.tsx"
+    }
+  },
+  "outputs": {
+    "master16x9": {
+      "file": "Ep17_Master_16x9.mp4",
+      "durationSec": 566.51,
+      "bytes": 674864034,
+      "sha256": "3117a60c1c38ce787a61353d83b854d09a26b97938c55f2f3945f844d73a3f95",
+      "lufs": -17.3,
+      "truePeak": -5.2,
+      "lra": 2.3
+    },
+    "verticals": [
+      {
+        "file": "Ep17_Short1_9x16.mp4",
+        "durationSec": 45.81,
+        "bytes": 33614763,
+        "sha256": "e724d9d52c300f7f6f3f8d47b61d7481298eacb0271a5a052c6c77d1cfb53da6",
+        "lufs": -14.7,
+        "truePeak": -4.3,
+        "lra": 1.9
+      },
+      {
+        "file": "Ep17_Short2_9x16.mp4",
+        "durationSec": 43.81,
+        "bytes": 28149151,
+        "sha256": "6d7074f26964c8f1845878170f5ad4602c6e24d20f5bb8edc325ec5a2f4fc473",
+        "lufs": -14.9,
+        "truePeak": -4.1,
+        "lra": 1.9
+      }
+    ]
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v4.2",
+    "startedUtc": "2026-12-26T08:32:32Z",
+    "dispatchedUtc": "2026-12-26T10:30:14Z",
+    "completedUtc": "2026-12-26T10:54:35Z",
+    "totalCycleMinutes": 142.1,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 142.1,
+    "preProdMinutes": 117.7,
+    "cloudRenderMinutes": 14.7,
+    "proofQaMinutes": 9.7,
+    "deltaVsPrevMinutes": 30.5,
+    "tempoMedianPct": null,
+    "lufs": -17.3,
+    "truePeak": -5.2,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 9.9,
+      "sec_research": 14.4,
+      "script_vo": 24.2,
+      "broll": 17.7,
+      "tsx": 17.6,
+      "stills_qa": 33.8,
+      "qa_handoff": 9.7,
+      "cloudRender": 14.7
+    },
+    "topBottleneck": "stills_qa (33.8m incl. pre-Gate-B polygon cutout recolor & PriceTagFlipCompare inputRange guard -> paid off w/ ALL-TIME RECORD Gate B R1 PASS 97/100 in 1 round!) + script_vo (24.2m across 9 Puck TTS calls + full audio QA) — cloud_render 14.7m (14/14 green first try, NEW ALL-TIME 3D RECORD Ch05 3m58s!)",
+    "upgradeApplied": "Promoted RazorBladeLockInBoard to src/components/nbe/ (ALL-TIME RECORD Gate B R1 97/100 PASS, PROMOTE in 1 round!) + ToastCounterDiorama (luma 231.78-234.99, ALL-TIME 3D CLOUD RECORD 3m58s); hardened PriceTagFlipCompare negative-startFrame stringDraw guard; full-res screened 18 daylight B-roll clips (28.67 MB) catching & banning pixabay_33256 (CLASSICO/GALLO bottle) + 5 Asian street-signage IDs pre-TSX"
+  }
 }

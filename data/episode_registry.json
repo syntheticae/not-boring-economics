@@ -1830,7 +1830,124 @@
         "archiveSha256": "dbb718298bc3f0e6be72959d3f53a11ad552f3b20e7d0aea3f2411c5647d29f9",
         "archivedUtc": "2026-12-26T05:56:44Z"
       }
+    },
+    {
+      "id": "ep17",
+      "status": "completed",
+      "title": "Why Tip Screens Are Sold at a $220M Loss",
+      "evidenceTrack": "Track 1",
+      "primaryFiling": "Toast, Inc. (NYSE: TOST) FY2025 Form 10-K (CIK 0001650164, Accession 0001650164-26-000057) + Q3 2026 Form 10-Q (0001650164-26-000216) + Block, Inc. (XYZ) FY2025 Form 10-K (0001628280-26-012254) + Shift4 Payments (FOUR) FY2025 Form 10-K (0001794669-26-000010) + Fiserv, Inc. (FISV) FY2025 Form 10-K (0000798354-26-000009) + Haggag & Paci (2014) AEJ: Applied Economics 6(3):1-19 + Pew Research Center (Nov 2023)",
+      "pillar": "Company Forensics",
+      "thumbnailFile": "Ep17_Thumb_A.png",
+      "openingArchetype": "PriceTagParadoxSplit",
+      "thumbnailArchetype": "EditorialFlatLayForensics",
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "51934920969",
+      "distinctiveEntities": [
+        "toast",
+        "tost",
+        "toast capital",
+        "tip screen",
+        "tipflation",
+        "gross payment volume",
+        "square",
+        "block inc",
+        "shift4",
+        "skytab",
+        "fiserv",
+        "clover",
+        "haggag paci",
+        "default tips",
+        "king camp gillette"
+      ],
+      "durationSec16x9": 566.51,
+      "verticalPack": {
+        "files": [
+          "Ep17_Short1_9x16.mp4",
+          "Ep17_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          45.81,
+          43.81
+        ],
+        "metrics": {
+          "lufs": [
+            -14.7,
+            -14.9
+          ],
+          "truePeak": [
+            -4.3,
+            -4.1
+          ],
+          "brollCoverageAvg": 40.5
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 64,
+          "finalScore": 94
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 1,
+          "r1Score": 97,
+          "finalScore": 97,
+          "rndVerdict": "PROMOTE"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -17.3,
+        "truePeak16x9": -5.2,
+        "brollCoverage16x9": 30.21,
+        "dioramaLumaMin": 231.78
+      },
+      "innovationBet": {
+        "name": "RazorBladeLockInBoard",
+        "gateBScore": 97,
+        "verdict": "PROMOTE",
+        "promotedPath": "src/components/nbe/RazorBladeLockInBoard.tsx"
+      },
+      "mediaArchive": {
+        "status": "dispatched_cloud_vault",
+        "totalMb": 28.67,
+        "clipCount": 18,
+        "releaseTag": "asset-vault-ep17"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v4.2",
+        "startedUtc": "2026-12-26T08:32:32Z",
+        "dispatchedUtc": "2026-12-26T10:30:14Z",
+        "completedUtc": "2026-12-26T10:54:35Z",
+        "totalCycleMinutes": 142.1,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 142.1,
+        "preProdMinutes": 117.7,
+        "cloudRenderMinutes": 14.7,
+        "proofQaMinutes": 9.7,
+        "deltaVsPrevMinutes": 30.5,
+        "tempoMedianPct": null,
+        "lufs": -17.3,
+        "truePeak": -5.2,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 9.9,
+          "sec_research": 14.4,
+          "script_vo": 24.2,
+          "broll": 17.7,
+          "tsx": 17.6,
+          "stills_qa": 33.8,
+          "qa_handoff": 9.7,
+          "cloudRender": 14.7
+        },
+        "topBottleneck": "stills_qa (33.8m incl. pre-Gate-B polygon cutout recolor & PriceTagFlipCompare inputRange guard -> paid off w/ ALL-TIME RECORD Gate B R1 PASS 97/100 in 1 round!) + script_vo (24.2m across 9 Puck TTS calls + full audio QA) — cloud_render 14.7m (14/14 green first try, NEW ALL-TIME 3D RECORD Ch05 3m58s!)",
+        "upgradeApplied": "Promoted RazorBladeLockInBoard to src/components/nbe/ (ALL-TIME RECORD Gate B R1 97/100 PASS, PROMOTE in 1 round!) + ToastCounterDiorama (luma 231.78-234.99, ALL-TIME 3D CLOUD RECORD 3m58s); hardened PriceTagFlipCompare negative-startFrame stringDraw guard; full-res screened 18 daylight B-roll clips (28.67 MB) catching & banning pixabay_33256 (CLASSICO/GALLO bottle) + 5 Asian street-signage IDs pre-TSX"
+      }
     }
   ],
-  "updatedUtc": "2026-12-26T06:31:17Z"
+  "updatedUtc": "2026-12-26T10:54:35Z"
 }
