@@ -332,9 +332,9 @@ def export_episode_srts(
     timeline_path: Path,
     final_dir: Path,
     ep_cap: str,
-    skip_id: bool = False,
+    skip_id: bool = True,
 ) -> dict[str, Any]:
-    """Export `<EpCap>_Master_16x9.en.srt` (and `.id.srt` unless `skip_id`) from episode timeline JSON."""
+    """Export English-only `<EpCap>_Master_16x9.en.srt` by default (`.id.srt` only when `skip_id=False`)."""
     timeline = json.loads(timeline_path.read_text(encoding="utf-8"))
     en_cues = build_master_cues_from_timeline(timeline)
     if not en_cues:
@@ -364,11 +364,12 @@ def export_episode_srts(
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="Not Boring Economics Dual-Language SRT Exporter (EN + ID)")
+    ap = argparse.ArgumentParser(description="Not Boring Economics English-Only SRT Exporter (EN default; --include-id opt-in)")
     ap.add_argument("--episode", required=True, help="Episode id, e.g. ep15")
     ap.add_argument("--timeline", type=Path, default=None)
     ap.add_argument("--out-dir", type=Path, default=None, help="Override output dir (defaults to Final/Episode XX)")
-    ap.add_argument("--skip-id", action="store_true", help="Export English SRT only (offline/test mode)")
+    ap.add_argument("--skip-id", action="store_true", help="Backward-compatible no-op (EN-only is now the default)")
+    ap.add_argument("--include-id", action="store_true", help="Opt-in legacy flag to also generate Indonesian .id.srt")
     args = ap.parse_args()
 
     ep = args.episode.strip().lower()
@@ -380,7 +381,7 @@ def main() -> None:
 
     ep_num = int("".join(ch for ch in ep if ch.isdigit()) or "0")
     out_dir = args.out_dir if args.out_dir is not None else (ROOT_DIR / "Final" / f"Episode {ep_num:02d}" if ep_num > 0 else ROOT_DIR / "Final")
-    res = export_episode_srts(tl_path, out_dir, ep_cap, skip_id=args.skip_id)
+    res = export_episode_srts(tl_path, out_dir, ep_cap, skip_id=(args.skip_id or not args.include_id))
     print(json.dumps(res, indent=2))
 
 
