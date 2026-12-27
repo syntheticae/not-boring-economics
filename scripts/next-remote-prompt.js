@@ -149,7 +149,7 @@ function main() {
     console.log(prompt);
     if (copy && process.platform === "win32") {
       execFileSync("clip", [], { input: prompt, encoding: "utf8" });
-      console.log(`\n[next-remote-prompt] Copied evergreen general NBE v5.0 prompt to Windows clipboard!`);
+      console.log(`\n[next-remote-prompt] Copied evergreen general NBE v5.1 prompt to Windows clipboard!`);
     }
     return;
   }
