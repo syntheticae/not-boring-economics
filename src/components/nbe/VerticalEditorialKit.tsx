@@ -772,3 +772,249 @@ export const Vertical3DStageCard: React.FC<{
     </AbsoluteFill>
   );
 };
+
+export interface VerticalForensicSlabRow {
+  label: string;
+  value: string;
+  accent?: boolean;
+}
+
+export interface VerticalForensicSlabProps {
+  surface: "ink" | "crimson" | "cream";
+  eyebrow: string;
+  title: string;
+  sub: string;
+  sourceRight: string;
+  rows: VerticalForensicSlabRow[];
+  footer: string;
+  /** Optional grounded bottom forensic callout sitting cleanly above VerticalCaptionBand (prevents empty lower grid). */
+  bottomCallout?: { label: string; metric: string; note?: string };
+  revealStartFrame?: number;
+  staggerFrames?: number;
+  children?: React.ReactNode;
+}
+
+/**
+ * NBE v5.1 — Progressive Staggered 9:16 Forensic Slab.
+ * Eliminates static text dumps and empty lower-half grids on ink/crimson/cream Shorts beats
+ * by staggering headline, handwritten note, ledger rows, and a grounded lower callout above captions.
+ */
+export const VerticalForensicSlab: React.FC<VerticalForensicSlabProps> = ({
+  surface,
+  eyebrow,
+  title,
+  sub,
+  sourceRight,
+  rows,
+  footer,
+  bottomCallout,
+  revealStartFrame = 0,
+  staggerFrames = 7,
+  children,
+}) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const isCrimson = surface === "crimson";
+  const isCream = surface === "cream";
+  const fg = isCream ? NBE_COLORS.ink : "#FFFFFF";
+  const enter = spring({
+    frame: Math.max(0, frame - revealStartFrame),
+    fps,
+    config: { damping: 15, stiffness: 205, mass: 0.78 },
+  });
+  const subOp = interpolate(frame, [revealStartFrame + 5, revealStartFrame + 14], [0, 1], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+  const cardY = interpolate(frame, [revealStartFrame + 8, revealStartFrame + 20], [18, 0], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+  const cardOp = interpolate(frame, [revealStartFrame + 8, revealStartFrame + 18], [0, 1], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+  const botStart = revealStartFrame + 14 + rows.length * staggerFrames;
+  const botOp = interpolate(frame, [botStart, botStart + 10], [0, 1], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+
+  return (
+    <GraphPaperDesk surface={surface} vertical drift>
+      <div
+        style={{
+          position: "absolute",
+          left: SAFE_9X16.left + 16,
+          top: 356,
+          width: SAFE_9X16.width - 32,
+          transform: `translateY(${((1 - enter) * 20).toFixed(1)}px)`,
+        }}
+      >
+        <div
+          style={{
+            display: "inline-block",
+            backgroundColor: isCrimson ? NBE_COLORS.ink : NBE_COLORS.red,
+            color: "#FFFFFF",
+            fontFamily: NBE_FONTS.mono,
+            fontSize: 17,
+            fontWeight: 700,
+            letterSpacing: 1.9,
+            padding: "8px 18px",
+          }}
+        >
+          {eyebrow}
+        </div>
+        <div
+          style={{
+            fontFamily: NBE_FONTS.condensed,
+            fontSize: 80,
+            fontWeight: 700,
+            color: fg,
+            lineHeight: 0.98,
+            marginTop: 18,
+          }}
+        >
+          <RedPenWrap
+            mode="underline"
+            startFrame={revealStartFrame + 4}
+            padX={6}
+            padY={12}
+            color={isCrimson ? "#FFFFFF" : NBE_COLORS.red}
+          >
+            <span style={{ display: "inline-block", paddingBottom: 8 }}>{title}</span>
+          </RedPenWrap>
+        </div>
+        <div
+          style={{
+            fontFamily: NBE_FONTS.hand,
+            fontSize: 40,
+            fontWeight: 700,
+            color: isCream ? NBE_COLORS.red : "#FFFFFF",
+            marginTop: 14,
+            opacity: subOp,
+          }}
+        >
+          {sub}
+        </div>
+
+        {/* Progressive Forensic Ledger Strip */}
+        <div
+          style={{
+            marginTop: 26,
+            backgroundColor: NBE_COLORS.receipt,
+            border: `3px solid ${NBE_COLORS.ink}`,
+            borderTop: `9px solid ${NBE_COLORS.red}`,
+            padding: "20px 24px 18px 24px",
+            boxShadow: "0 20px 40px rgba(0,0,0,0.34)",
+            opacity: cardOp,
+            transform: `translateY(${cardY.toFixed(1)}px)`,
+          }}
+        >
+          <div
+            style={{
+              display: "flex",
+              justifyContent: "space-between",
+              alignItems: "center",
+              borderBottom: `2px dashed ${NBE_COLORS.ruleStrong}`,
+              paddingBottom: 10,
+              marginBottom: 12,
+            }}
+          >
+            <span style={{ fontFamily: NBE_FONTS.mono, fontSize: 15, fontWeight: 800, letterSpacing: 1.6, color: NBE_COLORS.red }}>
+              {eyebrow}
+            </span>
+            <span style={{ fontFamily: NBE_FONTS.mono, fontSize: 13, fontWeight: 700, color: NBE_COLORS.muted }}>
+              {sourceRight}
+            </span>
+          </div>
+          <div style={{ display: "flex", flexDirection: "column", gap: 11 }}>
+            {rows.map((r, idx) => {
+              const rStart = revealStartFrame + 10 + idx * staggerFrames;
+              const rOp = interpolate(frame, [rStart, rStart + 8], [0, 1], {
+                extrapolateLeft: "clamp",
+                extrapolateRight: "clamp",
+              });
+              const rX = interpolate(frame, [rStart, rStart + 9], [-12, 0], {
+                extrapolateLeft: "clamp",
+                extrapolateRight: "clamp",
+              });
+              return (
+                <div
+                  key={r.label}
+                  style={{
+                    display: "flex",
+                    justifyContent: "space-between",
+                    alignItems: "baseline",
+                    gap: 12,
+                    fontFamily: NBE_FONTS.mono,
+                    fontSize: 21,
+                    fontWeight: 700,
+                    color: r.accent ? NBE_COLORS.red : NBE_COLORS.ink,
+                    opacity: rOp,
+                    transform: `translateX(${rX.toFixed(1)}px)`,
+                  }}
+                >
+                  <span>{r.label}</span>
+                  <span>{r.value}</span>
+                </div>
+              );
+            })}
+          </div>
+          <div
+            style={{
+              borderTop: "1.5px solid rgba(17,17,17,0.18)",
+              marginTop: 14,
+              paddingTop: 10,
+              fontFamily: NBE_FONTS.mono,
+              fontSize: 13,
+              fontWeight: 700,
+              letterSpacing: 1.2,
+              color: NBE_COLORS.muted,
+            }}
+          >
+            {footer}
+          </div>
+        </div>
+      </div>
+
+      {/* Optional grounded lower-half anchor above VerticalCaptionBand (y: 1060..1265) */}
+      {bottomCallout && (
+        <div
+          style={{
+            position: "absolute",
+            left: SAFE_9X16.left + 16,
+            top: 1085,
+            width: SAFE_9X16.width - 32,
+            backgroundColor: isCream ? NBE_COLORS.ink : "rgba(17,19,22,0.92)",
+            border: `2.5px solid ${isCrimson ? "#FFFFFF" : NBE_COLORS.red}`,
+            borderLeft: `10px solid ${isCrimson ? "#FFFFFF" : NBE_COLORS.red}`,
+            padding: "18px 24px",
+            boxSizing: "border-box",
+            display: "flex",
+            justifyContent: "space-between",
+            alignItems: "center",
+            gap: 18,
+            opacity: botOp,
+          }}
+        >
+          <div>
+            <div style={{ fontFamily: NBE_FONTS.mono, fontSize: 14, fontWeight: 700, letterSpacing: 1.8, color: NBE_COLORS.red }}>
+              {bottomCallout.label}
+            </div>
+            {bottomCallout.note && (
+              <div style={{ fontFamily: NBE_FONTS.body, fontSize: 20, fontWeight: 600, color: "#FFFFFF", marginTop: 6 }}>
+                {bottomCallout.note}
+              </div>
+            )}
+          </div>
+          <div style={{ fontFamily: NBE_FONTS.condensed, fontSize: 54, fontWeight: 700, color: "#FFFFFF", whiteSpace: "nowrap" }}>
+            {bottomCallout.metric}
+          </div>
+        </div>
+      )}
+
+      {children}
+    </GraphPaperDesk>
+  );
+};

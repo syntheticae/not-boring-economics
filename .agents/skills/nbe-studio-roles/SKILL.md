@@ -34,10 +34,16 @@ No single agent may invent, build, **and** approve its own visual work. Separate
 - Executes the assigned **Primary Evidence Track** (`Track 1`: SEC 10-K, `Track 2`: official macro/institutional/academic archives, or `Track 3`: formal mechanism + empirical baseline), enforces any `yppGuardrail` (zero dark cells, war footage, medical gore, or partisan framing), builds script, `Puck` VO + `read_file` audio QA, screened daylight B-roll, direct Nano Banana thumbnail, TSX chapters/verticals, and prototypes the `1` `innovationBet` (verify isolated still before spreading across chapters).
 - **FORBIDDEN** from self-approving thumbnails (`--install`) or cloud dispatch without passing Blind Critic Gate A and Gate B.
 
-### Role 3 — Fresh-Context Blind Adversarial Critic (Hybrid 1C — v4.2)
+### Role 3 — Fresh-Context Blind Adversarial Critic (3-Gate Hybrid — v5.1)
 Always invoke via **`invoke_subagent`** with `TypeName: "research"` (read-only sandbox, **zero Builder chat history, zero Builder reasoning or excuses**):
+- **Gate S (Script — Pre-TTS):** **`Model: "inherit"`** per `.agents/skills/nbe-script-reviewer/SKILL.md` (runs BEFORE spending Gemini TTS quota; pass bar `>= 88/100` & `0` auto-fails after `audit_script_craft.py --strict` passes!).
 - **Gate A (Thumbnail)** & **Gate B R1 (Full Grid + R&D Verdict):** **`Model: "inherit"`** (maximum editorial rigor) with a **hard VISUAL-ONLY scope ban** (never read `.tsx`/`.ts` source files!).
 - **Gate B R2 / R3 (Delta Re-Check ONLY):** **`Model: "flash"`** (fast verification of R1's concrete fix checklist on updated contact sheets + lint/luma reports).
+
+#### Gate S — Pre-TTS Blind Script Critic (BEFORE `generate_episode_vo.py`)
+1. Draft `data/<epXX>_chapters.json` & `data/<epXX>_verticals.json` via `.agents/skills/nbe-scriptwriter/SKILL.md`.
+2. Pass `python3 scripts/audit_script_craft.py --episode <epXX> --strict` AND `python3 scripts/pre_flight_lint.py --episode <epXX> --pre-tts` (`0` errors).
+3. Invoke fresh-context `research` subagent (`Model: "inherit"`) following `.agents/skills/nbe-script-reviewer/SKILL.md` (5 axes: Hook Velocity & Variety, Anti-Number-Wall, Spoken-Ear & `"you"`, Shorts Breathability & True Loop, Evidence & YPP; pass bar **`>= 88/100` & `0` auto-fails**, max 2 revision rounds). Only launch Gemini TTS after Gate S `PASS`.
 
 #### Gate A — Early Packaging & Thumbnail Blind Critic (BEFORE TSX Assembly)
 1. **Parallel 2-Candidate R1 Generation:** In R1, generate **2 contrasting Nano Banana concepts in parallel** (distinct composition/lighting emphasis within the assigned family — can run concurrently during primary source research), run `scripts/qa_thumbnail.py` on both, discard the weaker candidate locally, and pass **ONLY the stronger clean candidate** to Gate A R1 (`Model: "inherit"`).

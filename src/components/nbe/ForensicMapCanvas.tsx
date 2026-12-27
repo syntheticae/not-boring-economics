@@ -18,6 +18,8 @@ export interface ForensicMapPin {
   tag?: string;
   isRed?: boolean;
   revealFrame?: number;
+  /** v5.1: optional explicit label side override; defaults to automatic 2D collision avoidance. */
+  labelSide?: "auto" | "right" | "left" | "top" | "bottom";
 }
 
 export interface ForensicMapArc {
@@ -81,9 +83,78 @@ export const ForensicMapCanvas: React.FC<ForensicMapCanvasProps> = ({
       .translate(vertical ? [mapW * 0.5, mapH * 0.52] : [mapW * 0.52, mapH * 0.55]);
     const pathGen = geoPath(proj);
 
-    const pPins = pins.map((pin) => {
+    const rawPins = pins.map((pin) => {
       const xy = proj([pin.lon, pin.lat]) ?? [mapW * 0.5, mapH * 0.5];
       return { ...pin, x: xy[0], y: xy[1] };
+    });
+
+    // v5.1 Greedy 2D bounding-box collision solver so clustered regional pins NEVER stack over each other.
+    const boxW = vertical ? 248 : 284;
+    const safeMinX = vertical ? SAFE_9X16.left + 12 : 44;
+    const safeMaxX = vertical ? SAFE_9X16.left + SAFE_9X16.width - 20 : mapW - 44;
+    const safeMinY = vertical ? 116 : 196;
+    const safeMaxY = vertical ? 960 : mapH - 44;
+    const pad = 14;
+    const placedBoxes: Array<{ x1: number; y1: number; x2: number; y2: number }> = [];
+
+    const overlapsAny = (x1: number, y1: number, x2: number, y2: number): boolean => {
+      if (x1 < safeMinX || x2 > safeMaxX || y1 < safeMinY || y2 > safeMaxY) return true;
+      return placedBoxes.some((b) => !(x2 + pad <= b.x1 || x1 - pad >= b.x2 || y2 + pad <= b.y1 || y1 - pad >= b.y2));
+    };
+
+    const pPins = rawPins.map((pin) => {
+      const boxH = pin.tag ? 66 : 44;
+      const preferLeft = pin.labelSide === "left" || (pin.labelSide !== "right" && pin.x + 18 + boxW > safeMaxX);
+      const baseRight: [number, number] = [20, -Math.round(boxH / 2)];
+      const baseLeft: [number, number] = [-boxW - 20, -Math.round(boxH / 2)];
+      const baseTop: [number, number] = [-Math.round(boxW / 2), -boxH - 28];
+      const baseBot: [number, number] = [-Math.round(boxW / 2), 28];
+
+      const orderedCandidates: Array<[number, number]> = [];
+      if (pin.labelSide === "top") orderedCandidates.push(baseTop);
+      else if (pin.labelSide === "bottom") orderedCandidates.push(baseBot);
+      else if (pin.labelSide === "left") orderedCandidates.push(baseLeft);
+      else if (pin.labelSide === "right") orderedCandidates.push(baseRight);
+
+      orderedCandidates.push(
+        preferLeft ? baseLeft : baseRight,
+        preferLeft ? baseRight : baseLeft,
+        [24, -boxH - 26],
+        [-boxW - 24, -boxH - 26],
+        [24, 28],
+        [-boxW - 24, 28],
+        baseTop,
+        baseBot,
+        [102, -boxH - 54],
+        [-boxW - 102, -boxH - 54],
+        [102, 62],
+        [-boxW - 102, 62],
+        [176, -Math.round(boxH / 2)],
+        [-boxW - 176, -Math.round(boxH / 2)],
+        [140, -boxH - 108],
+        [-boxW - 140, -boxH - 108],
+        [140, 118],
+        [-boxW - 140, 118],
+      );
+
+      let chosen: [number, number] = orderedCandidates[0];
+      for (const [dx, dy] of orderedCandidates) {
+        const bx1 = pin.x + dx;
+        const by1 = pin.y + dy;
+        if (!overlapsAny(bx1, by1, bx1 + boxW, by1 + boxH)) {
+          chosen = [dx, dy];
+          break;
+        }
+      }
+      const clampedX = Math.max(safeMinX, Math.min(safeMaxX - boxW, pin.x + chosen[0])) - pin.x;
+      const clampedY = Math.max(safeMinY, Math.min(safeMaxY - boxH, pin.y + chosen[1])) - pin.y;
+      placedBoxes.push({
+        x1: pin.x + clampedX,
+        y1: pin.y + clampedY,
+        x2: pin.x + clampedX + boxW,
+        y2: pin.y + clampedY + boxH,
+      });
+      return { ...pin, boxW, boxH, boxX: clampedX, boxY: clampedY };
     });
 
     const pArcs = arcs.map((arc) => {
@@ -187,25 +258,30 @@ export const ForensicMapCanvas: React.FC<ForensicMapCanvasProps> = ({
             const pop = spring({ frame: Math.max(0, frame - rf), fps, config: { damping: 12, stiffness: 205, mass: 0.7 } });
             if (frame < rf || pop <= 0.02) return null;
             const dotCol = pin.isRed !== false ? NBE_COLORS.red : NBE_COLORS.ink;
-            const boxW = vertical ? 248 : 284;
-            const safeMaxX = vertical ? SAFE_9X16.left + SAFE_9X16.width - 20 : mapW - 44;
-            const safeMinX = vertical ? SAFE_9X16.left + 12 : 44;
-            let boxX = pin.x + 18 + boxW > safeMaxX ? -boxW - 18 : 18;
-            // Clamp strictly inside safe bounds so 9:16 pin cards never spill into YouTube Shorts right UI column
-            if (pin.x + boxX + boxW > safeMaxX) {
-              boxX = safeMaxX - boxW - pin.x;
-            }
-            if (pin.x + boxX < safeMinX) {
-              boxX = safeMinX - pin.x;
-            }
+            const { boxW, boxH, boxX, boxY } = pin;
+            const anchorX = Math.max(boxX, Math.min(boxX + boxW, 0));
+            const anchorY = Math.max(boxY, Math.min(boxY + boxH, 0));
+            const needsLeader = Math.hypot(anchorX, anchorY) > 26;
             return (
               <g key={`pin-${idx}`} transform={`translate(${pin.x.toFixed(1)}, ${pin.y.toFixed(1)})`}>
+                {needsLeader && (
+                  <line
+                    x1={0}
+                    y1={0}
+                    x2={(anchorX * pop).toFixed(1)}
+                    y2={(anchorY * pop).toFixed(1)}
+                    stroke={dotCol}
+                    strokeWidth={2.2}
+                    strokeDasharray="5 4"
+                    opacity={0.92}
+                  />
+                )}
                 <circle r={10 + pulse * 24} fill="none" stroke={dotCol} strokeWidth={2.5} opacity={1 - pulse} />
                 <circle r={10 * pop} fill={dotCol} stroke="#FFFFFF" strokeWidth={3} />
-                <g transform={`translate(${boxX.toFixed(1)}, -26) scale(${pop.toFixed(3)})`}>
+                <g transform={`translate(${boxX.toFixed(1)}, ${boxY.toFixed(1)}) scale(${pop.toFixed(3)})`}>
                   <rect
                     width={boxW}
-                    height={pin.tag ? 66 : 44}
+                    height={boxH}
                     fill={isCream ? NBE_COLORS.receipt : "#14161B"}
                     stroke={isCream ? NBE_COLORS.ink : "rgba(255,255,255,0.45)"}
                     strokeWidth={2.5}

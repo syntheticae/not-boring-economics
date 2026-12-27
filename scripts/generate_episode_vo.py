@@ -23,7 +23,19 @@ from typing import Any
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 import gemini_tts_pool as pool  # noqa: E402
-from tts_polish import polish_audio, probe_duration  # noqa: E402
+from tts_polish import (  # noqa: E402
+    SHORTS_MAX_SILENCE,
+    SHORTS_MAX_TEMPO,
+    SHORTS_MIN_TEMPO,
+    SHORTS_PAUSE_MAX_SEC,
+    SHORTS_PAUSE_MIN_SEC,
+    SHORTS_TARGET_WPM,
+    compute_adaptive_tempo,
+    parse_pause_markers,
+    polish_audio,
+    probe_duration,
+    splice_pauses_at_word_boundaries,
+)
 
 FPS = 30
 VOICE = "Puck"
@@ -37,10 +49,11 @@ STYLE_16X9 = (
 )
 
 STYLE_9X16 = (
-    "Read as a sharp, punchy, energetic investigative economics storyteller on YouTube Shorts and Reels "
+    "Read as a sharp, punchy, breathable investigative economics storyteller on YouTube Shorts and Reels "
     "(Vox meets Johnny Harris and Half as Interesting). "
-    "Crisp fast conversational pace around 190 words per minute, bold emphasis on surprising numbers, "
-    "immediate hook momentum on sentence one, zero robotic pauses — NEVER sleepy, flat, or monotone."
+    "Crisp conversational pace around 180 words per minute, bold emphasis on surprising numbers, "
+    "immediate hook momentum on sentence one with brief natural micro-breaths at major twists — "
+    "energetic and confident, NEVER breathless, rushed, sleepy, or monotone."
 )
 
 
@@ -206,9 +219,15 @@ def synth_verticals(ep: str, p: dict[str, Path], only_ids: set[str] | None = Non
 
         print(f"[vt:{vid}] Synthesizing {words} words via {VOICE}/{MODEL}...", flush=True)
         s_res = synth_strict_puck(clean_text, raw_wav, STYLE_9X16)
-        raw_wpm = words / (s_res["rawSec"] / 60.0) if s_res["rawSec"] > 0 else 190.0
-        tempo = max(1.00, min(1.15, round(192.0 / max(155.0, raw_wpm), 2))) if raw_wpm < 186 else 1.00
-        pol_res = polish_audio(raw_wav, pol_wav, tempo=tempo, max_silence=0.20, words=words)
+        # v5.1: Decouple Shorts ONLY to breathable ~178-188 active WPM (two-sided clamp); Long-Form unchanged.
+        tempo = compute_adaptive_tempo(
+            words=words,
+            raw_sec=s_res["rawSec"],
+            target_wpm=SHORTS_TARGET_WPM,
+            min_tempo=SHORTS_MIN_TEMPO,
+            max_tempo=SHORTS_MAX_TEMPO,
+        )
+        pol_res = polish_audio(raw_wav, pol_wav, tempo=tempo, max_silence=SHORTS_MAX_SILENCE, words=words)
         make_qa_wav(pol_wav, qa_wav)
         report[vid] = {
             "synth": s_res,
@@ -322,12 +341,22 @@ def align_verticals(ep: str, p: dict[str, Path]) -> None:
 
         vo_dur = probe_duration(wav_path)
         mp3_dst = p["vt_mp3_dir"] / f"{ep}_{vid}_vo.mp3"
-        pool.encode_wav_to_mp3(wav_path, mp3_dst, bitrate="256k")
 
         clean_text, beat_markers = pool.parse_beat_markers(item["text"])
+        pause_markers = parse_pause_markers(item["text"], SHORTS_PAUSE_MIN_SEC, SHORTS_PAUSE_MAX_SEC)
         raw_words, align_engine, max_sil = pool.align_words_acoustic(wav_path, clean_text, vo_dur)
         words = normalize_words(raw_words)
-        tail_pad_sec = 1.0
+
+        pause_windows: list[list[float]] = []
+        encode_wav = wav_path
+        if pause_markers:
+            spliced_wav = p["vt_wav_dir"] / f"{ep}_{vid}_vo_spliced.wav"
+            words, pause_windows = splice_pauses_at_word_boundaries(wav_path, words, pause_markers, spliced_wav)
+            encode_wav = spliced_wav
+            vo_dur = probe_duration(encode_wav)
+
+        pool.encode_wav_to_mp3(encode_wav, mp3_dst, bitrate="256k")
+        tail_pad_sec = 0.75
         dur_frames = int(math.ceil((vo_dur + tail_pad_sec) * FPS))
         beats = pool.build_beats_from_words(
             words=words,
@@ -350,6 +379,7 @@ def align_verticals(ep: str, p: dict[str, Path]) -> None:
             "alignmentEngine": align_engine,
             "maxInternalSilenceSec": max_sil,
             "maxBeatSec": round(max_beat_sec, 2),
+            "pauseWindowsSec": pause_windows,
             "beats": beats,
             "words": words,
         }

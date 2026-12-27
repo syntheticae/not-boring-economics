@@ -55,9 +55,18 @@ test("GraphPaperDesk exposes 3 forensic ledger surfaces (cream, ink, crimson) an
   assert.ok(tok.includes("cream:") && tok.includes("ink:") && tok.includes("crimson:"), "NBE_SURFACES must define cream, ink, crimson");
 });
 
-test("ForensicMapCanvas merges world-atlas polygons into 2 fast SVG paths", () => {
+test("ForensicMapCanvas merges world-atlas polygons into 2 fast SVG paths and includes greedy 2D pin collision avoidance", () => {
   const src = fs.readFileSync(path.join(NBE_DIR, "ForensicMapCanvas.tsx"), "utf-8");
   assert.ok(src.includes("merge(topo") && src.includes("mesh(topo"), "ForensicMapCanvas must use topojson.merge + topojson.mesh");
+  assert.ok(src.includes("placedBoxes") && src.includes("labelSide?:"), "ForensicMapCanvas must include greedy 2D pin collision solver and labelSide override");
+});
+
+test("VerticalEditorialKit exports staggered VerticalForensicSlab obeying zero-2D-gold and zero-cyanotype-blue guardrails", () => {
+  const src = fs.readFileSync(path.join(NBE_DIR, "VerticalEditorialKit.tsx"), "utf-8");
+  assert.ok(src.includes("export const VerticalForensicSlab"), "VerticalEditorialKit must export VerticalForensicSlab");
+  assert.ok(src.includes("revealStartFrame") && src.includes("bottomCallout"), "VerticalForensicSlab must support staggered reveal and bottomCallout");
+  assert.equal(/#(ffd43b|f5b800)\b/i.test(src), false, "VerticalEditorialKit must not use 2D gold tokens");
+  assert.equal(/#(0e2a4d|1456a6|1a67b8)\b/i.test(src), false, "VerticalEditorialKit must not leak Blueprint Earth cyanotype blue");
 });
 
 test("CinemaAudioBedNBE raises default bgmUnderVoVol to calibrated 0.25-0.30 band, loops BGM, and supports pauseBloomWindows", () => {
@@ -86,21 +95,23 @@ test("public/audio/nbe_studio/manifest.json contains 8 CC0 1.0 studio tracks <= 
   }
 });
 
-test("next-remote-prompt.js emits clean plain-text English v5.0 episode & general prompts with zero markdown symbols", () => {
+test("next-remote-prompt.js emits clean plain-text English v5.1 episode & general prompts with zero markdown symbols", () => {
   const { prompt } = buildNextPrompt(ROOT);
   const general = buildGeneralPrompt();
   for (const [name, text] of [
     ["episode", prompt],
     ["general", general],
   ]) {
-    assert.ok(text.includes("Not Boring Economics") && text.includes("v5.0"), `${name} prompt must reference NBE v5.0`);
+    assert.ok(text.includes("Not Boring Economics") && text.includes("v5.1"), `${name} prompt must reference NBE v5.1`);
+    assert.ok(text.includes("nbe-scriptwriter") && text.includes("nbe-script-reviewer") && text.includes("Gate S"), `${name} prompt must reference Gate S script skills`);
+    assert.ok(text.includes("190 to 200") && text.includes("178 to 188"), `${name} prompt must reference locked Long vs breathable Shorts tempo`);
     assert.ok(text.includes("public/audio/nbe_studio/") && text.includes("0.28"), `${name} prompt must reference v5 audio bank & level`);
-    assert.ok(text.includes("BrollStickerPopupNBE") && text.includes("ForensicMapCanvas"), `${name} prompt must reference v5 components`);
+    assert.ok(text.includes("BrollStickerPopupNBE") && text.includes("ForensicMapCanvas") && text.includes("VerticalForensicSlab"), `${name} prompt must reference v5.1 components`);
     assert.equal(text.includes("**"), false, `${name} prompt must contain zero ** markdown symbols`);
     assert.equal(text.includes("##"), false, `${name} prompt must contain zero ## markdown headings`);
     assert.equal(text.includes("`"), false, `${name} prompt must contain zero backticks`);
   }
-  assert.equal(/\bEP19\b|\bep19\b|\bEP18\b|\bep18\b/.test(general), false, "general prompt must be episode-agnostic (no hardcoded EP18/EP19)");
+  assert.equal(/\bEP20\b|\bep20\b|\bEP19\b|\bep19\b|\bEP18\b|\bep18\b/.test(general), false, "general prompt must be episode-agnostic (no hardcoded EP18/EP19/EP20)");
 });
 
 test("render-episode.yml sparse-checkout includes public/audio/nbe_studio for both bundle and render-matrix jobs", () => {

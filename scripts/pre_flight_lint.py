@@ -40,7 +40,7 @@ VISUAL_ANCHOR_RE = re.compile(
     r"VerticalSplitStack|PnLStatement|VisualScaleGrid|EndorsedChequeChain|"
     r"DoctrineAuditDossier|StampScripDecayCard|FranchiseFeeSplitCard|"
     r"EscalationBidLadder|DualPriceStickerTicker|MarketplaceFloatSiphonCard|CommodityBarterRateBoard|HotellingLineArena|RazorBladeLockInBoard|PositionalScarcityBoard|SeigniorageFloorLedger|PaperVsCashReconciler|AssetCapCeilingBoard|"
-    r"ForensicMapCanvas|StagedMarkerLineChart|SplitFlapCounterNBE|BrollStickerPopupNBE|BrollFloatingStatChartNBE|BrollRedMarkerSpotNBE)"
+    r"ForensicMapCanvas|StagedMarkerLineChart|SplitFlapCounterNBE|VerticalForensicSlab|BrollStickerPopupNBE|BrollFloatingStatChartNBE|BrollRedMarkerSpotNBE)"
 )
 
 
@@ -210,6 +210,18 @@ def lint_pre_tts(ep: str, errors: list[str], warnings: list[str]) -> None:
         if len(stock_hits) >= 2:
             warnings.append(f"Spoken-Ear: {len(stock_hits)} stock AI phrase(s) detected: {sorted({h.lower() for h in stock_hits})}")
 
+    # NBE v5.1 Comprehensive Script Craft Gate (hookscore >= 65 on Ch01+Shorts, spoken-word number wall,
+    # direct 'you' coverage, Shorts promo outro ban). Strict on EP21+, warn-only on <= EP20.
+    try:
+        sys.path.insert(0, str(ROOT_DIR / "scripts"))
+        import audit_script_craft as craft_mod  # noqa: E402
+
+        c_errs, c_warns, _ = craft_mod.audit_nbe_episode(ep, strict=(ep_num >= 21), root_dir=ROOT_DIR)
+        errors.extend(c_errs)
+        warnings.extend(c_warns)
+    except Exception as exc:
+        warnings.append(f"ScriptCraft audit skipped: {exc}")
+
 
 def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
     valid_fonts = parse_valid_nbe_fonts()
@@ -364,6 +376,26 @@ def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
             v5_motion = len(re.findall(r"<(ForensicMapCanvas|StagedMarkerLineChart|SplitFlapCounterNBE)\b", combined_code))
             if v5_motion < 1:
                 warnings.append("NBE v5 selective motion: consider adding >= 1 ForensicMapCanvas, StagedMarkerLineChart, or SplitFlapCounterNBE")
+
+        # EP21+ v5.1 Shorts Promo Outro Ban & Diorama Tag / Overlay Hygiene
+        if ep_num >= 21:
+            promo_tsx_re = re.compile(
+                r"(?:full\s+\d+-minute|on\s+not\s+boring\s+economics|watch\s+the\s+full|link\s+in\s+(?:bio|description)|subscribe\s+for\s+more)",
+                re.I,
+            )
+            for fp in tsx_files:
+                if "verticals" not in fp.parts:
+                    continue
+                rel = fp.relative_to(ROOT_DIR).as_posix()
+                vtxt = fp.read_text(encoding="utf-8", errors="ignore")
+                pm = promo_tsx_re.search(vtxt)
+                if pm:
+                    errors.append(
+                        f"NBE v5.1 Shorts promo end-card banned in {rel}: '{pm.group(0)}' "
+                        "(end on payoff/loop seam with zero channel promo card)"
+                    )
+                if not re.search(r"<(BrollStickerPopupNBE|BrollFloatingStatChartNBE|BrollRedMarkerSpotNBE)\b", vtxt):
+                    warnings.append(f"NBE v5.1 Shorts B-roll richness: {rel} has 0 BrollOverlayKitNBE overlays")
 
     # 6. B-roll manifest, banned Pixabay IDs, freshness of broll_verify.jpg & active size ceiling
     broll_dir = ROOT_DIR / "public" / "media" / ep / "broll"
