@@ -38,7 +38,7 @@
   ],
   "openingArchetype": "LiveWarehouseReceiptHook",
   "thumbnailArchetype": "SurrealMaterialTransform",
-  "durationSec": 617.43,
+  "durationSec": 617.51,
   "gateReviews": {
     "gateA": {
       "verdict": "PASS",
@@ -54,5 +54,64 @@
       "rndVerdict": "PROMOTE",
       "r2Model": "flash"
     }
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v4.2",
+    "startedUtc": "2026-12-27T16:08:57Z",
+    "dispatchedUtc": "2026-12-27T17:32:17Z",
+    "completedUtc": "2026-12-27T17:56:39Z",
+    "totalCycleMinutes": 107.7,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 107.7,
+    "preProdMinutes": 83.3,
+    "cloudRenderMinutes": 14.8,
+    "proofQaMinutes": 8.3,
+    "deltaVsPrevMinutes": -27.2,
+    "tempoMedianPct": null,
+    "lufs": -14.5,
+    "truePeak": -3.8,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 2.2,
+      "sec_research": 11.2,
+      "script_vo": 16.9,
+      "broll": 0.7,
+      "tsx": 13.5,
+      "stills_qa": 38.9,
+      "qa_handoff": 8.3,
+      "cloudRender": 14.8
+    },
+    "topBottleneck": "stills_qa (38.9m across Gate B R1->R2 + batched 10-fix pass; NEW STILLS RECORD 41 stills in 35.5s & 4-still micro-delta 13.3s) & script_vo (16.9m across 9 Puck TTS calls + audio QA) — preProd cut -28.0m vs EP19; cloud_render 14.8m (885s, 14/14 green first try w/ NEW ALL-TIME RECORDS Ch05 3D 3m31s & Short2 2m24s!)",
+    "upgradeApplied": "Promoted AssetCapCeilingBoard (Gate B R2 95/100, PROMOTE) & BankCapVaultDiorama (luma 231.18-231.81, ALL-TIME 3D CLOUD RECORD 3m31s) to src/components/nbe/; added noteColor/arrowColor props to CutoutStage.tsx (EP19 lesson #1); upgraded ForensicMapCanvas.tsx w/ SAFE_9X16 pin clamping, vertical progress-bar clearance scrim, white ink arc labels & labelDy; cleared Gate A in 1 round (91/100); hoisted 3 bank cutouts to public/media/nbe/; set new stills (41 in 35.5s) & Short2 (2m24s) records"
+  },
+  "cloudRunId": "52145617831",
+  "outputs": {
+    "master16x9": {
+      "file": "Ep20_Master_16x9.mp4",
+      "durationSec": 617.51,
+      "sizeMiB": 616.75,
+      "lufs": -14.5,
+      "truePeak": -3.8,
+      "sha256": "a185def627751862ea523a9da1e280f7cac8ea55df43d8a608f1a4158a9d739c"
+    },
+    "verticals": [
+      {
+        "file": "Ep20_Short1_9x16.mp4",
+        "durationSec": 43.81,
+        "sizeMiB": 29.19,
+        "lufs": -14.5,
+        "truePeak": -4.3,
+        "sha256": "ae65d03315af4fd4ea7c4eb0e5f280088d92feaedc95de9b10b33c38c808ae09"
+      },
+      {
+        "file": "Ep20_Short2_9x16.mp4",
+        "durationSec": 43.11,
+        "sizeMiB": 32.17,
+        "lufs": -14.4,
+        "truePeak": -4.2,
+        "sha256": "79ef54f14917161d3c0ad1d1192c475687b5e54adf5990c3228ecc259531726e"
+      }
+    ]
   }
 }

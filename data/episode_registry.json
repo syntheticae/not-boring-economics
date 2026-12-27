@@ -2196,7 +2196,127 @@
         "topBottleneck": "stills_qa (39.7m across pre-critic self-QA + Gate B R1->R2 + compaction; 41 stills in 53s) & script_vo (32.3m across 9 Puck TTS calls + full audio QA) — preProd cut -54.0m vs EP18; cloud_render 15.2m (912s, 14/14 green w/ NEW ALL-TIME RECORD master-teasers 50s!)",
         "upgradeApplied": "Debuted NBE v5.0 flagship (3-surface GraphPaperDesk, 8-track CC0 nbe_studio BGM @ 0.28 + pauseBloomWindows, transient B-roll overlays, ForensicMapCanvas, StagedMarkerLineChart, SplitFlapCounterNBE); fixed render-episode.yml sparse-checkout to include public/audio/nbe_studio + added 7th v5 contract test; promoted SeigniorageFloorLedger (Gate B R2 95/100, PROMOTE) & StatelessMintDiorama (luma 234.32-238.51); raised SplitFlapCounterNBE tileH 1.44->1.68 & BrollOverlayKitNBE 9:16 botY +245; fixed .gitignore studio-brain symlink rule"
       }
+    },
+    {
+      "id": "ep20",
+      "status": "completed",
+      "title": "How $2.6M in Fake Fees Froze Wells Fargo",
+      "evidenceTrack": "Track 1",
+      "primaryFiling": "Wells Fargo & Company (NYSE: WFC) FY2025 Form 10-K (CIK 0000072971, Accession 0000072971-26-000133) + Q3 2026 Form 10-Q (0000072971-26-000327) + FY2017 Form 10-K (0000072971-18-000272) + JPMorgan Chase FY2025 Form 10-K (0001628280-26-008131) & Q3 2026 10-Q + Bank of America FY2025 Form 10-K (0000070858-26-000157) & Q3 2026 10-Q + Citigroup FY2025 Form 10-K (0000831001-26-000011) + Federal Reserve Feb 2, 2018 Asset Cap Consent Order & June 3, 2025 Removal (FRASER) + CFPB (Sept 2016) / DOJ & SEC (Feb 2020) $3B Settlement + Stanford Closer Look Series (Brian Tayan, 2019) + Tianyue Ruan & Siddharth Vij (Oct 2024, Size-Based Regulation and Bank Fragility) + Fortune (Oct 9, 2025, CEO Charlie Scharf Management Estimate)",
+      "pillar": "Company Forensics",
+      "ticker": "WFC",
+      "thumbnailFile": "Ep20_Thumb_A.png",
+      "openingArchetype": "LiveWarehouseReceiptHook",
+      "thumbnailArchetype": "SurrealMaterialTransform",
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52145617831",
+      "distinctiveEntities": [
+        "wells fargo",
+        "wfc",
+        "asset cap",
+        "1.95 trillion asset cap",
+        "eight is great",
+        "fake accounts scandal",
+        "goodhart's law",
+        "federal reserve consent order",
+        "charlie scharf",
+        "john stumpf",
+        "jpmorgan chase",
+        "bank of america",
+        "citigroup",
+        "ruan and vij",
+        "2023 regional banking crisis",
+        "uninsured deposits"
+      ],
+      "durationSec16x9": 617.51,
+      "verticalPack": {
+        "files": [
+          "Ep20_Short1_9x16.mp4",
+          "Ep20_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          43.81,
+          43.11
+        ],
+        "metrics": {
+          "lufs": [
+            -14.5,
+            -14.4
+          ],
+          "truePeak": [
+            -4.3,
+            -4.2
+          ],
+          "brollCoverageAvg": 39.5
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 1,
+          "r1Score": 91,
+          "finalScore": 91
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 78,
+          "finalScore": 95,
+          "rndVerdict": "PROMOTE",
+          "r2Model": "flash"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.5,
+        "truePeak16x9": -3.8,
+        "brollCoverage16x9": 38.8,
+        "dioramaLumaMin": 231.18
+      },
+      "innovationBet": {
+        "name": "AssetCapCeilingBoard",
+        "gateBScore": 95,
+        "verdict": "PROMOTE",
+        "promotedPath": "src/components/nbe/AssetCapCeilingBoard.tsx"
+      },
+      "mediaArchive": {
+        "status": "pending_archive",
+        "totalMb": 37.28,
+        "clipCount": 18,
+        "releaseTag": "asset-vault-ep20"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v4.2",
+        "startedUtc": "2026-12-27T16:08:57Z",
+        "dispatchedUtc": "2026-12-27T17:32:17Z",
+        "completedUtc": "2026-12-27T17:56:39Z",
+        "totalCycleMinutes": 107.7,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 107.7,
+        "preProdMinutes": 83.3,
+        "cloudRenderMinutes": 14.8,
+        "proofQaMinutes": 8.3,
+        "deltaVsPrevMinutes": -27.2,
+        "tempoMedianPct": null,
+        "lufs": -14.5,
+        "truePeak": -3.8,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 2.2,
+          "sec_research": 11.2,
+          "script_vo": 16.9,
+          "broll": 0.7,
+          "tsx": 13.5,
+          "stills_qa": 38.9,
+          "qa_handoff": 8.3,
+          "cloudRender": 14.8
+        },
+        "topBottleneck": "stills_qa (38.9m across Gate B R1->R2 + batched 10-fix pass; NEW STILLS RECORD 41 stills in 35.5s & 4-still micro-delta 13.3s) & script_vo (16.9m across 9 Puck TTS calls + audio QA) — preProd cut -28.0m vs EP19; cloud_render 14.8m (885s, 14/14 green first try w/ NEW ALL-TIME RECORDS Ch05 3D 3m31s & Short2 2m24s!)",
+        "upgradeApplied": "Promoted AssetCapCeilingBoard (Gate B R2 95/100, PROMOTE) & BankCapVaultDiorama (luma 231.18-231.81, ALL-TIME 3D CLOUD RECORD 3m31s) to src/components/nbe/; added noteColor/arrowColor props to CutoutStage.tsx (EP19 lesson #1); upgraded ForensicMapCanvas.tsx w/ SAFE_9X16 pin clamping, vertical progress-bar clearance scrim, white ink arc labels & labelDy; cleared Gate A in 1 round (91/100); hoisted 3 bank cutouts to public/media/nbe/; set new stills (41 in 35.5s) & Short2 (2m24s) records"
+      }
     }
   ],
-  "updatedUtc": "2026-12-26T14:22:20Z"
+  "updatedUtc": "2026-12-27T17:56:38Z"
 }

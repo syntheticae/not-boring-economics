@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-27T12:57:42Z",
+  "updatedUtc": "2026-12-27T17:55:58Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -291,6 +291,34 @@
         "coins_only_gold",
         "shadow_catcher"
       ]
+    },
+    {
+      "path": "src/components/nbe/AssetCapCeilingBoard.tsx",
+      "episode": "ep20",
+      "verdict": "PROMOTE (Gate B R2 95/100)",
+      "tags": [
+        "asset_cap",
+        "banking",
+        "regulatory_ceiling",
+        "peer_divergence",
+        "compounding_gap",
+        "roughjs",
+        "compact_9x16"
+      ]
+    },
+    {
+      "path": "src/components/nbe/BankCapVaultDiorama.tsx",
+      "episode": "ep20",
+      "verdict": "Bright Studio 3D (luma 231.18-231.81, seamless shadowMaterial floor, ALL-TIME 3D CLOUD RECORD 3m31s)",
+      "tags": [
+        "3d",
+        "bank_vault",
+        "asset_cap",
+        "federal_reserve",
+        "deposit_cap",
+        "coins_only_gold",
+        "shadow_catcher"
+      ]
     }
   ],
   "dioramas3D": [
@@ -401,6 +429,12 @@
       "file": "src/components/nbe/PositionalCoastDiorama.tsx",
       "meanLumaVerified": 233.52,
       "notes": "Dual-mode Bright Studio 3D (scarcity_funnel 16:9 234.78 / 9:16 236.74 & dividend_recycle 16:9 233.52 / 9:16 235.77; RoomEnvironment + ACESFilmic + Edges + un-tinted #FFFFFF CanvasTexture plaques + Studio Gold coins + seamless shadowMaterial floor + SAFE_9X16 clamped compact header/pills)."
+    },
+    {
+      "name": "BankCapVaultDiorama",
+      "file": "src/components/nbe/BankCapVaultDiorama.tsx",
+      "meanLumaVerified": 231.18,
+      "notes": "Dual-mode Bright Studio 3D (cap_ceiling 16:9 231.81 & uncapped_release 16:9 231.18; RoomEnvironment + ACESFilmic + Edges + un-tinted #FFFFFF CanvasTexture plaques + Studio Gold coins + seamless shadowMaterial floor + SAFE_9X16 compact header/pills; set ALL-TIME 3D cloud render record 3m31s)."
     }
   ],
   "audioGrooves": [
@@ -1006,6 +1040,39 @@
         "inflation",
         "debasement",
         "ep19_promoted"
+      ]
+    },
+    {
+      "path": "public/media/nbe/vault_clamp_cutout.png",
+      "tags": [
+        "vault",
+        "clamp",
+        "asset_cap",
+        "banking",
+        "regulation",
+        "ep20_promoted"
+      ]
+    },
+    {
+      "path": "public/media/nbe/marble_bank_cutout.png",
+      "tags": [
+        "bank",
+        "marble",
+        "columns",
+        "institution",
+        "finance",
+        "ep20_promoted"
+      ]
+    },
+    {
+      "path": "public/media/nbe/deposit_stack_cutout.png",
+      "tags": [
+        "deposits",
+        "cash_stack",
+        "banknotes",
+        "banking",
+        "liquidity",
+        "ep20_promoted"
       ]
     }
   ],
