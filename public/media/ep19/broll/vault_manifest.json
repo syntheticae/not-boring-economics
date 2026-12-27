@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep19",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep19",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep19",
+  "assetName": "ep19_broll_vault.tar.gz",
+  "archiveBytes": 35521648,
+  "archiveSha256": "8ef858053cf81815141567def8d680aa9cca92927951297cc2ce20f584d8c284",
+  "rawTotalBytes": 35538452,
+  "clipCount": 18,
+  "archivedUtc": "2026-12-27T13:03:32Z",
+  "restoreCommand": "py scripts/archive_episode_media.py restore --episode ep19",
+  "files": [
+    {
+      "name": "01_counting_cash.mp4",
+      "bytes": 1349899,
+      "sha256": "ac5293deebc51c98900b46bfd1eaa9ee18391576f5d65d9cca1b32aec69937d7"
+    },
+    {
+      "name": "02_fanning_notes.mp4",
+      "bytes": 2034238,
+      "sha256": "fee9ea7ca0215720e6a83606da3359ec5c82dcaef8df2906364fa18dfab86365"
+    },
+    {
+      "name": "03_counting_stack.mp4",
+      "bytes": 1449892,
+      "sha256": "f11cc4a606df324c2999f952abf0a6fb2b49b6be1abe971b70849c3579df74eb"
+    },
+    {
+      "name": "04_flipping_bills.mp4",
+      "bytes": 2297508,
+      "sha256": "36f233422eca4eb97dce2cb6a238000c24b9a9c769f9ca49603c038c7a5833f0"
+    },
+    {
+      "name": "05_sunlit_cash.mp4",
+      "bytes": 1607810,
+      "sha256": "e4b1e5cc69ec2facee0f074e8d1c0706f8c4c4bd4731505b75d3cf3d5e3198e3"
+    },
+    {
+      "name": "06_ledger_desk.mp4",
+      "bytes": 1468212,
+      "sha256": "4d4ff3573709306a89e572e5ed8dd1b8bafcbaa0476b6e1d2a82e76b6abd8ce0"
+    },
+    {
+      "name": "07_audit_notebook.mp4",
+      "bytes": 1188122,
+      "sha256": "e2a781e45cd008c865f904873dece895f958e0241daf7170a02c1b4b85e85faf"
+    },
+    {
+      "name": "08_printed_sheets.mp4",
+      "bytes": 1110318,
+      "sha256": "1ba1cc60d5cebe87d0ffdaec84667215b9e3c8291c5852b89ecfd0d86a777dbd"
+    },
+    {
+      "name": "09_printing_rollers.mp4",
+      "bytes": 1938601,
+      "sha256": "32c2ade49fa246f7047277228e4b7b597b65f8d2689b1757275efb4474ff5261"
+    },
+    {
+      "name": "10_market_aerial.mp4",
+      "bytes": 3395768,
+      "sha256": "15e6ca0ae3149c052dccb04f997e1549fafaef69bb1988fa1eeda2656a13da46"
+    },
+    {
+      "name": "11_produce_stall.mp4",
+      "bytes": 537484,
+      "sha256": "4827ff30664b3c4d58ef0a462d2ae10cb68cc69a7f18fcf19274114f187ec418"
+    },
+    {
+      "name": "12_phone_texting_a.mp4",
+      "bytes": 1212547,
+      "sha256": "52c08bbf99c57cfebb92e8b24875617c977562b6a7122fa8e41f80b71f005b24"
+    },
+    {
+      "name": "13_phone_texting_b.mp4",
+      "bytes": 774444,
+      "sha256": "d12444944f13994c247d1cf4fa18e3d4adcc289227c4ef73056e79176a464eb9"
+    },
+    {
+      "name": "14_outdoor_mobile.mp4",
+      "bytes": 2405726,
+      "sha256": "5165c3bdbbaa622e264fde75d622ff535b2d7b8bc3f528775294b9001281a88a"
+    },
+    {
+      "name": "15_telecom_tower.mp4",
+      "bytes": 2431926,
+      "sha256": "3281b14f227add4cc9129dce590e24870ef1438813afa2da90de95f3eb0f47a1"
+    },
+    {
+      "name": "16_cargo_port.mp4",
+      "bytes": 4469326,
+      "sha256": "82ee09b3d8d9ab93eba6cb6271f1d6dd1a0157e58ef3ec7da22affbf19397325"
+    },
+    {
+      "name": "17_pouring_tea.mp4",
+      "bytes": 2082698,
+      "sha256": "c74d29ce05744d70304b84fad3e0af8445ced795f4fbf3fe9762da3b00d54053"
+    },
+    {
+      "name": "18_london_hub.mp4",
+      "bytes": 3783933,
+      "sha256": "86b647d51a125ac255f57c24026e6300de7565c6655bfbe786166fbca1525237"
+    }
+  ]
+}

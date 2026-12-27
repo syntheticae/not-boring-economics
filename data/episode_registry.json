@@ -2158,10 +2158,13 @@
         "promotedPath": "src/components/nbe/SeigniorageFloorLedger.tsx"
       },
       "mediaArchive": {
-        "status": "dispatching",
+        "status": "archived",
         "totalMb": 33.89,
+        "archiveMb": 33.88,
         "clipCount": 18,
-        "releaseTag": "asset-vault-ep19"
+        "releaseTag": "asset-vault-ep19",
+        "archiveSha256": "8ef858053cf81815141567def8d680aa9cca92927951297cc2ce20f584d8c284",
+        "archivedUtc": "2026-12-27T13:03:32Z"
       },
       "productionTiming": {
         "track": "16:9+9:16 Unified",
