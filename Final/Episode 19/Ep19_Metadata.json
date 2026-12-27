@@ -38,7 +38,7 @@
   ],
   "openingArchetype": "PhysicalObjectTearDown",
   "thumbnailArchetype": "MixedMediaPhotoCollage",
-  "durationSec": 606.9,
+  "durationSec": 607.01,
   "gateReviews": {
     "gateA": {
       "verdict": "PASS",
@@ -54,5 +54,64 @@
       "rndVerdict": "PROMOTE",
       "r2Model": "flash"
     }
+  },
+  "cloudRunId": "52109827402",
+  "outputs": {
+    "master16x9": {
+      "file": "Ep19_Master_16x9.mp4",
+      "durationSec": 607.01,
+      "sizeMiB": 588.62,
+      "lufs": -14.6,
+      "truePeak": -3.4,
+      "sha256": "cd7aaa6b82fac37c0284fe88b56efdeee5a93bf6aeb13710f6834cff96934eb9"
+    },
+    "verticals": [
+      {
+        "file": "Ep19_Short1_9x16.mp4",
+        "durationSec": 40.41,
+        "sizeMiB": 28.02,
+        "lufs": -14.4,
+        "truePeak": -4.0,
+        "sha256": "321b08f8e9f42ac80d97c2224280601c6a05909e2d91852ac945d42b0a246d32"
+      },
+      {
+        "file": "Ep19_Short2_9x16.mp4",
+        "durationSec": 44.01,
+        "sizeMiB": 32.45,
+        "lufs": -14.8,
+        "truePeak": -4.2,
+        "sha256": "621975fc92126a3b3fc2fba55ff4b6aab3262ba4bedb8893fdf68b35b13e6ee3"
+      }
+    ]
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v4.2",
+    "startedUtc": "2026-12-27T10:43:26Z",
+    "dispatchedUtc": "2026-12-27T12:34:46Z",
+    "completedUtc": "2026-12-27T12:58:18Z",
+    "totalCycleMinutes": 134.9,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 134.9,
+    "preProdMinutes": 111.3,
+    "cloudRenderMinutes": 15.2,
+    "proofQaMinutes": 3.4,
+    "deltaVsPrevMinutes": -52.0,
+    "tempoMedianPct": null,
+    "lufs": -14.6,
+    "truePeak": -3.4,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.4,
+      "topic_scout": 3.1,
+      "sec_research": 21.4,
+      "script_vo": 32.3,
+      "broll": 2.5,
+      "tsx": 11.8,
+      "stills_qa": 39.7,
+      "qa_handoff": 3.4,
+      "cloudRender": 15.2
+    },
+    "topBottleneck": "stills_qa (39.7m across pre-critic self-QA + Gate B R1->R2 + compaction; 41 stills in 53s) & script_vo (32.3m across 9 Puck TTS calls + full audio QA) — preProd cut -54.0m vs EP18; cloud_render 15.2m (912s, 14/14 green w/ NEW ALL-TIME RECORD master-teasers 50s!)",
+    "upgradeApplied": "Debuted NBE v5.0 flagship (3-surface GraphPaperDesk, 8-track CC0 nbe_studio BGM @ 0.28 + pauseBloomWindows, transient B-roll overlays, ForensicMapCanvas, StagedMarkerLineChart, SplitFlapCounterNBE); fixed render-episode.yml sparse-checkout to include public/audio/nbe_studio + added 7th v5 contract test; promoted SeigniorageFloorLedger (Gate B R2 95/100, PROMOTE) & StatelessMintDiorama (luma 234.32-238.51); raised SplitFlapCounterNBE tileH 1.44->1.68 & BrollOverlayKitNBE 9:16 botY +245; fixed .gitignore studio-brain symlink rule"
   }
 }

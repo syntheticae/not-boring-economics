@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-26T14:22:20Z",
+  "updatedUtc": "2026-12-27T12:57:42Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -260,6 +260,34 @@
         "coastal_scarcity",
         "georgist_dividend",
         "vickrey_auction",
+        "coins_only_gold",
+        "shadow_catcher"
+      ]
+    },
+    {
+      "path": "src/components/nbe/SeigniorageFloorLedger.tsx",
+      "episode": "ep19",
+      "verdict": "PROMOTE (Gate B R2 95/100)",
+      "tags": [
+        "seigniorage",
+        "commodity_floor",
+        "counterfeit",
+        "monetary_equilibrium",
+        "fiat_debasement",
+        "roughjs",
+        "compact_9x16"
+      ]
+    },
+    {
+      "path": "src/components/nbe/StatelessMintDiorama.tsx",
+      "episode": "ep19",
+      "verdict": "Bright Studio 3D (luma 234.32-238.51, seamless shadowMaterial floor)",
+      "tags": [
+        "3d",
+        "currency",
+        "printing_press",
+        "mobile_money",
+        "hawala",
         "coins_only_gold",
         "shadow_catcher"
       ]
@@ -948,6 +976,36 @@
         "lease",
         "real_estate",
         "ep18_promoted"
+      ]
+    },
+    {
+      "path": "public/media/nbe/shilling_note_cutout.png",
+      "tags": [
+        "banknote",
+        "shilling",
+        "currency",
+        "paper_money",
+        "ep19_promoted"
+      ]
+    },
+    {
+      "path": "public/media/nbe/keypad_phone_cutout.png",
+      "tags": [
+        "keypad_phone",
+        "mobile_money",
+        "telecom",
+        "digital_payments",
+        "ep19_promoted"
+      ]
+    },
+    {
+      "path": "public/media/nbe/cash_brick_cutout.png",
+      "tags": [
+        "cash_brick",
+        "banknotes",
+        "inflation",
+        "debasement",
+        "ep19_promoted"
       ]
     }
   ],
