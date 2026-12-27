@@ -11,7 +11,7 @@ export type NbeOverlayCorner = "top-right" | "bottom-right" | "bottom-left" | "t
 
 function cornerPlacement(position: NbeOverlayCorner, vertical: boolean): React.CSSProperties {
   const topY = vertical ? SAFE_9X16.top - 10 : 108;
-  const botY = vertical ? SAFE_9X16.bottom + 150 : 84;
+  const botY = vertical ? SAFE_9X16.bottom + 245 : 84;
   const leftX = vertical ? SAFE_9X16.left : 84;
   const rightX = vertical ? SAFE_9X16.right : 84;
   switch (position) {

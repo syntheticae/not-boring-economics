@@ -42,7 +42,7 @@ export const SplitFlapCounterNBE: React.FC<SplitFlapCounterNBEProps> = ({
   const fg = tone === "paper" ? NBE_COLORS.ink : "#FFFFFF";
   const flipFg = showingNew && tone !== "red" ? NBE_COLORS.red : fg;
   const borderCol = showingNew ? (tone === "red" ? "#FFFFFF" : NBE_COLORS.red) : tone === "paper" ? NBE_COLORS.ink : "rgba(255,255,255,0.34)";
-  const tileH = Math.round(fontSize * 1.44);
+  const tileH = Math.round(fontSize * 1.68);
 
   const renderHalf = (text: string, half: "top" | "bottom", extraStyle?: React.CSSProperties) => (
     <div

@@ -1,0 +1,23 @@
+{
+  "episode": "ep19",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep19Short1Vertical",
+      "kind": "standalone_short",
+      "title": "How Counterfeiters Saved a Country's Currency",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "text": "[[BEAT:hook]] When a government collapses overnight, every textbook says its paper money should hit zero by lunch. Yet in Somalia, counterfeiters accidentally stabilized the currency for thirty-five years! Here's the wild math. [[BEAT:print_floor]] When Somalia's central bank shut down in nineteen ninety-one, a one-thousand-shilling bill traded near thirty cents. Overseas commercial presses charged just three cents to print and ship a clone! So private groups imported four hundred eighty-one billion fake shillings, pushing the note down from thirty cents to three cents by two thousand eight. [[BEAT:crowd_cap]] So why didn't Somalia turn into Zimbabwe? Because shoppers rejected every bill larger than one thousand shillings! Printers couldn't add extra zeros. Once a bill's market value hit its three-cent printing cost, forging stopped paying! Unbacked fiat paper accidentally became commodity money backed by cotton paper and ink."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep19Short2Vertical",
+      "kind": "standalone_short",
+      "title": "Why 73% of Somalia Pays With $20 Keypad Phones",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_payoff_b.mp3",
+      "text": "[[BEAT:hook]] Only fifteen percent of Somali adults have a bank account. Yet Somalia became one of the most cashless economies on Earth, running on basic keypad phones! Here's how it happened. [[BEAT:cash_bricks]] After Somalia's central bank closed in nineteen ninety-one, over ninety-eight percent of surviving paper shillings were privately printed clones worth roughly three cents each. Paying a one-hundred-dollar bill meant lugging a twine-tied brick of three thousand worn notes across town! [[BEAT:mobile_dollar_ledger]] So private telecom carriers built digital U.S. dollar wallets right onto simple cell networks, led by Zaad and EVC Plus. Per the World Bank, seventy-three percent of adults use mobile money, running one hundred fifty-five million transactions worth two point seven billion dollars every month! Sixty-three percent keep their savings straight on their phone. When old paper finally crumbled in twenty twenty-six, phone dollars had already replaced the mint!"
+    }
+  ]
+}

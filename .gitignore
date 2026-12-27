@@ -2,7 +2,7 @@
 .env
 .env.*
 !.env.example
-studio-brain/
+studio-brain
 .sync-state/
 
 # Dependencies & Build/Render Artifacts
