@@ -76,6 +76,7 @@ jobs:
             src
             scripts
             public/audio/sfx
+            public/audio/nbe_studio
             public/audio/nbe_grooves
             public/audio/cc0_bank
             public/media/film_grain_256.png
@@ -125,6 +126,7 @@ jobs:
             src
             scripts
             public/audio/sfx
+            public/audio/nbe_studio
             public/audio/nbe_grooves
             public/audio/cc0_bank
             public/media/film_grain_256.png

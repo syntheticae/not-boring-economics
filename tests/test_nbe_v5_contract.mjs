@@ -102,3 +102,9 @@ test("next-remote-prompt.js emits clean plain-text English v5.0 episode & genera
   }
   assert.equal(/\bEP19\b|\bep19\b|\bEP18\b|\bep18\b/.test(general), false, "general prompt must be episode-agnostic (no hardcoded EP18/EP19)");
 });
+
+test("render-episode.yml sparse-checkout includes public/audio/nbe_studio for both bundle and render-matrix jobs", () => {
+  const wf = fs.readFileSync(path.join(ROOT, ".github", "workflows", "render-episode.yml"), "utf-8");
+  const matches = wf.match(/public\/audio\/nbe_studio/g) || [];
+  assert.ok(matches.length >= 2, `Expected public/audio/nbe_studio in >= 2 sparse-checkout blocks, found ${matches.length}`);
+});
