@@ -2281,10 +2281,13 @@
         "promotedPath": "src/components/nbe/AssetCapCeilingBoard.tsx"
       },
       "mediaArchive": {
-        "status": "pending_archive",
-        "totalMb": 37.28,
+        "status": "archived",
+        "totalMb": 37.27,
+        "archiveMb": 37.25,
         "clipCount": 18,
-        "releaseTag": "asset-vault-ep20"
+        "releaseTag": "asset-vault-ep20",
+        "archiveSha256": "231e09c44a6b480897c872b495853f0a6948fb979546c1ed97ffd72425e90f7d",
+        "archivedUtc": "2026-12-27T17:58:55Z"
       },
       "productionTiming": {
         "track": "16:9+9:16 Unified",
