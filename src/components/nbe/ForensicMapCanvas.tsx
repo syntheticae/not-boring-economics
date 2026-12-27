@@ -1,0 +1,282 @@
+import React, { useMemo } from "react";
+import { Easing, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
+import { geoNaturalEarth1, geoPath } from "d3-geo";
+import { merge, mesh } from "topojson-client";
+import type { GeometryCollection, MultiPolygon, Polygon, Topology } from "topojson-specification";
+import { evolvePath } from "@remotion/paths";
+import worldData from "world-atlas/countries-110m.json";
+import { NBE_COLORS, NBE_FONTS, NBE_SURFACES } from "../../design/tokens";
+import { GraphPaperDesk } from "./GraphPaperDesk";
+import { SAFE_9X16 } from "./VerticalEditorialKit";
+
+const CLAMP = { extrapolateLeft: "clamp" as const, extrapolateRight: "clamp" as const };
+
+export interface ForensicMapPin {
+  name: string;
+  lon: number;
+  lat: number;
+  tag?: string;
+  isRed?: boolean;
+  revealFrame?: number;
+}
+
+export interface ForensicMapArc {
+  from: [number, number];
+  to: [number, number];
+  label?: string;
+  startFrame?: number;
+  durationFrames?: number;
+}
+
+export interface ForensicMapCanvasProps {
+  pins: ForensicMapPin[];
+  arcs?: ForensicMapArc[];
+  center?: [number, number];
+  scale?: number;
+  eyebrow?: string;
+  title?: string;
+  surface?: "cream" | "ink";
+  vertical?: boolean;
+  children?: React.ReactNode;
+}
+
+/**
+ * Not Boring Economics v5 — Merged 2-Path (topojson.merge + topojson.mesh) Forensic World Map.
+ * Renders cleanly on NBE's warm archival cream or obsidian ink ledger grid with animated
+ * Signal Red trade/capital arcs and receipt-style location pins (zero cyanotype blue, fast on --gl=swangle).
+ */
+export const ForensicMapCanvas: React.FC<ForensicMapCanvasProps> = ({
+  pins,
+  arcs = [],
+  center,
+  scale,
+  eyebrow = "GLOBAL LEDGER MAP",
+  title,
+  surface = "cream",
+  vertical = false,
+  children,
+}) => {
+  const frame = useCurrentFrame();
+  const { fps, durationInFrames } = useVideoConfig();
+  const pal = NBE_SURFACES[surface];
+  const isCream = surface === "cream";
+  const mapW = vertical ? 1080 : 1920;
+  const mapH = vertical ? 1080 : 1080;
+
+  const resolvedCenter: [number, number] = center ?? (pins.length ? [pins[0].lon, pins[0].lat] : [-20, 35]);
+  const resolvedScale = scale ?? (vertical ? 280 : 450);
+
+  const { landD, bordersD, projectedPins, projectedArcs } = useMemo(() => {
+    const topo = worldData as unknown as Topology<{ countries: GeometryCollection }>;
+    const polys = topo.objects.countries.geometries.filter(
+      (g): g is Polygon | MultiPolygon => g.type === "Polygon" || g.type === "MultiPolygon",
+    );
+    const mergedLand = merge(topo, polys);
+    const innerBorders = mesh(topo, topo.objects.countries, (a, b) => a !== b);
+
+    const proj = geoNaturalEarth1()
+      .center(resolvedCenter)
+      .scale(resolvedScale)
+      .translate(vertical ? [mapW * 0.5, mapH * 0.52] : [mapW * 0.52, mapH * 0.55]);
+    const pathGen = geoPath(proj);
+
+    const pPins = pins.map((pin) => {
+      const xy = proj([pin.lon, pin.lat]) ?? [mapW * 0.5, mapH * 0.5];
+      return { ...pin, x: xy[0], y: xy[1] };
+    });
+
+    const pArcs = arcs.map((arc) => {
+      const a = proj(arc.from) ?? [mapW * 0.35, mapH * 0.5];
+      const b = proj(arc.to) ?? [mapW * 0.65, mapH * 0.5];
+      const mx = (a[0] + b[0]) / 2;
+      const my = Math.min(a[1], b[1]) - (vertical ? 78 : 118);
+      // True quadratic Bezier curve midpoint at t=0.5 (hugs the arc cleanly instead of floating at control point)
+      const apexX = 0.25 * a[0] + 0.5 * mx + 0.25 * b[0];
+      const apexY = 0.25 * a[1] + 0.5 * my + 0.25 * b[1];
+      return {
+        ...arc,
+        d: `M ${a[0].toFixed(1)} ${a[1].toFixed(1)} Q ${mx.toFixed(1)} ${my.toFixed(1)} ${b[0].toFixed(1)} ${b[1].toFixed(1)}`,
+        midX: apexX,
+        midY: apexY,
+      };
+    });
+
+    return {
+      landD: pathGen(mergedLand) ?? "",
+      bordersD: pathGen(innerBorders) ?? "",
+      projectedPins: pPins,
+      projectedArcs: pArcs,
+    };
+  }, [pins, arcs, resolvedCenter, resolvedScale, vertical, mapW, mapH]);
+
+  const span = Math.max(45, durationInFrames - 1);
+  const panX = interpolate(frame, [0, span], vertical ? [16, -16] : [26, -26], {
+    ...CLAMP,
+    easing: Easing.inOut(Easing.sin),
+  });
+  const camScale = interpolate(frame, [0, span], [1.0, 1.06], {
+    ...CLAMP,
+    easing: Easing.inOut(Easing.sin),
+  });
+  const pulse = (frame % 30) / 30;
+
+  return (
+    <GraphPaperDesk surface={surface} vertical={vertical} drift>
+      <div
+        style={{
+          position: "absolute",
+          left: 0,
+          top: vertical ? 280 : 0,
+          width: mapW,
+          height: mapH,
+          transform: `translate3d(${panX.toFixed(1)}px, 0, 0) scale(${camScale.toFixed(4)})`,
+          transformOrigin: "center center",
+        }}
+      >
+        <svg width={mapW} height={mapH} viewBox={`0 0 ${mapW} ${mapH}`} style={{ overflow: "visible" }}>
+          <path d={landD} fill={pal.landFill} stroke={pal.landStroke} strokeWidth={1.6} strokeLinejoin="round" />
+          <path
+            d={bordersD}
+            fill="none"
+            stroke={isCream ? "rgba(17,17,17,0.24)" : "rgba(250,250,247,0.26)"}
+            strokeWidth={0.9}
+            strokeLinejoin="round"
+          />
+
+          {projectedArcs.map((arc, idx) => {
+            const st = arc.startFrame ?? 20 + idx * 14;
+            const dur = arc.durationFrames ?? 36;
+            const p = interpolate(frame, [st, st + dur], [0, 1], { ...CLAMP, easing: Easing.inOut(Easing.cubic) });
+            if (p <= 0.01) return null;
+            const ev = evolvePath(p, arc.d);
+            return (
+              <g key={`arc-${idx}`}>
+                <path
+                  d={arc.d}
+                  fill="none"
+                  stroke={NBE_COLORS.red}
+                  strokeWidth={vertical ? 5 : 6}
+                  strokeLinecap="round"
+                  strokeDasharray={ev.strokeDasharray}
+                  strokeDashoffset={ev.strokeDashoffset}
+                />
+                {arc.label && p > 0.6 && (
+                  <text
+                    x={arc.midX}
+                    y={arc.midY - 12}
+                    textAnchor="middle"
+                    fontFamily={NBE_FONTS.mono}
+                    fontSize={vertical ? 14 : 16}
+                    fontWeight={700}
+                    fill={NBE_COLORS.red}
+                    stroke={isCream ? NBE_COLORS.paper : "#111111"}
+                    strokeWidth={5}
+                    paintOrder="stroke"
+                    opacity={interpolate(p, [0.6, 0.95], [0, 1], CLAMP)}
+                  >
+                    {arc.label.toUpperCase()}
+                  </text>
+                )}
+              </g>
+            );
+          })}
+
+          {projectedPins.map((pin, idx) => {
+            const rf = pin.revealFrame ?? 4 + idx * 14;
+            const pop = spring({ frame: Math.max(0, frame - rf), fps, config: { damping: 12, stiffness: 205, mass: 0.7 } });
+            if (frame < rf || pop <= 0.02) return null;
+            const dotCol = pin.isRed !== false ? NBE_COLORS.red : NBE_COLORS.ink;
+            const flipLeft = pin.x > mapW * 0.66;
+            const boxW = vertical ? 248 : 284;
+            const boxX = flipLeft ? -boxW - 18 : 18;
+            return (
+              <g key={`pin-${idx}`} transform={`translate(${pin.x.toFixed(1)}, ${pin.y.toFixed(1)})`}>
+                <circle r={10 + pulse * 24} fill="none" stroke={dotCol} strokeWidth={2.5} opacity={1 - pulse} />
+                <circle r={10 * pop} fill={dotCol} stroke="#FFFFFF" strokeWidth={3} />
+                <g transform={`translate(${boxX}, -26) scale(${pop.toFixed(3)})`}>
+                  <rect
+                    width={boxW}
+                    height={pin.tag ? 66 : 44}
+                    fill={isCream ? NBE_COLORS.receipt : "#14161B"}
+                    stroke={isCream ? NBE_COLORS.ink : "rgba(255,255,255,0.45)"}
+                    strokeWidth={2.5}
+                  />
+                  <rect width={boxW} height={6} fill={dotCol} />
+                  <text
+                    x={14}
+                    y={30}
+                    fontFamily={NBE_FONTS.mono}
+                    fontSize={vertical ? 14 : 15}
+                    fontWeight={700}
+                    fill={pal.text}
+                  >
+                    {pin.name.toUpperCase()}
+                  </text>
+                  {pin.tag && (
+                    <text
+                      x={14}
+                      y={54}
+                      fontFamily={NBE_FONTS.condensed}
+                      fontSize={vertical ? 20 : 22}
+                      fontWeight={700}
+                      fill={NBE_COLORS.red}
+                    >
+                      {pin.tag.toUpperCase()}
+                    </text>
+                  )}
+                </g>
+              </g>
+            );
+          })}
+        </svg>
+      </div>
+
+      {/* Header bar */}
+      <div
+        style={{
+          position: "absolute",
+          top: vertical ? SAFE_9X16.top - 10 : 62,
+          left: vertical ? SAFE_9X16.left : 84,
+          right: vertical ? SAFE_9X16.right : 84,
+          pointerEvents: "none",
+          zIndex: 20,
+        }}
+      >
+        <div
+          style={{
+            display: "inline-block",
+            backgroundColor: NBE_COLORS.red,
+            color: "#FFFFFF",
+            fontFamily: NBE_FONTS.mono,
+            fontSize: 15,
+            fontWeight: 700,
+            letterSpacing: 2.0,
+            padding: "5px 14px",
+            textTransform: "uppercase",
+          }}
+        >
+          {eyebrow}
+        </div>
+        {title && (
+          <div
+            style={{
+              marginTop: 10,
+              fontFamily: NBE_FONTS.serif,
+              fontSize: vertical ? 50 : 60,
+              fontWeight: 800,
+              lineHeight: 0.98,
+              color: pal.text,
+              textShadow: isCream
+                ? "0 2px 10px rgba(252,251,247,0.92)"
+                : "0 3px 16px rgba(14,16,20,0.88)",
+            }}
+          >
+            {title}
+          </div>
+        )}
+      </div>
+
+      {children}
+    </GraphPaperDesk>
+  );
+};

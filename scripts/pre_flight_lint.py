@@ -39,7 +39,8 @@ VISUAL_ANCHOR_RE = re.compile(
     r"PerforatedStubTeardown|ForensicStamp|VerticalFullBleedBroll|"
     r"VerticalSplitStack|PnLStatement|VisualScaleGrid|EndorsedChequeChain|"
     r"DoctrineAuditDossier|StampScripDecayCard|FranchiseFeeSplitCard|"
-    r"EscalationBidLadder|DualPriceStickerTicker|MarketplaceFloatSiphonCard|CommodityBarterRateBoard|HotellingLineArena|RazorBladeLockInBoard|PositionalScarcityBoard|PaperVsCashReconciler)"
+    r"EscalationBidLadder|DualPriceStickerTicker|MarketplaceFloatSiphonCard|CommodityBarterRateBoard|HotellingLineArena|RazorBladeLockInBoard|PositionalScarcityBoard|PaperVsCashReconciler|"
+    r"ForensicMapCanvas|StagedMarkerLineChart|SplitFlapCounterNBE|BrollStickerPopupNBE|BrollFloatingStatChartNBE|BrollRedMarkerSpotNBE)"
 )
 
 
@@ -346,6 +347,23 @@ def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
             warnings.append(f"Visual diversity: {bar_uses}x MarkerChart with 0 alternate MarkerCharts.tsx types (see nbe-visual-craft/SKILL.md)")
         if not re.search(r"(NBETransitions|TransitionSeries|BeatTransitionWrap|EvidenceHighlightCard)", combined_code):
             warnings.append("Visual diversity: no NBETransitions/TransitionSeries or EvidenceHighlightCard detected (EP05+ budget)")
+
+        # EP19+ v5.0 Studio Audio & Selective Motion Gates (strictly opt-in by episode number; EP01-EP18 unaffected)
+        if ep_num >= 19:
+            for m_vol in re.finditer(r"bgmUnderVoVol\s*=\s*\{\s*([0-9.]+)\s*\}", combined_code):
+                if float(m_vol.group(1)) < 0.22:
+                    errors.append(
+                        f"NBE v5 audio floor violation: bgmUnderVoVol={m_vol.group(1)} < 0.22 in {ep} "
+                        "(keep 0.25-0.30 or omit to use CinemaAudioBedNBE default 0.28)"
+                    )
+            if "audio/nbe_grooves/" in combined_code:
+                errors.append(f"NBE v5 audio violation: legacy 'audio/nbe_grooves/' referenced in {ep} (use 'audio/nbe_studio/' CC0 studio bank)")
+            broll_overlays = len(re.findall(r"<(BrollStickerPopupNBE|BrollFloatingStatChartNBE|BrollRedMarkerSpotNBE)\b", combined_code))
+            if broll_overlays < 2:
+                errors.append(f"NBE v5 B-roll richness gate: found {broll_overlays} B-roll overlays (< 2 required in EP19+)")
+            v5_motion = len(re.findall(r"<(ForensicMapCanvas|StagedMarkerLineChart|SplitFlapCounterNBE)\b", combined_code))
+            if v5_motion < 1:
+                warnings.append("NBE v5 selective motion: consider adding >= 1 ForensicMapCanvas, StagedMarkerLineChart, or SplitFlapCounterNBE")
 
     # 6. B-roll manifest, banned Pixabay IDs, freshness of broll_verify.jpg & active size ceiling
     broll_dir = ROOT_DIR / "public" / "media" / ep / "broll"

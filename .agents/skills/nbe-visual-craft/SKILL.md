@@ -71,3 +71,14 @@ Keep **hard cuts at ~65%** so pacing stays crisp. Reserve tactile transitions (*
 - `>= 1` `EvidenceHighlightCard`
 - `>= 1` `CutoutStage` interactive choreography
 - `>= 1` `DeskCameraCanvas` continuous shot
+
+## 7. NBE v5.0 Studio Upgrade (EP19+ — Preserve Real B-Roll Baseline & Channel Identity Firewall)
+- **Strict Channel Identity Firewall vs. Blueprint Earth:** NBE owns **Warm Archival Cream (`cream`)**, **Obsidian Ink (`ink`)**, and **Signal Red (`crimson`)** with **editorial printer's registration marks** (`+` / `L` corner crop ticks) — **NEVER cyanotype blue (`#1456A6`/`#0E2A4D`)**, **NEVER CAD dimension arrows**, and **NEVER 2D gold** (`#FFD43B`/`#F5B800` remains strictly 3D IsoDiorama coins).
+- **Upgraded 3-Surface Studio-Lit Ledger Grid (`GraphPaperDesk`):** Use `surface="cream" | "ink" | "crimson"` for rhythmic contrast across chapters and Shorts (`24px/120px` precision ledger grid + overhead studio radial lighting, zero `mixBlendMode: "multiply"`).
+- **Transient B-Roll Overlays (`BrollOverlayKitNBE.tsx`, required `>= 2`/episode in `EP19+`):** Mount `BrollStickerPopupNBE` (Nano Banana 3D cutout + `roughjs` red arrow), `BrollFloatingStatChartNBE`, and `BrollRedMarkerSpotNBE` inside `<SplitFootageDesk mode="fullbleed">{children}</SplitFootageDesk>` so real daylight footage stays visually dynamic every 3 seconds.
+- **Selective Motion Pieces (complementing — NEVER replacing — real B-roll):**
+  - `ForensicMapCanvas.tsx`: merged 2-path `d3-geo` + `topojson-client` world map on `cream` or `ink` ledger grid with animated Signal Red capital/trade arcs.
+  - `StagedMarkerLineChart.tsx`: narration-synced progressive borderless line chart (`framed={false}` default).
+  - `SplitFlapCounterNBE.tsx`: tactile mechanical price/metric flip counter (`ink | paper | red`).
+- **Audible CC0 Studio Music Bank (`public/audio/nbe_studio/`, `<= 12 MB`, 8 distinct CC0 1.0 tracks at exact `-16.0 LUFS`):** Rotate A/B variants across `forensic_groove`, `market_pulse`, `ledger_tension`, and `payoff_lift`. Keep `CinemaAudioBedNBE` `bgmUnderVoVol` at `0.28` (`>= 0.22` floor in `EP19+`, looped seamlessly, with `pauseBloomWindows` + pre-punchline `silenceDips`).
+- **Shorts Velocity (`EP19+`):** Target `<= 3.5s` per visual cut with bold `cream` / `ink` / `crimson` / `daylight B-roll` alternation.

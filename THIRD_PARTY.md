@@ -80,3 +80,13 @@ All cherry-picked files below were cloned to scratch, inspected (commit SHA, lic
 - **Status:** **Stopped / Deferred** (Python version gate failed)
 - **VPS Check:** `ssh -o BatchMode=yes <vps-host> "python3 --version"` returned **`Python 3.10.12`** (`/usr/bin/python3`). No `python3.12`, `python3.13`, `uv`, `conda`, or `pyenv` were found.
 - **Action Taken:** Stopped immediately per instructions — did **not** upgrade system Python, did **not** clone `last30days`, did **not** create `<vps-worker-dir>`, and did **not** modify existing VPS workers. No paid keys were added.
+
+## 7. FreePD CC0 1.0 Studio Music Bank (`public/audio/nbe_studio/`)
+
+- **Source:** FreePD.com CC0 1.0 Universal Public Domain catalog (mirrored via `SoundSafari/CC0-1.0-Music` and Internet Archive `abook-music-freepd-cc0`), built deterministically by `scripts/build_nbe_music_bank.py`.
+- **License:** CC0 1.0 Universal Public Domain Dedication (`https://creativecommons.org/publicdomain/zero/1.0/`) — zero attribution required, zero Content ID, 100% public-repo safe.
+- **Tracks (8 total, `<= 12 MB`, exact `-16.0 LUFS`, 0% overlap with Blueprint Earth):**
+  - `forensic_groove`: *Gotta Keep On Movin* (Bryan Teoh), *Beat One* (Kevin MacLeod)
+  - `market_pulse`: *Funkeriffic* (Kevin MacLeod), *Funky Energy Loop* (Kevin MacLeod)
+  - `ledger_tension`: *Final Step* (Rafael Krux), *Asking Questions* (Rafael Krux)
+  - `payoff_lift`: *3 am West End* (Kevin MacLeod), *Groovin* (Brian Boyko)
