@@ -24,6 +24,7 @@ export interface ForensicMapArc {
   from: [number, number];
   to: [number, number];
   label?: string;
+  labelDy?: number;
   startFrame?: number;
   durationFrames?: number;
 }
@@ -163,14 +164,14 @@ export const ForensicMapCanvas: React.FC<ForensicMapCanvasProps> = ({
                 {arc.label && p > 0.6 && (
                   <text
                     x={arc.midX}
-                    y={arc.midY - 12}
+                    y={arc.midY + (arc.labelDy ?? -12)}
                     textAnchor="middle"
                     fontFamily={NBE_FONTS.mono}
                     fontSize={vertical ? 14 : 16}
-                    fontWeight={700}
-                    fill={NBE_COLORS.red}
+                    fontWeight={800}
+                    fill={isCream ? NBE_COLORS.red : "#FFFFFF"}
                     stroke={isCream ? NBE_COLORS.paper : "#111111"}
-                    strokeWidth={5}
+                    strokeWidth={6}
                     paintOrder="stroke"
                     opacity={interpolate(p, [0.6, 0.95], [0, 1], CLAMP)}
                   >
@@ -186,14 +187,22 @@ export const ForensicMapCanvas: React.FC<ForensicMapCanvasProps> = ({
             const pop = spring({ frame: Math.max(0, frame - rf), fps, config: { damping: 12, stiffness: 205, mass: 0.7 } });
             if (frame < rf || pop <= 0.02) return null;
             const dotCol = pin.isRed !== false ? NBE_COLORS.red : NBE_COLORS.ink;
-            const flipLeft = pin.x > mapW * 0.66;
             const boxW = vertical ? 248 : 284;
-            const boxX = flipLeft ? -boxW - 18 : 18;
+            const safeMaxX = vertical ? SAFE_9X16.left + SAFE_9X16.width - 20 : mapW - 44;
+            const safeMinX = vertical ? SAFE_9X16.left + 12 : 44;
+            let boxX = pin.x + 18 + boxW > safeMaxX ? -boxW - 18 : 18;
+            // Clamp strictly inside safe bounds so 9:16 pin cards never spill into YouTube Shorts right UI column
+            if (pin.x + boxX + boxW > safeMaxX) {
+              boxX = safeMaxX - boxW - pin.x;
+            }
+            if (pin.x + boxX < safeMinX) {
+              boxX = safeMinX - pin.x;
+            }
             return (
               <g key={`pin-${idx}`} transform={`translate(${pin.x.toFixed(1)}, ${pin.y.toFixed(1)})`}>
                 <circle r={10 + pulse * 24} fill="none" stroke={dotCol} strokeWidth={2.5} opacity={1 - pulse} />
                 <circle r={10 * pop} fill={dotCol} stroke="#FFFFFF" strokeWidth={3} />
-                <g transform={`translate(${boxX}, -26) scale(${pop.toFixed(3)})`}>
+                <g transform={`translate(${boxX.toFixed(1)}, -26) scale(${pop.toFixed(3)})`}>
                   <rect
                     width={boxW}
                     height={pin.tag ? 66 : 44}
@@ -231,13 +240,13 @@ export const ForensicMapCanvas: React.FC<ForensicMapCanvasProps> = ({
         </svg>
       </div>
 
-      {/* Header bar */}
+      {/* Header bar — positioned cleanly below VerticalProgressBar in 9:16 with contrast scrim */}
       <div
         style={{
           position: "absolute",
-          top: vertical ? SAFE_9X16.top - 10 : 62,
-          left: vertical ? SAFE_9X16.left : 84,
-          right: vertical ? SAFE_9X16.right : 84,
+          top: vertical ? SAFE_9X16.top + 42 : 62,
+          left: vertical ? SAFE_9X16.left + 8 : 84,
+          right: vertical ? SAFE_9X16.right + 8 : 84,
           pointerEvents: "none",
           zIndex: 20,
         }}
@@ -261,10 +270,18 @@ export const ForensicMapCanvas: React.FC<ForensicMapCanvasProps> = ({
           <div
             style={{
               marginTop: 10,
+              display: vertical ? "inline-block" : "block",
+              backgroundColor: vertical
+                ? isCream
+                  ? "rgba(250,250,247,0.92)"
+                  : "rgba(18,20,25,0.88)"
+                : "transparent",
+              padding: vertical ? "10px 14px" : 0,
+              borderLeft: vertical ? `6px solid ${NBE_COLORS.red}` : "none",
               fontFamily: NBE_FONTS.serif,
-              fontSize: vertical ? 50 : 60,
+              fontSize: vertical ? 46 : 60,
               fontWeight: 800,
-              lineHeight: 0.98,
+              lineHeight: 1.0,
               color: pal.text,
               textShadow: isCream
                 ? "0 2px 10px rgba(252,251,247,0.92)"

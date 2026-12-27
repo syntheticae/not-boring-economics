@@ -13,6 +13,8 @@ export interface CutoutCallout {
   noteY: number;
   curveOffset?: number;
   startFrame?: number;
+  noteColor?: string;
+  arrowColor?: string;
 }
 
 export interface CutoutStageProps {
@@ -29,6 +31,9 @@ export interface CutoutStageProps {
   multiplierBadge?: string;
   /** Used in callout-pin */
   callouts?: CutoutCallout[];
+  /** Optional callout text/arrow colors for dark ink/crimson ledger surfaces */
+  noteColor?: string;
+  arrowColor?: string;
   /** Stage bounds */
   x?: number;
   y?: number;
@@ -64,6 +69,8 @@ export const CutoutStage: React.FC<CutoutStageProps> = ({
   stackCount = 4,
   multiplierBadge = "4.1×",
   callouts = [],
+  noteColor,
+  arrowColor,
   x = 88,
   y = 120,
   width = 1744,
@@ -246,6 +253,7 @@ export const CutoutStage: React.FC<CutoutStageProps> = ({
             y2={c.toY}
             curveOffset={c.curveOffset ?? -32}
             startFrame={c.startFrame ?? startFrame + 8 + idx * 8}
+            color={c.arrowColor ?? arrowColor}
             seed={41 + idx * 13}
           />
           <RedPenNote
@@ -255,6 +263,7 @@ export const CutoutStage: React.FC<CutoutStageProps> = ({
             startFrame={(c.startFrame ?? startFrame + 8 + idx * 8) + 4}
             fontSize={44}
             rotationDeg={idx % 2 === 0 ? -3 : 2}
+            color={c.noteColor ?? noteColor}
             maxWidth={420}
           />
         </React.Fragment>
