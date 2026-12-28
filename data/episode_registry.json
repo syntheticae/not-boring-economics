@@ -2441,6 +2441,15 @@
         },
         "topBottleneck": "script_vo (62.2m incl. 4-round Gate S blind script polish + 9 Puck TTS + 16-clip B-roll re-trim) & stills_qa (33.6m across Gate B R1->R2 7-fix pass) — cloud_render 14.1m (844s, NEW ALL-TIME CLOUD RECORD, 14/14 green first try: bundle 43s, master-teasers 1m05s, master-16x9 4m38s, cleanup 7s!)",
         "upgradeApplied": "Debuted NBE v5.1 flagship (Gate S pre-TTS blind script review 91/100, breathable Shorts 180-185 WPM + post-Whisper twist pauses, zero Shorts promo end-cards, VerticalForensicSlab lower anchors, 8-track CC0 nbe_studio @ 0.28); promoted MatchingChainBoard (Gate B R2 96/100 TIED ALL-TIME RECORD, PROMOTE) & SwapChainDiorama (luma 222.53-230.58, customizable 3D plaques) to src/components/nbe/; upgraded key_magenta_cutout.py (--interior-holes), render_episode_stills.py (preserve _diorama_3d + in-place --extra override), & BrollOverlayKitNBE (+24px vertical right SAFE_9X16 inset); hoisted 3 cutouts to public/media/nbe/"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 37.71,
+        "archiveMb": 37.7,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep21",
+        "archiveSha256": "086c146db545ada69c07a18bdf920b3a0c5de450b713ae1f7d6664efb4c0ab00",
+        "archivedUtc": "2026-12-28T02:07:22Z"
       }
     }
   ],
