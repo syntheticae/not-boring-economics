@@ -16,6 +16,7 @@ Before writing a single body paragraph, draft **5 distinct opening sentences** e
 python3 .agents/skills/nbe-yt-hooks/hookscore.py --hook "Your candidate opening line"
 ```
 - **Hard Floor (`EP21+`):** Winning Ch01, Short1, AND Short2 hooks MUST score **`>= 65/100`** (`STRONG` or upper `WORKABLE`).
+- **Opener Diversity & Mobile Title (`v5.2`):** Never let `Short1` and `Short2` share the same opening 2-word stem (e.g. both opening with `"You risk..."` — enforced strictly on `EP22+` in `audit_script_craft.py`). Keep the episode title's core paradox/number inside the first **`40` characters** (`<= 44c` target) so it survives mobile home feeds without truncating the twist.
 - **Stakes + Personal Address (`"you"`):** Name what the economic twist costs or changes for a real person/customer/business in line 1–2. Never open a Short with dry textbook trivia (e.g. `"Only 15% of adults have a bank account."`).
 - **Opening Number Cap:** At most **`3`** quantitative number concepts (digits OR spelled-out words like `"two point six million"`) in the first 60 words. Earn the SEC Form 10-K / empirical figures *after* the contradiction hooks the viewer.
 

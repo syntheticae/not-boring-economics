@@ -60,6 +60,7 @@ export const Ep21Ch02RepugnantMarket: React.FC = () => {
       <CinemaAudioBedNBE
         voSrc={CH02.voSrc}
         bgmSrc={CH02.bgmSrc}
+        bgmMode="master"
         totalFrames={CH02.durationFrames}
         bgmIntroVol={0.34}
         bgmUnderVoVol={0.28}

@@ -62,6 +62,7 @@ export const Ep21Ch06HiddenFrictions: React.FC = () => {
       <CinemaAudioBedNBE
         voSrc={CH06.voSrc}
         bgmSrc={CH06.bgmSrc}
+        bgmMode="master"
         totalFrames={CH06.durationFrames}
         bgmIntroVol={0.34}
         bgmUnderVoVol={0.28}

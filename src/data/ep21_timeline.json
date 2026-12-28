@@ -1,6 +1,6 @@
 {
   "episode": "ep21",
-  "title": "You Can't Buy a Kidney. So Economists Built a $0 Fix",
+  "title": "You Can't Buy a Kidney \u2014 The $0 Fix",
   "thumbnail": "media/ep21/Ep21_Thumb_A.png",
   "voice": "Puck",
   "model": "gemini-3.8-flash-tts",
@@ -1135,6 +1135,12 @@
           "startSec": 56.28,
           "endSec": 56.76
         }
+      ],
+      "silenceDipsSec": [
+        [
+          36.333,
+          36.867
+        ]
       ]
     },
     {
@@ -1142,7 +1148,7 @@
       "compId": "Ep21Ch02RepugnantMarket",
       "title": "Repugnant Markets & The Barter Trap",
       "voSrc": "audio/ep21/full/ep21_ch02_vo.mp3",
-      "bgmSrc": "audio/nbe_studio/bgm_nbe_tension_a.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
       "voDurationSec": 98.452,
       "durationFrames": 2990,
       "durationSec": 99.667,
@@ -2958,6 +2964,12 @@
           "startSec": 97.84,
           "endSec": 98.06
         }
+      ],
+      "silenceDipsSec": [
+        [
+          69.567,
+          70.1
+        ]
       ]
     },
     {
@@ -2965,7 +2977,7 @@
       "compId": "Ep21Ch03MatchingEngine",
       "title": "The Nobel Algorithm & 3-Way Swaps",
       "voSrc": "audio/ep21/full/ep21_ch03_vo.mp3",
-      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
       "voDurationSec": 93.08,
       "durationFrames": 2829,
       "durationSec": 94.3,
@@ -4671,6 +4683,12 @@
           "startSec": 92.5,
           "endSec": 92.72
         }
+      ],
+      "silenceDipsSec": [
+        [
+          35.0,
+          35.533
+        ]
       ]
     },
     {
@@ -4678,7 +4696,7 @@
       "compId": "Ep21Ch04DominoChains",
       "title": "How One Stranger Broke the Room Limit",
       "voSrc": "audio/ep21/full/ep21_ch04_vo.mp3",
-      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
       "voDurationSec": 92.079,
       "durationFrames": 2799,
       "durationSec": 93.3,
@@ -6339,6 +6357,12 @@
           "startSec": 91.46,
           "endSec": 91.64
         }
+      ],
+      "silenceDipsSec": [
+        [
+          50.967,
+          51.5
+        ]
       ]
     },
     {
@@ -6346,7 +6370,7 @@
       "compId": "Ep21Ch05SwapChain3D",
       "title": "Inside the 3D Matching Clearinghouse",
       "voSrc": "audio/ep21/full/ep21_ch05_vo.mp3",
-      "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_b.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_a.mp3",
       "voDurationSec": 45.666,
       "durationFrames": 1406,
       "durationSec": 46.867,
@@ -7199,6 +7223,12 @@
           "startSec": 44.72,
           "endSec": 45.34
         }
+      ],
+      "silenceDipsSec": [
+        [
+          24.833,
+          25.367
+        ]
       ]
     },
     {
@@ -7206,7 +7236,7 @@
       "compId": "Ep21Ch06HiddenFrictions",
       "title": "Hospital Hoarding & The $57B Receipt",
       "voSrc": "audio/ep21/full/ep21_ch06_vo.mp3",
-      "bgmSrc": "audio/nbe_studio/bgm_nbe_tension_b.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_a.mp3",
       "voDurationSec": 102.481,
       "durationFrames": 3111,
       "durationSec": 103.7,
@@ -9107,6 +9137,12 @@
           "startSec": 101.9,
           "endSec": 102.08
         }
+      ],
+      "silenceDipsSec": [
+        [
+          46.667,
+          47.2
+        ]
       ]
     },
     {
@@ -9114,7 +9150,7 @@
       "compId": "Ep21Ch07PriceFreeMarkets",
       "title": "How Zero-Cash Math Runs the Real World",
       "voSrc": "audio/ep21/full/ep21_ch07_vo.mp3",
-      "bgmSrc": "audio/nbe_studio/bgm_nbe_payoff_b.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_a.mp3",
       "voDurationSec": 83.052,
       "durationFrames": 2588,
       "durationSec": 86.267,
@@ -10661,7 +10697,14 @@
           "startSec": 82.28,
           "endSec": 82.72
         }
+      ],
+      "silenceDipsSec": [
+        [
+          81.467,
+          82.0
+        ]
       ]
     }
-  ]
+  ],
+  "bgmMode": "master"
 }

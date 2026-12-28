@@ -1,8 +1,22 @@
 {
-  "version": "v5",
+  "version": "v5.2",
   "sourceMode": "cc0-curated",
-  "totalBytes": 11016544,
+  "totalBytes": 8262408,
   "maxBytes": 12582912,
+  "bannedTracks": [
+    {
+      "file": "bgm_nbe_tension_a.mp3",
+      "title": "Final Step",
+      "artist": "Rafael Krux (FreePD CC0)",
+      "reason": "Permanently banned (v5.2 / EP21 00:59-01:58): bombastic war-movie trailer percussion clashes with NBE bright editorial tone."
+    },
+    {
+      "file": "bgm_nbe_tension_b.mp3",
+      "title": "Asking Questions",
+      "artist": "Rafael Krux (FreePD CC0)",
+      "reason": "Permanently banned (v5.2 / EP21 06:49-08:15): dark melancholic true-crime piano/strings clash with NBE bright editorial tone."
+    }
+  ],
   "tracks": [
     {
       "id": "nbe_forensic_a",
@@ -67,38 +81,6 @@
       "license": "CC0 1.0 Universal (Public Domain Dedication \u2014 https://creativecommons.org/publicdomain/zero/1.0/)",
       "sourceUrlOrGenerator": "https://raw.githubusercontent.com/SoundSafari/CC0-1.0-Music/main/freepd.com/Funky%20Energy%20Loop.mp3",
       "sha256": "8505363aa2c9c084453627d059887957eb4f6e1f93dd4f32d80e4a0a73b364d7"
-    },
-    {
-      "id": "nbe_tension_a",
-      "file": "bgm_nbe_tension_a.mp3",
-      "mood": "ledger_tension",
-      "variant": "a",
-      "title": "Final Step",
-      "artist": "Rafael Krux (FreePD CC0)",
-      "bpm": 120,
-      "durationSec": 86.0,
-      "integratedLufs": -16.4,
-      "lraLu": 3.8,
-      "bytes": 1377068,
-      "license": "CC0 1.0 Universal (Public Domain Dedication \u2014 https://creativecommons.org/publicdomain/zero/1.0/)",
-      "sourceUrlOrGenerator": "https://raw.githubusercontent.com/SoundSafari/CC0-1.0-Music/main/freepd.com/Final%20Step.mp3",
-      "sha256": "82d52f9ef8e4106e1e3dea8a6c6dc6dad522fc667672e74d3bc395b9f006101c"
-    },
-    {
-      "id": "nbe_tension_b",
-      "file": "bgm_nbe_tension_b.mp3",
-      "mood": "ledger_tension",
-      "variant": "b",
-      "title": "Asking Questions",
-      "artist": "Rafael Krux (FreePD CC0)",
-      "bpm": 104,
-      "durationSec": 86.0,
-      "integratedLufs": -16.4,
-      "lraLu": 3.2,
-      "bytes": 1377068,
-      "license": "CC0 1.0 Universal (Public Domain Dedication \u2014 https://creativecommons.org/publicdomain/zero/1.0/)",
-      "sourceUrlOrGenerator": "https://raw.githubusercontent.com/SoundSafari/CC0-1.0-Music/main/freepd.com/Asking%20Questions.mp3",
-      "sha256": "0aa943d90eee24120cf23d572f5decc6003f3fb60e40e73d8b713226c5ef92c8"
     },
     {
       "id": "nbe_payoff_a",

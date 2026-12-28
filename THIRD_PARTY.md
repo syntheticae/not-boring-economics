@@ -83,10 +83,9 @@ All cherry-picked files below were cloned to scratch, inspected (commit SHA, lic
 
 ## 7. FreePD CC0 1.0 Studio Music Bank (`public/audio/nbe_studio/`)
 
-- **Source:** FreePD.com CC0 1.0 Universal Public Domain catalog (mirrored via `SoundSafari/CC0-1.0-Music` and Internet Archive `abook-music-freepd-cc0`), built deterministically by `scripts/build_nbe_music_bank.py`.
+- **Source:** FreePD.com CC0 1.0 Universal Public Domain catalog (mirrored via `SoundSafari/CC0-1.0-Music` and Internet Archive `abook-music-freepd-cc0`), built deterministically by `scripts/build_nbe_music_bank.py` (v5.2).
 - **License:** CC0 1.0 Universal Public Domain Dedication (`https://creativecommons.org/publicdomain/zero/1.0/`) — zero attribution required, zero Content ID, 100% public-repo safe.
-- **Tracks (8 total, `<= 12 MB`, exact `-16.0 LUFS`, 0% overlap with Blueprint Earth):**
+- **Tracks (6 total, `8.26 MB <= 12 MB`, exact `-16.0 LUFS`, 0% overlap with Blueprint Earth; dramatic tension tracks permanently deleted & banned in v5.2):**
   - `forensic_groove`: *Gotta Keep On Movin* (Bryan Teoh), *Beat One* (Kevin MacLeod)
   - `market_pulse`: *Funkeriffic* (Kevin MacLeod), *Funky Energy Loop* (Kevin MacLeod)
-  - `ledger_tension`: *Final Step* (Rafael Krux), *Asking Questions* (Rafael Krux)
   - `payoff_lift`: *3 am West End* (Kevin MacLeod), *Groovin* (Brian Boyko)

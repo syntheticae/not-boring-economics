@@ -204,6 +204,27 @@ class TestNbeV51ScriptCraftAndTempo(unittest.TestCase):
         finally:
             lint_mod.ROOT_DIR = orig_root
 
+    def test_v52_duplicate_short_opener_stem_and_mobile_title_warning(self) -> None:
+        chs, vts, titles = _make_clean_ep21_scripts()
+        # Both Shorts open with identical 2-word stem "If you" in fixture -> EP22+ strict catches it!
+        errs_ep22, warns_ep22, _ = craft.audit_script_spec(
+            chs, vts, titles, strict=True, min_hook_score=65,
+            episode_title="You Can't Buy a Kidney. So Economists Built a $0 Fix",
+            enforce_unique_short_stems=True,
+        )
+        self.assertTrue(any("identical 2-word opener stem" in e for e in errs_ep22), errs_ep22)
+        self.assertTrue(any("40-char mobile" in w for w in warns_ep22), warns_ep22)
+
+        # On EP21 (enforce_unique_short_stems=False), identical stem is warning-only, and <=44c title clears warning
+        errs_ep21, warns_ep21, _ = craft.audit_script_spec(
+            chs, vts, titles, strict=True, min_hook_score=65,
+            episode_title="You Can't Buy a Kidney — The $0 Fix",
+            enforce_unique_short_stems=False,
+        )
+        self.assertEqual(errs_ep21, [], f"Expected EP21 stem warning-only, got errors: {errs_ep21}")
+        self.assertTrue(any("identical 2-word opener stem" in w for w in warns_ep21), warns_ep21)
+        self.assertFalse(any("40-char mobile" in w for w in warns_ep21), warns_ep21)
+
 
 if __name__ == "__main__":
     unittest.main()

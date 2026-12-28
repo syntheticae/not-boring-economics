@@ -1,0 +1,24 @@
+# Not Boring Economics — Promoted Component Catalog (`src/components/nbe/`, EP05–EP21)
+
+Every component below graduated via Gate B `PROMOTE`, obeys zero-2D-gold and zero-cyanotype-blue guardrails, and supports both 16:9 and `compact` 9:16 `SAFE_9X16` layouts. Reuse from this catalog (and `data/asset_vault.json`) before building new boards.
+
+| Component | Source Ep / Score | Best Economic Story Fit |
+| :--- | :--- | :--- |
+| `PerforatedStubTeardown.tsx` | EP05 (`92/100`) | Hidden fee/breakdown tear-open (tickets, receipts, boarding passes) |
+| `PriceTagFlipCompare.tsx` | EP06 (`91/100`) | Retail price tag vs service receipt divergence (inflation, markup, Baumol) |
+| `EndorsedChequeChain.tsx` | EP07 (`89/100`) | 3-card cheque/IOU endorsement clearing chain (shadow money, credit) |
+| `PaperVsCashReconciler.tsx` | EP08 (`94/100`) | Paper GAAP Profit vs Real Cash Flow reconciliation (CapEx/FCF divergence) |
+| `DoctrineAuditDossier.tsx` | EP09 (`94/100`) | Historical treatise/statute leaf vs modern 10-K / empirical audit ledger |
+| `StampScripDecayCard.tsx` | EP10 (`96/100`) | Decaying face-value banknote + 12-period relief stamp grid (demurrage, debasement, breakage) |
+| `FranchiseFeeSplitCard.tsx` | EP11 (`93/100`) | Asset-light brand franchisor vs asset-heavy operator split (franchises, take rates, licensing) |
+| `EscalationBidLadder.tsx` | EP12 (`95/100`) | 2-player all-pay escalation / sunk-cost ladder (price wars, spectrum auctions, tariffs) |
+| `DualPriceStickerTicker.tsx` | EP13 (`95/100`) | Volatile multi-layer price-gun stack vs dead-still anchor unit (hyperinflation, FX, shrinkflation) |
+| `MarketplaceFloatSiphonCard.tsx` | EP14 (`95/100`) | Checkout split -> `roughjs` siphon conduit -> captive reserve/float vault (insurance/escrow float) |
+| `CommodityBarterRateBoard.tsx` | EP15 (`95/100`) | Base commodity monetary specimen -> informal 4-row exchange board (commodity money, PPP) |
+| `HotellingLineArena.tsx` | EP16 (`96/100`) | 2-stage linear spatial duopoly equilibrium (1/4 & 3/4 optimal vs 1/2 Nash clustering) |
+| `RazorBladeLockInBoard.tsx` | EP17 (`97/100`) | Subsidized hardware loss-leader bait -> recurring Fintech/SaaS cohort harvest |
+| `PositionalScarcityBoard.tsx` | EP18 (`95/100`) | Zero-elasticity supply bottleneck -> 4-mechanism non-price rationing matrix |
+| `SeigniorageFloorLedger.tsx` | EP19 (`95/100`) | Fiat-to-commodity print-cost squeeze -> crowd-capped marginal-cost floor equilibrium |
+| `AssetCapCeilingBoard.tsx` | EP20 (`95/100`) | Hard regulatory ceiling bar chart -> ranked uncapped peer compounding divergence |
+| `MatchingChainBoard.tsx` | EP21 (`96/100`) | Barter deadlock (`$0` ban) -> 4-node sequential altruistic domino matching chain |
+| `DioramaEditorialLayer.tsx` | v5.2 (Core Kit) | Reusable 3D overlay stage: subtle ledger grid, timed `Caveat` spidol arrows, `roughjs` markers, 3D cutout stickers, floating mini-chart, slamming stamp |

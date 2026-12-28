@@ -49,7 +49,7 @@ export const brollDurationFrames = 1034;
 const GLOBAL_KPD_PINS = [
   { name: "Canada", lon: -96.8, lat: 56.1, tag: "NATIONAL KPD", isRed: false, revealFrame: 4, labelSide: "top" as const },
   { name: "New York & Boston", lon: -74.0, lat: 40.7, tag: "SCHOOLS · NRMP · NKR", isRed: true, revealFrame: 10, labelSide: "bottom" as const },
-  { name: "United Kingdom", lon: -1.5, lat: 53.0, tag: "UK LIVING SHARING", isRed: false, revealFrame: 16, labelSide: "left" as const },
+  { name: "United Kingdom", lon: -1.5, lat: 53.0, tag: "UK LIVING SHARING", isRed: false, revealFrame: 16, labelSide: "bottom" as const },
   { name: "Netherlands", lon: 5.3, lat: 52.1, tag: "NATIONAL KPD PIONEER", isRed: true, revealFrame: 22, labelSide: "right" as const },
   { name: "Australia", lon: 138.6, lat: -30.5, tag: "ANZKX EXCHANGE", isRed: true, revealFrame: 28, labelSide: "left" as const },
 ];
@@ -72,6 +72,7 @@ export const Ep21Ch07PriceFreeMarkets: React.FC = () => {
       <CinemaAudioBedNBE
         voSrc={CH07.voSrc}
         bgmSrc={CH07.bgmSrc}
+        bgmMode="master"
         totalFrames={CH07.durationFrames}
         bgmIntroVol={0.34}
         bgmUnderVoVol={0.28}

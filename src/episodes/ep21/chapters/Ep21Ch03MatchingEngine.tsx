@@ -60,6 +60,7 @@ export const Ep21Ch03MatchingEngine: React.FC = () => {
       <CinemaAudioBedNBE
         voSrc={CH03.voSrc}
         bgmSrc={CH03.bgmSrc}
+        bgmMode="master"
         totalFrames={CH03.durationFrames}
         bgmIntroVol={0.34}
         bgmUnderVoVol={0.28}
@@ -376,23 +377,25 @@ export const Ep21Ch03MatchingEngine: React.FC = () => {
         </SplitFootageDesk>
       </Sequence>
 
-      {/* EP21 1 SCOPED INNOVATION BET: MatchingChainBoard (16:9 Flagship Exhibit across S3[1] + S3[2]) */}
-      <Sequence from={B3.startFrame + S3[1].startFrame} durationInFrames={S3[1].durationFrames}>
+      {/* EP21 1 SCOPED INNOVATION BET: MatchingChainBoard (seamless 16:9 Flagship Exhibit across S3[1] + S3[2]) */}
+      <Sequence from={B3.startFrame + S3[1].startFrame} durationInFrames={S3[1].durationFrames + S3[2].durationFrames}>
         <BeatTransitionWrap kind="paperTear" durationFrames={14}>
           <GraphPaperDesk surface="cream">
-            <div style={{ position: "absolute", left: 88, top: 108 }}>
-              <MatchingChainBoard startFrame={-12} stampFrame={44} width={1744} />
-            </div>
+            <MotionHold seed={321}>
+              <div style={{ position: "absolute", left: 88, top: 108 }}>
+                <MatchingChainBoard startFrame={-12} stampFrame={44} width={1744} />
+              </div>
+              <ContrastPenTag
+                text="Receive compatible match FIRST → pay chain forward later!"
+                left={96}
+                bottom={34}
+                fontSize={34}
+                tone="red"
+                startFrame={S3[1].durationFrames + 8}
+              />
+            </MotionHold>
           </GraphPaperDesk>
         </BeatTransitionWrap>
-      </Sequence>
-
-      <Sequence from={B3.startFrame + S3[2].startFrame} durationInFrames={S3[2].durationFrames}>
-        <GraphPaperDesk surface="cream">
-          <div style={{ position: "absolute", left: 88, top: 108 }}>
-            <MatchingChainBoard startFrame={-(12 + S3[1].durationFrames)} stampFrame={44 - S3[1].durationFrames} width={1744} />
-          </div>
-        </GraphPaperDesk>
       </Sequence>
 
       <Sequence from={B3.startFrame + S3[3].startFrame} durationInFrames={S3[3].durationFrames}>

@@ -32,6 +32,9 @@ export interface CinemaAudioBedNBEProps {
   bgmIntroVol?: number;
   bgmUnderVoVol?: number;
   bgmOutroVol?: number;
+  /** "embedded" (default, used on 9:16 Shorts & legacy EP01-EP20) plays BGM in Remotion;
+   *  "master" (v5.2 16:9 chapters) emits dry VO+SFX so master_v5_singlepass.py lays down continuous zero-seam BGM. */
+  bgmMode?: "embedded" | "master";
   ambienceSrc?: string;
   ambienceVol?: number;
 }
@@ -55,6 +58,7 @@ export const CinemaAudioBedNBE: React.FC<CinemaAudioBedNBEProps> = ({
   bgmIntroVol = 0.36,
   bgmUnderVoVol = 0.28,
   bgmOutroVol = 0.34,
+  bgmMode = "embedded",
   ambienceSrc,
   ambienceVol = 0.04,
 }) => {
@@ -118,7 +122,7 @@ export const CinemaAudioBedNBE: React.FC<CinemaAudioBedNBEProps> = ({
   return (
     <>
       <Audio src={staticFile(voSrc)} volume={voVolume} />
-      <Audio src={staticFile(bgmSrc)} volume={finalBgmVol} loop />
+      {bgmMode !== "master" && <Audio src={staticFile(bgmSrc)} volume={finalBgmVol} loop />}
       {ambienceSrc && <Audio src={staticFile(ambienceSrc)} volume={ambienceVol * dipMult} loop />}
       {sfxCues.map((cue, idx) => (
         <Sequence

@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
-"""Not Boring Economics v5 — $0 Real Instrumental Studio Music Bank Builder.
+"""Not Boring Economics v5.2 — $0 Real Instrumental Studio Music Bank Builder.
 
-Builds the 8-track (2 distinct A/B tracks x 4 investigative-economics moods) CC0 1.0
+Builds the 6-track (2 distinct A/B tracks x 3 bright editorial-economics moods) CC0 1.0
 studio instrumental bank in `public/audio/nbe_studio/` with vocal-pocket mastering EQ
 (-3 dB @ 1.6 kHz, -16 LUFS, 48 kHz stereo 128 kbps MP3, <= 12 MB total, stripped tags)
-and SHA-256 `manifest.json` (`version: "v5"`).
+and SHA-256 `manifest.json` (`version: "v5.2"`).
 
-All 8 tracks are 100% distinct from Blueprint Earth's `bpe_workshop` bank so the two
-channels maintain unmistakable sonic identities while staying 100% public-repo & YPP safe.
+Permanently bans dramatic/thriller/sad orchestral tracks (`Final Step` / `Asking Questions`)
+that clash with NBE's bright editorial tone. All 6 tracks are 100% distinct from Blueprint
+Earth's `bpe_workshop` bank so the two channels maintain unmistakable sonic identities.
 """
 
 from __future__ import annotations
@@ -28,7 +29,30 @@ BANK_DIR = ROOT_DIR / "public" / "audio" / "nbe_studio"
 MANIFEST_PATH = BANK_DIR / "manifest.json"
 USER_AGENT = "NotBoringEconomicsMusicBank/5.0 (+https://youtube.com/@NotBoringEconomics)"
 CC0_LICENSE = "CC0 1.0 Universal (Public Domain Dedication — https://creativecommons.org/publicdomain/zero/1.0/)"
-MAX_BANK_BYTES = 12 * 1024 * 1024  # 12 MB public-repo budget for all 8 tracks
+MAX_BANK_BYTES = 12 * 1024 * 1024  # 12 MB public-repo budget
+
+BANNED_NBE_BGM_FILES: tuple[str, ...] = (
+    "bgm_nbe_tension_a.mp3",
+    "bgm_nbe_tension_b.mp3",
+)
+BANNED_NBE_BGM_TITLES: tuple[str, ...] = (
+    "Final Step",
+    "Asking Questions",
+)
+BANNED_TRACKS_MANIFEST: list[dict[str, str]] = [
+    {
+        "file": "bgm_nbe_tension_a.mp3",
+        "title": "Final Step",
+        "artist": "Rafael Krux (FreePD CC0)",
+        "reason": "Permanently banned (v5.2 / EP21 00:59-01:58): bombastic war-movie trailer percussion clashes with NBE bright editorial tone.",
+    },
+    {
+        "file": "bgm_nbe_tension_b.mp3",
+        "title": "Asking Questions",
+        "artist": "Rafael Krux (FreePD CC0)",
+        "reason": "Permanently banned (v5.2 / EP21 06:49-08:15): dark melancholic true-crime piano/strings clash with NBE bright editorial tone.",
+    },
+]
 
 CURATED_NBE_CC0_SLOTS: list[dict[str, Any]] = [
     {
@@ -73,28 +97,6 @@ CURATED_NBE_CC0_SLOTS: list[dict[str, Any]] = [
         "title": "Funky Energy Loop",
         "artist": "Kevin MacLeod (FreePD CC0)",
         "bpm": 118,
-        "startSec": 4.0,
-    },
-    {
-        "id": "nbe_tension_a",
-        "file": "bgm_nbe_tension_a.mp3",
-        "mood": "ledger_tension",
-        "variant": "a",
-        "sourceName": "Final Step.mp3",
-        "title": "Final Step",
-        "artist": "Rafael Krux (FreePD CC0)",
-        "bpm": 120,
-        "startSec": 4.0,
-    },
-    {
-        "id": "nbe_tension_b",
-        "file": "bgm_nbe_tension_b.mp3",
-        "mood": "ledger_tension",
-        "variant": "b",
-        "sourceName": "Asking Questions.mp3",
-        "title": "Asking Questions",
-        "artist": "Rafael Krux (FreePD CC0)",
-        "bpm": 104,
         "startSec": 4.0,
     },
     {
@@ -289,10 +291,11 @@ def build_nbe_cc0_bank(
         raise RuntimeError(f"NBE studio bank exceeded {MAX_BANK_BYTES} bytes cap ({total_bytes} bytes)")
 
     manifest = {
-        "version": "v5",
+        "version": "v5.2",
         "sourceMode": "cc0-curated",
         "totalBytes": total_bytes,
         "maxBytes": MAX_BANK_BYTES,
+        "bannedTracks": BANNED_TRACKS_MANIFEST,
         "tracks": tracks,
     }
     (bank_dir / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")

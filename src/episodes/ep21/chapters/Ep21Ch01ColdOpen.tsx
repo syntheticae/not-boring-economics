@@ -151,6 +151,7 @@ export const Ep21Ch01ColdOpen: React.FC = () => {
       <CinemaAudioBedNBE
         voSrc={CH01.voSrc}
         bgmSrc={CH01.bgmSrc}
+        bgmMode="master"
         totalFrames={CH01.durationFrames}
         bgmIntroVol={0.36}
         bgmUnderVoVol={0.28}

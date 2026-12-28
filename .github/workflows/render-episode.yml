@@ -88,6 +88,15 @@ jobs:
         with:
           node-version: "22"
           cache: "npm"
+      - name: Auto-restore archived B-roll if vaulted (re-render support)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          BROLL_DIR="public/media/${{ inputs.episode }}/broll"
+          if [ -f "$BROLL_DIR/vault_manifest.json" ] && [ -z "$(ls -A "$BROLL_DIR"/*.mp4 2>/dev/null)" ]; then
+            echo "Restoring archived B-roll from asset-vault-${{ inputs.episode }}..."
+            python3 scripts/archive_episode_media.py restore --episode "${{ inputs.episode }}"
+          fi
       - name: Public-repo zero-leak preflight audit
         run: node scripts/preflight-public-repo.js
       - run: npm ci
@@ -181,6 +190,8 @@ jobs:
           sparse-checkout: |
             scripts/master_v5_singlepass.py
             scripts/artifact-crypto.js
+            public/audio/nbe_studio
+            src/data/${{ inputs.episode }}_timeline.json
       - uses: actions/setup-node@v7
         with:
           node-version: "22"
@@ -221,13 +232,25 @@ jobs:
           ch_files = [str(chunks / f"{c}_raw.mp4") for c in chs]
           out_name = f"{ep_cap}_Master_16x9.mp4" if len(chs) > 1 else f"{chs[0]}_CloudSmoke_16x9.mp4"
           out_mp4 = work_dir / out_name
-          master_out = subprocess.check_output([
+          master_cmd = [
               sys.executable, "scripts/master_v5_singlepass.py",
               "--inputs", *ch_files,
               "--output", str(out_mp4),
               "--preset", "youtube",
               "--x264-preset", "superfast",
-          ], text=True)
+          ]
+          tl_path = Path(f"src/data/{ep}_timeline.json")
+          ep_num = int(ep.replace("ep", "")) if ep.startswith("ep") and ep[2:].isdigit() else 0
+          if ep_num >= 21 and not tl_path.exists():
+              raise SystemExit(
+                  f"ERROR: Missing {tl_path} required for NBE v5.2 master-level BGM synthesis on {ep}. "
+                  "Refusing to emit a silent BGM master."
+              )
+          if tl_path.exists():
+              tl_doc = json.loads(tl_path.read_text(encoding="utf-8"))
+              if tl_doc.get("bgmMode") == "master" or ep_num >= 21:
+                  master_cmd.extend(["--bgm-timeline", str(tl_path), "--bgm-root", "public"])
+          master_out = subprocess.check_output(master_cmd, text=True)
           print(master_out, end="" if master_out.endswith("\n") else "\n")
           ln = {}
           try:

@@ -16,6 +16,7 @@ const V5_FILES = [
   "StagedMarkerLineChart.tsx",
   "SplitFlapCounterNBE.tsx",
   "CinemaAudioBedNBE.tsx",
+  "DioramaEditorialLayer.tsx",
 ];
 
 const BPE_TRACK_TITLES = new Set([
@@ -69,44 +70,51 @@ test("VerticalEditorialKit exports staggered VerticalForensicSlab obeying zero-2
   assert.equal(/#(0e2a4d|1456a6|1a67b8)\b/i.test(src), false, "VerticalEditorialKit must not leak Blueprint Earth cyanotype blue");
 });
 
-test("CinemaAudioBedNBE raises default bgmUnderVoVol to calibrated 0.25-0.30 band, loops BGM, and supports pauseBloomWindows", () => {
+test("CinemaAudioBedNBE raises default bgmUnderVoVol to calibrated 0.25-0.30 band, supports bgmMode='master' dry chapters, loops BGM, and supports pauseBloomWindows", () => {
   const src = fs.readFileSync(path.join(NBE_DIR, "CinemaAudioBedNBE.tsx"), "utf-8");
   const m = src.match(/bgmUnderVoVol\s*=\s*([0-9.]+)/);
   assert.ok(m, "CinemaAudioBedNBE must define default bgmUnderVoVol");
   assert.ok(Number(m[1]) >= 0.24 && Number(m[1]) <= 0.32, `Expected default bgmUnderVoVol in [0.24, 0.32], got ${m[1]}`);
   assert.ok(src.includes("pauseBloomWindows"), "CinemaAudioBedNBE must support pauseBloomWindows");
-  assert.ok(/<Audio\s+src=\{staticFile\(bgmSrc\)\}[^>]*\bloop\b/.test(src), "CinemaAudioBedNBE must loop bgmSrc");
+  assert.ok(src.includes('bgmMode = "embedded"') && src.includes('bgmMode !== "master"'), "CinemaAudioBedNBE must support bgmMode='master' to emit dry VO+SFX for seamless master BGM mixing");
+  assert.ok(/<Audio\s+src=\{staticFile\(bgmSrc\)\}[^>]*\bloop\b/.test(src), "CinemaAudioBedNBE must loop bgmSrc when embedded");
 });
 
-test("public/audio/nbe_studio/manifest.json contains 8 CC0 1.0 studio tracks <= 12 MB with 0% overlap against Blueprint Earth", () => {
+test("public/audio/nbe_studio/manifest.json contains 6 clean CC0 1.0 studio tracks <= 12 MB with dramatic tracks permanently banned", () => {
   assert.ok(fs.existsSync(STUDIO_MANIFEST), "Missing public/audio/nbe_studio/manifest.json");
   const man = JSON.parse(fs.readFileSync(STUDIO_MANIFEST, "utf-8"));
-  assert.equal(man.version, "v5");
-  assert.equal(man.tracks.length, 8, "Expected 8 studio tracks (4 moods x A/B)");
+  assert.equal(man.version, "v5.2");
+  assert.equal(man.tracks.length, 6, "Expected 6 clean studio tracks (3 bright editorial moods x A/B)");
   assert.ok(man.totalBytes <= 12 * 1024 * 1024, `Studio bank ${man.totalBytes} bytes exceeds 12 MB cap`);
   const moods = new Set(man.tracks.map((t) => t.mood));
-  for (const mood of ["forensic_groove", "market_pulse", "ledger_tension", "payoff_lift"]) {
+  for (const mood of ["forensic_groove", "market_pulse", "payoff_lift"]) {
     assert.ok(moods.has(mood), `Missing NBE studio mood ${mood}`);
+  }
+  assert.equal(moods.has("ledger_tension"), false, "Dramatic ledger_tension mood must be permanently banned");
+  for (const banned of ["bgm_nbe_tension_a.mp3", "bgm_nbe_tension_b.mp3"]) {
+    assert.equal(fs.existsSync(path.join(ROOT, "public", "audio", "nbe_studio", banned)), false, `Banned track ${banned} must not exist on disk`);
   }
   for (const t of man.tracks) {
     assert.ok(String(t.license).includes("CC0 1.0"), `Track ${t.id} must be CC0 1.0`);
     assert.equal(BPE_TRACK_TITLES.has(t.title), false, `Track ${t.title} must not overlap with Blueprint Earth`);
+    assert.equal(["Final Step", "Asking Questions"].includes(t.title), false, `Banned dramatic title ${t.title} leaked`);
     assert.ok(fs.existsSync(path.join(ROOT, "public", "audio", "nbe_studio", t.file)), `Missing MP3 ${t.file}`);
   }
 });
 
-test("next-remote-prompt.js emits clean plain-text English v5.1 episode & general prompts with zero markdown symbols", () => {
+test("next-remote-prompt.js emits clean plain-text English v5.2 episode & general prompts with zero markdown symbols", () => {
   const { prompt } = buildNextPrompt(ROOT);
   const general = buildGeneralPrompt();
   for (const [name, text] of [
     ["episode", prompt],
     ["general", general],
   ]) {
-    assert.ok(text.includes("Not Boring Economics") && text.includes("v5.1"), `${name} prompt must reference NBE v5.1`);
+    assert.ok(text.includes("Not Boring Economics") && text.includes("v5.2"), `${name} prompt must reference NBE v5.2`);
     assert.ok(text.includes("nbe-scriptwriter") && text.includes("nbe-script-reviewer") && text.includes("Gate S"), `${name} prompt must reference Gate S script skills`);
     assert.ok(text.includes("190 to 200") && text.includes("178 to 188"), `${name} prompt must reference locked Long vs breathable Shorts tempo`);
-    assert.ok(text.includes("public/audio/nbe_studio/") && text.includes("0.28"), `${name} prompt must reference v5 audio bank & level`);
-    assert.ok(text.includes("BrollStickerPopupNBE") && text.includes("ForensicMapCanvas") && text.includes("VerticalForensicSlab"), `${name} prompt must reference v5.1 components`);
+    assert.ok(text.includes("public/audio/nbe_studio/") && text.includes("0.28") && text.includes('bgmMode="master"'), `${name} prompt must reference v5.2 master continuous audio & level`);
+    assert.ok(text.includes("DioramaEditorialLayer") && text.includes("BrollStickerPopupNBE") && text.includes("ForensicMapCanvas") && text.includes("VerticalForensicSlab"), `${name} prompt must reference v5.2 components`);
+    assert.equal(text.includes("ledger_tension"), false, `${name} prompt must never reference banned ledger_tension mood`);
     assert.equal(text.includes("**"), false, `${name} prompt must contain zero ** markdown symbols`);
     assert.equal(text.includes("##"), false, `${name} prompt must contain zero ## markdown headings`);
     assert.equal(text.includes("`"), false, `${name} prompt must contain zero backticks`);
@@ -114,8 +122,24 @@ test("next-remote-prompt.js emits clean plain-text English v5.1 episode & genera
   assert.equal(/\bEP20\b|\bep20\b|\bEP19\b|\bep19\b|\bEP18\b|\bep18\b/.test(general), false, "general prompt must be episode-agnostic (no hardcoded EP18/EP19/EP20)");
 });
 
-test("render-episode.yml sparse-checkout includes public/audio/nbe_studio for both bundle and render-matrix jobs", () => {
+test("DioramaEditorialLayer provides kinetic 3D editorial overlays and SwapChainDiorama integrates it cleanly without episode-specific leaks", () => {
+  const layerPath = path.join(NBE_DIR, "DioramaEditorialLayer.tsx");
+  assert.ok(fs.existsSync(layerPath), "Missing src/components/nbe/DioramaEditorialLayer.tsx");
+  const layerSrc = fs.readFileSync(layerPath, "utf-8");
+  for (const token of ["export const DioramaEditorialLayer", "showLedgerGrid", "notes", "markers", "stickers", "miniChart", "stamp"]) {
+    assert.ok(layerSrc.includes(token), `DioramaEditorialLayer must support ${token}`);
+  }
+  const dioSrc = fs.readFileSync(path.join(NBE_DIR, "SwapChainDiorama.tsx"), "utf-8");
+  assert.ok(dioSrc.includes("DioramaEditorialLayer"), "SwapChainDiorama must mount DioramaEditorialLayer");
+  assert.ok(dioSrc.includes("BlockedAttemptStream"), "SwapChainDiorama DeadlockScene must include BlockedAttemptStream mid-beat physics");
+  assert.ok(dioSrc.includes("editorialLayer?:"), "SwapChainDiorama must accept optional editorialLayer props");
+  assert.equal(dioSrc.includes("media/ep21/"), false, "Shared SwapChainDiorama must never hardcode media/ep21/ paths");
+});
+
+test("render-episode.yml sparse-checkout includes public/audio/nbe_studio across bundle, render-matrix, and master-16x9 with --bgm-timeline and vault auto-restore", () => {
   const wf = fs.readFileSync(path.join(ROOT, ".github", "workflows", "render-episode.yml"), "utf-8");
   const matches = wf.match(/public\/audio\/nbe_studio/g) || [];
-  assert.ok(matches.length >= 2, `Expected public/audio/nbe_studio in >= 2 sparse-checkout blocks, found ${matches.length}`);
+  assert.ok(matches.length >= 3, `Expected public/audio/nbe_studio in >= 3 sparse-checkout blocks (bundle, render-matrix, master-16x9), found ${matches.length}`);
+  assert.ok(wf.includes("--bgm-timeline"), "master-16x9 must pass --bgm-timeline to master_v5_singlepass.py");
+  assert.ok(wf.includes("archive_episode_media.py") && wf.includes("vault_manifest.json"), "render-episode.yml must auto-restore archived B-roll from asset-vault when re-rendering vaulted episodes");
 });

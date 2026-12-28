@@ -6,6 +6,7 @@ import { Easing, interpolate, spring, useCurrentFrame, useVideoConfig } from "re
 import * as THREE from "three";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import { NBE_COLORS, NBE_FONTS } from "../../design/tokens";
+import { DioramaEditorialLayer, type DioramaEditorialLayerProps } from "./DioramaEditorialLayer";
 
 export type SwapChainDioramaMode = "deadlock" | "domino_chain";
 
@@ -23,6 +24,8 @@ export interface SwapChainDioramaProps {
   sweepDurationFrames?: number;
   zoomScale?: number;
   showCallouts?: boolean;
+  showLedgerGrid?: boolean;
+  editorialLayer?: Omit<DioramaEditorialLayerProps, "width" | "height" | "localFrame">;
 }
 
 const TARGET_DEADLOCK: [number, number, number] = [0.0, 2.05, 0.0];
@@ -62,25 +65,26 @@ const SceneRendererSetup3D: React.FC<{ exposure?: number; envIntensity?: number 
 
 function computeCamera(localFrame: number, totalFrames: number, mode: SwapChainDioramaMode) {
   const t = Math.max(0, Math.min(1, localFrame / Math.max(1, totalFrames)));
-  const s1 = Easing.out(Easing.cubic)(Math.min(1, t / 0.45));
-  const s2 = Easing.inOut(Easing.sin)(Math.max(0, (t - 0.45) / 0.55));
+  const s1 = Easing.out(Easing.cubic)(Math.min(1, t / 0.35));
+  const s2 = Easing.inOut(Easing.sin)(Math.max(0, Math.min(1, (t - 0.35) / 0.35)));
+  const s3 = Easing.inOut(Easing.cubic)(Math.max(0, (t - 0.70) / 0.30));
   if (mode === "domino_chain") {
     return {
       pos: [
-        interpolate(s1, [0, 1], [13.5, 11.8]) + interpolate(s2, [0, 1], [0, -1.0]),
-        interpolate(s1, [0, 1], [9.4, 8.6]) + interpolate(s2, [0, 1], [0, -0.35]),
-        interpolate(s1, [0, 1], [16.4, 14.9]) + interpolate(s2, [0, 1], [0, -0.8]),
+        interpolate(s1, [0, 1], [13.8, 11.4]) + interpolate(s2, [0, 1], [0, -1.6]) + interpolate(s3, [0, 1], [0, 0.8]),
+        interpolate(s1, [0, 1], [9.6, 8.2]) + interpolate(s2, [0, 1], [0, -0.55]) + interpolate(s3, [0, 1], [0, 0.35]),
+        interpolate(s1, [0, 1], [16.8, 14.5]) + interpolate(s2, [0, 1], [0, -1.1]) + interpolate(s3, [0, 1], [0, 0.7]),
       ] as [number, number, number],
-      zoom: interpolate(s1, [0, 1], [67, 73]) + interpolate(s2, [0, 1], [0, 3]),
+      zoom: interpolate(s1, [0, 1], [65, 74]) + interpolate(s2, [0, 1], [0, 4]) + interpolate(s3, [0, 1], [0, -2]),
     };
   }
   return {
     pos: [
-      interpolate(s1, [0, 1], [13.4, 12.1]) + interpolate(s2, [0, 1], [0, -0.8]),
-      interpolate(s1, [0, 1], [9.2, 8.4]) + interpolate(s2, [0, 1], [0, -0.3]),
-      interpolate(s1, [0, 1], [16.2, 14.8]) + interpolate(s2, [0, 1], [0, -0.7]),
+      interpolate(s1, [0, 1], [13.6, 11.6]) + interpolate(s2, [0, 1], [0, -1.4]) + interpolate(s3, [0, 1], [0, 0.9]),
+      interpolate(s1, [0, 1], [9.4, 8.1]) + interpolate(s2, [0, 1], [0, -0.5]) + interpolate(s3, [0, 1], [0, 0.4]),
+      interpolate(s1, [0, 1], [16.5, 14.4]) + interpolate(s2, [0, 1], [0, -1.0]) + interpolate(s3, [0, 1], [0, 0.6]),
     ] as [number, number, number],
-    zoom: interpolate(s1, [0, 1], [68, 74]) + interpolate(s2, [0, 1], [0, 3]),
+    zoom: interpolate(s1, [0, 1], [66, 75]) + interpolate(s2, [0, 1], [0, 4]) + interpolate(s3, [0, 1], [0, -3]),
   };
 }
 
@@ -181,6 +185,71 @@ const CourierCubeStream: React.FC<{
   );
 };
 
+/** Mid-beat 3D physics: attempted swap parcels launch from both households and physically rebound off the $0 barrier. */
+const BlockedAttemptStream: React.FC<{ localFrame: number }> = ({ localFrame }) => {
+  const cycle = 68;
+  const f = Math.max(0, localFrame - 18) % cycle;
+  const active = localFrame >= 18;
+  if (!active) return null;
+
+  // 0..24: approach wall, 24..34: impact recoil, 34..54: bounce back, 54..68: pause/reset
+  const u =
+    f < 24
+      ? Easing.in(Easing.cubic)(f / 24)
+      : f < 54
+        ? 1 - Easing.out(Easing.cubic)((f - 24) / 30)
+        : 0;
+  const hitPulse = f >= 22 && f <= 38 ? Math.sin(((f - 22) / 16) * Math.PI) : 0;
+  const arcY = 1.85 + Math.sin(u * Math.PI) * 0.72;
+  const leftX = interpolate(u, [0, 1], [-2.75, -0.62]);
+  const rightX = interpolate(u, [0, 1], [2.75, 0.62]);
+  const tilt = (f >= 24 && f < 44 ? -0.32 : 0.14) * u;
+
+  return (
+    <group>
+      {/* Left Pair A attempted parcel */}
+      <group position={[leftX, arcY, 0.55]} rotation={[0, u * 0.4, -tilt]}>
+        <mesh castShadow>
+          <boxGeometry args={[0.52, 0.36, 0.42]} />
+          <meshStandardMaterial color="#FFFFFF" roughness={0.36} metalness={0.08} />
+          <Edges color="#181A1F" />
+        </mesh>
+        <mesh position={[0, 0.19, 0]}>
+          <boxGeometry args={[0.54, 0.06, 0.12]} />
+          <meshStandardMaterial color="#D7261E" roughness={0.4} />
+        </mesh>
+      </group>
+
+      {/* Right Pair B attempted parcel */}
+      <group position={[rightX, arcY, -0.05]} rotation={[0, -u * 0.4, tilt]}>
+        <mesh castShadow>
+          <boxGeometry args={[0.52, 0.36, 0.42]} />
+          <meshStandardMaterial color="#252932" roughness={0.42} metalness={0.14} />
+          <Edges color="#E8E6DF" />
+        </mesh>
+        <mesh position={[0, 0.19, 0]}>
+          <boxGeometry args={[0.54, 0.06, 0.12]} />
+          <meshStandardMaterial color="#D7261E" roughness={0.4} />
+        </mesh>
+      </group>
+
+      {/* Crisp crimson impact shock-ring on the $0 barrier faces */}
+      {hitPulse > 0.05 && (
+        <>
+          <mesh position={[-0.3, 1.95, 0.55]} rotation={[0, Math.PI / 2, 0]} scale={[0.55 + hitPulse * 0.85, 0.55 + hitPulse * 0.85, 1]}>
+            <ringGeometry args={[0.28, 0.42, 24]} />
+            <meshBasicMaterial color="#D7261E" transparent opacity={hitPulse * 0.85} side={THREE.DoubleSide} />
+          </mesh>
+          <mesh position={[0.3, 1.95, -0.05]} rotation={[0, Math.PI / 2, 0]} scale={[0.55 + hitPulse * 0.85, 0.55 + hitPulse * 0.85, 1]}>
+            <ringGeometry args={[0.28, 0.42, 24]} />
+            <meshBasicMaterial color="#D7261E" transparent opacity={hitPulse * 0.85} side={THREE.DoubleSide} />
+          </mesh>
+        </>
+      )}
+    </group>
+  );
+};
+
 /** Mode 1: Incompatible Pairs Locked Behind a Rigid $0 Price-Ban Wall. */
 const DeadlockScene: React.FC<{ localFrame: number; fps: number }> = ({ localFrame, fps }) => {
   const enter = spring({ frame: localFrame, fps, config: { damping: 16, stiffness: 120, mass: 0.9 } });
@@ -276,6 +345,8 @@ const DeadlockScene: React.FC<{ localFrame: number; fps: number }> = ({ localFra
           <Edges color="#111111" />
         </mesh>
       </group>
+      {/* Mid-beat kinetic rebound parcels hitting the $0 wall */}
+      <BlockedAttemptStream localFrame={localFrame} />
     </group>
   );
 };
@@ -386,6 +457,8 @@ export const SwapChainDiorama: React.FC<SwapChainDioramaProps> = ({
   sweepDurationFrames = 260,
   zoomScale = 1,
   showCallouts = true,
+  showLedgerGrid = true,
+  editorialLayer,
 }) => {
   const resolvedTitle =
     title ?? (mode === "domino_chain" ? "1 SPARK → INTERSTATE DOMINO CHAIN" : "THE $0 BARTER DEADLOCK");
@@ -526,6 +599,21 @@ export const SwapChainDiorama: React.FC<SwapChainDioramaProps> = ({
           )}
         </group>
       </ThreeCanvas>
+
+      {/* Reusable v5.2 Editorial Overlay Stage (subtle drafting grid + episode-supplied spidol/stickers/mini-chart/stamp) */}
+      {(showLedgerGrid || editorialLayer) && (
+        <DioramaEditorialLayer
+          width={width}
+          height={height}
+          localFrame={localFrame}
+          showLedgerGrid={editorialLayer?.showLedgerGrid ?? showLedgerGrid}
+          notes={editorialLayer?.notes}
+          markers={editorialLayer?.markers}
+          stickers={editorialLayer?.stickers}
+          miniChart={editorialLayer?.miniChart}
+          stamp={editorialLayer?.stamp}
+        />
+      )}
 
       {/* Top Editorial Header Banner */}
       <div

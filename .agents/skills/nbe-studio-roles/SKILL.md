@@ -82,7 +82,7 @@ Builder saves `pre_flight_lint.py` + `audit_nbe_pacing.py` stdout to `out/<epXX>
 Paste this **VISUAL-ONLY** constraint verbatim into every Gate B prompt:
 > *"VISUAL-ONLY adversarial craft audit. Inspect ONLY the provided PNG contact sheets (`chapters_grid.png`, `teasers_grid.png`, `innovation_bet_isolated.png`), `lint_report.txt`, `luma_report.json`, `rnd_brief.json`, and the `N-1` row of `evolution-log.md`. **FORBIDDEN: DO NOT open, search, or read any `.tsx` or `.ts` source files** — static lint and TypeScript checks are already verified."*
 
-Pass Bar: **`score >= 90/100` AND `0` Auto-Fails** (0 plain text-only slides, `>= 3` distinct hand-drawn chart types on EP05+, 0 clipped labels / foreign signage, 0 `N-1` defect recurrences).
+Pass Bar: **`score >= 90/100` AND `0` Auto-Fails** (0 plain text-only slides, `>= 3` distinct hand-drawn chart types on EP05+, 0 clipped labels / foreign signage, 0 bare static 3D diorama voids lacking `DioramaEditorialLayer` spidol/sticker/chart overlays on `Ch05 3D`, 0 banned dramatic BGM / `> 3` track violations, 0 `N-1` defect recurrences).
 
 **Round Cap, Hybrid Model Split, Delta Re-Render & Autonomous Round-3 Tiebreaker (Max 2 Forced Rebuilds = 3 Rounds Total):**
 - **R1 (`Model: "inherit"`):** Full adversarial audit + R&D verdict (`PROMOTE | EPISODE_ONLY | KILL`).

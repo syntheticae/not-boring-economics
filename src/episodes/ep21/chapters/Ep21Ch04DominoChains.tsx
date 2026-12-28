@@ -90,6 +90,7 @@ export const Ep21Ch04DominoChains: React.FC = () => {
       <CinemaAudioBedNBE
         voSrc={CH04.voSrc}
         bgmSrc={CH04.bgmSrc}
+        bgmMode="master"
         totalFrames={CH04.durationFrames}
         bgmIntroVol={0.34}
         bgmUnderVoVol={0.28}

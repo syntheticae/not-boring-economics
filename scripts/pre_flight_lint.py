@@ -33,8 +33,12 @@ BANNED_CLIPS = (
     "broll_11_rotisserie.mp4",
     "broll_04_card_tap.mp4",
 )
+BANNED_DRAMATIC_BGM_FILES = (
+    "bgm_nbe_tension_a.mp3",
+    "bgm_nbe_tension_b.mp3",
+)
 VISUAL_ANCHOR_RE = re.compile(
-    r"(SplitFootageDesk|Diorama|Chart|MarkerSplitBar|MarkerFlowDiagram|Cutout|Receipt|Video|<Img\b|<svg\b|"
+    r"(SplitFootageDesk|Diorama|DioramaEditorialLayer|Chart|MarkerSplitBar|MarkerFlowDiagram|Cutout|Receipt|Video|<Img\b|<svg\b|"
     r"EvidenceHighlightCard|DeskCameraCanvas|ComparisonScaleBoard|PriceTagFlipCompare|"
     r"PerforatedStubTeardown|ForensicStamp|VerticalFullBleedBroll|"
     r"VerticalSplitStack|PnLStatement|VisualScaleGrid|EndorsedChequeChain|"
@@ -145,7 +149,13 @@ def lint_pre_tts(ep: str, errors: list[str], warnings: list[str]) -> None:
 
     if chapters_json.exists():
         data = json.loads(chapters_json.read_text(encoding="utf-8"))
+        ch_bgms: list[str] = []
         for ch in data.get("chapters") or []:
+            bgm_f = str(ch.get("bgmFile") or ch.get("bgmSrc") or "").strip()
+            if bgm_f:
+                ch_bgms.append(bgm_f)
+                if ep_num >= 21 and Path(bgm_f).name.lower() in BANNED_DRAMATIC_BGM_FILES:
+                    errors.append(f"NBE v5.2: Banned dramatic BGM '{bgm_f}' in data/{ep}_chapters.json ({ch.get('id')})")
             parts = ch.get("parts") or []
             if parts:
                 body = " ".join(str(p) for p in parts if p)
@@ -155,10 +165,19 @@ def lint_pre_tts(ep: str, errors: list[str], warnings: list[str]) -> None:
             if clean_body:
                 text_blobs.append((f"{ep}:{ch.get('id')}", clean_body))
                 chapter_narration_parts.append(clean_body)
+        if ep_num >= 21 and ch_bgms:
+            uniq_bgms = sorted(set(ch_bgms))
+            if len(uniq_bgms) > 3:
+                errors.append(f"NBE v5.2: {ep} uses {len(uniq_bgms)} distinct BGM tracks (> 3 cap; prefer 1-2): {uniq_bgms}")
+            elif len(uniq_bgms) == 3:
+                warnings.append(f"NBE v5.2: {ep} uses 3 distinct BGM tracks (prefer 1-2 for minimal transitions)")
 
     if verticals_json.exists():
         vdata = json.loads(verticals_json.read_text(encoding="utf-8"))
         for item in vdata.get("clips") or vdata.get("verticals") or []:
+            vbgm = str(item.get("bgmFile") or item.get("bgmSrc") or "").strip()
+            if ep_num >= 21 and vbgm and Path(vbgm).name.lower() in BANNED_DRAMATIC_BGM_FILES:
+                errors.append(f"NBE v5.2: Banned dramatic BGM '{vbgm}' in data/{ep}_verticals.json ({item.get('id')})")
             vtitle = str(item.get("title") or "")
             if "launch teaser" in vtitle.lower():
                 msg = f"Vertical {item.get('id')} title uses banned 'Launch Teaser' suffix (use standalone paradox hook)"
@@ -377,17 +396,95 @@ def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
             if v5_motion < 1:
                 warnings.append("NBE v5 selective motion: consider adding >= 1 ForensicMapCanvas, StagedMarkerLineChart, or SplitFlapCounterNBE")
 
-        # EP21+ v5.1 Shorts Promo Outro Ban & Diorama Tag / Overlay Hygiene
+        # EP21+ v5.1/v5.2 Shorts Promo Ban, Banned Dramatic BGM, <=3 Track Cap, bgmMode="master" & Anti-Static 3D Gate
         if ep_num >= 21:
             promo_tsx_re = re.compile(
                 r"(?:full\s+\d+-minute|on\s+not\s+boring\s+economics|watch\s+the\s+full|link\s+in\s+(?:bio|description)|subscribe\s+for\s+more)",
                 re.I,
             )
+            # Check timeline JSON for banned dramatic BGM & > 3 distinct tracks
+            if tl_path.exists():
+                tl_doc = json.loads(tl_path.read_text(encoding="utf-8"))
+                tl_bgms: list[str] = []
+                for ch in tl_doc.get("chapters") or []:
+                    bsrc = str(ch.get("bgmSrc") or ch.get("bgmFile") or "").strip()
+                    if bsrc:
+                        tl_bgms.append(bsrc)
+                        if Path(bsrc).name.lower() in BANNED_DRAMATIC_BGM_FILES:
+                            errors.append(f"NBE v5.2: Banned dramatic BGM '{bsrc}' in {tl_path.name} ({ch.get('id')})")
+                uniq_tl_bgms = sorted(set(tl_bgms))
+                if len(uniq_tl_bgms) > 3:
+                    errors.append(f"NBE v5.2: {tl_path.name} uses {len(uniq_tl_bgms)} distinct BGM tracks (> 3 cap; prefer 1-2): {uniq_tl_bgms}")
+                elif len(uniq_tl_bgms) == 3:
+                    warnings.append(f"NBE v5.2: {tl_path.name} uses 3 distinct BGM tracks (prefer 1-2)")
+
+            # Also scan verticals timeline JSON for banned dramatic BGM
+            vtl_path = ROOT_DIR / "src" / "data" / f"{ep}_verticals_timeline.json"
+            if vtl_path.exists():
+                vtl_doc = json.loads(vtl_path.read_text(encoding="utf-8"))
+                for vch in vtl_doc.get("verticals") or vtl_doc.get("chapters") or []:
+                    vbsrc = str(vch.get("bgmSrc") or vch.get("bgmFile") or "").strip()
+                    if vbsrc and Path(vbsrc).name.lower() in BANNED_DRAMATIC_BGM_FILES:
+                        errors.append(f"NBE v5.2: Banned dramatic BGM '{vbsrc}' in {vtl_path.name} ({vch.get('id')})")
+
             for fp in tsx_files:
-                if "verticals" not in fp.parts:
-                    continue
                 rel = fp.relative_to(ROOT_DIR).as_posix()
                 vtxt = fp.read_text(encoding="utf-8", errors="ignore")
+                vcode = re.sub(r"/\*.*?\*/", "", re.sub(r"//.*", "", vtxt), flags=re.S)
+                for bfile in BANNED_DRAMATIC_BGM_FILES:
+                    if bfile in vcode:
+                        errors.append(f"NBE v5.2: Banned dramatic BGM '{bfile}' referenced in {rel}")
+                if "chapters" in fp.parts:
+                    for bed_m in re.finditer(r"<CinemaAudioBedNBE\b[^>]*>", vcode, re.S):
+                        if not re.search(r'\bbgmMode\s*=\s*["\']master["\']', bed_m.group(0)):
+                            errors.append(
+                                f'NBE v5.2: 16:9 chapter {rel} must pass bgmMode="master" on <CinemaAudioBedNBE> '
+                                "so master_v5_singlepass.py mixes seamless continuous BGM with 0 chapter seams"
+                            )
+                    # Anti-Static 3D Diorama Gate: > 210f continuous diorama hold (or unresolved non-literal chapter hold)
+                    # must mount editorialLayer / DioramaEditorialLayer / timed kinetic overlays.
+                    const_ints: dict[str, int] = {
+                        cm.group(1): int(cm.group(2))
+                        for cm in re.finditer(r"\bconst\s+([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(\d+)\s*;", vcode)
+                    }
+                    for dio_m in re.finditer(r"<[A-Za-z0-9_]*Diorama\b[^>]*>", vcode, re.S):
+                        tag = dio_m.group(0)
+                        win = _enclosing_sequence_window(vcode, dio_m.start())
+                        sw_expr_m = re.search(r"\bsweepDurationFrames=\{([^}]+)\}", tag)
+                        dur_expr_m = re.search(r"\bdurationInFrames=\{([^}]+)\}", win)
+
+                        def _resolve_frames(expr: str | None) -> int | None:
+                            if not expr:
+                                return None
+                            raw = expr.strip()
+                            if raw.isdigit():
+                                return int(raw)
+                            if raw in const_ints:
+                                return const_ints[raw]
+                            return None
+
+                        sw_val = _resolve_frames(sw_expr_m.group(1) if sw_expr_m else None)
+                        dur_val = _resolve_frames(dur_expr_m.group(1) if dur_expr_m else None)
+                        known_vals = [v for v in (sw_val, dur_val) if v is not None]
+                        has_unresolved_expr = (
+                            (sw_expr_m is not None and sw_val is None)
+                            or (dur_expr_m is not None and dur_val is None)
+                        )
+                        is_long_hold = (max(known_vals) > 210) if known_vals else has_unresolved_expr
+                        if has_unresolved_expr and not (known_vals and max(known_vals) <= 210 and sw_val is not None and dur_val is not None):
+                            is_long_hold = True
+                        hold_label = f"{max(known_vals)}f" if known_vals else "dynamic"
+                        has_editorial = bool(
+                            re.search(r"\beditorialLayer\s*=|<DioramaEditorialLayer\b", tag)
+                            or re.search(r"<(DioramaEditorialLayer|RedPenArrow|RedPenNote|BrollStickerPopupNBE|BrollFloatingStatChartNBE)\b", win)
+                        )
+                        if is_long_hold and not has_editorial:
+                            ln_no = vcode[: dio_m.start()].count("\n") + 1
+                            errors.append(
+                                f"NBE v5.2: Static 3D diorama hold ({hold_label} > 210f) missing editorialLayer / DioramaEditorialLayer at {rel}:{ln_no}"
+                            )
+                if "verticals" not in fp.parts:
+                    continue
                 pm = promo_tsx_re.search(vtxt)
                 if pm:
                     errors.append(

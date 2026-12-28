@@ -245,12 +245,15 @@ def align_chapters(ep: str, p: dict[str, Path]) -> None:
     p["ch_mp3_dir"].mkdir(parents=True, exist_ok=True)
     spec = json.loads(p["chapters_json"].read_text(encoding="utf-8"))
     existing_broll: dict[str, float] = {}
+    existing_dips: dict[str, list] = {}
     if p["ch_timeline"].exists():
         try:
             old = json.loads(p["ch_timeline"].read_text(encoding="utf-8"))
             for c in old.get("chapters") or []:
                 if isinstance(c.get("brollDurationSec"), (int, float)):
                     existing_broll[c["id"]] = float(c["brollDurationSec"])
+                if isinstance(c.get("silenceDipsSec"), list):
+                    existing_dips[c["id"]] = c["silenceDipsSec"]
         except Exception:
             pass
 
@@ -294,6 +297,7 @@ def align_chapters(ep: str, p: dict[str, Path]) -> None:
             "alignmentEngine": align_engine,
             "maxInternalSilenceSec": max_sil,
             "startSecInMaster": round(total_frames / float(FPS), 3),
+            "silenceDipsSec": ch.get("silenceDipsSec") if isinstance(ch.get("silenceDipsSec"), list) else existing_dips.get(cid, []),
             "beats": beats,
             "words": words,
         }
@@ -303,6 +307,8 @@ def align_chapters(ep: str, p: dict[str, Path]) -> None:
         total_frames += dur_frames
         print(f"[ch:{cid}] Aligned ({align_engine}) {len(words)} words, {len(beats)} beats, {dur_sec:.2f}s ({dur_frames}f), MP3={mp3_dst.stat().st_size / 1e6:.2f} MB", flush=True)
 
+    ep_m = re.match(r"ep(\d+)$", ep)
+    ep_num = int(ep_m.group(1)) if ep_m else 0
     timeline = {
         "episode": ep,
         "title": spec["title"],
@@ -310,6 +316,7 @@ def align_chapters(ep: str, p: dict[str, Path]) -> None:
         "voice": VOICE,
         "model": MODEL,
         "fps": FPS,
+        "bgmMode": "master" if ep_num >= 21 else "embedded",
         "totalFrames": total_frames,
         "totalDurationSec": round(total_frames / float(FPS), 3),
         "chapters": chapters_out,

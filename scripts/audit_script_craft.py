@@ -213,6 +213,8 @@ def audit_script_spec(
     strict: bool = False,
     min_hook_score: int = 65,
     hookscore_path: Path | None = None,
+    episode_title: str = "",
+    enforce_unique_short_stems: bool = False,
 ) -> tuple[list[str], list[str], dict[str, Any]]:
     """Run all NBE v5.1 deterministic script craft checks. Returns (errors, warnings, report)."""
     errors: list[str] = []
@@ -345,6 +347,21 @@ def audit_script_spec(
         if not vpauses:
             warnings.append(f"ScriptCraft: {vid} has 0 [[PAUSE:0.45..0.65]] twist breath markers (recommended 1-2)")
 
+    # 5b. NBE v5.2 YouTube Packaging & Shorts Opener Variety
+    if episode_title and len(episode_title.strip()) > 44:
+        warnings.append(
+            f"ScriptCraft: episode title is {len(episode_title.strip())} chars (> 44c target; verify core twist survives 40-char mobile feed cut)"
+        )
+    short_stems: dict[str, str] = {}
+    for vid, raw_txt in verticals_raw.items():
+        toks = re.findall(r"[a-zA-Z']+", first_sentence(raw_txt).lower())
+        if len(toks) >= 2:
+            short_stems[vid] = f"{toks[0]} {toks[1]}"
+    stem_vals = list(short_stems.values())
+    if len(stem_vals) >= 2 and len(set(stem_vals)) < len(stem_vals):
+        dup_msg = f"ScriptCraft: Shorts share identical 2-word opener stem ({short_stems}) — vary hook structures"
+        (errors if (strict and enforce_unique_short_stems) else warnings).append(dup_msg)
+
     report: dict[str, Any] = {
         "strict": strict,
         "hooks": hooks_report,
@@ -382,6 +399,17 @@ def audit_nbe_episode(
     ch_raw, vt_raw, vt_titles = load_episode_scripts(ep, root_dir=root_dir)
     if not ch_raw and not vt_raw:
         return [f"ScriptCraft: no chapters or verticals script found for {ep}"], [], {"episode": ep}
+    ep_title = ""
+    for cand in (root_dir / "data" / f"{ep}_chapters.json", root_dir / "src" / "data" / f"{ep}_timeline.json"):
+        if cand.exists():
+            try:
+                ep_title = str(json.loads(cand.read_text(encoding="utf-8")).get("title") or "")
+                if ep_title:
+                    break
+            except Exception:
+                pass
+    ep_m = re.match(r"ep(\d+)$", ep.strip().lower())
+    ep_num = int(ep_m.group(1)) if ep_m else 0
     errs, warns, rep = audit_script_spec(
         ch_raw,
         vt_raw,
@@ -389,6 +417,8 @@ def audit_nbe_episode(
         strict=strict,
         min_hook_score=min_hook_score,
         hookscore_path=root_dir / ".agents" / "skills" / "nbe-yt-hooks" / "hookscore.py",
+        episode_title=ep_title,
+        enforce_unique_short_stems=(ep_num >= 22),
     )
     rep["episode"] = ep
     return errs, warns, rep

@@ -15,14 +15,19 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import re
 import subprocess
 import sys
+import tempfile
 import time
 from pathlib import Path
 
+ROOT_DIR = Path(__file__).resolve().parent.parent
 FFMPEG_SKILL_WIN = Path(r"C:\Users\afa\.gemini\config\plugins\ffmpeg-skill\scripts")
 FFMPEG_SKILL_LINUX = Path.home() / ".local" / "share" / "nbe-ffmpeg-skill" / "scripts"
+BANNED_BGM_FILES = {"bgm_nbe_tension_a.mp3", "bgm_nbe_tension_b.mp3"}
+MAX_EPISODE_BGM_TRACKS = 3
 
 
 def resolve_ffmpeg_skill_dir() -> Path | None:
@@ -59,17 +64,292 @@ def run_capture(cmd: list[str]) -> subprocess.CompletedProcess:
     return proc
 
 
-def measure_loudnorm(inputs: list[Path], target_i: float = -13.1, target_tp: float = -2.0, target_lra: float = 11.0) -> dict:
+def probe_media_duration(path: Path) -> float:
+    proc = run_capture([
+        "ffprobe", "-v", "error", "-show_entries", "format=duration",
+        "-of", "default=nw=1:nk=1", str(path),
+    ])
+    return max(0.1, float(proc.stdout.strip()))
+
+
+def _match_chapter_for_input(inp: Path, idx: int, chapters: list[dict]) -> dict:
+    stem = inp.stem
+    comp_guess = re.sub(r"_raw$", "", stem, flags=re.I)
+    for ch in chapters:
+        if str(ch.get("compId") or "").lower() == comp_guess.lower():
+            return ch
+    for ch in chapters:
+        cid = str(ch.get("id") or "").lower()
+        if cid and re.search(rf"(?:^|[_\-]){re.escape(cid)}(?:$|[_\-])", comp_guess.lower()):
+            return ch
+    if idx < len(chapters):
+        return chapters[idx]
+    raise ValueError(f"Could not match input '{inp.name}' to any chapter in timeline")
+
+
+def build_bgm_acts(
+    inputs: list[Path],
+    timeline_path: Path,
+    bgm_root: Path,
+    *,
+    probed_durations: list[float] | None = None,
+) -> tuple[list[dict], list[tuple[float, float]], list[tuple[float, float]]]:
+    """Match input chapter chunks to timeline, enforce v5.2 BGM ban & <=3 cap, and coalesce acts."""
+    tl = json.loads(timeline_path.read_text(encoding="utf-8"))
+    chapters = tl.get("chapters") or []
+    fps = float(tl.get("fps") or 30.0)
+    if not chapters:
+        raise ValueError(f"Timeline {timeline_path} contains no chapters")
+
+    durs = probed_durations if probed_durations is not None else [probe_media_duration(p) for p in inputs]
+    if len(durs) != len(inputs):
+        raise ValueError("probed_durations length must match inputs length")
+
+    matched_rows: list[tuple[dict, float]] = []
+    distinct_tracks: set[str] = set()
+    for idx, (inp, dur) in enumerate(zip(inputs, durs)):
+        ch = _match_chapter_for_input(inp, idx, chapters)
+        bgm_src = str(ch.get("bgmSrc") or ch.get("bgmFile") or "").strip()
+        if not bgm_src:
+            raise ValueError(f"Chapter '{ch.get('id')}' missing bgmSrc in {timeline_path}")
+        bgm_name = Path(bgm_src).name.lower()
+        if bgm_name in BANNED_BGM_FILES:
+            raise ValueError(f"Banned dramatic BGM track '{bgm_name}' referenced by chapter '{ch.get('id')}'")
+        bgm_path = bgm_root / bgm_src
+        if not bgm_path.exists():
+            raise FileNotFoundError(f"Missing studio BGM file: {bgm_path}")
+        distinct_tracks.add(bgm_src)
+        matched_rows.append((ch, float(dur)))
+
+    if len(distinct_tracks) > MAX_EPISODE_BGM_TRACKS:
+        raise ValueError(
+            f"Episode uses {len(distinct_tracks)} distinct BGM tracks (> {MAX_EPISODE_BGM_TRACKS} max): "
+            f"{sorted(distinct_tracks)}"
+        )
+
+    acts: list[dict] = []
+    blooms: list[tuple[float, float]] = []
+    dips: list[tuple[float, float]] = []
+    cursor = 0.0
+    for ch, dur in matched_rows:
+        bgm_src = str(ch.get("bgmSrc") or ch.get("bgmFile")).strip()
+        bgm_path = bgm_root / bgm_src
+        if acts and acts[-1]["bgmSrc"] == bgm_src:
+            acts[-1]["durationSec"] = round(acts[-1]["durationSec"] + dur, 4)
+            acts[-1]["chapters"].append(ch.get("id"))
+        else:
+            acts.append({
+                "bgmSrc": bgm_src,
+                "path": bgm_path,
+                "durationSec": round(dur, 4),
+                "chapters": [ch.get("id")],
+            })
+
+        # Map beat boundaries (natural +2 dB pause blooms) & chapter-local silence dips onto global seconds
+        beats = ch.get("beats") or []
+        for b in beats[1:]:
+            b_sec = float(b.get("startFrame", 0)) / fps
+            if 0.4 < b_sec < dur - 0.6:
+                blooms.append((round(cursor + max(0.0, b_sec - 0.18), 3), round(cursor + min(dur, b_sec + 0.52), 3)))
+        for dip in ch.get("silenceDipsSec") or []:
+            if isinstance(dip, (list, tuple)) and len(dip) >= 2:
+                ds, de = float(dip[0]), float(dip[1])
+            elif isinstance(dip, dict):
+                ds, de = float(dip.get("startSec", 0.0)), float(dip.get("endSec", 0.0))
+            else:
+                continue
+            ds_c = max(0.0, min(dur, ds))
+            de_c = max(0.0, min(dur, de))
+            if de_c > ds_c:
+                dips.append((round(cursor + ds_c, 3), round(cursor + de_c, 3)))
+        cursor += dur
+
+    return acts, blooms, dips
+
+
+def _build_volume_envelope_expr(
+    total_dur: float,
+    bgm_vol: float,
+    blooms: list[tuple[float, float]],
+    dips: list[tuple[float, float]],
+) -> str:
+    """Build deterministic FFmpeg volume expression: intro swell, beat blooms (+2dB), punchline dips (0.0), outro fade."""
+    intro_vol = round(min(0.40, bgm_vol * 1.22), 4)
+    outro_st = max(0.5, total_dur - 2.2)
+    base_expr = (
+        f"if(lt(t,3.0),{intro_vol:.4f}+({bgm_vol:.4f}-{intro_vol:.4f})*(t/3.0),"
+        f"if(gt(t,{outro_st:.3f}),{bgm_vol:.4f}*max(0,({total_dur:.3f}-t)/2.2),{bgm_vol:.4f}))"
+    )
+    parts = [f"({base_expr})"]
+    if blooms:
+        ramp = 0.15
+        bloom_terms: list[str] = []
+        for s, e in blooms[:40]:
+            b0 = max(0.0, s - ramp)
+            b1 = min(total_dur, e + ramp)
+            bloom_terms.append(
+                f"if(between(t,{s:.3f},{e:.3f}),1,"
+                f"if(between(t,{b0:.3f},{s:.3f}),(t-{b0:.3f})/{ramp:.3f},"
+                f"if(between(t,{e:.3f},{b1:.3f}),({b1:.3f}-t)/{ramp:.3f},0)))"
+            )
+        conds = "+".join(bloom_terms)
+        parts.append(f"(1+0.24*min(1,{conds}))")
+    for ds, de in dips[:24]:
+        ramp = 0.14
+        r0 = max(0.0, ds - ramp)
+        r1 = min(total_dur, de + ramp)
+        dip_expr = (
+            f"if(between(t,{ds:.3f},{de:.3f}),0,"
+            f"if(between(t,{r0:.3f},{ds:.3f}),({ds:.3f}-t)/{ramp:.3f},"
+            f"if(between(t,{de:.3f},{r1:.3f}),(t-{de:.3f})/{ramp:.3f},1)))"
+        )
+        parts.append(f"({dip_expr})")
+    return "*".join(parts)
+
+
+def synthesize_continuous_bgm_wav(
+    acts: list[dict],
+    total_dur: float,
+    out_wav: Path,
+    *,
+    bgm_vol: float = 0.28,
+    blooms: list[tuple[float, float]] | None = None,
+    dips: list[tuple[float, float]] | None = None,
+    crossfade_sec: float = 3.0,
+) -> dict:
+    """Build ONE seamless 48kHz stereo WAV bed across 1-3 acts with zero loop fade-holes and equal-power crossfades."""
+    if not acts:
+        raise ValueError("acts cannot be empty")
+    out_wav.parent.mkdir(parents=True, exist_ok=True)
+    k = len(acts)
+    min_act_dur = min(float(a["durationSec"]) for a in acts)
+    xf = min(crossfade_sec, max(0.25, min_act_dur * 0.25)) if k > 1 else 0.0
+
+    with tempfile.TemporaryDirectory() as td:
+        tmp_dir = Path(td)
+        act_wavs: list[Path] = []
+        for idx, act in enumerate(acts):
+            src_mp3 = Path(act["path"])
+            src_dur = probe_media_duration(src_mp3)
+            # Trim away baked 0.6s fade-in and 2.2s fade-out so crossfade-looping has ZERO volume holes.
+            # Copy 0 plays from trim_start (natural intro); continuation copies loop into the established
+            # groove at 14.0s (all 6 studio tracks are in full body groove at 14s, avoiding intro dips/restarts).
+            trim_start = 1.0 if src_dur > 10.0 else 0.0
+            loop_start = 14.0 if src_dur > 30.0 else trim_start
+            trim_end = max(loop_start + 3.0, src_dur - 2.6) if src_dur > 10.0 else src_dur
+            first_len = trim_end - trim_start
+            loop_len = trim_end - loop_start
+            loop_xf = min(2.0, max(0.2, loop_len * 0.18))
+
+            raw_act_dur = float(act["durationSec"])
+            if k == 1:
+                req_dur = raw_act_dur
+            elif idx == 0 or idx == k - 1:
+                req_dur = raw_act_dur + xf * 0.5
+            else:
+                req_dur = raw_act_dur + xf
+
+            step_len = max(0.5, loop_len - loop_xf)
+            padded_req = req_dur + 0.5
+            copies = 1 if padded_req <= first_len else 1 + int(math.ceil((padded_req - first_len) / step_len))
+            copies = max(1, copies)
+
+            act_out = tmp_dir / f"act_{idx:02d}.wav"
+            fc_parts: list[str] = []
+            if copies == 1:
+                fc_parts.append(
+                    f"[0:a]aresample=48000,aformat=channel_layouts=stereo,"
+                    f"atrim=start={trim_start:.3f}:end={trim_end:.3f},asetpts=PTS-STARTPTS[merged]"
+                )
+            else:
+                fc_parts.append(
+                    f"[0:a]aresample=48000,aformat=channel_layouts=stereo,asplit={copies}"
+                    + "".join(f"[s{i}]" for i in range(copies))
+                )
+                fc_parts.append(f"[s0]atrim=start={trim_start:.3f}:end={trim_end:.3f},asetpts=PTS-STARTPTS[c0]")
+                for i in range(1, copies):
+                    fc_parts.append(f"[s{i}]atrim=start={loop_start:.3f}:end={trim_end:.3f},asetpts=PTS-STARTPTS[c{i}]")
+                prev = "[c0]"
+                for i in range(1, copies):
+                    nxt = f"[m{i}]" if i < copies - 1 else "[merged]"
+                    fc_parts.append(f"{prev}[c{i}]acrossfade=d={loop_xf:.3f}:c1=qsin:c2=qsin{nxt}")
+                    prev = nxt
+            fc_parts.append(f"[merged]atrim=start=0:duration={req_dur:.4f},asetpts=PTS-STARTPTS[actout]")
+
+            run_capture([
+                "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
+                "-i", str(src_mp3),
+                "-filter_complex", ";".join(fc_parts),
+                "-map", "[actout]",
+                "-ar", "48000", "-ac", "2", "-c:a", "pcm_s16le",
+                str(act_out),
+            ])
+            act_wavs.append(act_out)
+
+        vol_expr = _build_volume_envelope_expr(total_dur, bgm_vol, blooms or [], dips or [])
+        cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y"]
+        for aw in act_wavs:
+            cmd.extend(["-i", str(aw)])
+
+        join_parts: list[str] = []
+        if k == 1:
+            src_lbl = "[0:a]"
+        else:
+            prev = "[0:a]"
+            for i in range(1, k):
+                nxt = f"[j{i}]" if i < k - 1 else "[joined]"
+                join_parts.append(f"{prev}[{i}:a]acrossfade=d={xf:.3f}:c1=qsin:c2=qsin{nxt}")
+                prev = nxt
+            src_lbl = "[joined]"
+        join_parts.append(
+            f"{src_lbl}atrim=start=0:duration={total_dur:.4f},asetpts=PTS-STARTPTS,"
+            f"afade=t=in:st=0:d=0.35,"
+            f"volume='{vol_expr}':eval=frame,"
+            "aformat=sample_fmts=s16:sample_rates=48000:channel_layouts=stereo[bgmout]"
+        )
+        cmd.extend([
+            "-filter_complex", ";".join(join_parts),
+            "-map", "[bgmout]",
+            "-ar", "48000", "-ac", "2", "-c:a", "pcm_s16le",
+            str(out_wav),
+        ])
+        run_capture(cmd)
+
+    return {
+        "actCount": k,
+        "crossfadeSec": round(xf, 3),
+        "totalDurSec": round(total_dur, 3),
+        "acts": [{"bgmSrc": a["bgmSrc"], "durationSec": a["durationSec"]} for a in acts],
+    }
+
+
+def measure_loudnorm(
+    inputs: list[Path],
+    target_i: float = -13.1,
+    target_tp: float = -2.0,
+    target_lra: float = 11.0,
+    bgm_wav: Path | None = None,
+) -> dict:
     cmd = ["ffmpeg", "-hide_banner", "-nostats"]
     for p in inputs:
         cmd.extend(["-i", str(p)])
+    if bgm_wav is not None:
+        cmd.extend(["-i", str(bgm_wav)])
     n = len(inputs)
+    parts: list[str] = []
     if n > 1:
         streams = "".join(f"[{i}:a]" for i in range(n))
-        af = f"{streams}concat=n={n}:v=0:a=1[a];[a]loudnorm=I={target_i}:TP={target_tp}:LRA={target_lra}:print_format=json"
+        parts.append(f"{streams}concat=n={n}:v=0:a=1[acat]")
+        a_src = "[acat]"
     else:
-        af = f"[0:a]loudnorm=I={target_i}:TP={target_tp}:LRA={target_lra}:print_format=json"
-    cmd.extend(["-filter_complex", af, "-vn", "-f", "null", "NUL" if sys.platform == "win32" else "/dev/null"])
+        a_src = "[0:a]"
+    if bgm_wav is not None:
+        parts.append(f"{a_src}aresample=48000,asetpts=PTS-STARTPTS[avo]")
+        parts.append(f"[{n}:a]aresample=48000,asetpts=PTS-STARTPTS[abgm]")
+        parts.append("[avo][abgm]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[amix]")
+        a_src = "[amix]"
+    parts.append(f"{a_src}loudnorm=I={target_i}:TP={target_tp}:LRA={target_lra}:print_format=json")
+    cmd.extend(["-filter_complex", ";".join(parts), "-vn", "-f", "null", "NUL" if sys.platform == "win32" else "/dev/null"])
     proc = run_capture(cmd)
     matches = re.findall(r"\{[^{}]*\"input_i\"[^{}]*\}", proc.stderr, re.S)
     if not matches:
@@ -86,14 +366,17 @@ def single_pass_encode(
     target_tp: float = -2.0,
     target_lra: float = 11.0,
     x264_preset: str = "medium",
+    bgm_wav: Path | None = None,
 ) -> float:
     output.parent.mkdir(parents=True, exist_ok=True)
     n = len(inputs)
     cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y"]
     for p in inputs:
         cmd.extend(["-i", str(p)])
+    if bgm_wav is not None:
+        cmd.extend(["-i", str(bgm_wav)])
 
-    # Seamless concat filter with exact 30fps CFR + BT.709 legalization + exact linear EBU R128 loudnorm in ONE x264 pass!
+    # Seamless concat filter with exact 30fps CFR + BT.709 legalization + optional continuous BGM mix + exact linear EBU R128 loudnorm in ONE x264 pass!
     parts: list[str] = []
     if n > 1:
         for i in range(n):
@@ -106,6 +389,11 @@ def single_pass_encode(
         parts.append("[0:v]fps=30,setpts=PTS-STARTPTS,format=yuv420p[vcat]")
         parts.append("[0:a]aresample=48000,asetpts=PTS-STARTPTS[acat]")
         v_src, a_src = "[vcat]", "[acat]"
+
+    if bgm_wav is not None:
+        parts.append(f"[{n}:a]aresample=48000,asetpts=PTS-STARTPTS[abgm]")
+        parts.append(f"{a_src}[abgm]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[amix]")
+        a_src = "[amix]"
 
     parts.append(
         f"{v_src}scale=in_range=pc:out_range=tv:out_color_matrix=bt709,setsar=1,format=yuv420p,"
@@ -254,22 +542,41 @@ def main() -> None:
     )
     parser.add_argument("--target-i", type=float, default=-13.1)
     parser.add_argument("--qa-sheet", default="")
+    parser.add_argument("--bgm-timeline", default="", help="Optional epXX_timeline.json for v5.2 seamless continuous master BGM")
+    parser.add_argument("--bgm-root", default=str(ROOT_DIR / "public"), help="Root directory containing public audio/nbe_studio/")
+    parser.add_argument("--bgm-vol", type=float, default=0.28, help="Master continuous BGM gain under VO (default 0.28)")
     args = parser.parse_args()
 
     inputs = [Path(p) for p in args.inputs]
     output = Path(args.output)
     qa_sheet = Path(args.qa_sheet) if args.qa_sheet else None
+    bgm_timeline = Path(args.bgm_timeline) if args.bgm_timeline else None
+    bgm_root = Path(args.bgm_root)
 
     t_start = time.perf_counter()
-    measured_ln = measure_loudnorm(inputs, target_i=args.target_i)
-    encode_sec = single_pass_encode(
-        inputs,
-        output,
-        measured_ln,
-        preset=args.preset,
-        target_i=args.target_i,
-        x264_preset=args.x264_preset,
-    )
+    bgm_meta: dict | None = None
+    with tempfile.TemporaryDirectory() as bgm_td:
+        bgm_wav: Path | None = None
+        if bgm_timeline is not None:
+            if not bgm_timeline.exists():
+                raise FileNotFoundError(f"Missing --bgm-timeline file: {bgm_timeline}")
+            acts, blooms, dips = build_bgm_acts(inputs, bgm_timeline, bgm_root)
+            total_dur = sum(float(a["durationSec"]) for a in acts)
+            bgm_wav = Path(bgm_td) / "master_bgm_bed.wav"
+            bgm_meta = synthesize_continuous_bgm_wav(
+                acts, total_dur, bgm_wav, bgm_vol=args.bgm_vol, blooms=blooms, dips=dips
+            )
+
+        measured_ln = measure_loudnorm(inputs, target_i=args.target_i, bgm_wav=bgm_wav)
+        encode_sec = single_pass_encode(
+            inputs,
+            output,
+            measured_ln,
+            preset=args.preset,
+            target_i=args.target_i,
+            x264_preset=args.x264_preset,
+            bgm_wav=bgm_wav,
+        )
     output_ebur = verify_output_ebur128(output)
     attempts = 0
     while output_ebur["output_tp"] is not None and output_ebur["output_tp"] > -1.0 and attempts < 2:
@@ -285,6 +592,9 @@ def main() -> None:
         "encodeSec": encode_sec,
         "totalSec": total_sec,
         "audioRescueAttempts": attempts,
+        "bgmMasterApplied": bgm_meta is not None,
+        "bgmActCount": bgm_meta["actCount"] if bgm_meta else 0,
+        "bgmMeta": bgm_meta,
         "loudnormMeasured": {
             "input_i": measured_ln["input_i"],
             "input_tp": measured_ln["input_tp"],
