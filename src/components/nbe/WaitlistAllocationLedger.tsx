@@ -1,8 +1,8 @@
 import React, { useMemo } from "react";
 import { Easing, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import rough from "roughjs";
-import { RedPenWrap } from "../../../components/nbe/RedPen";
-import { NBE_COLORS, NBE_FONTS } from "../../../design/tokens";
+import { RedPenWrap } from "./RedPen";
+import { NBE_COLORS, NBE_FONTS } from "../../design/tokens";
 
 export interface BarrierMetricRow {
   label: string;
@@ -132,7 +132,7 @@ export const WaitlistAllocationLedger: React.FC<WaitlistAllocationLedgerProps> =
   stampLabel = "SPEND FILTER",
   footerLeft = "SOURCES: WOSG PLC FY26 RESULTS (£1.83B) · N.D. CAL. SEPT 2025 DISMISSAL",
   footerRight = "90%+ INDEPENDENT AUTHORIZED DEALERS · ZERO GENEVA QUEUE TICKET",
-  cutoutSrc = "media/ep22/steel_watch_cutout.png",
+  cutoutSrc = "media/nbe/steel_watch_cutout.png",
   startFrame = -24,
   stampFrame = 8,
   width = 1744,

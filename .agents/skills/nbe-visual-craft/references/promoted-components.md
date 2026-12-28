@@ -1,4 +1,4 @@
-# Not Boring Economics — Promoted Component Catalog (`src/components/nbe/`, EP05–EP21)
+# Not Boring Economics — Promoted Component Catalog (`src/components/nbe/`, EP05–EP22)
 
 Every component below graduated via Gate B `PROMOTE`, obeys zero-2D-gold and zero-cyanotype-blue guardrails, and supports both 16:9 and `compact` 9:16 `SAFE_9X16` layouts. Reuse from this catalog (and `data/asset_vault.json`) before building new boards.
 
@@ -21,4 +21,5 @@ Every component below graduated via Gate B `PROMOTE`, obeys zero-2D-gold and zer
 | `SeigniorageFloorLedger.tsx` | EP19 (`95/100`) | Fiat-to-commodity print-cost squeeze -> crowd-capped marginal-cost floor equilibrium |
 | `AssetCapCeilingBoard.tsx` | EP20 (`95/100`) | Hard regulatory ceiling bar chart -> ranked uncapped peer compounding divergence |
 | `MatchingChainBoard.tsx` | EP21 (`96/100`) | Barter deadlock (`$0` ban) -> 4-node sequential altruistic domino matching chain |
+| `WaitlistAllocationLedger.tsx` | EP22 (`95/100`) | Walk-in cash barrier (`Exhibition Only`) -> roughjs sorting filter -> purchase-history spend ladder |
 | `DioramaEditorialLayer.tsx` | v5.2 (Core Kit) | Reusable 3D overlay stage: subtle ledger grid, timed `Caveat` spidol arrows, `roughjs` markers, 3D cutout stickers, floating mini-chart, slamming stamp |

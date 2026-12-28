@@ -17,7 +17,7 @@ import { RedPenWrap } from "../../../components/nbe/RedPen";
 import { SplitFootageDesk } from "../../../components/nbe/SplitFootageDesk";
 import { ThermalReceipt } from "../../../components/nbe/ThermalReceipt";
 import { NBE_COLORS, NBE_FONTS } from "../../../design/tokens";
-import { BoutiqueVaultDiorama } from "../components/BoutiqueVaultDiorama";
+import { BoutiqueVaultDiorama } from "../../../components/nbe/BoutiqueVaultDiorama";
 import {
   ContrastPenTag,
   CutoutSpecimenStrip,

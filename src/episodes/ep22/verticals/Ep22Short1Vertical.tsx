@@ -13,7 +13,7 @@ import {
   VerticalProgressBar,
 } from "../../../components/nbe/VerticalEditorialKit";
 import { NBE_COLORS, NBE_FONTS } from "../../../design/tokens";
-import { WaitlistAllocationLedger } from "../components/WaitlistAllocationLedger";
+import { WaitlistAllocationLedger } from "../../../components/nbe/WaitlistAllocationLedger";
 import { CutoutSpecimenStrip, SourceBadge } from "../components/ep22Ui";
 import { buildVerticalBlooms, buildVerticalSfx, getEp22Vertical, getVBeat, sliceVSubShots } from "./verticalHelpers";
 

@@ -149,7 +149,7 @@ test("render-episode.yml sparse-checkout includes public/audio/nbe_studio across
   assert.ok(wf.includes("archive_episode_media.py") && wf.includes("vault_manifest.json"), "render-episode.yml must auto-restore archived B-roll from asset-vault when re-rendering vaulted episodes");
 });
 
-test("data/curated_slate.json preserves ep06-ep21, locks ep22-ep41 in strict 2:1 Company Forensics cadence, and resolves EP22 to Rolex", () => {
+test("data/curated_slate.json preserves ep06-ep21, locks ep22-ep41 in strict 2:1 Company Forensics cadence, and resolves next uncompleted curated slot", () => {
   const slate = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "curated_slate.json"), "utf-8"));
   const reg = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "episode_registry.json"), "utf-8"));
   const queue = slate.queue || [];
@@ -160,7 +160,9 @@ test("data/curated_slate.json preserves ep06-ep21, locks ep22-ep41 in strict 2:1
   }
 
   const companySlots = new Set(["ep23", "ep26", "ep29", "ep32", "ep35", "ep38", "ep41"]);
-  const completedTitles = new Set((reg.episodes || []).filter((e) => e.status === "completed").map((e) => String(e.title).toLowerCase()));
+  const completedEntries = (reg.episodes || []).filter((e) => e.status === "completed");
+  const completedIds = new Set(completedEntries.map((e) => String(e.id).toLowerCase()));
+  const completedTitleToId = new Map(completedEntries.map((e) => [String(e.title).toLowerCase(), String(e.id).toLowerCase()]));
   const stopWords = new Set(["the", "a", "an", "of", "for", "to", "in", "on", "and", "or", "is", "are", "with", "your", "you", "my", "i", "this", "that", "it", "how", "what", "why"]);
   const toks = (s) => new Set((String(s).toLowerCase().match(/[a-z0-9']+/g) || []).filter((w) => !stopWords.has(w)));
 
@@ -173,7 +175,8 @@ test("data/curated_slate.json preserves ep06-ep21, locks ep22-ep41 in strict 2:1
     assert.equal(entry.mode, "curated", `${id} must be locked mode='curated'`);
     assert.ok(entry.title.length <= 58, `${id} title exceeds 58 chars: ${entry.title}`);
     assert.ok(entry.thumbnailHook && String(entry.thumbnailHook).trim().length > 0, `${id} missing thumbnailHook`);
-    assert.equal(completedTitles.has(entry.title.toLowerCase()), false, `${id} duplicates a completed episode title`);
+    const dupOwner = completedTitleToId.get(entry.title.toLowerCase());
+    assert.ok(!dupOwner || dupOwner === id, `${id} duplicates another completed episode title (${dupOwner})`);
 
     const shared = [...toks(entry.title)].filter((w) => toks(entry.thumbnailHook).has(w));
     assert.deepEqual(shared, [], `${id} thumbnailHook repeats title words: ${shared.join(", ")}`);
@@ -191,10 +194,18 @@ test("data/curated_slate.json preserves ep06-ep21, locks ep22-ep41 in strict 2:1
   }
   assert.ok(maxWhStreak <= 2, `Why/How streak ${maxWhStreak} exceeds 2`);
 
-  const { prompt } = buildNextPrompt(ROOT);
   assert.ok(
-    prompt.includes("Why Rolex Refuses to Sell You a $10,000 Watch"),
-    "EP22 prompt must resolve to the approved Rolex slot instead of Karl Marx",
+    String(byId.get("ep22").title).includes("Rolex") && !String(byId.get("ep22").title).includes("Karl Marx"),
+    "EP22 curated slot must remain Rolex instead of Karl Marx",
   );
-  assert.equal(prompt.includes("Karl Marx"), false, "Karl Marx must be removed from EP22 prompt");
+
+  const nextCurated = queue.find((e) => !completedIds.has(String(e.episode).toLowerCase()));
+  const { prompt } = buildNextPrompt(ROOT);
+  if (nextCurated) {
+    assert.ok(
+      prompt.includes(nextCurated.title),
+      `Next prompt must resolve to ${nextCurated.episode.toUpperCase()} (${nextCurated.title})`,
+    );
+  }
+  assert.equal(prompt.includes("Karl Marx"), false, "Karl Marx must never appear in next prompt");
 });

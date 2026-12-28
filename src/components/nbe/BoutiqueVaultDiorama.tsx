@@ -5,8 +5,8 @@ import { ThreeCanvas } from "@remotion/three";
 import { Easing, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import * as THREE from "three";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
-import { NBE_COLORS, NBE_FONTS } from "../../../design/tokens";
-import { DioramaEditorialLayer, type DioramaEditorialLayerProps } from "../../../components/nbe/DioramaEditorialLayer";
+import { NBE_COLORS, NBE_FONTS } from "../../design/tokens";
+import { DioramaEditorialLayer, type DioramaEditorialLayerProps } from "./DioramaEditorialLayer";
 
 export type BoutiqueVaultDioramaMode = "allocation_wall" | "cpo_vault";
 

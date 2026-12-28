@@ -42,5 +42,85 @@
     "bgm_nbe_market_a.mp3",
     "bgm_nbe_market_b.mp3"
   ],
-  "durationSec": 588.63
+  "durationSec": 588.81,
+  "gateReviews": {
+    "gateS": {
+      "verdict": "PASS",
+      "rounds": 2,
+      "finalScore": 88
+    },
+    "gateA": {
+      "verdict": "PASS",
+      "rounds": 3,
+      "tiebreaker": true,
+      "finalScore": 73,
+      "postFixHardBlockers": 0
+    },
+    "gateB": {
+      "verdict": "PASS",
+      "rounds": 2,
+      "r1Score": 74,
+      "finalScore": 95,
+      "rndVerdict": "PROMOTE",
+      "r2Model": "flash"
+    }
+  },
+  "cloudRunId": "52284979229",
+  "outputs": {
+    "master16x9": {
+      "file": "Ep22_Master_16x9.mp4",
+      "durationSec": 588.81,
+      "sizeMiB": 592.46,
+      "lufs": -14.6,
+      "truePeak": -4.0,
+      "sha256": "6efbabba30a2c9c826519322fa52c87ccfc7d67cde63780bc99582f77a544497"
+    },
+    "verticals": [
+      {
+        "file": "Ep22_Short1_9x16.mp4",
+        "durationSec": 46.91,
+        "sizeMiB": 36.1,
+        "lufs": -14.8,
+        "truePeak": -4.2,
+        "sha256": "c4a7ca91eb2f40c2bc296680160219d57debb25609271e74a1e5933c469b5a0b"
+      },
+      {
+        "file": "Ep22_Short2_9x16.mp4",
+        "durationSec": 41.81,
+        "sizeMiB": 30.25,
+        "lufs": -14.4,
+        "truePeak": -4.3,
+        "sha256": "4dbb493a36af9e3afc7fcc5c20209248c0a6bffa7d7bb4f9313ebef0cc0aef18"
+      }
+    ]
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v5.2.1",
+    "startedUtc": "2026-12-28T09:00:18Z",
+    "dispatchedUtc": "2026-12-28T11:25:08Z",
+    "completedUtc": "2026-12-28T11:48:38Z",
+    "totalCycleMinutes": 168.3,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 168.3,
+    "preProdMinutes": 144.8,
+    "cloudRenderMinutes": 14.4,
+    "proofQaMinutes": 9.1,
+    "deltaVsPrevMinutes": 7.0,
+    "tempoMedianPct": null,
+    "lufs": -14.6,
+    "truePeak": -4.0,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.4,
+      "topic_scout": 0.5,
+      "sec_research": 20.9,
+      "script_vo": 41.1,
+      "tsx": 18.2,
+      "stills_qa": 65.7,
+      "qa_handoff": 9.0,
+      "cloudRender": 14.4
+    },
+    "topBottleneck": "stills_qa (65.7m across Gate B R1->R2 8-fix batch + Cyrillic watch clip swap pixabay_122809->43295) & script_vo (41.1m incl. 2-round Gate S 88/100 + 10 Puck TTS calls w/ Ch06 pronunciation fix) — cloud_render 14.4m (862s, 14/14 green first try: bundle 54s, Short2 3m07s, Short1 3m11s, Ch05 3D 7m48s, master-teasers 1m21s, master-16x9 4m31s, cleanup 12s)",
+    "upgradeApplied": "Debuted NBE v5.2.1 curated 3-track rotated continuous master BGM (Act 1 Ch01-Ch04 market_a Funkeriffic -> 3.0s qsin crossfade -> Act 2 Ch05-Ch07 market_b Take the Ride; Shorts embedded forensic_a & market_b; 0 chapter-seam cuts); promoted WaitlistAllocationLedger (Gate B R2 95/100, PROMOTE) & BoutiqueVaultDiorama (luma 212.92-224.20, rebound cash physics + DioramaEditorialLayer) to src/components/nbe/; parameterized PnLStatement (unitNote, valueColLabel, pctColLabel); banned pixabay_122809 (Cyrillic watch dial) & hoisted 3 watch/seal cutouts to public/media/nbe/"
+  }
 }
