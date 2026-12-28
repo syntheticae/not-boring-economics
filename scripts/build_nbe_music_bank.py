@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
-"""Not Boring Economics v5.2 — $0 Real Instrumental Studio Music Bank Builder.
+"""Not Boring Economics v5.2.1 — $0 Real Instrumental Studio Music Bank Builder.
 
-Builds the 6-track (2 distinct A/B tracks x 3 bright editorial-economics moods) CC0 1.0
-studio instrumental bank in `public/audio/nbe_studio/` with vocal-pocket mastering EQ
-(-3 dB @ 1.6 kHz, -16 LUFS, 48 kHz stereo 128 kbps MP3, <= 12 MB total, stripped tags)
-and SHA-256 `manifest.json` (`version: "v5.2"`).
+Builds the 3-track user-curated full-groove CC0 1.0 studio instrumental bank in
+`public/audio/nbe_studio/` with vocal-pocket mastering EQ (-3 dB @ 1.6 kHz, -16 LUFS,
+48 kHz stereo 128 kbps MP3, <= 12 MB total, zero baked outro fade-outs, per-track
+`loopStartSec`, stripped tags) and SHA-256 `manifest.json` (`version: "v5.2.1"`).
 
 Permanently bans dramatic/thriller/sad orchestral tracks (`Final Step` / `Asking Questions`)
-that clash with NBE's bright editorial tone. All 6 tracks are 100% distinct from Blueprint
-Earth's `bpe_workshop` bank so the two channels maintain unmistakable sonic identities.
+at ep >= 21 and retires unapproved legacy tracks (`Beat One`, `3 am West End`, `Groovin`,
+`Funky Energy Loop`) at ep >= 22. All 3 tracks have 0% overlap with Blueprint Earth's
+v12 `bpe_workshop` bank so the two channels maintain unmistakable sonic identities.
 """
 
 from __future__ import annotations
@@ -39,6 +40,22 @@ BANNED_NBE_BGM_TITLES: tuple[str, ...] = (
     "Final Step",
     "Asking Questions",
 )
+RETIRED_NBE_BGM_FILES: tuple[str, ...] = (
+    "bgm_nbe_forensic_b.mp3",
+    "bgm_nbe_payoff_a.mp3",
+    "bgm_nbe_payoff_b.mp3",
+)
+RETIRED_NBE_BGM_TITLES: tuple[str, ...] = (
+    "Beat One",
+    "3 am West End",
+    "Groovin",
+    "Funky Energy Loop",
+)
+NBE_ROTATION_CYCLES: tuple[tuple[str, str], ...] = (
+    ("bgm_nbe_forensic_a.mp3", "bgm_nbe_market_a.mp3"),
+    ("bgm_nbe_market_a.mp3", "bgm_nbe_market_b.mp3"),
+    ("bgm_nbe_market_b.mp3", "bgm_nbe_forensic_a.mp3"),
+)
 BANNED_TRACKS_MANIFEST: list[dict[str, str]] = [
     {
         "file": "bgm_nbe_tension_a.mp3",
@@ -53,73 +70,69 @@ BANNED_TRACKS_MANIFEST: list[dict[str, str]] = [
         "reason": "Permanently banned (v5.2 / EP21 06:49-08:15): dark melancholic true-crime piano/strings clash with NBE bright editorial tone.",
     },
 ]
-
-CURATED_NBE_CC0_SLOTS: list[dict[str, Any]] = [
+RETIRED_TRACKS_MANIFEST: list[dict[str, str]] = [
     {
-        "id": "nbe_forensic_a",
-        "file": "bgm_nbe_forensic_a.mp3",
-        "mood": "forensic_groove",
-        "variant": "a",
-        "sourceName": "Gotta Keep On Movin.mp3",
-        "title": "Gotta Keep On Movin",
-        "artist": "Bryan Teoh (FreePD CC0)",
-        "bpm": 112,
-        "startSec": 4.0,
-    },
-    {
-        "id": "nbe_forensic_b",
         "file": "bgm_nbe_forensic_b.mp3",
-        "mood": "forensic_groove",
-        "variant": "b",
-        "sourceName": "Beat One.mp3",
         "title": "Beat One",
         "artist": "Kevin MacLeod (FreePD CC0)",
-        "bpm": 110,
-        "startSec": 4.0,
+        "reason": "Retired in v5.2.1 user curation (banned on ep >= 22); replaced by curated 3-track bank.",
     },
+    {
+        "file": "bgm_nbe_payoff_a.mp3",
+        "title": "3 am West End",
+        "artist": "Kevin MacLeod (FreePD CC0)",
+        "reason": "Retired in v5.2.1 user curation (banned on ep >= 22); replaced by curated 3-track bank.",
+    },
+    {
+        "file": "bgm_nbe_payoff_b.mp3",
+        "title": "Groovin",
+        "artist": "Brian Boyko (FreePD CC0)",
+        "reason": "Retired in v5.2.1 user curation (banned on ep >= 22); replaced by curated 3-track bank.",
+    },
+]
+
+CURATED_NBE_CC0_SLOTS: list[dict[str, Any]] = [
     {
         "id": "nbe_market_a",
         "file": "bgm_nbe_market_a.mp3",
         "mood": "market_pulse",
         "variant": "a",
+        "tier": 1,
         "sourceName": "Funkeriffic.mp3",
         "title": "Funkeriffic",
         "artist": "Kevin MacLeod (FreePD CC0)",
         "bpm": 114,
-        "startSec": 6.0,
+        "startSec": 0.5,
+        "durationSec": 204.5,
+        "loopStartSec": 4.0,
+    },
+    {
+        "id": "nbe_forensic_a",
+        "file": "bgm_nbe_forensic_a.mp3",
+        "mood": "forensic_groove",
+        "variant": "a",
+        "tier": 2,
+        "sourceName": "Gotta Keep On Movin.mp3",
+        "title": "Gotta Keep On Movin",
+        "artist": "Bryan Teoh (FreePD CC0)",
+        "bpm": 112,
+        "startSec": 4.0,
+        "durationSec": 135.5,
+        "loopStartSec": 14.0,
     },
     {
         "id": "nbe_market_b",
         "file": "bgm_nbe_market_b.mp3",
         "mood": "market_pulse",
         "variant": "b",
-        "sourceName": "Funky Energy Loop.mp3",
-        "title": "Funky Energy Loop",
-        "artist": "Kevin MacLeod (FreePD CC0)",
-        "bpm": 118,
-        "startSec": 4.0,
-    },
-    {
-        "id": "nbe_payoff_a",
-        "file": "bgm_nbe_payoff_a.mp3",
-        "mood": "payoff_lift",
-        "variant": "a",
-        "sourceName": "3 am West End.mp3",
-        "title": "3 am West End",
-        "artist": "Kevin MacLeod (FreePD CC0)",
-        "bpm": 92,
-        "startSec": 6.0,
-    },
-    {
-        "id": "nbe_payoff_b",
-        "file": "bgm_nbe_payoff_b.mp3",
-        "mood": "payoff_lift",
-        "variant": "b",
-        "sourceName": "Groovin.mp3",
-        "title": "Groovin",
-        "artist": "Brian Boyko (FreePD CC0)",
-        "bpm": 116,
-        "startSec": 4.0,
+        "tier": 3,
+        "sourceName": "Take the Ride.mp3",
+        "title": "Take the Ride",
+        "artist": "Bryan Teoh (FreePD CC0)",
+        "bpm": 115,
+        "startSec": 0.5,
+        "durationSec": 252.5,
+        "loopStartSec": 14.0,
     },
 ]
 
@@ -176,11 +189,12 @@ def master_track_for_bank(
     src_audio: Path,
     dst_mp3: Path,
     *,
-    duration_sec: float = 86.0,
+    duration_sec: float | None = None,
     start_sec: float = 0.0,
     bitrate: str = "128k",
+    bake_edge_fades: bool = False,
 ) -> dict[str, Any]:
-    """Trim to seamless loopable length, carve vocal pocket (-3 dB @ 1.6 kHz), normalize to -16 LUFS."""
+    """Trim to full natural groove length, carve vocal pocket (-3 dB @ 1.6 kHz), normalize to -16 LUFS."""
     dst_mp3.parent.mkdir(parents=True, exist_ok=True)
     p = subprocess.run(
         ["ffprobe", "-v", "error", "-print_format", "json", "-show_format", str(src_audio)],
@@ -189,17 +203,19 @@ def master_track_for_bank(
         check=True,
     )
     src_dur = float(json.loads(p.stdout)["format"]["duration"])
-    eff_start = start_sec if (src_dur - start_sec) >= duration_sec else 0.0
-    eff_dur = min(duration_sec, max(30.0, src_dur - eff_start - 0.5))
+    target_dur = float(duration_sec) if duration_sec is not None else max(30.0, src_dur - start_sec - 2.0)
+    eff_start = start_sec if (src_dur - start_sec) >= min(target_dur, 30.0) else 0.0
+    eff_dur = min(target_dur, max(30.0, src_dur - eff_start - 0.5))
     fade_out_st = max(1.0, eff_dur - 2.2)
 
+    fade_chain = f",afade=t=in:st=0:d=0.6,afade=t=out:st={fade_out_st:.2f}:d=2.2" if bake_edge_fades else ""
     pre_af = (
         f"atrim=start={eff_start:.2f}:duration={eff_dur:.2f},asetpts=PTS-STARTPTS,"
         "highpass=f=38,"
         "equalizer=f=110:width_type=q:w=0.8:g=1.0,"
         "equalizer=f=1600:width_type=q:w=0.9:g=-3.0,"
-        "equalizer=f=3000:width_type=q:w=1.0:g=-1.2,"
-        f"afade=t=in:st=0:d=0.6,afade=t=out:st={fade_out_st:.2f}:d=2.2"
+        "equalizer=f=3000:width_type=q:w=1.0:g=-1.2"
+        f"{fade_chain}"
     )
     # Pass 1: measure true loudnorm stats so percussive bass grooves never overshoot -16.0 LUFS
     p1 = subprocess.run(
@@ -252,31 +268,39 @@ def master_track_for_bank(
 def build_nbe_cc0_bank(
     bank_dir: Path = BANK_DIR,
     cache_dir: Path | None = None,
-    duration_sec: float = 86.0,
+    duration_sec: float | None = None,
     bitrate: str = "128k",
 ) -> dict[str, Any]:
     bank_dir.mkdir(parents=True, exist_ok=True)
+    for stale in (*BANNED_NBE_BGM_FILES, *RETIRED_NBE_BGM_FILES):
+        p_stale = bank_dir / stale
+        if p_stale.exists():
+            p_stale.unlink()
     tracks: list[dict[str, Any]] = []
     with tempfile.TemporaryDirectory() as td:
         for slot in CURATED_NBE_CC0_SLOTS:
             raw_dl = Path(td) / slot["sourceName"]
             _, source_url = _download_cc0_source(slot["sourceName"], raw_dl, cache_dir=cache_dir)
             out_mp3 = bank_dir / slot["file"]
+            slot_dur = float(duration_sec) if duration_sec is not None else float(slot["durationSec"])
             meta = master_track_for_bank(
                 raw_dl,
                 out_mp3,
-                duration_sec=duration_sec,
+                duration_sec=slot_dur,
                 start_sec=float(slot.get("startSec", 0.0)),
                 bitrate=bitrate,
+                bake_edge_fades=False,
             )
             tracks.append({
                 "id": slot["id"],
                 "file": slot["file"],
                 "mood": slot["mood"],
                 "variant": slot["variant"],
+                "tier": slot["tier"],
                 "title": slot["title"],
                 "artist": slot["artist"],
                 "bpm": slot["bpm"],
+                "loopStartSec": float(slot["loopStartSec"]),
                 "durationSec": meta["durationSec"],
                 "integratedLufs": meta["integratedLufs"],
                 "lraLu": meta["lraLu"],
@@ -291,11 +315,13 @@ def build_nbe_cc0_bank(
         raise RuntimeError(f"NBE studio bank exceeded {MAX_BANK_BYTES} bytes cap ({total_bytes} bytes)")
 
     manifest = {
-        "version": "v5.2",
+        "version": "v5.2.1",
         "sourceMode": "cc0-curated",
         "totalBytes": total_bytes,
         "maxBytes": MAX_BANK_BYTES,
+        "rotationCycles": [list(pair) for pair in NBE_ROTATION_CYCLES],
         "bannedTracks": BANNED_TRACKS_MANIFEST,
+        "retiredTracks": RETIRED_TRACKS_MANIFEST,
         "tracks": tracks,
     }
     (bank_dir / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
@@ -303,10 +329,10 @@ def build_nbe_cc0_bank(
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="Not Boring Economics v5 $0 Studio CC0 Music Bank Builder")
+    ap = argparse.ArgumentParser(description="Not Boring Economics v5.2.1 $0 Studio CC0 Music Bank Builder")
     ap.add_argument("--cache-dir", type=Path, default=None, help="Optional local cache dir containing FreePD MP3s")
     ap.add_argument("--bank-dir", type=Path, default=BANK_DIR)
-    ap.add_argument("--duration-sec", type=float, default=86.0)
+    ap.add_argument("--duration-sec", type=float, default=None, help="Optional override duration (defaults to full natural groove trim per slot)")
     ap.add_argument("--bitrate", default="128k")
     args = ap.parse_args()
 

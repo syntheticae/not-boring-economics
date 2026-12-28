@@ -2331,6 +2331,10 @@
       "thumbnailFile": "Ep21_Thumb_A.png",
       "openingArchetype": "Form10KLineAuditSlam",
       "thumbnailArchetype": "StudioObsidianSwapMetaphor",
+      "bgmActs": [
+        "bgm_nbe_forensic_a.mp3",
+        "bgm_nbe_market_a.mp3"
+      ],
       "subtitleLanguages": [
         "en"
       ],

@@ -27,6 +27,7 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 FFMPEG_SKILL_WIN = Path(r"C:\Users\afa\.gemini\config\plugins\ffmpeg-skill\scripts")
 FFMPEG_SKILL_LINUX = Path.home() / ".local" / "share" / "nbe-ffmpeg-skill" / "scripts"
 BANNED_BGM_FILES = {"bgm_nbe_tension_a.mp3", "bgm_nbe_tension_b.mp3"}
+RETIRED_BGM_FILES = {"bgm_nbe_forensic_b.mp3", "bgm_nbe_payoff_a.mp3", "bgm_nbe_payoff_b.mp3"}
 MAX_EPISODE_BGM_TRACKS = 3
 
 
@@ -98,6 +99,8 @@ def build_bgm_acts(
     tl = json.loads(timeline_path.read_text(encoding="utf-8"))
     chapters = tl.get("chapters") or []
     fps = float(tl.get("fps") or 30.0)
+    ep_m = re.search(r"ep(\d+)", str(tl.get("episode") or timeline_path.stem), re.I)
+    ep_num = int(ep_m.group(1)) if ep_m else 0
     if not chapters:
         raise ValueError(f"Timeline {timeline_path} contains no chapters")
 
@@ -115,6 +118,8 @@ def build_bgm_acts(
         bgm_name = Path(bgm_src).name.lower()
         if bgm_name in BANNED_BGM_FILES:
             raise ValueError(f"Banned dramatic BGM track '{bgm_name}' referenced by chapter '{ch.get('id')}'")
+        if ep_num >= 22 and bgm_name in RETIRED_BGM_FILES:
+            raise ValueError(f"Retired v5.2.1 BGM track '{bgm_name}' referenced by chapter '{ch.get('id')}' on ep{ep_num:02d}")
         bgm_path = bgm_root / bgm_src
         if not bgm_path.exists():
             raise FileNotFoundError(f"Missing studio BGM file: {bgm_path}")
@@ -225,18 +230,38 @@ def synthesize_continuous_bgm_wav(
     min_act_dur = min(float(a["durationSec"]) for a in acts)
     xf = min(crossfade_sec, max(0.25, min_act_dur * 0.25)) if k > 1 else 0.0
 
+    manifest_loop_starts: dict[str, float] = {}
+    manifest_has_no_fade: set[str] = set()
+    try:
+        first_parent = Path(acts[0]["path"]).parent
+        man_path = first_parent / "manifest.json"
+        if man_path.exists():
+            man_doc = json.loads(man_path.read_text(encoding="utf-8"))
+            for tr in man_doc.get("tracks") or []:
+                fname = str(tr.get("file") or "").lower()
+                if fname and tr.get("loopStartSec") is not None:
+                    manifest_loop_starts[fname] = float(tr["loopStartSec"])
+                    manifest_has_no_fade.add(fname)
+    except Exception:
+        pass
+
     with tempfile.TemporaryDirectory() as td:
         tmp_dir = Path(td)
         act_wavs: list[Path] = []
         for idx, act in enumerate(acts):
             src_mp3 = Path(act["path"])
             src_dur = probe_media_duration(src_mp3)
-            # Trim away baked 0.6s fade-in and 2.2s fade-out so crossfade-looping has ZERO volume holes.
-            # Copy 0 plays from trim_start (natural intro); continuation copies loop into the established
-            # groove at 14.0s (all 6 studio tracks are in full body groove at 14s, avoiding intro dips/restarts).
-            trim_start = 1.0 if src_dur > 10.0 else 0.0
-            loop_start = 14.0 if src_dur > 30.0 else trim_start
-            trim_end = max(loop_start + 3.0, src_dur - 2.6) if src_dur > 10.0 else src_dur
+            fname_low = src_mp3.name.lower()
+            # Full-groove v5.2.1 tracks have zero baked fade-outs and declare exact loopStartSec in manifest.json;
+            # legacy baked-fade tracks trim 1.0s head and 2.6s tail to prevent fade-holes.
+            if fname_low in manifest_has_no_fade:
+                trim_start = 0.0
+                loop_start = min(max(1.0, manifest_loop_starts.get(fname_low, 14.0)), max(1.0, src_dur - 4.0))
+                trim_end = max(loop_start + 3.0, src_dur - 0.25) if src_dur > 10.0 else src_dur
+            else:
+                trim_start = 1.0 if src_dur > 10.0 else 0.0
+                loop_start = 14.0 if src_dur > 30.0 else trim_start
+                trim_end = max(loop_start + 3.0, src_dur - 2.6) if src_dur > 10.0 else src_dur
             first_len = trim_end - trim_start
             loop_len = trim_end - loop_start
             loop_xf = min(2.0, max(0.2, loop_len * 0.18))

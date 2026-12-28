@@ -37,6 +37,37 @@ BANNED_DRAMATIC_BGM_FILES = (
     "bgm_nbe_tension_a.mp3",
     "bgm_nbe_tension_b.mp3",
 )
+RETIRED_NBE_BGM_FILES = (
+    "bgm_nbe_forensic_b.mp3",
+    "bgm_nbe_payoff_a.mp3",
+    "bgm_nbe_payoff_b.mp3",
+)
+
+
+def _prev_completed_bgm_opener(ep_num: int) -> tuple[str | None, str | None]:
+    """Return (prev_ep_id, prev_act1_filename) for latest completed episode before ep_num."""
+    reg_path = ROOT_DIR / "data" / "episode_registry.json"
+    if not reg_path.exists():
+        return None, None
+    try:
+        reg = json.loads(reg_path.read_text(encoding="utf-8"))
+        prev_eps = []
+        for entry in reg.get("episodes") or []:
+            if entry.get("status") != "completed":
+                continue
+            m = re.match(r"ep(\d+)$", str(entry.get("id") or "").strip().lower())
+            if m and int(m.group(1)) < ep_num:
+                prev_eps.append((int(m.group(1)), entry))
+        if not prev_eps:
+            return None, None
+        prev_eps.sort(key=lambda item: item[0])
+        last_entry = prev_eps[-1][1]
+        acts = last_entry.get("bgmActs") or []
+        if acts and isinstance(acts, list):
+            return str(last_entry.get("id")), Path(str(acts[0])).name.lower()
+    except Exception:
+        pass
+    return None, None
 VISUAL_ANCHOR_RE = re.compile(
     r"(SplitFootageDesk|Diorama|DioramaEditorialLayer|Chart|MarkerSplitBar|MarkerFlowDiagram|Cutout|Receipt|Video|<Img\b|<svg\b|"
     r"EvidenceHighlightCard|DeskCameraCanvas|ComparisonScaleBoard|PriceTagFlipCompare|"
@@ -154,8 +185,11 @@ def lint_pre_tts(ep: str, errors: list[str], warnings: list[str]) -> None:
             bgm_f = str(ch.get("bgmFile") or ch.get("bgmSrc") or "").strip()
             if bgm_f:
                 ch_bgms.append(bgm_f)
-                if ep_num >= 21 and Path(bgm_f).name.lower() in BANNED_DRAMATIC_BGM_FILES:
+                bgm_low = Path(bgm_f).name.lower()
+                if ep_num >= 21 and bgm_low in BANNED_DRAMATIC_BGM_FILES:
                     errors.append(f"NBE v5.2: Banned dramatic BGM '{bgm_f}' in data/{ep}_chapters.json ({ch.get('id')})")
+                if ep_num >= 22 and bgm_low in RETIRED_NBE_BGM_FILES:
+                    errors.append(f"NBE v5.2.1: Retired unapproved BGM '{bgm_f}' in data/{ep}_chapters.json ({ch.get('id')}) — use 3-track bank only")
             parts = ch.get("parts") or []
             if parts:
                 body = " ".join(str(p) for p in parts if p)
@@ -171,13 +205,24 @@ def lint_pre_tts(ep: str, errors: list[str], warnings: list[str]) -> None:
                 errors.append(f"NBE v5.2: {ep} uses {len(uniq_bgms)} distinct BGM tracks (> 3 cap; prefer 1-2): {uniq_bgms}")
             elif len(uniq_bgms) == 3:
                 warnings.append(f"NBE v5.2: {ep} uses 3 distinct BGM tracks (prefer 1-2 for minimal transitions)")
+            if ep_num >= 22:
+                prev_ep_id, prev_opener = _prev_completed_bgm_opener(ep_num)
+                curr_opener = Path(ch_bgms[0]).name.lower()
+                if prev_opener and curr_opener == prev_opener:
+                    errors.append(
+                        f"NBE v5.2.1: Cross-episode BGM rotation repeat — {ep} Act-1 opener '{curr_opener}' "
+                        f"repeats previous episode {prev_ep_id} (rotate to a different track from the 3-track bank)"
+                    )
 
     if verticals_json.exists():
         vdata = json.loads(verticals_json.read_text(encoding="utf-8"))
         for item in vdata.get("clips") or vdata.get("verticals") or []:
             vbgm = str(item.get("bgmFile") or item.get("bgmSrc") or "").strip()
-            if ep_num >= 21 and vbgm and Path(vbgm).name.lower() in BANNED_DRAMATIC_BGM_FILES:
+            vbgm_low = Path(vbgm).name.lower() if vbgm else ""
+            if ep_num >= 21 and vbgm_low in BANNED_DRAMATIC_BGM_FILES:
                 errors.append(f"NBE v5.2: Banned dramatic BGM '{vbgm}' in data/{ep}_verticals.json ({item.get('id')})")
+            if ep_num >= 22 and vbgm_low in RETIRED_NBE_BGM_FILES:
+                errors.append(f"NBE v5.2.1: Retired unapproved BGM '{vbgm}' in data/{ep}_verticals.json ({item.get('id')}) — use 3-track bank only")
             vtitle = str(item.get("title") or "")
             if "launch teaser" in vtitle.lower():
                 msg = f"Vertical {item.get('id')} title uses banned 'Launch Teaser' suffix (use standalone paradox hook)"
@@ -410,22 +455,36 @@ def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
                     bsrc = str(ch.get("bgmSrc") or ch.get("bgmFile") or "").strip()
                     if bsrc:
                         tl_bgms.append(bsrc)
-                        if Path(bsrc).name.lower() in BANNED_DRAMATIC_BGM_FILES:
+                        bname = Path(bsrc).name.lower()
+                        if bname in BANNED_DRAMATIC_BGM_FILES:
                             errors.append(f"NBE v5.2: Banned dramatic BGM '{bsrc}' in {tl_path.name} ({ch.get('id')})")
+                        if ep_num >= 22 and bname in RETIRED_NBE_BGM_FILES:
+                            errors.append(f"NBE v5.2.1: Retired unapproved BGM '{bsrc}' in {tl_path.name} ({ch.get('id')}) — use 3-track bank only")
                 uniq_tl_bgms = sorted(set(tl_bgms))
                 if len(uniq_tl_bgms) > 3:
                     errors.append(f"NBE v5.2: {tl_path.name} uses {len(uniq_tl_bgms)} distinct BGM tracks (> 3 cap; prefer 1-2): {uniq_tl_bgms}")
                 elif len(uniq_tl_bgms) == 3:
                     warnings.append(f"NBE v5.2: {tl_path.name} uses 3 distinct BGM tracks (prefer 1-2)")
+                if ep_num >= 22 and tl_bgms:
+                    prev_ep_id, prev_opener = _prev_completed_bgm_opener(ep_num)
+                    curr_opener = Path(tl_bgms[0]).name.lower()
+                    if prev_opener and curr_opener == prev_opener:
+                        errors.append(
+                            f"NBE v5.2.1: Cross-episode BGM rotation repeat — {ep} Act-1 opener '{curr_opener}' "
+                            f"repeats previous episode {prev_ep_id} (rotate to a different track from the 3-track bank)"
+                        )
 
-            # Also scan verticals timeline JSON for banned dramatic BGM
+            # Also scan verticals timeline JSON for banned dramatic BGM (and retired tracks on ep >= 22)
             vtl_path = ROOT_DIR / "src" / "data" / f"{ep}_verticals_timeline.json"
             if vtl_path.exists():
                 vtl_doc = json.loads(vtl_path.read_text(encoding="utf-8"))
                 for vch in vtl_doc.get("verticals") or vtl_doc.get("chapters") or []:
                     vbsrc = str(vch.get("bgmSrc") or vch.get("bgmFile") or "").strip()
-                    if vbsrc and Path(vbsrc).name.lower() in BANNED_DRAMATIC_BGM_FILES:
+                    vbname = Path(vbsrc).name.lower() if vbsrc else ""
+                    if vbname in BANNED_DRAMATIC_BGM_FILES:
                         errors.append(f"NBE v5.2: Banned dramatic BGM '{vbsrc}' in {vtl_path.name} ({vch.get('id')})")
+                    if ep_num >= 22 and vbname in RETIRED_NBE_BGM_FILES:
+                        errors.append(f"NBE v5.2.1: Retired unapproved BGM '{vbsrc}' in {vtl_path.name} ({vch.get('id')}) — use 3-track bank only")
 
             for fp in tsx_files:
                 rel = fp.relative_to(ROOT_DIR).as_posix()
@@ -434,6 +493,10 @@ def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
                 for bfile in BANNED_DRAMATIC_BGM_FILES:
                     if bfile in vcode:
                         errors.append(f"NBE v5.2: Banned dramatic BGM '{bfile}' referenced in {rel}")
+                if ep_num >= 22:
+                    for rfile in RETIRED_NBE_BGM_FILES:
+                        if rfile in vcode:
+                            errors.append(f"NBE v5.2.1: Retired unapproved BGM '{rfile}' referenced in {rel} — use 3-track bank only")
                 if "chapters" in fp.parts:
                     for bed_m in re.finditer(r"<CinemaAudioBedNBE\b[^>]*>", vcode, re.S):
                         if not re.search(r'\bbgmMode\s*=\s*["\']master["\']', bed_m.group(0)):

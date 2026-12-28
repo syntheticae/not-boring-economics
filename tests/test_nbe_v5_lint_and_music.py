@@ -16,11 +16,13 @@ import master_v5_singlepass as master_mod  # noqa: E402
 import pre_flight_lint as lint_mod  # noqa: E402
 
 BPE_SOURCES = {
+    "Planeteer Reaction.mp3",
+    "Driving Concern.mp3",
+    "Arpent.mp3",
     "Limit 70.mp3",
     "From Page to Practice.mp3",
     "Chronos.mp3",
     "Screen Saver.mp3",
-    "Driving Concern.mp3",
     "Hidden Truth.mp3",
     "Meditating Beat.mp3",
     "Horizon Flare.mp3",
@@ -29,28 +31,55 @@ BPE_SOURCES = {
 
 class TestNbeV5MusicAndLint(unittest.TestCase):
     def test_music_bank_slots_are_distinct_from_bpe_and_manifest_valid(self) -> None:
-        self.assertEqual(len(music_bank.CURATED_NBE_CC0_SLOTS), 6)
-        moods = {s["mood"] for s in music_bank.CURATED_NBE_CC0_SLOTS}
-        self.assertEqual(moods, {"forensic_groove", "market_pulse", "payoff_lift"})
+        self.assertEqual(len(music_bank.CURATED_NBE_CC0_SLOTS), 3)
+        titles = {s["title"] for s in music_bank.CURATED_NBE_CC0_SLOTS}
+        self.assertEqual(titles, {"Funkeriffic", "Gotta Keep On Movin", "Take the Ride"})
         self.assertIn("bgm_nbe_tension_a.mp3", music_bank.BANNED_NBE_BGM_FILES)
         self.assertIn("bgm_nbe_tension_b.mp3", music_bank.BANNED_NBE_BGM_FILES)
+        self.assertEqual(
+            set(music_bank.RETIRED_NBE_BGM_FILES),
+            {"bgm_nbe_forensic_b.mp3", "bgm_nbe_payoff_a.mp3", "bgm_nbe_payoff_b.mp3"},
+        )
         self.assertIn("Final Step", music_bank.BANNED_NBE_BGM_TITLES)
         self.assertIn("Asking Questions", music_bank.BANNED_NBE_BGM_TITLES)
         for slot in music_bank.CURATED_NBE_CC0_SLOTS:
             self.assertNotIn(slot["sourceName"], BPE_SOURCES)
             self.assertNotIn(slot["file"], music_bank.BANNED_NBE_BGM_FILES)
+            self.assertNotIn(slot["file"], music_bank.RETIRED_NBE_BGM_FILES)
             self.assertNotIn(slot["title"], music_bank.BANNED_NBE_BGM_TITLES)
+            self.assertGreater(float(slot.get("loopStartSec", 0.0)), 0.0)
         bank_dir = ROOT / "public" / "audio" / "nbe_studio"
-        for banned_file in music_bank.BANNED_NBE_BGM_FILES:
-            self.assertFalse((bank_dir / banned_file).exists(), f"Banned dramatic BGM still on disk: {banned_file}")
+        for absent in (*music_bank.BANNED_NBE_BGM_FILES, *music_bank.RETIRED_NBE_BGM_FILES):
+            self.assertFalse((bank_dir / absent).exists(), f"Banned/retired BGM still on disk: {absent}")
         manifest_path = bank_dir / "manifest.json"
         self.assertTrue(manifest_path.exists())
         manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-        self.assertEqual(manifest["version"], "v5.2")
-        self.assertEqual(len(manifest["tracks"]), 6)
+        self.assertEqual(manifest["version"], "v5.2.1")
+        self.assertEqual(len(manifest["tracks"]), 3)
         self.assertLessEqual(manifest["totalBytes"], music_bank.MAX_BANK_BYTES)
         banned_ids = {b["file"] for b in (manifest.get("bannedTracks") or [])}
         self.assertTrue({"bgm_nbe_tension_a.mp3", "bgm_nbe_tension_b.mp3"}.issubset(banned_ids))
+        retired_ids = {b["file"] for b in (manifest.get("retiredTracks") or [])}
+        self.assertEqual(retired_ids, {"bgm_nbe_forensic_b.mp3", "bgm_nbe_payoff_a.mp3", "bgm_nbe_payoff_b.mp3"})
+        for tr in manifest["tracks"]:
+            self.assertGreater(float(tr.get("loopStartSec", 0.0)), 0.0)
+            self.assertGreaterEqual(float(tr["durationSec"]), 130.0)
+            mp3_path = bank_dir / tr["file"]
+            self.assertTrue(mp3_path.exists())
+            # Zero baked fade-out: trailing 2s RMS must stay full groove (>= -26 dBFS)
+            tail_start = max(0.0, float(tr["durationSec"]) - 2.0)
+            r = subprocess.run(
+                [
+                    "ffmpeg", "-hide_banner", "-ss", f"{tail_start:.2f}", "-t", "2.0",
+                    "-i", str(mp3_path), "-af", "astats=metadata=0:reset=0", "-f", "null", "-",
+                ],
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+            rms_lines = [ln.split(":")[-1].strip() for ln in (r.stderr or "").splitlines() if "RMS level dB:" in ln]
+            self.assertTrue(rms_lines, f"Could not measure trailing RMS for {tr['file']}")
+            self.assertGreaterEqual(float(rms_lines[-1]), -26.0, f"Baked fade-out detected in {tr['file']}: {rms_lines[-1]} dBFS")
 
     def test_v5_pre_still_gates_enforce_audible_bgm_and_overlays_for_ep19_plus(self) -> None:
         orig_root = lint_mod.ROOT_DIR
@@ -180,22 +209,37 @@ class TestNbeV5MusicAndLint(unittest.TestCase):
             with self.assertRaises(ValueError):
                 master_mod.build_bgm_acts([tmp / "Ep21Ch01_raw.mp4"], bad_ban, ROOT / "public", probed_durations=[10.0])
 
-            # > 3 distinct tracks must hard-fail
+            # > 3 distinct tracks must hard-fail (use isolated bgm_root with 4 synthetic files)
+            synth_bgm_root = tmp / "synth_public"
+            (synth_bgm_root / "audio" / "nbe_studio").mkdir(parents=True)
+            for fn in ("bgm_a.mp3", "bgm_b.mp3", "bgm_c.mp3", "bgm_d.mp3"):
+                (synth_bgm_root / "audio" / "nbe_studio" / fn).write_bytes(b"stub")
             bad_cap = tmp / "bad_cap.json"
             bad_cap.write_text(json.dumps({
                 "episode": "ep21",
                 "chapters": [
-                    {"id": "ch01", "compId": "Ep21Ch01", "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_a.mp3", "durationSec": 10.0},
-                    {"id": "ch02", "compId": "Ep21Ch02", "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_b.mp3", "durationSec": 10.0},
-                    {"id": "ch03", "compId": "Ep21Ch03", "bgmSrc": "audio/nbe_studio/bgm_nbe_market_a.mp3", "durationSec": 10.0},
-                    {"id": "ch04", "compId": "Ep21Ch04", "bgmSrc": "audio/nbe_studio/bgm_nbe_payoff_b.mp3", "durationSec": 10.0},
+                    {"id": "ch01", "compId": "Ep21Ch01", "bgmSrc": "audio/nbe_studio/bgm_a.mp3", "durationSec": 10.0},
+                    {"id": "ch02", "compId": "Ep21Ch02", "bgmSrc": "audio/nbe_studio/bgm_b.mp3", "durationSec": 10.0},
+                    {"id": "ch03", "compId": "Ep21Ch03", "bgmSrc": "audio/nbe_studio/bgm_c.mp3", "durationSec": 10.0},
+                    {"id": "ch04", "compId": "Ep21Ch04", "bgmSrc": "audio/nbe_studio/bgm_d.mp3", "durationSec": 10.0},
                 ],
             }), encoding="utf-8")
             with self.assertRaises(ValueError):
                 master_mod.build_bgm_acts(
                     [tmp / f"Ep21Ch0{i}_raw.mp4" for i in range(1, 5)],
-                    bad_cap, ROOT / "public", probed_durations=[10.0] * 4,
+                    bad_cap, synth_bgm_root, probed_durations=[10.0] * 4,
                 )
+
+            # Retired tracks must be rejected on ep >= 22
+            bad_retired = tmp / "bad_retired.json"
+            bad_retired.write_text(json.dumps({
+                "episode": "ep22",
+                "chapters": [
+                    {"id": "ch01", "compId": "Ep22Ch01", "bgmSrc": "audio/nbe_studio/bgm_nbe_payoff_a.mp3", "durationSec": 10.0},
+                ],
+            }), encoding="utf-8")
+            with self.assertRaises(ValueError):
+                master_mod.build_bgm_acts([tmp / "Ep22Ch01_raw.mp4"], bad_retired, synth_bgm_root, probed_durations=[10.0])
 
     def test_master_seamless_bgm_eliminates_86s_loop_fade_hole_and_crossfades_cleanly(self) -> None:
         bank_dir = ROOT / "public" / "audio" / "nbe_studio"
@@ -345,6 +389,66 @@ class TestNbeV5MusicAndLint(unittest.TestCase):
                 warns2: list[str] = []
                 lint_mod.lint_pre_still("ep21", errs2, warns2)
                 self.assertEqual(errs2, [], f"Expected compliant v5.2 ep21 to pass, got: {errs2}")
+        finally:
+            lint_mod.ROOT_DIR = orig_root
+
+    def test_v521_retired_track_ban_and_cross_episode_bgm_rotation_at_ep22_plus(self) -> None:
+        orig_root = lint_mod.ROOT_DIR
+        try:
+            with tempfile.TemporaryDirectory() as td:
+                tmp_root = Path(td)
+                (tmp_root / "data").mkdir(parents=True)
+                (tmp_root / "src" / "data").mkdir(parents=True)
+                ep_ch = tmp_root / "src" / "episodes" / "ep22" / "chapters"
+                ep_ch.mkdir(parents=True)
+                (tmp_root / "public" / "media" / "ep22" / "broll").mkdir(parents=True)
+                (tmp_root / "public" / "media" / "ep22" / "broll" / "broll_manifest.json").write_text('{"clips":[]}', encoding="utf-8")
+                (tmp_root / "data" / "episode_registry.json").write_text(json.dumps({
+                    "episodes": [
+                        {"id": "ep21", "status": "completed", "bgmActs": ["bgm_nbe_forensic_a.mp3", "bgm_nbe_market_a.mp3"]},
+                    ]
+                }), encoding="utf-8")
+                # Repeat ep21's Act-1 opener AND reference retired bgm_nbe_payoff_a.mp3
+                (tmp_root / "src" / "data" / "ep22_timeline.json").write_text(json.dumps({
+                    "episode": "ep22",
+                    "bgmMode": "master",
+                    "chapters": [
+                        {"id": "ch01", "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_a.mp3", "words": []},
+                        {"id": "ch02", "bgmSrc": "audio/nbe_studio/bgm_nbe_payoff_a.mp3", "words": []},
+                    ],
+                }), encoding="utf-8")
+                (ep_ch / "Ep22Ch01.tsx").write_text(
+                    'export const brollDurationFrames = 300;\n'
+                    'export const Ep22Ch01 = () => (\n'
+                    '  <>\n'
+                    '    <CinemaAudioBedNBE voSrc="audio/ep22/full/ep22_ch01_vo.mp3" bgmSrc="audio/nbe_studio/bgm_nbe_forensic_a.mp3" bgmMode="master" totalFrames={900} bgmUnderVoVol={0.28} sfxCues={[]} />\n'
+                    '    <BrollStickerPopupNBE stickerSrc="a.png" label="X" />\n'
+                    '    <BrollRedMarkerSpotNBE x={10} y={10} width={80} height={80} />\n'
+                    '  </>\n'
+                    ');\n',
+                    encoding="utf-8",
+                )
+                lint_mod.ROOT_DIR = tmp_root
+                errs: list[str] = []
+                warns: list[str] = []
+                lint_mod.lint_pre_still("ep22", errs, warns)
+                joined = "\n".join(errs)
+                self.assertIn("Retired", joined, f"Expected retired track hard ERROR on ep22: {errs}")
+                self.assertIn("rotation", joined.lower(), f"Expected cross-episode Act-1 rotation hard ERROR on ep22: {errs}")
+
+                # Fix: rotate Act-1 opener to bgm_nbe_market_a.mp3 + bgm_nbe_market_b.mp3
+                (tmp_root / "src" / "data" / "ep22_timeline.json").write_text(json.dumps({
+                    "episode": "ep22",
+                    "bgmMode": "master",
+                    "chapters": [
+                        {"id": "ch01", "bgmSrc": "audio/nbe_studio/bgm_nbe_market_a.mp3", "words": []},
+                        {"id": "ch02", "bgmSrc": "audio/nbe_studio/bgm_nbe_market_b.mp3", "words": []},
+                    ],
+                }), encoding="utf-8")
+                errs2: list[str] = []
+                warns2: list[str] = []
+                lint_mod.lint_pre_still("ep22", errs2, warns2)
+                self.assertEqual(errs2, [], f"Expected rotated v5.2.1 ep22 to pass: {errs2}")
         finally:
             lint_mod.ROOT_DIR = orig_root
 

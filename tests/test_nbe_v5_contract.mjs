@@ -20,11 +20,13 @@ const V5_FILES = [
 ];
 
 const BPE_TRACK_TITLES = new Set([
+  "Planeteer Reaction",
+  "Driving Concern",
+  "Arpent",
   "Limit 70",
   "From Page to Practice",
   "Chronos",
   "Screen Saver",
-  "Driving Concern",
   "Hidden Truth",
   "Meditating Beat",
   "Horizon Flare",
@@ -80,41 +82,44 @@ test("CinemaAudioBedNBE raises default bgmUnderVoVol to calibrated 0.25-0.30 ban
   assert.ok(/<Audio\s+src=\{staticFile\(bgmSrc\)\}[^>]*\bloop\b/.test(src), "CinemaAudioBedNBE must loop bgmSrc when embedded");
 });
 
-test("public/audio/nbe_studio/manifest.json contains 6 clean CC0 1.0 studio tracks <= 12 MB with dramatic tracks permanently banned", () => {
+test("public/audio/nbe_studio/manifest.json contains 3 user-curated full-groove CC0 1.0 studio tracks <= 12 MB with dramatic & retired tracks removed", () => {
   assert.ok(fs.existsSync(STUDIO_MANIFEST), "Missing public/audio/nbe_studio/manifest.json");
   const man = JSON.parse(fs.readFileSync(STUDIO_MANIFEST, "utf-8"));
-  assert.equal(man.version, "v5.2");
-  assert.equal(man.tracks.length, 6, "Expected 6 clean studio tracks (3 bright editorial moods x A/B)");
+  assert.equal(man.version, "v5.2.1");
+  assert.equal(man.tracks.length, 3, "Expected 3 user-curated studio tracks (Funkeriffic, Gotta Keep On Movin, Take the Ride)");
   assert.ok(man.totalBytes <= 12 * 1024 * 1024, `Studio bank ${man.totalBytes} bytes exceeds 12 MB cap`);
-  const moods = new Set(man.tracks.map((t) => t.mood));
-  for (const mood of ["forensic_groove", "market_pulse", "payoff_lift"]) {
-    assert.ok(moods.has(mood), `Missing NBE studio mood ${mood}`);
+  const titles = new Set(man.tracks.map((t) => t.title));
+  for (const title of ["Funkeriffic", "Gotta Keep On Movin", "Take the Ride"]) {
+    assert.ok(titles.has(title), `Missing approved NBE studio track ${title}`);
   }
-  assert.equal(moods.has("ledger_tension"), false, "Dramatic ledger_tension mood must be permanently banned");
-  for (const banned of ["bgm_nbe_tension_a.mp3", "bgm_nbe_tension_b.mp3"]) {
-    assert.equal(fs.existsSync(path.join(ROOT, "public", "audio", "nbe_studio", banned)), false, `Banned track ${banned} must not exist on disk`);
+  for (const absent of ["bgm_nbe_tension_a.mp3", "bgm_nbe_tension_b.mp3", "bgm_nbe_forensic_b.mp3", "bgm_nbe_payoff_a.mp3", "bgm_nbe_payoff_b.mp3"]) {
+    assert.equal(fs.existsSync(path.join(ROOT, "public", "audio", "nbe_studio", absent)), false, `Banned/retired track ${absent} must not exist on disk`);
   }
   for (const t of man.tracks) {
     assert.ok(String(t.license).includes("CC0 1.0"), `Track ${t.id} must be CC0 1.0`);
     assert.equal(BPE_TRACK_TITLES.has(t.title), false, `Track ${t.title} must not overlap with Blueprint Earth`);
-    assert.equal(["Final Step", "Asking Questions"].includes(t.title), false, `Banned dramatic title ${t.title} leaked`);
+    assert.ok(Number(t.loopStartSec) > 0, `Track ${t.id} must define loopStartSec`);
+    assert.ok(Number(t.durationSec) >= 130, `Track ${t.id} should be full natural groove length (>= 130s)`);
     assert.ok(fs.existsSync(path.join(ROOT, "public", "audio", "nbe_studio", t.file)), `Missing MP3 ${t.file}`);
   }
 });
 
-test("next-remote-prompt.js emits clean plain-text English v5.2 episode & general prompts with zero markdown symbols", () => {
-  const { prompt } = buildNextPrompt(ROOT);
+test("next-remote-prompt.js emits clean plain-text English v5.2.1 episode & general prompts with cross-episode bgmActs rotation and zero markdown symbols", () => {
+  const { prompt, nextBgmActs } = buildNextPrompt(ROOT);
   const general = buildGeneralPrompt();
+  assert.ok(Array.isArray(nextBgmActs) && nextBgmActs.length === 2, "buildNextPrompt must return rotated nextBgmActs pair");
+  assert.notEqual(nextBgmActs[0], "bgm_nbe_forensic_a.mp3", "EP22 Act-1 opener must rotate away from EP21's bgm_nbe_forensic_a.mp3");
   for (const [name, text] of [
     ["episode", prompt],
     ["general", general],
   ]) {
-    assert.ok(text.includes("Not Boring Economics") && text.includes("v5.2"), `${name} prompt must reference NBE v5.2`);
+    assert.ok(text.includes("Not Boring Economics") && text.includes("v5.2.1"), `${name} prompt must reference NBE v5.2.1`);
     assert.ok(text.includes("nbe-scriptwriter") && text.includes("nbe-script-reviewer") && text.includes("Gate S"), `${name} prompt must reference Gate S script skills`);
     assert.ok(text.includes("190 to 200") && text.includes("178 to 188"), `${name} prompt must reference locked Long vs breathable Shorts tempo`);
-    assert.ok(text.includes("public/audio/nbe_studio/") && text.includes("0.28") && text.includes('bgmMode="master"'), `${name} prompt must reference v5.2 master continuous audio & level`);
+    assert.ok(text.includes("public/audio/nbe_studio/") && text.includes("Take the Ride") && text.includes("bgmActs") && text.includes("0.28") && text.includes('bgmMode="master"'), `${name} prompt must reference v5.2.1 3-track rotated master audio`);
     assert.ok(text.includes("DioramaEditorialLayer") && text.includes("BrollStickerPopupNBE") && text.includes("ForensicMapCanvas") && text.includes("VerticalForensicSlab"), `${name} prompt must reference v5.2 components`);
     assert.equal(text.includes("ledger_tension"), false, `${name} prompt must never reference banned ledger_tension mood`);
+    assert.equal(text.includes("Beat One"), false, `${name} prompt must never reference retired Beat One`);
     assert.equal(text.includes("**"), false, `${name} prompt must contain zero ** markdown symbols`);
     assert.equal(text.includes("##"), false, `${name} prompt must contain zero ## markdown headings`);
     assert.equal(text.includes("`"), false, `${name} prompt must contain zero backticks`);
