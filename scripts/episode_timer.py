@@ -263,7 +263,7 @@ def finish_timer(
 
     timing: dict[str, Any] = {
         "track": track,
-        "pipelineVersion": "v5.2.1",
+        "pipelineVersion": "v5.3",
         "startedUtc": started,
         "dispatchedUtc": dispatched,
         "completedUtc": now,

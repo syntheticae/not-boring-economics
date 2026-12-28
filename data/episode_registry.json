@@ -2588,7 +2588,128 @@
         "archiveSha256": "2c3224ddac49995749c2cec14b7e8253150b82900a5474745bcf5af768cc0e8a",
         "archivedUtc": "2026-12-28T11:53:17Z"
       }
+    },
+    {
+      "id": "ep23",
+      "status": "completed",
+      "title": "How McDonald's Makes $10.4B on Rent",
+      "evidenceTrack": "Track 1",
+      "primaryFiling": "McDonald's Corp (MCD) FY2025 Form 10-K (0000063908-26-000035, filed Feb 24 2026) + Q3 2026 Form 10-Q (0000063908-26-000083) + Historical FY2015/FY2018/FY2020/FY2021 Form 10-Ks + Nov 10 2015 Form 8-K Ex. 99.1 REIT Rejection Release + FY2025 SEC Form 10-K Peer Audits (CMG 0001058090-26-000009, YUM 0001041061-26-000084, QSR 0001618756-26-000017, DPZ 0001193125-26-062321, WEN 0000030697-26-000009) + UNH Paul College Rosenberg Franchise Center (1956 Franchise Realty Corp)",
+      "pillar": "Company Forensics",
+      "ticker": "MCD",
+      "thumbnailFile": "Ep23_Thumb_A.png",
+      "openingArchetype": "CounterintuitiveNumberReveal",
+      "thumbnailArchetype": "RippedPaperMacroReveal",
+      "bgmActs": [
+        "bgm_nbe_forensic_a.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52344323491",
+      "distinctiveEntities": [
+        "mcdonald's",
+        "mcd",
+        "franchise realty corporation",
+        "harry sonneborn",
+        "ray kroc",
+        "percentage rent",
+        "master tenant sublease",
+        "reit spin-off rejection",
+        "refranchising",
+        "chipotle",
+        "cmg",
+        "yum brands",
+        "restaurant brands international",
+        "domino's pizza",
+        "wendy's",
+        "historical cost accounting"
+      ],
+      "durationSec16x9": 613.11,
+      "verticalPack": {
+        "files": [
+          "Ep23_Short1_9x16.mp4",
+          "Ep23_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          44.61,
+          46.71
+        ],
+        "metrics": {
+          "lufs": [
+            -14.5,
+            -14.3
+          ],
+          "truePeak": [
+            -4.3,
+            -4.1
+          ],
+          "brollCoverageAvg": 54.2
+        }
+      },
+      "gateReviews": {
+        "gateS": {
+          "verdict": "PASS",
+          "rounds": 4,
+          "finalScore": 89
+        },
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "finalScore": 88
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 75,
+          "finalScore": 96,
+          "rndVerdict": "PROMOTE",
+          "r2Model": "flash"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.5,
+        "truePeak16x9": -4.2,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 48.1,
+        "dioramaLumaMin": 219.6
+      },
+      "innovationBet": {
+        "name": "PropertyLeaseStackBoard",
+        "gateBScore": 96,
+        "verdict": "PROMOTE",
+        "promotedPath": "src/components/nbe/PropertyLeaseStackBoard.tsx"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.3",
+        "startedUtc": "2026-12-28T14:28:22Z",
+        "dispatchedUtc": "2026-12-28T17:09:33Z",
+        "completedUtc": "2026-12-28T17:29:26Z",
+        "totalCycleMinutes": 181.1,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 181.1,
+        "preProdMinutes": 161.2,
+        "cloudRenderMinutes": 15.8,
+        "proofQaMinutes": 3.3,
+        "deltaVsPrevMinutes": 12.8,
+        "tempoMedianPct": null,
+        "lufs": -14.5,
+        "truePeak": -4.2,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.2,
+          "topic_scout": 0.6,
+          "sec_research": 18.7,
+          "script_vo": 47.4,
+          "tsx": 23.6,
+          "stills_qa": 70.5,
+          "qa_handoff": 3.3,
+          "cloudRender": 15.8
+        },
+        "topBottleneck": "stills_qa (70.5m across Gate B R1->R2 10-fix batch + German aerial swap pixabay_223171->168811) & script_vo (47.4m incl. 4-round Gate S 89/100 + 9/9 zero-resynth Puck TTS calls) — cloud_render 15.8m (945s, 14/14 green first try: bundle 52s, Short2 3m27s, Short1 3m44s, Ch05 3D 7m26s, Ch07 7m55s, master-teasers 1m17s, master-16x9 6m15s, cleanup 11s)",
+        "upgradeApplied": "Debuted NBE v5.3 flagship: strictly 1 continuous single-track rotated master BGM (bgm_nbe_forensic_a.mp3 Gotta Keep On Movin, bgmActCount=1, 0 switches, 0 audio rescues), two-sided post-trim adaptive Puck VO tempo lock (186.4-191.9 WPM, 5.5 WPM spread <=12; Shorts 179.4-179.5 WPM; 9/9 zero-resynth calls), EditorialBarChart + EditorialTextReveal masked serif headlines; promoted PropertyLeaseStackBoard (Gate B R2 96/100 TIED ALL-TIME RECORD, PROMOTE 15/15) & CornerLandlordDiorama (luma 219.60-233.88) to src/components/nbe/; permanently fixed render_episode_stills.py auto-_diorama_3d sampling (EP22 Lesson #2), StagedMarkerLineChart dynamic pill width, & ForensicMapCanvas labelDx; banned pixabay_223171 & hoisted 3 QSR/deed cutouts to public/media/nbe/"
+      }
     }
   ],
-  "updatedUtc": "2026-12-28T11:49:40Z"
+  "updatedUtc": "2026-12-28T17:28:00Z"
 }

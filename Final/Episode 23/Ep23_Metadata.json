@@ -1,0 +1,124 @@
+{
+  "episode": "ep23",
+  "title": "How McDonald's Makes $10.4B on Rent",
+  "pillar": "Company Forensics",
+  "evidenceTrack": "Track 1",
+  "ticker": "MCD",
+  "thumbnailText": "LANDLORD EMPIRE",
+  "thumbnailFile": "Final/Episode 23/Ep23_Thumb_A.png",
+  "srtEnFile": "Final/Episode 23/Ep23_Master_16x9.en.srt",
+  "description": "Walk into a McDonald's drive-thru and it looks like a burger chain — yet McDonald's Corporation's audited FY2025 SEC Form 10-K reveals its #1 revenue line isn't burgers at all: it collected $10.44 billion in rent from franchisees (ahead of $9.69 billion in company-owned burger sales), clearing an 84.2% franchised margin ($13.93B on $16.55B) versus just 14.7% inside its own company-run kitchens ($1.42B on $9.69B). We audit the full real-estate machine directly from SEC Form 10-K and Q3 2026 Form 10-Q filings: why Harry Sonneborn's 1956 Franchise Realty Corporation turned 20-year leases into an inflation-indexed top-line siphon (~70.8% variable percentage rent above the $3.05B 2026 minimum floor, ~15.7% combined rent-plus-royalty take rate on conventional franchised sales); busting the viral myth that McDonald's owns every lot (only 49.8% of its 45,356 global stores sit in the rent-paying conventional base, and in consolidated markets it owns ~56% of land and ~80% of buildings while acting as master tenant on the remaining ~44%, paying $1.63B to underlying landlords and subleasing to operators); why U.S. GAAP historical cost freezes $49.3B gross ($28.2B net) PP&E at vintage purchase prices; why McDonald's rejected a 2015 REIT spin-off and instead cut company-owned stores from 6,444 to 2,039 to lift GAAP operating margin from 28.1% to 46.1% (47.6% in 9M 2026); plus the $40.0B fixed-rate debt load, $3.37B annual CapEx, COVID's -8.7% rent stress test, and side-by-side FY2025 SEC comparisons against Yum! Brands (31.3%), Restaurant Brands Int'l (23.3%), Domino's (19.3%), Chipotle (16.2%), and Wendy's (15.8%).\n\nDisclaimer: Educational economic and SEC filing analysis only — never financial, stock-picking, franchise-buying, or investment advice. Audited SEC Form 10-K/10-Q disclosures are clearly distinguished from reported corporate history and press coverage.\n\nChapters:\n0:00 The $10.4 Billion Burger Paradox\n1:24 The 84% vs 15% Margin Chasm\n2:49 The 1956 Blueprint and Top-Line Siphon\n4:21 Busting the Viral Real Estate Myth\n5:49 Why McDonald's Refused to Split\n7:19 The Catch Behind the Concrete Moat\n8:41 The Real Estate Rule Behind Every Icon\n\nPrimary Track 1 SEC EDGAR Filings & Institutional Sources:\n- McDonald's Corp (MCD) FY2025 Form 10-K (Accession 0000063908-26-000035, Filed Feb 24, 2026): https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/0000063908-26-000035-index.html\n- McDonald's Corp (MCD) Q3 2026 Form 10-Q (Accession 0000063908-26-000083, Filed Nov 6, 2026): https://www.sec.gov/Archives/edgar/data/63908/000006390826000083/0000063908-26-000083-index.html\n- McDonald's Corp (MCD) Historical Form 10-Ks — FY2015 (0000063908-16-000103), FY2018 (0000063908-19-000010), FY2020 (0000063908-21-000013), FY2021 (0000063908-22-000011): https://www.sec.gov/Archives/edgar/data/63908/000006390816000103/0000063908-16-000103-index.html and https://www.sec.gov/Archives/edgar/data/63908/000006390821000013/0000063908-21-000013-index.html\n- McDonald's Corp Nov 10, 2015 Turnaround & REIT Rejection Release (Form 8-K Exhibit 99.1): https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/pdf/McDonalds_Executing_the_Turnaround_Plan.pdf\n- Chipotle Mexican Grill (CMG) FY2025 Form 10-K (0001058090-26-000009): https://www.sec.gov/Archives/edgar/data/1058090/000105809026000009/0001058090-26-000009-index.html\n- Yum! Brands (YUM) FY2025 Form 10-K (0001041061-26-000084): https://www.sec.gov/Archives/edgar/data/1041061/000104106126000084/0001041061-26-000084-index.html\n- Restaurant Brands International (QSR) FY2025 Form 10-K (0001618756-26-000017): https://www.sec.gov/Archives/edgar/data/1618756/000161875626000017/0001618756-26-000017-index.html\n- Domino's Pizza (DPZ) FY2025 Form 10-K (0001193125-26-062321): https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/0001193125-26-062321-index.html\n- The Wendy's Company (WEN) FY2025 Form 10-K (0000030697-26-000009): https://www.sec.gov/Archives/edgar/data/30697/000003069726000009/0000030697-26-000009-index.html\n- UNH Paul College Rosenberg International Franchise Center (1956 Franchise Realty Corp & Harry Sonneborn): https://paulcollege.unh.edu/rosenberg/pioneers/raymond-ray-kroc\n- Restaurant Dive (Sept 22, 2023 — Jan 2024 New U.S. Franchise Royalty Hike 4% to 5%): https://www.restaurantdive.com/news/mcdonalds-raises-royalty-rate-on-new-restaurants-by-25-percent/694463/",
+  "tags": [
+    "McDonald's real estate economics",
+    "how McDonald's makes money on rent",
+    "McDonald's 10-K analysis",
+    "franchise real estate business model",
+    "Harry Sonneborn Franchise Realty",
+    "McDonald's vs Chipotle margin",
+    "percentage rent franchise",
+    "McDonald's REIT rejection 2015",
+    "fast food economics",
+    "Not Boring Economics"
+  ],
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep23Short1Vertical",
+      "role": "standalone_short",
+      "title": "Why McDonald's Clears 84% Without Cooking",
+      "description": "Inside McDonald's audited FY2025 SEC Form 10-K sit two completely different businesses under one roof: its own company-run burger kitchens clear just 14.7% ($1.42B on $9.69B, right near Chipotle's 16.2% GAAP operating margin), while its franchised landlord arm clears 84.2% ($13.93B on $16.55B) — generating 90.7% of all restaurant profit by offloading food inflation and crew payroll onto local operators. Educational economic and SEC filing analysis only — never financial or investment advice."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep23Short2Vertical",
+      "role": "standalone_short",
+      "title": "How McDonald's Takes Rent on Unowned Land",
+      "description": "Viral videos claim McDonald's owns every corner lot — but its FY2025 SEC Form 10-K reveals it owns ~56% of the land and ~80% of buildings in consolidated markets, and acts as master tenant on the other ~44% of unowned lots: paying $1.63B in underlying leases while subleasing to franchisees under 20-year percentage-rent deals that pull $10.44B a year (with ~71% riding directly on combo prices above the $3.05B fixed floor). Educational economic and SEC filing analysis only — never financial or investment advice."
+    }
+  ],
+  "openingArchetype": "CounterintuitiveNumberReveal",
+  "thumbnailArchetype": "RippedPaperMacroReveal",
+  "bgmActs": [
+    "bgm_nbe_forensic_a.mp3"
+  ],
+  "durationSec": 613.11,
+  "gateReviews": {
+    "gateS": {
+      "verdict": "PASS",
+      "rounds": 4,
+      "finalScore": 89
+    },
+    "gateA": {
+      "verdict": "PASS",
+      "rounds": 2,
+      "finalScore": 88
+    },
+    "gateB": {
+      "verdict": "PASS",
+      "rounds": 2,
+      "r1Score": 75,
+      "finalScore": 96,
+      "rndVerdict": "PROMOTE",
+      "r2Model": "flash"
+    }
+  },
+  "cloudRunId": "52344323491",
+  "outputs": {
+    "master16x9": {
+      "file": "Ep23_Master_16x9.mp4",
+      "durationSec": 613.11,
+      "sizeMiB": 702.48,
+      "lufs": -14.5,
+      "truePeak": -4.2,
+      "bgmActCount": 1,
+      "sha256": "7acdb1d87be219893376ac5753d62eda0f00953fd7e7ef9e2d44eff8782f8d09"
+    },
+    "verticals": [
+      {
+        "file": "Ep23_Short1_9x16.mp4",
+        "durationSec": 44.61,
+        "sizeMiB": 32.38,
+        "lufs": -14.5,
+        "truePeak": -4.3,
+        "sha256": "7660430a874438d282103fa19f2893772dc77c0158fbca3928be0ea0b0060f92"
+      },
+      {
+        "file": "Ep23_Short2_9x16.mp4",
+        "durationSec": 46.71,
+        "sizeMiB": 34.7,
+        "lufs": -14.3,
+        "truePeak": -4.1,
+        "sha256": "7fb334b8ead4a9a495e8862359a658d0fb02239964483697d2ee0861622de21d"
+      }
+    ]
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v5.3",
+    "startedUtc": "2026-12-28T14:28:22Z",
+    "dispatchedUtc": "2026-12-28T17:09:33Z",
+    "completedUtc": "2026-12-28T17:29:26Z",
+    "totalCycleMinutes": 181.1,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 181.1,
+    "preProdMinutes": 161.2,
+    "cloudRenderMinutes": 15.8,
+    "proofQaMinutes": 3.3,
+    "deltaVsPrevMinutes": 12.8,
+    "tempoMedianPct": null,
+    "lufs": -14.5,
+    "truePeak": -4.2,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.2,
+      "topic_scout": 0.6,
+      "sec_research": 18.7,
+      "script_vo": 47.4,
+      "tsx": 23.6,
+      "stills_qa": 70.5,
+      "qa_handoff": 3.3,
+      "cloudRender": 15.8
+    },
+    "topBottleneck": "stills_qa (70.5m across Gate B R1->R2 10-fix batch + German aerial swap pixabay_223171->168811) & script_vo (47.4m incl. 4-round Gate S 89/100 + 9/9 zero-resynth Puck TTS calls) — cloud_render 15.8m (945s, 14/14 green first try: bundle 52s, Short2 3m27s, Short1 3m44s, Ch05 3D 7m26s, Ch07 7m55s, master-teasers 1m17s, master-16x9 6m15s, cleanup 11s)",
+    "upgradeApplied": "Debuted NBE v5.3 flagship: strictly 1 continuous single-track rotated master BGM (bgm_nbe_forensic_a.mp3 Gotta Keep On Movin, bgmActCount=1, 0 switches, 0 audio rescues), two-sided post-trim adaptive Puck VO tempo lock (186.4-191.9 WPM, 5.5 WPM spread <=12; Shorts 179.4-179.5 WPM; 9/9 zero-resynth calls), EditorialBarChart + EditorialTextReveal masked serif headlines; promoted PropertyLeaseStackBoard (Gate B R2 96/100 TIED ALL-TIME RECORD, PROMOTE 15/15) & CornerLandlordDiorama (luma 219.60-233.88) to src/components/nbe/; permanently fixed render_episode_stills.py auto-_diorama_3d sampling (EP22 Lesson #2), StagedMarkerLineChart dynamic pill width, & ForensicMapCanvas labelDx; banned pixabay_223171 & hoisted 3 QSR/deed cutouts to public/media/nbe/"
+  }
+}

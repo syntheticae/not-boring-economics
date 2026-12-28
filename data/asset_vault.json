@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-28T11:48:25Z",
+  "updatedUtc": "2026-12-28T17:29:00Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -393,6 +393,36 @@
         "shadow_catcher",
         "editorial_layer"
       ]
+    },
+    {
+      "path": "src/components/nbe/PropertyLeaseStackBoard.tsx",
+      "episode": "ep23",
+      "verdict": "PROMOTE (Gate B R2 96/100 — TIED ALL-TIME GATE B RECORD, 15/15 R&D)",
+      "tags": [
+        "real_estate",
+        "franchise",
+        "lease_stack",
+        "margin_chasm",
+        "master_tenant",
+        "landlord",
+        "roughjs",
+        "compact_9x16"
+      ]
+    },
+    {
+      "path": "src/components/nbe/CornerLandlordDiorama.tsx",
+      "episode": "ep23",
+      "verdict": "Bright Studio 3D v5.3 (luma 219.60-233.88, continuous rent coin arcs + 3-stage camera + DioramaEditorialLayer)",
+      "tags": [
+        "3d",
+        "real_estate",
+        "franchise",
+        "lease_enforcer",
+        "master_sublease",
+        "coins_only_gold",
+        "shadow_catcher",
+        "editorial_layer"
+      ]
     }
   ],
   "dioramas3D": [
@@ -521,6 +551,12 @@
       "file": "src/components/nbe/BoutiqueVaultDiorama.tsx",
       "meanLumaVerified": 212.92,
       "notes": "Dual-mode Bright Studio 3D v5.2 (allocation_wall 16:9 212.92 & cpo_vault 9:16 224.20; RoomEnvironment + ACESFilmic + Edges + continuous rebound cash stacks & VIP trays + seamless shadowMaterial floor + integrated DioramaEditorialLayer ledger grid, timed Caveat spidol arrows, hoisted 3D cutout stickers, mini-chart, and slamming stamp)."
+    },
+    {
+      "name": "CornerLandlordDiorama",
+      "file": "src/components/nbe/CornerLandlordDiorama.tsx",
+      "meanLumaVerified": 219.6,
+      "notes": "Dual-mode Bright Studio 3D v5.3 (lease_enforcer 16:9 219.60 & master_sublease 9:16 233.88; RoomEnvironment + ACESFilmic + Edges + continuous golden rent coin arcs & 3-stage camera + seamless shadowMaterial floor + integrated DioramaEditorialLayer ledger grid, timed Caveat spidol arrows, floating mini-chart, and slamming stamp)."
     }
   ],
   "audioGrooves": [
@@ -1225,6 +1261,40 @@
         "resale",
         "audit",
         "ep22_promoted"
+      ]
+    },
+    {
+      "path": "public/media/nbe/burger_cutout.png",
+      "tags": [
+        "burger",
+        "fast_food",
+        "qsr",
+        "mcdonalds",
+        "food_margin",
+        "ep23_promoted"
+      ]
+    },
+    {
+      "path": "public/media/nbe/red_fries_cutout.png",
+      "tags": [
+        "fries",
+        "fast_food",
+        "qsr",
+        "mcdonalds",
+        "combo",
+        "ep23_promoted"
+      ]
+    },
+    {
+      "path": "public/media/nbe/property_deed_cutout.png",
+      "tags": [
+        "deed",
+        "real_estate",
+        "lease",
+        "landlord",
+        "property",
+        "contract",
+        "ep23_promoted"
       ]
     }
   ],
