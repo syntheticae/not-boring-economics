@@ -185,6 +185,302 @@ function verifyLocalFfprobe(mp4Path) {
   return { width: v.width, height: v.height, codec: v.codec_name, durationSec: Number(dur.toFixed(2)) };
 }
 
+const DEFAULT_SSH_STREAMS = Math.max(1, Math.min(8, Number(process.env.SYNC_SSH_STREAMS || 4) || 4));
+const PARALLEL_MIN_BYTES = 4 * 1024 * 1024;
+const MIN_CHUNK_BYTES = 1 * 1024 * 1024;
+const WORKER_STALL_MS = 60 * 1000;
+const SSH_FAST_OPTS = [
+  "-o", "BatchMode=yes",
+  "-o", "Compression=no",
+  "-o", "ConnectTimeout=15",
+  "-o", "ServerAliveInterval=15",
+  "-o", "ServerAliveCountMax=3",
+  "-o", "IPQoS=throughput",
+  "-c", "aes128-gcm@openssh.com",
+];
+
+function sleepMs(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+function writeRangesCheckpoint(rangesPath, totalBytes, ranges) {
+  const tmp = `${rangesPath}.tmp`;
+  fs.writeFileSync(tmp, JSON.stringify({ totalBytes, ranges }, null, 2) + "\n", "utf8");
+  fs.renameSync(tmp, rangesPath);
+}
+
+function splitInterval(start, end, streams) {
+  const span = end - start;
+  if (span <= 0) return [];
+  const count = Math.max(1, Math.min(streams, Math.floor(span / MIN_CHUNK_BYTES) || 1));
+  const chunkSize = Math.ceil(span / count);
+  const out = [];
+  for (let i = 0; i < count; i += 1) {
+    const s = start + i * chunkSize;
+    if (s >= end) break;
+    const e = Math.min(end, s + chunkSize);
+    out.push({ start: s, end: e, done: 0 });
+  }
+  return out;
+}
+
+function planDownloadRanges(expectedBytes, existingLinearSize = 0, existingMeta = null, streams = DEFAULT_SSH_STREAMS) {
+  const total = Math.max(0, Number(expectedBytes || 0));
+  const maxStreams = Math.max(1, Math.min(8, Number(streams || DEFAULT_SSH_STREAMS) || 4));
+  if (total <= 0) return [];
+
+  if (existingMeta && Number(existingMeta.totalBytes) === total && Array.isArray(existingMeta.ranges) && existingMeta.ranges.length > 0) {
+    const clean = [];
+    let cursor = 0;
+    let valid = true;
+    for (const r of existingMeta.ranges) {
+      const start = Number(r?.start);
+      const end = Number(r?.end);
+      const done = Number(r?.done || 0);
+      if (!Number.isFinite(start) || !Number.isFinite(end) || start !== cursor || end <= start || end > total) {
+        valid = false;
+        break;
+      }
+      const len = end - start;
+      clean.push({ start, end, done: Math.max(0, Math.min(len, Math.floor(done))) });
+      cursor = end;
+    }
+    if (valid && cursor === total) return clean;
+  }
+
+  const lin = Math.max(0, Math.min(total, Number(existingLinearSize || 0)));
+  if (lin >= total) {
+    return [{ start: 0, end: total, done: total }];
+  }
+  if (lin > 0) {
+    return [{ start: 0, end: lin, done: lin }, ...splitInterval(lin, total, maxStreams)];
+  }
+  return splitInterval(0, total, maxStreams);
+}
+
+async function downloadSingleSshStream({ host, remotePath, partPath, expectedBytes }) {
+  let offset = 0;
+  if (fs.existsSync(partPath)) {
+    const partSize = fs.statSync(partPath).size;
+    if (expectedBytes && partSize > expectedBytes) {
+      fs.rmSync(partPath, { force: true });
+      offset = 0;
+    } else {
+      offset = partSize;
+    }
+  }
+  if (expectedBytes && offset >= expectedBytes) return;
+
+  const safeRemote = remotePath.replace(/'/g, "'\\''");
+  let retries = 0;
+  while (!expectedBytes || offset < expectedBytes) {
+    const cmd = `tail -c +${offset + 1} '${safeRemote}'`;
+    const startOffset = offset;
+    let attemptBytes = 0;
+    try {
+      await new Promise((resolve, reject) => {
+        const child = spawn("ssh", [...SSH_FAST_OPTS, host, cmd], { stdio: ["ignore", "pipe", "pipe"] });
+        const ws = fs.createWriteStream(partPath, { flags: offset > 0 ? "a" : "w" });
+        let stderr = "";
+        let lastLog = Date.now();
+        let stallKilled = false;
+        let stallTimer = setTimeout(() => {
+          stallKilled = true;
+          try { child.kill(); } catch {}
+        }, WORKER_STALL_MS);
+
+        child.stderr.on("data", (d) => {
+          stderr += d.toString("utf8");
+        });
+        child.stdout.on("data", (chunk) => {
+          clearTimeout(stallTimer);
+          stallTimer = setTimeout(() => {
+            stallKilled = true;
+            try { child.kill(); } catch {}
+          }, WORKER_STALL_MS);
+          offset += chunk.length;
+          attemptBytes += chunk.length;
+          const now = Date.now();
+          if (now - lastLog >= 2000) {
+            lastLog = now;
+            const pct = expectedBytes ? ` (${((offset / expectedBytes) * 100).toFixed(1)}%)` : "";
+            process.stdout.write(`    -> ${(offset / 1e6).toFixed(1)} MB${pct}\n`);
+          }
+        });
+        child.stdout.pipe(ws);
+
+        let childDone = false;
+        let wsDone = false;
+        let exitCode = 0;
+        const finish = () => {
+          if (!childDone || !wsDone) return;
+          clearTimeout(stallTimer);
+          if (exitCode !== 0) {
+            reject(new Error(stallKilled ? `SSH stream stalled (${Math.round(WORKER_STALL_MS / 1000)}s)` : `SSH transfer failed (code ${exitCode}): ${stderr.trim()}`));
+          } else {
+            resolve();
+          }
+        };
+
+        child.on("error", (err) => {
+          clearTimeout(stallTimer);
+          ws.destroy();
+          reject(err);
+        });
+        ws.on("error", (err) => {
+          clearTimeout(stallTimer);
+          try { child.kill(); } catch {}
+          reject(err);
+        });
+        ws.on("finish", () => {
+          wsDone = true;
+          finish();
+        });
+        child.on("close", (code) => {
+          childDone = true;
+          exitCode = code ?? 1;
+          finish();
+        });
+      });
+      if (!expectedBytes || offset >= expectedBytes) break;
+    } catch (err) {
+      if (attemptBytes >= 65536 || offset > startOffset) retries = 0;
+      else retries += 1;
+      if (retries > 3) throw err;
+      await sleepMs(Math.min(8000, 1500 * retries));
+    }
+  }
+}
+
+async function downloadParallelSshStream({ host, remotePath, partPath, rangesPath, expectedBytes, fileLabel }) {
+  let existingMeta = null;
+  let existingSize = 0;
+  if (fs.existsSync(partPath)) {
+    existingSize = fs.statSync(partPath).size;
+    if (fs.existsSync(rangesPath)) {
+      try {
+        existingMeta = JSON.parse(fs.readFileSync(rangesPath, "utf8"));
+      } catch {
+        existingMeta = null;
+      }
+    }
+    if (!existingMeta && existingSize > expectedBytes) {
+      fs.rmSync(partPath, { force: true });
+      existingSize = 0;
+    }
+  } else if (fs.existsSync(rangesPath)) {
+    fs.rmSync(rangesPath, { force: true });
+  }
+
+  const ranges = planDownloadRanges(expectedBytes, existingSize, existingMeta, DEFAULT_SSH_STREAMS);
+  const initialDone = ranges.reduce((sum, r) => sum + r.done, 0);
+  const pendingRanges = ranges.filter((r) => r.done < r.end - r.start);
+
+  if (pendingRanges.length === 0) {
+    console.log(`  [pull] ${fileLabel} (resuming complete ${(expectedBytes / 1e6).toFixed(2)} MB, total ${(expectedBytes / 1e6).toFixed(2)} MB)...`);
+    return;
+  }
+
+  console.log(
+    `  [pull] ${fileLabel} (${initialDone > 0 ? `resuming from ${(initialDone / 1e6).toFixed(2)} MB` : "starting"}, ${pendingRanges.length}x parallel, total ${(expectedBytes / 1e6).toFixed(2)} MB)...`,
+  );
+
+  if (!fs.existsSync(partPath)) {
+    fs.closeSync(fs.openSync(partPath, "w"));
+  }
+  writeRangesCheckpoint(rangesPath, expectedBytes, ranges);
+
+  const safeRemote = remotePath.replace(/'/g, "'\\''");
+  const fh = await fs.promises.open(partPath, "r+");
+  let lastCheckpointAt = Date.now();
+  const reportTimer = setInterval(() => {
+    const doneNow = ranges.reduce((sum, r) => sum + r.done, 0);
+    const pct = ((doneNow / expectedBytes) * 100).toFixed(1);
+    process.stdout.write(`    -> ${(doneNow / 1e6).toFixed(1)} MB (${pct}%)\n`);
+    if (Date.now() - lastCheckpointAt >= 4000) {
+      lastCheckpointAt = Date.now();
+      try { writeRangesCheckpoint(rangesPath, expectedBytes, ranges); } catch {}
+    }
+  }, 2000);
+
+  let completed = false;
+  try {
+    const runWorker = async (range) => {
+      const len = range.end - range.start;
+      let retries = 0;
+      while (range.done < len) {
+        const offset = range.start + range.done;
+        const remaining = range.end - offset;
+        const cmd = `dd if='${safeRemote}' bs=65536 skip=${offset} count=${remaining} iflag=skip_bytes,count_bytes status=none`;
+        const child = spawn("ssh", [...SSH_FAST_OPTS, host, cmd], { stdio: ["ignore", "pipe", "pipe"] });
+        let stderr = "";
+        let stallKilled = false;
+        let attemptBytes = 0;
+        let streamErr = null;
+        child.stderr.on("data", (d) => {
+          stderr += d.toString("utf8");
+        });
+        let stallTimer = setTimeout(() => {
+          stallKilled = true;
+          try { child.kill(); } catch {}
+        }, WORKER_STALL_MS);
+        const exitPromise = new Promise((resolve) => {
+          child.once("close", (code) => resolve(code ?? 1));
+          child.once("error", (err) => {
+            streamErr = err;
+            resolve(-1);
+          });
+        });
+
+        try {
+          for await (const chunk of child.stdout) {
+            clearTimeout(stallTimer);
+            stallTimer = setTimeout(() => {
+              stallKilled = true;
+              try { child.kill(); } catch {}
+            }, WORKER_STALL_MS);
+            const left = range.end - (range.start + range.done);
+            if (left <= 0) break;
+            const writeLen = Math.min(chunk.length, left);
+            await fh.write(chunk, 0, writeLen, range.start + range.done);
+            range.done += writeLen;
+            attemptBytes += writeLen;
+          }
+        } catch (err) {
+          streamErr = err;
+          try { child.kill(); } catch {}
+        } finally {
+          clearTimeout(stallTimer);
+        }
+
+        const exitCode = await exitPromise;
+        if (range.done >= len) break;
+
+        if (attemptBytes >= 65536) retries = 0;
+        else retries += 1;
+
+        try { writeRangesCheckpoint(rangesPath, expectedBytes, ranges); } catch {}
+        if (retries > 5) {
+          const detail = stallKilled
+            ? `stalled (${Math.round(WORKER_STALL_MS / 1000)}s)`
+            : (streamErr ? streamErr.message : `exit ${exitCode}: ${stderr.trim()}`);
+          throw new Error(`SSH parallel chunk [${range.start}-${range.end}] failed: ${detail}`);
+        }
+        await sleepMs(Math.min(10000, 1500 * retries));
+      }
+    };
+
+    await Promise.all(pendingRanges.map((r) => runWorker(r)));
+    completed = true;
+  } finally {
+    clearInterval(reportTimer);
+    if (!completed) {
+      try { writeRangesCheckpoint(rangesPath, expectedBytes, ranges); } catch {}
+    }
+    await fh.close();
+  }
+}
+
 async function downloadResumableFile({ host, remotePath, destPath, expectedBytes, expectedSha256 }) {
   fs.mkdirSync(path.dirname(path.resolve(destPath)), { recursive: true });
 
@@ -198,87 +494,47 @@ async function downloadResumableFile({ host, remotePath, destPath, expectedBytes
   }
 
   const partPath = `${destPath}.part`;
-  let offset = 0;
-  if (fs.existsSync(partPath)) {
-    const partSize = fs.statSync(partPath).size;
-    if (expectedBytes && partSize > expectedBytes) {
-      fs.rmSync(partPath, { force: true });
-      offset = 0;
-    } else {
-      offset = partSize;
-    }
-  }
+  const rangesPath = `${partPath}.ranges.json`;
+  const useParallel = expectedBytes && expectedBytes >= PARALLEL_MIN_BYTES && DEFAULT_SSH_STREAMS > 1;
 
-  if (!expectedBytes || offset < expectedBytes) {
-    const safeRemote = remotePath.replace(/'/g, "'\\''");
-    const cmd = `tail -c +${offset + 1} '${safeRemote}'`;
-    console.log(
-      `  [pull] ${path.basename(destPath)} (${offset > 0 ? `resuming from ${(offset / 1e6).toFixed(2)} MB` : "starting"}, total ${expectedBytes ? (expectedBytes / 1e6).toFixed(2) + " MB" : "?"})...`,
-    );
-    await new Promise((resolve, reject) => {
-      const child = spawn("ssh", [host, cmd], { stdio: ["ignore", "pipe", "pipe"] });
-      const ws = fs.createWriteStream(partPath, { flags: offset > 0 ? "a" : "w" });
-      let stderr = "";
-      let transferred = offset;
-      let lastLog = Date.now();
-
-      child.stderr.on("data", (d) => {
-        stderr += d.toString("utf8");
-      });
-      child.stdout.on("data", (chunk) => {
-        transferred += chunk.length;
-        const now = Date.now();
-        if (now - lastLog > 4000) {
-          lastLog = now;
-          const pct = expectedBytes ? ` (${((transferred / expectedBytes) * 100).toFixed(1)}%)` : "";
-          process.stdout.write(`    -> ${(transferred / 1e6).toFixed(1)} MB${pct}\n`);
-        }
-      });
-      child.stdout.pipe(ws);
-
-      let childDone = false;
-      let wsDone = false;
-      let exitCode = 0;
-      const finish = () => {
-        if (!childDone || !wsDone) return;
-        if (exitCode !== 0) {
-          reject(new Error(`SSH transfer failed (code ${exitCode}): ${stderr.trim()}`));
-        } else {
-          resolve();
-        }
-      };
-
-      child.on("error", (err) => {
-        ws.destroy();
-        reject(err);
-      });
-      ws.on("error", (err) => {
-        child.kill();
-        reject(err);
-      });
-      ws.on("finish", () => {
-        wsDone = true;
-        finish();
-      });
-      child.on("close", (code) => {
-        childDone = true;
-        exitCode = code ?? 1;
-        finish();
-      });
+  if (useParallel) {
+    await downloadParallelSshStream({
+      host,
+      remotePath,
+      partPath,
+      rangesPath,
+      expectedBytes,
+      fileLabel: path.basename(destPath),
     });
+  } else {
+    fs.rmSync(rangesPath, { force: true });
+    const existingSize = fs.existsSync(partPath) ? fs.statSync(partPath).size : 0;
+    console.log(
+      `  [pull] ${path.basename(destPath)} (${existingSize > 0 ? `resuming from ${(existingSize / 1e6).toFixed(2)} MB` : "starting"}, total ${expectedBytes ? (expectedBytes / 1e6).toFixed(2) + " MB" : "?"})...`,
+    );
+    await downloadSingleSshStream({ host, remotePath, partPath, expectedBytes });
   }
 
   if (expectedSha256) {
     const actualSha = await sha256File(partPath);
     if (actualSha.toLowerCase() !== expectedSha256.toLowerCase()) {
       fs.rmSync(partPath, { force: true });
+      fs.rmSync(rangesPath, { force: true });
       throw new Error(`SHA-256 mismatch on ${path.basename(destPath)}: expected ${expectedSha256}, got ${actualSha}`);
     }
   }
   if (destPath.toLowerCase().endsWith(".mp4")) {
-    const probe = verifyLocalFfprobe(partPath);
+    let probe;
+    try {
+      probe = verifyLocalFfprobe(partPath);
+    } catch (err) {
+      fs.rmSync(partPath, { force: true });
+      fs.rmSync(rangesPath, { force: true });
+      throw err;
+    }
     console.log(`  [ok]   ${path.basename(destPath)} verified (SHA-256 + ffprobe ${probe.width}x${probe.height} ${probe.durationSec}s)`);
   }
+  fs.rmSync(rangesPath, { force: true });
   fs.renameSync(partPath, destPath);
   return { skipped: false };
 }
@@ -636,4 +892,4 @@ if (require.main === module) {
     });
 }
 
-module.exports = { isLockStale, checkQueueCap, reconcileLockQueue, hasMaterialStateChange, syncEpisodeSidecars, episodeFinalDir };
+module.exports = { isLockStale, checkQueueCap, reconcileLockQueue, hasMaterialStateChange, syncEpisodeSidecars, episodeFinalDir, planDownloadRanges };
