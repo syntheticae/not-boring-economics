@@ -2319,7 +2319,130 @@
         "topBottleneck": "stills_qa (38.9m across Gate B R1->R2 + batched 10-fix pass; NEW STILLS RECORD 41 stills in 35.5s & 4-still micro-delta 13.3s) & script_vo (16.9m across 9 Puck TTS calls + audio QA) — preProd cut -28.0m vs EP19; cloud_render 14.8m (885s, 14/14 green first try w/ NEW ALL-TIME RECORDS Ch05 3D 3m31s & Short2 2m24s!)",
         "upgradeApplied": "Promoted AssetCapCeilingBoard (Gate B R2 95/100, PROMOTE) & BankCapVaultDiorama (luma 231.18-231.81, ALL-TIME 3D CLOUD RECORD 3m31s) to src/components/nbe/; added noteColor/arrowColor props to CutoutStage.tsx (EP19 lesson #1); upgraded ForensicMapCanvas.tsx w/ SAFE_9X16 pin clamping, vertical progress-bar clearance scrim, white ink arc labels & labelDy; cleared Gate A in 1 round (91/100); hoisted 3 bank cutouts to public/media/nbe/; set new stills (41 in 35.5s) & Short2 (2m24s) records"
       }
+    },
+    {
+      "id": "ep21",
+      "status": "completed",
+      "title": "You Can't Buy a Kidney. So Economists Built a $0 Fix",
+      "evidenceTrack": "Track 2",
+      "primaryFiling": "National Organ Transplant Act of 1984 (42 U.S.C. § 274e) & Charlie Norwood Living Organ Donation Act of 2007 (Pub. L. 110-144, CRS RL33902) + OPTN/HRSA 2024 Annual Kidney Transplant Data Report (~90,000 waitlist, 6,418 living donors) + Royal Swedish Academy of Sciences 2012 Nobel Prize Scientific Background (Roth & Shapley) + Roth (2007 JEP, Repugnance) & Roth, Sönmez & Ünver (2004 QJE / 2007 AER) + Rees, Roth et al. (2009 NEJM 360:1096-1101, NEAD chains) + National Kidney Registry Chain 124 (30 transplants, 17 hospitals, 11 states) & Multicenter KPD Review (PMC12646967: 1,744 NKR transplants in 2024, 10,000+ cumulative) + Ashlagi & Roth (2014 Theoretical Economics, Hospital Free Riding) + NIH/NIDDK USRDS 2026 Annual Data Report Ch. 9 ($57.1B ESKD Medicare spending, $111,070 vs $41,586 PPPY = $69,484/yr savings) + Veale & Gritsch UCLA/NKR Family Voucher 7-Year Audit (250 donations -> 573 transplants, 36-155 day match) + Prendergast (2017 JEP, Feeding America Choice System +100M lbs)",
+      "pillar": "Economic Thought Experiments",
+      "ticker": null,
+      "thumbnailFile": "Ep21_Thumb_A.png",
+      "openingArchetype": "Form10KLineAuditSlam",
+      "thumbnailArchetype": "StudioObsidianSwapMetaphor",
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52203751806",
+      "distinctiveEntities": [
+        "alvin roth",
+        "lloyd shapley",
+        "tayfun sonmez",
+        "utku unver",
+        "michael rees",
+        "jeffrey veale",
+        "kidney exchange",
+        "kidney paired donation",
+        "repugnant markets",
+        "nota 1984",
+        "charlie norwood act",
+        "top trading cycles",
+        "nead chain",
+        "chain 124",
+        "national kidney registry",
+        "family voucher",
+        "usrds medicare dialysis",
+        "feeding america choice system",
+        "market design"
+      ],
+      "durationSec16x9": 582.61,
+      "verticalPack": {
+        "files": [
+          "Ep21_Short1_9x16.mp4",
+          "Ep21_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          45.51,
+          46.01
+        ],
+        "metrics": {
+          "lufs": [
+            -14.4,
+            -14.4
+          ],
+          "truePeak": [
+            -4.3,
+            -2.7
+          ],
+          "brollCoverageAvg": 42.8
+        }
+      },
+      "gateReviews": {
+        "gateS": {
+          "verdict": "PASS",
+          "rounds": 4,
+          "finalScore": 91
+        },
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 3,
+          "tiebreaker": true,
+          "finalScore": 72,
+          "postFixHardBlockers": 0
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 75,
+          "finalScore": 96,
+          "rndVerdict": "PROMOTE",
+          "r2Model": "flash"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.6,
+        "truePeak16x9": -4.0,
+        "brollCoverage16x9": 37.2,
+        "dioramaLumaMin": 222.53
+      },
+      "innovationBet": {
+        "name": "MatchingChainBoard",
+        "gateBScore": 96,
+        "verdict": "PROMOTE",
+        "promotedPath": "src/components/nbe/MatchingChainBoard.tsx"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v4.2",
+        "startedUtc": "2026-12-27T23:22:31Z",
+        "dispatchedUtc": "2026-12-28T01:39:17Z",
+        "completedUtc": "2026-12-28T02:03:50Z",
+        "totalCycleMinutes": 161.3,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 161.3,
+        "preProdMinutes": 136.8,
+        "cloudRenderMinutes": 14.1,
+        "proofQaMinutes": 10.0,
+        "deltaVsPrevMinutes": 53.6,
+        "tempoMedianPct": null,
+        "lufs": -14.6,
+        "truePeak": -4.0,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 1.9,
+          "topic_scout": 2.7,
+          "sec_research": 21.5,
+          "script_vo": 62.2,
+          "broll": 0.0,
+          "tsx": 14.9,
+          "stills_qa": 33.6,
+          "qa_handoff": 10.0,
+          "cloudRender": 14.1
+        },
+        "topBottleneck": "script_vo (62.2m incl. 4-round Gate S blind script polish + 9 Puck TTS + 16-clip B-roll re-trim) & stills_qa (33.6m across Gate B R1->R2 7-fix pass) — cloud_render 14.1m (844s, NEW ALL-TIME CLOUD RECORD, 14/14 green first try: bundle 43s, master-teasers 1m05s, master-16x9 4m38s, cleanup 7s!)",
+        "upgradeApplied": "Debuted NBE v5.1 flagship (Gate S pre-TTS blind script review 91/100, breathable Shorts 180-185 WPM + post-Whisper twist pauses, zero Shorts promo end-cards, VerticalForensicSlab lower anchors, 8-track CC0 nbe_studio @ 0.28); promoted MatchingChainBoard (Gate B R2 96/100 TIED ALL-TIME RECORD, PROMOTE) & SwapChainDiorama (luma 222.53-230.58, customizable 3D plaques) to src/components/nbe/; upgraded key_magenta_cutout.py (--interior-holes), render_episode_stills.py (preserve _diorama_3d + in-place --extra override), & BrollOverlayKitNBE (+24px vertical right SAFE_9X16 inset); hoisted 3 cutouts to public/media/nbe/"
+      }
     }
   ],
-  "updatedUtc": "2026-12-27T17:56:38Z"
+  "updatedUtc": "2026-12-28T02:03:30Z"
 }

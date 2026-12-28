@@ -5,7 +5,7 @@ import { ThreeCanvas } from "@remotion/three";
 import { Easing, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import * as THREE from "three";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
-import { NBE_COLORS, NBE_FONTS } from "../../../design/tokens";
+import { NBE_COLORS, NBE_FONTS } from "../../design/tokens";
 
 export type SwapChainDioramaMode = "deadlock" | "domino_chain";
 

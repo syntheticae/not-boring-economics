@@ -15,8 +15,8 @@ import {
   VerticalProgressBar,
 } from "../../../components/nbe/VerticalEditorialKit";
 import { NBE_COLORS, NBE_FONTS } from "../../../design/tokens";
-import { MatchingChainBoard } from "../components/MatchingChainBoard";
-import { SwapChainDiorama } from "../components/SwapChainDiorama";
+import { MatchingChainBoard } from "../../../components/nbe/MatchingChainBoard";
+import { SwapChainDiorama } from "../../../components/nbe/SwapChainDiorama";
 import { buildVerticalBlooms, buildVerticalSfx, getEp21Vertical, getVBeat, sliceVSubShots } from "./verticalHelpers";
 
 const CLIP = getEp21Vertical("short1");

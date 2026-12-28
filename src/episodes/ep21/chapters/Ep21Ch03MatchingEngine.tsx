@@ -26,7 +26,7 @@ import {
   SafeKicker,
   SourceBadge,
 } from "../components/ep21Ui";
-import { MatchingChainBoard } from "../components/MatchingChainBoard";
+import { MatchingChainBoard } from "../../../components/nbe/MatchingChainBoard";
 import { buildBeatBlooms, buildBeatSfx, getBeat, getEp21Chapter, sliceSubShots } from "./chapterHelpers";
 
 const CH03 = getEp21Chapter("ch03");

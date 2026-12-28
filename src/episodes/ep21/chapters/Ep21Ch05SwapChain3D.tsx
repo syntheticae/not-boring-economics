@@ -6,7 +6,7 @@ import { ForensicStamp } from "../../../components/nbe/ForensicStamp";
 import { BeatTransitionWrap, NBE_TRANSITION_SFX } from "../../../components/nbe/NBETransitions";
 import { SplitFootageDesk } from "../../../components/nbe/SplitFootageDesk";
 import { NBE_COLORS } from "../../../design/tokens";
-import { SwapChainDiorama } from "../components/SwapChainDiorama";
+import { SwapChainDiorama } from "../../../components/nbe/SwapChainDiorama";
 import { buildBeatBlooms, buildBeatSfx, getBeat, getEp21Chapter, sliceSubShots } from "./chapterHelpers";
 
 const CH05 = getEp21Chapter("ch05");

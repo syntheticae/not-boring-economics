@@ -7,7 +7,7 @@
   "thumbnailText": "DONOR SWAP",
   "thumbnailFile": "Final/Episode 21/Ep21_Thumb_A.png",
   "srtEnFile": "Final/Episode 21/Ep21_Master_16x9.en.srt",
-  "description": "Why can you go to federal prison for 5 years for buying a kidney, while ~90,000 Americans sit on a waiting list? Under the National Organ Transplant Act of 1984 (42 U.S.C. § 274e), offering cash or 'valuable consideration' for a human organ is strictly illegal—punishable by up to a $50,000 fine and 5 years in prison. Instead of arguing for cash organ markets, Nobel Prize-winning economist Alvin Roth treated public disgust ('repugnance') as a real economic constraint and teamed up with Tayfun Sönmez, M. Utku Ünver, and transplant surgeon Michael Rees to engineer a zero-dollar clearinghouse. Using Top Trading Cycles, 3-way swap loops cleared by the 2007 Charlie Norwood Living Organ Donation Act (Pub. L. 110-144), and non-simultaneous extended altruistic-donor (NEAD) domino chains (NEJM 2009), a single anonymous donor sparked NKR's 30-transplant Chain 124 across 17 hospitals and 11 states—scaling the National Kidney Registry to 1,744 living-donor transplants in 2024 (27% of U.S. living kidney donors) and 10,000+ cumulative transplants across 300+ hospitals. Along the way, game theorists fixed hospital pair hoarding with bonus-point priority credits (Ashlagi & Roth 2014), addressed a $57.1B annual Medicare kidney-failure ledger where transplants save ~$69,484/year per patient versus in-center hemodialysis (USRDS 2026), and solved 15-year generational timing gaps with UCLA's Family Voucher program (250 donations triggering 573 transplants, with every redeemed voucher matching in 36–155 days). That same zero-cash matching math also powers Feeding America's Choice System (+100M extra pounds of food using fake 'shares'), NYC/Boston high school choice, NRMP medical residency matching, and national organ exchanges across the Netherlands, the UK, Canada, and Australia.\n\nDisclaimer: Educational economic history and market-design analysis only—never medical, clinical, legal, or financial advice.\n\nChapters:\n0:00 The $0 Law That Froze a Market\n0:58 Repugnant Markets & The Barter Trap\n2:38 The Nobel Algorithm & 3-Way Swaps\n4:12 How One Stranger Broke the Room Limit\n5:46 Inside the 3D Matching Clearinghouse\n6:33 Hospital Hoarding & The $57B Receipt\n8:16 How Zero-Cash Math Runs the Real World\n\nPrimary Track 2 Statutory, Public-Registry & Peer-Reviewed Sources:\n- Congressional Research Service Report RL33902 (NOTA 1984, 42 U.S.C. § 274e & Charlie Norwood Act of 2007, Pub. L. 110-144): https://www.everycrsreport.com/reports/RL33902.html\n- OPTN / HRSA 2024 Annual Kidney Transplant Data Report: https://srtr.hrsa.gov/adr/2024/Kidney/ and https://www.hrsa.gov/optn\n- Royal Swedish Academy of Sciences — 2012 Nobel Prize in Economics Scientific Background & Poster (Roth & Shapley): https://www.kva.se/app/uploads/2012/10/globalassets-priser-ekonomi-2012-scibackeken12.pdf\n- Alvin E. Roth (2007), Repugnance as a Constraint on Markets (JEP) & Roth, Sönmez & Ünver (2004 QJE / 2007 AER): https://ideas.repec.org/a/aea/aecrev/v97y2007i3p828-851.html\n- Michael A. Rees, Alvin E. Roth et al. (2009), A Nonsimultaneous, Extended, Altruistic-Donor Chain (NEJM 360:1096–1101): https://pubmed.ncbi.nlm.nih.gov/19279341/\n- National Kidney Registry Chain 124 (NYT Archive) & Multicenter KPD Review (PMC12646967): https://sites.bc.edu/utku-unver/wp-content/uploads/sites/67/2019/11/NYT-chain-unver.pdf and https://pmc.ncbi.nlm.nih.gov/articles/PMC12646967/\n- Itai Ashlagi & Alvin E. Roth (2014), Free Riding & Participation in Large Scale, Multi-Hospital Kidney Exchange (Theoretical Economics 9:817–863): https://www.econstor.eu/bitstream/10419/150238/1/v09-i3-p863-TE1357.pdf\n- NIH / NIDDK USRDS 2026 Annual Data Report — Ch. 9 Federal Healthcare Spending for ESKD ($57.1B, $111,070 vs $41,586 PPPY): https://usrds-adr.niddk.nih.gov/2026/end-stage-kidney-disease/9-federal-healthcare-spending-for-people-with-eskd\n- Jeffrey Veale & H. Albin Gritsch (UCLA / NKR), Family Voucher Program 7-Year Audit (250 donations → 573 transplants): https://www.researchgate.net/publication/315587995_Vouchers_for_Future_Kidney_Transplants_to_Overcome_'Chronological_Incompatibility'_Between_Living_Donors_and_Recipients\n- Canice Prendergast (2017), How Food Banks Use Markets to Feed the Poor (JEP 31(4):145–162): https://www.aeaweb.org/articles?id=10.1257/jep.31.4.145",
+  "description": "Why can you go to federal prison for 5 years for buying a kidney, while ~90,000 Americans sit on a waiting list? Under the National Organ Transplant Act of 1984 (42 U.S.C. \u00a7 274e), offering cash or 'valuable consideration' for a human organ is strictly illegal\u2014punishable by up to a $50,000 fine and 5 years in prison. Instead of arguing for cash organ markets, Nobel Prize-winning economist Alvin Roth treated public disgust ('repugnance') as a real economic constraint and teamed up with Tayfun S\u00f6nmez, M. Utku \u00dcnver, and transplant surgeon Michael Rees to engineer a zero-dollar clearinghouse. Using Top Trading Cycles, 3-way swap loops cleared by the 2007 Charlie Norwood Living Organ Donation Act (Pub. L. 110-144), and non-simultaneous extended altruistic-donor (NEAD) domino chains (NEJM 2009), a single anonymous donor sparked NKR's 30-transplant Chain 124 across 17 hospitals and 11 states\u2014scaling the National Kidney Registry to 1,744 living-donor transplants in 2024 (27% of U.S. living kidney donors) and 10,000+ cumulative transplants across 300+ hospitals. Along the way, game theorists fixed hospital pair hoarding with bonus-point priority credits (Ashlagi & Roth 2014), addressed a $57.1B annual Medicare kidney-failure ledger where transplants save ~$69,484/year per patient versus in-center hemodialysis (USRDS 2026), and solved 15-year generational timing gaps with UCLA's Family Voucher program (250 donations triggering 573 transplants, with every redeemed voucher matching in 36\u2013155 days). That same zero-cash matching math also powers Feeding America's Choice System (+100M extra pounds of food using fake 'shares'), NYC/Boston high school choice, NRMP medical residency matching, and national organ exchanges across the Netherlands, the UK, Canada, and Australia.\n\nDisclaimer: Educational economic history and market-design analysis only\u2014never medical, clinical, legal, or financial advice.\n\nChapters:\n0:00 The $0 Law That Froze a Market\n0:58 Repugnant Markets & The Barter Trap\n2:38 The Nobel Algorithm & 3-Way Swaps\n4:12 How One Stranger Broke the Room Limit\n5:46 Inside the 3D Matching Clearinghouse\n6:33 Hospital Hoarding & The $57B Receipt\n8:16 How Zero-Cash Math Runs the Real World\n\nPrimary Track 2 Statutory, Public-Registry & Peer-Reviewed Sources:\n- Congressional Research Service Report RL33902 (NOTA 1984, 42 U.S.C. \u00a7 274e & Charlie Norwood Act of 2007, Pub. L. 110-144): https://www.everycrsreport.com/reports/RL33902.html\n- OPTN / HRSA 2024 Annual Kidney Transplant Data Report: https://srtr.hrsa.gov/adr/2024/Kidney/ and https://www.hrsa.gov/optn\n- Royal Swedish Academy of Sciences \u2014 2012 Nobel Prize in Economics Scientific Background & Poster (Roth & Shapley): https://www.kva.se/app/uploads/2012/10/globalassets-priser-ekonomi-2012-scibackeken12.pdf\n- Alvin E. Roth (2007), Repugnance as a Constraint on Markets (JEP) & Roth, S\u00f6nmez & \u00dcnver (2004 QJE / 2007 AER): https://ideas.repec.org/a/aea/aecrev/v97y2007i3p828-851.html\n- Michael A. Rees, Alvin E. Roth et al. (2009), A Nonsimultaneous, Extended, Altruistic-Donor Chain (NEJM 360:1096\u20131101): https://pubmed.ncbi.nlm.nih.gov/19279341/\n- National Kidney Registry Chain 124 (NYT Archive) & Multicenter KPD Review (PMC12646967): https://sites.bc.edu/utku-unver/wp-content/uploads/sites/67/2019/11/NYT-chain-unver.pdf and https://pmc.ncbi.nlm.nih.gov/articles/PMC12646967/\n- Itai Ashlagi & Alvin E. Roth (2014), Free Riding & Participation in Large Scale, Multi-Hospital Kidney Exchange (Theoretical Economics 9:817\u2013863): https://www.econstor.eu/bitstream/10419/150238/1/v09-i3-p863-TE1357.pdf\n- NIH / NIDDK USRDS 2026 Annual Data Report \u2014 Ch. 9 Federal Healthcare Spending for ESKD ($57.1B, $111,070 vs $41,586 PPPY): https://usrds-adr.niddk.nih.gov/2026/end-stage-kidney-disease/9-federal-healthcare-spending-for-people-with-eskd\n- Jeffrey Veale & H. Albin Gritsch (UCLA / NKR), Family Voucher Program 7-Year Audit (250 donations \u2192 573 transplants): https://www.researchgate.net/publication/315587995_Vouchers_for_Future_Kidney_Transplants_to_Overcome_'Chronological_Incompatibility'_Between_Living_Donors_and_Recipients\n- Canice Prendergast (2017), How Food Banks Use Markets to Feed the Poor (JEP 31(4):145\u2013162): https://www.aeaweb.org/articles?id=10.1257/jep.31.4.145",
   "tags": [
     "kidney exchange economics",
     "Alvin Roth Nobel Prize",
@@ -26,19 +26,19 @@
       "compId": "Ep21Short1Vertical",
       "role": "standalone_short",
       "title": "How 1 Stranger Unlocked 30 Kidneys With $0",
-      "description": "Federal law bans buying a kidney under up to 5 years in prison—yet Nobel economist Alvin Roth and surgeon Michael Rees broke simultaneous swap limits with open-ended altruistic domino chains, letting 1 stranger legally trigger 30 transplants coast to coast (NKR Chain 124) and 10,000+ transplants nationwide at $0 cash. Educational market-design economics only—never medical or financial advice."
+      "description": "Federal law bans buying a kidney under up to 5 years in prison\u2014yet Nobel economist Alvin Roth and surgeon Michael Rees broke simultaneous swap limits with open-ended altruistic domino chains, letting 1 stranger legally trigger 30 transplants coast to coast (NKR Chain 124) and 10,000+ transplants nationwide at $0 cash. Educational market-design economics only\u2014never medical or financial advice."
     },
     {
       "id": "short2",
       "compId": "Ep21Short2Vertical",
       "role": "standalone_short",
       "title": "The $0 Voucher That Skips a 4-Year Kidney Line",
-      "description": "You can't freeze a living kidney for 15 years—so UCLA surgeon Jeffrey Veale and the National Kidney Registry built the Family Voucher. A healthy grandparent donates today to launch a stranger swap chain, and their grandchild receives a priority claim ticket for the future: 250 voucher donors triggered 573 transplants nationwide, with every redeemed voucher matching in 36–155 days (~5 months). Educational economic analysis only—never medical or financial advice."
+      "description": "You can't freeze a living kidney for 15 years\u2014so UCLA surgeon Jeffrey Veale and the National Kidney Registry built the Family Voucher. A healthy grandparent donates today to launch a stranger swap chain, and their grandchild receives a priority claim ticket for the future: 250 voucher donors triggered 573 transplants nationwide, with every redeemed voucher matching in 36\u2013155 days (~5 months). Educational economic analysis only\u2014never medical or financial advice."
     }
   ],
   "openingArchetype": "Form10KLineAuditSlam",
   "thumbnailArchetype": "StudioObsidianSwapMetaphor",
-  "durationSec": 582.5,
+  "durationSec": 582.61,
   "gateReviews": {
     "gateS": {
       "verdict": "PASS",
@@ -60,5 +60,64 @@
       "rndVerdict": "PROMOTE",
       "r2Model": "flash"
     }
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v4.2",
+    "startedUtc": "2026-12-27T23:22:31Z",
+    "dispatchedUtc": "2026-12-28T01:39:17Z",
+    "completedUtc": "2026-12-28T02:03:50Z",
+    "totalCycleMinutes": 161.3,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 161.3,
+    "preProdMinutes": 136.8,
+    "cloudRenderMinutes": 14.1,
+    "proofQaMinutes": 10.0,
+    "deltaVsPrevMinutes": 53.6,
+    "tempoMedianPct": null,
+    "lufs": -14.6,
+    "truePeak": -4.0,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 1.9,
+      "topic_scout": 2.7,
+      "sec_research": 21.5,
+      "script_vo": 62.2,
+      "broll": 0.0,
+      "tsx": 14.9,
+      "stills_qa": 33.6,
+      "qa_handoff": 10.0,
+      "cloudRender": 14.1
+    },
+    "topBottleneck": "script_vo (62.2m incl. 4-round Gate S blind script polish + 9 Puck TTS + 16-clip B-roll re-trim) & stills_qa (33.6m across Gate B R1->R2 7-fix pass) \u2014 cloud_render 14.1m (844s, NEW ALL-TIME CLOUD RECORD, 14/14 green first try: bundle 43s, master-teasers 1m05s, master-16x9 4m38s, cleanup 7s!)",
+    "upgradeApplied": "Debuted NBE v5.1 flagship (Gate S pre-TTS blind script review 91/100, breathable Shorts 180-185 WPM + post-Whisper twist pauses, zero Shorts promo end-cards, VerticalForensicSlab lower anchors, 8-track CC0 nbe_studio @ 0.28); promoted MatchingChainBoard (Gate B R2 96/100 TIED ALL-TIME RECORD, PROMOTE) & SwapChainDiorama (luma 222.53-230.58, customizable 3D plaques) to src/components/nbe/; upgraded key_magenta_cutout.py (--interior-holes), render_episode_stills.py (preserve _diorama_3d + in-place --extra override), & BrollOverlayKitNBE (+24px vertical right SAFE_9X16 inset); hoisted 3 cutouts to public/media/nbe/"
+  },
+  "cloudRunId": "52203751806",
+  "outputs": {
+    "master16x9": {
+      "file": "Ep21_Master_16x9.mp4",
+      "durationSec": 582.61,
+      "sizeMiB": 609.77,
+      "lufs": -14.6,
+      "truePeak": -4.0,
+      "sha256": "662dcc8e89d9eb880fdbe130e9770bf5b2853988730b01f5d1bdeb4641bfd7f2"
+    },
+    "verticals": [
+      {
+        "file": "Ep21_Short1_9x16.mp4",
+        "durationSec": 45.51,
+        "sizeMiB": 32.95,
+        "lufs": -14.4,
+        "truePeak": -4.3,
+        "sha256": "692e093ba72538bce89a2402844a0f27c8643c14121e8d3ef2d970fdc1a2ad13"
+      },
+      {
+        "file": "Ep21_Short2_9x16.mp4",
+        "durationSec": 46.01,
+        "sizeMiB": 31.68,
+        "lufs": -14.4,
+        "truePeak": -2.7,
+        "sha256": "2296862f4b092683f21b2233aee0c51da42614aba8fadf0fc0f57156762cea5f"
+      }
+    ]
   }
 }

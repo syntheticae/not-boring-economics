@@ -1,8 +1,8 @@
 import React, { useMemo } from "react";
 import { Easing, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import rough from "roughjs";
-import { RedPenWrap } from "../../../components/nbe/RedPen";
-import { NBE_COLORS, NBE_FONTS } from "../../../design/tokens";
+import { RedPenWrap } from "./RedPen";
+import { NBE_COLORS, NBE_FONTS } from "../../design/tokens";
 
 export interface DeadlockPair {
   id: string;
