@@ -2578,6 +2578,15 @@
         },
         "topBottleneck": "stills_qa (65.7m across Gate B R1->R2 8-fix batch + Cyrillic watch clip swap pixabay_122809->43295) & script_vo (41.1m incl. 2-round Gate S 88/100 + 10 Puck TTS calls w/ Ch06 pronunciation fix) — cloud_render 14.4m (862s, 14/14 green first try: bundle 54s, Short2 3m07s, Short1 3m11s, Ch05 3D 7m48s, master-teasers 1m21s, master-16x9 4m31s, cleanup 12s)",
         "upgradeApplied": "Debuted NBE v5.2.1 curated 3-track rotated continuous master BGM (Act 1 Ch01-Ch04 market_a Funkeriffic -> 3.0s qsin crossfade -> Act 2 Ch05-Ch07 market_b Take the Ride; Shorts embedded forensic_a & market_b; 0 chapter-seam cuts); promoted WaitlistAllocationLedger (Gate B R2 95/100, PROMOTE) & BoutiqueVaultDiorama (luma 212.92-224.20, rebound cash physics + DioramaEditorialLayer) to src/components/nbe/; parameterized PnLStatement (unitNote, valueColLabel, pctColLabel); banned pixabay_122809 (Cyrillic watch dial) & hoisted 3 watch/seal cutouts to public/media/nbe/"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 37.89,
+        "archiveMb": 37.88,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep22",
+        "archiveSha256": "2c3224ddac49995749c2cec14b7e8253150b82900a5474745bcf5af768cc0e8a",
+        "archivedUtc": "2026-12-28T11:53:17Z"
       }
     }
   ],
