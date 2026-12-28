@@ -1,0 +1,1631 @@
+{
+  "episode": "ep21",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep21Short1Vertical",
+      "title": "How 1 Stranger Unlocked 30 Kidneys With $0",
+      "voSrc": "audio/ep21/vertical/ep21_short1_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_b.mp3",
+      "voDurationSec": 44.629,
+      "durationFrames": 1362,
+      "durationSec": 45.4,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.32,
+      "maxBeatSec": 20.1,
+      "pauseWindowsSec": [
+        [
+          18.53,
+          19.05
+        ],
+        [
+          38.68,
+          39.18
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 218,
+          "durationFrames": 218,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 109
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 109,
+              "durationFrames": 109
+            }
+          ]
+        },
+        {
+          "id": "b02_barter_trap",
+          "role": "barter_trap",
+          "startFrame": 218,
+          "endFrame": 578,
+          "durationFrames": 360,
+          "subBeats": [
+            {
+              "id": "b02_barter_trap_s01",
+              "startFrame": 0,
+              "durationFrames": 114
+            },
+            {
+              "id": "b02_barter_trap_s02",
+              "startFrame": 114,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_barter_trap_s03",
+              "startFrame": 189,
+              "durationFrames": 81
+            },
+            {
+              "id": "b02_barter_trap_s04",
+              "startFrame": 270,
+              "durationFrames": 90
+            }
+          ]
+        },
+        {
+          "id": "b03_domino_chain_reveal",
+          "role": "domino_chain_reveal",
+          "startFrame": 578,
+          "endFrame": 1181,
+          "durationFrames": 603,
+          "subBeats": [
+            {
+              "id": "b03_domino_chain_reveal_s01",
+              "startFrame": 0,
+              "durationFrames": 86
+            },
+            {
+              "id": "b03_domino_chain_reveal_s02",
+              "startFrame": 86,
+              "durationFrames": 86
+            },
+            {
+              "id": "b03_domino_chain_reveal_s03",
+              "startFrame": 172,
+              "durationFrames": 86
+            },
+            {
+              "id": "b03_domino_chain_reveal_s04",
+              "startFrame": 258,
+              "durationFrames": 87
+            },
+            {
+              "id": "b03_domino_chain_reveal_s05",
+              "startFrame": 345,
+              "durationFrames": 86
+            },
+            {
+              "id": "b03_domino_chain_reveal_s06",
+              "startFrame": 431,
+              "durationFrames": 86
+            },
+            {
+              "id": "b03_domino_chain_reveal_s07",
+              "startFrame": 517,
+              "durationFrames": 86
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_payoff",
+          "role": "loop_payoff",
+          "startFrame": 1181,
+          "endFrame": 1362,
+          "durationFrames": 181,
+          "subBeats": [
+            {
+              "id": "b04_loop_payoff_s01",
+              "startFrame": 0,
+              "durationFrames": 90
+            },
+            {
+              "id": "b04_loop_payoff_s02",
+              "startFrame": 90,
+              "durationFrames": 91
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "You",
+          "startSec": 0.0,
+          "endSec": 0.1
+        },
+        {
+          "word": "risk",
+          "startSec": 0.1,
+          "endSec": 0.28
+        },
+        {
+          "word": "5",
+          "startSec": 0.28,
+          "endSec": 0.74
+        },
+        {
+          "word": "years",
+          "startSec": 0.74,
+          "endSec": 0.96
+        },
+        {
+          "word": "in",
+          "startSec": 0.96,
+          "endSec": 1.14
+        },
+        {
+          "word": "prison",
+          "startSec": 1.14,
+          "endSec": 1.32
+        },
+        {
+          "word": "for",
+          "startSec": 1.32,
+          "endSec": 1.6
+        },
+        {
+          "word": "buying",
+          "startSec": 1.6,
+          "endSec": 1.92
+        },
+        {
+          "word": "a",
+          "startSec": 1.92,
+          "endSec": 2.04
+        },
+        {
+          "word": "kidney,",
+          "startSec": 2.04,
+          "endSec": 2.2
+        },
+        {
+          "word": "yet",
+          "startSec": 2.7,
+          "endSec": 2.74
+        },
+        {
+          "word": "almost",
+          "startSec": 2.72,
+          "endSec": 3.02
+        },
+        {
+          "word": "nobody",
+          "startSec": 3.02,
+          "endSec": 3.32
+        },
+        {
+          "word": "knows",
+          "startSec": 3.32,
+          "endSec": 3.68
+        },
+        {
+          "word": "how",
+          "startSec": 3.68,
+          "endSec": 3.88
+        },
+        {
+          "word": "one",
+          "startSec": 3.88,
+          "endSec": 4.2
+        },
+        {
+          "word": "stranger",
+          "startSec": 4.2,
+          "endSec": 4.7
+        },
+        {
+          "word": "legally",
+          "startSec": 4.7,
+          "endSec": 5.22
+        },
+        {
+          "word": "triggered",
+          "startSec": 5.22,
+          "endSec": 5.72
+        },
+        {
+          "word": "30",
+          "startSec": 5.72,
+          "endSec": 6.14
+        },
+        {
+          "word": "transplants.",
+          "startSec": 6.14,
+          "endSec": 6.98
+        },
+        {
+          "word": "Imagine",
+          "startSec": 7.28,
+          "endSec": 7.58
+        },
+        {
+          "word": "wanting",
+          "startSec": 7.58,
+          "endSec": 7.84
+        },
+        {
+          "word": "to",
+          "startSec": 7.84,
+          "endSec": 8.04
+        },
+        {
+          "word": "give",
+          "startSec": 8.04,
+          "endSec": 8.14
+        },
+        {
+          "word": "your",
+          "startSec": 8.14,
+          "endSec": 8.26
+        },
+        {
+          "word": "sister",
+          "startSec": 8.26,
+          "endSec": 8.44
+        },
+        {
+          "word": "a",
+          "startSec": 8.44,
+          "endSec": 8.7
+        },
+        {
+          "word": "kidney,",
+          "startSec": 8.7,
+          "endSec": 8.88
+        },
+        {
+          "word": "only",
+          "startSec": 9.24,
+          "endSec": 9.42
+        },
+        {
+          "word": "for",
+          "startSec": 9.42,
+          "endSec": 9.66
+        },
+        {
+          "word": "blood",
+          "startSec": 9.66,
+          "endSec": 9.98
+        },
+        {
+          "word": "types",
+          "startSec": 9.98,
+          "endSec": 10.28
+        },
+        {
+          "word": "to",
+          "startSec": 10.28,
+          "endSec": 10.54
+        },
+        {
+          "word": "block",
+          "startSec": 10.54,
+          "endSec": 10.74
+        },
+        {
+          "word": "the",
+          "startSec": 10.74,
+          "endSec": 10.9
+        },
+        {
+          "word": "gift.",
+          "startSec": 10.9,
+          "endSec": 11.08
+        },
+        {
+          "word": "Federal",
+          "startSec": 11.52,
+          "endSec": 11.72
+        },
+        {
+          "word": "law",
+          "startSec": 11.72,
+          "endSec": 11.98
+        },
+        {
+          "word": "bans",
+          "startSec": 11.98,
+          "endSec": 12.26
+        },
+        {
+          "word": "paying",
+          "startSec": 12.26,
+          "endSec": 12.62
+        },
+        {
+          "word": "a",
+          "startSec": 12.62,
+          "endSec": 12.8
+        },
+        {
+          "word": "stranger",
+          "startSec": 12.8,
+          "endSec": 13.0
+        },
+        {
+          "word": "to",
+          "startSec": 13.0,
+          "endSec": 13.28
+        },
+        {
+          "word": "swap.",
+          "startSec": 13.28,
+          "endSec": 13.5
+        },
+        {
+          "word": "Standard",
+          "startSec": 14.22,
+          "endSec": 14.26
+        },
+        {
+          "word": "exchanges",
+          "startSec": 14.22,
+          "endSec": 14.44
+        },
+        {
+          "word": "demand",
+          "startSec": 14.44,
+          "endSec": 14.88
+        },
+        {
+          "word": "multiple",
+          "startSec": 14.88,
+          "endSec": 15.28
+        },
+        {
+          "word": "operating",
+          "startSec": 15.28,
+          "endSec": 15.94
+        },
+        {
+          "word": "rooms",
+          "startSec": 15.94,
+          "endSec": 16.2
+        },
+        {
+          "word": "at",
+          "startSec": 16.2,
+          "endSec": 16.4
+        },
+        {
+          "word": "the",
+          "startSec": 16.4,
+          "endSec": 16.52
+        },
+        {
+          "word": "very",
+          "startSec": 16.52,
+          "endSec": 16.8
+        },
+        {
+          "word": "same",
+          "startSec": 16.8,
+          "endSec": 17.08
+        },
+        {
+          "word": "minute",
+          "startSec": 17.08,
+          "endSec": 17.3
+        },
+        {
+          "word": "so",
+          "startSec": 17.3,
+          "endSec": 17.54
+        },
+        {
+          "word": "nobody",
+          "startSec": 17.54,
+          "endSec": 17.82
+        },
+        {
+          "word": "backs",
+          "startSec": 17.82,
+          "endSec": 18.06
+        },
+        {
+          "word": "out.",
+          "startSec": 18.06,
+          "endSec": 18.32
+        },
+        {
+          "word": "Then",
+          "startSec": 19.26,
+          "endSec": 19.38
+        },
+        {
+          "word": "Nobel",
+          "startSec": 19.38,
+          "endSec": 19.7
+        },
+        {
+          "word": "economist",
+          "startSec": 19.7,
+          "endSec": 20.3
+        },
+        {
+          "word": "Alvin",
+          "startSec": 20.3,
+          "endSec": 20.64
+        },
+        {
+          "word": "Roth",
+          "startSec": 20.64,
+          "endSec": 21.02
+        },
+        {
+          "word": "and",
+          "startSec": 21.02,
+          "endSec": 21.3
+        },
+        {
+          "word": "surgeon",
+          "startSec": 21.3,
+          "endSec": 21.46
+        },
+        {
+          "word": "Michael",
+          "startSec": 21.46,
+          "endSec": 21.9
+        },
+        {
+          "word": "Rees",
+          "startSec": 21.9,
+          "endSec": 22.18
+        },
+        {
+          "word": "broke",
+          "startSec": 22.18,
+          "endSec": 22.58
+        },
+        {
+          "word": "the",
+          "startSec": 22.58,
+          "endSec": 22.78
+        },
+        {
+          "word": "circle",
+          "startSec": 22.78,
+          "endSec": 22.94
+        },
+        {
+          "word": "wide",
+          "startSec": 22.94,
+          "endSec": 23.36
+        },
+        {
+          "word": "open!",
+          "startSec": 23.36,
+          "endSec": 23.8
+        },
+        {
+          "word": "When",
+          "startSec": 24.18,
+          "endSec": 24.24
+        },
+        {
+          "word": "an",
+          "startSec": 24.24,
+          "endSec": 24.34
+        },
+        {
+          "word": "altruistic",
+          "startSec": 24.34,
+          "endSec": 24.92
+        },
+        {
+          "word": "stranger",
+          "startSec": 24.92,
+          "endSec": 25.2
+        },
+        {
+          "word": "donates",
+          "startSec": 25.2,
+          "endSec": 25.74
+        },
+        {
+          "word": "first",
+          "startSec": 25.74,
+          "endSec": 26.06
+        },
+        {
+          "word": "with",
+          "startSec": 26.06,
+          "endSec": 26.46
+        },
+        {
+          "word": "no",
+          "startSec": 26.46,
+          "endSec": 26.7
+        },
+        {
+          "word": "partner",
+          "startSec": 26.7,
+          "endSec": 26.92
+        },
+        {
+          "word": "attached,",
+          "startSec": 26.92,
+          "endSec": 27.3
+        },
+        {
+          "word": "each",
+          "startSec": 27.3,
+          "endSec": 27.86
+        },
+        {
+          "word": "family",
+          "startSec": 27.86,
+          "endSec": 28.32
+        },
+        {
+          "word": "receives",
+          "startSec": 28.32,
+          "endSec": 28.78
+        },
+        {
+          "word": "a",
+          "startSec": 28.78,
+          "endSec": 29.1
+        },
+        {
+          "word": "kidney",
+          "startSec": 29.1,
+          "endSec": 29.26
+        },
+        {
+          "word": "BEFORE",
+          "startSec": 29.26,
+          "endSec": 29.86
+        },
+        {
+          "word": "passing",
+          "startSec": 29.86,
+          "endSec": 30.46
+        },
+        {
+          "word": "one",
+          "startSec": 30.46,
+          "endSec": 30.62
+        },
+        {
+          "word": "forward",
+          "startSec": 30.62,
+          "endSec": 30.9
+        },
+        {
+          "word": "to",
+          "startSec": 30.9,
+          "endSec": 31.14
+        },
+        {
+          "word": "the",
+          "startSec": 31.14,
+          "endSec": 31.24
+        },
+        {
+          "word": "next",
+          "startSec": 31.24,
+          "endSec": 31.4
+        },
+        {
+          "word": "stranger.",
+          "startSec": 31.4,
+          "endSec": 32.22
+        },
+        {
+          "word": "That",
+          "startSec": 32.22,
+          "endSec": 32.28
+        },
+        {
+          "word": "turns",
+          "startSec": 32.28,
+          "endSec": 32.52
+        },
+        {
+          "word": "a",
+          "startSec": 32.52,
+          "endSec": 32.68
+        },
+        {
+          "word": "risky",
+          "startSec": 32.68,
+          "endSec": 32.94
+        },
+        {
+          "word": "deadlock",
+          "startSec": 32.94,
+          "endSec": 33.48
+        },
+        {
+          "word": "into",
+          "startSec": 33.48,
+          "endSec": 33.72
+        },
+        {
+          "word": "a",
+          "startSec": 33.72,
+          "endSec": 33.84
+        },
+        {
+          "word": "domino",
+          "startSec": 33.84,
+          "endSec": 34.32
+        },
+        {
+          "word": "chain",
+          "startSec": 34.32,
+          "endSec": 34.58
+        },
+        {
+          "word": "across",
+          "startSec": 34.58,
+          "endSec": 34.84
+        },
+        {
+          "word": "hospitals",
+          "startSec": 34.84,
+          "endSec": 35.32
+        },
+        {
+          "word": "and",
+          "startSec": 35.32,
+          "endSec": 35.66
+        },
+        {
+          "word": "states,",
+          "startSec": 35.66,
+          "endSec": 36.0
+        },
+        {
+          "word": "with",
+          "startSec": 36.0,
+          "endSec": 36.42
+        },
+        {
+          "word": "one",
+          "startSec": 36.42,
+          "endSec": 36.62
+        },
+        {
+          "word": "famous",
+          "startSec": 36.62,
+          "endSec": 36.98
+        },
+        {
+          "word": "chain",
+          "startSec": 36.98,
+          "endSec": 37.24
+        },
+        {
+          "word": "stretching",
+          "startSec": 37.24,
+          "endSec": 37.66
+        },
+        {
+          "word": "coast",
+          "startSec": 37.66,
+          "endSec": 37.98
+        },
+        {
+          "word": "to",
+          "startSec": 37.98,
+          "endSec": 38.22
+        },
+        {
+          "word": "coast.",
+          "startSec": 38.22,
+          "endSec": 38.48
+        },
+        {
+          "word": "Today,",
+          "startSec": 39.38,
+          "endSec": 39.68
+        },
+        {
+          "word": "that",
+          "startSec": 39.9,
+          "endSec": 40.08
+        },
+        {
+          "word": "zero-cash",
+          "startSec": 40.08,
+          "endSec": 40.64
+        },
+        {
+          "word": "software",
+          "startSec": 40.64,
+          "endSec": 41.16
+        },
+        {
+          "word": "has",
+          "startSec": 41.16,
+          "endSec": 41.4
+        },
+        {
+          "word": "unlocked",
+          "startSec": 41.4,
+          "endSec": 41.62
+        },
+        {
+          "word": "over",
+          "startSec": 41.62,
+          "endSec": 41.94
+        },
+        {
+          "word": "10,000",
+          "startSec": 41.94,
+          "endSec": 42.94
+        },
+        {
+          "word": "transplants",
+          "startSec": 42.94,
+          "endSec": 43.58
+        },
+        {
+          "word": "inside",
+          "startSec": 43.58,
+          "endSec": 43.82
+        },
+        {
+          "word": "a",
+          "startSec": 43.82,
+          "endSec": 43.94
+        },
+        {
+          "word": "country",
+          "startSec": 43.94,
+          "endSec": 44.14
+        },
+        {
+          "word": "where",
+          "startSec": 44.14,
+          "endSec": 44.4
+        }
+      ]
+    },
+    {
+      "id": "short2",
+      "compId": "Ep21Short2Vertical",
+      "title": "The $0 Voucher That Skips a 4-Year Kidney Line",
+      "voSrc": "audio/ep21/vertical/ep21_short2_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_payoff_a.mp3",
+      "voDurationSec": 45.176,
+      "durationFrames": 1378,
+      "durationSec": 45.933,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.32,
+      "maxBeatSec": 22.37,
+      "pauseWindowsSec": [
+        [
+          17.51,
+          18.06
+        ],
+        [
+          39.96,
+          40.46
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 232,
+          "durationFrames": 232,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 77
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 77,
+              "durationFrames": 78
+            },
+            {
+              "id": "b01_hook_s03",
+              "startFrame": 155,
+              "durationFrames": 77
+            }
+          ]
+        },
+        {
+          "id": "b02_time_mismatch",
+          "role": "time_mismatch",
+          "startFrame": 232,
+          "endFrame": 549,
+          "durationFrames": 317,
+          "subBeats": [
+            {
+              "id": "b02_time_mismatch_s01",
+              "startFrame": 0,
+              "durationFrames": 79
+            },
+            {
+              "id": "b02_time_mismatch_s02",
+              "startFrame": 79,
+              "durationFrames": 83
+            },
+            {
+              "id": "b02_time_mismatch_s03",
+              "startFrame": 162,
+              "durationFrames": 76
+            },
+            {
+              "id": "b02_time_mismatch_s04",
+              "startFrame": 238,
+              "durationFrames": 79
+            }
+          ]
+        },
+        {
+          "id": "b03_voucher_engine",
+          "role": "voucher_engine",
+          "startFrame": 549,
+          "endFrame": 1220,
+          "durationFrames": 671,
+          "subBeats": [
+            {
+              "id": "b03_voucher_engine_s01",
+              "startFrame": 0,
+              "durationFrames": 102
+            },
+            {
+              "id": "b03_voucher_engine_s02",
+              "startFrame": 102,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_voucher_engine_s03",
+              "startFrame": 177,
+              "durationFrames": 108
+            },
+            {
+              "id": "b03_voucher_engine_s04",
+              "startFrame": 285,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_voucher_engine_s05",
+              "startFrame": 360,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_voucher_engine_s06",
+              "startFrame": 435,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_voucher_engine_s07",
+              "startFrame": 510,
+              "durationFrames": 77
+            },
+            {
+              "id": "b03_voucher_engine_s08",
+              "startFrame": 587,
+              "durationFrames": 84
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_payoff",
+          "role": "loop_payoff",
+          "startFrame": 1220,
+          "endFrame": 1378,
+          "durationFrames": 158,
+          "subBeats": [
+            {
+              "id": "b04_loop_payoff_s01",
+              "startFrame": 0,
+              "durationFrames": 79
+            },
+            {
+              "id": "b04_loop_payoff_s02",
+              "startFrame": 79,
+              "durationFrames": 79
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "You",
+          "startSec": 0.0,
+          "endSec": 0.1
+        },
+        {
+          "word": "risk",
+          "startSec": 0.1,
+          "endSec": 0.36
+        },
+        {
+          "word": "losing",
+          "startSec": 0.36,
+          "endSec": 0.58
+        },
+        {
+          "word": "your",
+          "startSec": 0.58,
+          "endSec": 0.92
+        },
+        {
+          "word": "grandpa",
+          "startSec": 0.92,
+          "endSec": 1.28
+        },
+        {
+          "word": "as",
+          "startSec": 1.28,
+          "endSec": 1.44
+        },
+        {
+          "word": "a",
+          "startSec": 1.44,
+          "endSec": 1.52
+        },
+        {
+          "word": "donor",
+          "startSec": 1.52,
+          "endSec": 1.66
+        },
+        {
+          "word": "over",
+          "startSec": 1.66,
+          "endSec": 2.08
+        },
+        {
+          "word": "15",
+          "startSec": 2.08,
+          "endSec": 2.38
+        },
+        {
+          "word": "years",
+          "startSec": 2.38,
+          "endSec": 3.0
+        },
+        {
+          "word": "\u2014",
+          "startSec": 3.0,
+          "endSec": 3.5
+        },
+        {
+          "word": "until",
+          "startSec": 3.5,
+          "endSec": 3.94
+        },
+        {
+          "word": "you",
+          "startSec": 3.94,
+          "endSec": 4.22
+        },
+        {
+          "word": "see",
+          "startSec": 4.22,
+          "endSec": 4.42
+        },
+        {
+          "word": "how",
+          "startSec": 4.42,
+          "endSec": 4.62
+        },
+        {
+          "word": "UCLA",
+          "startSec": 4.62,
+          "endSec": 4.94
+        },
+        {
+          "word": "lets",
+          "startSec": 4.94,
+          "endSec": 5.44
+        },
+        {
+          "word": "him",
+          "startSec": 5.44,
+          "endSec": 5.56
+        },
+        {
+          "word": "trade",
+          "startSec": 5.56,
+          "endSec": 5.86
+        },
+        {
+          "word": "a",
+          "startSec": 5.86,
+          "endSec": 5.98
+        },
+        {
+          "word": "kidney",
+          "startSec": 5.98,
+          "endSec": 6.18
+        },
+        {
+          "word": "forward",
+          "startSec": 6.18,
+          "endSec": 6.64
+        },
+        {
+          "word": "today.",
+          "startSec": 6.64,
+          "endSec": 7.18
+        },
+        {
+          "word": "Imagine",
+          "startSec": 7.72,
+          "endSec": 8.02
+        },
+        {
+          "word": "needing",
+          "startSec": 8.02,
+          "endSec": 8.32
+        },
+        {
+          "word": "a",
+          "startSec": 8.32,
+          "endSec": 8.48
+        },
+        {
+          "word": "transplant",
+          "startSec": 8.48,
+          "endSec": 8.7
+        },
+        {
+          "word": "around",
+          "startSec": 8.7,
+          "endSec": 9.26
+        },
+        {
+          "word": "college",
+          "startSec": 9.26,
+          "endSec": 9.62
+        },
+        {
+          "word": "while",
+          "startSec": 9.92,
+          "endSec": 10.02
+        },
+        {
+          "word": "your",
+          "startSec": 10.02,
+          "endSec": 10.24
+        },
+        {
+          "word": "grandpa",
+          "startSec": 10.24,
+          "endSec": 10.6
+        },
+        {
+          "word": "is",
+          "startSec": 10.6,
+          "endSec": 10.74
+        },
+        {
+          "word": "healthy",
+          "startSec": 10.74,
+          "endSec": 10.9
+        },
+        {
+          "word": "right",
+          "startSec": 10.9,
+          "endSec": 11.42
+        },
+        {
+          "word": "now.",
+          "startSec": 11.42,
+          "endSec": 11.76
+        },
+        {
+          "word": "By",
+          "startSec": 12.1,
+          "endSec": 12.22
+        },
+        {
+          "word": "the",
+          "startSec": 12.22,
+          "endSec": 12.34
+        },
+        {
+          "word": "time",
+          "startSec": 12.34,
+          "endSec": 12.48
+        },
+        {
+          "word": "you",
+          "startSec": 12.48,
+          "endSec": 12.72
+        },
+        {
+          "word": "need",
+          "startSec": 12.72,
+          "endSec": 12.9
+        },
+        {
+          "word": "help,",
+          "startSec": 12.9,
+          "endSec": 13.14
+        },
+        {
+          "word": "he'll",
+          "startSec": 13.36,
+          "endSec": 13.48
+        },
+        {
+          "word": "be",
+          "startSec": 13.48,
+          "endSec": 13.6
+        },
+        {
+          "word": "too",
+          "startSec": 13.6,
+          "endSec": 13.82
+        },
+        {
+          "word": "old",
+          "startSec": 13.82,
+          "endSec": 14.0
+        },
+        {
+          "word": "to",
+          "startSec": 14.0,
+          "endSec": 14.18
+        },
+        {
+          "word": "donate,",
+          "startSec": 14.18,
+          "endSec": 14.44
+        },
+        {
+          "word": "and",
+          "startSec": 14.8,
+          "endSec": 14.86
+        },
+        {
+          "word": "you",
+          "startSec": 14.86,
+          "endSec": 15.0
+        },
+        {
+          "word": "can't",
+          "startSec": 15.0,
+          "endSec": 15.24
+        },
+        {
+          "word": "stash",
+          "startSec": 15.24,
+          "endSec": 15.52
+        },
+        {
+          "word": "a",
+          "startSec": 15.52,
+          "endSec": 15.82
+        },
+        {
+          "word": "living",
+          "startSec": 15.82,
+          "endSec": 16.0
+        },
+        {
+          "word": "organ",
+          "startSec": 16.0,
+          "endSec": 16.32
+        },
+        {
+          "word": "in",
+          "startSec": 16.32,
+          "endSec": 16.62
+        },
+        {
+          "word": "a",
+          "startSec": 16.62,
+          "endSec": 16.7
+        },
+        {
+          "word": "bank",
+          "startSec": 16.7,
+          "endSec": 16.94
+        },
+        {
+          "word": "vault!",
+          "startSec": 16.94,
+          "endSec": 17.26
+        },
+        {
+          "word": "So",
+          "startSec": 18.31,
+          "endSec": 18.39
+        },
+        {
+          "word": "UCLA",
+          "startSec": 18.39,
+          "endSec": 18.71
+        },
+        {
+          "word": "and",
+          "startSec": 18.71,
+          "endSec": 19.31
+        },
+        {
+          "word": "the",
+          "startSec": 19.31,
+          "endSec": 19.41
+        },
+        {
+          "word": "National",
+          "startSec": 19.41,
+          "endSec": 19.59
+        },
+        {
+          "word": "Kidney",
+          "startSec": 19.59,
+          "endSec": 20.07
+        },
+        {
+          "word": "Registry",
+          "startSec": 20.07,
+          "endSec": 20.35
+        },
+        {
+          "word": "built",
+          "startSec": 20.35,
+          "endSec": 20.73
+        },
+        {
+          "word": "the",
+          "startSec": 20.73,
+          "endSec": 21.03
+        },
+        {
+          "word": "Family",
+          "startSec": 21.03,
+          "endSec": 21.31
+        },
+        {
+          "word": "Voucher.",
+          "startSec": 21.31,
+          "endSec": 21.71
+        },
+        {
+          "word": "Your",
+          "startSec": 22.25,
+          "endSec": 22.33
+        },
+        {
+          "word": "grandpa",
+          "startSec": 22.33,
+          "endSec": 22.63
+        },
+        {
+          "word": "steps",
+          "startSec": 22.63,
+          "endSec": 22.83
+        },
+        {
+          "word": "up",
+          "startSec": 22.83,
+          "endSec": 23.15
+        },
+        {
+          "word": "and",
+          "startSec": 23.15,
+          "endSec": 23.33
+        },
+        {
+          "word": "donates",
+          "startSec": 23.33,
+          "endSec": 23.63
+        },
+        {
+          "word": "his",
+          "startSec": 23.63,
+          "endSec": 23.77
+        },
+        {
+          "word": "kidney",
+          "startSec": 23.77,
+          "endSec": 23.97
+        },
+        {
+          "word": "today",
+          "startSec": 23.97,
+          "endSec": 24.47
+        },
+        {
+          "word": "to",
+          "startSec": 24.47,
+          "endSec": 24.79
+        },
+        {
+          "word": "launch",
+          "startSec": 24.79,
+          "endSec": 24.93
+        },
+        {
+          "word": "a",
+          "startSec": 24.93,
+          "endSec": 25.07
+        },
+        {
+          "word": "stranger",
+          "startSec": 25.07,
+          "endSec": 25.31
+        },
+        {
+          "word": "swap",
+          "startSec": 25.31,
+          "endSec": 25.75
+        },
+        {
+          "word": "chain.",
+          "startSec": 25.75,
+          "endSec": 26.03
+        },
+        {
+          "word": "His",
+          "startSec": 26.41,
+          "endSec": 26.49
+        },
+        {
+          "word": "gift",
+          "startSec": 26.49,
+          "endSec": 26.61
+        },
+        {
+          "word": "saves",
+          "startSec": 26.61,
+          "endSec": 26.87
+        },
+        {
+          "word": "someone",
+          "startSec": 26.87,
+          "endSec": 27.21
+        },
+        {
+          "word": "right",
+          "startSec": 27.21,
+          "endSec": 27.47
+        },
+        {
+          "word": "now,",
+          "startSec": 27.47,
+          "endSec": 27.81
+        },
+        {
+          "word": "while",
+          "startSec": 28.13,
+          "endSec": 28.27
+        },
+        {
+          "word": "you",
+          "startSec": 28.27,
+          "endSec": 28.55
+        },
+        {
+          "word": "get",
+          "startSec": 28.55,
+          "endSec": 28.73
+        },
+        {
+          "word": "a",
+          "startSec": 28.73,
+          "endSec": 28.79
+        },
+        {
+          "word": "priority",
+          "startSec": 28.79,
+          "endSec": 29.05
+        },
+        {
+          "word": "claim",
+          "startSec": 29.05,
+          "endSec": 29.47
+        },
+        {
+          "word": "ticket",
+          "startSec": 29.47,
+          "endSec": 29.73
+        },
+        {
+          "word": "saved",
+          "startSec": 29.73,
+          "endSec": 29.89
+        },
+        {
+          "word": "for",
+          "startSec": 29.89,
+          "endSec": 30.37
+        },
+        {
+          "word": "the",
+          "startSec": 30.37,
+          "endSec": 30.47
+        },
+        {
+          "word": "future.",
+          "startSec": 30.47,
+          "endSec": 30.79
+        },
+        {
+          "word": "In",
+          "startSec": 31.27,
+          "endSec": 31.31
+        },
+        {
+          "word": "a",
+          "startSec": 31.29,
+          "endSec": 31.35
+        },
+        {
+          "word": "UCLA",
+          "startSec": 31.35,
+          "endSec": 31.59
+        },
+        {
+          "word": "study,",
+          "startSec": 31.59,
+          "endSec": 32.03
+        },
+        {
+          "word": "250",
+          "startSec": 32.35,
+          "endSec": 32.45
+        },
+        {
+          "word": "voucher",
+          "startSec": 32.45,
+          "endSec": 33.15
+        },
+        {
+          "word": "donors",
+          "startSec": 33.15,
+          "endSec": 33.71
+        },
+        {
+          "word": "triggered",
+          "startSec": 33.71,
+          "endSec": 33.99
+        },
+        {
+          "word": "573",
+          "startSec": 33.99,
+          "endSec": 34.77
+        },
+        {
+          "word": "transplants",
+          "startSec": 34.77,
+          "endSec": 36.11
+        },
+        {
+          "word": "nationwide,",
+          "startSec": 36.11,
+          "endSec": 36.63
+        },
+        {
+          "word": "and",
+          "startSec": 37.11,
+          "endSec": 37.19
+        },
+        {
+          "word": "every",
+          "startSec": 37.19,
+          "endSec": 37.49
+        },
+        {
+          "word": "redeemed",
+          "startSec": 37.49,
+          "endSec": 37.79
+        },
+        {
+          "word": "voucher",
+          "startSec": 37.79,
+          "endSec": 38.09
+        },
+        {
+          "word": "matched",
+          "startSec": 38.09,
+          "endSec": 38.53
+        },
+        {
+          "word": "within",
+          "startSec": 38.53,
+          "endSec": 38.83
+        },
+        {
+          "word": "about",
+          "startSec": 38.83,
+          "endSec": 39.09
+        },
+        {
+          "word": "five",
+          "startSec": 39.09,
+          "endSec": 39.49
+        },
+        {
+          "word": "months!",
+          "startSec": 39.49,
+          "endSec": 39.75
+        },
+        {
+          "word": "Market",
+          "startSec": 40.67,
+          "endSec": 40.99
+        },
+        {
+          "word": "design",
+          "startSec": 40.99,
+          "endSec": 41.25
+        },
+        {
+          "word": "finally",
+          "startSec": 41.25,
+          "endSec": 41.75
+        },
+        {
+          "word": "beat",
+          "startSec": 41.75,
+          "endSec": 42.17
+        },
+        {
+          "word": "the",
+          "startSec": 42.17,
+          "endSec": 42.29
+        },
+        {
+          "word": "biological",
+          "startSec": 42.29,
+          "endSec": 42.57
+        },
+        {
+          "word": "clock",
+          "startSec": 42.57,
+          "endSec": 43.13
+        },
+        {
+          "word": "to",
+          "startSec": 43.13,
+          "endSec": 43.41
+        },
+        {
+          "word": "fix",
+          "startSec": 43.41,
+          "endSec": 43.63
+        },
+        {
+          "word": "a",
+          "startSec": 43.63,
+          "endSec": 43.87
+        },
+        {
+          "word": "brutal",
+          "startSec": 43.87,
+          "endSec": 44.15
+        },
+        {
+          "word": "trap",
+          "startSec": 44.15,
+          "endSec": 44.63
+        },
+        {
+          "word": "where",
+          "startSec": 44.63,
+          "endSec": 45.09
+        }
+      ]
+    }
+  ]
+}

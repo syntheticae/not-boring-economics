@@ -22,6 +22,7 @@ def key_magenta(
     margin_px: int = 16,
     bg_low: float = 55.0,
     bg_high: float = 128.0,
+    interior_holes: bool = False,
 ) -> tuple[int, int]:
     im = Image.open(src).convert("RGBA")
     arr = np.asarray(im, dtype=np.float32)
@@ -52,10 +53,20 @@ def key_magenta(
     is_magenta_hue = (b > 95.0) & (r > 105.0) & (magenta_excess > 48.0)
     alpha = np.where(is_magenta_hue, np.minimum(alpha_dist, alpha_mag), alpha_dist)
 
+    if interior_holes:
+        # Extra cleanup for enclosed gaps (rings, chain links, handles) where shaded magenta sits inside silhouettes
+        shaded_mag = (r > 88.0) & (b > 82.0) & (magenta_excess > 30.0) & (g < np.minimum(r, b) * 0.76)
+        alpha_hole = np.clip(1.0 - (magenta_excess - 28.0) / 36.0, 0.0, 1.0)
+        alpha = np.where(shaded_mag, np.minimum(alpha, alpha_hole), alpha)
+
     # Gentle despill along edges & pale white cups reflecting pink/magenta bounce
     edge_zone = alpha < 0.992
     r_clean = np.where(edge_zone & (magenta_excess > 16.0), np.minimum(r, g + 16.0 + (r - g) * 0.25), r)
     b_clean = np.where(edge_zone & (magenta_excess > 16.0), np.minimum(b, g + 16.0 + (b - g) * 0.20), b)
+    if interior_holes:
+        hole_fringe = (alpha > 0.05) & (magenta_excess > 20.0) & (b > 85.0) & (r > 90.0)
+        r_clean = np.where(hole_fringe, np.minimum(r_clean, g + 14.0 + (r_clean - g) * 0.25), r_clean)
+        b_clean = np.where(hole_fringe, np.minimum(b_clean, g + 10.0 + (b_clean - g) * 0.18), b_clean)
     # Remove subtle pink cast on bright neutral white surfaces (soda cup/lid)
     pale_pink = (r > 155.0) & (g > 135.0) & (b > 145.0) & (magenta_excess > 12.0) & (magenta_excess < 75.0)
     neutral = np.clip((r + g + b) / 3.0, 0.0, 255.0)
@@ -106,7 +117,7 @@ def key_magenta(
         sheet.paste(left_copy, (tw // 2 + (tw // 2 - left_copy.width) // 2, (th - left_copy.height) // 2), left_copy)
         sheet.save(qa_out, quality=92)
 
-    print(f"Keyed {src.name} -> {dst.name} {fg.size} (bg RGB ~ {bg_r:.0f},{bg_g:.0f},{bg_b:.0f})")
+    print(f"Keyed {src.name} -> {dst.name} {fg.size} (bg RGB ~ {bg_r:.0f},{bg_g:.0f},{bg_b:.0f}, interior_holes={interior_holes})")
     return fg.size
 
 
@@ -116,11 +127,18 @@ def main() -> None:
     ap.add_argument("output", type=Path)
     ap.add_argument("--qa", type=Path, default=None)
     ap.add_argument("--sticker-border", type=int, default=8)
+    ap.add_argument("--interior-holes", action="store_true", help="Aggressively clear enclosed shaded magenta gaps (links, handles, rings)")
     args = ap.parse_args()
     if not args.input.exists():
         print(f"MISSING INPUT: {args.input}", file=sys.stderr)
         sys.exit(1)
-    key_magenta(args.input, args.output, qa_out=args.qa, sticker_border_px=args.sticker_border)
+    key_magenta(
+        args.input,
+        args.output,
+        qa_out=args.qa,
+        sticker_border_px=args.sticker_border,
+        interior_holes=args.interior_holes,
+    )
 
 
 if __name__ == "__main__":

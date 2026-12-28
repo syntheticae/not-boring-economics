@@ -29,9 +29,15 @@ ROOT = Path(__file__).resolve().parent.parent
 DIORAMA_TAG_RE = re.compile(r"(diorama|_3d)", re.IGNORECASE)
 
 
-def sanitize_tag(text: str, max_len: int = 16) -> str:
-    cleaned = re.sub(r"[^a-zA-Z0-9_]+", "_", text).strip("_")
-    return (cleaned or "beat")[:max_len]
+def sanitize_tag(text: str, max_len: int = 22) -> str:
+    cleaned = re.sub(r"[^a-zA-Z0-9_]+", "_", text).strip("_") or "beat"
+    if len(cleaned) <= max_len:
+        return cleaned
+    if DIORAMA_TAG_RE.search(cleaned):
+        base = re.sub(r"_?(?:diorama)?_?3d$|_?diorama$", "", cleaned, flags=re.IGNORECASE).strip("_")
+        keep = max(4, max_len - len("_diorama_3d"))
+        return f"{base[:keep].rstrip('_')}_diorama_3d"
+    return cleaned[:max_len]
 
 
 def ensure_bundle(entry: Path, bundle_dir: Path, force_build: bool = False) -> None:
@@ -288,7 +294,16 @@ def main() -> None:
         fp = out_dir / f"{tag}.png"
         is_vert = "vertical" in comp.lower() or "short" in comp.lower() or "teaser" in comp.lower()
         target_list = vertical_meta if is_vert else chapter_meta
-        target_list.append((tag, frame, fp))
+        replaced_idx = next(
+            (i for i, (_t, f_existing, p_existing) in enumerate(target_list) if f_existing == frame and p_existing.stem.startswith(tag.split("_")[0])),
+            None,
+        )
+        if replaced_idx is not None:
+            old_tag, _old_f, old_fp = target_list[replaced_idx]
+            target_list[replaced_idx] = (tag, frame, fp)
+            jobs = [j for j in jobs if j[3] != old_fp]
+        else:
+            target_list.append((tag, frame, fp))
         if should_render(tag, comp, tag, fp, only_set):
             jobs.append(("9x16" if is_vert else "16x9", comp, frame, fp))
         else:
