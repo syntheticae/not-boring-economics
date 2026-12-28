@@ -2402,9 +2402,9 @@
       },
       "metrics": {
         "lufs16x9": -14.6,
-        "truePeak16x9": -4.0,
-        "brollCoverage16x9": 37.2,
-        "dioramaLumaMin": 222.53
+        "truePeak16x9": -3.9,
+        "brollCoverage16x9": 36.5,
+        "dioramaLumaMin": 212.56
       },
       "innovationBet": {
         "name": "MatchingChainBoard",
@@ -2414,20 +2414,20 @@
       },
       "productionTiming": {
         "track": "16:9+9:16 Unified",
-        "pipelineVersion": "v4.2",
+        "pipelineVersion": "v5.2",
         "startedUtc": "2026-12-27T23:22:31Z",
-        "dispatchedUtc": "2026-12-28T01:39:17Z",
-        "completedUtc": "2026-12-28T02:03:50Z",
+        "dispatchedUtc": "2026-12-28T04:40:37Z",
+        "completedUtc": "2026-12-28T04:56:15Z",
         "totalCycleMinutes": 161.3,
         "pausedMinutes": 0.0,
         "activeCycleMinutes": 161.3,
         "preProdMinutes": 136.8,
-        "cloudRenderMinutes": 14.1,
+        "cloudRenderMinutes": 14.7,
         "proofQaMinutes": 10.0,
         "deltaVsPrevMinutes": 53.6,
-        "tempoMedianPct": null,
+        "tempoMedianPct": 2.8,
         "lufs": -14.6,
-        "truePeak": -4.0,
+        "truePeak": -3.9,
         "phaseBreakdownMinutes": {
           "bootstrap": 1.9,
           "topic_scout": 2.7,
@@ -2440,7 +2440,7 @@
           "cloudRender": 14.1
         },
         "topBottleneck": "script_vo (62.2m incl. 4-round Gate S blind script polish + 9 Puck TTS + 16-clip B-roll re-trim) & stills_qa (33.6m across Gate B R1->R2 7-fix pass) \u2014 cloud_render 14.1m (844s, NEW ALL-TIME CLOUD RECORD, 14/14 green first try: bundle 43s, master-teasers 1m05s, master-16x9 4m38s, cleanup 7s!)",
-        "upgradeApplied": "Debuted NBE v5.1 flagship (Gate S pre-TTS blind script review 91/100, breathable Shorts 180-185 WPM + post-Whisper twist pauses, zero Shorts promo end-cards, VerticalForensicSlab lower anchors, 8-track CC0 nbe_studio @ 0.28); promoted MatchingChainBoard (Gate B R2 96/100 TIED ALL-TIME RECORD, PROMOTE) & SwapChainDiorama (luma 222.53-230.58, customizable 3D plaques) to src/components/nbe/; upgraded key_magenta_cutout.py (--interior-holes), render_episode_stills.py (preserve _diorama_3d + in-place --extra override), & BrollOverlayKitNBE (+24px vertical right SAFE_9X16 inset); hoisted 3 cutouts to public/media/nbe/"
+        "upgradeApplied": "Upgraded to NBE v5.2 flagship & re-rendered (run 52225889495): permanently deleted & banned dramatic tension BGM (bgm_nbe_tension_a/b.mp3 -> 6 clean editorial tracks), built master-level continuous 2-act BGM engine in master_v5_singlepass.py (Act 1 Ch01-Ch04 forensic_a -> 3.0s qsin equal-power crossfade at 05:45 -> Act 2 Ch05-Ch07 market_a, 14s groove loop continuation, 0 chapter-seam cuts), promoted DioramaEditorialLayer.tsx & upgraded SwapChainDiorama.tsx (rebound physics, 3-stage camera, timed Caveat spidol notes/arrows, roughjs markers, hoisted 3D cutout stickers, floating mini-charts, slamming stamps), fixed Ch03 S3[1]+S3[2] 7.6s dead zone & Ch07 UK map pin collision, tightened mobile title to 35 chars"
       },
       "mediaArchive": {
         "status": "archived",
@@ -2453,5 +2453,5 @@
       }
     }
   ],
-  "updatedUtc": "2026-12-28T02:03:30Z"
+  "updatedUtc": "2026-12-28T05:25:00Z"
 }
