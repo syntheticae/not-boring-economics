@@ -126,9 +126,10 @@ def build_bgm_acts(
         distinct_tracks.add(bgm_src)
         matched_rows.append((ch, float(dur)))
 
-    if len(distinct_tracks) > MAX_EPISODE_BGM_TRACKS:
+    max_tracks = 1 if ep_num >= 23 else MAX_EPISODE_BGM_TRACKS
+    if len(distinct_tracks) > max_tracks:
         raise ValueError(
-            f"Episode uses {len(distinct_tracks)} distinct BGM tracks (> {MAX_EPISODE_BGM_TRACKS} max): "
+            f"Episode uses {len(distinct_tracks)} distinct BGM tracks (> {max_tracks} max for ep{ep_num:02d}): "
             f"{sorted(distinct_tracks)}"
         )
 

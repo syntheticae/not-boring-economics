@@ -293,7 +293,7 @@ class TestNbeV5MusicAndLint(unittest.TestCase):
                 "bgmMode": "master",
                 "chapters": [
                     {"id": "ch01", "compId": "Ep99Ch01", "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_a.mp3", "durationSec": 5.0, "beats": [], "silenceDipsSec": []},
-                    {"id": "ch02", "compId": "Ep99Ch02", "bgmSrc": "audio/nbe_studio/bgm_nbe_market_a.mp3", "durationSec": 5.0, "beats": [], "silenceDipsSec": [[2.0, 2.5]]},
+                    {"id": "ch02", "compId": "Ep99Ch02", "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_a.mp3", "durationSec": 5.0, "beats": [], "silenceDipsSec": [[2.0, 2.5]]},
                 ],
             }), encoding="utf-8")
             out_mp4 = tmp / "Ep99_Master_16x9.mp4"
@@ -309,7 +309,7 @@ class TestNbeV5MusicAndLint(unittest.TestCase):
             self.assertEqual(res.returncode, 0, f"master_v5_singlepass failed:\n{res.stderr}")
             summary = json.loads(res.stdout)
             self.assertTrue(summary.get("bgmMasterApplied"))
-            self.assertEqual(summary.get("bgmActCount"), 2)
+            self.assertEqual(summary.get("bgmActCount"), 1)
             out_tp = summary["loudnormOutput"]["output_tp"]
             out_i = summary["loudnormOutput"]["output_i"]
             self.assertLessEqual(out_tp, -1.0, f"True peak exceeded -1.0 dBTP: {out_tp}")

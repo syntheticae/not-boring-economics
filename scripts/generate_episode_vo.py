@@ -24,6 +24,10 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 import gemini_tts_pool as pool  # noqa: E402
 from tts_polish import (  # noqa: E402
+    LONGFORM_MAX_SILENCE,
+    LONGFORM_MAX_TEMPO,
+    LONGFORM_MIN_TEMPO,
+    LONGFORM_TARGET_WPM,
     SHORTS_MAX_SILENCE,
     SHORTS_MAX_TEMPO,
     SHORTS_MIN_TEMPO,
@@ -32,6 +36,7 @@ from tts_polish import (  # noqa: E402
     SHORTS_TARGET_WPM,
     compute_adaptive_tempo,
     parse_pause_markers,
+    polish_adaptive_audio,
     polish_audio,
     probe_duration,
     splice_pauses_at_word_boundaries,
@@ -44,8 +49,8 @@ MODEL = "gemini-3.8-flash-tts"
 STYLE_16X9 = (
     "Read as a sharp, energetic, curious investigative economics storyteller "
     "(like Vox meets Johnny Harris and Half as Interesting). "
-    "Lively conversational pace around 185 words per minute, genuine enthusiasm and rising energy on plot twists, "
-    "crisp punchy emphasis on numbers, warm engaging momentum — NEVER sleepy, flat, slow, or monotone."
+    "Steady conversational pace right around 190 words per minute from first word to last, "
+    "genuine enthusiasm and crisp emphasis on numbers — NEVER speed up, rush, slow down, or turn flat."
 )
 
 STYLE_9X16 = (
@@ -176,13 +181,23 @@ def synth_chapters(ep: str, p: dict[str, Path], only_ids: set[str] | None = None
 
             print(f"[ch:{cid} p{p_idx}] Synthesizing {words} words via {VOICE}/{MODEL}...", flush=True)
             s_res = synth_strict_puck(clean_text, p_raw, STYLE_16X9)
-            raw_wpm = words / (s_res["rawSec"] / 60.0) if s_res["rawSec"] > 0 else 185.0
-            tempo = max(1.00, min(1.15, round(186.0 / max(150.0, raw_wpm), 2))) if raw_wpm < 180 else 1.00
-            pol_res = polish_audio(p_raw, p_pol, tempo=tempo, max_silence=0.24, words=words)
+            pol_res = polish_adaptive_audio(
+                p_raw,
+                p_pol,
+                words=words,
+                target_wpm=LONGFORM_TARGET_WPM,
+                min_tempo=LONGFORM_MIN_TEMPO,
+                max_tempo=LONGFORM_MAX_TEMPO,
+                max_silence=LONGFORM_MAX_SILENCE,
+            )
             gap = 0.30 if p_idx < len(ch["parts"]) else 0.0
             part_wavs.append((p_pol, gap))
             part_meta.append({"synth": s_res, "polish": pol_res})
-            print(f"[ch:{cid} p{p_idx}] OK ({s_res['account']}) {pol_res['outSec']:.2f}s @ {pol_res.get('outWpm')} WPM", flush=True)
+            print(
+                f"[ch:{cid} p{p_idx}] OK ({s_res['account']}) {pol_res['outSec']:.2f}s @ "
+                f"{pol_res.get('outWpm')} WPM (trim={pol_res.get('trimWpm')}, tempo={pol_res.get('tempo')}x)",
+                flush=True,
+            )
 
         ch_wav = p["ch_wav_dir"] / f"{ep}_{cid}_vo.wav"
         total_dur, spans = pool.concat_wavs_with_gaps(part_wavs, ch_wav)
@@ -219,15 +234,16 @@ def synth_verticals(ep: str, p: dict[str, Path], only_ids: set[str] | None = Non
 
         print(f"[vt:{vid}] Synthesizing {words} words via {VOICE}/{MODEL}...", flush=True)
         s_res = synth_strict_puck(clean_text, raw_wav, STYLE_9X16)
-        # v5.1: Decouple Shorts ONLY to breathable ~178-188 active WPM (two-sided clamp); Long-Form unchanged.
-        tempo = compute_adaptive_tempo(
+        # v5.3: Two-sided post-trim adaptive WPM lock for breathable ~180 active WPM Shorts.
+        pol_res = polish_adaptive_audio(
+            raw_wav,
+            pol_wav,
             words=words,
-            raw_sec=s_res["rawSec"],
             target_wpm=SHORTS_TARGET_WPM,
             min_tempo=SHORTS_MIN_TEMPO,
             max_tempo=SHORTS_MAX_TEMPO,
+            max_silence=SHORTS_MAX_SILENCE,
         )
-        pol_res = polish_audio(raw_wav, pol_wav, tempo=tempo, max_silence=SHORTS_MAX_SILENCE, words=words)
         make_qa_wav(pol_wav, qa_wav)
         report[vid] = {
             "synth": s_res,
@@ -285,6 +301,7 @@ def align_chapters(ep: str, p: dict[str, Path]) -> None:
             target_sub_frames=105,
         )
         dur_sec = round(dur_frames / float(FPS), 3)
+        ch_wpm = round(len(words) / max(0.01, vo_dur / 60.0), 1)
         entry: dict[str, Any] = {
             "id": cid,
             "compId": ch["compId"],
@@ -292,6 +309,7 @@ def align_chapters(ep: str, p: dict[str, Path]) -> None:
             "voSrc": f"audio/{ep}/full/{ep}_{cid}_vo.mp3",
             "bgmSrc": ch["bgmFile"],
             "voDurationSec": round(vo_dur, 3),
+            "wpm": ch_wpm,
             "durationFrames": dur_frames,
             "durationSec": dur_sec,
             "alignmentEngine": align_engine,
@@ -374,6 +392,9 @@ def align_verticals(ep: str, p: dict[str, Path]) -> None:
             target_sub_frames=85,
         )
         max_beat_sec = max((b["durationFrames"] for b in beats), default=0) / FPS
+        spliced_pause_sec = sum(max(0.0, float(w[1]) - float(w[0])) for w in pause_windows)
+        active_speech_sec = max(0.1, vo_dur - spliced_pause_sec)
+        vt_wpm = round(len(words) / (active_speech_sec / 60.0), 1)
         entry: dict[str, Any] = {
             "id": vid,
             "compId": item["compId"],
@@ -381,6 +402,7 @@ def align_verticals(ep: str, p: dict[str, Path]) -> None:
             "voSrc": f"audio/{ep}/vertical/{ep}_{vid}_vo.mp3",
             "bgmSrc": item["bgmFile"],
             "voDurationSec": round(vo_dur, 3),
+            "wpm": vt_wpm,
             "durationFrames": dur_frames,
             "durationSec": round(dur_frames / float(FPS), 3),
             "alignmentEngine": align_engine,

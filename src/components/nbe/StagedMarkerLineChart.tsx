@@ -3,6 +3,7 @@ import { Easing, interpolate, useCurrentFrame } from "remotion";
 import { evolvePath } from "@remotion/paths";
 import rough from "roughjs";
 import { NBE_COLORS, NBE_FONTS, NBE_SURFACES, type NbeSurfaceVariant } from "../../design/tokens";
+import { EditorialHeadlineReveal, EditorialSubtitleReveal } from "./EditorialTextReveal";
 
 const CLAMP = { extrapolateLeft: "clamp" as const, extrapolateRight: "clamp" as const };
 
@@ -33,6 +34,7 @@ export interface StagedMarkerLineChartProps {
   width?: number;
   height?: number;
   seed?: number;
+  animateHeader?: boolean;
 }
 
 /**
@@ -52,6 +54,7 @@ export const StagedMarkerLineChart: React.FC<StagedMarkerLineChartProps> = ({
   width = 1000,
   height = 540,
   seed = 41,
+  animateHeader = true,
 }) => {
   const frame = useCurrentFrame();
   const pal = NBE_SURFACES[surface];
@@ -111,13 +114,28 @@ export const StagedMarkerLineChart: React.FC<StagedMarkerLineChartProps> = ({
         }}
       >
         <div>
-          <div style={{ fontFamily: NBE_FONTS.serif, fontSize: 38, fontWeight: 800, color: pal.text, lineHeight: 1.04 }}>
-            {title}
-          </div>
+          <EditorialHeadlineReveal
+            text={title}
+            startFrame={0}
+            durationFrames={14}
+            fontSize={38}
+            fontWeight={800}
+            lineHeight={1.04}
+            color={pal.text}
+            italicColor={surface === "crimson" ? "#FFFFFF" : NBE_COLORS.red}
+            animate={animateHeader}
+          />
           {subtitle && (
-            <div style={{ fontFamily: NBE_FONTS.mono, fontSize: 13, fontWeight: 700, color: pal.muted, marginTop: 6, letterSpacing: 1.0 }}>
-              {subtitle}
-            </div>
+            <EditorialSubtitleReveal
+              text={subtitle}
+              startFrame={6}
+              fontSize={13}
+              fontWeight={700}
+              letterSpacing={1.0}
+              color={pal.muted}
+              animate={animateHeader}
+              style={{ marginTop: 6 }}
+            />
           )}
         </div>
         <div style={{ display: "flex", gap: 18, flexWrap: "wrap", justifyContent: "flex-end" }}>

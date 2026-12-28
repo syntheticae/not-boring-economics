@@ -201,7 +201,12 @@ def lint_pre_tts(ep: str, errors: list[str], warnings: list[str]) -> None:
                 chapter_narration_parts.append(clean_body)
         if ep_num >= 21 and ch_bgms:
             uniq_bgms = sorted(set(ch_bgms))
-            if len(uniq_bgms) > 3:
+            if ep_num >= 23 and len(uniq_bgms) > 1:
+                errors.append(
+                    f"NBE v5.3 single-track BGM violation: {ep} uses {len(uniq_bgms)} distinct tracks "
+                    f"(EP23+ requires strictly 1 continuous BGM track per 16:9 episode): {uniq_bgms}"
+                )
+            elif len(uniq_bgms) > 3:
                 errors.append(f"NBE v5.2: {ep} uses {len(uniq_bgms)} distinct BGM tracks (> 3 cap; prefer 1-2): {uniq_bgms}")
             elif len(uniq_bgms) == 3:
                 warnings.append(f"NBE v5.2: {ep} uses 3 distinct BGM tracks (prefer 1-2 for minimal transitions)")
@@ -461,10 +466,47 @@ def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
                         if ep_num >= 22 and bname in RETIRED_NBE_BGM_FILES:
                             errors.append(f"NBE v5.2.1: Retired unapproved BGM '{bsrc}' in {tl_path.name} ({ch.get('id')}) — use 3-track bank only")
                 uniq_tl_bgms = sorted(set(tl_bgms))
-                if len(uniq_tl_bgms) > 3:
+                if ep_num >= 23 and len(uniq_tl_bgms) > 1:
+                    errors.append(
+                        f"NBE v5.3 single-track BGM violation: {tl_path.name} uses {len(uniq_tl_bgms)} distinct tracks "
+                        f"(EP23+ requires strictly 1 continuous BGM track per 16:9 episode): {uniq_tl_bgms}"
+                    )
+                elif len(uniq_tl_bgms) > 3:
                     errors.append(f"NBE v5.2: {tl_path.name} uses {len(uniq_tl_bgms)} distinct BGM tracks (> 3 cap; prefer 1-2): {uniq_tl_bgms}")
                 elif len(uniq_tl_bgms) == 3:
                     warnings.append(f"NBE v5.2: {tl_path.name} uses 3 distinct BGM tracks (prefer 1-2)")
+                if ep_num >= 23:
+                    ch_wpms: list[tuple[str, float]] = []
+                    for ch in tl_doc.get("chapters") or []:
+                        cid = str(ch.get("id") or "ch?")
+                        cwpm = ch.get("wpm")
+                        if cwpm is None:
+                            w_cnt = len(ch.get("words") or [])
+                            vdur = float(ch.get("voDurationSec") or 0.0)
+                            if w_cnt > 0 and vdur > 0.5:
+                                cwpm = round(w_cnt / (vdur / 60.0), 1)
+                        if cwpm is not None:
+                            wf = float(cwpm)
+                            ch_wpms.append((cid, wf))
+                            if not (180.0 <= wf <= 204.0):
+                                errors.append(
+                                    f"NBE v5.3 VO tempo lock: {tl_path.name} {cid} WPM {wf:.1f} outside 180-204 band (target 192)"
+                                )
+                    if len(ch_wpms) >= 2:
+                        vals = [v for _, v in ch_wpms]
+                        spread = round(max(vals) - min(vals), 1)
+                        if spread > 12.0:
+                            errors.append(
+                                f"NBE v5.3 VO tempo spread violation: {tl_path.name} chapter WPM spread {spread:.1f} > 12.0 max "
+                                f"(min={min(vals):.1f}, max={max(vals):.1f})"
+                            )
+                        for idx in range(1, len(ch_wpms)):
+                            jump = round(abs(ch_wpms[idx][1] - ch_wpms[idx - 1][1]), 1)
+                            if jump > 10.0:
+                                errors.append(
+                                    f"NBE v5.3 VO chapter tempo jump: {ch_wpms[idx - 1][0]} ({ch_wpms[idx - 1][1]:.1f}) -> "
+                                    f"{ch_wpms[idx][0]} ({ch_wpms[idx][1]:.1f}) delta {jump:.1f} > 10.0 WPM"
+                                )
                 if ep_num >= 22 and tl_bgms:
                     prev_ep_id, prev_opener = _prev_completed_bgm_opener(ep_num)
                     curr_opener = Path(tl_bgms[0]).name.lower()

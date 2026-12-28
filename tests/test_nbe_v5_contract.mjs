@@ -17,6 +17,7 @@ const V5_FILES = [
   "SplitFlapCounterNBE.tsx",
   "CinemaAudioBedNBE.tsx",
   "DioramaEditorialLayer.tsx",
+  "EditorialTextReveal.tsx",
 ];
 
 const BPE_TRACK_TITLES = new Set([
@@ -104,20 +105,26 @@ test("public/audio/nbe_studio/manifest.json contains 3 user-curated full-groove 
   }
 });
 
-test("next-remote-prompt.js emits clean plain-text English v5.2.1 episode & general prompts with cross-episode bgmActs rotation and zero markdown symbols", () => {
+test("next-remote-prompt.js emits clean plain-text English v5.3 episode & general prompts with single-track bgmActs rotation and zero markdown symbols", () => {
   const { prompt, nextBgmActs } = buildNextPrompt(ROOT);
   const general = buildGeneralPrompt();
-  assert.ok(Array.isArray(nextBgmActs) && nextBgmActs.length === 2, "buildNextPrompt must return rotated nextBgmActs pair");
-  assert.notEqual(nextBgmActs[0], "bgm_nbe_forensic_a.mp3", "EP22 Act-1 opener must rotate away from EP21's bgm_nbe_forensic_a.mp3");
+  const reg = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "episode_registry.json"), "utf-8"));
+  const completed = (reg.episodes || []).filter((e) => e.status === "completed");
+  const lastEp = completed[completed.length - 1];
+  assert.ok(Array.isArray(nextBgmActs) && nextBgmActs.length === 1, "v5.3 buildNextPrompt must emit strictly 1 single rotated track per episode");
+  if (Array.isArray(lastEp?.bgmActs) && lastEp.bgmActs.length > 0) {
+    assert.notEqual(nextBgmActs[0], lastEp.bgmActs[0], `Next track must rotate away from ${lastEp.id}'s ${lastEp.bgmActs[0]}`);
+  }
   for (const [name, text] of [
     ["episode", prompt],
     ["general", general],
   ]) {
-    assert.ok(text.includes("Not Boring Economics") && text.includes("v5.2.1"), `${name} prompt must reference NBE v5.2.1`);
+    assert.ok(text.includes("Not Boring Economics") && text.includes("v5.3"), `${name} prompt must reference NBE v5.3`);
     assert.ok(text.includes("nbe-scriptwriter") && text.includes("nbe-script-reviewer") && text.includes("Gate S"), `${name} prompt must reference Gate S script skills`);
-    assert.ok(text.includes("190 to 200") && text.includes("178 to 188"), `${name} prompt must reference locked Long vs breathable Shorts tempo`);
-    assert.ok(text.includes("public/audio/nbe_studio/") && text.includes("Take the Ride") && text.includes("bgmActs") && text.includes("0.28") && text.includes('bgmMode="master"'), `${name} prompt must reference v5.2.1 3-track rotated master audio`);
-    assert.ok(text.includes("DioramaEditorialLayer") && text.includes("BrollStickerPopupNBE") && text.includes("ForensicMapCanvas") && text.includes("VerticalForensicSlab"), `${name} prompt must reference v5.2 components`);
+    assert.ok(text.includes("192 WPM") && text.includes("180 WPM") && text.includes("0.88 to 1.12x"), `${name} prompt must reference v5.3 two-sided VO tempo lock`);
+    assert.ok(text.includes("strictly 1 single continuous") && text.includes("bgmActCount strictly 1"), `${name} prompt must enforce single-track BGM per episode`);
+    assert.ok(text.includes("public/audio/nbe_studio/") && text.includes("bgmActs") && text.includes("0.28") && text.includes('bgmMode="master"'), `${name} prompt must reference v5.3 rotated master audio`);
+    assert.ok(text.includes("EditorialTextReveal") && text.includes("EditorialBarChart") && text.includes("DioramaEditorialLayer") && text.includes("ForensicMapCanvas"), `${name} prompt must reference v5.3 components`);
     assert.equal(text.includes("ledger_tension"), false, `${name} prompt must never reference banned ledger_tension mood`);
     assert.equal(text.includes("Beat One"), false, `${name} prompt must never reference retired Beat One`);
     assert.equal(text.includes("**"), false, `${name} prompt must contain zero ** markdown symbols`);
@@ -125,6 +132,17 @@ test("next-remote-prompt.js emits clean plain-text English v5.2.1 episode & gene
     assert.equal(text.includes("`"), false, `${name} prompt must contain zero backticks`);
   }
   assert.equal(/\bEP20\b|\bep20\b|\bEP19\b|\bep19\b|\bEP18\b|\bep18\b/.test(general), false, "general prompt must be episode-agnostic (no hardcoded EP18/EP19/EP20)");
+});
+
+test("EditorialTextReveal and EditorialBarChart export Swangle-safe kinetic explanatory primitives with Channel Firewall vs BPE", () => {
+  const txtSrc = fs.readFileSync(path.join(NBE_DIR, "EditorialTextReveal.tsx"), "utf-8");
+  for (const sym of ["export function parseItalicSegments", "export const EditorialHeadlineReveal", "export const EditorialSubtitleReveal", "export const SyncedLabelWipe"]) {
+    assert.ok(txtSrc.includes(sym), `EditorialTextReveal.tsx missing ${sym}`);
+  }
+  const chartsSrc = fs.readFileSync(path.join(NBE_DIR, "MarkerCharts.tsx"), "utf-8");
+  assert.ok(chartsSrc.includes("export const EditorialBarChart"), "MarkerCharts.tsx must export EditorialBarChart");
+  assert.ok(chartsSrc.includes("EditorialHeadlineReveal") && chartsSrc.includes("SyncedLabelWipe"), "MarkerCharts.tsx must wire EditorialTextReveal into ChartHeader and EditorialBarChart");
+  assert.equal(/#(0e2a4d|1456a6|1a67b8)\b/i.test(chartsSrc), false, "MarkerCharts.tsx must never leak Blueprint Earth cyanotype blue");
 });
 
 test("DioramaEditorialLayer provides kinetic 3D editorial overlays and SwapChainDiorama integrates it cleanly without episode-specific leaks", () => {

@@ -14,6 +14,7 @@ import math
 import re
 import subprocess
 import sys
+import tempfile
 import wave
 from pathlib import Path
 from typing import Any
@@ -21,10 +22,16 @@ from typing import Any
 MAX_TEMPO = 1.18
 MIN_TEMPO = 0.85
 
-# v5.1 Standalone Shorts breathability constants (Long-Form remains unchanged at ~190-200 active WPM)
+# v5.3 Two-sided post-trim VO tempo lock constants (prevents mid-episode speed jumps)
+LONGFORM_TARGET_WPM = 192.0
+LONGFORM_MIN_TEMPO = 0.88
+LONGFORM_MAX_TEMPO = 1.12
+LONGFORM_MAX_SILENCE = 0.24
+
+# Standalone Shorts breathability constants (two-sided post-trim clamp)
 SHORTS_TARGET_WPM = 180.0
-SHORTS_MIN_TEMPO = 0.92
-SHORTS_MAX_TEMPO = 1.06
+SHORTS_MIN_TEMPO = 0.88
+SHORTS_MAX_TEMPO = 1.08
 SHORTS_MAX_SILENCE = 0.28
 SHORTS_PAUSE_MIN_SEC = 0.45
 SHORTS_PAUSE_MAX_SEC = 0.65
@@ -270,6 +277,84 @@ def polish_audio(
         res["inWpm"] = round(words / (in_dur / 60.0), 1) if in_dur > 0 else None
         res["outWpm"] = round(words / (out_dur / 60.0), 1)
     return res
+
+
+def polish_adaptive_audio(
+    in_wav: Path,
+    out_wav: Path,
+    words: int,
+    target_wpm: float = LONGFORM_TARGET_WPM,
+    min_tempo: float = LONGFORM_MIN_TEMPO,
+    max_tempo: float = LONGFORM_MAX_TEMPO,
+    max_silence: float = LONGFORM_MAX_SILENCE,
+    silence_db: float = -42.0,
+) -> dict:
+    """Two-stage post-trim adaptive polish: trim dead air first, measure active trim_wpm, then apply two-sided atempo."""
+    if words <= 0:
+        raise ValueError(f"words must be > 0 (got {words})")
+    if not (MIN_TEMPO <= min_tempo <= max_tempo <= MAX_TEMPO):
+        raise ValueError(f"tempo bounds [{min_tempo}, {max_tempo}] out of safe range [{MIN_TEMPO}, {MAX_TEMPO}]")
+    out_wav.parent.mkdir(parents=True, exist_ok=True)
+    in_dur = probe_duration(in_wav)
+
+    with tempfile.TemporaryDirectory() as td:
+        trim_wav = Path(td) / "trimmed.wav"
+        stage_a = (
+            "highpass=f=75,"
+            f"silenceremove=start_periods=1:start_threshold={silence_db}dB:start_silence=0.04:"
+            f"stop_periods=-1:stop_duration={max_silence:.2f}:stop_threshold={silence_db}dB"
+        )
+        proc_a = subprocess.run(
+            ["ffmpeg", "-y", "-v", "error", "-i", str(in_wav), "-af", stage_a, "-ar", "48000", "-ac", "2", "-c:a", "pcm_s16le", str(trim_wav)],
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        if proc_a.returncode != 0:
+            raise RuntimeError(f"ffmpeg tts_polish stage A failed: {proc_a.stderr.strip()}")
+
+        trim_dur = probe_duration(trim_wav)
+        if trim_dur <= 0.05:
+            raise ValueError(f"Trimmed WAV too short ({trim_dur:.3f}s) after silenceremove")
+        trim_wpm = words / (trim_dur / 60.0)
+        tempo = compute_adaptive_tempo(
+            words=words,
+            raw_sec=trim_dur,
+            target_wpm=target_wpm,
+            min_tempo=min_tempo,
+            max_tempo=max_tempo,
+        )
+        stage_b = ",".join([
+            f"atempo={tempo:.4f}",
+            "equalizer=f=3200:width_type=q:w=1.2:g=1.8",
+            "equalizer=f=180:width_type=q:w=1.0:g=-1.2",
+            "alimiter=limit=0.95",
+            "apad=pad_dur=0.12",
+        ])
+        proc_b = subprocess.run(
+            ["ffmpeg", "-y", "-v", "error", "-i", str(trim_wav), "-af", stage_b, "-ar", "48000", "-ac", "2", "-c:a", "pcm_s16le", str(out_wav)],
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        if proc_b.returncode != 0:
+            raise RuntimeError(f"ffmpeg tts_polish stage B failed: {proc_b.stderr.strip()}")
+
+    out_dur = probe_duration(out_wav)
+    return {
+        "ok": True,
+        "input": str(in_wav),
+        "output": str(out_wav),
+        "inSec": round(in_dur, 3),
+        "trimSec": round(trim_dur, 3),
+        "outSec": round(out_dur, 3),
+        "tempo": tempo,
+        "maxSilence": max_silence,
+        "words": words,
+        "inWpm": round(words / (in_dur / 60.0), 1) if in_dur > 0 else None,
+        "trimWpm": round(trim_wpm, 1),
+        "outWpm": round(words / (out_dur / 60.0), 1) if out_dur > 0 else None,
+    }
 
 
 def main() -> None:

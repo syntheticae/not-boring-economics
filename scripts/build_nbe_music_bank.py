@@ -51,6 +51,13 @@ RETIRED_NBE_BGM_TITLES: tuple[str, ...] = (
     "Groovin",
     "Funky Energy Loop",
 )
+# v5.3 (EP23+): Strictly 1 continuous BGM track per episode, rotating across the 3-track bank.
+NBE_SINGLE_TRACK_CYCLE: tuple[str, ...] = (
+    "bgm_nbe_market_a.mp3",
+    "bgm_nbe_forensic_a.mp3",
+    "bgm_nbe_market_b.mp3",
+)
+# Legacy v5.2.1 (EP21-EP22) 2-act rotation pairs retained for historical compatibility.
 NBE_ROTATION_CYCLES: tuple[tuple[str, str], ...] = (
     ("bgm_nbe_forensic_a.mp3", "bgm_nbe_market_a.mp3"),
     ("bgm_nbe_market_a.mp3", "bgm_nbe_market_b.mp3"),

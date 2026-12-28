@@ -3,17 +3,45 @@ import { Easing, interpolate, useCurrentFrame } from "remotion";
 import { arc as d3Arc, line as d3Line, pie as d3Pie } from "d3-shape";
 import { evolvePath } from "@remotion/paths";
 import rough from "roughjs";
-import { NBE_COLORS, NBE_FONTS } from "../../design/tokens";
+import { NBE_COLORS, NBE_FONTS, NBE_SURFACES, type NbeSurfaceVariant } from "../../design/tokens";
+import { EditorialHeadlineReveal, EditorialSubtitleReveal, SyncedLabelWipe } from "./EditorialTextReveal";
 
-const ChartHeader: React.FC<{ title: string; subtitle?: string }> = ({ title, subtitle }) => (
+const ChartHeader: React.FC<{
+  title: string;
+  subtitle?: string;
+  startFrame?: number;
+  animate?: boolean;
+  color?: string;
+  mutedColor?: string;
+  italicColor?: string;
+}> = ({
+  title,
+  subtitle,
+  startFrame = 0,
+  animate = true,
+  color = NBE_COLORS.ink,
+  mutedColor = NBE_COLORS.muted,
+  italicColor = NBE_COLORS.red,
+}) => (
   <>
-    <div style={{ fontFamily: NBE_FONTS.serif, fontSize: 42, fontWeight: 700, color: NBE_COLORS.ink, lineHeight: 1.08 }}>
-      {title}
-    </div>
+    <EditorialHeadlineReveal
+      text={title}
+      startFrame={startFrame}
+      durationFrames={14}
+      fontSize={42}
+      color={color}
+      italicColor={italicColor}
+      animate={animate}
+    />
     {subtitle && (
-      <div style={{ fontFamily: NBE_FONTS.mono, fontSize: 15, color: NBE_COLORS.muted, marginTop: 6, letterSpacing: 0.6 }}>
-        {subtitle}
-      </div>
+      <EditorialSubtitleReveal
+        text={subtitle}
+        startFrame={startFrame < 0 ? startFrame : startFrame + 6}
+        fontSize={15}
+        color={mutedColor}
+        animate={animate}
+        style={{ marginTop: 6 }}
+      />
     )}
   </>
 );
@@ -133,7 +161,7 @@ export const MarkerLineChart: React.FC<MarkerLineChartProps> = ({
 
   return (
     <div style={{ position: "absolute", left: x, top: y, width, height, opacity: titleOp }}>
-      <ChartHeader title={title} subtitle={subtitle} />
+      <ChartHeader title={title} subtitle={subtitle} startFrame={startFrame} />
       <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>
         {axes.map((d, i) => (
           <path key={i} d={d} fill="none" stroke={NBE_COLORS.ink} strokeWidth={3.2} strokeLinecap="round" />
@@ -344,7 +372,7 @@ export const MarkerWaterfallChart: React.FC<MarkerWaterfallChartProps> = ({
 
   return (
     <div style={{ position: "absolute", left: x, top: y, width, height, opacity: titleOp }}>
-      <ChartHeader title={title} subtitle={subtitle} />
+      <ChartHeader title={title} subtitle={subtitle} startFrame={startFrame} />
       <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>
         {axes.map((d, i) => (
           <path key={i} d={d} fill="none" stroke={NBE_COLORS.ink} strokeWidth={3.2} strokeLinecap="round" />
@@ -457,7 +485,7 @@ export const MarkerDonutChart: React.FC<MarkerDonutChartProps> = ({
 
   return (
     <div style={{ position: "absolute", left: x, top: y, width, height, opacity: titleOp }}>
-      <ChartHeader title={title} subtitle={subtitle} />
+      <ChartHeader title={title} subtitle={subtitle} startFrame={startFrame} />
       <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>
         {built.map((b, i) => {
           const p = interpolate(frame, [startFrame + 6 + i * 8, startFrame + 22 + i * 8], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
@@ -559,7 +587,7 @@ export const MarkerSplitBar: React.FC<MarkerSplitBarProps> = ({
 
   return (
     <div style={{ position: "absolute", left: x, top: y, width, height, opacity: op }}>
-      <ChartHeader title={title} subtitle={subtitle} />
+      <ChartHeader title={title} subtitle={subtitle} startFrame={startFrame} />
       <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>
         <g style={{ clipPath: `inset(0 ${(1 - rev) * 100}% 0 0)` }}>
           {built.map((b, i) => (
@@ -726,7 +754,7 @@ export const MarkerFlowDiagram: React.FC<MarkerFlowDiagramProps> = ({
 
   return (
     <div style={{ position: "absolute", left: x, top: y, width, height, opacity: op }}>
-      <ChartHeader title={title} subtitle={subtitle} />
+      <ChartHeader title={title} subtitle={subtitle} startFrame={startFrame} />
       <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>
         {/* Pass 1: Node boxes */}
         {boxMap.map((b, i) => {
@@ -793,6 +821,239 @@ export const MarkerFlowDiagram: React.FC<MarkerFlowDiagramProps> = ({
           );
         })}
       </svg>
+    </div>
+  );
+};
+
+export interface EditorialBarRow {
+  label: string;
+  value: number;
+  displayValue: string;
+  isRed?: boolean;
+  note?: string;
+}
+
+export interface EditorialBarChartProps {
+  title: string;
+  subtitle?: string;
+  rows: EditorialBarRow[];
+  maxValue?: number;
+  startFrame?: number;
+  rowStaggerFrames?: number;
+  barDurationFrames?: number;
+  surface?: NbeSurfaceVariant;
+  /** Default false — draws directly onto GraphPaperDesk ledger grid without frame-in-frame card box. */
+  framed?: boolean;
+  animateHeader?: boolean;
+  x?: number;
+  y?: number;
+  width?: number;
+  height?: number;
+  seed?: number;
+}
+
+/**
+ * Not Boring Economics v5.3 — Horizontal Editorial Bar Chart with Bar-Synced Label Reveal.
+ * Renders roughjs hachure-textured bars (ink + ONE Signal Red accent, surface-aware) where
+ * each row's label types/reveals left-to-right in exact sync with its growing bar.
+ * Zero CSS blur, zero feTurbulence (fast on --gl=swangle).
+ */
+export const EditorialBarChart: React.FC<EditorialBarChartProps> = ({
+  title,
+  subtitle,
+  rows,
+  maxValue,
+  startFrame = 0,
+  rowStaggerFrames = 16,
+  barDurationFrames = 22,
+  surface = "cream",
+  framed = false,
+  animateHeader = true,
+  x,
+  y,
+  width = 1040,
+  height = 560,
+  seed = 61,
+}) => {
+  const frame = useCurrentFrame();
+  const pal = NBE_SURFACES[surface];
+  const isDark = surface !== "cream";
+  const topVal = maxValue ?? Math.max(...rows.map((r) => Math.abs(r.value)), 1) * 1.15;
+
+  const padX = framed ? 32 : 8;
+  const innerW = width - padX * 2;
+  const barMaxW = Math.max(240, innerW - 190);
+  const barH = Math.min(48, Math.max(32, Math.floor((height - 170) / Math.max(1, rows.length) - 46)));
+  const rowGap = Math.max(18, Math.min(30, Math.floor((height - 155 - rows.length * (barH + 34)) / Math.max(1, rows.length))));
+
+  const barDrawables = useMemo(() => {
+    const gen = rough.generator();
+    return rows.map((row, idx) => {
+      const bw = Math.max(24, (Math.abs(row.value) / topVal) * barMaxW);
+      const isCrimsonSurface = surface === "crimson";
+      const fillCol = row.isRed
+        ? isCrimsonSurface
+          ? "#FFFFFF"
+          : NBE_COLORS.red
+        : isDark
+          ? "rgba(250,250,247,0.82)"
+          : NBE_COLORS.inkSoft;
+      const strokeCol = row.isRed
+        ? isCrimsonSurface
+          ? "#FFFFFF"
+          : NBE_COLORS.red
+        : pal.text;
+      const rect = gen.rectangle(2, 2, bw, barH, {
+        fill: fillCol,
+        fillStyle: "hachure",
+        hachureAngle: -42,
+        hachureGap: row.isRed ? 6 : 8,
+        fillWeight: row.isRed ? 3.6 : 2.6,
+        stroke: strokeCol,
+        strokeWidth: row.isRed ? 3.2 : 2.2,
+        roughness: 1.45,
+        seed: seed + idx * 13,
+      });
+      return { bw, paths: gen.toPaths(rect) };
+    });
+  }, [rows, topVal, barMaxW, barH, surface, isDark, pal.text, seed]);
+
+  const posStyle: React.CSSProperties =
+    x !== undefined || y !== undefined
+      ? { position: "absolute", left: x ?? 0, top: y ?? 0 }
+      : { position: "relative" };
+
+  return (
+    <div
+      data-editorial-bar-chart="true"
+      data-editorial-bar-framed={framed ? "true" : "false"}
+      style={{
+        ...posStyle,
+        width,
+        height,
+        backgroundColor: framed ? (isDark ? "rgba(20,22,27,0.92)" : NBE_COLORS.receipt) : "transparent",
+        border: framed ? `3px solid ${isDark ? "rgba(255,255,255,0.28)" : NBE_COLORS.ink}` : "none",
+        borderTop: framed ? `8px solid ${NBE_COLORS.red}` : "none",
+        padding: framed ? "24px 32px" : "6px 8px",
+        boxSizing: "border-box",
+      }}
+    >
+      <ChartHeader
+        title={title}
+        subtitle={subtitle}
+        startFrame={startFrame}
+        animate={animateHeader}
+        color={pal.text}
+        mutedColor={pal.muted}
+        italicColor={surface === "crimson" ? "#FFFFFF" : NBE_COLORS.red}
+      />
+
+      <div style={{ marginTop: 28, display: "flex", flexDirection: "column", gap: rowGap }}>
+        {rows.map((row, idx) => {
+          const rowStart = startFrame < 0 ? -100 : startFrame + 14 + idx * rowStaggerFrames;
+          const p =
+            startFrame < 0
+              ? 1
+              : interpolate(frame, [rowStart, rowStart + barDurationFrames], [0, 1], {
+                  extrapolateLeft: "clamp",
+                  extrapolateRight: "clamp",
+                  easing: Easing.out(Easing.cubic),
+                });
+          const labelP =
+            startFrame < 0
+              ? 1
+              : interpolate(frame, [rowStart, rowStart + Math.round(barDurationFrames * 0.72)], [0, 1], {
+                  extrapolateLeft: "clamp",
+                  extrapolateRight: "clamp",
+                  easing: Easing.out(Easing.quad),
+                });
+          const valOp =
+            startFrame < 0
+              ? 1
+              : interpolate(p, [0.55, 0.98], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+          const draw = barDrawables[idx];
+          const clipId = `nbe-ebar-${seed}-${idx}`;
+          const accentText = row.isRed ? (surface === "crimson" ? "#FFFFFF" : NBE_COLORS.red) : pal.text;
+
+          return (
+            <div key={idx} style={{ display: "flex", flexDirection: "column", gap: 6 }}>
+              <div style={{ display: "flex", alignItems: "baseline", gap: 12 }}>
+                <SyncedLabelWipe
+                  text={row.label}
+                  progress={labelP}
+                  fontSize={23}
+                  fontWeight={700}
+                  color={accentText}
+                />
+                {row.note && (
+                  <span
+                    style={{
+                      fontFamily: NBE_FONTS.mono,
+                      fontSize: 14,
+                      color: pal.muted,
+                      opacity: valOp,
+                    }}
+                  >
+                    {row.note}
+                  </span>
+                )}
+              </div>
+
+              <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
+                <svg
+                  width={barMaxW + 8}
+                  height={barH + 6}
+                  viewBox={`0 0 ${barMaxW + 8} ${barH + 6}`}
+                  style={{ overflow: "visible", flexShrink: 0 }}
+                >
+                  <defs>
+                    <clipPath id={clipId}>
+                      <rect x={0} y={0} width={Math.max(0, (draw.bw + 6) * p)} height={barH + 6} />
+                    </clipPath>
+                  </defs>
+                  {/* Baseline track hair-rule */}
+                  <line
+                    x1={2}
+                    y1={barH + 2}
+                    x2={barMaxW + 2}
+                    y2={barH + 2}
+                    stroke={isDark ? "rgba(255,255,255,0.16)" : "rgba(17,17,17,0.14)"}
+                    strokeWidth={1.2}
+                    strokeDasharray="4 6"
+                  />
+                  <g clipPath={`url(#${clipId})`}>
+                    {draw.paths.map((pt, j) => (
+                      <path
+                        key={j}
+                        d={pt.d}
+                        fill={pt.fill === "none" ? "none" : pt.fill}
+                        stroke={pt.stroke}
+                        strokeWidth={pt.strokeWidth}
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                      />
+                    ))}
+                  </g>
+                </svg>
+
+                <div
+                  style={{
+                    fontFamily: NBE_FONTS.mono,
+                    fontSize: row.isRed ? 30 : 25,
+                    fontWeight: 700,
+                    color: accentText,
+                    opacity: valOp,
+                    transform: `translate3d(${((1 - valOp) * -10).toFixed(1)}px, 0, 0)`,
+                    whiteSpace: "nowrap",
+                  }}
+                >
+                  {row.displayValue}
+                </div>
+              </div>
+            </div>
+          );
+        })}
+      </div>
     </div>
   );
 };

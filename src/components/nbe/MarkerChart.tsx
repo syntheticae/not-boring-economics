@@ -2,6 +2,7 @@ import React, { useMemo } from "react";
 import { Easing, interpolate, useCurrentFrame } from "remotion";
 import rough from "roughjs";
 import { NBE_COLORS, NBE_FONTS } from "../../design/tokens";
+import { EditorialHeadlineReveal, EditorialSubtitleReveal } from "./EditorialTextReveal";
 
 export interface ChartDatum {
   label: string;
@@ -21,6 +22,7 @@ export interface MarkerChartProps {
   width?: number;
   height?: number;
   seed?: number;
+  animateHeader?: boolean;
 }
 
 /**
@@ -38,6 +40,7 @@ export const MarkerChart: React.FC<MarkerChartProps> = ({
   width = 820,
   height = 600,
   seed = 31,
+  animateHeader = true,
 }) => {
   const frame = useCurrentFrame();
   const topVal = maxValue ?? Math.max(...data.map((d) => d.value), 1) * 1.18;
@@ -94,29 +97,24 @@ export const MarkerChart: React.FC<MarkerChartProps> = ({
 
   return (
     <div style={{ position: "absolute", left: x, top: y, width, height, opacity: titleOp }}>
-      <div
-        style={{
-          fontFamily: NBE_FONTS.serif,
-          fontSize: 42,
-          fontWeight: 700,
-          color: NBE_COLORS.ink,
-          lineHeight: 1.08,
-        }}
-      >
-        {title}
-      </div>
+      <EditorialHeadlineReveal
+        text={title}
+        startFrame={startFrame}
+        durationFrames={14}
+        fontSize={42}
+        color={NBE_COLORS.ink}
+        italicColor={NBE_COLORS.red}
+        animate={animateHeader}
+      />
       {subtitle && (
-        <div
-          style={{
-            fontFamily: NBE_FONTS.mono,
-            fontSize: 16,
-            color: NBE_COLORS.muted,
-            marginTop: 8,
-            letterSpacing: 0.6,
-          }}
-        >
-          {subtitle}
-        </div>
+        <EditorialSubtitleReveal
+          text={subtitle}
+          startFrame={startFrame < 0 ? startFrame : startFrame + 6}
+          fontSize={16}
+          color={NBE_COLORS.muted}
+          animate={animateHeader}
+          style={{ marginTop: 8 }}
+        />
       )}
 
       <svg
