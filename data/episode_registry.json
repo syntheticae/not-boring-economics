@@ -2708,6 +2708,15 @@
         },
         "topBottleneck": "stills_qa (70.5m across Gate B R1->R2 10-fix batch + German aerial swap pixabay_223171->168811) & script_vo (47.4m incl. 4-round Gate S 89/100 + 9/9 zero-resynth Puck TTS calls) — cloud_render 15.8m (945s, 14/14 green first try: bundle 52s, Short2 3m27s, Short1 3m44s, Ch05 3D 7m26s, Ch07 7m55s, master-teasers 1m17s, master-16x9 6m15s, cleanup 11s)",
         "upgradeApplied": "Debuted NBE v5.3 flagship: strictly 1 continuous single-track rotated master BGM (bgm_nbe_forensic_a.mp3 Gotta Keep On Movin, bgmActCount=1, 0 switches, 0 audio rescues), two-sided post-trim adaptive Puck VO tempo lock (186.4-191.9 WPM, 5.5 WPM spread <=12; Shorts 179.4-179.5 WPM; 9/9 zero-resynth calls), EditorialBarChart + EditorialTextReveal masked serif headlines; promoted PropertyLeaseStackBoard (Gate B R2 96/100 TIED ALL-TIME RECORD, PROMOTE 15/15) & CornerLandlordDiorama (luma 219.60-233.88) to src/components/nbe/; permanently fixed render_episode_stills.py auto-_diorama_3d sampling (EP22 Lesson #2), StagedMarkerLineChart dynamic pill width, & ForensicMapCanvas labelDx; banned pixabay_223171 & hoisted 3 QSR/deed cutouts to public/media/nbe/"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 38.13,
+        "archiveMb": 38.11,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep23",
+        "archiveSha256": "b72388c3b6f8aa062f3633fb1ba4984be281f64d2769c30df1899c84bc09856f",
+        "archivedUtc": "2026-12-28T17:32:36Z"
       }
     }
   ],
