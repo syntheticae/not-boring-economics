@@ -1,0 +1,23 @@
+{
+  "episode": "ep22",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep22Short1Vertical",
+      "kind": "standalone_short",
+      "title": "Why Rolex Dealers Reject Your $10,050 Cash",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "text": "[[BEAT:hook]] Why can a $10,050 Rolex waitlist cost you thousands before a dealer ever sells you the watch? [[BEAT:store_margin_trap]] Walk into a luxury watch boutique with cash, and they'll point to a steel Submariner marked Exhibition Only. Public filings show giant retailer Watches of Switzerland keeps barely 8.5% operating profit after fancy marble leases and showroom staff. [[PAUSE:0.52]] [[BEAT:allocation_ladder]] Now imagine a hot steel watch lands in their safe and trades thousands above retail outside. Sell it to a walk-in stranger, and the dealer gives away pure upside to a possible flipper. Instead, they save it for repeat buyers who already bought diamond jewelry or slow-moving gold watches sitting in the case. Even when shoppers sued Hermès over that exact luxury game, a California federal judge dismissed the tying claim! [[PAUSE:0.50]] [[BEAT:loop_payoff]] That legal green light and razor-thin store margin explain the real puzzle:"
+    },
+    {
+      "id": "short2",
+      "compId": "Ep22Short2Vertical",
+      "kind": "standalone_short",
+      "title": "Why a Used Rolex Costs 30% More at Boutiques",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "text": "[[BEAT:hook]] You risk paying 30% extra on a $15,000 used Rolex at an official boutique, yet almost nobody knows why buyers pay it. [[BEAT:rcpo_paradox]] You'd assume buying second-hand saves you real cash. Yet Morgan Stanley and WatchCharts data show Rolex Certified Pre-Owned listings carry steep double-digit markups over gray-market dealers for the exact same reference! [[PAUSE:0.52]] [[BEAT:paper_trust_machine]] Buyers happily pay thousands extra for official Swiss authentication, a fresh factory service, and a guarantee card. Analysts estimate certified sales reached half a billion dollars recently and are racing toward a billion-dollar pace. The wild twist? Rolex lets participating dealers keep all the retail profit. That pays stores to vault used watches off the open market during slower months. [[PAUSE:0.50]] [[BEAT:loop_payoff]] That's the exact business model behind a market where"
+    }
+  ]
+}

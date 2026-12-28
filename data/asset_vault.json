@@ -1449,6 +1449,11 @@
       "file": "candidate_shanghai_neon (screened out)",
       "pixabayId": "pixabay_177347",
       "reason": "EP17 Step 1D candidate review: Shanghai Pudong Chinese neon signage."
+    },
+    {
+      "file": "broll_01_watch_green.mp4 (retired)",
+      "pixabayId": "pixabay_122809",
+      "reason": "Russian Cyrillic text ('\u0411\u0423\u0420\u0410\u041d 18 \u041a\u0410\u041c\u041d\u0415\u0419 / \u0421\u0438\u0431\u0438\u0440\u044c') visible on pocket watch dial \u2014 caught on EP22 pre-Gate B still QA"
     }
   ],
   "bannedPixabayIds": [
@@ -1527,6 +1532,10 @@
     {
       "id": "pixabay_177347",
       "reason": "EP17 Step 1D candidate review: Shanghai Pudong Chinese neon signage."
+    },
+    {
+      "id": "pixabay_24114",
+      "reason": "EP22 zoom-screen caught Thai mall signage (true / Thai script) on escalator and storefronts"
     }
   ]
 }

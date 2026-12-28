@@ -23,6 +23,9 @@ export interface PnLStatementProps {
   filingTag?: string;
   title: string;
   period: string;
+  unitNote?: string;
+  valueColLabel?: string;
+  pctColLabel?: string;
   rows: LedgerRow[];
   startFrame?: number;
   framesPerRow?: number;
@@ -47,6 +50,9 @@ export const PnLStatement: React.FC<PnLStatementProps> = ({
   filingTag = "FORM 10-K  ·  AUDITED",
   title,
   period,
+  unitNote = "(USD in millions)",
+  valueColLabel = "AMOUNT",
+  pctColLabel = "% REV",
   rows,
   startFrame = 0,
   framesPerRow = 12,
@@ -131,7 +137,7 @@ export const PnLStatement: React.FC<PnLStatementProps> = ({
           }}
         >
           {period}
-          <div style={{ fontSize: 12, marginTop: 4 }}>(USD in millions)</div>
+          {unitNote && <div style={{ fontSize: 12, marginTop: 4 }}>{unitNote}</div>}
         </div>
       </div>
 
@@ -139,7 +145,8 @@ export const PnLStatement: React.FC<PnLStatementProps> = ({
       <div
         style={{
           display: "grid",
-          gridTemplateColumns: "1fr 220px 140px",
+          gridTemplateColumns: "1fr 210px 185px",
+          columnGap: 22,
           fontFamily: NBE_FONTS.mono,
           fontSize: 13,
           fontWeight: 700,
@@ -150,8 +157,8 @@ export const PnLStatement: React.FC<PnLStatementProps> = ({
         }}
       >
         <span>LINE ITEM</span>
-        <span style={{ textAlign: "right" }}>AMOUNT</span>
-        <span style={{ textAlign: "right" }}>% REV</span>
+        <span style={{ textAlign: "right" }}>{valueColLabel}</span>
+        <span style={{ textAlign: "right" }}>{pctColLabel}</span>
       </div>
 
       {/* Rows */}
@@ -184,7 +191,8 @@ export const PnLStatement: React.FC<PnLStatementProps> = ({
               key={idx}
               style={{
                 display: "grid",
-                gridTemplateColumns: "1fr 220px 140px",
+                gridTemplateColumns: "1fr 210px 185px",
+                columnGap: 22,
                 alignItems: "baseline",
                 padding: row.isTotal ? "20px 10px" : "18px 10px",
                 borderTop: row.isSubtotal || row.isTotal ? `2px solid ${NBE_COLORS.ink}` : `1px solid ${NBE_COLORS.rule}`,
