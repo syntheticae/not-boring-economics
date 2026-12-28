@@ -1,0 +1,23 @@
+{
+  "episode": "ep23",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep23Short1Vertical",
+      "kind": "standalone_short",
+      "title": "Why McDonald's Clears 84% Without Cooking",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "text": "[[BEAT:hook]] Almost nobody realizes the rent cut off your lunch hands McDonald's an 84% margin before your local owner pays for a single fry. [[BEAT:burger_vs_landlord]] Open McDonald's latest SEC filing, and you'll find two opposite businesses under one roof. At its own company-run kitchens, beef, fries, and crew payroll eat almost every dollar and leave under 15% in store margin. That sits right near Chipotle's 16% total operating margin after corporate overhead. [[PAUSE:0.52]] [[BEAT:refranchise_pivot]] So headquarters sold off over 4,000 kitchens to independent franchisees while keeping iron control over the real estate underneath. Now local owners absorb food inflation and staffing bills every day. Chicago just collects rent and royalties straight off gross sales at that massive landlord margin. [[PAUSE:0.50]] [[BEAT:loop_payoff]] Burgers pull the crowd onto the lot, while rent keeps the profit, yet"
+    },
+    {
+      "id": "short2",
+      "compId": "Ep23Short2Vertical",
+      "kind": "standalone_short",
+      "title": "How McDonald's Takes Rent on Unowned Land",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "text": "[[BEAT:hook]] Stop telling your friends McDonald's owns your corner lot until you see how it pulls $10.4 billion in rent. [[BEAT:myth_vs_filing]] Most viral videos claim McDonald's owns all its restaurant dirt outright. Open its actual SEC filing instead, and you'll spot the twist! Even across its core consolidated markets, the parent company owns about 56% of the land. On the rest, it signs long-term master leases and sublets those corners to franchisees on 20-year deals. [[PAUSE:0.52]] [[BEAT:sales_ratchet]] Here's the sharper catch. Under a third of its rent is a fixed monthly floor. Roughly 70% is percentage rent wired straight into gross register sales! So when food inflation forces your local owner to raise combo prices, Chicago's rent check climbs straight off the top line. [[PAUSE:0.50]] [[BEAT:loop_payoff]] Master leases and percentage rent let headquarters collect off every combo you buy, so"
+    }
+  ]
+}

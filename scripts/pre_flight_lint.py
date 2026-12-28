@@ -74,7 +74,7 @@ VISUAL_ANCHOR_RE = re.compile(
     r"PerforatedStubTeardown|ForensicStamp|VerticalFullBleedBroll|"
     r"VerticalSplitStack|PnLStatement|VisualScaleGrid|EndorsedChequeChain|"
     r"DoctrineAuditDossier|StampScripDecayCard|FranchiseFeeSplitCard|"
-    r"EscalationBidLadder|DualPriceStickerTicker|MarketplaceFloatSiphonCard|CommodityBarterRateBoard|HotellingLineArena|RazorBladeLockInBoard|PositionalScarcityBoard|SeigniorageFloorLedger|PaperVsCashReconciler|AssetCapCeilingBoard|MatchingChainBoard|WaitlistAllocationLedger|"
+    r"EscalationBidLadder|DualPriceStickerTicker|MarketplaceFloatSiphonCard|CommodityBarterRateBoard|HotellingLineArena|RazorBladeLockInBoard|PositionalScarcityBoard|SeigniorageFloorLedger|PaperVsCashReconciler|AssetCapCeilingBoard|MatchingChainBoard|WaitlistAllocationLedger|PropertyLeaseStackBoard|"
     r"ForensicMapCanvas|StagedMarkerLineChart|SplitFlapCounterNBE|VerticalForensicSlab|BrollStickerPopupNBE|BrollFloatingStatChartNBE|BrollRedMarkerSpotNBE)"
 )
 

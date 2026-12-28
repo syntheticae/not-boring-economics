@@ -285,6 +285,18 @@ import { EP22_CHAPTER_COMP_IDS, getEp22Chapter } from "./episodes/ep22/chapters/
 import { Ep22Short1Vertical } from "./episodes/ep22/verticals/Ep22Short1Vertical";
 import { Ep22Short2Vertical } from "./episodes/ep22/verticals/Ep22Short2Vertical";
 import { EP22_VERTICAL_COMP_IDS, getEp22Vertical } from "./episodes/ep22/verticals/verticalHelpers";
+import { Ep23ThumbA } from "./episodes/ep23/Ep23Thumbnails";
+import { Ep23Ch01ColdOpen } from "./episodes/ep23/chapters/Ep23Ch01ColdOpen";
+import { Ep23Ch02MarginChasm } from "./episodes/ep23/chapters/Ep23Ch02MarginChasm";
+import { Ep23Ch03LeaseStack } from "./episodes/ep23/chapters/Ep23Ch03LeaseStack";
+import { Ep23Ch04LandMythBust } from "./episodes/ep23/chapters/Ep23Ch04LandMythBust";
+import { Ep23Ch05CornerVault3D } from "./episodes/ep23/chapters/Ep23Ch05CornerVault3D";
+import { Ep23Ch06DebtAndRisk } from "./episodes/ep23/chapters/Ep23Ch06DebtAndRisk";
+import { Ep23Ch07GlobalTakeaway } from "./episodes/ep23/chapters/Ep23Ch07GlobalTakeaway";
+import { EP23_CHAPTER_COMP_IDS, getEp23Chapter } from "./episodes/ep23/chapters/chapterHelpers";
+import { Ep23Short1Vertical } from "./episodes/ep23/verticals/Ep23Short1Vertical";
+import { Ep23Short2Vertical } from "./episodes/ep23/verticals/Ep23Short2Vertical";
+import { EP23_VERTICAL_COMP_IDS, getEp23Vertical } from "./episodes/ep23/verticals/verticalHelpers";
 
 const EP01_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
   { id: "ch01", comp: Ep01Ch01ColdOpen },
@@ -627,6 +639,21 @@ const EP22_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
 const EP22_VERTICALS: Array<{ id: string; comp: React.FC }> = [
   { id: "short1", comp: Ep22Short1Vertical },
   { id: "short2", comp: Ep22Short2Vertical },
+];
+
+const EP23_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
+  { id: "ch01", comp: Ep23Ch01ColdOpen },
+  { id: "ch02", comp: Ep23Ch02MarginChasm },
+  { id: "ch03", comp: Ep23Ch03LeaseStack },
+  { id: "ch04", comp: Ep23Ch04LandMythBust },
+  { id: "ch05", comp: Ep23Ch05CornerVault3D },
+  { id: "ch06", comp: Ep23Ch06DebtAndRisk },
+  { id: "ch07", comp: Ep23Ch07GlobalTakeaway },
+];
+
+const EP23_VERTICALS: Array<{ id: string; comp: React.FC }> = [
+  { id: "short1", comp: Ep23Short1Vertical },
+  { id: "short2", comp: Ep23Short2Vertical },
 ];
 
 export const RemotionRoot: React.FC = () => {
@@ -1502,6 +1529,46 @@ export const RemotionRoot: React.FC = () => {
         <Composition
           id="Ep22ThumbA"
           component={Ep22ThumbA}
+          durationInFrames={1}
+          fps={30}
+          width={1280}
+          height={720}
+        />
+      </Folder>
+      <Folder name="NotBoringEconomics-EP23">
+        {EP23_VERTICALS.map(({ id, comp }) => {
+          const v = getEp23Vertical(id);
+          const compId = v.compId || EP23_VERTICAL_COMP_IDS[id];
+          return (
+            <Composition
+              key={compId}
+              id={compId}
+              component={comp}
+              durationInFrames={v.durationFrames}
+              fps={30}
+              width={1080}
+              height={1920}
+            />
+          );
+        })}
+        {EP23_FULL_CHAPTERS.map(({ id, comp }) => {
+          const ch = getEp23Chapter(id);
+          const compId = ch.compId || EP23_CHAPTER_COMP_IDS[id];
+          return (
+            <Composition
+              key={compId}
+              id={compId}
+              component={comp}
+              durationInFrames={ch.durationFrames}
+              fps={30}
+              width={1920}
+              height={1080}
+            />
+          );
+        })}
+        <Composition
+          id="Ep23ThumbA"
+          component={Ep23ThumbA}
           durationInFrames={1}
           fps={30}
           width={1280}

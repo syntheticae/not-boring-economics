@@ -26,6 +26,7 @@ export interface ForensicMapArc {
   from: [number, number];
   to: [number, number];
   label?: string;
+  labelDx?: number;
   labelDy?: number;
   startFrame?: number;
   durationFrames?: number;
@@ -234,7 +235,7 @@ export const ForensicMapCanvas: React.FC<ForensicMapCanvasProps> = ({
                 />
                 {arc.label && p > 0.6 && (
                   <text
-                    x={arc.midX}
+                    x={arc.midX + (arc.labelDx ?? 0)}
                     y={arc.midY + (arc.labelDy ?? -12)}
                     textAnchor="middle"
                     fontFamily={NBE_FONTS.mono}

@@ -123,6 +123,28 @@ def pick_frames_for_clip(
 
         used.add(cand)
         picked.append((cand, label_for(idx, cand, f"p{int(round(frac * 100))}")))
+
+    # Auto-sample any _diorama_3d beat not already covered by fractional picks (EP22 Lesson #2)
+    covered_beats = {
+        id(beat_at(f)) for f, _ in picked if beat_at(f) is not None
+    }
+    next_slot = len(picked) + 1
+    for b in beats:
+        raw_tag = str(b.get("role") or b.get("id") or "")
+        if not DIORAMA_TAG_RE.search(raw_tag):
+            continue
+        if id(b) in covered_beats:
+            continue
+        bs, be = int(b["startFrame"]), int(b["endFrame"])
+        bdur = max(1, int(b.get("durationFrames", be - bs)))
+        cand = clamp_frame(bs + bdur * 0.55, dur)
+        while cand in used and cand + 1 < dur:
+            cand += 1
+        used.add(cand)
+        covered_beats.add(id(b))
+        picked.append((cand, f"{clip_id}_{next_slot:02d}_{sanitize_tag(raw_tag)}"))
+        next_slot += 1
+
     return picked
 
 

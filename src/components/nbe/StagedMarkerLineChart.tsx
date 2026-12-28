@@ -246,28 +246,33 @@ export const StagedMarkerLineChart: React.FC<StagedMarkerLineChartProps> = ({
           );
         })}
 
-        {calloutText && calloutOp > 0.05 && (
-          <g opacity={calloutOp}>
-            <rect
-              x={cLeft + cW * 0.48}
-              y={cTop + 6}
-              width={Math.min(370, cW * 0.5)}
-              height={42}
-              fill={surface === "crimson" ? NBE_COLORS.ink : NBE_COLORS.red}
-            />
-            <text
-              x={cLeft + cW * 0.48 + Math.min(370, cW * 0.5) / 2}
-              y={cTop + 33}
-              textAnchor="middle"
-              fontFamily={NBE_FONTS.mono}
-              fontSize={16}
-              fontWeight={700}
-              fill="#FFFFFF"
-            >
-              {calloutText.toUpperCase()}
-            </text>
-          </g>
-        )}
+        {calloutText && calloutOp > 0.05 && (() => {
+          const upper = calloutText.toUpperCase();
+          const pillW = Math.min(cW * 0.88, Math.max(380, Math.round(upper.length * 10.6 + 44)));
+          const pillX = Math.max(cLeft + 8, Math.min(cLeft + cW - pillW - 12, cLeft + cW * 0.44));
+          return (
+            <g opacity={calloutOp}>
+              <rect
+                x={pillX}
+                y={cTop + 6}
+                width={pillW}
+                height={42}
+                fill={surface === "crimson" ? NBE_COLORS.ink : NBE_COLORS.red}
+              />
+              <text
+                x={pillX + pillW / 2}
+                y={cTop + 33}
+                textAnchor="middle"
+                fontFamily={NBE_FONTS.mono}
+                fontSize={16}
+                fontWeight={700}
+                fill="#FFFFFF"
+              >
+                {upper}
+              </text>
+            </g>
+          );
+        })()}
       </svg>
     </div>
   );
