@@ -3115,7 +3115,130 @@
         "archiveSha256": "2765673e79c990724160ed0af3bae2b3a51a644d9d9e7e8b36a8de77ae30379d",
         "archivedUtc": "2026-12-29T08:51:08Z"
       }
+    },
+    {
+      "id": "ep27",
+      "status": "completed",
+      "title": "Maine's $743M Unwritten Lobster Cartel",
+      "evidenceTrack": "Track 2",
+      "primaryFiling": "Maine DMR Historical Lobster Landings (1880-2025*), Maine Title 12 §§6431/6434/6436/6446-47, Elinor Ostrom (1990/2009 Nobel Lecture), James M. Acheson (1975/1988/1993), NOAA Fisheries (2024)",
+      "pillar": "Wild Money & History",
+      "ticker": null,
+      "thumbnailFile": "Ep27_Thumb_A.png",
+      "openingArchetype": "PriceTagParadoxSplit",
+      "thumbnailArchetype": "TactilePhysicalMetaphor",
+      "bgPalette": "SIGNAL_RED",
+      "layoutGeometry": "Z-Depth Breakthrough",
+      "bgmActs": [
+        "bgm_nbe_market_b.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52512097519",
+      "distinctiveEntities": [
+        "Maine Lobster Harbor Gangs",
+        "Elinor Ostrom",
+        "James M. Acheson",
+        "Monhegan Island",
+        "Matinicus Island",
+        "Maine Dept. of Marine Resources",
+        "U.S. Atlantic Cod",
+        "Garrett Hardin"
+      ],
+      "durationSec16x9": 510.91,
+      "verticalPack": {
+        "files": [
+          "Ep27_Short1_9x16.mp4",
+          "Ep27_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          46.31,
+          45.61
+        ],
+        "metrics": {
+          "lufs": [
+            -14.5,
+            -14.8
+          ],
+          "truePeak": [
+            -4.0,
+            -3.0
+          ],
+          "brollCoverageAvg": 47.4
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "round": 2,
+          "verdict": "PASS",
+          "winner": "R2",
+          "score": 93,
+          "hardBlockers": 0,
+          "bgPalette": "SIGNAL_RED",
+          "layoutGeometry": "Z-Depth Breakthrough",
+          "headlineStyle": "Top Massive Solid Banner",
+          "deltaE": 79.27
+        },
+        "gateS": {
+          "round": 2,
+          "verdict": "PASS",
+          "score": 94,
+          "autoFails": 0
+        },
+        "gateB": {
+          "round": 2,
+          "verdict": "PASS",
+          "score": 96,
+          "autoFails": 0,
+          "rndVerdict": "PROMOTE",
+          "promotedBoard": "src/components/nbe/CommonsTerritoryBoard.tsx"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.7,
+        "truePeak16x9": -4.2,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 29.7,
+        "dioramaLumaMin": 213.57
+      },
+      "innovationBet": {
+        "name": "CommonsTerritoryBoard",
+        "file": "src/components/nbe/CommonsTerritoryBoard.tsx",
+        "verdict": "PROMOTE",
+        "gateBScore": 96,
+        "scope": "Reusable 16:9 + compact 9:16 self-governing commons & territorial enforcement board (roughjs parcel map + 3-rung graduated sanction ladder + 3-metric settlement tape, NbeSurfaceContext cream/ink/crimson aware)."
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.4",
+        "startedUtc": "2026-12-29T09:23:23Z",
+        "dispatchedUtc": "2026-12-29T11:35:48Z",
+        "completedUtc": "2026-12-29T12:00:37Z",
+        "totalCycleMinutes": 157.2,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 157.2,
+        "preProdMinutes": 132.4,
+        "cloudRenderMinutes": 14.5,
+        "proofQaMinutes": 6.0,
+        "deltaVsPrevMinutes": 49.8,
+        "tempoMedianPct": null,
+        "lufs": -14.7,
+        "truePeak": -4.2,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 1.6,
+          "sec_research": 15.7,
+          "script_vo": 36.7,
+          "tsx": 19.8,
+          "stills_qa": 58.6,
+          "qa_handoff": 6.0,
+          "cloudRender": 14.5
+        },
+        "topBottleneck": "stills_qa (58.6m across Gate B R1->R2 3D arrow & z-depth-sandwich fixes + 2 fast delta rebuilds) and script_vo (36.7m incl. 4K Pixabay cropdetect timeout before switching to fast single-pass CRF 27 trim)",
+        "upgradeApplied": "Validated v5.4 parallel DAG on Track 2 Wild Money & History: Gate A R2 93/100 (SIGNAL_RED minDeltaE=79.27), Gate S R2 94/100 (9/9 zero-resynth Puck VO w/ 0.1 WPM spread & Monhegan/Matinicus/Acheson/Ostrom overrides), Gate B R2 96/100 TIED ALL-TIME RECORD, pre-dispatch PROMOTE of CommonsTerritoryBoard.tsx -> src/components/nbe/ + 3 cutouts hoisted to public/media/nbe/."
+      }
     }
   ],
-  "updatedUtc": "2026-12-29T08:54:32Z"
+  "updatedUtc": "2026-12-29T12:00:37Z"
 }

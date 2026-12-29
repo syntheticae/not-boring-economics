@@ -1,0 +1,134 @@
+{
+  "episode": "ep27",
+  "title": "Maine's $743M Unwritten Lobster Cartel",
+  "pillar": "Wild Money & History",
+  "evidenceTrack": "Track 2",
+  "ticker": null,
+  "thumbnailText": "NO POLICE",
+  "thumbnailFile": "Final/Episode 27/Ep27_Thumb_A.png",
+  "srtEnFile": "Final/Episode 27/Ep27_Master_16x9.en.srt",
+  "description": "Economists long argued that any open-access fishery without privatization or top-down federal quotas inevitably collapses in a Tragedy of the Commons. Yet Maine's informal harbor gangs carved the coast into defended territories, enforced graduated knot-and-rope sanctions without police, pioneered double-gauge and V-notch breeding rules later codified into state law, and helped scale a harvest that peaked at $743 million at Maine docks in 2021 ($720M U.S.-wide in 2024; $536.5M in 2024 and $461.4M preliminary in 2025) — even as federally managed U.S. Atlantic cod plunged 98.5% from its 1990 $61M dead heat. Using Maine DMR historical landings, Maine Title 12 statutes, anthropologist James Acheson's field data, Elinor Ostrom's 2009 Nobel Prize lecture, NOAA Fisheries records, and GMRI warming research, we break down how bottom-up commons governance works — and where warming oceans and federal right whale mandates expose its limits.\n\nDisclaimer: Educational economic and primary-source analysis only — never financial, tax, or investment advice.\n\nChapters:\n0:00 The $743 Million Peak With Unwritten Borders\n1:10 How Invisible Water Borders Beat Open Access\n2:26 Two Knots and a Knife: Enforcement Without Courts\n3:49 The Pocketknife Rule That Multiplied Eggs by Sixteen\n5:07 Inside Maine's Self-Governing Commons Machine\n6:05 1990: Two $61 Million Fisheries, Opposite Fates\n7:21 The One Shock a Pocketknife Can't Cut\n\nPrimary Sources:\n- [1] Maine DMR Landings (1880-2025*): https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/lobster_table.pdf\n- [2] Maine DMR 2025 Release (Mar 2026): https://www.maine.gov/dmr/news/fri-03062026-1200-2025-maine-commercial-fisheries-value-again-tops-600-million\n- [3] Maine DMR Lobstering Guide (2025): https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/GuideToLobstering%20_2025.pdf\n- [4] ME Title 12 §6446 (Zones): https://www.legislature.maine.gov/statutes/12/title12sec6446.html\n- [5] ME 13-188 CMR ch.25 §93: https://www.law.cornell.edu/regulations/maine/13-188-C-M-R-ch-25-SS-93\n- [6] Waring & Acheson (2017): https://pmc.ncbi.nlm.nih.gov/articles/PMC6086256/\n- [7] Ostrom 2009 Nobel Lecture: https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf\n- [8] NOAA Atlantic Cod: https://www.fisheries.noaa.gov/species/atlantic-cod\n- [9] NOAA American Lobster: https://www.fisheries.noaa.gov/species/american-lobster\n- [10] GMRI Gulf of Maine Warming: https://gmri.org/stories/gulf-maine-explained-warming-gulf-maine/",
+  "tags": [
+    "Maine lobster cartel",
+    "Elinor Ostrom",
+    "Tragedy of the Commons",
+    "Governing the Commons",
+    "harbor gangs of Maine",
+    "James Acheson",
+    "lobster economics",
+    "Atlantic cod collapse",
+    "game theory economics",
+    "self-governing commons",
+    "Not Boring Economics"
+  ],
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep27Short1Vertical",
+      "role": "standalone_short",
+      "title": "Why Maine's Lobster Gangs Cut Your Rope Without Police",
+      "description": "Even with a legal Maine fishing license, dropping a trap across an unwritten island harbor line can trigger knotted buoys and sliced trap ropes (-$150 to -$200). Anthropologist James Acheson's field data found strictly defended island territories yielded nearly 40% higher income and 2x fishing productivity than looser mainland harbors. Educational economic analysis only, never financial advice. #economics #lobster #maine #gametheory #shorts"
+    },
+    {
+      "id": "short2",
+      "compId": "Ep27Short2Vertical",
+      "role": "standalone_short",
+      "title": "How a Pocketknife Notch Beat Federal Fishing Quotas",
+      "description": "In 1990, U.S. Atlantic cod ($61.3M) and Maine lobster ($61.6M) sat virtually tied at the dock. Under top-down federal quotas and warming seas, cod plunged 98.5% to 1.4M lbs by 2024 — while Maine lobstermen's voluntary V-notch tail cuts, double-gauge rules, and local zone caps helped lobster peak at $743M in 2021 and inspired Elinor Ostrom's 2009 Nobel Prize. Educational economic analysis only, never financial advice. #economics #ostrom #lobster #history #shorts"
+    }
+  ],
+  "openingArchetype": "PriceTagParadoxSplit",
+  "thumbnailArchetype": "TactilePhysicalMetaphor",
+  "bgPalette": "SIGNAL_RED",
+  "layoutGeometry": "Z-Depth Breakthrough",
+  "bgmActs": [
+    "bgm_nbe_market_b.mp3"
+  ],
+  "durationSec": 510.91,
+  "gateReviews": {
+    "gateA": {
+      "round": 2,
+      "verdict": "PASS",
+      "winner": "R2",
+      "score": 93,
+      "hardBlockers": 0,
+      "bgPalette": "SIGNAL_RED",
+      "layoutGeometry": "Z-Depth Breakthrough",
+      "headlineStyle": "Top Massive Solid Banner",
+      "deltaE": 79.27
+    },
+    "gateS": {
+      "round": 2,
+      "verdict": "PASS",
+      "score": 94,
+      "autoFails": 0
+    },
+    "gateB": {
+      "round": 2,
+      "verdict": "PASS",
+      "score": 96,
+      "autoFails": 0,
+      "rndVerdict": "PROMOTE",
+      "promotedBoard": "src/components/nbe/CommonsTerritoryBoard.tsx"
+    }
+  },
+  "cloudRunId": "52512097519",
+  "outputs": {
+    "master16x9": {
+      "file": "Ep27_Master_16x9.mp4",
+      "durationSec": 510.91,
+      "sizeMiB": 550.99,
+      "lufs": -14.7,
+      "truePeak": -4.2,
+      "bgmActCount": 1,
+      "sha256": "7fe40a588b1f1ed769b9e8719acb2bc19e842f89a98eb547df2dd3e6c752c9ee"
+    },
+    "verticals": [
+      {
+        "file": "Ep27_Short1_9x16.mp4",
+        "durationSec": 46.31,
+        "sizeMiB": 35.99,
+        "lufs": -14.5,
+        "truePeak": -4.0,
+        "sha256": "a663ef234a1e802affc1b53a7b54cfd42f173769037d0017e0f57528a52fe57f"
+      },
+      {
+        "file": "Ep27_Short2_9x16.mp4",
+        "durationSec": 45.61,
+        "sizeMiB": 31.27,
+        "lufs": -14.8,
+        "truePeak": -3.0,
+        "sha256": "39a15586d4e86358687bd90d319a465203e0fef9544135a6d49f2acca0032f37"
+      }
+    ]
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v5.4",
+    "startedUtc": "2026-12-29T09:23:23Z",
+    "dispatchedUtc": "2026-12-29T11:35:48Z",
+    "completedUtc": "2026-12-29T12:00:37Z",
+    "totalCycleMinutes": 157.2,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 157.2,
+    "preProdMinutes": 132.4,
+    "cloudRenderMinutes": 14.5,
+    "proofQaMinutes": 6.0,
+    "deltaVsPrevMinutes": 49.8,
+    "tempoMedianPct": null,
+    "lufs": -14.7,
+    "truePeak": -4.2,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 1.6,
+      "sec_research": 15.7,
+      "script_vo": 36.7,
+      "tsx": 19.8,
+      "stills_qa": 58.6,
+      "qa_handoff": 6.0,
+      "cloudRender": 14.5
+    },
+    "topBottleneck": "stills_qa (58.6m across Gate B R1->R2 3D arrow & z-depth-sandwich fixes + 2 fast delta rebuilds) and script_vo (36.7m incl. 4K Pixabay cropdetect timeout before switching to fast single-pass CRF 27 trim)",
+    "upgradeApplied": "Validated v5.4 parallel DAG on Track 2 Wild Money & History: Gate A R2 93/100 (SIGNAL_RED minDeltaE=79.27), Gate S R2 94/100 (9/9 zero-resynth Puck VO w/ 0.1 WPM spread & Monhegan/Matinicus/Acheson/Ostrom overrides), Gate B R2 96/100 TIED ALL-TIME RECORD, pre-dispatch PROMOTE of CommonsTerritoryBoard.tsx -> src/components/nbe/ + 3 cutouts hoisted to public/media/nbe/."
+  }
+}
