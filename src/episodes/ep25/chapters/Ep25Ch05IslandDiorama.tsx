@@ -19,7 +19,7 @@ import { PnLStatement } from "../../../components/nbe/PnLStatement";
 import { SplitFlapCounterNBE } from "../../../components/nbe/SplitFlapCounterNBE";
 import { SplitFootageDesk } from "../../../components/nbe/SplitFootageDesk";
 import { NBE_COLORS } from "../../../design/tokens";
-import { IslandDomainDiorama } from "../components/IslandDomainDiorama";
+import { IslandDomainDiorama } from "../../../components/nbe/IslandDomainDiorama";
 import {
   ContrastPenTag,
   LowerLedgerAnchor,

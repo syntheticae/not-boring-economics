@@ -5,8 +5,8 @@ import { ThreeCanvas } from "@remotion/three";
 import { Easing, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import * as THREE from "three";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
-import { DioramaEditorialLayer, type DioramaEditorialLayerProps } from "../../../components/nbe/DioramaEditorialLayer";
-import { NBE_COLORS, NBE_FONTS } from "../../../design/tokens";
+import { DioramaEditorialLayer, type DioramaEditorialLayerProps } from "./DioramaEditorialLayer";
+import { NBE_COLORS, NBE_FONTS } from "../../design/tokens";
 
 export type IslandDomainDioramaMode = "toll_concrete" | "renewal_cliff";
 

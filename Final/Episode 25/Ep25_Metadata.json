@@ -41,7 +41,7 @@
   "bgmActs": [
     "bgm_nbe_market_a.mp3"
   ],
-  "durationSec": 609.87,
+  "durationSec": 610.01,
   "gateReviews": {
     "gateS": {
       "verdict": "PASS",
@@ -61,5 +61,64 @@
       "rndVerdict": "PROMOTE",
       "r2Model": "flash"
     }
+  },
+  "cloudRunId": "52446066058",
+  "outputs": {
+    "master16x9": {
+      "file": "Ep25_Master_16x9.mp4",
+      "durationSec": 610.01,
+      "sizeMiB": 644.3,
+      "lufs": -14.5,
+      "truePeak": -3.1,
+      "bgmActCount": 1,
+      "sha256": "e079dc64cb5296a5608602f704368404b4235c212a7e8957625c9257c7c75a33"
+    },
+    "verticals": [
+      {
+        "file": "Ep25_Short1_9x16.mp4",
+        "durationSec": 48.81,
+        "sizeMiB": 39.92,
+        "lufs": -14.6,
+        "truePeak": -3.1,
+        "sha256": "54b35e959ec4b657dc095ffa38a72e961ed93b130349db7e23c37dfa32841489"
+      },
+      {
+        "file": "Ep25_Short2_9x16.mp4",
+        "durationSec": 49.31,
+        "sizeMiB": 39.28,
+        "lufs": -14.8,
+        "truePeak": -4.4,
+        "sha256": "d3b493ab3c8b35be77c6702526ad3b13f1638b04f9513db7ca7f04f7e67b9fdd"
+      }
+    ]
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v5.3",
+    "startedUtc": "2026-12-29T01:24:43Z",
+    "dispatchedUtc": "2026-12-29T04:05:58Z",
+    "completedUtc": "2026-12-29T04:35:44Z",
+    "totalCycleMinutes": 191.0,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 191.0,
+    "preProdMinutes": 161.2,
+    "cloudRenderMinutes": 14.5,
+    "proofQaMinutes": 14.4,
+    "deltaVsPrevMinutes": 44.0,
+    "tempoMedianPct": null,
+    "lufs": -14.5,
+    "truePeak": -3.1,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 1.9,
+      "sec_research": 38.9,
+      "script_vo": 39.7,
+      "tsx": 20.3,
+      "stills_qa": 60.4,
+      "qa_handoff": 14.4,
+      "cloudRender": 14.5
+    },
+    "topBottleneck": "stills_qa (60.4m across Gate B R1 72->R2 94/100 13-fix batch + cream-only MarkerChart surface audit) & script_vo/sec_research (78.6m incl. Gate A R1-R3 87/100 + Gate S R1-R3 88/100 + 3 verb+.ai TTS pronunciation re-synths) — cloud_render tied 14.5m (871s, 14/14 green first try: bundle 48s, Short2 3m25s, Short1 4m12s, Ch05 3D 4m42s, master-teasers 52s, master-16x9 4m56s, cleanup 7s)",
+    "upgradeApplied": "Shipped v5.3 Track 2 Wild Money & History flagship: rotated single-track master BGM to bgm_nbe_market_a.mp3 Funkeriffic (bgmActCount=1, 0 audio rescues), ultra-tight 0.2 WPM Puck VO lock (191.6-191.8 WPM across 7 chapters), zero adjacent-chapter B-roll repeats (16 clean daylight clips, 38.33 MB), promoted DigitalTollRegistryBoard (Gate B R2 94/100 PROMOTE) & IslandDomainDiorama (luma 216.72-228.11, 0.35-metalness gleaming gold coins, 4m42s 3D cloud render) to src/components/nbe/, upgraded dark-ink red contrast in shared StagedMarkerLineChart (#FF625B/#E5E2DA) & DioramaEditorialLayer (#FF756E), cataloged 3 cutouts (ai_keycap, coral_island, tollgate_booth)"
   }
 }

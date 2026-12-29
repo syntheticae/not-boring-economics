@@ -22,7 +22,7 @@ import { SplitFlapCounterNBE } from "../../../components/nbe/SplitFlapCounterNBE
 import { SplitFootageDesk } from "../../../components/nbe/SplitFootageDesk";
 import { ThermalReceipt } from "../../../components/nbe/ThermalReceipt";
 import { NBE_COLORS, NBE_FONTS } from "../../../design/tokens";
-import { DigitalTollRegistryBoard } from "../components/DigitalTollRegistryBoard";
+import { DigitalTollRegistryBoard } from "../../../components/nbe/DigitalTollRegistryBoard";
 import {
   ContrastPenTag,
   CutoutSpecimenStrip,

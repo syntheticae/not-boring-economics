@@ -13,7 +13,7 @@ import {
   VerticalProgressBar,
 } from "../../../components/nbe/VerticalEditorialKit";
 import { NBE_COLORS, NBE_FONTS } from "../../../design/tokens";
-import { DigitalTollRegistryBoard } from "../components/DigitalTollRegistryBoard";
+import { DigitalTollRegistryBoard } from "../../../components/nbe/DigitalTollRegistryBoard";
 import { CutoutSpecimenStrip, SourceBadge } from "../components/ep25Ui";
 import { buildVerticalBlooms, buildVerticalSfx, getEp25Vertical, getVBeat, sliceVSubShots } from "./verticalHelpers";
 

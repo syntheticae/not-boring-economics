@@ -2850,7 +2850,131 @@
         "archiveSha256": "96fb58a84bc4b5a45afc579e0db124b4eb92a9066d55fb7876cfe1f31de0858e",
         "archivedUtc": "2026-12-29T01:16:28Z"
       }
+    },
+    {
+      "id": "ep25",
+      "status": "completed",
+      "title": "Why \".ai\" Pays 47% of an Island's Budget",
+      "evidenceTrack": "Track 2",
+      "primaryFiling": "IMF Country Focus (May 15 2024, Flavien Moreau) + Eastern Caribbean Central Bank (ECCB) Anguilla Economic & Financial Review (June 2026) & Anguilla 2027 Budget Summary (Nov 2026) + Government of Anguilla 2026 Recurrent & Capital Estimates + IANA Root Zone Database (.ai delegation 1995) + Government of Anguilla MTEFP 2018-2020 (Hurricane Irma baseline) + UK Foreign Office Parliamentary Answer (.io $0 royalties) + GoDaddy/Tuvalu .tv & Arnes .si registry records",
+      "pillar": "Wild Money & History",
+      "ticker": null,
+      "thumbnailFile": "Ep25_Thumb_A.png",
+      "openingArchetype": "LiveWarehouseReceiptHook",
+      "thumbnailArchetype": "EditorialFlatLayForensics",
+      "bgmActs": [
+        "bgm_nbe_market_a.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52446066058",
+      "distinctiveEntities": [
+        "anguilla",
+        ".ai domain",
+        "vince cate",
+        "jon postel",
+        "iana",
+        "identity digital",
+        "eastern caribbean central bank",
+        "eccb",
+        "clayton j. lloyd international airport",
+        "tuvalu",
+        ".tv domain",
+        "chagos archipelago",
+        ".io domain",
+        "slovenia",
+        ".si domain",
+        "icann",
+        "sovereign wealth fund",
+        "cora richardson hodge",
+        "hurricane irma"
+      ],
+      "durationSec16x9": 610.01,
+      "verticalPack": {
+        "files": [
+          "Ep25_Short1_9x16.mp4",
+          "Ep25_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          48.81,
+          49.31
+        ],
+        "metrics": {
+          "lufs": [
+            -14.6,
+            -14.8
+          ],
+          "truePeak": [
+            -3.1,
+            -4.4
+          ],
+          "brollCoverageAvg": 51.0
+        }
+      },
+      "gateReviews": {
+        "gateS": {
+          "verdict": "PASS",
+          "rounds": 3,
+          "finalScore": 88
+        },
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 3,
+          "finalScore": 87
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 72,
+          "finalScore": 94,
+          "rndVerdict": "PROMOTE",
+          "r2Model": "flash"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.5,
+        "truePeak16x9": -3.1,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 28.8,
+        "dioramaLumaMin": 216.72
+      },
+      "innovationBet": {
+        "name": "DigitalTollRegistryBoard",
+        "gateBScore": 94,
+        "verdict": "PROMOTE",
+        "promotedPath": "src/components/nbe/DigitalTollRegistryBoard.tsx"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.3",
+        "startedUtc": "2026-12-29T01:24:43Z",
+        "dispatchedUtc": "2026-12-29T04:05:58Z",
+        "completedUtc": "2026-12-29T04:35:44Z",
+        "totalCycleMinutes": 191.0,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 191.0,
+        "preProdMinutes": 161.2,
+        "cloudRenderMinutes": 14.5,
+        "proofQaMinutes": 14.4,
+        "deltaVsPrevMinutes": 44.0,
+        "tempoMedianPct": null,
+        "lufs": -14.5,
+        "truePeak": -3.1,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 1.9,
+          "sec_research": 38.9,
+          "script_vo": 39.7,
+          "tsx": 20.3,
+          "stills_qa": 60.4,
+          "qa_handoff": 14.4,
+          "cloudRender": 14.5
+        },
+        "topBottleneck": "stills_qa (60.4m across Gate B R1 72->R2 94/100 13-fix batch + cream-only MarkerChart surface audit) & script_vo/sec_research (78.6m incl. Gate A R1-R3 87/100 + Gate S R1-R3 88/100 + 3 verb+.ai TTS pronunciation re-synths) — cloud_render tied 14.5m (871s, 14/14 green first try: bundle 48s, Short2 3m25s, Short1 4m12s, Ch05 3D 4m42s, master-teasers 52s, master-16x9 4m56s, cleanup 7s)",
+        "upgradeApplied": "Shipped v5.3 Track 2 Wild Money & History flagship: rotated single-track master BGM to bgm_nbe_market_a.mp3 Funkeriffic (bgmActCount=1, 0 audio rescues), ultra-tight 0.2 WPM Puck VO lock (191.6-191.8 WPM across 7 chapters), zero adjacent-chapter B-roll repeats (16 clean daylight clips, 38.33 MB), promoted DigitalTollRegistryBoard (Gate B R2 94/100 PROMOTE) & IslandDomainDiorama (luma 216.72-228.11, 0.35-metalness gleaming gold coins, 4m42s 3D cloud render) to src/components/nbe/, upgraded dark-ink red contrast in shared StagedMarkerLineChart (#FF625B/#E5E2DA) & DioramaEditorialLayer (#FF756E), cataloged 3 cutouts (ai_keycap, coral_island, tollgate_booth)"
+      }
     }
   ],
-  "updatedUtc": "2026-12-29T01:11:35Z"
+  "updatedUtc": "2026-12-29T04:35:44Z"
 }
