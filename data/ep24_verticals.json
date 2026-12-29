@@ -1,0 +1,23 @@
+{
+  "episode": "ep24",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep24Short1Vertical",
+      "kind": "standalone_short",
+      "title": "Why 50 Pounds of Onions Sold for 10 Cents",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "text": "[[BEAT:hook]] You still can't trade onion futures, but wait until you see how 50 pounds crashed to 10 cents, half the empty sack's cost. [[BEAT:vault_corner]] You've probably heard two traders bought every onion in America. Open the USDA record instead. Vincent Kosuga and Sam Siegel didn't buy the whole country; they locked up 98% of Chicago's deliverable cold-storage onions. Because exchange contracts required physical Chicago delivery, they trapped rival short sellers and defended steep winter prices. [[PAUSE:0.52]] [[BEAT:short_flip_crash]] Then came the double-cross. They talked worried Midwest growers into buying hundreds of carloads, secretly flipped massively short, and flooded Chicago railyards right before expiration! Within a single month, March futures plunged 91%. Farmers couldn't even cover the cost of their burlap sacks. [[PAUSE:0.50]] [[BEAT:loop_payoff]] Outraged growers pushed Congress to erase the entire market nationwide in 1958, and that's why"
+    },
+    {
+      "id": "short2",
+      "compId": "Ep24Short2Vertical",
+      "kind": "standalone_short",
+      "title": "Why Movie Futures Are Banned With Onions",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "text": "[[BEAT:hook]] Why can a 1958 onion ban still cost you up to $5,000 in fines if you trade futures on Hollywood box office receipts? [[BEAT:two_banned_assets]] On American exchanges, you can legally trade crude oil, cattle, gold, wheat, and even the weather. Yet federal law still bans exactly two markets: onions and movie box office receipts. Congress banned onions first after two exchange insiders cornered Chicago's warehouses and crashed prices below the cost of an empty burlap sack. [[PAUSE:0.52]] [[BEAT:hollywood_twist]] Then in 2010, federal regulators finally approved real-money futures on opening-weekend movie ticket sales. Major studios hated the thought of Wall Street pricing a summer flop before Friday night. Just 48 hours after Cantor Exchange won approval, studio lobbying got House lawmakers to tuck movie receipts straight into the Onion Futures Act! [[PAUSE:0.50]] [[BEAT:loop_payoff]] So next time you buy popcorn at your local theater, ask yourself:"
+    }
+  ]
+}

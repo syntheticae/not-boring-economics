@@ -973,7 +973,13 @@ export const EditorialBarChart: React.FC<EditorialBarChartProps> = ({
               : interpolate(p, [0.55, 0.98], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
           const draw = barDrawables[idx];
           const clipId = `nbe-ebar-${seed}-${idx}`;
-          const accentText = row.isRed ? (surface === "crimson" ? "#FFFFFF" : NBE_COLORS.red) : pal.text;
+          const accentText = row.isRed
+            ? surface === "crimson"
+              ? "#FFFFFF"
+              : surface === "ink"
+                ? "#FF524A"
+                : NBE_COLORS.red
+            : pal.text;
 
           return (
             <div key={idx} style={{ display: "flex", flexDirection: "column", gap: 6 }}>

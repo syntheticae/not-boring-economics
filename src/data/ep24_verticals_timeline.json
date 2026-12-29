@@ -1,0 +1,1655 @@
+{
+  "episode": "ep24",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep24Short1Vertical",
+      "title": "Why 50 Pounds of Onions Sold for 10 Cents",
+      "voSrc": "audio/ep24/vertical/ep24_short1_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "voDurationSec": 45.13,
+      "wpm": 179.6,
+      "durationFrames": 1377,
+      "durationSec": 45.9,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.28,
+      "maxBeatSec": 18.03,
+      "pauseWindowsSec": [
+        [
+          23.83,
+          24.35
+        ],
+        [
+          39.08,
+          39.58
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 199,
+          "durationFrames": 199,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 100
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 100,
+              "durationFrames": 99
+            }
+          ]
+        },
+        {
+          "id": "b02_vault_corner",
+          "role": "vault_corner",
+          "startFrame": 199,
+          "endFrame": 740,
+          "durationFrames": 541,
+          "subBeats": [
+            {
+              "id": "b02_vault_corner_s01",
+              "startFrame": 0,
+              "durationFrames": 76
+            },
+            {
+              "id": "b02_vault_corner_s02",
+              "startFrame": 76,
+              "durationFrames": 104
+            },
+            {
+              "id": "b02_vault_corner_s03",
+              "startFrame": 180,
+              "durationFrames": 90
+            },
+            {
+              "id": "b02_vault_corner_s04",
+              "startFrame": 270,
+              "durationFrames": 91
+            },
+            {
+              "id": "b02_vault_corner_s05",
+              "startFrame": 361,
+              "durationFrames": 90
+            },
+            {
+              "id": "b02_vault_corner_s06",
+              "startFrame": 451,
+              "durationFrames": 90
+            }
+          ]
+        },
+        {
+          "id": "b03_short_flip_crash",
+          "role": "short_flip_crash",
+          "startFrame": 740,
+          "endFrame": 1187,
+          "durationFrames": 447,
+          "subBeats": [
+            {
+              "id": "b03_short_flip_crash_s01",
+              "startFrame": 0,
+              "durationFrames": 89
+            },
+            {
+              "id": "b03_short_flip_crash_s02",
+              "startFrame": 89,
+              "durationFrames": 93
+            },
+            {
+              "id": "b03_short_flip_crash_s03",
+              "startFrame": 182,
+              "durationFrames": 76
+            },
+            {
+              "id": "b03_short_flip_crash_s04",
+              "startFrame": 258,
+              "durationFrames": 107
+            },
+            {
+              "id": "b03_short_flip_crash_s05",
+              "startFrame": 365,
+              "durationFrames": 82
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_payoff",
+          "role": "loop_payoff",
+          "startFrame": 1187,
+          "endFrame": 1377,
+          "durationFrames": 190,
+          "subBeats": [
+            {
+              "id": "b04_loop_payoff_s01",
+              "startFrame": 0,
+              "durationFrames": 95
+            },
+            {
+              "id": "b04_loop_payoff_s02",
+              "startFrame": 95,
+              "durationFrames": 95
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "You",
+          "startSec": 0.0,
+          "endSec": 0.08
+        },
+        {
+          "word": "still",
+          "startSec": 0.08,
+          "endSec": 0.32
+        },
+        {
+          "word": "can't",
+          "startSec": 0.32,
+          "endSec": 0.68
+        },
+        {
+          "word": "trade",
+          "startSec": 0.68,
+          "endSec": 0.84
+        },
+        {
+          "word": "onion",
+          "startSec": 0.84,
+          "endSec": 0.98
+        },
+        {
+          "word": "futures,",
+          "startSec": 0.98,
+          "endSec": 1.34
+        },
+        {
+          "word": "but",
+          "startSec": 1.6,
+          "endSec": 1.66
+        },
+        {
+          "word": "wait",
+          "startSec": 1.66,
+          "endSec": 1.88
+        },
+        {
+          "word": "until",
+          "startSec": 1.88,
+          "endSec": 2.08
+        },
+        {
+          "word": "you",
+          "startSec": 2.08,
+          "endSec": 2.34
+        },
+        {
+          "word": "see",
+          "startSec": 2.34,
+          "endSec": 2.52
+        },
+        {
+          "word": "how",
+          "startSec": 2.52,
+          "endSec": 2.7
+        },
+        {
+          "word": "50",
+          "startSec": 2.7,
+          "endSec": 3.02
+        },
+        {
+          "word": "pounds",
+          "startSec": 3.02,
+          "endSec": 3.54
+        },
+        {
+          "word": "crashed",
+          "startSec": 3.54,
+          "endSec": 3.84
+        },
+        {
+          "word": "to",
+          "startSec": 3.84,
+          "endSec": 4.16
+        },
+        {
+          "word": "10",
+          "startSec": 4.16,
+          "endSec": 4.46
+        },
+        {
+          "word": "cents,",
+          "startSec": 4.46,
+          "endSec": 4.72
+        },
+        {
+          "word": "half",
+          "startSec": 5.02,
+          "endSec": 5.22
+        },
+        {
+          "word": "the",
+          "startSec": 5.22,
+          "endSec": 5.38
+        },
+        {
+          "word": "empty",
+          "startSec": 5.38,
+          "endSec": 5.62
+        },
+        {
+          "word": "sack's",
+          "startSec": 5.62,
+          "endSec": 5.84
+        },
+        {
+          "word": "cost.",
+          "startSec": 5.84,
+          "endSec": 6.22
+        },
+        {
+          "word": "You've",
+          "startSec": 6.64,
+          "endSec": 6.8
+        },
+        {
+          "word": "probably",
+          "startSec": 6.8,
+          "endSec": 7.0
+        },
+        {
+          "word": "heard",
+          "startSec": 7.0,
+          "endSec": 7.32
+        },
+        {
+          "word": "two",
+          "startSec": 7.32,
+          "endSec": 7.52
+        },
+        {
+          "word": "traders",
+          "startSec": 7.52,
+          "endSec": 7.76
+        },
+        {
+          "word": "bought",
+          "startSec": 7.76,
+          "endSec": 8.08
+        },
+        {
+          "word": "every",
+          "startSec": 8.08,
+          "endSec": 8.32
+        },
+        {
+          "word": "onion",
+          "startSec": 8.32,
+          "endSec": 8.72
+        },
+        {
+          "word": "in",
+          "startSec": 8.72,
+          "endSec": 8.98
+        },
+        {
+          "word": "America.",
+          "startSec": 8.98,
+          "endSec": 9.18
+        },
+        {
+          "word": "Open",
+          "startSec": 9.68,
+          "endSec": 9.84
+        },
+        {
+          "word": "the",
+          "startSec": 9.84,
+          "endSec": 9.98
+        },
+        {
+          "word": "USDA",
+          "startSec": 9.98,
+          "endSec": 10.14
+        },
+        {
+          "word": "record",
+          "startSec": 10.14,
+          "endSec": 10.7
+        },
+        {
+          "word": "instead.",
+          "startSec": 10.7,
+          "endSec": 11.02
+        },
+        {
+          "word": "Vincent",
+          "startSec": 11.72,
+          "endSec": 11.76
+        },
+        {
+          "word": "Kosuga",
+          "startSec": 11.76,
+          "endSec": 12.14
+        },
+        {
+          "word": "and",
+          "startSec": 12.14,
+          "endSec": 12.36
+        },
+        {
+          "word": "Sam",
+          "startSec": 12.36,
+          "endSec": 12.52
+        },
+        {
+          "word": "Siegel",
+          "startSec": 12.52,
+          "endSec": 12.88
+        },
+        {
+          "word": "didn't",
+          "startSec": 12.88,
+          "endSec": 13.22
+        },
+        {
+          "word": "buy",
+          "startSec": 13.22,
+          "endSec": 13.36
+        },
+        {
+          "word": "the",
+          "startSec": 13.36,
+          "endSec": 13.48
+        },
+        {
+          "word": "whole",
+          "startSec": 13.48,
+          "endSec": 13.6
+        },
+        {
+          "word": "country;",
+          "startSec": 13.6,
+          "endSec": 13.92
+        },
+        {
+          "word": "they",
+          "startSec": 14.18,
+          "endSec": 14.26
+        },
+        {
+          "word": "locked",
+          "startSec": 14.26,
+          "endSec": 14.38
+        },
+        {
+          "word": "up",
+          "startSec": 14.38,
+          "endSec": 14.58
+        },
+        {
+          "word": "98%",
+          "startSec": 14.58,
+          "endSec": 14.9
+        },
+        {
+          "word": "of",
+          "startSec": 15.38,
+          "endSec": 15.54
+        },
+        {
+          "word": "Chicago's",
+          "startSec": 15.54,
+          "endSec": 16.12
+        },
+        {
+          "word": "deliverable",
+          "startSec": 16.12,
+          "endSec": 16.8
+        },
+        {
+          "word": "cold-storage",
+          "startSec": 16.8,
+          "endSec": 17.32
+        },
+        {
+          "word": "onions.",
+          "startSec": 17.32,
+          "endSec": 17.6
+        },
+        {
+          "word": "Because",
+          "startSec": 18.06,
+          "endSec": 18.28
+        },
+        {
+          "word": "exchange",
+          "startSec": 18.28,
+          "endSec": 18.48
+        },
+        {
+          "word": "contracts",
+          "startSec": 18.48,
+          "endSec": 19.0
+        },
+        {
+          "word": "required",
+          "startSec": 19.0,
+          "endSec": 19.46
+        },
+        {
+          "word": "physical",
+          "startSec": 19.46,
+          "endSec": 19.76
+        },
+        {
+          "word": "Chicago",
+          "startSec": 19.76,
+          "endSec": 20.34
+        },
+        {
+          "word": "delivery,",
+          "startSec": 20.34,
+          "endSec": 20.7
+        },
+        {
+          "word": "they",
+          "startSec": 20.96,
+          "endSec": 21.0
+        },
+        {
+          "word": "trapped",
+          "startSec": 21.0,
+          "endSec": 21.26
+        },
+        {
+          "word": "rival",
+          "startSec": 21.26,
+          "endSec": 21.6
+        },
+        {
+          "word": "short",
+          "startSec": 21.6,
+          "endSec": 21.78
+        },
+        {
+          "word": "sellers",
+          "startSec": 21.78,
+          "endSec": 22.04
+        },
+        {
+          "word": "and",
+          "startSec": 22.04,
+          "endSec": 22.32
+        },
+        {
+          "word": "defended",
+          "startSec": 22.32,
+          "endSec": 22.66
+        },
+        {
+          "word": "steep",
+          "startSec": 22.66,
+          "endSec": 22.98
+        },
+        {
+          "word": "winter",
+          "startSec": 22.98,
+          "endSec": 23.22
+        },
+        {
+          "word": "prices.",
+          "startSec": 23.22,
+          "endSec": 23.5
+        },
+        {
+          "word": "Then",
+          "startSec": 24.68,
+          "endSec": 24.74
+        },
+        {
+          "word": "came",
+          "startSec": 24.74,
+          "endSec": 25.04
+        },
+        {
+          "word": "the",
+          "startSec": 25.04,
+          "endSec": 25.22
+        },
+        {
+          "word": "double-cross.",
+          "startSec": 25.22,
+          "endSec": 25.92
+        },
+        {
+          "word": "They",
+          "startSec": 25.92,
+          "endSec": 26.1
+        },
+        {
+          "word": "talked",
+          "startSec": 26.1,
+          "endSec": 26.26
+        },
+        {
+          "word": "worried",
+          "startSec": 26.26,
+          "endSec": 26.56
+        },
+        {
+          "word": "Midwest",
+          "startSec": 26.56,
+          "endSec": 26.82
+        },
+        {
+          "word": "growers",
+          "startSec": 26.82,
+          "endSec": 27.18
+        },
+        {
+          "word": "into",
+          "startSec": 27.18,
+          "endSec": 27.48
+        },
+        {
+          "word": "buying",
+          "startSec": 27.48,
+          "endSec": 27.7
+        },
+        {
+          "word": "hundreds",
+          "startSec": 27.7,
+          "endSec": 28.12
+        },
+        {
+          "word": "of",
+          "startSec": 28.12,
+          "endSec": 28.44
+        },
+        {
+          "word": "carloads,",
+          "startSec": 28.44,
+          "endSec": 28.82
+        },
+        {
+          "word": "secretly",
+          "startSec": 28.82,
+          "endSec": 29.5
+        },
+        {
+          "word": "flipped",
+          "startSec": 29.5,
+          "endSec": 29.68
+        },
+        {
+          "word": "massively",
+          "startSec": 29.68,
+          "endSec": 30.12
+        },
+        {
+          "word": "short,",
+          "startSec": 30.12,
+          "endSec": 30.72
+        },
+        {
+          "word": "and",
+          "startSec": 30.72,
+          "endSec": 30.94
+        },
+        {
+          "word": "flooded",
+          "startSec": 30.94,
+          "endSec": 31.26
+        },
+        {
+          "word": "Chicago",
+          "startSec": 31.26,
+          "endSec": 31.6
+        },
+        {
+          "word": "railyards",
+          "startSec": 31.6,
+          "endSec": 32.14
+        },
+        {
+          "word": "right",
+          "startSec": 32.14,
+          "endSec": 32.54
+        },
+        {
+          "word": "before",
+          "startSec": 32.54,
+          "endSec": 32.8
+        },
+        {
+          "word": "expiration!",
+          "startSec": 32.8,
+          "endSec": 33.28
+        },
+        {
+          "word": "Within",
+          "startSec": 33.7,
+          "endSec": 33.84
+        },
+        {
+          "word": "a",
+          "startSec": 33.84,
+          "endSec": 34.0
+        },
+        {
+          "word": "single",
+          "startSec": 34.0,
+          "endSec": 34.3
+        },
+        {
+          "word": "month,",
+          "startSec": 34.3,
+          "endSec": 34.62
+        },
+        {
+          "word": "March",
+          "startSec": 34.7,
+          "endSec": 34.92
+        },
+        {
+          "word": "futures",
+          "startSec": 34.92,
+          "endSec": 35.2
+        },
+        {
+          "word": "plunged",
+          "startSec": 35.2,
+          "endSec": 35.5
+        },
+        {
+          "word": "91%.",
+          "startSec": 35.5,
+          "endSec": 36.82
+        },
+        {
+          "word": "Farmers",
+          "startSec": 36.82,
+          "endSec": 37.12
+        },
+        {
+          "word": "couldn't",
+          "startSec": 37.12,
+          "endSec": 37.58
+        },
+        {
+          "word": "even",
+          "startSec": 37.58,
+          "endSec": 37.66
+        },
+        {
+          "word": "cover",
+          "startSec": 37.66,
+          "endSec": 37.94
+        },
+        {
+          "word": "the",
+          "startSec": 37.94,
+          "endSec": 38.06
+        },
+        {
+          "word": "cost",
+          "startSec": 38.06,
+          "endSec": 38.26
+        },
+        {
+          "word": "of",
+          "startSec": 38.26,
+          "endSec": 38.42
+        },
+        {
+          "word": "their",
+          "startSec": 38.42,
+          "endSec": 38.54
+        },
+        {
+          "word": "burlap",
+          "startSec": 38.54,
+          "endSec": 38.78
+        },
+        {
+          "word": "sacks.",
+          "startSec": 38.78,
+          "endSec": 39.08
+        },
+        {
+          "word": "Outraged",
+          "startSec": 39.58,
+          "endSec": 40.36
+        },
+        {
+          "word": "growers",
+          "startSec": 40.36,
+          "endSec": 40.6
+        },
+        {
+          "word": "pushed",
+          "startSec": 40.6,
+          "endSec": 40.88
+        },
+        {
+          "word": "Congress",
+          "startSec": 40.88,
+          "endSec": 41.16
+        },
+        {
+          "word": "to",
+          "startSec": 41.16,
+          "endSec": 41.42
+        },
+        {
+          "word": "erase",
+          "startSec": 41.42,
+          "endSec": 41.6
+        },
+        {
+          "word": "the",
+          "startSec": 41.6,
+          "endSec": 41.82
+        },
+        {
+          "word": "entire",
+          "startSec": 41.82,
+          "endSec": 42.14
+        },
+        {
+          "word": "market",
+          "startSec": 42.14,
+          "endSec": 42.52
+        },
+        {
+          "word": "nationwide",
+          "startSec": 42.52,
+          "endSec": 42.92
+        },
+        {
+          "word": "in",
+          "startSec": 42.92,
+          "endSec": 43.24
+        },
+        {
+          "word": "1958,",
+          "startSec": 43.24,
+          "endSec": 43.74
+        },
+        {
+          "word": "and",
+          "startSec": 43.74,
+          "endSec": 44.4
+        },
+        {
+          "word": "that's",
+          "startSec": 44.4,
+          "endSec": 44.72
+        },
+        {
+          "word": "why",
+          "startSec": 44.72,
+          "endSec": 45.1
+        }
+      ],
+      "brollDurationSec": 25.57
+    },
+    {
+      "id": "short2",
+      "compId": "Ep24Short2Vertical",
+      "title": "Why Movie Futures Are Banned With Onions",
+      "voSrc": "audio/ep24/vertical/ep24_short2_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "voDurationSec": 47.44,
+      "wpm": 179.7,
+      "durationFrames": 1446,
+      "durationSec": 48.2,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.44,
+      "maxBeatSec": 18.77,
+      "pauseWindowsSec": [
+        [
+          25.28,
+          25.8
+        ],
+        [
+          43.8,
+          44.3
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 229,
+          "durationFrames": 229,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 76
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 76,
+              "durationFrames": 77
+            },
+            {
+              "id": "b01_hook_s03",
+              "startFrame": 153,
+              "durationFrames": 76
+            }
+          ]
+        },
+        {
+          "id": "b02_two_banned_assets",
+          "role": "two_banned_assets",
+          "startFrame": 229,
+          "endFrame": 774,
+          "durationFrames": 545,
+          "subBeats": [
+            {
+              "id": "b02_two_banned_assets_s01",
+              "startFrame": 0,
+              "durationFrames": 82
+            },
+            {
+              "id": "b02_two_banned_assets_s02",
+              "startFrame": 82,
+              "durationFrames": 134
+            },
+            {
+              "id": "b02_two_banned_assets_s03",
+              "startFrame": 216,
+              "durationFrames": 82
+            },
+            {
+              "id": "b02_two_banned_assets_s04",
+              "startFrame": 298,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_two_banned_assets_s05",
+              "startFrame": 373,
+              "durationFrames": 81
+            },
+            {
+              "id": "b02_two_banned_assets_s06",
+              "startFrame": 454,
+              "durationFrames": 91
+            }
+          ]
+        },
+        {
+          "id": "b03_hollywood_twist",
+          "role": "hollywood_twist",
+          "startFrame": 774,
+          "endFrame": 1337,
+          "durationFrames": 563,
+          "subBeats": [
+            {
+              "id": "b03_hollywood_twist_s01",
+              "startFrame": 0,
+              "durationFrames": 80
+            },
+            {
+              "id": "b03_hollywood_twist_s02",
+              "startFrame": 80,
+              "durationFrames": 92
+            },
+            {
+              "id": "b03_hollywood_twist_s03",
+              "startFrame": 172,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_hollywood_twist_s04",
+              "startFrame": 247,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_hollywood_twist_s05",
+              "startFrame": 322,
+              "durationFrames": 80
+            },
+            {
+              "id": "b03_hollywood_twist_s06",
+              "startFrame": 402,
+              "durationFrames": 81
+            },
+            {
+              "id": "b03_hollywood_twist_s07",
+              "startFrame": 483,
+              "durationFrames": 80
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_payoff",
+          "role": "loop_payoff",
+          "startFrame": 1337,
+          "endFrame": 1446,
+          "durationFrames": 109,
+          "subBeats": [
+            {
+              "id": "b04_loop_payoff_s01",
+              "startFrame": 0,
+              "durationFrames": 109
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Why",
+          "startSec": 0.0,
+          "endSec": 0.16
+        },
+        {
+          "word": "can",
+          "startSec": 0.16,
+          "endSec": 0.34
+        },
+        {
+          "word": "a",
+          "startSec": 0.34,
+          "endSec": 0.42
+        },
+        {
+          "word": "1958",
+          "startSec": 0.42,
+          "endSec": 1.2
+        },
+        {
+          "word": "onion",
+          "startSec": 1.2,
+          "endSec": 1.72
+        },
+        {
+          "word": "ban",
+          "startSec": 1.72,
+          "endSec": 2.14
+        },
+        {
+          "word": "still",
+          "startSec": 2.14,
+          "endSec": 2.48
+        },
+        {
+          "word": "cost",
+          "startSec": 2.48,
+          "endSec": 2.82
+        },
+        {
+          "word": "you",
+          "startSec": 2.82,
+          "endSec": 3.04
+        },
+        {
+          "word": "up",
+          "startSec": 3.04,
+          "endSec": 3.12
+        },
+        {
+          "word": "to",
+          "startSec": 3.12,
+          "endSec": 3.24
+        },
+        {
+          "word": "$5,000",
+          "startSec": 3.24,
+          "endSec": 4.1
+        },
+        {
+          "word": "in",
+          "startSec": 4.1,
+          "endSec": 4.5
+        },
+        {
+          "word": "fines",
+          "startSec": 4.5,
+          "endSec": 4.7
+        },
+        {
+          "word": "if",
+          "startSec": 4.7,
+          "endSec": 4.94
+        },
+        {
+          "word": "you",
+          "startSec": 4.94,
+          "endSec": 5.0
+        },
+        {
+          "word": "trade",
+          "startSec": 5.0,
+          "endSec": 5.22
+        },
+        {
+          "word": "futures",
+          "startSec": 5.22,
+          "endSec": 5.5
+        },
+        {
+          "word": "on",
+          "startSec": 5.5,
+          "endSec": 5.82
+        },
+        {
+          "word": "Hollywood",
+          "startSec": 5.82,
+          "endSec": 6.12
+        },
+        {
+          "word": "box",
+          "startSec": 6.12,
+          "endSec": 6.4
+        },
+        {
+          "word": "office",
+          "startSec": 6.4,
+          "endSec": 6.8
+        },
+        {
+          "word": "receipts?",
+          "startSec": 6.8,
+          "endSec": 7.14
+        },
+        {
+          "word": "On",
+          "startSec": 7.64,
+          "endSec": 7.72
+        },
+        {
+          "word": "American",
+          "startSec": 7.72,
+          "endSec": 7.94
+        },
+        {
+          "word": "exchanges,",
+          "startSec": 7.94,
+          "endSec": 8.34
+        },
+        {
+          "word": "you",
+          "startSec": 8.7,
+          "endSec": 8.74
+        },
+        {
+          "word": "can",
+          "startSec": 8.72,
+          "endSec": 8.82
+        },
+        {
+          "word": "legally",
+          "startSec": 8.82,
+          "endSec": 8.98
+        },
+        {
+          "word": "trade",
+          "startSec": 8.98,
+          "endSec": 9.34
+        },
+        {
+          "word": "crude",
+          "startSec": 9.34,
+          "endSec": 9.64
+        },
+        {
+          "word": "oil,",
+          "startSec": 9.64,
+          "endSec": 9.98
+        },
+        {
+          "word": "cattle,",
+          "startSec": 10.18,
+          "endSec": 10.38
+        },
+        {
+          "word": "gold,",
+          "startSec": 10.92,
+          "endSec": 10.96
+        },
+        {
+          "word": "wheat,",
+          "startSec": 11.02,
+          "endSec": 11.1
+        },
+        {
+          "word": "and",
+          "startSec": 11.32,
+          "endSec": 11.36
+        },
+        {
+          "word": "even",
+          "startSec": 11.36,
+          "endSec": 11.56
+        },
+        {
+          "word": "the",
+          "startSec": 11.56,
+          "endSec": 11.7
+        },
+        {
+          "word": "weather.",
+          "startSec": 11.7,
+          "endSec": 12.02
+        },
+        {
+          "word": "Yet",
+          "startSec": 12.34,
+          "endSec": 12.52
+        },
+        {
+          "word": "federal",
+          "startSec": 12.52,
+          "endSec": 12.74
+        },
+        {
+          "word": "law",
+          "startSec": 12.74,
+          "endSec": 13.06
+        },
+        {
+          "word": "still",
+          "startSec": 13.06,
+          "endSec": 13.32
+        },
+        {
+          "word": "bans",
+          "startSec": 13.32,
+          "endSec": 13.54
+        },
+        {
+          "word": "exactly",
+          "startSec": 13.54,
+          "endSec": 14.02
+        },
+        {
+          "word": "two",
+          "startSec": 14.02,
+          "endSec": 14.42
+        },
+        {
+          "word": "markets:",
+          "startSec": 14.42,
+          "endSec": 14.82
+        },
+        {
+          "word": "onions",
+          "startSec": 15.3,
+          "endSec": 15.5
+        },
+        {
+          "word": "and",
+          "startSec": 16.1,
+          "endSec": 16.32
+        },
+        {
+          "word": "movie",
+          "startSec": 16.32,
+          "endSec": 16.7
+        },
+        {
+          "word": "box",
+          "startSec": 16.7,
+          "endSec": 16.98
+        },
+        {
+          "word": "office",
+          "startSec": 16.98,
+          "endSec": 17.28
+        },
+        {
+          "word": "receipts.",
+          "startSec": 17.28,
+          "endSec": 17.58
+        },
+        {
+          "word": "Congress",
+          "startSec": 18.06,
+          "endSec": 18.26
+        },
+        {
+          "word": "banned",
+          "startSec": 18.26,
+          "endSec": 18.56
+        },
+        {
+          "word": "onions",
+          "startSec": 18.56,
+          "endSec": 18.88
+        },
+        {
+          "word": "first",
+          "startSec": 18.88,
+          "endSec": 19.28
+        },
+        {
+          "word": "after",
+          "startSec": 19.28,
+          "endSec": 19.68
+        },
+        {
+          "word": "two",
+          "startSec": 19.68,
+          "endSec": 19.88
+        },
+        {
+          "word": "exchange",
+          "startSec": 19.88,
+          "endSec": 20.08
+        },
+        {
+          "word": "insiders",
+          "startSec": 20.08,
+          "endSec": 20.72
+        },
+        {
+          "word": "cornered",
+          "startSec": 20.72,
+          "endSec": 21.14
+        },
+        {
+          "word": "Chicago's",
+          "startSec": 21.14,
+          "endSec": 21.76
+        },
+        {
+          "word": "warehouses",
+          "startSec": 21.76,
+          "endSec": 21.9
+        },
+        {
+          "word": "and",
+          "startSec": 21.9,
+          "endSec": 22.54
+        },
+        {
+          "word": "crashed",
+          "startSec": 22.54,
+          "endSec": 22.78
+        },
+        {
+          "word": "prices",
+          "startSec": 22.78,
+          "endSec": 23.1
+        },
+        {
+          "word": "below",
+          "startSec": 23.1,
+          "endSec": 23.54
+        },
+        {
+          "word": "the",
+          "startSec": 23.54,
+          "endSec": 23.72
+        },
+        {
+          "word": "cost",
+          "startSec": 23.72,
+          "endSec": 23.94
+        },
+        {
+          "word": "of",
+          "startSec": 23.94,
+          "endSec": 24.16
+        },
+        {
+          "word": "an",
+          "startSec": 24.16,
+          "endSec": 24.26
+        },
+        {
+          "word": "empty",
+          "startSec": 24.26,
+          "endSec": 24.54
+        },
+        {
+          "word": "burlap",
+          "startSec": 24.54,
+          "endSec": 24.92
+        },
+        {
+          "word": "sack.",
+          "startSec": 24.92,
+          "endSec": 25.28
+        },
+        {
+          "word": "Then",
+          "startSec": 25.8,
+          "endSec": 26.48
+        },
+        {
+          "word": "in",
+          "startSec": 26.64,
+          "endSec": 26.7
+        },
+        {
+          "word": "2010,",
+          "startSec": 26.7,
+          "endSec": 27.14
+        },
+        {
+          "word": "federal",
+          "startSec": 27.14,
+          "endSec": 27.56
+        },
+        {
+          "word": "regulators",
+          "startSec": 27.56,
+          "endSec": 28.1
+        },
+        {
+          "word": "finally",
+          "startSec": 28.1,
+          "endSec": 28.46
+        },
+        {
+          "word": "approved",
+          "startSec": 28.46,
+          "endSec": 28.96
+        },
+        {
+          "word": "real-money",
+          "startSec": 28.96,
+          "endSec": 29.52
+        },
+        {
+          "word": "futures",
+          "startSec": 29.52,
+          "endSec": 29.82
+        },
+        {
+          "word": "on",
+          "startSec": 29.82,
+          "endSec": 30.04
+        },
+        {
+          "word": "opening-weekend",
+          "startSec": 30.04,
+          "endSec": 30.62
+        },
+        {
+          "word": "movie",
+          "startSec": 30.62,
+          "endSec": 31.0
+        },
+        {
+          "word": "ticket",
+          "startSec": 31.0,
+          "endSec": 31.24
+        },
+        {
+          "word": "sales.",
+          "startSec": 31.24,
+          "endSec": 31.52
+        },
+        {
+          "word": "Major",
+          "startSec": 32.02,
+          "endSec": 32.14
+        },
+        {
+          "word": "studios",
+          "startSec": 32.14,
+          "endSec": 32.52
+        },
+        {
+          "word": "hated",
+          "startSec": 32.52,
+          "endSec": 32.98
+        },
+        {
+          "word": "the",
+          "startSec": 32.98,
+          "endSec": 33.22
+        },
+        {
+          "word": "thought",
+          "startSec": 33.22,
+          "endSec": 33.4
+        },
+        {
+          "word": "of",
+          "startSec": 33.4,
+          "endSec": 33.54
+        },
+        {
+          "word": "Wall",
+          "startSec": 33.54,
+          "endSec": 33.7
+        },
+        {
+          "word": "Street",
+          "startSec": 33.7,
+          "endSec": 33.88
+        },
+        {
+          "word": "pricing",
+          "startSec": 33.88,
+          "endSec": 34.18
+        },
+        {
+          "word": "a",
+          "startSec": 34.18,
+          "endSec": 34.44
+        },
+        {
+          "word": "summer",
+          "startSec": 34.44,
+          "endSec": 34.64
+        },
+        {
+          "word": "flop",
+          "startSec": 34.64,
+          "endSec": 35.12
+        },
+        {
+          "word": "before",
+          "startSec": 35.12,
+          "endSec": 35.36
+        },
+        {
+          "word": "Friday",
+          "startSec": 35.36,
+          "endSec": 35.62
+        },
+        {
+          "word": "night.",
+          "startSec": 35.62,
+          "endSec": 35.88
+        },
+        {
+          "word": "Just",
+          "startSec": 36.32,
+          "endSec": 36.36
+        },
+        {
+          "word": "48",
+          "startSec": 36.34,
+          "endSec": 36.56
+        },
+        {
+          "word": "hours",
+          "startSec": 36.56,
+          "endSec": 36.9
+        },
+        {
+          "word": "after",
+          "startSec": 36.9,
+          "endSec": 37.14
+        },
+        {
+          "word": "Cantor",
+          "startSec": 37.14,
+          "endSec": 37.4
+        },
+        {
+          "word": "Exchange",
+          "startSec": 37.4,
+          "endSec": 37.924
+        },
+        {
+          "word": "won",
+          "startSec": 37.924,
+          "endSec": 38.12
+        },
+        {
+          "word": "approval,",
+          "startSec": 38.12,
+          "endSec": 38.54
+        },
+        {
+          "word": "studio",
+          "startSec": 38.86,
+          "endSec": 39.02
+        },
+        {
+          "word": "lobbying",
+          "startSec": 39.02,
+          "endSec": 39.6
+        },
+        {
+          "word": "got",
+          "startSec": 39.6,
+          "endSec": 39.72
+        },
+        {
+          "word": "House",
+          "startSec": 39.72,
+          "endSec": 39.92
+        },
+        {
+          "word": "lawmakers",
+          "startSec": 39.92,
+          "endSec": 40.34
+        },
+        {
+          "word": "to",
+          "startSec": 40.34,
+          "endSec": 40.68
+        },
+        {
+          "word": "tuck",
+          "startSec": 40.68,
+          "endSec": 40.9
+        },
+        {
+          "word": "movie",
+          "startSec": 40.9,
+          "endSec": 41.1
+        },
+        {
+          "word": "receipts",
+          "startSec": 41.1,
+          "endSec": 41.42
+        },
+        {
+          "word": "straight",
+          "startSec": 41.42,
+          "endSec": 41.94
+        },
+        {
+          "word": "into",
+          "startSec": 41.94,
+          "endSec": 42.32
+        },
+        {
+          "word": "the",
+          "startSec": 42.32,
+          "endSec": 42.46
+        },
+        {
+          "word": "Onion",
+          "startSec": 42.46,
+          "endSec": 42.78
+        },
+        {
+          "word": "Futures",
+          "startSec": 42.78,
+          "endSec": 43.36
+        },
+        {
+          "word": "Act!",
+          "startSec": 43.36,
+          "endSec": 43.52
+        },
+        {
+          "word": "So",
+          "startSec": 44.58,
+          "endSec": 44.62
+        },
+        {
+          "word": "next",
+          "startSec": 44.6,
+          "endSec": 44.7
+        },
+        {
+          "word": "time",
+          "startSec": 44.7,
+          "endSec": 44.94
+        },
+        {
+          "word": "you",
+          "startSec": 44.94,
+          "endSec": 45.06
+        },
+        {
+          "word": "buy",
+          "startSec": 45.06,
+          "endSec": 45.18
+        },
+        {
+          "word": "popcorn",
+          "startSec": 45.18,
+          "endSec": 45.44
+        },
+        {
+          "word": "at",
+          "startSec": 45.44,
+          "endSec": 45.68
+        },
+        {
+          "word": "your",
+          "startSec": 45.68,
+          "endSec": 45.74
+        },
+        {
+          "word": "local",
+          "startSec": 45.74,
+          "endSec": 45.92
+        },
+        {
+          "word": "theater,",
+          "startSec": 45.92,
+          "endSec": 46.24
+        },
+        {
+          "word": "ask",
+          "startSec": 46.62,
+          "endSec": 46.74
+        },
+        {
+          "word": "yourself:",
+          "startSec": 46.74,
+          "endSec": 47.06
+        }
+      ],
+      "brollDurationSec": 25.43
+    }
+  ]
+}

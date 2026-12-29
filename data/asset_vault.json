@@ -397,7 +397,7 @@
     {
       "path": "src/components/nbe/PropertyLeaseStackBoard.tsx",
       "episode": "ep23",
-      "verdict": "PROMOTE (Gate B R2 96/100 — TIED ALL-TIME GATE B RECORD, 15/15 R&D)",
+      "verdict": "PROMOTE (Gate B R2 96/100 \u2014 TIED ALL-TIME GATE B RECORD, 15/15 R&D)",
       "tags": [
         "real_estate",
         "franchise",
@@ -1684,6 +1684,14 @@
     {
       "id": "pixabay_223171",
       "reason": "EP23: German commercial plaza signage ('REWE', 'SCHUSTER & WALTHER')"
+    },
+    {
+      "id": "pixabay_197209",
+      "reason": "EP24 full-res zoom-screen: Spanish warehouse box printing ('Soluciones para distribuci\u00f3n') and Huawei logos."
+    },
+    {
+      "id": "pixabay_20910",
+      "reason": "EP24 full-res zoom-screen: German grocery store overhead sign ('Leergutr\u00fccknahme')."
     }
   ]
 }
