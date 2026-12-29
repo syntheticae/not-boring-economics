@@ -152,12 +152,20 @@ function buildEpisodeSheetCluster({ epCode, epCap, lastNo, meta = {}, finalDir, 
   const hasShort2File =
     !masterOnly && fs.existsSync(resolveEpisodeFile(epCode, `${epCap}_Short2_9x16.mp4`, safeFinalDir));
   const hasShortFiles = hasTeaser1File || hasShort1File || hasShort2File;
-  const title = meta.primaryTitle || `${epCode} Documentary`;
-  const thumbFile = meta.thumbnailFile || `${epCap}_Thumb_A.png`;
-  const desc = meta.facebookLongCaption || meta.youtubeDescription || "";
+  const title = meta.title || meta.primaryTitle || `${epCode} Documentary`;
+  const thumbFile = path.basename(String(meta.thumbnailFile || meta.thumbnailPath || `${epCap}_Thumb_A.png`));
+  const desc = meta.description || meta.facebookLongCaption || meta.youtubeDescription || "";
+  const vertList = Array.isArray(meta.verticals) ? meta.verticals : [];
+  const nonTeaserVerts = vertList.filter((v) => String(v?.id || "").toLowerCase() !== "teaser1");
+  const findVert = (id, idx) =>
+    vertList.find((v) => String(v?.id || "").toLowerCase() === id) || nonTeaserVerts[idx] || null;
+  const t1Vert = vertList.find((v) => String(v?.id || "").toLowerCase() === "teaser1") || null;
+  const s1Vert = findVert("short1", 0);
+  const s2Vert = findVert("short2", 1);
+  const vCaps = meta.verticalCaptions && typeof meta.verticalCaptions === "object" ? meta.verticalCaptions : {};
   const t = meta.productionTiming || null;
   const prodSuffix = t && Number.isFinite(Number(t.totalCycleMinutes)) ? ` Prod: ${Number(t.totalCycleMinutes).toFixed(1)}m.` : "";
-  const notes = `${meta.notes || "NBE v3 Master (-14 LUFS, YT 0 failed, EN SRT)."} ${prodSuffix}`.trim();
+  const notes = `${meta.notes || "NBE v5.4 Master (-14 LUFS, YT 0 failed, EN SRT)."} ${prodSuffix}`.trim();
 
   const rows = [
     [
@@ -172,7 +180,8 @@ function buildEpisodeSheetCluster({ epCode, epCap, lastNo, meta = {}, finalDir, 
       const t1Min = ffprobeDurationMin(resolveEpisodeFile(epCode, `${epCap}_Teaser1_9x16.mp4`, safeFinalDir), 42);
       rows.push([
         nextNo++, `${epCode}-T1`, `${epCap}_Teaser1_9x16.mp4`, "9:16 Funnel Teaser", t1Min,
-        "YT Shorts, IG & FB Reels", `${title} — Launch Teaser`, meta.facebookReelsCaption1 || "",
+        "YT Shorts, IG & FB Reels", t1Vert?.title || `${title} — Launch Teaser`,
+        t1Vert?.description || meta.facebookReelsCaption1 || vCaps.teaser1 || "",
         thumbFile, "Siap Upload", "Siap Upload", "", "Launch Funnel Teaser (link Related Video to Master).",
       ]);
     }
@@ -180,7 +189,8 @@ function buildEpisodeSheetCluster({ epCode, epCap, lastNo, meta = {}, finalDir, 
       const s1Min = ffprobeDurationMin(resolveEpisodeFile(epCode, `${epCap}_Short1_9x16.mp4`, safeFinalDir), 56);
       rows.push([
         nextNo++, `${epCode}-S1`, `${epCap}_Short1_9x16.mp4`, "9:16 Explainer Short", s1Min,
-        "YT Shorts, IG & FB Reels", meta.short1Title || `${title} — Short 1`, meta.short1Caption || "",
+        "YT Shorts, IG & FB Reels", s1Vert?.title || meta.short1Title || `${title} — Short 1`,
+        s1Vert?.description || meta.short1Caption || vCaps.short1 || "",
         thumbFile, "Siap Upload", "Siap Upload", "", "Standalone Explainer Short 1.",
       ]);
     }
@@ -188,7 +198,8 @@ function buildEpisodeSheetCluster({ epCode, epCap, lastNo, meta = {}, finalDir, 
       const s2Min = ffprobeDurationMin(resolveEpisodeFile(epCode, `${epCap}_Short2_9x16.mp4`, safeFinalDir), 51);
       rows.push([
         nextNo++, `${epCode}-S2`, `${epCap}_Short2_9x16.mp4`, "9:16 Explainer Short", s2Min,
-        "YT Shorts, IG & FB Reels", meta.short2Title || `${title} — Short 2`, meta.short2Caption || "",
+        "YT Shorts, IG & FB Reels", s2Vert?.title || meta.short2Title || `${title} — Short 2`,
+        s2Vert?.description || meta.short2Caption || vCaps.short2 || "",
         thumbFile, "Siap Upload", "Siap Upload", "", "Standalone Explainer Short 2.",
       ]);
     }
@@ -205,7 +216,7 @@ function buildTelemetryRow(epCode, meta) {
     epCode,
     pt.track || "16:9+9:16 Unified",
     dateStr,
-    pt.pipelineVersion || "v3.0",
+    pt.pipelineVersion || "v5.4",
     Number(pt.totalCycleMinutes),
     Number(pt.preProdMinutes || 0),
     Number(pt.cloudRenderMinutes || 0),

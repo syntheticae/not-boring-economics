@@ -23,7 +23,7 @@ import json
 import re
 import sys
 from pathlib import Path
-from typing import Any
+from typing import Any, Iterator, NamedTuple
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 
@@ -68,6 +68,8 @@ def _prev_completed_bgm_opener(ep_num: int) -> tuple[str | None, str | None]:
     except Exception:
         pass
     return None, None
+
+
 VISUAL_ANCHOR_RE = re.compile(
     r"(SplitFootageDesk|Diorama|DioramaEditorialLayer|Chart|MarkerSplitBar|MarkerFlowDiagram|Cutout|Receipt|Video|<Img\b|<svg\b|"
     r"EvidenceHighlightCard|DeskCameraCanvas|ComparisonScaleBoard|PriceTagFlipCompare|"
@@ -77,6 +79,222 @@ VISUAL_ANCHOR_RE = re.compile(
     r"EscalationBidLadder|DualPriceStickerTicker|MarketplaceFloatSiphonCard|CommodityBarterRateBoard|HotellingLineArena|RazorBladeLockInBoard|PositionalScarcityBoard|SeigniorageFloorLedger|PaperVsCashReconciler|AssetCapCeilingBoard|MatchingChainBoard|WaitlistAllocationLedger|PropertyLeaseStackBoard|DeliveryBottleneckTrapBoard|DigitalTollRegistryBoard|"
     r"ForensicMapCanvas|StagedMarkerLineChart|SplitFlapCounterNBE|VerticalForensicSlab|BrollStickerPopupNBE|BrollFloatingStatChartNBE|BrollRedMarkerSpotNBE)"
 )
+
+COMPACT_PRIMARY_EXHIBITS = frozenset({"ForensicStamp", "SplitFlapCounterNBE", "HeroMetricCard"})
+NON_FULL_HEIGHT_ANCHORS = frozenset({
+    "ForensicStamp",
+    "SplitFlapCounterNBE",
+    "HeroMetricCard",
+    "MarkerFlowDiagram",
+    "BrollStickerPopupNBE",
+    "BrollFloatingStatChartNBE",
+    "BrollRedMarkerSpotNBE",
+})
+LOWER_ANCHOR_RE = re.compile(r"<(?:LowerLedgerAnchor|CutoutSpecimenStrip|ThermalReceipt|VerticalEvidenceStrip)\b")
+ALL_CHART_TYPES_RE = re.compile(
+    r"<(MarkerChart|EditorialBarChart|MarkerLineChart|StagedMarkerLineChart|"
+    r"MarkerWaterfallChart|MarkerDonutChart|MarkerSplitBar|MarkerFlowDiagram|ForensicMapCanvas)\b"
+)
+ALT_CHART_TYPES_RE = re.compile(
+    r"<(EditorialBarChart|MarkerLineChart|StagedMarkerLineChart|"
+    r"MarkerWaterfallChart|MarkerDonutChart|MarkerSplitBar|MarkerFlowDiagram|ForensicMapCanvas)\b"
+)
+DARK_RED_TEXT_RE = re.compile(
+    r"(?<![A-Za-z0-9_])(?:color|noteColor|valueColor|textColor)\s*[:=]\s*\{?\s*"
+    r"(?:NBE_COLORS\.red|['\"]#[dD]7261[eE]['\"])\s*\}?"
+)
+LIGHT_CARD_BG_RE = re.compile(
+    r"backgroundColor\s*:\s*(?:NBE_COLORS\.(?:paper|cream)|NBE_SURFACES\.cream|"
+    r"['\"](?:#(?:fff(?:fff)?|fafaf7|fdfdfb|f7f6f2|f5f3ec|f2efe9|ffffff)|"
+    r"rgba\(\s*25\d\s*,\s*25\d\s*,\s*2[45]\d\s*,\s*(?:0?\.[89]\d*|1(?:\.0+)?)\s*\))['\"])",
+    re.I,
+)
+
+
+def _strip_ts_comments(code: str) -> str:
+    """Strip // and /* ... */ comments while preserving URLs (://) and exact line breaks."""
+    no_block = re.sub(r"/\*.*?\*/", lambda m: "\n" * m.group(0).count("\n"), code, flags=re.S)
+    return re.sub(r"(?<!:)//[^\n]*", "", no_block)
+
+
+class JsxTag(NamedTuple):
+    start: int
+    end: int
+    name: str
+    attrs: str
+    text: str
+    self_closing: bool
+
+
+class JsxElement(NamedTuple):
+    tag: JsxTag
+    body: str
+    end: int
+
+
+def _skip_quoted(code: str, idx: int) -> int:
+    """Advance past a single- or double-quoted string literal starting at idx."""
+    quote = code[idx]
+    n = len(code)
+    i = idx + 1
+    while i < n:
+        ch = code[i]
+        if ch == "\\":
+            i += 2
+            continue
+        if ch == quote:
+            return i + 1
+        i += 1
+    return n
+
+
+def _skip_template(code: str, idx: int) -> int:
+    """Advance past a template literal `...` (including nested ${...}) starting at idx."""
+    n = len(code)
+    i = idx + 1
+    while i < n:
+        ch = code[i]
+        if ch == "\\":
+            i += 2
+            continue
+        if ch == "`":
+            return i + 1
+        if ch == "$" and i + 1 < n and code[i + 1] == "{":
+            i += 2
+            depth = 1
+            while i < n and depth > 0:
+                c = code[i]
+                if c in ('"', "'"):
+                    i = _skip_quoted(code, i)
+                elif c == "`":
+                    i = _skip_template(code, i)
+                elif c == "/" and i + 1 < n and code[i + 1] == "/":
+                    nl = code.find("\n", i + 2)
+                    i = n if nl == -1 else nl + 1
+                elif c == "/" and i + 1 < n and code[i + 1] == "*":
+                    end_c = code.find("*/", i + 2)
+                    i = n if end_c == -1 else end_c + 2
+                elif c == "{":
+                    depth += 1
+                    i += 1
+                elif c == "}":
+                    depth -= 1
+                    i += 1
+                else:
+                    i += 1
+            continue
+        i += 1
+    return n
+
+
+def _iter_jsx_tags(code: str, tag_re: re.Pattern[str]) -> Iterator[JsxTag]:
+    """Quote- and brace-aware JSX opening-tag scanner.
+
+    Properly skips string literals ("...", '...', `...`), comments, and balanced {...}
+    expressions (including arrow functions `=>` and ASCII `->` inside strings) so
+    <*Diorama ...> and <RedPenWrap ...> never terminate prematurely on `>`.
+    """
+    n = len(code)
+    for m in tag_re.finditer(code):
+        start = m.start()
+        if start > 0 and (code[start - 1].isalnum() or code[start - 1] in "_$"):
+            continue
+        i = m.end()
+        if i >= n or code[i] not in (" ", "\t", "\r", "\n", ">", "/"):
+            continue
+        tag_name = m.group(0).lstrip("<").strip()
+        brace_depth = 0
+        while i < n:
+            ch = code[i]
+            if ch in ('"', "'"):
+                i = _skip_quoted(code, i)
+            elif ch == "`":
+                i = _skip_template(code, i)
+            elif ch == "/" and i + 1 < n and code[i + 1] == "/":
+                nl = code.find("\n", i + 2)
+                i = n if nl == -1 else nl + 1
+            elif ch == "/" and i + 1 < n and code[i + 1] == "*":
+                end_c = code.find("*/", i + 2)
+                i = n if end_c == -1 else end_c + 2
+            elif ch == "{":
+                brace_depth += 1
+                i += 1
+            elif ch == "}":
+                if brace_depth > 0:
+                    brace_depth -= 1
+                i += 1
+            elif ch == ">" and brace_depth == 0:
+                end = i + 1
+                raw_inner = code[m.end():i]
+                stripped = raw_inner.rstrip()
+                self_closing = stripped.endswith("/")
+                attrs = stripped[:-1] if self_closing else raw_inner
+                yield JsxTag(
+                    start=start,
+                    end=end,
+                    name=tag_name,
+                    attrs=attrs,
+                    text=code[start:end],
+                    self_closing=self_closing,
+                )
+                break
+            else:
+                i += 1
+
+
+def _iter_jsx_elements(code: str, tag_re: re.Pattern[str]) -> Iterator[JsxElement]:
+    """Yield matched JSX elements (opening tag + body + closing position) using _iter_jsx_tags."""
+    for tag in _iter_jsx_tags(code, tag_re):
+        if tag.self_closing:
+            yield JsxElement(tag=tag, body="", end=tag.end)
+            continue
+        same_open_re = re.compile(rf"<{re.escape(tag.name)}\b")
+        close_re = re.compile(rf"</{re.escape(tag.name)}\s*>")
+        events: list[tuple[int, int, str]] = []
+        for nested in _iter_jsx_tags(code[tag.end:], same_open_re):
+            if not nested.self_closing:
+                events.append((tag.end + nested.start, tag.end + nested.end, "open"))
+        for cm in close_re.finditer(code, tag.end):
+            events.append((cm.start(), cm.end(), "close"))
+        events.sort(key=lambda e: e[0])
+        depth = 1
+        close_start = len(code)
+        close_end = len(code)
+        for ev_start, ev_end, kind in events:
+            if kind == "open":
+                depth += 1
+            else:
+                depth -= 1
+                if depth == 0:
+                    close_start = ev_start
+                    close_end = ev_end
+                    break
+        yield JsxElement(tag=tag, body=code[tag.end:close_start], end=close_end)
+
+
+def _strip_light_card_divs(body: str) -> str:
+    """Replace nested light-paper card <div> subtrees with spaces (preserving newlines) for ink contrast checks."""
+    spans: list[tuple[int, int]] = []
+    for elem in _iter_jsx_elements(body, re.compile(r"<div\b")):
+        if LIGHT_CARD_BG_RE.search(elem.tag.attrs):
+            spans.append((elem.tag.start, elem.end))
+    if not spans:
+        return body
+    spans.sort()
+    merged: list[tuple[int, int]] = []
+    for s, e in spans:
+        if merged and s <= merged[-1][1]:
+            merged[-1] = (merged[-1][0], max(merged[-1][1], e))
+        else:
+            merged.append((s, e))
+    parts: list[str] = []
+    cursor = 0
+    for s, e in merged:
+        parts.append(body[cursor:s])
+        parts.append("\n" * body[s:e].count("\n"))
+        cursor = e
+    parts.append(body[cursor:])
+    return "".join(parts)
 
 
 def load_vault_bans() -> tuple[set[str], set[str]]:
@@ -102,26 +320,24 @@ def load_vault_bans() -> tuple[set[str], set[str]]:
 
 
 def _enclosing_sequence_window(code: str, pos: int) -> str:
-    """Return enclosing <Sequence ...>...</Sequence> block around pos, else +-90 lines."""
-    seq_open = list(re.finditer(r"<Sequence\b", code[:pos]))
-    if seq_open:
-        start = seq_open[-1].start()
-        depth = 0
-        for m in re.finditer(r"<Sequence\b|</Sequence>", code[start:]):
-            if m.group(0) == "</Sequence>":
-                depth -= 1
-                if depth <= 0:
-                    end = start + m.end()
-                    if end >= pos:
-                        return code[start:end]
-                    break
-            else:
-                depth += 1
+    """Return innermost enclosing <Sequence ...>...</Sequence> block around pos, else +-90 lines."""
+    best: str | None = None
+    best_span = len(code) + 1
+    for elem in _iter_jsx_elements(code, re.compile(r"<Sequence\b")):
+        if elem.tag.start <= pos <= elem.end:
+            span = elem.end - elem.tag.start
+            if span < best_span:
+                best_span = span
+                best = code[elem.tag.start:elem.end]
+    if best is not None:
+        return best
     lines = code.splitlines()
     lineno = code[:pos].count("\n")
     lo = max(0, lineno - 90)
     hi = min(len(lines), lineno + 91)
     return "\n".join(lines[lo:hi])
+
+
 ADVICE_PATTERNS = (
     r"\bbuy this stock\b",
     r"\binvest in this\b",
@@ -170,7 +386,6 @@ def lint_pre_tts(ep: str, errors: list[str], warnings: list[str]) -> None:
     spoken_errors_active = ep_num >= 12
 
     text_blobs: list[tuple[str, str]] = []
-    chapter_narration_parts: list[str] = []
     if full_script.exists():
         txt = full_script.read_text(encoding="utf-8", errors="ignore")
         text_blobs.append((f"data/{ep}_full_script.md", txt))
@@ -198,7 +413,6 @@ def lint_pre_tts(ep: str, errors: list[str], warnings: list[str]) -> None:
             clean_body = re.sub(r"\[\[[^\]]+\]\]", "", body).strip()
             if clean_body:
                 text_blobs.append((f"{ep}:{ch.get('id')}", clean_body))
-                chapter_narration_parts.append(clean_body)
         if ep_num >= 21 and ch_bgms:
             uniq_bgms = sorted(set(ch_bgms))
             if ep_num >= 23 and len(uniq_bgms) > 1:
@@ -236,10 +450,7 @@ def lint_pre_tts(ep: str, errors: list[str], warnings: list[str]) -> None:
             body = " ".join(str(p) for p in vparts if p) if vparts else str(item.get("narration") or item.get("script") or "")
             clean_v = re.sub(r"\[\[[^\]]+\]\]", "", body).strip()
             if clean_v:
-                wc = len(clean_v.split())
                 text_blobs.append((f"{ep}:vertical:{item.get('id')}", clean_v))
-                if wc < 85 or wc > 190:
-                    warnings.append(f"Vertical {item.get('id')} word count {wc} outside 100-175 target")
 
     for src, txt in text_blobs:
         low = txt.lower()
@@ -247,40 +458,8 @@ def lint_pre_tts(ep: str, errors: list[str], warnings: list[str]) -> None:
             if re.search(pat, low):
                 errors.append(f"Financial-advice trigger '{pat}' found in {src}")
 
-    # Spoken-Ear Readability & Selective Humanizer Gate (warn <= ep11, hard errors ep12+)
-    joined = " ".join(chapter_narration_parts).strip()
-    if joined:
-        sents = [s.strip() for s in re.split(r"(?<=[.!?])\s+", joined) if s.strip()]
-        wc_list = [len(s.split()) for s in sents]
-        avg_w = sum(wc_list) / max(1, len(wc_list))
-        pct_gt25 = 100.0 * sum(1 for w in wc_list if w > 25) / max(1, len(wc_list))
-        em_dashes = joined.count("\u2014") + joined.count(" -- ")
-        contr = len(re.findall(r"\b(don't|doesn't|didn't|won't|wouldn't|can't|couldn't|isn't|aren't|wasn't|weren't|it's|that's|here's|there's|you're|we're|they're)\b", joined, re.I))
-        uncontr = len(re.findall(r"\b(do not|does not|did not|will not|would not|cannot|could not|is not|are not|was not|were not|it is|that is|here is|there is|you are|we are|they are)\b", joined, re.I))
-        contr_rate = 100.0 * contr / max(1, contr + uncontr)
-        first60 = " ".join(joined.split()[:60])
-        nums_first60 = len(re.findall(r"(\$\d[\d,\.]*|\b\d[\d,\.]*%?\b|\b(?:billion|million|trillion|thousand|hundred|percent)\b)", first60, re.I))
-        stock_hits = re.findall(r"\b(delve|tapestry|fundamentally|at its core|underscores?|testament|pivotal|here is the part|slam open|pause and compare)\b", joined, re.I)
-
-        if avg_w > 22.0:
-            (errors if spoken_errors_active else warnings).append(f"Spoken-Ear: avg sentence length {avg_w:.1f}w > 22.0w max (target 12-18w)")
-        elif avg_w > 19.0:
-            warnings.append(f"Spoken-Ear: avg sentence length {avg_w:.1f}w above 19.0w target (aim 12-18w)")
-        if pct_gt25 > 25.0:
-            warnings.append(f"Spoken-Ear: {pct_gt25:.1f}% of sentences exceed 25 words (target <= 20%)")
-        if em_dashes > 10:
-            (errors if spoken_errors_active else warnings).append(f"Spoken-Ear: {em_dashes} em-dashes > 10 max (target <= 6/ep)")
-        elif em_dashes > 6:
-            warnings.append(f"Spoken-Ear: {em_dashes} em-dashes above 6/ep target")
-        if (contr + uncontr) >= 6 and contr_rate < 40.0:
-            warnings.append(f"Spoken-Ear: contraction rate {contr_rate:.0f}% ({contr}/{contr + uncontr}) < 40% (target >= 60% for Puck)")
-        if nums_first60 > 4:
-            (errors if spoken_errors_active else warnings).append(f"Spoken-Ear: {nums_first60} number tokens in first 60 words > 4 max (hook before number wall)")
-        if len(stock_hits) >= 2:
-            warnings.append(f"Spoken-Ear: {len(stock_hits)} stock AI phrase(s) detected: {sorted({h.lower() for h in stock_hits})}")
-
-    # NBE v5.1 Comprehensive Script Craft Gate (hookscore >= 65 on Ch01+Shorts, spoken-word number wall,
-    # direct 'you' coverage, Shorts promo outro ban). Strict on EP21+, warn-only on <= EP20.
+    # Single source of truth for Spoken-Ear, Number-Wall, HookScore, Shorts hygiene & TTS hazards:
+    # delegate directly to scripts/audit_script_craft.py so pre_flight_lint and audit_script_craft never diverge.
     try:
         sys.path.insert(0, str(ROOT_DIR / "scripts"))
         import audit_script_craft as craft_mod  # noqa: E402
@@ -289,7 +468,61 @@ def lint_pre_tts(ep: str, errors: list[str], warnings: list[str]) -> None:
         errors.extend(c_errs)
         warnings.extend(c_warns)
     except Exception as exc:
-        warnings.append(f"ScriptCraft audit skipped: {exc}")
+        errors.append(f"ScriptCraft audit failed to run: {exc}")
+
+
+def _collect_editorial_bar_display_values(code: str, tag: JsxTag) -> list[str]:
+    """Extract displayValue string literals from an <EditorialBarChart> tag (inline or hoisted const rows)."""
+    vals = [
+        m.group(1) if m.group(1) is not None else m.group(2)
+        for m in re.finditer(r'displayValue\s*:\s*(?:"([^"]*)"|\'([^\']*)\')', tag.attrs)
+    ]
+    if vals:
+        return vals
+    rm = re.search(r"\brows\s*=\s*\{\s*([A-Za-z_][A-Za-z0-9_]*)\s*\}", tag.attrs)
+    if not rm:
+        return vals
+    ident = rm.group(1)
+    cm = re.search(rf"\bconst\s+{re.escape(ident)}\b[^=]*=\s*\[", code)
+    if not cm:
+        return vals
+    i = cm.end()
+    depth = 1
+    n = len(code)
+    while i < n and depth > 0:
+        ch = code[i]
+        if ch in ('"', "'"):
+            i = _skip_quoted(code, i)
+        elif ch == "`":
+            i = _skip_template(code, i)
+        elif ch == "[":
+            depth += 1
+            i += 1
+        elif ch == "]":
+            depth -= 1
+            i += 1
+        else:
+            i += 1
+    arr_body = code[cm.end():max(cm.end(), i - 1)]
+    return [
+        m.group(1) if m.group(1) is not None else m.group(2)
+        for m in re.finditer(r'displayValue\s*:\s*(?:"([^"]*)"|\'([^\']*)\')', arr_body)
+    ]
+
+
+def _strip_source_badge_tags(body: str) -> str:
+    """Remove <SourceBadge .../> tags so a tiny citation pill does not mask an empty lower half."""
+    spans = [(t.start, t.end) for t in _iter_jsx_tags(body, re.compile(r"<SourceBadge\b"))]
+    if not spans:
+        return body
+    parts: list[str] = []
+    cursor = 0
+    for s, e in spans:
+        parts.append(body[cursor:s])
+        parts.append(" ")
+        cursor = e
+    parts.append(body[cursor:])
+    return "".join(parts)
 
 
 def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
@@ -300,14 +533,16 @@ def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
         errors.append(f"Episode source directory missing: src/episodes/{ep}")
         return
 
+    ep_match = re.match(r"ep(\d+)$", ep)
+    ep_num = int(ep_match.group(1)) if ep_match else 0
+
     tsx_files = sorted(ep_dir.rglob("*.tsx"))
     for fp in tsx_files:
         rel = fp.relative_to(ROOT_DIR).as_posix()
         txt = fp.read_text(encoding="utf-8", errors="ignore")
 
         # 1. Banned B-roll clips & pixabay IDs (ignore comments!)
-        code_no_comments = re.sub(r"//.*", "", txt)
-        code_no_comments = re.sub(r"/\*.*?\*/", "", code_no_comments, flags=re.S)
+        code_no_comments = _strip_ts_comments(txt)
         for clip in sorted(banned_clips):
             if clip in code_no_comments:
                 msg = f"Banned clip '{clip}' referenced in {rel}"
@@ -327,8 +562,8 @@ def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
         # 3. Vertical checks
         is_vertical = "verticals" in fp.parts
         if is_vertical:
-            for m in re.finditer(r"<ForensicStamp\b[^>]*>", code_no_comments, re.S):
-                wm = re.search(r"width=\{(\d+)\}", m.group(0))
+            for tag in _iter_jsx_tags(code_no_comments, re.compile(r"<ForensicStamp\b")):
+                wm = re.search(r"\bwidth\s*=\s*\{\s*(\d+)\s*\}", tag.attrs)
                 if wm and int(wm.group(1)) > 680:
                     errors.append(f"ForensicStamp width={wm.group(1)} > 680px in 9:16 {rel}")
 
@@ -348,9 +583,7 @@ def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
             if words and ("startSec" not in words[0] or "endSec" not in words[0]):
                 errors.append(f"Timeline {tl_path.name} chapter {ch.get('id')} uses legacy word keys (require startSec/endSec)")
 
-    # 5. Visual Craft v4 diversity warnings & EP05+ 2D gold / bare-card / RedPen / B-roll gates
-    ep_match = re.match(r"ep(\d+)$", ep)
-    ep_num = int(ep_match.group(1)) if ep_match else 0
+    # 5. Visual Craft v4/v5.4 diversity & static craft gates
     if ep_num >= 5 and tsx_files:
         shared_dir = ROOT_DIR / "src" / "components" / "nbe"
         if shared_dir.exists():
@@ -362,6 +595,8 @@ def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
                 for lineno, ln in enumerate(sfp.read_text(encoding="utf-8", errors="ignore").splitlines(), start=1):
                     if re.search(r"#(ffd43b|f5b800)\b", ln, re.I) and "highlightColor" not in ln:
                         errors.append(f"2D gold token prohibited in shared NBE component ({srel}:{lineno}): {ln.strip()[:80]}")
+        combined_clean_parts: list[str] = []
+        chapter_broll_usage: dict[int, tuple[str, list[str]]] = {}
         for fp in tsx_files:
             rel = fp.relative_to(ROOT_DIR).as_posix()
             raw_text = fp.read_text(encoding="utf-8", errors="ignore")
@@ -372,33 +607,37 @@ def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
                         errors.append(f"2D gold token prohibited in EP05+ ({rel}:{lineno}): {ln.strip()[:80]}")
                     if ep_num >= 16 and re.search(r'highlightColor\s*[:=]\s*["\']yellow["\']', ln):
                         errors.append(f"Yellow EvidenceHighlightCard wash prohibited in EP16+ (use highlightColor='red') at {rel}:{lineno}")
-            code_clean = re.sub(r"/\*.*?\*/", "", re.sub(r"//.*", "", raw_text), flags=re.S)
-            if "chapters" in fp.parts or "verticals" in fp.parts:
+            code_clean = _strip_ts_comments(raw_text)
+            combined_clean_parts.append(code_clean)
+            is_chapter = "chapters" in fp.parts
+            is_vertical = "verticals" in fp.parts
+            if is_chapter or is_vertical:
                 if not re.search(r"export\s+const\s+brollDurationFrames\s*=\s*\d+\s*;", raw_text):
                     warnings.append(f"Missing bare-integer 'export const brollDurationFrames = <INT>;' in {rel}")
                 # Catch bare <HeroMetricCard beats with zero accompanying visual anchor
-                for hm in re.finditer(r"<HeroMetricCard\b", code_clean):
-                    win = _enclosing_sequence_window(code_clean, hm.start())
+                for hm in _iter_jsx_tags(code_clean, re.compile(r"<HeroMetricCard\b")):
+                    win = _enclosing_sequence_window(code_clean, hm.start)
                     if not VISUAL_ANCHOR_RE.search(win):
-                        ln_no = code_clean[: hm.start()].count("\n") + 1
+                        ln_no = code_clean[: hm.start].count("\n") + 1
                         errors.append(f"Bare HeroMetricCard beat (no visual anchor in enclosing Sequence/beat) at {rel}:{ln_no}")
             # Catch tight <RedPenWrap padY={<8}> causing stroke-over-text clipping (skip intentional x-strike)
-            for rp in re.finditer(r"<RedPenWrap\b[^>]*>", code_clean, re.S):
-                tag_src = rp.group(0)
-                if re.search(r'mode\s*=\s*["\']x-strike["\']', tag_src):
+            for rp in _iter_jsx_tags(code_clean, re.compile(r"<RedPenWrap\b")):
+                if re.search(r'mode\s*=\s*["\']x-strike["\']', rp.attrs):
                     continue
-                pm = re.search(r"\bpadY=\{(\d+)\}", tag_src)
+                pm = re.search(r"\bpadY\s*=\s*\{\s*(\d+)\s*\}", rp.attrs)
                 if pm and int(pm.group(1)) < 8:
                     pv = int(pm.group(1))
-                    ln_no = code_clean[: rp.start()].count("\n") + 1
+                    ln_no = code_clean[: rp.start].count("\n") + 1
                     msg = f"RedPenWrap padY={pv} < 8 (risk of stroke-over-text clip) at {rel}:{ln_no}"
                     if ep_num >= 7:
                         errors.append(msg)
                     else:
                         warnings.append(f"[legacy-{ep}] {msg}")
             # Catch multi-word / long-string <RedPenWrap mode="circle"> (use underline/highlighter instead; 0 false positives on dynamic {expr})
-            for rpm in re.finditer(r"<RedPenWrap\b([^>]*)>(.*?)</RedPenWrap>", code_clean, re.S):
-                attrs, inner = rpm.group(1), rpm.group(2)
+            for rpm in _iter_jsx_elements(code_clean, re.compile(r"<RedPenWrap\b")):
+                if rpm.tag.self_closing:
+                    continue
+                attrs, inner = rpm.tag.attrs, rpm.body
                 mode_m = re.search(r'\bmode\s*=\s*["\']([^"\']+)["\']', attrs)
                 mode_val = mode_m.group(1).strip().lower() if mode_m else "circle"
                 if mode_val != "circle":
@@ -411,7 +650,7 @@ def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
                     continue
                 word_cnt = len(re.findall(r"[A-Za-z]{2,}", literal))
                 if len(literal) > 18 or word_cnt >= 3:
-                    ln_no = code_clean[: rpm.start()].count("\n") + 1
+                    ln_no = code_clean[: rpm.tag.start].count("\n") + 1
                     msg = (
                         f"RedPenWrap mode='circle' wraps long/multi-word text "
                         f"({len(literal)} chars, {word_cnt} words: '{literal[:32]}') at {rel}:{ln_no} "
@@ -421,10 +660,184 @@ def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
                         errors.append(msg)
                     else:
                         warnings.append(f"[legacy-{ep}] {msg}")
-        combined_code = "\n".join(fp.read_text(encoding="utf-8", errors="ignore") for fp in tsx_files)
+
+            # EditorialBarChart right-label length guard (WARN > 14c / > 10c 9:16; ERROR > 20c / > 14c 9:16 on EP26+)
+            warn_lim = 10 if is_vertical else 14
+            err_lim = 14 if is_vertical else 20
+            for ebc in _iter_jsx_tags(code_clean, re.compile(r"<EditorialBarChart\b")):
+                ln_no = code_clean[: ebc.start].count("\n") + 1
+                for dv in _collect_editorial_bar_display_values(code_clean, ebc):
+                    dv_len = len(dv)
+                    if dv_len > err_lim:
+                        msg = (
+                            f"EditorialBarChart displayValue '{dv}' ({dv_len} chars > {err_lim} cap in "
+                            f"{'9:16' if is_vertical else '16:9'}) risks right-edge clip at {rel}:{ln_no}"
+                        )
+                        (errors if ep_num >= 26 else warnings).append(msg)
+                    elif dv_len > warn_lim:
+                        warnings.append(
+                            f"EditorialBarChart displayValue '{dv}' ({dv_len} chars > {warn_lim} target in "
+                            f"{'9:16' if is_vertical else '16:9'}) at {rel}:{ln_no}"
+                        )
+
+            # EP26+ v5.4 Dark-surface contrast, empty lower-half, early-frame & layout collision guards
+            if ep_num >= 26:
+                # Dark-surface contrast guard: hardcoded NBE_COLORS.red / #D7261E text directly inside <GraphPaperDesk surface="ink">
+                for desk in _iter_jsx_elements(code_clean, re.compile(r"<GraphPaperDesk\b")):
+                    if not re.search(r'\bsurface\s*=\s*(?:\{\s*)?["\']ink["\']', desk.tag.attrs):
+                        continue
+                    dark_direct = _strip_light_card_divs(desk.body)
+                    for rm in DARK_RED_TEXT_RE.finditer(dark_direct):
+                        ln_no = code_clean[: desk.tag.end + rm.start()].count("\n") + 1
+                        errors.append(
+                            f"NBE v5.4 dark-surface contrast: hardcoded red text ({rm.group(0).strip()}) "
+                            f"directly inside <GraphPaperDesk surface='ink'> at {rel}:{ln_no} "
+                            "— use NBE_SURFACES.ink.accentText / #FF625B / #FF524A"
+                        )
+
+                # Empty lower-half static detector
+                if is_chapter:
+                    for seq in _iter_jsx_elements(code_clean, re.compile(r"<Sequence\b")):
+                        if re.search(r"<Sequence\b", seq.body):
+                            continue
+                        if not re.search(r"<GraphPaperDesk\b", seq.body):
+                            continue
+                        has_compact_primary = any(
+                            re.search(rf"<{name}\b", seq.body) for name in COMPACT_PRIMARY_EXHIBITS
+                        )
+                        has_tall_flow = False
+                        for mf in _iter_jsx_tags(seq.body, re.compile(r"<MarkerFlowDiagram\b")):
+                            hm = re.search(r"\bheight\s*=\s*\{\s*(\d+)\s*\}", mf.attrs)
+                            if hm and int(hm.group(1)) <= 560:
+                                has_compact_primary = True
+                            else:
+                                has_tall_flow = True
+                        if not has_compact_primary:
+                            continue
+                        has_full_height = has_tall_flow
+                        if not has_full_height:
+                            for comp_m in re.finditer(r"<([A-Z][A-Za-z0-9_]*)\b", seq.body):
+                                cname = comp_m.group(1)
+                                if cname in NON_FULL_HEIGHT_ANCHORS:
+                                    continue
+                                if VISUAL_ANCHOR_RE.search(cname):
+                                    has_full_height = True
+                                    break
+                        has_lower_anchor = bool(LOWER_ANCHOR_RE.search(seq.body))
+                        if not has_lower_anchor:
+                            body_no_sb = _strip_source_badge_tags(seq.body)
+                            for bm in re.finditer(r"\bbottom\s*(?::\s*(\d+)\b|=\s*\{\s*(\d+)\s*\})", body_no_sb):
+                                bval = int(bm.group(1) or bm.group(2))
+                                if 0 <= bval <= 220:
+                                    has_lower_anchor = True
+                                    break
+                        if not has_full_height and not has_lower_anchor:
+                            ln_no = code_clean[: seq.tag.start].count("\n") + 1
+                            errors.append(
+                                f"NBE v5.4 empty lower-half: compact exhibit in <GraphPaperDesk> Sequence lacks "
+                                f"full-height exhibit or lower anchor (LowerLedgerAnchor/CutoutSpecimenStrip/ThermalReceipt/bottom<=220) at {rel}:{ln_no}"
+                            )
+
+                if is_vertical:
+                    for slab in _iter_jsx_elements(code_clean, re.compile(r"<VerticalForensicSlab\b")):
+                        has_bc = bool(re.search(r"\bbottomCallout\s*=", slab.tag.attrs))
+                        has_kids = (not slab.tag.self_closing) and bool(slab.body.strip())
+                        if not has_bc and not has_kids:
+                            ln_no = code_clean[: slab.tag.start].count("\n") + 1
+                            errors.append(
+                                f"NBE v5.4 empty lower-half (9:16): <VerticalForensicSlab> omits both bottomCallout and children at {rel}:{ln_no}"
+                            )
+
+                # Early-frame & layout collision guards
+                for tr in _iter_jsx_tags(code_clean, re.compile(r"<ThermalReceipt\b")):
+                    pm = re.search(r"\bprintStartFrame\s*=\s*\{\s*(-?\d+)\s*\}", tr.attrs)
+                    if pm and int(pm.group(1)) >= 0:
+                        ln_no = code_clean[: tr.start].count("\n") + 1
+                        errors.append(
+                            f"NBE v5.4 early-frame guard: <ThermalReceipt printStartFrame={{{pm.group(1)}}}> >= 0 "
+                            f"(omit or pass negative frame e.g. -18) at {rel}:{ln_no}"
+                        )
+                for vfs in _iter_jsx_tags(code_clean, re.compile(r"<VerticalForensicSlab\b")):
+                    rm = re.search(r"\brevealStartFrame\s*=\s*\{\s*(-?\d+)\s*\}", vfs.attrs)
+                    if rm and int(rm.group(1)) > 0:
+                        ln_no = code_clean[: vfs.start].count("\n") + 1
+                        errors.append(
+                            f"NBE v5.4 early-frame guard: <VerticalForensicSlab revealStartFrame={{{rm.group(1)}}}> > 0 "
+                            f"(omit or pass <= 0) at {rel}:{ln_no}"
+                        )
+                for sfd in _iter_jsx_elements(code_clean, re.compile(r"<SplitFootageDesk\b")):
+                    if not re.search(r"\bbadgeSub\s*=", sfd.tag.attrs):
+                        continue
+                    for cpt in _iter_jsx_tags(sfd.body, re.compile(r"<ContrastPenTag\b")):
+                        if re.search(r"\bleft\s*[:=]", cpt.attrs) and re.search(r"\bbottom\s*[:=]", cpt.attrs):
+                            ln_no = code_clean[: sfd.tag.end + cpt.start].count("\n") + 1
+                            errors.append(
+                                f"NBE v5.4 layout collision: <SplitFootageDesk badgeSub=...> collides with bottom-left <ContrastPenTag> at {rel}:{ln_no}"
+                            )
+                for cs in _iter_jsx_tags(code_clean, re.compile(r"<CutoutStage\b")):
+                    if re.search(r'\bmode\s*=\s*(?:\{\s*)?["\']callout-pin["\']', cs.attrs):
+                        for ym in re.finditer(r"\bnoteY\s*:\s*(-?\d+)", cs.attrs):
+                            if int(ym.group(1)) < 185:
+                                ln_no = code_clean[: cs.start].count("\n") + 1
+                                errors.append(
+                                    f"NBE v5.4 layout collision: <CutoutStage mode='callout-pin'> noteY={ym.group(1)} < 185 "
+                                    f"(collides with SafeKicker) at {rel}:{ln_no}"
+                                )
+                    if re.search(r'\bmode\s*=\s*(?:\{\s*)?["\']z-depth-sandwich["\']', cs.attrs):
+                        win = _enclosing_sequence_window(code_clean, cs.start)
+                        if re.search(r"<EvidenceHighlightCard\b", win):
+                            ln_no = code_clean[: cs.start].count("\n") + 1
+                            errors.append(
+                                f"NBE v5.4 layout collision: <CutoutStage mode='z-depth-sandwich'> coexists with <EvidenceHighlightCard> at {rel}:{ln_no}"
+                            )
+
+            # Collect chapter B-roll clip refs for EP26+ diversity guard
+            if is_chapter:
+                ch_m = re.search(r"ch(\d+)", fp.stem, re.I)
+                if ch_m:
+                    ch_idx = int(ch_m.group(1))
+                    ch_clips = re.findall(r"""["'](?:[^"']*/)?broll/([A-Za-z0-9_.-]+\.mp4)["']""", code_clean)
+                    chapter_broll_usage[ch_idx] = (rel, ch_clips)
+
+        # B-roll chapter diversity guard (EP26+)
+        if ep_num >= 26 and chapter_broll_usage:
+            sorted_chs = sorted(chapter_broll_usage)
+            clip_to_chs: dict[str, list[int]] = {}
+            for ch_idx in sorted_chs:
+                ch_rel, ch_clips = chapter_broll_usage[ch_idx]
+                counts: dict[str, int] = {}
+                for c in ch_clips:
+                    counts[c] = counts.get(c, 0) + 1
+                dups = sorted(c for c, cnt in counts.items() if cnt > 1)
+                if dups:
+                    errors.append(f"NBE v5.4 B-roll diversity: within-chapter duplicate B-roll clip(s) {dups} in {ch_rel}")
+                for c in sorted(counts):
+                    clip_to_chs.setdefault(c, []).append(ch_idx)
+            for idx in range(len(sorted_chs) - 1):
+                c_a, c_b = sorted_chs[idx], sorted_chs[idx + 1]
+                if c_b == c_a + 1:
+                    overlap = sorted(set(chapter_broll_usage[c_a][1]) & set(chapter_broll_usage[c_b][1]))
+                    if overlap:
+                        errors.append(
+                            f"NBE v5.4 B-roll diversity: adjacent-chapter overlap between ch{c_a:02d} and ch{c_b:02d}: {overlap}"
+                        )
+            for clip_name, ch_list in sorted(clip_to_chs.items()):
+                if len(ch_list) > 2:
+                    ch_labels = [f"ch{n:02d}" for n in ch_list]
+                    warnings.append(
+                        f"NBE v5.4 B-roll diversity: '{clip_name}' reused across {len(ch_list)} chapters (> 2 target): {ch_labels}"
+                    )
+
+        combined_code = "\n".join(combined_clean_parts)
         bar_uses = len(re.findall(r"<MarkerChart\b", combined_code))
-        alt_charts = len(re.findall(r"<(MarkerLineChart|MarkerWaterfallChart|MarkerDonutChart|MarkerSplitBar|MarkerFlowDiagram)\b", combined_code))
-        if bar_uses >= 3 and alt_charts == 0:
+        alt_charts = len(ALT_CHART_TYPES_RE.findall(combined_code))
+        distinct_charts = sorted(set(ALL_CHART_TYPES_RE.findall(combined_code)))
+        if ep_num >= 26:
+            if len(distinct_charts) < 3:
+                errors.append(
+                    f"NBE v5.4 chart diversity gate: found only {len(distinct_charts)} distinct chart types (< 3 required): {distinct_charts}"
+                )
+        elif bar_uses >= 3 and alt_charts == 0:
             warnings.append(f"Visual diversity: {bar_uses}x MarkerChart with 0 alternate MarkerCharts.tsx types (see nbe-visual-craft/SKILL.md)")
         if not re.search(r"(NBETransitions|TransitionSeries|BeatTransitionWrap|EvidenceHighlightCard)", combined_code):
             warnings.append("Visual diversity: no NBETransitions/TransitionSeries or EvidenceHighlightCard detected (EP05+ budget)")
@@ -531,7 +944,7 @@ def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
             for fp in tsx_files:
                 rel = fp.relative_to(ROOT_DIR).as_posix()
                 vtxt = fp.read_text(encoding="utf-8", errors="ignore")
-                vcode = re.sub(r"/\*.*?\*/", "", re.sub(r"//.*", "", vtxt), flags=re.S)
+                vcode = _strip_ts_comments(vtxt)
                 for bfile in BANNED_DRAMATIC_BGM_FILES:
                     if bfile in vcode:
                         errors.append(f"NBE v5.2: Banned dramatic BGM '{bfile}' referenced in {rel}")
@@ -540,8 +953,8 @@ def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
                         if rfile in vcode:
                             errors.append(f"NBE v5.2.1: Retired unapproved BGM '{rfile}' referenced in {rel} — use 3-track bank only")
                 if "chapters" in fp.parts:
-                    for bed_m in re.finditer(r"<CinemaAudioBedNBE\b[^>]*>", vcode, re.S):
-                        if not re.search(r'\bbgmMode\s*=\s*["\']master["\']', bed_m.group(0)):
+                    for bed_tag in _iter_jsx_tags(vcode, re.compile(r"<CinemaAudioBedNBE\b")):
+                        if not re.search(r'\bbgmMode\s*=\s*["\']master["\']', bed_tag.attrs):
                             errors.append(
                                 f'NBE v5.2: 16:9 chapter {rel} must pass bgmMode="master" on <CinemaAudioBedNBE> '
                                 "so master_v5_singlepass.py mixes seamless continuous BGM with 0 chapter seams"
@@ -552,11 +965,11 @@ def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
                         cm.group(1): int(cm.group(2))
                         for cm in re.finditer(r"\bconst\s+([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(\d+)\s*;", vcode)
                     }
-                    for dio_m in re.finditer(r"<[A-Za-z0-9_]*Diorama\b[^>]*>", vcode, re.S):
-                        tag = dio_m.group(0)
-                        win = _enclosing_sequence_window(vcode, dio_m.start())
-                        sw_expr_m = re.search(r"\bsweepDurationFrames=\{([^}]+)\}", tag)
-                        dur_expr_m = re.search(r"\bdurationInFrames=\{([^}]+)\}", win)
+                    for dio_tag in _iter_jsx_tags(vcode, re.compile(r"<[A-Za-z0-9_]*Diorama\b")):
+                        tag = dio_tag.text
+                        win = _enclosing_sequence_window(vcode, dio_tag.start)
+                        sw_expr_m = re.search(r"\bsweepDurationFrames\s*=\s*\{([^}]+)\}", dio_tag.attrs)
+                        dur_expr_m = re.search(r"\bdurationInFrames\s*=\s*\{([^}]+)\}", win)
 
                         def _resolve_frames(expr: str | None) -> int | None:
                             if not expr:
@@ -584,7 +997,7 @@ def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
                             or re.search(r"<(DioramaEditorialLayer|RedPenArrow|RedPenNote|BrollStickerPopupNBE|BrollFloatingStatChartNBE)\b", win)
                         )
                         if is_long_hold and not has_editorial:
-                            ln_no = vcode[: dio_m.start()].count("\n") + 1
+                            ln_no = vcode[: dio_tag.start].count("\n") + 1
                             errors.append(
                                 f"NBE v5.2: Static 3D diorama hold ({hold_label} > 210f) missing editorialLayer / DioramaEditorialLayer at {rel}:{ln_no}"
                             )

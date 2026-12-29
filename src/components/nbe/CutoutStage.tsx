@@ -1,6 +1,7 @@
 import React from "react";
 import { Img, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { NBE_COLORS, NBE_FONTS } from "../../design/tokens";
+import { useNbeSurface } from "./GraphPaperDesk";
 import { RedPenArrow, RedPenNote } from "./RedPen";
 
 export interface CutoutCallout {
@@ -63,7 +64,7 @@ export const CutoutStage: React.FC<CutoutStageProps> = ({
   mode,
   cutoutSrc,
   backgroundWord = "BANK",
-  backgroundWordColor = NBE_COLORS.red,
+  backgroundWordColor,
   hiddenCutoutSrc,
   revealFrame = 18,
   stackCount = 4,
@@ -83,6 +84,14 @@ export const CutoutStage: React.FC<CutoutStageProps> = ({
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const activeSurface = useNbeSurface();
+  const isDarkSurface = activeSurface !== "cream";
+  const resolvedBgWordColor =
+    backgroundWordColor ??
+    (activeSurface === "crimson" ? "#FFFFFF" : activeSurface === "ink" ? "#FF625B" : NBE_COLORS.red);
+  const defaultNoteColor = isDarkSurface ? "#FAFAF7" : undefined;
+  const defaultArrowColor =
+    activeSurface === "crimson" ? "#FFFFFF" : activeSurface === "ink" ? "#FF625B" : undefined;
   const enter = spring({
     frame: Math.max(0, frame - startFrame),
     fps,
@@ -90,15 +99,17 @@ export const CutoutStage: React.FC<CutoutStageProps> = ({
   });
 
   if (mode === "z-depth-sandwich") {
+    const wordFontSize = Math.min(310, Math.floor((width * 0.92) / Math.max(3, backgroundWord.length * 0.58)));
+    const safeCutoutW = Math.min(cutoutWidth, Math.round(width * 0.42));
     return (
       <div style={{ position: "absolute", left: x, top: y, width, height, display: "flex", alignItems: "center", justifyContent: "center" }}>
         <div
           style={{
             position: "absolute",
             fontFamily: NBE_FONTS.condensed,
-            fontSize: 330,
+            fontSize: wordFontSize,
             fontWeight: 700,
-            color: backgroundWordColor,
+            color: resolvedBgWordColor,
             lineHeight: 0.88,
             letterSpacing: -6,
             textTransform: "uppercase",
@@ -114,7 +125,7 @@ export const CutoutStage: React.FC<CutoutStageProps> = ({
           src={staticFile(cutoutSrc)}
           style={{
             position: "relative",
-            width: cutoutWidth,
+            width: safeCutoutW,
             height: "auto",
             transform: `translateY(${(1 - enter) * -36}px) rotate(${rotationDeg + (1 - enter) * 6}deg) scale(${0.9 + enter * 0.1})`,
             filter: stickerFilter(stickerBorderPx),
@@ -253,17 +264,17 @@ export const CutoutStage: React.FC<CutoutStageProps> = ({
             y2={c.toY}
             curveOffset={c.curveOffset ?? -32}
             startFrame={c.startFrame ?? startFrame + 8 + idx * 8}
-            color={c.arrowColor ?? arrowColor}
+            color={c.arrowColor ?? arrowColor ?? defaultArrowColor}
             seed={41 + idx * 13}
           />
           <RedPenNote
             text={c.label}
             x={c.noteX}
-            y={c.noteY}
+            y={Math.max(196, c.noteY)}
             startFrame={(c.startFrame ?? startFrame + 8 + idx * 8) + 4}
             fontSize={44}
             rotationDeg={idx % 2 === 0 ? -3 : 2}
-            color={c.noteColor ?? noteColor}
+            color={c.noteColor ?? noteColor ?? defaultNoteColor}
             maxWidth={420}
           />
         </React.Fragment>

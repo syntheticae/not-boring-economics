@@ -5,6 +5,51 @@ import { evolvePath } from "@remotion/paths";
 import rough from "roughjs";
 import { NBE_COLORS, NBE_FONTS, NBE_SURFACES, type NbeSurfaceVariant } from "../../design/tokens";
 import { EditorialHeadlineReveal, EditorialSubtitleReveal, SyncedLabelWipe } from "./EditorialTextReveal";
+import { useNbeSurface } from "./GraphPaperDesk";
+
+function getChartSurfaceTheme(surface: NbeSurfaceVariant) {
+  const pal = NBE_SURFACES[surface];
+  const isCream = surface === "cream";
+  const isInk = surface === "ink";
+  const isCrimson = surface === "crimson";
+  return {
+    pal,
+    isDark: !isCream,
+    isCream,
+    isInk,
+    isCrimson,
+    text: pal.text,
+    subText: isCream ? NBE_COLORS.inkSoft : isInk ? "rgba(250, 250, 247, 0.84)" : "rgba(255, 250, 245, 0.88)",
+    muted: isCream ? NBE_COLORS.muted : pal.muted,
+    axis: isCream ? NBE_COLORS.ink : pal.text,
+    accentText: pal.accentText,
+    accentStroke: isCrimson ? "#FFFFFF" : isInk ? "#FF625B" : NBE_COLORS.red,
+    accentFill: isCrimson ? "#FFFFFF" : isInk ? "#FF625B" : NBE_COLORS.red,
+    neutralStroke: isCream ? NBE_COLORS.ink : isInk ? "#FAFAF7" : "rgba(255, 250, 245, 0.85)",
+    neutralBar: isCream
+      ? NBE_COLORS.barGrey
+      : isInk
+        ? "rgba(250, 250, 247, 0.72)"
+        : "rgba(255, 250, 245, 0.42)",
+    neutralBarAlt: isCream
+      ? NBE_COLORS.barGreyDark
+      : isInk
+        ? "rgba(250, 250, 247, 0.48)"
+        : "rgba(17, 17, 17, 0.40)",
+    lineNeutral: isCream ? NBE_COLORS.ink : isInk ? "#FAFAF7" : "rgba(255, 250, 245, 0.74)",
+    haloBg: isCream ? NBE_COLORS.paper : isInk ? "#181B22" : "#C41F17",
+    splitHaloBg: isCream ? NBE_COLORS.receipt : isInk ? "#181B22" : "#8F140E",
+    boxFill: isCream ? NBE_COLORS.receipt : isInk ? "#181B22" : "#8F140E",
+    boxAccentFill: isCream ? NBE_COLORS.redWash : isInk ? "#2A1619" : "#111111",
+    pillFill: isCream ? NBE_COLORS.paper : isInk ? "#181B22" : "#8F140E",
+    gapFill: isCream
+      ? NBE_COLORS.redWash
+      : isInk
+        ? "rgba(255, 98, 91, 0.22)"
+        : "rgba(255, 255, 255, 0.22)",
+    gapStroke: isCrimson ? "#FFFFFF" : isInk ? "#FF625B" : NBE_COLORS.red,
+  };
+}
 
 const ChartHeader: React.FC<{
   title: string;
@@ -65,6 +110,7 @@ export interface MarkerLineChartProps {
   fillGapBetweenFirstTwo?: boolean;
   annotation?: { pointIndex: number; seriesIndex?: number; text: string };
   startFrame?: number;
+  surface?: NbeSurfaceVariant;
   x?: number;
   y?: number;
   width?: number;
@@ -80,6 +126,7 @@ export const MarkerLineChart: React.FC<MarkerLineChartProps> = ({
   fillGapBetweenFirstTwo = false,
   annotation,
   startFrame = 0,
+  surface,
   x = 88,
   y = 180,
   width = 1040,
@@ -87,6 +134,9 @@ export const MarkerLineChart: React.FC<MarkerLineChartProps> = ({
   seed = 19,
 }) => {
   const frame = useCurrentFrame();
+  const inheritedSurface = useNbeSurface();
+  const activeSurface: NbeSurfaceVariant = surface ?? inheritedSurface;
+  const theme = getChartSurfaceTheme(activeSurface);
   const cLeft = 72;
   const cTop = 128;
   const cW = width - 120;
@@ -123,7 +173,7 @@ export const MarkerLineChart: React.FC<MarkerLineChartProps> = ({
         ...b.slice().reverse().map((p, i): [number, number] => [toX(b.length - 1 - i, b.length), toY(p.value)]),
       ];
       const gp = gen.polygon(poly, {
-        fill: NBE_COLORS.redWash,
+        fill: theme.gapFill,
         fillStyle: "hachure",
         hachureAngle: -45,
         hachureGap: 11,
@@ -140,7 +190,7 @@ export const MarkerLineChart: React.FC<MarkerLineChartProps> = ({
       .y((d) => toY(d.value));
     const ds = series.map((s) => genLine(s.points) ?? "");
     return { axes: ax, gapPaths: gap, lineDs: ds };
-  }, [cLeft, cTop, cW, baseY, minV, maxV, series, fillGapBetweenFirstTwo, xLabels.length, seed]);
+  }, [cLeft, cTop, cW, baseY, minV, maxV, series, fillGapBetweenFirstTwo, xLabels.length, seed, theme.gapFill]);
 
   const titleOp = interpolate(frame, [startFrame, startFrame + 10], [0, 1], {
     extrapolateLeft: "clamp",
@@ -161,10 +211,17 @@ export const MarkerLineChart: React.FC<MarkerLineChartProps> = ({
 
   return (
     <div style={{ position: "absolute", left: x, top: y, width, height, opacity: titleOp }}>
-      <ChartHeader title={title} subtitle={subtitle} startFrame={startFrame} />
+      <ChartHeader
+        title={title}
+        subtitle={subtitle}
+        startFrame={startFrame}
+        color={theme.text}
+        mutedColor={theme.muted}
+        italicColor={theme.accentText}
+      />
       <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>
         {axes.map((d, i) => (
-          <path key={i} d={d} fill="none" stroke={NBE_COLORS.ink} strokeWidth={3.2} strokeLinecap="round" />
+          <path key={i} d={d} fill="none" stroke={theme.axis} strokeWidth={3.2} strokeLinecap="round" />
         ))}
         {minV < 0 && maxV > 0 && (
           <g>
@@ -173,12 +230,12 @@ export const MarkerLineChart: React.FC<MarkerLineChartProps> = ({
               y1={toY(0)}
               x2={cLeft + cW}
               y2={toY(0)}
-              stroke={NBE_COLORS.muted}
+              stroke={theme.muted}
               strokeWidth={2}
               strokeDasharray="8 8"
               opacity={0.72}
             />
-            <text x={cLeft - 12} y={toY(0) + 6} textAnchor="end" fontFamily={NBE_FONTS.mono} fontSize={16} fontWeight={700} fill={NBE_COLORS.muted}>
+            <text x={cLeft - 12} y={toY(0) + 6} textAnchor="end" fontFamily={NBE_FONTS.mono} fontSize={16} fontWeight={700} fill={theme.muted}>
               $0
             </text>
           </g>
@@ -186,20 +243,21 @@ export const MarkerLineChart: React.FC<MarkerLineChartProps> = ({
         {gapPaths.length > 0 && (
           <g opacity={gapOp}>
             {gapPaths.map((p, i) => (
-              <path key={i} d={p.d} fill="none" stroke={p.stroke === "none" ? NBE_COLORS.red : p.stroke} strokeWidth={p.strokeWidth} opacity={0.42} />
+              <path key={i} d={p.d} fill="none" stroke={p.stroke === "none" ? theme.gapStroke : p.stroke} strokeWidth={p.strokeWidth} opacity={0.42} />
             ))}
           </g>
         )}
         {series.map((s, si) => {
           const d = lineDs[si];
-          const color = s.isRed ? NBE_COLORS.red : NBE_COLORS.ink;
+          const strokeCol = s.isRed ? theme.accentStroke : theme.lineNeutral;
+          const textCol = s.isRed ? theme.accentText : theme.text;
           const ev = d ? evolvePath(drawP, d) : { strokeDasharray: "1", strokeDashoffset: 1 };
           return (
             <g key={si}>
               <path
                 d={d}
                 fill="none"
-                stroke={color}
+                stroke={strokeCol}
                 strokeWidth={s.isRed ? 6 : 4.2}
                 strokeLinecap="round"
                 strokeLinejoin="round"
@@ -219,7 +277,7 @@ export const MarkerLineChart: React.FC<MarkerLineChartProps> = ({
                 const labelY = steepDropLeft ? py - 22 : py - 18;
                 return (
                   <g key={pi} opacity={ptOp}>
-                    <circle cx={px} cy={py} r={s.isRed ? 8.5 : 6.5} fill={NBE_COLORS.paper} stroke={color} strokeWidth={4} />
+                    <circle cx={px} cy={py} r={s.isRed ? 8.5 : 6.5} fill={theme.haloBg} stroke={strokeCol} strokeWidth={4} />
                     {pt.displayValue && (
                       <text
                         x={labelX}
@@ -228,8 +286,8 @@ export const MarkerLineChart: React.FC<MarkerLineChartProps> = ({
                         fontFamily={NBE_FONTS.mono}
                         fontSize={20}
                         fontWeight={700}
-                        fill={color}
-                        stroke={NBE_COLORS.paper}
+                        fill={textCol}
+                        stroke={theme.haloBg}
                         strokeWidth={6}
                         strokeLinejoin="round"
                         style={{ paintOrder: "stroke" }}
@@ -244,7 +302,7 @@ export const MarkerLineChart: React.FC<MarkerLineChartProps> = ({
           );
         })}
         {xLabels.map((lbl, i) => (
-          <text key={i} x={toX(i, xLabels.length)} y={baseY + 36} textAnchor="middle" fontFamily={NBE_FONTS.body} fontSize={21} fontWeight={600} fill={NBE_COLORS.inkSoft}>
+          <text key={i} x={toX(i, xLabels.length)} y={baseY + 36} textAnchor="middle" fontFamily={NBE_FONTS.body} fontSize={21} fontWeight={600} fill={theme.subText}>
             {lbl}
           </text>
         ))}
@@ -256,7 +314,7 @@ export const MarkerLineChart: React.FC<MarkerLineChartProps> = ({
             fontFamily={NBE_FONTS.hand}
             fontSize={38}
             fontWeight={700}
-            fill={NBE_COLORS.red}
+            fill={theme.accentText}
             opacity={gapOp}
           >
             {annotation.text}
@@ -265,8 +323,8 @@ export const MarkerLineChart: React.FC<MarkerLineChartProps> = ({
       </svg>
       <div style={{ position: "absolute", right: 28, top: 14, display: "flex", gap: 22 }}>
         {series.map((s, i) => (
-          <div key={i} style={{ display: "flex", alignItems: "center", gap: 8, fontFamily: NBE_FONTS.mono, fontSize: 16, fontWeight: 700, color: s.isRed ? NBE_COLORS.red : NBE_COLORS.ink }}>
-            <span style={{ width: 20, height: 5, backgroundColor: s.isRed ? NBE_COLORS.red : NBE_COLORS.ink, display: "inline-block" }} />
+          <div key={i} style={{ display: "flex", alignItems: "center", gap: 8, fontFamily: NBE_FONTS.mono, fontSize: 16, fontWeight: 700, color: s.isRed ? theme.accentText : theme.text }}>
+            <span style={{ width: 20, height: 5, backgroundColor: s.isRed ? theme.accentStroke : theme.lineNeutral, display: "inline-block" }} />
             {s.name}
           </div>
         ))}
@@ -288,6 +346,7 @@ export interface MarkerWaterfallChartProps {
   subtitle?: string;
   steps: WaterfallStep[];
   startFrame?: number;
+  surface?: NbeSurfaceVariant;
   x?: number;
   y?: number;
   width?: number;
@@ -301,6 +360,7 @@ export const MarkerWaterfallChart: React.FC<MarkerWaterfallChartProps> = ({
   subtitle,
   steps,
   startFrame = 0,
+  surface,
   x = 88,
   y = 180,
   width = 1120,
@@ -308,6 +368,9 @@ export const MarkerWaterfallChart: React.FC<MarkerWaterfallChartProps> = ({
   seed = 53,
 }) => {
   const frame = useCurrentFrame();
+  const inheritedSurface = useNbeSurface();
+  const activeSurface: NbeSurfaceVariant = surface ?? inheritedSurface;
+  const theme = getChartSurfaceTheme(activeSurface);
   const cLeft = 40;
   const cTop = 138;
   const cW = width - 80;
@@ -343,12 +406,12 @@ export const MarkerWaterfallChart: React.FC<MarkerWaterfallChartProps> = ({
       const bh = Math.max(10, botY - topY);
       const isHighlight = Boolean(r.isRed || r.kind === "total");
       const rect = gen.rectangle(bx, topY, barW, bh, {
-        fill: isHighlight ? NBE_COLORS.red : r.kind === "negative" ? NBE_COLORS.barGreyDark : NBE_COLORS.barGrey,
+        fill: isHighlight ? theme.accentFill : r.kind === "negative" ? theme.neutralBarAlt : theme.neutralBar,
         fillStyle: "hachure",
         hachureAngle: r.kind === "negative" ? 42 : -42,
         hachureGap: isHighlight ? 6 : 9,
         fillWeight: isHighlight ? 3.5 : 2.4,
-        stroke: isHighlight ? NBE_COLORS.red : NBE_COLORS.ink,
+        stroke: isHighlight ? theme.accentStroke : theme.neutralStroke,
         strokeWidth: isHighlight ? 3.5 : 2.6,
         roughness: 1.5,
         seed: seed + 10 + i * 7,
@@ -366,16 +429,23 @@ export const MarkerWaterfallChart: React.FC<MarkerWaterfallChartProps> = ({
       };
     });
     return { bars: built, axes: gen.toPaths(xAx).map((p) => p.d) };
-  }, [steps, cLeft, cW, cH, baseY, seed]);
+  }, [steps, cLeft, cW, cH, baseY, seed, theme.accentFill, theme.neutralBarAlt, theme.neutralBar, theme.accentStroke, theme.neutralStroke]);
 
   const titleOp = interpolate(frame, [startFrame, startFrame + 10], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
 
   return (
     <div style={{ position: "absolute", left: x, top: y, width, height, opacity: titleOp }}>
-      <ChartHeader title={title} subtitle={subtitle} startFrame={startFrame} />
+      <ChartHeader
+        title={title}
+        subtitle={subtitle}
+        startFrame={startFrame}
+        color={theme.text}
+        mutedColor={theme.muted}
+        italicColor={theme.accentText}
+      />
       <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>
         {axes.map((d, i) => (
-          <path key={i} d={d} fill="none" stroke={NBE_COLORS.ink} strokeWidth={3.2} strokeLinecap="round" />
+          <path key={i} d={d} fill="none" stroke={theme.axis} strokeWidth={3.2} strokeLinecap="round" />
         ))}
         {bars.map((b, i) => {
           const s = startFrame + 2 + i * 4;
@@ -389,7 +459,7 @@ export const MarkerWaterfallChart: React.FC<MarkerWaterfallChartProps> = ({
                   y1={b.connY}
                   x2={nextBar.bx}
                   y2={b.connY}
-                  stroke={NBE_COLORS.muted}
+                  stroke={theme.muted}
                   strokeWidth={2}
                   strokeDasharray="6 6"
                   opacity={p}
@@ -400,10 +470,10 @@ export const MarkerWaterfallChart: React.FC<MarkerWaterfallChartProps> = ({
                   <path key={j} d={pt.d} fill="none" stroke={pt.stroke} strokeWidth={pt.strokeWidth} strokeLinecap="round" strokeLinejoin="round" />
                 ))}
               </g>
-              <text x={b.bx + b.barW / 2} y={b.topY - 14} textAnchor="middle" fontFamily={NBE_FONTS.mono} fontSize={b.isHighlight ? 26 : 21} fontWeight={700} fill={b.isHighlight ? NBE_COLORS.red : NBE_COLORS.ink} opacity={p}>
+              <text x={b.bx + b.barW / 2} y={b.topY - 14} textAnchor="middle" fontFamily={NBE_FONTS.mono} fontSize={b.isHighlight ? 26 : 21} fontWeight={700} fill={b.isHighlight ? theme.accentText : theme.text} opacity={p}>
                 {b.step.displayValue}
               </text>
-              <text x={b.bx + b.barW / 2} y={baseY + 34} textAnchor="middle" fontFamily={NBE_FONTS.body} fontSize={19} fontWeight={b.isHighlight ? 700 : 500} fill={b.isHighlight ? NBE_COLORS.red : NBE_COLORS.inkSoft}>
+              <text x={b.bx + b.barW / 2} y={baseY + 34} textAnchor="middle" fontFamily={NBE_FONTS.body} fontSize={19} fontWeight={b.isHighlight ? 700 : 500} fill={b.isHighlight ? theme.accentText : theme.subText}>
                 {b.step.label}
               </text>
             </g>
@@ -428,6 +498,7 @@ export interface MarkerDonutChartProps {
   centerLabel?: string;
   centerSub?: string;
   startFrame?: number;
+  surface?: NbeSurfaceVariant;
   x?: number;
   y?: number;
   width?: number;
@@ -443,6 +514,7 @@ export const MarkerDonutChart: React.FC<MarkerDonutChartProps> = ({
   centerLabel,
   centerSub,
   startFrame = 0,
+  surface,
   x = 88,
   y = 170,
   width = 880,
@@ -450,6 +522,9 @@ export const MarkerDonutChart: React.FC<MarkerDonutChartProps> = ({
   seed = 83,
 }) => {
   const frame = useCurrentFrame();
+  const inheritedSurface = useNbeSurface();
+  const activeSurface: NbeSurfaceVariant = surface ?? inheritedSurface;
+  const theme = getChartSurfaceTheme(activeSurface);
   const cx = width * 0.38;
   const cy = height * 0.56;
   const outerR = Math.min(width, height) * 0.32;
@@ -467,28 +542,36 @@ export const MarkerDonutChart: React.FC<MarkerDonutChartProps> = ({
       const tx = Math.cos(mid) * pop;
       const ty = Math.sin(mid) * pop;
       const drawable = gen.path(dStr, {
-        fill: a.data.isRed ? NBE_COLORS.red : i % 2 === 0 ? NBE_COLORS.barGrey : NBE_COLORS.barGreyDark,
+        fill: a.data.isRed ? theme.accentFill : i % 2 === 0 ? theme.neutralBar : theme.neutralBarAlt,
         fillStyle: "hachure",
         hachureAngle: -42 + i * 28,
         hachureGap: a.data.isRed ? 6 : 9,
         fillWeight: a.data.isRed ? 3.4 : 2.3,
-        stroke: a.data.isRed ? NBE_COLORS.red : NBE_COLORS.ink,
+        stroke: a.data.isRed ? theme.accentStroke : theme.neutralStroke,
         strokeWidth: a.data.isRed ? 3.4 : 2.4,
         roughness: 1.35,
         seed: seed + i * 11,
       });
       return { datum: a.data, tx, ty, paths: gen.toPaths(drawable) };
     });
-  }, [slices, innerR, outerR, seed]);
+  }, [slices, innerR, outerR, seed, theme.accentFill, theme.neutralBar, theme.neutralBarAlt, theme.accentStroke, theme.neutralStroke]);
 
   const titleOp = interpolate(frame, [startFrame, startFrame + 10], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
 
   return (
     <div style={{ position: "absolute", left: x, top: y, width, height, opacity: titleOp }}>
-      <ChartHeader title={title} subtitle={subtitle} startFrame={startFrame} />
+      <ChartHeader
+        title={title}
+        subtitle={subtitle}
+        startFrame={startFrame}
+        color={theme.text}
+        mutedColor={theme.muted}
+        italicColor={theme.accentText}
+      />
       <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>
         {built.map((b, i) => {
-          const p = interpolate(frame, [startFrame + 6 + i * 8, startFrame + 22 + i * 8], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+          const sStart = startFrame + 4 + i * 5;
+          const p = interpolate(frame, [sStart, sStart + 14], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
           return (
             <g key={i} opacity={p} transform={`translate(${cx + b.tx * p}, ${cy + b.ty * p}) scale(${0.86 + p * 0.14})`}>
               {b.paths.map((pt, j) => (
@@ -498,12 +581,12 @@ export const MarkerDonutChart: React.FC<MarkerDonutChartProps> = ({
           );
         })}
         {centerLabel && (
-          <text x={cx} y={cy - 2} textAnchor="middle" fontFamily={NBE_FONTS.serif} fontSize={54} fontWeight={800} fill={NBE_COLORS.red}>
+          <text x={cx} y={cy - 2} textAnchor="middle" fontFamily={NBE_FONTS.serif} fontSize={54} fontWeight={800} fill={theme.accentText}>
             {centerLabel}
           </text>
         )}
         {centerSub && (
-          <text x={cx} y={cy + 30} textAnchor="middle" fontFamily={NBE_FONTS.mono} fontSize={16} fontWeight={700} fill={NBE_COLORS.muted}>
+          <text x={cx} y={cy + 30} textAnchor="middle" fontFamily={NBE_FONTS.mono} fontSize={16} fontWeight={700} fill={theme.muted}>
             {centerSub}
           </text>
         )}
@@ -511,10 +594,10 @@ export const MarkerDonutChart: React.FC<MarkerDonutChartProps> = ({
       <div style={{ position: "absolute", left: width * 0.68, top: height * 0.34, display: "flex", flexDirection: "column", gap: 18 }}>
         {slices.map((s, i) => (
           <div key={i} style={{ display: "flex", alignItems: "center", gap: 12 }}>
-            <span style={{ width: 20, height: 20, backgroundColor: s.isRed ? NBE_COLORS.red : i % 2 === 0 ? NBE_COLORS.barGrey : NBE_COLORS.barGreyDark, border: `2px solid ${NBE_COLORS.ink}`, flexShrink: 0 }} />
+            <span style={{ width: 20, height: 20, backgroundColor: s.isRed ? theme.accentFill : i % 2 === 0 ? theme.neutralBar : theme.neutralBarAlt, border: `2px solid ${theme.neutralStroke}`, flexShrink: 0 }} />
             <div>
-              <div style={{ fontFamily: NBE_FONTS.mono, fontSize: 24, fontWeight: 700, color: s.isRed ? NBE_COLORS.red : NBE_COLORS.ink }}>{s.displayValue}</div>
-              <div style={{ fontFamily: NBE_FONTS.body, fontSize: 19, color: NBE_COLORS.inkSoft }}>{s.label}</div>
+              <div style={{ fontFamily: NBE_FONTS.mono, fontSize: 24, fontWeight: 700, color: s.isRed ? theme.accentText : theme.text }}>{s.displayValue}</div>
+              <div style={{ fontFamily: NBE_FONTS.body, fontSize: 19, color: theme.subText }}>{s.label}</div>
             </div>
           </div>
         ))}
@@ -535,6 +618,7 @@ export interface MarkerSplitBarProps {
   subtitle?: string;
   segments: SplitBarSegment[];
   startFrame?: number;
+  surface?: NbeSurfaceVariant;
   x?: number;
   y?: number;
   width?: number;
@@ -548,6 +632,7 @@ export const MarkerSplitBar: React.FC<MarkerSplitBarProps> = ({
   subtitle,
   segments,
   startFrame = 0,
+  surface,
   x = 88,
   y = 260,
   width = 1280,
@@ -555,6 +640,9 @@ export const MarkerSplitBar: React.FC<MarkerSplitBarProps> = ({
   seed = 109,
 }) => {
   const frame = useCurrentFrame();
+  const inheritedSurface = useNbeSurface();
+  const activeSurface: NbeSurfaceVariant = surface ?? inheritedSurface;
+  const theme = getChartSurfaceTheme(activeSurface);
   const barY = 160;
   const barH = 108;
   const total = Math.max(1e-6, segments.reduce((acc, s) => acc + s.value, 0));
@@ -566,12 +654,12 @@ export const MarkerSplitBar: React.FC<MarkerSplitBarProps> = ({
     return segments.map((s, i) => {
       const w = (s.value / total) * usable;
       const rect = gen.rectangle(cx, barY, Math.max(8, w - 4), barH, {
-        fill: s.isRed ? NBE_COLORS.red : i % 2 === 0 ? NBE_COLORS.barGrey : NBE_COLORS.barGreyDark,
+        fill: s.isRed ? theme.accentFill : i % 2 === 0 ? theme.neutralBar : theme.neutralBarAlt,
         fillStyle: "hachure",
         hachureAngle: s.isRed ? -42 : 42,
         hachureGap: s.isRed ? 6 : 10,
         fillWeight: s.isRed ? 3.4 : 2.3,
-        stroke: s.isRed ? NBE_COLORS.red : NBE_COLORS.ink,
+        stroke: s.isRed ? theme.accentStroke : theme.neutralStroke,
         strokeWidth: s.isRed ? 3.4 : 2.4,
         roughness: 1.4,
         seed: seed + i * 13,
@@ -580,14 +668,21 @@ export const MarkerSplitBar: React.FC<MarkerSplitBarProps> = ({
       cx += w;
       return out;
     });
-  }, [segments, total, width, seed]);
+  }, [segments, total, width, seed, theme.accentFill, theme.neutralBar, theme.neutralBarAlt, theme.accentStroke, theme.neutralStroke]);
 
   const op = interpolate(frame, [startFrame, startFrame + 10], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const rev = interpolate(frame, [startFrame + 4, startFrame + 24], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
 
   return (
     <div style={{ position: "absolute", left: x, top: y, width, height, opacity: op }}>
-      <ChartHeader title={title} subtitle={subtitle} startFrame={startFrame} />
+      <ChartHeader
+        title={title}
+        subtitle={subtitle}
+        startFrame={startFrame}
+        color={theme.text}
+        mutedColor={theme.muted}
+        italicColor={theme.accentText}
+      />
       <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>
         <g style={{ clipPath: `inset(0 ${(1 - rev) * 100}% 0 0)` }}>
           {built.map((b, i) => (
@@ -603,8 +698,8 @@ export const MarkerSplitBar: React.FC<MarkerSplitBarProps> = ({
                   fontFamily={NBE_FONTS.mono}
                   fontSize={b.seg.isRed ? 30 : 24}
                   fontWeight={700}
-                  fill={b.seg.isRed ? NBE_COLORS.red : NBE_COLORS.ink}
-                  stroke={NBE_COLORS.receipt}
+                  fill={b.seg.isRed ? theme.accentText : theme.text}
+                  stroke={theme.splitHaloBg}
                   strokeWidth={14}
                   strokeLinejoin="round"
                   style={{ paintOrder: "stroke" }}
@@ -612,7 +707,7 @@ export const MarkerSplitBar: React.FC<MarkerSplitBarProps> = ({
                   {b.seg.displayValue}
                 </text>
               )}
-              <text x={b.cx + b.w / 2} y={barY + barH + 38} textAnchor="middle" fontFamily={NBE_FONTS.body} fontSize={20} fontWeight={b.seg.isRed ? 700 : 500} fill={b.seg.isRed ? NBE_COLORS.red : NBE_COLORS.inkSoft}>
+              <text x={b.cx + b.w / 2} y={barY + barH + 38} textAnchor="middle" fontFamily={NBE_FONTS.body} fontSize={20} fontWeight={b.seg.isRed ? 700 : 500} fill={b.seg.isRed ? theme.accentText : theme.subText}>
                 {b.seg.label}
               </text>
             </g>
@@ -644,6 +739,7 @@ export interface MarkerFlowDiagramProps {
   edges: FlowEdge[];
   layout?: "horizontal" | "triangle" | "loop";
   startFrame?: number;
+  surface?: NbeSurfaceVariant;
   x?: number;
   y?: number;
   width?: number;
@@ -659,6 +755,7 @@ export const MarkerFlowDiagram: React.FC<MarkerFlowDiagramProps> = ({
   edges,
   layout = "loop",
   startFrame = 0,
+  surface,
   x = 88,
   y = 160,
   width = 1640,
@@ -666,6 +763,9 @@ export const MarkerFlowDiagram: React.FC<MarkerFlowDiagramProps> = ({
   seed = 131,
 }) => {
   const frame = useCurrentFrame();
+  const inheritedSurface = useNbeSurface();
+  const activeSurface: NbeSurfaceVariant = surface ?? inheritedSurface;
+  const theme = getChartSurfaceTheme(activeSurface);
 
   const { boxMap, edgeData } = useMemo(() => {
     const gen = rough.generator();
@@ -698,9 +798,9 @@ export const MarkerFlowDiagram: React.FC<MarkerFlowDiagramProps> = ({
       const bx = c.cx - boxW / 2;
       const by = c.cy - boxH / 2;
       const r = gen.rectangle(bx, by, boxW, boxH, {
-        fill: n.isRed ? NBE_COLORS.redWash : NBE_COLORS.receipt,
+        fill: n.isRed ? theme.boxAccentFill : theme.boxFill,
         fillStyle: "solid",
-        stroke: n.isRed ? NBE_COLORS.red : NBE_COLORS.ink,
+        stroke: n.isRed ? theme.accentStroke : theme.neutralStroke,
         strokeWidth: n.isRed ? 4 : 3,
         roughness: 1.5,
         seed: seed + i * 7,
@@ -748,27 +848,34 @@ export const MarkerFlowDiagram: React.FC<MarkerFlowDiagramProps> = ({
     }).filter((v): v is NonNullable<typeof v> => v !== null);
 
     return { boxMap: boxes, edgeData: ed };
-  }, [nodes, edges, layout, width, height, seed]);
+  }, [nodes, edges, layout, width, height, seed, theme.boxAccentFill, theme.boxFill, theme.accentStroke, theme.neutralStroke]);
 
-  const op = interpolate(frame, [startFrame, startFrame + 10], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const op = interpolate(frame, [startFrame, startFrame + 8], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
 
   return (
     <div style={{ position: "absolute", left: x, top: y, width, height, opacity: op }}>
-      <ChartHeader title={title} subtitle={subtitle} startFrame={startFrame} />
+      <ChartHeader
+        title={title}
+        subtitle={subtitle}
+        startFrame={startFrame}
+        color={theme.text}
+        mutedColor={theme.muted}
+        italicColor={theme.accentText}
+      />
       <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>
         {/* Pass 1: Node boxes */}
         {boxMap.map((b, i) => {
-          const bp = interpolate(frame, [startFrame + i * 5, startFrame + 12 + i * 5], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+          const bp = interpolate(frame, [startFrame + i * 3, startFrame + 8 + i * 3], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
           return (
             <g key={b.node.id} opacity={bp}>
               {b.paths.map((pt, j) => (
                 <path key={j} d={pt.d} fill={pt.fill === "none" ? "none" : pt.fill} stroke={pt.stroke} strokeWidth={pt.strokeWidth} strokeLinecap="round" strokeLinejoin="round" />
               ))}
-              <text x={b.cx} y={b.cy - (b.node.sub ? 8 : -8)} textAnchor="middle" fontFamily={NBE_FONTS.condensed} fontSize={layout === "horizontal" ? 29 : 32} fontWeight={700} fill={b.node.isRed ? NBE_COLORS.red : NBE_COLORS.ink}>
+              <text x={b.cx} y={b.cy - (b.node.sub ? 8 : -8)} textAnchor="middle" fontFamily={NBE_FONTS.condensed} fontSize={layout === "horizontal" ? 29 : 32} fontWeight={700} fill={b.node.isRed ? theme.accentText : theme.text}>
                 {b.node.label}
               </text>
               {b.node.sub && (
-                <text x={b.cx} y={b.cy + 26} textAnchor="middle" fontFamily={NBE_FONTS.mono} fontSize={layout === "horizontal" ? 14 : 16} fill={NBE_COLORS.muted}>
+                <text x={b.cx} y={b.cy + 26} textAnchor="middle" fontFamily={NBE_FONTS.mono} fontSize={layout === "horizontal" ? 14 : 16} fill={theme.muted}>
                   {b.node.sub}
                 </text>
               )}
@@ -777,9 +884,9 @@ export const MarkerFlowDiagram: React.FC<MarkerFlowDiagramProps> = ({
         })}
         {/* Pass 2: Curved strokes + outer arrowheads (never occluded by boxes) */}
         {edgeData.map((ed) => {
-          const ep = interpolate(frame, [startFrame + 4 + ed.idx * 5, startFrame + 16 + ed.idx * 5], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+          const ep = interpolate(frame, [startFrame + 3 + ed.idx * 3, startFrame + 11 + ed.idx * 3], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
           const ev = evolvePath(ep, ed.d);
-          const color = ed.edge.isRed ? NBE_COLORS.red : NBE_COLORS.ink;
+          const color = ed.edge.isRed ? theme.accentStroke : theme.lineNeutral;
           return (
             <g key={`edge-${ed.idx}`}>
               <path d={ed.d} fill="none" stroke={color} strokeWidth={ed.edge.isRed ? 5 : 3.5} strokeLinecap="round" strokeDasharray={ev.strokeDasharray} strokeDashoffset={ev.strokeDashoffset} />
@@ -787,11 +894,12 @@ export const MarkerFlowDiagram: React.FC<MarkerFlowDiagramProps> = ({
             </g>
           );
         })}
-        {/* Pass 3: Opaque paper-backed edge label pills */}
+        {/* Pass 3: Opaque surface-matched edge label pills */}
         {edgeData.map((ed) => {
-          const ep = interpolate(frame, [startFrame + 4 + ed.idx * 5, startFrame + 16 + ed.idx * 5], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+          const ep = interpolate(frame, [startFrame + 3 + ed.idx * 3, startFrame + 11 + ed.idx * 3], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
           if (!ed.edge.label || ep <= 0.45) return null;
-          const color = ed.edge.isRed ? NBE_COLORS.red : NBE_COLORS.ink;
+          const strokeCol = ed.edge.isRed ? theme.accentStroke : theme.lineNeutral;
+          const textCol = ed.edge.isRed ? theme.accentText : theme.text;
           const pillW = Math.max(82, ed.edge.label.length * 9.0 + 20);
           const pillH = 28;
           return (
@@ -802,8 +910,8 @@ export const MarkerFlowDiagram: React.FC<MarkerFlowDiagramProps> = ({
                 width={pillW}
                 height={pillH}
                 rx={5}
-                fill={NBE_COLORS.paper}
-                stroke={color}
+                fill={theme.pillFill}
+                stroke={strokeCol}
                 strokeWidth={1.5}
               />
               <text
@@ -813,7 +921,7 @@ export const MarkerFlowDiagram: React.FC<MarkerFlowDiagramProps> = ({
                 fontFamily={NBE_FONTS.mono}
                 fontSize={14}
                 fontWeight={700}
-                fill={color}
+                fill={textCol}
               >
                 {ed.edge.label}
               </text>
@@ -853,9 +961,9 @@ export interface EditorialBarChartProps {
 }
 
 /**
- * Not Boring Economics v5.3 — Horizontal Editorial Bar Chart with Bar-Synced Label Reveal.
- * Renders roughjs hachure-textured bars (ink + ONE Signal Red accent, surface-aware) where
- * each row's label types/reveals left-to-right in exact sync with its growing bar.
+ * Not Boring Economics v5.4 — Horizontal Editorial Bar Chart with Bar-Synced Label Reveal.
+ * Renders roughjs hachure-textured bars (ink + ONE Signal Red accent, auto-adapting to cream/ink/crimson)
+ * where each row's label reveals in sync with its bar and right labels auto-scale to never overflow.
  * Zero CSS blur, zero feTurbulence (fast on --gl=swangle).
  */
 export const EditorialBarChart: React.FC<EditorialBarChartProps> = ({
@@ -864,9 +972,9 @@ export const EditorialBarChart: React.FC<EditorialBarChartProps> = ({
   rows,
   maxValue,
   startFrame = 0,
-  rowStaggerFrames = 16,
-  barDurationFrames = 22,
-  surface = "cream",
+  rowStaggerFrames = 6,
+  barDurationFrames = 14,
+  surface,
   framed = false,
   animateHeader = true,
   x,
@@ -876,13 +984,20 @@ export const EditorialBarChart: React.FC<EditorialBarChartProps> = ({
   seed = 61,
 }) => {
   const frame = useCurrentFrame();
-  const pal = NBE_SURFACES[surface];
-  const isDark = surface !== "cream";
+  const inheritedSurface = useNbeSurface();
+  const activeSurface: NbeSurfaceVariant = surface ?? inheritedSurface;
+  const theme = getChartSurfaceTheme(activeSurface);
   const topVal = maxValue ?? Math.max(...rows.map((r) => Math.abs(r.value)), 1) * 1.15;
 
   const padX = framed ? 32 : 8;
   const innerW = width - padX * 2;
-  const barMaxW = Math.max(240, innerW - 190);
+  const maxChars = Math.max(...rows.map((r) => r.displayValue.length), 6);
+  const maxValFont = maxChars > 16 ? 20 : maxChars > 12 ? 24 : rows.some((r) => r.isRed) ? 30 : 25;
+  const labelColW = Math.min(
+    Math.round(innerW * 0.34),
+    Math.max(210, Math.ceil(maxChars * maxValFont * 0.64) + 24),
+  );
+  const barMaxW = Math.max(220, innerW - labelColW - 24);
   const barH = Math.min(48, Math.max(32, Math.floor((height - 170) / Math.max(1, rows.length) - 46)));
   const rowGap = Math.max(18, Math.min(30, Math.floor((height - 155 - rows.length * (barH + 34)) / Math.max(1, rows.length))));
 
@@ -890,19 +1005,12 @@ export const EditorialBarChart: React.FC<EditorialBarChartProps> = ({
     const gen = rough.generator();
     return rows.map((row, idx) => {
       const bw = Math.max(24, (Math.abs(row.value) / topVal) * barMaxW);
-      const isCrimsonSurface = surface === "crimson";
       const fillCol = row.isRed
-        ? isCrimsonSurface
-          ? "#FFFFFF"
-          : NBE_COLORS.red
-        : isDark
-          ? "rgba(250,250,247,0.82)"
-          : NBE_COLORS.inkSoft;
-      const strokeCol = row.isRed
-        ? isCrimsonSurface
-          ? "#FFFFFF"
-          : NBE_COLORS.red
-        : pal.text;
+        ? theme.accentFill
+        : theme.isCream
+          ? NBE_COLORS.inkSoft
+          : theme.neutralBar;
+      const strokeCol = row.isRed ? theme.accentStroke : theme.neutralStroke;
       const rect = gen.rectangle(2, 2, bw, barH, {
         fill: fillCol,
         fillStyle: "hachure",
@@ -916,7 +1024,7 @@ export const EditorialBarChart: React.FC<EditorialBarChartProps> = ({
       });
       return { bw, paths: gen.toPaths(rect) };
     });
-  }, [rows, topVal, barMaxW, barH, surface, isDark, pal.text, seed]);
+  }, [rows, topVal, barMaxW, barH, theme.accentFill, theme.isCream, theme.neutralBar, theme.accentStroke, theme.neutralStroke, seed]);
 
   const posStyle: React.CSSProperties =
     x !== undefined || y !== undefined
@@ -931,9 +1039,9 @@ export const EditorialBarChart: React.FC<EditorialBarChartProps> = ({
         ...posStyle,
         width,
         height,
-        backgroundColor: framed ? (isDark ? "rgba(20,22,27,0.92)" : NBE_COLORS.receipt) : "transparent",
-        border: framed ? `3px solid ${isDark ? "rgba(255,255,255,0.28)" : NBE_COLORS.ink}` : "none",
-        borderTop: framed ? `8px solid ${NBE_COLORS.red}` : "none",
+        backgroundColor: framed ? theme.boxFill : "transparent",
+        border: framed ? `3px solid ${theme.isDark ? "rgba(255,255,255,0.28)" : NBE_COLORS.ink}` : "none",
+        borderTop: framed ? `8px solid ${theme.accentStroke}` : "none",
         padding: framed ? "24px 32px" : "6px 8px",
         boxSizing: "border-box",
       }}
@@ -943,14 +1051,14 @@ export const EditorialBarChart: React.FC<EditorialBarChartProps> = ({
         subtitle={subtitle}
         startFrame={startFrame}
         animate={animateHeader}
-        color={pal.text}
-        mutedColor={pal.muted}
-        italicColor={surface === "crimson" ? "#FFFFFF" : NBE_COLORS.red}
+        color={theme.text}
+        mutedColor={theme.muted}
+        italicColor={theme.accentText}
       />
 
       <div style={{ marginTop: 28, display: "flex", flexDirection: "column", gap: rowGap }}>
         {rows.map((row, idx) => {
-          const rowStart = startFrame < 0 ? -100 : startFrame + 14 + idx * rowStaggerFrames;
+          const rowStart = startFrame < 0 ? -100 : startFrame + 6 + idx * rowStaggerFrames;
           const p =
             startFrame < 0
               ? 1
@@ -973,13 +1081,8 @@ export const EditorialBarChart: React.FC<EditorialBarChartProps> = ({
               : interpolate(p, [0.55, 0.98], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
           const draw = barDrawables[idx];
           const clipId = `nbe-ebar-${seed}-${idx}`;
-          const accentText = row.isRed
-            ? surface === "crimson"
-              ? "#FFFFFF"
-              : surface === "ink"
-                ? "#FF524A"
-                : NBE_COLORS.red
-            : pal.text;
+          const accentText = row.isRed ? theme.accentText : theme.text;
+          const valFont = maxChars > 16 ? 20 : maxChars > 12 ? 24 : row.isRed ? 30 : 25;
 
           return (
             <div key={idx} style={{ display: "flex", flexDirection: "column", gap: 6 }}>
@@ -996,7 +1099,7 @@ export const EditorialBarChart: React.FC<EditorialBarChartProps> = ({
                     style={{
                       fontFamily: NBE_FONTS.mono,
                       fontSize: 14,
-                      color: pal.muted,
+                      color: theme.muted,
                       opacity: valOp,
                     }}
                   >
@@ -1023,7 +1126,7 @@ export const EditorialBarChart: React.FC<EditorialBarChartProps> = ({
                     y1={barH + 2}
                     x2={barMaxW + 2}
                     y2={barH + 2}
-                    stroke={isDark ? "rgba(255,255,255,0.16)" : "rgba(17,17,17,0.14)"}
+                    stroke={theme.isDark ? "rgba(255,255,255,0.16)" : "rgba(17,17,17,0.14)"}
                     strokeWidth={1.2}
                     strokeDasharray="4 6"
                   />
@@ -1045,11 +1148,14 @@ export const EditorialBarChart: React.FC<EditorialBarChartProps> = ({
                 <div
                   style={{
                     fontFamily: NBE_FONTS.mono,
-                    fontSize: row.isRed ? 30 : 25,
+                    fontSize: valFont,
                     fontWeight: 700,
                     color: accentText,
                     opacity: valOp,
                     transform: `translate3d(${((1 - valOp) * -10).toFixed(1)}px, 0, 0)`,
+                    maxWidth: labelColW,
+                    overflow: "hidden",
+                    textOverflow: "ellipsis",
                     whiteSpace: "nowrap",
                   }}
                 >

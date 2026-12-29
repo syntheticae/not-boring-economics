@@ -1,44 +1,32 @@
 ---
 name: sec-10k-forensics
-description: Free ($0) SEC EDGAR Form 10-K / 20-F quantitative verification playbook using edgartools for Not Boring Economics episodes. Use whenever auditing a public company's revenue, margins, membership/deferred revenue, DIO/DPO working capital float, or peer comparisons before drafting a script.
+description: >-
+  Free ($0) SEC EDGAR Form 10-K / 20-F / 10-Q verification playbook using
+  `scripts/sec_audit.py` and `edgartools` for Not Boring Economics Track 1 episodes.
+  Use whenever auditing revenue, margins, deferred/stored-value float, cash/debt,
+  or peer benchmarks before scripting.
 ---
 
-# SEC 10-K Forensics (`edgartools`, `$0`)
+# SEC 10-K Forensics (`scripts/sec_audit.py` + `edgartools`, `$0`)
 
-Use this skill in **Step 1** of `nbe-pipeline` before writing any financial claim into a script.
+Run in **Wave 1** of any Track 1 (`Company Forensics`) episode before scripting financial claims.
 
-## 1. Setup & Identity
-SEC EDGAR requires a descriptive User-Agent email (`edgartools` handles it via `set_identity`):
+## 1. Fast Parallel EDGAR Audit CLI (Run First)
+`scripts/sec_audit.py` pulls the latest Form `10-K` (with `20-F` fallback) and `10-Q` in parallel for the primary ticker + up to 3 peers (`ThreadPoolExecutor(max_workers=4)`), reading SEC User-Agent from `SEC_EDGAR_IDENTITY` (or default studio identity):
 
-```python
-from edgar import Company, set_identity
-set_identity("NotBoringEconomics research@notboringeconomics.example")
+```bash
+python3 scripts/sec_audit.py \
+  --ticker SBUX --peers MCD,CMG \
+  --out out/epXX_sec_dump.json \
+  --md-out out/epXX_sec_table.md
 ```
 
-Install once on Remote Linux via `scripts/bootstrap_remote_env.sh` (`pip install edgartools`).
+Outputs exact accession numbers, EDGAR URLs, fiscal period end dates, revenue, operating income/margin, cash/debt, deferred/stored-value liabilities, and a 3-year audited trend in JSON + concise markdown tables.
 
-## 2. Pull Latest Audited Form 10-K / 20-F
-```python
-co = Company("COST")  # e.g. DAL, UAL, AAL, SBUX, MCD, NKE, LYV, ABNB
-filing = co.get_filings(form="10-K").latest()
-print(filing.filing_date, filing.accession_no, filing.homepage_url)
+## 2. Targeted Footnotes (Only When Thesis Requires Deeper Detail)
+Use `edgartools` selectively for disclosures outside top-level XBRL (e.g., breakage revenue, segment margins, working-capital float: `DIO = (Avg Inventory / COGS) * 365`, `DPO = (Avg AP / COGS) * 365`).
 
-fin = filing.obj().financials
-print(fin.income_statement())
-print(fin.balance_sheet())
-print(fin.cash_flow_statement())
-```
-
-## 3. Forensic Ratios to Extract (Always Cite Fiscal Year End!)
-1. **Revenue Split & Gross Margin:** Merchandise/core product vs recurring fees/loyalty/high-margin segments.
-2. **Operating Income Decomposition:** Compare operating profit WITH vs WITHOUT the hidden profit engine (e.g., membership fees, credit-card loyalty sales, franchise royalties).
-3. **Working-Capital Float (Cash Conversion Cycle):**
-   - `DIO = (Average Inventory / COGS) * 365`
-   - `DPO = (Average Accounts Payable / COGS) * 365`
-   - Add **Deferred Revenue / Air Traffic Liability / Loyalty Liability** from the Balance Sheet to quantify zero-interest customer float.
-4. **Peer Benchmark:** Always pull 2–3 public peers' latest 10-Ks for side-by-side comparison (`PnLStatement` / `MarkerChart`).
-
-## 4. Truthfulness & Compliance Rules
-- **Audited 10-K Fact vs. Press/Interview Lore:** Explicitly label quotes, founder stories, or unreported plant CapEx as *"reported in interviews / trade press — NOT a printed 10-K line item"*.
-- Record exact URLs, accession numbers, and fiscal year-end dates inside `data/<ep>_sources.md` (and copy core links into the YouTube description `PRIMARY SOURCES` block).
-- Never frame forensic metrics as stock recommendations, price targets, or investment advice.
+## 3. Source Ledger Discipline (`data/<ep>_sources.md`) & YPP Rules
+- **Budget:** Keep `data/<ep>_sources.md` **`<= 8 KB`** with **`6–10` primary URLs** (paste `out/epXX_sec_table.md` + verified footnote bullets; never dump raw XBRL walls).
+- **Fact vs. Lore:** Explicitly label press quotes/anecdotes as *trade press / historical record — not a 10-K line item*. Always cite fiscal period end dates + accession numbers.
+- **Zero Financial Advice:** Pure corporate accounting forensics — never price targets or buy/sell framing.

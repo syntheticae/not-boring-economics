@@ -1,19 +1,28 @@
 #!/usr/bin/env python3
-"""Not Boring Economics v5.1 — Deterministic Pre-TTS Script Craft & Anti-Slop Auditor.
+"""Not Boring Economics v5.4 — Deterministic Pre-TTS Script Craft & Anti-Slop Auditor.
 
-Runs BEFORE spending Gemini TTS quota (Gate S prerequisite):
-  1. Hook scoring via repo `.agents/skills/nbe-yt-hooks/hookscore.py` on Ch01, Short1, and Short2 (>= 65).
-  2. Spoken-Word + Digit Number Counter (catches spelled-out numbers like "one point nine five trillion"
-     that bypassed legacy digit-only regexes) to prevent "Bloomberg Number Walls".
-  3. Direct "you" engagement across chapters (>= 5/7 chapters) and Shorts.
-  4. Standalone Shorts hygiene: 125-155w sweet spot (<= 165w cap), <= 6 numeric concepts,
-     1-2 [[PAUSE:0.45..0.65]] twist breaths, zero promo outro phrases, and visible END -> OPEN loop seam.
-  5. AI-tell hygiene: §1 not-X-but-Y, §4 staged run-ups, §12 stock AI buzzwords, §15 trailing -ing riders,
-     em-dashes (<= 6), contractions (>= 60%), and sentence cadence (12-18w).
+Runs BEFORE spending Gemini TTS quota (Gate S prerequisite, synced 100% with Gate S):
+  1. Hook scoring via repo `.agents/skills/nbe-yt-hooks/hookscore.py` on Ch01, Short1, and Short2 (>= 65),
+     plus N-1 Ch01 opener clone check and Short1/Short2 opener stem diversity.
+  2. Expanded Spoken-Word + Digit Number Wall audit:
+     - First 60 words <= 3 numeric concepts.
+     - Per-chapter <= 14.0/300w hard ERROR (<= 12.0/300w target WARN).
+     - Per-[[BEAT:...]] <= 4 hard ERROR (<= 3 target WARN).
+     - 3-sentence sliding window >= 6 ERROR (Gate S Auto-Fail #3; >= 5 WARN).
+  3. Direct "you" engagement (>= 5/7 chapters, 0 consecutive middle-chapter ch02-ch06 deserts) & both Shorts.
+  4. Anti-Monotony & Rhythm checks: maxRunNoShort (<= 14 WARN, <= 20 ERROR), stdev(sent_words) >= 5.5,
+     >= 12% punchy <= 8w hits, >= 1 causal turn per 120w, ch05 <= 250w 3D render budget.
+  5. Standalone Shorts hygiene: 125-155w sweet spot (< 105 or > 165 ERROR), <= 6 numeric concepts
+     (<= 5 WARN), >= 1 [[PAUSE:0.45..0.65]] mandatory twist breath, zero promo outros,
+     open-bridge loop seam, and VerticalCaptionBand token <= 16 chars safety.
+  6. TTS pronunciation hazard scanner (`audit_tts_hazards`): bans phonetic hack leakage (`dot-AI` / `dot A-I`)
+     and flags known Puck slur/diction traps (`cautiously`, sentence-initial `Add <noun>`, `single-`, etc.).
+  7. Deterministic `sources.md` numeric grounding cross-check (`ungroundedFigures[]`).
 
 Usage:
-  py -3 scripts/audit_script_craft.py --episode ep21 --strict
-  py -3 scripts/audit_script_craft.py --episode ep20 --warn-only
+  python3 scripts/audit_script_craft.py --episode ep26 --strict
+  python3 scripts/audit_script_craft.py --episode ep25 --json
+  python3 scripts/audit_script_craft.py --episode ep25 --warn-only
 """
 
 from __future__ import annotations
@@ -21,6 +30,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import statistics
 import subprocess
 import sys
 from collections import Counter
@@ -31,9 +41,13 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 HOOKSCORE_SCRIPT = ROOT_DIR / ".agents" / "skills" / "nbe-yt-hooks" / "hookscore.py"
 
 BEAT_OR_PAUSE_RE = re.compile(r"\[\[(?:BEAT|PAUSE):[^\]]+\]\]", re.I)
+BEAT_TAG_RE = re.compile(r"\[\[\s*BEAT\s*:\s*([A-Za-z0-9_-]+)\s*\]\]", re.I)
 PAUSE_TAG_RE = re.compile(r"\[\[PAUSE:([0-9]+(?:\.[0-9]+)?)\]\]", re.I)
 
 YOU_RE = re.compile(r"\b(?:you|your|you're|you'll|you've|yourself)\b", re.I)
+CAUSAL_TURN_RE = re.compile(r"\b(?:but|so|yet|instead|until|however)\b", re.I)
+ENCYCLOPEDIC_TRANSITION_RE = re.compile(r"\b(?:furthermore|moreover|additionally|in addition)\b", re.I)
+
 CONTRACTED_RE = re.compile(
     r"\b(?:don't|doesn't|didn't|won't|wouldn't|can't|couldn't|isn't|aren't|wasn't|weren't|"
     r"it's|that's|here's|there's|you're|you'll|we're|they're|they'll|what's|who's|haven't|hasn't)\b",
@@ -52,17 +66,24 @@ _NUM_WORD = (
 )
 _SCALE_UNIT = (
     r"(?:percent|billion|million|trillion|thousand|hundred|dollars?|cents?|years?|months?|weeks?|days?|hours?|minutes?|"
-    r"times|fold|basis\s+points?|branches|employees|accounts|stores|banks|shares|tons?)"
+    r"times|fold|basis\s+points?|branches|employees|accounts|stores|banks|shares|tons?|"
+    r"decades?|centur(?:y|ies)|pounds?|euros?|francs?|bucks?|grand|carloads?|sacks?|bags?|"
+    r"sites?|clinics?|hospitals?|transplants?|watches?|countries|residents|people|families|deals?|contracts?)"
 )
+_DIGITS = r"\d+(?:,\d{3})*(?:\.\d+)?"
 NUMERIC_CONCEPT_RE = re.compile(
     rf"(?:"
-    rf"\$\d[\d,\.]*(?:\s*(?:[bmkBMK]|billion|million|trillion|thousand))?|"
-    rf"\b\d[\d,\.]*(?:\s*(?:%|percent|x|times|billion|million|trillion|thousand))?\b|"
+    rf"\${_DIGITS}(?:\s*(?:trillion|billion|million|thousand|[bmkBMK]\b))?|"
+    rf"\b{_DIGITS}(?:\s*(?:%|percent\b|x\b|times\b|trillion\b|billion\b|million\b|thousand\b))?|"
     rf"\b(?:nineteen|twenty)\s+(?:hundred|oh\s+{_NUM_WORD}|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|"
     rf"seventeen|eighteen|nineteen|twenty(?:[-\s]+{_NUM_WORD})?|thirty(?:[-\s]+{_NUM_WORD})?|"
     rf"forty(?:[-\s]+{_NUM_WORD})?|fifty(?:[-\s]+{_NUM_WORD})?|sixty(?:[-\s]+{_NUM_WORD})?|"
     rf"seventy(?:[-\s]+{_NUM_WORD})?|eighty(?:[-\s]+{_NUM_WORD})?|ninety(?:[-\s]+{_NUM_WORD})?)\b|"
+    rf"\bhalf\s+a\s+(?:billion|million|thousand|dollar)\b|"
+    rf"\ba\s+(?:hundred|thousand|million|billion|trillion|quarter|third|fifth|tenth|dozen)\b|"
     rf"\b{_NUM_WORD}(?:[-\s]+(?:point|and|{_NUM_WORD}|hundred|thousand|million|billion|trillion))*\s+{_SCALE_UNIT}\b|"
+    rf"\b(?:two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)[-\s]+(?:year|month|day|way|grand|hundred)s?\b|"
+    rf"\b(?!unfold|enfold|refold|blindfold|scaffold|billfold|penfold|infold|outfold|overfold)[a-z]+fold\b|"
     rf"\b(?:twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)-{_NUM_WORD}\b"
     rf")",
     re.I,
@@ -103,33 +124,325 @@ CLICHE_RE = re.compile(
     re.I,
 )
 
+# TTS pronunciation hazard patterns (NBE v5.4)
+PHONETIC_HACK_RE = re.compile(
+    r"\bdot-(?!com\s+(?:bubble|era|boom|crash|bust|money|stocks?|mania|wave|meltdown)\b)"
+    r"(?:[A-Za-z](?:-[A-Za-z])+|[A-Za-z]{2,5})\b|\bdot\s+[A-Z](?:-[A-Z])+\b"
+)
+CAUTIOUSLY_RE = re.compile(r"\bcautiously\b", re.I)
+SENT_INIT_ADD_RE = re.compile(r"(?:^|[.!?]\s+)(Add\s+[A-Za-z][a-z]+)")
+SINGLE_COMPOUND_RE = re.compile(r"\bsingle-[A-Za-z]+\b", re.I)
+TRIPLE_HYPHEN_RE = re.compile(r"\b[A-Za-z]+(?:-[A-Za-z]+){2,}\b")
+_NON_PROPER_LEADERS = (
+    r"Because|When|While|After|Before|Once|Until|Since|Unless|Although|Though|Then|Now|Yet|Still|Even|"
+    r"Inside|Across|Through|Under|Over|Every|Most|Many|Some|All|Both|That|This|These|Those|Here|There|"
+    r"Where|What|Which|Who|Why|How|From|Into|With|Without|About|Against|Between|During|Behind|Beyond|"
+    r"Nearly|Almost|Barely|Roughly|Only|Just|Instead|However|Meanwhile|Finally|Better|Worse|Unlike|Like|The|And|But|For|Nor"
+)
+MULTI_PROPER_POSS_RE = re.compile(rf"\b(?!{_NON_PROPER_LEADERS}\b)[A-Z][a-z]+\s+[A-Z][a-z]+['’]s\b")
+SLASH_TOKEN_RE = re.compile(r"(?<!https:)(?<!http:)(?<!/)\b[A-Za-z0-9]+/[A-Za-z0-9]+\b(?!/)")
+LATIN_ABBREV_RE = re.compile(r"\b(?:e\.g\.|i\.e\.|etc\.|vs\.)", re.I)
+ROMAN_NUMERAL_RE = re.compile(
+    r"\b(?:(?:Title|Category|Chapter|Part|Act|Phase|Stage|Tier|World War|Article|Section|Amendment|"
+    r"King|Queen|Pope|Henry|Louis|Charles|George|Edward|Richard|Elizabeth)\s+"
+    r"(?:II|III|IV|V|VI|VII|VIII|IX|X|XI|XII)|(?:II|III|IV|VI|VII|VIII|IX|XI|XII))\b"
+)
+NON_BUILTIN_TLD_RE = re.compile(
+    r"(?<!\w)\.(?:agent|gg|app|dev|xyz|crypto|tech|cloud|store|shop|online|site|me|uk|ca|de|fr|jp)\b",
+    re.I,
+)
+
+OPEN_LOOP_TAIL_RE = re.compile(
+    r"(?:\b(?:where|why|yet|so|that|though|when|which|how|because|until|while|since|if|unless|"
+    r"but|and|or|before|after|without|every|into|from|for|to|of|with|than|as)|[—:,\-])$",
+    re.I,
+)
+CLOSED_LOOP_STOP_RE = re.compile(r"[.!][\"'”’)\]]*$")
+IF_WHY_OPENER_RE = re.compile(r"^if\b.*\bwhy\b.*\?$", re.I)
+
+FILING_FORM_RE = re.compile(r"\b(?:Form\s+)?(?:10-K|10-Q|20-F|8-K|S-1)s?\b|\bQ[1-4]\b|\bFY\s*20\d{2}\b", re.I)
+
+# Grounding extractors for sources.md cross-check
+_GROUND_DOLLAR_RE = re.compile(
+    r"(?:US\$|EC\$|A\$|C\$|HK\$|S\$|\$)\s*(\d[\d,]*(?:\.\d+)?)\s*"
+    r"(trillion|billion|million|thousand|[TBMK](?![a-z]))?",
+    re.I,
+)
+_GROUND_PERCENT_RE = re.compile(r"[-+]?(\d[\d,]*(?:\.\d+)?)\s*(%|percent\b)", re.I)
+_GROUND_YEAR_RE = re.compile(r"\b(1[6-9]\d{2}|20\d{2})\b")
+_SCALE_MULT = {
+    "": 1.0,
+    "k": 1e3,
+    "thousand": 1e3,
+    "m": 1e6,
+    "million": 1e6,
+    "b": 1e9,
+    "billion": 1e9,
+    "t": 1e12,
+    "trillion": 1e12,
+}
+
 
 def strip_markers(text: str) -> str:
     return " ".join(BEAT_OR_PAUSE_RE.sub(" ", text or "").split()).strip()
 
 
-def first_sentence(text: str) -> str:
+def split_sentences(text: str) -> list[str]:
     clean = strip_markers(text)
     if not clean:
-        return ""
-    parts = [s.strip() for s in re.split(r"(?<=[.!?])\s+", clean) if s.strip()]
-    return parts[0] if parts else clean
+        return []
+    return [s.strip() for s in re.split(r"(?<=[.!?])\s+", clean) if s.strip()]
+
+
+def first_sentence(text: str) -> str:
+    parts = split_sentences(text)
+    return parts[0] if parts else ""
 
 
 def last_sentence(text: str) -> str:
-    clean = strip_markers(text)
-    if not clean:
-        return ""
-    parts = [s.strip() for s in re.split(r"(?<=[.!?])\s+", clean) if s.strip()]
-    return parts[-1] if parts else clean
-
-
-FILING_FORM_RE = re.compile(r"\b(?:Form\s+)?(?:10-K|10-Q|20-F|8-K|S-1)s?\b|\bQ[1-4]\b|\bFY\s*20\d{2}\b", re.I)
+    parts = split_sentences(text)
+    return parts[-1] if parts else ""
 
 
 def count_numeric_concepts(text: str) -> list[str]:
     clean = FILING_FORM_RE.sub(" ", strip_markers(text))
     return [m.group(0).strip() for m in NUMERIC_CONCEPT_RE.finditer(clean)]
+
+
+def split_beat_segments(raw_text: str) -> list[tuple[str, str]]:
+    """Split raw script text into [(beat_name, clean_segment_text), ...] by [[BEAT:...]] tags."""
+    if not raw_text:
+        return []
+    matches = list(BEAT_TAG_RE.finditer(raw_text))
+    if not matches:
+        return []
+    out: list[tuple[str, str]] = []
+    for idx, m in enumerate(matches):
+        start = m.end()
+        end = matches[idx + 1].start() if idx + 1 < len(matches) else len(raw_text)
+        seg = strip_markers(raw_text[start:end])
+        if seg:
+            out.append((m.group(1).strip(), seg))
+    return out
+
+
+def audit_tts_hazards(
+    text: str,
+    overrides: dict[str, str] | None = None,
+) -> dict[str, Any]:
+    """Scan display script text for phonetic-hack leakage (ERROR) and Puck slur hazards (WARN)."""
+    clean = strip_markers(text)
+    ov_keys = [str(k).strip().lower() for k in (overrides or {}) if str(k).strip()]
+
+    def _overridden(phrase: str) -> bool:
+        low = phrase.strip().lower()
+        return any(low == k or low in k or k in low for k in ov_keys)
+
+    err_items: list[dict[str, str]] = []
+    warn_items: list[dict[str, str]] = []
+
+    hack_matches: set[str] = set()
+    for m in PHONETIC_HACK_RE.finditer(clean):
+        val = m.group(0).strip()
+        hack_matches.add(val.lower())
+        err_items.append(
+            {
+                "kind": "phonetic_hack_leak",
+                "match": val,
+                "hint": f"Remove phonetic hack '{val}' from visible text; write clean '.tld' (tts_pronunciation.py expands automatically)",
+            }
+        )
+
+    for m in CAUTIOUSLY_RE.finditer(clean):
+        val = m.group(0)
+        if not _overridden(val):
+            warn_items.append(
+                {
+                    "kind": "puck_slur_cautiously",
+                    "match": val,
+                    "hint": "Puck slurs 'cautiously' as 'costly' — swap to 'slowly' or 'carefully'",
+                }
+            )
+
+    for m in SENT_INIT_ADD_RE.finditer(clean):
+        val = m.group(1)
+        if not _overridden(val):
+            warn_items.append(
+                {
+                    "kind": "puck_slur_sent_init_add",
+                    "match": val,
+                    "hint": f"Sentence-initial '{val}' can slur — swap to 'Plus ...'",
+                }
+            )
+
+    for m in SINGLE_COMPOUND_RE.finditer(clean):
+        val = m.group(0)
+        if not _overridden(val):
+            warn_items.append(
+                {
+                    "kind": "puck_slur_single_compound",
+                    "match": val,
+                    "hint": f"Swap '{val}' to 'individual ...' or 'one ...' for crisp Puck diction",
+                }
+            )
+
+    for m in TRIPLE_HYPHEN_RE.finditer(clean):
+        val = m.group(0)
+        if val.lower() in hack_matches or _overridden(val):
+            continue
+        warn_items.append(
+            {
+                "kind": "triple_hyphen_chain",
+                "match": val,
+                "hint": f"Break up 3+-part hyphen compound '{val}' for crisp Puck diction",
+            }
+        )
+
+    for m in MULTI_PROPER_POSS_RE.finditer(clean):
+        val = m.group(0)
+        if not _overridden(val):
+            warn_items.append(
+                {
+                    "kind": "multi_proper_possessive",
+                    "match": val,
+                    "hint": f"Multi-word proper-noun possessive '{val}' can clip in Puck — rephrase or add pronunciationOverrides",
+                }
+            )
+
+    for m in SLASH_TOKEN_RE.finditer(clean):
+        val = m.group(0)
+        if not _overridden(val):
+            warn_items.append(
+                {
+                    "kind": "slash_token",
+                    "match": val,
+                    "hint": f"Spell out slash phrase '{val}' ('per'/'or') or add pronunciationOverrides",
+                }
+            )
+
+    for m in LATIN_ABBREV_RE.finditer(clean):
+        val = m.group(0)
+        if not _overridden(val):
+            warn_items.append(
+                {
+                    "kind": "latin_abbrev",
+                    "match": val,
+                    "hint": f"Spell out Latin abbreviation '{val}' ('for example', 'that is', 'versus') for Puck",
+                }
+            )
+
+    for m in ROMAN_NUMERAL_RE.finditer(clean):
+        val = m.group(0)
+        if not _overridden(val):
+            warn_items.append(
+                {
+                    "kind": "roman_numeral",
+                    "match": val,
+                    "hint": f"Spell out Roman numeral '{val}' or add pronunciationOverrides",
+                }
+            )
+
+    for m in NON_BUILTIN_TLD_RE.finditer(clean):
+        val = m.group(0)
+        if not _overridden(val):
+            warn_items.append(
+                {
+                    "kind": "non_builtin_tld",
+                    "match": val,
+                    "hint": f"Add pronunciationOverrides entry for '{val}' (e.g. 'dot {val[1:]}') so Puck never says 'point {val[1:]}'",
+                }
+            )
+
+    return {
+        "errors": err_items,
+        "warnings": warn_items,
+        "errorCount": len(err_items),
+        "warningCount": len(warn_items),
+    }
+
+
+def _parse_dollar_matches(text: str) -> list[tuple[str, float, float]]:
+    """Return list of (raw, usd_value, unit_step) for currency mentions."""
+    out: list[tuple[str, float, float]] = []
+    for m in _GROUND_DOLLAR_RE.finditer(text):
+        num_str = m.group(1).replace(",", "")
+        unit = (m.group(2) or "").strip().lower()
+        try:
+            base = float(num_str)
+        except ValueError:
+            continue
+        mult = _SCALE_MULT.get(unit, 1.0)
+        dec_places = len(num_str.split(".")[1]) if "." in num_str else 0
+        unit_step = mult * (10.0 ** (-dec_places))
+        out.append((m.group(0).strip(), base * mult, unit_step))
+    return out
+
+
+def audit_sources_grounding(
+    units: dict[str, str],
+    sources_text: str,
+) -> list[dict[str, Any]]:
+    """Cross-check $, %, and 4-digit years in script units against data/<ep>_sources.md."""
+    if not sources_text.strip():
+        return []
+
+    src_dollars = _parse_dollar_matches(sources_text)
+    src_percents = []
+    for m in _GROUND_PERCENT_RE.finditer(sources_text):
+        try:
+            src_percents.append(abs(float(m.group(1).replace(",", ""))))
+        except ValueError:
+            pass
+    src_years = {m.group(1) for m in _GROUND_YEAR_RE.finditer(sources_text)}
+
+    ungrounded: list[dict[str, Any]] = []
+    seen: set[tuple[str, str]] = set()
+
+    for loc, txt in units.items():
+        clean = FILING_FORM_RE.sub(" ", strip_markers(txt))
+
+        # Dollar figures
+        for raw, val, step in _parse_dollar_matches(clean):
+            key = (loc, raw.lower())
+            if key in seen:
+                continue
+            matched = raw.lower() in sources_text.lower()
+            if not matched:
+                tol = max(0.015 * abs(val), 0.55 * step)
+                for _, sval, _ in src_dollars:
+                    if abs(val - sval) <= max(tol, 0.015 * abs(sval)):
+                        matched = True
+                        break
+            if not matched:
+                seen.add(key)
+                ungrounded.append({"location": loc, "kind": "dollar", "raw": raw})
+
+        # Percentages
+        for m in _GROUND_PERCENT_RE.finditer(clean):
+            raw = m.group(0).strip()
+            key = (loc, raw.lower())
+            if key in seen:
+                continue
+            try:
+                val = abs(float(m.group(1).replace(",", "")))
+            except ValueError:
+                continue
+            matched = any(abs(val - sv) <= max(0.6, 0.015 * max(val, sv)) for sv in src_percents)
+            if not matched:
+                seen.add(key)
+                ungrounded.append({"location": loc, "kind": "percent", "raw": raw})
+
+        # 4-digit years
+        for m in _GROUND_YEAR_RE.finditer(clean):
+            yr = m.group(1)
+            key = (loc, yr)
+            if key in seen:
+                continue
+            if yr not in src_years:
+                seen.add(key)
+                ungrounded.append({"location": loc, "kind": "year", "raw": yr})
+
+    return ungrounded
 
 
 def score_hook(line: str, hookscore_path: Path | None = None) -> dict[str, Any] | None:
@@ -205,32 +518,75 @@ def load_episode_scripts(ep: str, root_dir: Path = ROOT_DIR) -> tuple[dict[str, 
     return ch_raw, vt_raw, vt_titles
 
 
+def load_episode_overrides(ep: str, root_dir: Path = ROOT_DIR) -> dict[str, dict[str, str]]:
+    """Load merged pronunciationOverrides keyed by unit id (`ch01`, `short1`, etc.)."""
+    out: dict[str, dict[str, str]] = {}
+    for fname, list_keys in (
+        (f"{ep}_chapters.json", ("chapters",)),
+        (f"{ep}_verticals.json", ("verticals", "clips")),
+    ):
+        fpath = root_dir / "data" / fname
+        if not fpath.exists():
+            continue
+        try:
+            doc = json.loads(fpath.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        top_ov = doc.get("pronunciationOverrides") if isinstance(doc.get("pronunciationOverrides"), dict) else {}
+        items = []
+        for lk in list_keys:
+            if isinstance(doc.get(lk), list):
+                items = doc[lk]
+                break
+        for item in items:
+            uid = str(item.get("id") or "?")
+            merged = dict(top_ov)
+            if isinstance(item.get("pronunciationOverrides"), dict):
+                merged.update(item["pronunciationOverrides"])
+            if merged:
+                out[uid] = {str(k): str(v) for k, v in merged.items()}
+    return out
+
+
+def _two_word_stem(sentence: str) -> str:
+    toks = re.findall(r"[a-zA-Z']+", (sentence or "").lower())
+    return f"{toks[0]} {toks[1]}" if len(toks) >= 2 else ""
+
+
 def audit_script_spec(
     chapters_raw: dict[str, str],
     verticals_raw: dict[str, str],
     vertical_titles: dict[str, str] | None = None,
     *,
     strict: bool = False,
+    v54_strict: bool = False,
     min_hook_score: int = 65,
     hookscore_path: Path | None = None,
     episode_title: str = "",
     enforce_unique_short_stems: bool = False,
+    prev_ch01_opener: str = "",
+    sources_text: str = "",
+    overrides_by_unit: dict[str, dict[str, str]] | None = None,
 ) -> tuple[list[str], list[str], dict[str, Any]]:
-    """Run all NBE v5.1 deterministic script craft checks. Returns (errors, warnings, report)."""
+    """Run all NBE v5.4 deterministic script craft checks. Returns (errors, warnings, report)."""
     errors: list[str] = []
     warnings: list[str] = []
     bucket = errors if strict else warnings
+    v54_bucket = errors if (strict and v54_strict) else warnings
     titles = vertical_titles or {}
+    ov_map = overrides_by_unit or {}
 
     chapters_clean = {cid: strip_markers(txt) for cid, txt in chapters_raw.items()}
+    verticals_clean = {vid: strip_markers(txt) for vid, txt in verticals_raw.items()}
     full_long = "\n".join(chapters_clean.values()).strip()
 
-    # 1. Hookscore on Ch01 + Short1 + Short2
+    # 1. Hookscore on Ch01 + Short1 + Short2 + N-1 opener clone check
     hooks_report: dict[str, Any] = {}
     ch01_id = "ch01" if "ch01" in chapters_clean else (next(iter(chapters_clean), "") if chapters_clean else "")
+    ch01_opener = first_sentence(chapters_clean[ch01_id]) if ch01_id else ""
     hook_targets: list[tuple[str, str]] = []
     if ch01_id:
-        hook_targets.append((ch01_id, first_sentence(chapters_clean[ch01_id])))
+        hook_targets.append((ch01_id, ch01_opener))
     for vid, vtxt in verticals_raw.items():
         hook_targets.append((vid, first_sentence(vtxt)))
 
@@ -241,7 +597,28 @@ def audit_script_spec(
             if res["score"] < min_hook_score:
                 bucket.append(f"ScriptCraft: {label} hookscore {res['score']} < {min_hook_score} ({res['weakest']})")
 
-    # 2. Spoken + Digit Number Wall audit (Ch01 opening + per-chapter density)
+    prev_opener_report: dict[str, Any] = {}
+    if ch01_opener and prev_ch01_opener:
+        cur_stem = _two_word_stem(ch01_opener)
+        prev_stem = _two_word_stem(prev_ch01_opener)
+        cur_if_why = bool(IF_WHY_OPENER_RE.match(ch01_opener.strip()))
+        prev_if_why = bool(IF_WHY_OPENER_RE.match(prev_ch01_opener.strip()))
+        prev_opener_report = {
+            "currentStem": cur_stem,
+            "prevStem": prev_stem,
+            "stemMatch": bool(cur_stem and cur_stem == prev_stem),
+            "consecutiveIfWhy": bool(cur_if_why and prev_if_why),
+        }
+        if prev_opener_report["stemMatch"]:
+            v54_bucket.append(
+                f"ScriptCraft: Ch01 repeats N-1 2-word opener stem '{cur_stem}' — vary cold-open syntax"
+            )
+        if prev_opener_report["consecutiveIfWhy"]:
+            v54_bucket.append(
+                "ScriptCraft: Ch01 repeats N-1 'If ..., why ...?' opener formula back-to-back"
+            )
+
+    # 2. Spoken + Digit Number Wall audit (opening 60w, per-chapter, per-beat, 3-sentence sliding window)
     first60 = " ".join(full_long.split()[:60])
     opening_nums = count_numeric_concepts(first60)
     if len(opening_nums) > 3:
@@ -251,7 +628,11 @@ def audit_script_spec(
         )
 
     nums_by_chapter: dict[str, dict[str, Any]] = {}
-    for cid, txt in chapters_clean.items():
+    beat_numbers: dict[str, list[dict[str, Any]]] = {}
+    three_sent_windows: dict[str, dict[str, Any]] = {}
+
+    for cid, raw_txt in chapters_raw.items():
+        txt = chapters_clean[cid]
         wc = len(txt.split())
         found = count_numeric_concepts(txt)
         per_300 = round(len(found) * 300.0 / max(1, wc), 1)
@@ -261,12 +642,55 @@ def audit_script_spec(
                 f"ScriptCraft: {cid} Bloomberg number wall ({len(found)} numeric concepts in {wc}w = "
                 f"{per_300}/300w > 18.0 cap — offload secondary figures to charts/receipts)"
             )
-        elif wc >= 150 and per_300 > 14.0:
+        elif wc >= 120 and per_300 > 14.0:
+            v54_bucket.append(
+                f"ScriptCraft: {cid} number density ({len(found)} in {wc}w = {per_300}/300w > 14.0/300w Gate S hard cap; target <= 12/300w)"
+            )
+        elif wc >= 120 and per_300 > 12.0:
             warnings.append(
-                f"ScriptCraft: {cid} dense numbers ({len(found)} in {wc}w = {per_300}/300w; target <= 14/300w)"
+                f"ScriptCraft: {cid} dense numbers ({len(found)} in {wc}w = {per_300}/300w; target <= 12/300w)"
             )
 
-    # 3. Direct "you" engagement across chapters
+        # Per-[[BEAT:...]] numeric cap
+        segs = split_beat_segments(raw_txt)
+        if segs:
+            b_rows: list[dict[str, Any]] = []
+            for bname, btxt in segs:
+                bnums = count_numeric_concepts(btxt)
+                b_rows.append({"beat": bname, "count": len(bnums), "numbers": bnums})
+                if len(bnums) > 4:
+                    v54_bucket.append(
+                        f"ScriptCraft: {cid}:[[BEAT:{bname}]] packs {len(bnums)} numeric concepts > 4 hard cap (target <= 3: {bnums[:6]})"
+                    )
+                elif len(bnums) > 3:
+                    warnings.append(
+                        f"ScriptCraft: {cid}:[[BEAT:{bname}]] has {len(bnums)} numeric concepts (target <= 3 per beat: {bnums[:5]})"
+                    )
+            beat_numbers[cid] = b_rows
+
+        # 3-sentence sliding window (Gate S Auto-Fail #3)
+        ch_sents = split_sentences(txt)
+        max_w_cnt = 0
+        max_w_nums: list[str] = []
+        if ch_sents:
+            span_n = min(3, len(ch_sents))
+            for idx in range(0, max(1, len(ch_sents) - span_n + 1)):
+                wnums = count_numeric_concepts(" ".join(ch_sents[idx : idx + span_n]))
+                if len(wnums) > max_w_cnt:
+                    max_w_cnt = len(wnums)
+                    max_w_nums = wnums
+        three_sent_windows[cid] = {"maxIn3Sentences": max_w_cnt, "sample": max_w_nums[:8]}
+        if max_w_cnt >= 6:
+            v54_bucket.append(
+                f"ScriptCraft: {cid} stacks {max_w_cnt} numeric concepts in 3 consecutive sentences >= 6 "
+                f"(Gate S Auto-Fail #3: {max_w_nums[:6]})"
+            )
+        elif max_w_cnt >= 5:
+            warnings.append(
+                f"ScriptCraft: {cid} stacks {max_w_cnt} numeric concepts in 3 consecutive sentences (warn >= 5: {max_w_nums[:5]})"
+            )
+
+    # 3. Direct "you" engagement across chapters + consecutive middle-chapter desert check
     you_by_ch = {cid: len(YOU_RE.findall(txt)) for cid, txt in chapters_clean.items()}
     if len(chapters_clean) >= 5:
         missing_you = [cid for cid, cnt in you_by_ch.items() if cnt == 0]
@@ -278,11 +702,38 @@ def audit_script_spec(
                 f"({present_chs}/{len(chapters_clean)} chapters < {min_you_chs} target)"
             )
 
-    # 4. AI-tell & cadence metrics across Long-Form
-    sents = [s.strip() for s in re.split(r"(?<=[.!?])\s+", full_long) if s.strip()]
+    mid_ids = [cid for cid in ("ch02", "ch03", "ch04", "ch05", "ch06") if cid in chapters_clean]
+    consec_you_deserts: list[list[str]] = []
+    run_desert: list[str] = []
+    for cid in mid_ids:
+        if you_by_ch.get(cid, 0) == 0:
+            run_desert.append(cid)
+        else:
+            if len(run_desert) >= 2:
+                consec_you_deserts.append(list(run_desert))
+            run_desert = []
+    if len(run_desert) >= 2:
+        consec_you_deserts.append(list(run_desert))
+    if consec_you_deserts:
+        v54_bucket.append(
+            f"ScriptCraft: consecutive middle chapters with 0 'you' address: {consec_you_deserts} "
+            f"(pull the viewer back onto the desk)"
+        )
+
+    # 4. AI-tell, Anti-Monotony & Rhythm checks across Long-Form
+    sents = split_sentences(full_long)
     wc_list = [len(s.split()) for s in sents]
     avg_w = round(sum(wc_list) / max(1, len(wc_list)), 1)
     pct_gt25 = round(100.0 * sum(1 for w in wc_list if w > 25) / max(1, len(wc_list)), 1)
+    pct_punchy = round(100.0 * sum(1 for w in wc_list if w <= 8) / max(1, len(wc_list)), 1)
+    sent_stdev = round(statistics.stdev(wc_list), 2) if len(wc_list) >= 2 else 0.0
+    max_run_no_short = 0
+    cur_run = 0
+    for w in wc_list:
+        cur_run = cur_run + 1 if w > 9 else 0
+        if cur_run > max_run_no_short:
+            max_run_no_short = cur_run
+
     em_dashes = full_long.count("\u2014") + full_long.count(" -- ")
     contr = len(CONTRACTED_RE.findall(full_long))
     uncontr = len(UNCONTRACTED_RE.findall(full_long))
@@ -293,11 +744,28 @@ def audit_script_spec(
     buzz_counts = dict(Counter(m.group(0).lower() for m in AI_BUZZWORD_RE.finditer(full_long)))
     not_xy_hits = [m.group(0).strip() for m in NOT_X_BUT_Y_RE.finditer(full_long)]
     cliche_counts = dict(Counter(m.group(0).lower() for m in CLICHE_RE.finditer(full_long)))
+    encyc_hits = [m.group(0).lower() for m in ENCYCLOPEDIC_TRANSITION_RE.finditer(full_long)]
 
     if avg_w > 20.5:
         bucket.append(f"ScriptCraft: avg sentence length {avg_w}w > 20.5w max (target 12-18w)")
     if pct_gt25 > 22.0:
         warnings.append(f"ScriptCraft: {pct_gt25}% of sentences > 25w (target <= 20%)")
+    if max_run_no_short > 20:
+        v54_bucket.append(
+            f"ScriptCraft: monotone run of {max_run_no_short} consecutive sentences > 9w (> 20 hard cap; inject punchy <= 8w hits)"
+        )
+    elif max_run_no_short > 14:
+        warnings.append(
+            f"ScriptCraft: {max_run_no_short} consecutive sentences > 9w (> 14 target; vary rhythm with <= 8w punchlines)"
+        )
+    if len(wc_list) >= 10 and sent_stdev < 5.5:
+        warnings.append(
+            f"ScriptCraft: flat sentence length stdev {sent_stdev} < 5.5 target (mix crisp <= 8w punches with medium setups)"
+        )
+    if len(wc_list) >= 10 and pct_punchy < 12.0:
+        warnings.append(
+            f"ScriptCraft: only {pct_punchy}% punchy sentences (<= 8w) < 12% target"
+        )
     if em_dashes > 6:
         bucket.append(f"ScriptCraft: {em_dashes} em-dashes > 6 cap")
     if (contr + uncontr) >= 6 and contr_rate < 60.0:
@@ -312,65 +780,192 @@ def audit_script_spec(
         warnings.append(f"ScriptCraft: §1 'not just X, but Y' pattern repeated {len(not_xy_hits)}x")
     if sum(cliche_counts.values()) > 3:
         bucket.append(f"ScriptCraft: too many stock clichés ({cliche_counts})")
+    if encyc_hits:
+        warnings.append(f"ScriptCraft: encyclopedic transitions detected ({dict(Counter(encyc_hits))}) — prefer 'but/so/yet/instead'")
 
-    # 5. Standalone Shorts breathability, number cap, promo outro ban & loop seam
+    causal_by_ch: dict[str, dict[str, Any]] = {}
+    for cid, txt in chapters_clean.items():
+        wc = len(txt.split())
+        turns = len(CAUSAL_TURN_RE.findall(txt))
+        per_120 = round(turns * 120.0 / max(1, wc), 2)
+        causal_by_ch[cid] = {"turns": turns, "per120Words": per_120}
+        if wc >= 100 and per_120 < 1.0:
+            warnings.append(
+                f"ScriptCraft: {cid} low causal-turn density ({turns} in {wc}w = {per_120}/120w < 1.0 target; link beats with 'but/so/yet/instead')"
+            )
+
+    if "ch05" in chapters_clean:
+        ch05_wc = len(chapters_clean["ch05"].split())
+        if ch05_wc > 250:
+            warnings.append(
+                f"ScriptCraft: ch05 has {ch05_wc}w > 250w target (~78s @ 192 WPM) — keep 3D diorama chapter tight for fast cloud render"
+            )
+
+    # 5. Standalone Shorts breathability, number cap, pause tag, promo ban, loop seam & caption safety
     shorts_report: dict[str, Any] = {}
     for vid, raw_txt in verticals_raw.items():
-        clean_v = strip_markers(raw_txt)
+        clean_v = verticals_clean[vid]
         vwords = len(clean_v.split())
         vnums = count_numeric_concepts(clean_v)
         vpauses = [float(m.group(1)) for m in PAUSE_TAG_RE.finditer(raw_txt)]
+        valid_pauses = [p for p in vpauses if 0.45 <= p <= 0.65]
         vyou = len(YOU_RE.findall(clean_v))
         promo_hits = [m.group(0) for m in SHORT_PROMO_OUTRO_RE.finditer(clean_v + " " + titles.get(vid, ""))]
+        tail_trimmed = clean_v.rstrip()
+        closed_stop = bool(CLOSED_LOOP_STOP_RE.search(tail_trimmed))
+        open_bridge = (not closed_stop) and bool(OPEN_LOOP_TAIL_RE.search(tail_trimmed))
+        long_tokens = [
+            tok.strip(".,!?;:\"'“”‘’()[]—–")
+            for tok in clean_v.split()
+            if len(tok.strip(".,!?;:\"'“”‘’()[]—–")) > 16
+        ]
+
+        # Short 3-sentence window check
+        vsents = split_sentences(clean_v)
+        vmax_3s = 0
+        vmax_3s_nums: list[str] = []
+        if vsents:
+            span_n = min(3, len(vsents))
+            for idx in range(0, max(1, len(vsents) - span_n + 1)):
+                wnums = count_numeric_concepts(" ".join(vsents[idx : idx + span_n]))
+                if len(wnums) > vmax_3s:
+                    vmax_3s = len(wnums)
+                    vmax_3s_nums = wnums
+        three_sent_windows[vid] = {"maxIn3Sentences": vmax_3s, "sample": vmax_3s_nums[:6]}
+        if vmax_3s >= 6:
+            v54_bucket.append(
+                f"ScriptCraft: {vid} stacks {vmax_3s} numeric concepts in 3 consecutive sentences >= 6 (Gate S Auto-Fail #3)"
+            )
+
+        # Short per-beat check
+        vsegs = split_beat_segments(raw_txt)
+        if vsegs:
+            vb_rows: list[dict[str, Any]] = []
+            for bname, btxt in vsegs:
+                bnums = count_numeric_concepts(btxt)
+                vb_rows.append({"beat": bname, "count": len(bnums), "numbers": bnums})
+                if len(bnums) > 4:
+                    v54_bucket.append(
+                        f"ScriptCraft: {vid}:[[BEAT:{bname}]] packs {len(bnums)} numeric concepts > 4 hard cap"
+                    )
+                elif len(bnums) > 3:
+                    warnings.append(
+                        f"ScriptCraft: {vid}:[[BEAT:{bname}]] has {len(bnums)} numeric concepts (target <= 3 per beat)"
+                    )
+            beat_numbers[vid] = vb_rows
+
         seam = f"{last_sentence(clean_v)[-80:]}  -->  {first_sentence(clean_v)[:80]}"
         shorts_report[vid] = {
             "words": vwords,
             "numberCount": len(vnums),
             "numbers": vnums,
             "pauseTags": vpauses,
+            "validPauseCount": len(valid_pauses),
             "youCount": vyou,
             "promoHits": promo_hits,
+            "openLoopBridge": open_bridge,
+            "closedLoopStop": closed_stop,
+            "longTokensGt16": long_tokens,
             "loopSeam": seam,
         }
         if vwords > 165:
             bucket.append(f"ScriptCraft: {vid} has {vwords} spoken words > 165 crisp Short cap (target 125-155w)")
         elif vwords < 105:
-            warnings.append(f"ScriptCraft: {vid} has only {vwords} spoken words (target 125-155w)")
+            v54_bucket.append(f"ScriptCraft: {vid} has only {vwords} spoken words < 105 floor (target 125-155w)")
+        elif vwords < 125 or vwords > 155:
+            warnings.append(f"ScriptCraft: {vid} has {vwords} spoken words outside 125-155w sweet spot")
+
         if len(vnums) > 8:
             bucket.append(f"ScriptCraft: {vid} packs {len(vnums)} numeric concepts > 8 cap ({vnums[:8]})")
         elif len(vnums) > 6:
-            warnings.append(f"ScriptCraft: {vid} has {len(vnums)} numeric concepts (target <= 6 for breathability)")
+            v54_bucket.append(f"ScriptCraft: {vid} packs {len(vnums)} numeric concepts > 6 Gate S hard cap ({vnums[:7]})")
+        elif len(vnums) > 5:
+            warnings.append(f"ScriptCraft: {vid} has {len(vnums)} numeric concepts (target <= 5 for breathability)")
+
         if promo_hits:
             bucket.append(f"ScriptCraft: {vid} contains banned promo outro phrase(s): {promo_hits}")
         if vyou == 0:
             bucket.append(f"ScriptCraft: {vid} has 0 direct 'you' address (Shorts need personal stakes)")
-        if not vpauses:
-            warnings.append(f"ScriptCraft: {vid} has 0 [[PAUSE:0.45..0.65]] twist breath markers (recommended 1-2)")
+        if not valid_pauses:
+            if not vpauses:
+                v54_bucket.append(f"ScriptCraft: {vid} has 0 [[PAUSE:0.45..0.65]] twist breath markers (mandatory 1-2)")
+            else:
+                v54_bucket.append(
+                    f"ScriptCraft: {vid} pause markers {vpauses} outside required 0.45..0.65s window"
+                )
+        if closed_stop:
+            v54_bucket.append(
+                f"ScriptCraft: {vid} final sentence ends with closed '.'/'!' instead of an open grammatical loop connector"
+            )
+        elif not open_bridge:
+            warnings.append(
+                f"ScriptCraft: {vid} loop tail '{tail_trimmed[-36:]}' lacks an explicit open grammatical connector"
+            )
+        if long_tokens:
+            too_huge = [t for t in long_tokens if len(t) > 20]
+            if too_huge:
+                v54_bucket.append(
+                    f"ScriptCraft: {vid} contains >20-char caption token(s) {too_huge} (VerticalCaptionBand overflow risk)"
+                )
+            else:
+                warnings.append(
+                    f"ScriptCraft: {vid} contains >16-char display token(s) {long_tokens} (VerticalCaptionBand safety)"
+                )
 
-    # 5b. NBE v5.2 YouTube Packaging & Shorts Opener Variety
+    # 5b. NBE v5.2+ YouTube Packaging & Shorts Opener Variety
     if episode_title and len(episode_title.strip()) > 44:
         warnings.append(
             f"ScriptCraft: episode title is {len(episode_title.strip())} chars (> 44c target; verify core twist survives 40-char mobile feed cut)"
         )
     short_stems: dict[str, str] = {}
     for vid, raw_txt in verticals_raw.items():
-        toks = re.findall(r"[a-zA-Z']+", first_sentence(raw_txt).lower())
-        if len(toks) >= 2:
-            short_stems[vid] = f"{toks[0]} {toks[1]}"
+        st = _two_word_stem(first_sentence(raw_txt))
+        if st:
+            short_stems[vid] = st
     stem_vals = list(short_stems.values())
     if len(stem_vals) >= 2 and len(set(stem_vals)) < len(stem_vals):
         dup_msg = f"ScriptCraft: Shorts share identical 2-word opener stem ({short_stems}) — vary hook structures"
         (errors if (strict and enforce_unique_short_stems) else warnings).append(dup_msg)
 
+    # 6. TTS Pronunciation Hazards (Chapters + Shorts)
+    tts_hazards_report: dict[str, Any] = {}
+    all_units_raw = {**chapters_raw, **verticals_raw}
+    for uid, raw_txt in all_units_raw.items():
+        hz = audit_tts_hazards(raw_txt, overrides=ov_map.get(uid))
+        if hz["errorCount"] or hz["warningCount"]:
+            tts_hazards_report[uid] = hz
+        for item in hz["errors"]:
+            v54_bucket.append(f"TTSHazard[{uid}]: {item['hint']}")
+        for item in hz["warnings"]:
+            warnings.append(f"TTSHazard[{uid}]: {item['hint']}")
+
+    # 7. Deterministic sources.md numeric grounding cross-check
+    all_units_clean = {**chapters_clean, **verticals_clean}
+    ungrounded = audit_sources_grounding(all_units_clean, sources_text)
+    if ungrounded:
+        sample = [f"{u['location']}:{u['raw']}" for u in ungrounded[:8]]
+        warnings.append(
+            f"ScriptCraft: {len(ungrounded)} figure(s) not directly matched in sources.md (verify in Gate S): {sample}"
+        )
+
     report: dict[str, Any] = {
         "strict": strict,
+        "v54Strict": v54_strict,
         "hooks": hooks_report,
+        "prevOpenerCheck": prev_opener_report,
         "openingNumbers": opening_nums,
         "numbersByChapter": nums_by_chapter,
+        "beatNumbers": beat_numbers,
+        "threeSentenceWindows": three_sent_windows,
         "youByChapter": you_by_ch,
+        "consecutiveMiddleYouDeserts": consec_you_deserts,
+        "causalTurnsByChapter": causal_by_ch,
         "cadence": {
             "sentences": len(sents),
             "avgWords": avg_w,
+            "sentWordStdev": sent_stdev,
+            "pctPunchyLe8w": pct_punchy,
+            "maxRunNoShort": max_run_no_short,
             "pctGt25Words": pct_gt25,
             "contractionRatePct": contr_rate,
             "emDashes": em_dashes,
@@ -385,14 +980,28 @@ def audit_script_spec(
             "cliches": cliche_counts,
         },
         "shorts": shorts_report,
+        "ttsHazards": tts_hazards_report,
+        "ungroundedFigures": ungrounded,
     }
     return errors, warnings, report
+
+
+def _load_prev_ch01_opener(ep_num: int, root_dir: Path) -> str:
+    if ep_num <= 1:
+        return ""
+    prev_ep = f"ep{ep_num - 1:02d}"
+    prev_ch, _, _ = load_episode_scripts(prev_ep, root_dir=root_dir)
+    if not prev_ch:
+        return ""
+    cid = "ch01" if "ch01" in prev_ch else next(iter(prev_ch))
+    return first_sentence(prev_ch[cid])
 
 
 def audit_nbe_episode(
     ep: str,
     *,
     strict: bool = False,
+    v54_strict: bool | None = None,
     min_hook_score: int = 65,
     root_dir: Path = ROOT_DIR,
 ) -> tuple[list[str], list[str], dict[str, Any]]:
@@ -410,25 +1019,38 @@ def audit_nbe_episode(
                 pass
     ep_m = re.match(r"ep(\d+)$", ep.strip().lower())
     ep_num = int(ep_m.group(1)) if ep_m else 0
+    eff_v54 = (ep_num == 0 or ep_num >= 26) if v54_strict is None else bool(v54_strict)
+
+    prev_opener = _load_prev_ch01_opener(ep_num, root_dir) if ep_num >= 2 else ""
+    sources_path = root_dir / "data" / f"{ep}_sources.md"
+    sources_text = sources_path.read_text(encoding="utf-8", errors="ignore") if sources_path.exists() else ""
+    ov_by_unit = load_episode_overrides(ep, root_dir=root_dir)
+
     errs, warns, rep = audit_script_spec(
         ch_raw,
         vt_raw,
         vt_titles,
         strict=strict,
+        v54_strict=eff_v54,
         min_hook_score=min_hook_score,
         hookscore_path=root_dir / ".agents" / "skills" / "nbe-yt-hooks" / "hookscore.py",
         episode_title=ep_title,
         enforce_unique_short_stems=(ep_num >= 22),
+        prev_ch01_opener=prev_opener,
+        sources_text=sources_text,
+        overrides_by_unit=ov_by_unit,
     )
     rep["episode"] = ep
     return errs, warns, rep
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="Not Boring Economics v5.1 Pre-TTS Script Craft Auditor")
-    ap.add_argument("--episode", required=True, help="Episode id, e.g. ep21")
+    ap = argparse.ArgumentParser(description="Not Boring Economics v5.4 Pre-TTS Script Craft Auditor")
+    ap.add_argument("--episode", required=True, help="Episode id, e.g. ep26")
     ap.add_argument("--strict", action="store_true", help="Fail with exit code 1 on craft violations")
+    ap.add_argument("--v54-strict", action="store_true", help="Force v5.4 strict caps even on historical EP01-EP25")
     ap.add_argument("--warn-only", action="store_true", help="Report all findings as warnings (exit 0)")
+    ap.add_argument("--json", action="store_true", help="Emit JSON output (default format; kept for CLI compatibility)")
     ap.add_argument("--min-hook-score", type=int, default=65)
     args = ap.parse_args()
 
@@ -436,8 +1058,14 @@ def main() -> None:
     ep_m = re.match(r"ep(\d+)$", ep)
     ep_num = int(ep_m.group(1)) if ep_m else 0
     strict = bool(args.strict or (not args.warn_only and ep_num >= 21))
+    v54_strict = True if args.v54_strict else None
 
-    errs, warns, rep = audit_nbe_episode(ep, strict=strict, min_hook_score=args.min_hook_score)
+    errs, warns, rep = audit_nbe_episode(
+        ep,
+        strict=strict,
+        v54_strict=v54_strict,
+        min_hook_score=args.min_hook_score,
+    )
     out = {
         "pass": len(errs) == 0,
         "episode": ep,

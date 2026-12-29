@@ -1,8 +1,9 @@
 import React, { useMemo } from "react";
 import { Easing, interpolate, useCurrentFrame } from "remotion";
 import rough from "roughjs";
-import { NBE_COLORS, NBE_FONTS } from "../../design/tokens";
+import { NBE_COLORS, NBE_FONTS, NBE_SURFACES, type NbeSurfaceVariant } from "../../design/tokens";
 import { EditorialHeadlineReveal, EditorialSubtitleReveal } from "./EditorialTextReveal";
+import { useNbeSurface } from "./GraphPaperDesk";
 
 export interface ChartDatum {
   label: string;
@@ -17,6 +18,7 @@ export interface MarkerChartProps {
   data: ChartDatum[];
   maxValue?: number;
   startFrame?: number;
+  surface?: NbeSurfaceVariant;
   x?: number;
   y?: number;
   width?: number;
@@ -27,7 +29,7 @@ export interface MarkerChartProps {
 
 /**
  * Hand-drawn marker bar chart on graph paper using roughjs.
- * Strict color rule: neutral grey/black bars + ONE Signal Red bar.
+ * Strict color rule: neutral grey/black bars + ONE Signal Red bar (auto-adapts to cream/ink/crimson).
  */
 export const MarkerChart: React.FC<MarkerChartProps> = ({
   title,
@@ -35,6 +37,7 @@ export const MarkerChart: React.FC<MarkerChartProps> = ({
   data,
   maxValue,
   startFrame = 0,
+  surface,
   x = 920,
   y = 220,
   width = 820,
@@ -43,6 +46,25 @@ export const MarkerChart: React.FC<MarkerChartProps> = ({
   animateHeader = true,
 }) => {
   const frame = useCurrentFrame();
+  const inheritedSurface = useNbeSurface();
+  const activeSurface: NbeSurfaceVariant = surface ?? inheritedSurface;
+  const pal = NBE_SURFACES[activeSurface];
+  const isCream = activeSurface === "cream";
+  const isInk = activeSurface === "ink";
+  const isCrimson = activeSurface === "crimson";
+
+  const axisStroke = isCream ? NBE_COLORS.ink : pal.text;
+  const accentStroke = isCrimson ? "#FFFFFF" : isInk ? "#FF625B" : NBE_COLORS.red;
+  const accentFill = isCrimson ? "#FFFFFF" : isInk ? "#FF625B" : NBE_COLORS.red;
+  const neutralFill = isCream
+    ? NBE_COLORS.barGrey
+    : isInk
+      ? "rgba(250, 250, 247, 0.72)"
+      : "rgba(255, 250, 245, 0.42)";
+  const neutralStroke = isCream ? NBE_COLORS.ink : isInk ? "#FAFAF7" : "rgba(255, 250, 245, 0.86)";
+  const subTextCol = isCream ? NBE_COLORS.inkSoft : pal.text;
+  const mutedCol = isCream ? NBE_COLORS.muted : pal.muted;
+
   const topVal = maxValue ?? Math.max(...data.map((d) => d.value), 1) * 1.18;
 
   const chartLeft = 40;
@@ -76,19 +98,19 @@ export const MarkerChart: React.FC<MarkerChartProps> = ({
       const bx = chartLeft + i * slotW + (slotW - barW) / 2;
       const by = baseY - h;
       const rect = gen.rectangle(bx, by, barW, h, {
-        fill: d.isRed ? NBE_COLORS.red : NBE_COLORS.barGrey,
+        fill: d.isRed ? accentFill : neutralFill,
         fillStyle: "hachure",
         hachureAngle: -42,
         hachureGap: d.isRed ? 7 : 10,
         fillWeight: d.isRed ? 3.8 : 2.6,
-        stroke: d.isRed ? NBE_COLORS.red : NBE_COLORS.ink,
+        stroke: d.isRed ? accentStroke : neutralStroke,
         strokeWidth: d.isRed ? 3.6 : 2.6,
         roughness: 1.6,
         seed: seed + 10 + i * 7,
       });
       return { bx, by, h, paths: gen.toPaths(rect) };
     });
-  }, [data, topVal, chartH, chartLeft, slotW, barW, baseY, seed]);
+  }, [data, topVal, chartH, chartLeft, slotW, barW, baseY, seed, accentFill, neutralFill, accentStroke, neutralStroke]);
 
   const titleOp = interpolate(frame, [startFrame, startFrame + 10], [0, 1], {
     extrapolateLeft: "clamp",
@@ -102,8 +124,8 @@ export const MarkerChart: React.FC<MarkerChartProps> = ({
         startFrame={startFrame}
         durationFrames={14}
         fontSize={42}
-        color={NBE_COLORS.ink}
-        italicColor={NBE_COLORS.red}
+        color={pal.text}
+        italicColor={pal.accentText}
         animate={animateHeader}
       />
       {subtitle && (
@@ -111,7 +133,7 @@ export const MarkerChart: React.FC<MarkerChartProps> = ({
           text={subtitle}
           startFrame={startFrame < 0 ? startFrame : startFrame + 6}
           fontSize={16}
-          color={NBE_COLORS.muted}
+          color={mutedCol}
           animate={animateHeader}
           style={{ marginTop: 8 }}
         />
@@ -128,7 +150,7 @@ export const MarkerChart: React.FC<MarkerChartProps> = ({
             key={i}
             d={d}
             fill="none"
-            stroke={NBE_COLORS.ink}
+            stroke={axisStroke}
             strokeWidth={3.5}
             strokeLinecap="round"
           />
@@ -136,8 +158,8 @@ export const MarkerChart: React.FC<MarkerChartProps> = ({
 
         {barDrawables.map((b, i) => {
           const datum = data[i];
-          const barStart = startFrame + 8 + i * 10;
-          const p = interpolate(frame, [barStart, barStart + 18], [0, 1], {
+          const barStart = startFrame + 6 + i * 5;
+          const p = interpolate(frame, [barStart, barStart + 12], [0, 1], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
             easing: Easing.out(Easing.cubic),
@@ -170,7 +192,7 @@ export const MarkerChart: React.FC<MarkerChartProps> = ({
                 fontFamily={NBE_FONTS.mono}
                 fontSize={datum.isRed ? 30 : 24}
                 fontWeight={700}
-                fill={datum.isRed ? NBE_COLORS.red : NBE_COLORS.ink}
+                fill={datum.isRed ? pal.accentText : pal.text}
                 opacity={p}
               >
                 {datum.displayValue}
@@ -182,7 +204,7 @@ export const MarkerChart: React.FC<MarkerChartProps> = ({
                 fontFamily={NBE_FONTS.body}
                 fontSize={21}
                 fontWeight={datum.isRed ? 700 : 500}
-                fill={datum.isRed ? NBE_COLORS.red : NBE_COLORS.inkSoft}
+                fill={datum.isRed ? pal.accentText : subTextCol}
               >
                 {datum.label}
               </text>

@@ -1,23 +1,25 @@
 #!/usr/bin/env python3
-"""Not Boring Economics v3 — Market-First High-View Viral Topic Scout.
+"""Not Boring Economics v5.4 — Fast Parallel Market-First Topic Scout.
 
-Scans 14 verified Tier-1 global economics/business-model YouTube Atom RSS feeds,
-Google Trends US Rising RSS, and Reddit weekly top posts (`r/economics`, `r/business`,
-`r/stocks`, `r/investing`, `r/finance`) to rank high-velocity, high-RPM, SEC-checkable
-video topics BEFORE scripting any episode.
+Scans 14 verified Tier-1 global economics/business-model YouTube Atom RSS feeds
+(in parallel via ThreadPoolExecutor), Google Trends US Rising RSS, and optional
+Reddit weekly top posts (`--curated-fast` skips blocked Reddit endpoints and caches
+`out/rnd_outlier_board.jpg` for 24h) to rank high-velocity, high-RPM, SEC-checkable
+topics BEFORE scripting any episode.
 
 Integrates `.agents/skills/nbe-yt-package/title.py` curiosity-gap lint scoring and
-enforces anti-duplication + non-repeating opening/thumbnail archetypes against
-`data/episode_registry.json`.
+enforces 3-episode anti-duplication + 3-Axis Non-Repetition Tuple exclusions
+(`bgPalette`, `layoutGeometry`, `headlineStyle`) against `data/episode_registry.json`.
 
 Usage:
-  py scripts/nbe_topic_scout.py --out out/topic_queue.json --limit 10
-  py scripts/nbe_topic_scout.py --out out/topic_queue.json --limit 10 --mine-hooks
+  python3 scripts/nbe_topic_scout.py --out out/topic_queue.json --limit 10
+  python3 scripts/nbe_topic_scout.py --out out/topic_queue.json --limit 10 --curated-fast --rnd-board out/rnd_outlier_board.jpg
 """
 
 from __future__ import annotations
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 import importlib.util
 import io
 import json
@@ -25,6 +27,7 @@ import math
 import os
 import re
 import statistics
+import time
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -33,6 +36,29 @@ from typing import Any
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 USER_AGENT = "NotBoringEconomicsScout/3.0 (+https://youtube.com/@NotBoringEconomics)"
+
+BG_PALETTES: list[str] = [
+    "WARM_CREAM",
+    "OBSIDIAN",
+    "SIGNAL_RED",
+    "SKY_TEAL",
+    "EMERALD",
+    "BRUSHED_METAL",
+]
+
+LAYOUT_GEOMETRIES: list[str] = [
+    "Z-Depth Breakthrough",
+    "Diagonal Close-Up",
+    "Asymmetric Split",
+    "Macro Edge-to-Edge",
+]
+
+HEADLINE_STYLES: list[str] = [
+    "Top Massive Solid Banner",
+    "Side Asymmetric Print Stack",
+    "Diegetic Stamped / Engraved",
+    "Zero-Text Pure Visual",
+]
 
 VERIFIED_YT_CHANNELS: list[dict[str, str]] = [
     {"name": "How Money Works", "channelId": "UCkCGANrihzExmu9QiqZpPlQ"},
@@ -260,8 +286,71 @@ def _extract_broll_queries(title: str) -> list[str]:
     return ["retail store daylight", "office accounting desk"]
 
 
+def _fetch_single_yt_channel(
+    ch: dict[str, str],
+    now: datetime,
+    ns: dict[str, str],
+) -> tuple[str, list[dict[str, Any]], dict[str, Any]]:
+    cname, cid = ch["name"], ch["channelId"]
+    url = f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}"
+    try:
+        xml_text = _fetch_text(url, timeout=12)
+        root = ET.fromstring(xml_text)
+    except Exception as exc:
+        return cname, [], {"error": str(exc)[:120]}
+
+    rows: list[dict[str, Any]] = []
+    for entry in root.findall("atom:entry", ns)[:12]:
+        title = (entry.findtext("atom:title", default="", namespaces=ns) or "").strip()
+        link_el = entry.find("atom:link", ns)
+        link = link_el.attrib.get("href", "") if link_el is not None else ""
+        pub_raw = entry.findtext("atom:published", default="", namespaces=ns) or ""
+        pub_dt = _parse_iso_dt(pub_raw)
+        age_days = max(0.5, (now - pub_dt).total_seconds() / 86400.0)
+        stat_el = entry.find(".//media:statistics", ns)
+        views = int(stat_el.attrib.get("views", "0")) if stat_el is not None else 0
+        thumb_el = entry.find(".//media:thumbnail", ns)
+        thumb_url = (thumb_el.attrib.get("url", "") if thumb_el is not None else "").strip()
+        if not title or "#shorts" in title.lower():
+            continue
+        rows.append({
+            "title": title,
+            "source": f"youtube:{cname}",
+            "sourceUrl": link,
+            "thumbnailUrl": thumb_url,
+            "publishedUtc": pub_dt.isoformat(),
+            "views": views,
+            "viewsPerDay": round(views / age_days, 1),
+        })
+
+    if not rows:
+        return cname, [], {"count": 0}
+
+    median_vpd = max(1.0, statistics.median([r["viewsPerDay"] for r in rows]))
+    ch_cands: list[dict[str, Any]] = []
+    for r in rows:
+        outlier_ratio = r["viewsPerDay"] / median_vpd
+        vel = min(
+            100.0,
+            32.0 + min(36.0, math.log10(max(10.0, r["viewsPerDay"])) * 7.2) + min(32.0, outlier_ratio * 15.0),
+        )
+        rpm, sec, vis, ticker = _estimate_nbe_dimensions(r["title"])
+        ch_cands.append({
+            **r,
+            "outlierRatio": round(outlier_ratio, 2),
+            "marketVelocity": round(vel, 2),
+            "rpmTier": rpm,
+            "secFilingCheckability": sec,
+            "visualForensicPotential": vis,
+            "tickerHint": ticker,
+            "totalScore": score_candidate(vel, rpm, sec, vis),
+        })
+    return cname, ch_cands, {"count": len(rows), "medianViewsPerDay": round(median_vpd, 1)}
+
+
 def fetch_youtube_outliers(
     channels: list[dict[str, str]] | None = None,
+    max_workers: int = 8,
 ) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     targets = channels if channels is not None else VERIFIED_YT_CHANNELS
     now = datetime.now(timezone.utc)
@@ -272,64 +361,15 @@ def fetch_youtube_outliers(
     }
     candidates: list[dict[str, Any]] = []
     status: dict[str, Any] = {}
+    if not targets:
+        return candidates, status
 
-    for ch in targets:
-        cname, cid = ch["name"], ch["channelId"]
-        url = f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}"
-        try:
-            xml_text = _fetch_text(url, timeout=12)
-            root = ET.fromstring(xml_text)
-        except Exception as exc:
-            status[cname] = {"error": str(exc)[:120]}
-            continue
+    with ThreadPoolExecutor(max_workers=min(max_workers, len(targets))) as pool:
+        results = list(pool.map(lambda ch: _fetch_single_yt_channel(ch, now, ns), targets))
 
-        rows: list[dict[str, Any]] = []
-        for entry in root.findall("atom:entry", ns)[:12]:
-            title = (entry.findtext("atom:title", default="", namespaces=ns) or "").strip()
-            link_el = entry.find("atom:link", ns)
-            link = link_el.attrib.get("href", "") if link_el is not None else ""
-            pub_raw = entry.findtext("atom:published", default="", namespaces=ns) or ""
-            pub_dt = _parse_iso_dt(pub_raw)
-            age_days = max(0.5, (now - pub_dt).total_seconds() / 86400.0)
-            stat_el = entry.find(".//media:statistics", ns)
-            views = int(stat_el.attrib.get("views", "0")) if stat_el is not None else 0
-            thumb_el = entry.find(".//media:thumbnail", ns)
-            thumb_url = (thumb_el.attrib.get("url", "") if thumb_el is not None else "").strip()
-            if not title or "#shorts" in title.lower():
-                continue
-            rows.append({
-                "title": title,
-                "source": f"youtube:{cname}",
-                "sourceUrl": link,
-                "thumbnailUrl": thumb_url,
-                "publishedUtc": pub_dt.isoformat(),
-                "views": views,
-                "viewsPerDay": round(views / age_days, 1),
-            })
-
-        if not rows:
-            status[cname] = {"count": 0}
-            continue
-
-        median_vpd = max(1.0, statistics.median([r["viewsPerDay"] for r in rows]))
-        for r in rows:
-            outlier_ratio = r["viewsPerDay"] / median_vpd
-            vel = min(
-                100.0,
-                32.0 + min(36.0, math.log10(max(10.0, r["viewsPerDay"])) * 7.2) + min(32.0, outlier_ratio * 15.0),
-            )
-            rpm, sec, vis, ticker = _estimate_nbe_dimensions(r["title"])
-            candidates.append({
-                **r,
-                "outlierRatio": round(outlier_ratio, 2),
-                "marketVelocity": round(vel, 2),
-                "rpmTier": rpm,
-                "secFilingCheckability": sec,
-                "visualForensicPotential": vis,
-                "tickerHint": ticker,
-                "totalScore": score_candidate(vel, rpm, sec, vis),
-            })
-        status[cname] = {"count": len(rows), "medianViewsPerDay": round(median_vpd, 1)}
+    for cname, ch_cands, ch_status in results:
+        status[cname] = ch_status
+        candidates.extend(ch_cands)
 
     return candidates, status
 
@@ -430,12 +470,132 @@ def extract_hook_insights(video_url: str, hook_sec: float = 30.0) -> dict[str, A
         return None
 
 
+_PALETTE_EXTRACT_FN = None
+_PALETTE_EXTRACT_TRIED = False
+
+
+def _get_palette_extractor():
+    global _PALETTE_EXTRACT_FN, _PALETTE_EXTRACT_TRIED
+    if _PALETTE_EXTRACT_TRIED:
+        return _PALETTE_EXTRACT_FN
+    _PALETTE_EXTRACT_TRIED = True
+    try:
+        qa_path = ROOT_DIR / "scripts" / "qa_thumbnail.py"
+        spec = importlib.util.spec_from_file_location("nbe_qa_thumbnail_pal", str(qa_path))
+        if spec is None or spec.loader is None:
+            return None
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        _PALETTE_EXTRACT_FN = getattr(mod, "extract_border_palette", None)
+    except Exception:
+        _PALETTE_EXTRACT_FN = None
+    return _PALETTE_EXTRACT_FN
+
+
+def _detect_episode_bg_palette(ep: dict[str, Any]) -> str | None:
+    """Resolve an episode's bgPalette from registry metadata or its shipped thumbnail border."""
+    explicit = ep.get("bgPalette") or (ep.get("thumbnailAxes") or {}).get("bgPalette")
+    if explicit:
+        return str(explicit)
+    ep_id = str(ep.get("id") or "")
+    m = re.search(r"\d+", ep_id)
+    if not m:
+        return None
+    ep_num = int(m.group(0))
+    ep_dir = ROOT_DIR / "Final" / f"Episode {ep_num:02d}"
+    cand_paths = [ep_dir / f"Ep{ep_num:02d}_Thumb_A.png"]
+    if ep.get("thumbnailFile"):
+        cand_paths.append(ep_dir / str(ep["thumbnailFile"]))
+    thumb_path = next((p for p in cand_paths if p.exists()), None)
+    if thumb_path is None:
+        return None
+    fn = _get_palette_extractor()
+    if fn is None:
+        return None
+    try:
+        return str(fn(thumb_path).get("bgFamily") or "") or None
+    except Exception:
+        return None
+
+
+def _compute_thumbnail_axes(completed: list[dict[str, Any]]) -> dict[str, Any]:
+    """Compute 3-Axis Non-Repetition Tuple exclusions from the last 3 completed episodes."""
+    recent3 = completed[-3:]
+    recent2 = completed[-2:]
+
+    recent_summary: list[dict[str, Any]] = []
+    excl_bg: list[str] = []
+    excl_geo: list[str] = []
+    excl_head: list[str] = []
+
+    for idx, ep in enumerate(recent3):
+        bg = _detect_episode_bg_palette(ep)
+        geo = ep.get("layoutGeometry") or (ep.get("thumbnailAxes") or {}).get("layoutGeometry")
+        head = ep.get("headlineStyle") or (ep.get("thumbnailAxes") or {}).get("headlineStyle")
+        recent_summary.append({
+            "id": ep.get("id"),
+            "thumbnailArchetype": ep.get("thumbnailArchetype"),
+            "bgPalette": bg,
+            "layoutGeometry": geo,
+            "headlineStyle": head,
+        })
+        if bg and bg not in excl_bg:
+            excl_bg.append(bg)
+        is_recent2 = ep in recent2
+        if is_recent2 and geo and str(geo) not in excl_geo:
+            excl_geo.append(str(geo))
+        if idx == len(recent3) - 1 and head and str(head) not in excl_head:
+            excl_head.append(str(head))
+
+    elig_bg = [p for p in BG_PALETTES if p not in excl_bg] or list(BG_PALETTES)
+    elig_geo = [g for g in LAYOUT_GEOMETRIES if g not in excl_geo] or list(LAYOUT_GEOMETRIES)
+    elig_head = [h for h in HEADLINE_STYLES if h not in excl_head] or list(HEADLINE_STYLES)
+
+    opt_a = {
+        "bgPalette": elig_bg[0],
+        "layoutGeometry": elig_geo[0],
+        "headlineStyle": elig_head[0],
+    }
+    opt_b = {
+        "bgPalette": elig_bg[1 % len(elig_bg)],
+        "layoutGeometry": elig_geo[1 % len(elig_geo)],
+        "headlineStyle": elig_head[1 % len(elig_head)],
+    }
+
+    return {
+        "rule": "3-Axis Non-Repetition Tuple: forbid last-3 bgPalette, last-2 layoutGeometry, last-1 headlineStyle",
+        "recentEpisodes": recent_summary,
+        "excludedBgPalettes": excl_bg,
+        "eligibleBgPalettes": elig_bg,
+        "excludedLayoutGeometries": excl_geo,
+        "eligibleLayoutGeometries": elig_geo,
+        "excludedHeadlineStyles": excl_head,
+        "eligibleHeadlineStyles": elig_head,
+        "recommendedOrthogonalPair": {"optA": opt_a, "optB": opt_b},
+    }
+
+
+def _download_outlier_thumb(row: dict[str, Any]) -> tuple[dict[str, Any], Any] | None:
+    from PIL import Image
+
+    url = str(row["thumbnailUrl"])
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            raw = resp.read()
+        im = Image.open(io.BytesIO(raw)).convert("RGB")
+        return (row, im)
+    except Exception:
+        return None
+
+
 def build_rnd_outlier_board(
     yt_rows: list[dict[str, Any]],
     out_img: Path,
     top_n: int = 6,
+    max_workers: int = 8,
 ) -> str | None:
-    """Fetch top distinct-channel YouTube outlier thumbnails into a 3x2 R&D board."""
+    """Fetch top distinct-channel YouTube outlier thumbnails in parallel into a 3x2 R&D board."""
     try:
         from PIL import Image, ImageDraw, ImageFont, ImageOps
     except ImportError:
@@ -457,17 +617,12 @@ def build_rnd_outlier_board(
         if len(picked) >= top_n:
             break
 
-    tiles: list[tuple[dict[str, Any], Any]] = []
-    for r in picked:
-        url = str(r["thumbnailUrl"])
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-            with urllib.request.urlopen(req, timeout=8) as resp:
-                raw = resp.read()
-            im = Image.open(io.BytesIO(raw)).convert("RGB")
-            tiles.append((r, im))
-        except Exception:
-            continue
+    if not picked:
+        return None
+
+    with ThreadPoolExecutor(max_workers=min(max_workers, len(picked))) as pool:
+        downloaded = list(pool.map(_download_outlier_thumb, picked))
+    tiles = [item for item in downloaded if item is not None]
 
     if not tiles:
         return None
@@ -521,6 +676,19 @@ def build_rnd_outlier_board(
     return str(out_img)
 
 
+def _is_fresh_board_cache(board_path: Path | None, max_age_hours: float) -> bool:
+    if board_path is None or max_age_hours <= 0 or not board_path.exists():
+        return False
+    try:
+        st = board_path.stat()
+        if st.st_size < 4096:
+            return False
+        age_sec = time.time() - st.st_mtime
+        return 0.0 <= age_sec < (max_age_hours * 3600.0)
+    except Exception:
+        return False
+
+
 def run_scout(
     registry_path: Path,
     out_path: Path,
@@ -528,6 +696,9 @@ def run_scout(
     mine_hooks: bool = False,
     rnd_board_path: Path | None = None,
     slate_path: Path | None = None,
+    curated_fast: bool = False,
+    max_board_age_hours: float = 24.0,
+    no_curated_fast: bool = False,
 ) -> dict[str, Any]:
     reg = json.loads(registry_path.read_text(encoding="utf-8")) if registry_path.exists() else {}
     open_archs: list[str] = reg.get("openingArchetypes") or [
@@ -554,10 +725,23 @@ def run_scout(
         for ent in ep.get("distinctiveEntities") or []:
             completed_entities.add(str(ent).lower())
 
+    recent3 = completed[-3:]
     last_open = completed[-1].get("openingArchetype", "") if completed else ""
     last_thumb = completed[-1].get("thumbnailArchetype", "") if completed else ""
-    elig_open = [a for a in open_archs if a != last_open] or open_archs
-    elig_thumb = [a for a in thumb_archs if a != last_thumb] or thumb_archs
+    recent3_open = [str(ep.get("openingArchetype") or "") for ep in recent3 if ep.get("openingArchetype")]
+    recent3_thumb = [str(ep.get("thumbnailArchetype") or "") for ep in recent3 if ep.get("thumbnailArchetype")]
+
+    elig_open = (
+        [a for a in open_archs if a not in recent3_open]
+        or [a for a in open_archs if a != last_open]
+        or open_archs
+    )
+    elig_thumb = (
+        [a for a in thumb_archs if a not in recent3_thumb]
+        or [a for a in thumb_archs if a != last_thumb]
+        or thumb_archs
+    )
+    thumbnail_axes = _compute_thumbnail_axes(completed)
 
     # Resolve next episode ID & optional curated 4-pillar slate assignment
     nums = [int(re.sub(r"\D+", "", cid)) for cid in completed_ids if re.search(r"\d+", cid)]
@@ -572,12 +756,13 @@ def run_scout(
             )
             if entry is not None:
                 if entry.get("mode") == "curated":
-                    pkg = _score_packaging(str(entry.get("title") or ""), "")
+                    pkg = _score_packaging(str(entry.get("title") or ""), str(entry.get("thumbnailHook") or ""))
                     curated_assignment = {
                         **entry,
                         "nextEpisodeId": next_ep_id,
                         "suggestedOpeningArchetype": elig_open[0],
                         "suggestedThumbnailArchetype": elig_thumb[0],
+                        "thumbnailAxes": thumbnail_axes,
                         "packagingScore": pkg["packagingScore"],
                     }
                 else:
@@ -586,14 +771,24 @@ def run_scout(
                         "nextEpisodeId": next_ep_id,
                         "suggestedOpeningArchetype": elig_open[0],
                         "suggestedThumbnailArchetype": elig_thumb[0],
+                        "thumbnailAxes": thumbnail_axes,
                         "useLiveScoutTopCandidate": True,
                     }
         except Exception:
             curated_assignment = None
 
-    yt_rows, yt_status = fetch_youtube_outliers()
+    effective_curated_fast = curated_fast or (
+        (not no_curated_fast)
+        and curated_assignment is not None
+        and curated_assignment.get("mode") == "curated"
+    )
+
+    yt_rows, yt_status = fetch_youtube_outliers(max_workers=8)
     gt_rows, gt_status = fetch_google_trends_rising()
-    rd_rows, rd_status = fetch_reddit_economics()
+    if effective_curated_fast:
+        rd_rows, rd_status = [], {"skipped": "curated_fast"}
+    else:
+        rd_rows, rd_status = fetch_reddit_economics()
 
     raw_all = yt_rows + gt_rows + rd_rows
     filtered: list[dict[str, Any]] = []
@@ -633,26 +828,44 @@ def run_scout(
             pass
 
     if mine_hooks:
-        for cand in filtered[:5]:
-            if str(cand.get("source", "")).startswith("youtube:") and cand.get("sourceUrl"):
-                hook = extract_hook_insights(str(cand["sourceUrl"]))
+        hook_targets = [
+            cand
+            for cand in filtered[: (3 if effective_curated_fast else 5)]
+            if str(cand.get("source", "")).startswith("youtube:") and cand.get("sourceUrl")
+        ]
+        if hook_targets:
+            with ThreadPoolExecutor(max_workers=min(5, len(hook_targets))) as pool:
+                hooks = list(pool.map(lambda c: extract_hook_insights(str(c["sourceUrl"])), hook_targets))
+            for cand, hook in zip(hook_targets, hooks):
                 if hook:
                     cand["hookInsights"] = hook
 
     rnd_board_saved: str | None = None
-    if rnd_board_path is not None and yt_rows:
-        rnd_board_saved = build_rnd_outlier_board(yt_rows, rnd_board_path, top_n=6)
+    rnd_board_cached = False
+    if rnd_board_path is not None:
+        if effective_curated_fast and _is_fresh_board_cache(rnd_board_path, max_board_age_hours):
+            rnd_board_saved = str(rnd_board_path)
+            rnd_board_cached = True
+        elif yt_rows:
+            rnd_board_saved = build_rnd_outlier_board(yt_rows, rnd_board_path, top_n=6, max_workers=8)
 
     payload = {
-        "schemaVersion": 1,
+        "schemaVersion": 2,
         "updatedUtc": datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
         "nextEpisodeId": next_ep_id,
+        "curatedFast": effective_curated_fast,
         "completedEpisodes": completed_ids,
         "lastOpeningArchetype": last_open,
         "lastThumbnailArchetype": last_thumb,
+        "recentOpeningArchetypes": recent3_open,
+        "recentThumbnailArchetypes": recent3_thumb,
+        "eligibleOpeningArchetypes": elig_open,
+        "eligibleThumbnailArchetypes": elig_thumb,
+        "thumbnailAxes": thumbnail_axes,
         "curatedAssignment": curated_assignment,
         "preservedPriorCandidates": preserved_prior,
         "rndOutlierBoard": rnd_board_saved,
+        "rndOutlierBoardCached": rnd_board_cached,
         "rankedCount": len(filtered),
         "rankedCandidates": filtered,
         "liveFeeds": {
@@ -669,13 +882,29 @@ def run_scout(
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="Not Boring Economics v3 Market-First Topic Scout")
+    ap = argparse.ArgumentParser(description="Not Boring Economics v5.4 Fast Parallel Market-First Topic Scout")
     ap.add_argument("--registry", type=Path, default=ROOT_DIR / "data" / "episode_registry.json")
     ap.add_argument("--slate", type=Path, default=ROOT_DIR / "data" / "curated_slate.json")
     ap.add_argument("--out", type=Path, default=ROOT_DIR / "out" / "topic_queue.json")
     ap.add_argument("--limit", type=int, default=10)
     ap.add_argument("--mine-hooks", action="store_true")
     ap.add_argument("--rnd-board", type=Path, default=None, help="Optional output path for 3x2 YouTube outlier thumbnail board")
+    ap.add_argument(
+        "--curated-fast",
+        action="store_true",
+        help="Skip blocked Reddit endpoints and reuse cached R&D outlier board within --max-board-age-hours (auto-enabled on curated slots)",
+    )
+    ap.add_argument(
+        "--no-curated-fast",
+        action="store_true",
+        help="Disable automatic curated-fast optimization even on curated slots",
+    )
+    ap.add_argument(
+        "--max-board-age-hours",
+        type=float,
+        default=24.0,
+        help="Max age in hours to reuse cached --rnd-board in curated-fast mode (default: 24)",
+    )
     args = ap.parse_args()
 
     payload = run_scout(
@@ -685,6 +914,9 @@ def main() -> None:
         mine_hooks=args.mine_hooks,
         rnd_board_path=args.rnd_board,
         slate_path=args.slate,
+        curated_fast=args.curated_fast,
+        max_board_age_hours=args.max_board_age_hours,
+        no_curated_fast=args.no_curated_fast,
     )
     top5 = [
         {
@@ -701,6 +933,9 @@ def main() -> None:
     summary: dict[str, Any] = {
         "out": str(args.out),
         "nextEpisodeId": payload["nextEpisodeId"],
+        "curatedFast": payload["curatedFast"],
+        "rndOutlierBoardCached": payload["rndOutlierBoardCached"],
+        "thumbnailAxes": payload["thumbnailAxes"],
         "rankedCount": payload["rankedCount"],
         "top5": top5,
     }

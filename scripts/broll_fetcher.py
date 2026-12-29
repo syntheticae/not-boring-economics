@@ -421,7 +421,7 @@ def trim_and_grade_clip(
     src: Path,
     dst: Path,
     start_sec: float = 0.0,
-    duration_sec: float = 7.0,
+    duration_sec: float = 6.0,
     crf: int = 20,
     grade: str = "nbe-daylight",
     auto_cropdetect: bool = True,
@@ -453,7 +453,7 @@ def trim_and_grade_clip(
         "-t", f"{clamped_dur:.2f}",
         "-an",
         "-vf", vf,
-        "-c:v", "libx264", "-preset", "medium", "-crf", str(crf),
+        "-c:v", "libx264", "-preset", "faster", "-crf", str(crf),
         "-maxrate", "8M", "-bufsize", "16M",
         "-profile:v", "high", "-pix_fmt", "yuv420p",
         "-r", "30", "-fps_mode", "cfr",
@@ -520,8 +520,11 @@ def _build_broll_verify_sheet(
     episode: str,
     clip_rows: list[tuple[Path, dict[str, Any]]],
     out_path: Path | None = None,
+    crops_out_path: Path | None = None,
 ) -> Path | None:
-    """Emit out/<ep>_broll_verify.jpg with 3 frames (20%/50%/80%) per clip at 640x360."""
+    """Emit out/<ep>_broll_verify.jpg (960x540 tiles @ 20%/50%/80%) AND out/<ep>_broll_1080p_crops.jpg
+    (native 1080p 1:1 center + upper-third 960x540 crops of the 50% frame for every clip).
+    """
     try:
         from PIL import Image, ImageDraw
     except ImportError:
@@ -529,14 +532,23 @@ def _build_broll_verify_sheet(
     if not clip_rows:
         return None
 
-    tile_w, tile_h, bar_h = 640, 360, 28
+    tile_w, tile_h, bar_h = 960, 540, 32
     row_h = tile_h + bar_h
     pcts = (0.20, 0.50, 0.80)
     target = out_path or (ROOT_DIR / "out" / f"{episode}_broll_verify.jpg")
+    crops_target = crops_out_path or (
+        target.with_name(f"{episode}_broll_1080p_crops.jpg")
+        if out_path is not None
+        else (ROOT_DIR / "out" / f"{episode}_broll_1080p_crops.jpg")
+    )
     target.parent.mkdir(parents=True, exist_ok=True)
+    crops_target.parent.mkdir(parents=True, exist_ok=True)
 
     sheet = Image.new("RGB", (tile_w * len(pcts), row_h * len(clip_rows)), (18, 20, 24))
     draw = ImageDraw.Draw(sheet)
+
+    crops_sheet = Image.new("RGB", (tile_w * 2, row_h * len(clip_rows)), (18, 20, 24))
+    crops_draw = ImageDraw.Draw(crops_sheet)
 
     with tempfile.TemporaryDirectory(prefix=f"nbe_verify_{episode}_") as tmp:
         tmp_dir = Path(tmp)
@@ -548,27 +560,63 @@ def _build_broll_verify_sheet(
             for col_idx, frac in enumerate(pcts):
                 ts = max(0.0, min(max(0.0, dur - 0.1), dur * frac))
                 frame_jpg = tmp_dir / f"r{row_idx:02d}_c{col_idx}.jpg"
-                subprocess.run(
-                    [
-                        "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
-                        "-ss", f"{ts:.2f}",
-                        "-i", str(clip_path),
-                        "-frames:v", "1",
+                is_mid = col_idx == 1
+                cmd = [
+                    "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
+                    "-ss", f"{ts:.2f}",
+                    "-i", str(clip_path),
+                    "-frames:v", "1",
+                ]
+                if not is_mid:
+                    cmd.extend([
                         "-vf", f"scale={tile_w}:{tile_h}:force_original_aspect_ratio=decrease,pad={tile_w}:{tile_h}:(ow-iw)/2:(oh-ih)/2",
                         "-q:v", "3",
-                        str(frame_jpg),
-                    ],
-                    check=False,
-                )
+                    ])
+                else:
+                    # Extract 50% frame at native 1080p so we reuse it for 1:1 center & upper-third crops
+                    cmd.extend(["-q:v", "2"])
+                cmd.append(str(frame_jpg))
+                subprocess.run(cmd, check=False)
+
                 x, y = col_idx * tile_w, row_idx * row_h
                 if frame_jpg.exists():
-                    with Image.open(frame_jpg) as im:
-                        sheet.paste(im.convert("RGB"), (x, y))
+                    with Image.open(frame_jpg) as raw_im:
+                        im_rgb = raw_im.convert("RGB")
+                        if is_mid:
+                            tile_im = im_rgb.resize((tile_w, tile_h), Image.Resampling.LANCZOS)
+                            sheet.paste(tile_im, (x, y))
+
+                            # Build 1:1 native pixel crops (center + upper-third) for instant text/dial/keycap audit
+                            iw, ih = im_rgb.size
+                            cw, ch = min(tile_w, iw), min(tile_h, ih)
+                            cx0 = max(0, (iw - cw) // 2)
+                            cy0 = max(0, (ih - ch) // 2)
+                            ux0 = max(0, (iw - cw) // 2)
+                            uy0 = 0
+                            center_crop = im_rgb.crop((cx0, cy0, cx0 + cw, cy0 + ch))
+                            upper_crop = im_rgb.crop((ux0, uy0, ux0 + cw, uy0 + ch))
+                            if center_crop.size != (tile_w, tile_h):
+                                center_crop = center_crop.resize((tile_w, tile_h), Image.Resampling.LANCZOS)
+                            if upper_crop.size != (tile_w, tile_h):
+                                upper_crop = upper_crop.resize((tile_w, tile_h), Image.Resampling.LANCZOS)
+
+                            cy_row = row_idx * row_h
+                            crops_sheet.paste(center_crop, (0, cy_row))
+                            crops_sheet.paste(upper_crop, (tile_w, cy_row))
+                            crops_draw.rectangle([0, cy_row + tile_h, tile_w, cy_row + row_h], fill=(17, 19, 22))
+                            crops_draw.rectangle([tile_w, cy_row + tile_h, tile_w * 2, cy_row + row_h], fill=(17, 19, 22))
+                            c_cap = f"{clip_path.name} @ 50% ({ts:.1f}s) | 1:1 NATIVE 1080p CENTER ({cx0}..{cx0 + cw}, {cy0}..{cy0 + ch})"
+                            u_cap = f"{clip_path.name} @ 50% ({ts:.1f}s) | 1:1 NATIVE 1080p UPPER-THIRD ({ux0}..{ux0 + cw}, {uy0}..{uy0 + ch})"
+                            crops_draw.text((12, cy_row + tile_h + 9), c_cap[:120], fill=(250, 250, 247))
+                            crops_draw.text((tile_w + 12, cy_row + tile_h + 9), u_cap[:120], fill=(250, 250, 247))
+                        else:
+                            sheet.paste(im_rgb, (x, y))
                 draw.rectangle([x, y + tile_h, x + tile_w, y + row_h], fill=(17, 19, 22))
                 caption = f"{clip_path.name} @ {int(round(frac * 100))}% ({ts:.1f}s) | L{luma}{lifted} | CRF{crf}"
-                draw.text((x + 10, y + tile_h + 7), caption[:90], fill=(250, 250, 247))
+                draw.text((x + 12, y + tile_h + 9), caption[:118], fill=(250, 250, 247))
 
     sheet.save(target, format="JPEG", quality=90, optimize=True)
+    crops_sheet.save(crops_target, format="JPEG", quality=92, optimize=True)
     return target
 
 
@@ -601,6 +649,10 @@ def run_trim_mode(episode: str, selections_path: Path, out_subdir: str = "broll"
     media_dir = ROOT_DIR / "public" / "media" / episode / out_subdir
     media_dir.mkdir(parents=True, exist_ok=True)
 
+    many_clips = len(selections) >= 15
+    default_crf = 25 if many_clips else 23
+    default_dur = 5.5 if many_clips else 6.0
+
     prepared: list[tuple[int, dict[str, Any], str, Path]] = []
     for idx, sel in enumerate(selections, start=1):
         out_name = sel.get("outName") or f"broll_{idx:02d}.mp4"
@@ -622,13 +674,14 @@ def run_trim_mode(episode: str, selections_path: Path, out_subdir: str = "broll"
             idx, sel, out_name, raw_path = item
             dst = stage_dir / out_name
             active_grade = str(sel.get("grade", "nbe-daylight"))
-            active_crf = int(sel.get("crf", 23))
+            active_crf = int(sel.get("crf", default_crf))
+            target_dur = float(sel.get("durationSec", default_dur))
             auto_crop = bool(sel.get("autoCropdetect", True))
             meta = trim_and_grade_clip(
                 src=raw_path,
                 dst=dst,
                 start_sec=float(sel.get("startSec", 0.0)),
-                duration_sec=float(sel.get("durationSec", 6.5)),
+                duration_sec=target_dur,
                 crf=active_crf,
                 grade=active_grade,
                 auto_cropdetect=auto_crop,
@@ -641,7 +694,7 @@ def run_trim_mode(episode: str, selections_path: Path, out_subdir: str = "broll"
                     src=raw_path,
                     dst=dst,
                     start_sec=float(sel.get("startSec", 0.0)),
-                    duration_sec=float(sel.get("durationSec", 7.0)),
+                    duration_sec=target_dur,
                     crf=active_crf,
                     grade=active_grade,
                     auto_cropdetect=auto_crop,
@@ -654,7 +707,7 @@ def run_trim_mode(episode: str, selections_path: Path, out_subdir: str = "broll"
                     src=raw_path,
                     dst=dst,
                     start_sec=float(sel.get("startSec", 0.0)),
-                    duration_sec=float(sel.get("durationSec", 7.0)),
+                    duration_sec=target_dur,
                     crf=active_crf,
                     grade=active_grade,
                     auto_cropdetect=auto_crop,
@@ -670,7 +723,16 @@ def run_trim_mode(episode: str, selections_path: Path, out_subdir: str = "broll"
                 "sourceUrl": sel.get("sourceUrl", ""),
                 "query": sel.get("query", ""),
             }
-            return {"idx": idx, "sel": sel, "out_name": out_name, "raw_path": raw_path, "dst": dst, "grade": active_grade, "row": row}
+            return {
+                "idx": idx,
+                "sel": sel,
+                "out_name": out_name,
+                "raw_path": raw_path,
+                "dst": dst,
+                "grade": active_grade,
+                "target_dur": target_dur,
+                "row": row,
+            }
 
         with ThreadPoolExecutor(max_workers=3) as pool:
             entries = list(pool.map(_work, prepared))
@@ -679,7 +741,7 @@ def run_trim_mode(episode: str, selections_path: Path, out_subdir: str = "broll"
             return sum(e["row"]["sizeBytes"] for e in entries) / (1024 * 1024)
 
         total_mb = _total_mb()
-        # Auto-step CRF 21 -> 23 -> 25 -> 27 -> 29 largest-first when episode B-roll exceeds cap; abort only if still > max_mb after CRF 29
+        # Auto-step CRF 23 -> 25 -> 27 -> 29 largest-first when episode B-roll exceeds cap; abort only if still > max_mb after CRF 29
         for step_crf in (23, 25, 27, 29):
             if total_mb <= max_mb:
                 break
@@ -696,12 +758,12 @@ def run_trim_mode(episode: str, selections_path: Path, out_subdir: str = "broll"
                     src=entry["raw_path"],
                     dst=entry["dst"],
                     start_sec=float(sel.get("startSec", 0.0)),
-                    duration_sec=float(sel.get("durationSec", 7.0)),
+                    duration_sec=float(entry.get("target_dur", sel.get("durationSec", default_dur))),
                     crf=step_crf,
                     grade=entry["grade"],
                     auto_cropdetect=bool(sel.get("autoCropdetect", True)),
                 )
-                entry["row"].update(meta)
+                entry["row"].update({k: v for k, v in meta.items() if k != "file"})
                 total_mb = _total_mb()
 
         if total_mb > max_mb:
@@ -715,7 +777,9 @@ def run_trim_mode(episode: str, selections_path: Path, out_subdir: str = "broll"
             manifest_clips.append(entry["row"])
             moved_pairs.append((final_dst, entry["row"]))
 
-    verify_sheet = _build_broll_verify_sheet(episode, moved_pairs)
+    crops_path = ROOT_DIR / "out" / f"{episode}_broll_1080p_crops.jpg"
+    verify_sheet = _build_broll_verify_sheet(episode, moved_pairs, crops_out_path=crops_path)
+    crops_sheet = crops_path if crops_path.exists() else None
     manifest_path = media_dir / "broll_manifest.json"
     manifest_path.write_text(
         json.dumps(
@@ -724,6 +788,7 @@ def run_trim_mode(episode: str, selections_path: Path, out_subdir: str = "broll"
                 "totalMB": round(total_mb, 2),
                 "maxMB": max_mb,
                 "verifySheet": str(verify_sheet.relative_to(ROOT_DIR)).replace("\\", "/") if verify_sheet and verify_sheet.is_relative_to(ROOT_DIR) else None,
+                "cropsSheet": str(crops_sheet.relative_to(ROOT_DIR)).replace("\\", "/") if crops_sheet and crops_sheet.is_relative_to(ROOT_DIR) else None,
                 "clips": manifest_clips,
             },
             indent=2,
@@ -733,6 +798,7 @@ def run_trim_mode(episode: str, selections_path: Path, out_subdir: str = "broll"
     print(json.dumps({
         "manifest": str(manifest_path),
         "verifySheet": str(verify_sheet) if verify_sheet else None,
+        "cropsSheet": str(crops_sheet) if crops_sheet else None,
         "clipCount": len(manifest_clips),
         "totalMB": round(total_mb, 2),
         "clips": manifest_clips,

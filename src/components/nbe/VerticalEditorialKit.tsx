@@ -145,8 +145,24 @@ function buildCaptionChunks(words: WordTiming[], maxWords = 3, maxChars = 20): C
  * Word-synced kinetic editorial captions strictly inside universal 9:16 safe box:
  * left: 72, width: 816, top: 1320, maxHeight: 145px (<= 1465px, well above 1498px bottom bar).
  */
-const normalizeCaptionToken = (raw: string): string => {
+const normalizeCaptionToken = (
+  raw: string,
+  displayMap?: Record<string, string>,
+): string => {
   const s = raw.trim();
+  if (displayMap) {
+    const exact = displayMap[s] ?? displayMap[s.toLowerCase()];
+    if (exact !== undefined) return exact;
+    const stripped = s.replace(/^[^a-zA-Z0-9]+|[^a-zA-Z0-9]+$/g, "");
+    const mapped = displayMap[stripped] ?? displayMap[stripped.toLowerCase()];
+    if (mapped !== undefined) {
+      return s.replace(stripped, mapped);
+    }
+  }
+  const tldMatch = s.match(/^dot[- ](ai|io|tv|si|com|org|gov|net)([^a-z]*)$/i);
+  if (tldMatch) {
+    return `.${tldMatch[1].toUpperCase()}${tldMatch[2]}`;
+  }
   const low = s.toLowerCase().replace(/[^a-z0-9$-]/g, "");
   if (low === "two-hundred-twelve-billion-dollar") return "$212B";
   if (low === "two-hundred-sixty-nine-billion-dollar") return "$269B";
@@ -160,14 +176,15 @@ const normalizeCaptionToken = (raw: string): string => {
 export const VerticalCaptionBand: React.FC<{
   words: WordTiming[];
   top?: number;
-}> = ({ words, top = 1314 }) => {
+  displayMap?: Record<string, string>;
+}> = ({ words, top = 1314, displayMap }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = frame / fps;
 
   const cleanWords = React.useMemo(
-    () => words.map((w) => ({ ...w, word: normalizeCaptionToken(w.word) })),
-    [words],
+    () => words.map((w) => ({ ...w, word: normalizeCaptionToken(w.word, displayMap) })),
+    [words, displayMap],
   );
   const chunks = React.useMemo(() => buildCaptionChunks(cleanWords, 3, 21), [cleanWords]);
   const activeIdx = chunks.findIndex((c, i) => {
@@ -808,8 +825,8 @@ export const VerticalForensicSlab: React.FC<VerticalForensicSlabProps> = ({
   rows,
   footer,
   bottomCallout,
-  revealStartFrame = 0,
-  staggerFrames = 7,
+  revealStartFrame = -12,
+  staggerFrames = 4,
   children,
 }) => {
   const frame = useCurrentFrame();
@@ -880,7 +897,7 @@ export const VerticalForensicSlab: React.FC<VerticalForensicSlabProps> = ({
             startFrame={revealStartFrame + 4}
             padX={6}
             padY={12}
-            color={isCrimson ? "#FFFFFF" : NBE_COLORS.red}
+            color={isCrimson ? "#FFFFFF" : surface === "ink" ? "#FF625B" : NBE_COLORS.red}
           >
             <span style={{ display: "inline-block", paddingBottom: 8 }}>{title}</span>
           </RedPenWrap>
@@ -999,7 +1016,7 @@ export const VerticalForensicSlab: React.FC<VerticalForensicSlabProps> = ({
           }}
         >
           <div>
-            <div style={{ fontFamily: NBE_FONTS.mono, fontSize: 14, fontWeight: 700, letterSpacing: 1.8, color: NBE_COLORS.red }}>
+            <div style={{ fontFamily: NBE_FONTS.mono, fontSize: 14, fontWeight: 700, letterSpacing: 1.8, color: "#FF625B" }}>
               {bottomCallout.label}
             </div>
             {bottomCallout.note && (

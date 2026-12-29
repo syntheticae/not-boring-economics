@@ -22,6 +22,7 @@ import os
 import re
 import subprocess
 import sys
+import threading
 import time
 import wave
 from pathlib import Path
@@ -86,48 +87,53 @@ def _load_quota_state() -> dict[str, Any]:
     return {"date": today, "exhausted": {}, "calls": {}, "vertex_mode": None}
 
 
+_QUOTA_THREAD_LOCK = threading.Lock()
+_IN_FLIGHT_KEY_INDICES: set[int] = set()
+
+
 def _save_quota_state(state: dict[str, Any]) -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    tmp = QUOTA_STATE_PATH.with_suffix(f".tmp.{os.getpid()}")
+    tmp = QUOTA_STATE_PATH.with_suffix(f".tmp.{os.getpid()}.{threading.get_ident()}")
     tmp.write_text(json.dumps(state, indent=2), encoding="utf-8")
     os.replace(tmp, QUOTA_STATE_PATH)
 
 
 @contextlib.contextmanager
 def _quota_file_lock():
-    """Cross-process exclusive lock guarding out/tts_quota_state.json read-modify-write."""
+    """Thread-safe + cross-process exclusive lock guarding out/tts_quota_state.json read-modify-write."""
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    with open(QUOTA_LOCK_PATH, "a+b") as lock_fh:
-        lock_fh.seek(0)
-        if lock_fh.tell() == 0 and lock_fh.read(1) == b"":
-            lock_fh.write(b"0")
-            lock_fh.flush()
-        if os.name == "nt":
-            import msvcrt
+    with _QUOTA_THREAD_LOCK:
+        with open(QUOTA_LOCK_PATH, "a+b") as lock_fh:
+            lock_fh.seek(0)
+            if lock_fh.tell() == 0 and lock_fh.read(1) == b"":
+                lock_fh.write(b"0")
+                lock_fh.flush()
+            if os.name == "nt":
+                import msvcrt
 
-            for _ in range(100):
-                try:
+                for _ in range(100):
+                    try:
+                        lock_fh.seek(0)
+                        msvcrt.locking(lock_fh.fileno(), msvcrt.LK_NBLCK, 1)
+                        break
+                    except OSError:
+                        time.sleep(0.05)
+                else:
                     lock_fh.seek(0)
-                    msvcrt.locking(lock_fh.fileno(), msvcrt.LK_NBLCK, 1)
-                    break
-                except OSError:
-                    time.sleep(0.05)
+                    msvcrt.locking(lock_fh.fileno(), msvcrt.LK_LOCK, 1)
+                try:
+                    yield
+                finally:
+                    lock_fh.seek(0)
+                    msvcrt.locking(lock_fh.fileno(), msvcrt.LK_UNLCK, 1)
             else:
-                lock_fh.seek(0)
-                msvcrt.locking(lock_fh.fileno(), msvcrt.LK_LOCK, 1)
-            try:
-                yield
-            finally:
-                lock_fh.seek(0)
-                msvcrt.locking(lock_fh.fileno(), msvcrt.LK_UNLCK, 1)
-        else:
-            import fcntl
+                import fcntl
 
-            fcntl.flock(lock_fh.fileno(), fcntl.LOCK_EX)
-            try:
-                yield
-            finally:
-                fcntl.flock(lock_fh.fileno(), fcntl.LOCK_UN)
+                fcntl.flock(lock_fh.fileno(), fcntl.LOCK_EX)
+                try:
+                    yield
+                finally:
+                    fcntl.flock(lock_fh.fileno(), fcntl.LOCK_UN)
 
 
 def _update_quota_state(mutator) -> dict[str, Any]:
@@ -136,6 +142,66 @@ def _update_quota_state(mutator) -> dict[str, Any]:
         mutator(state)
         _save_quota_state(state)
         return state
+
+
+def reserve_tts_key(
+    keys: list[str],
+    tried_indices: set[int] | None = None,
+    *,
+    wait_sec: float = 0.25,
+    max_waits: int = 8,
+) -> tuple[int, str, str] | None:
+    """Thread-safely reserve a distinct non-exhausted API key via _quota_file_lock().
+
+    Advances `rr_index` atomically so N parallel workers hit N distinct keys with zero RPM collisions.
+    Returns `(idx, key_id, api_key)` or `None` when all untried keys are exhausted.
+    """
+    if not keys:
+        return None
+    tried = tried_indices or set()
+    n = len(keys)
+    for attempt in range(max_waits + 1):
+        with _quota_file_lock():
+            state = _load_quota_state()
+            exhausted = state.get("exhausted") or {}
+            start_idx = int(state.get("rr_index", 0)) % n
+            ordered = [(start_idx + off) % n for off in range(n)]
+            candidates = [
+                idx for idx in ordered
+                if idx not in tried and not exhausted.get(f"acct_{idx + 1}")
+            ]
+            if not candidates:
+                return None
+            free = [idx for idx in candidates if idx not in _IN_FLIGHT_KEY_INDICES]
+            chosen = free[0] if free else (candidates[0] if attempt == max_waits else None)
+            if chosen is not None:
+                _IN_FLIGHT_KEY_INDICES.add(chosen)
+                state["rr_index"] = (chosen + 1) % n
+                _save_quota_state(state)
+                return chosen, f"acct_{chosen + 1}", keys[chosen]
+        time.sleep(wait_sec)
+    return None
+
+
+def release_tts_key(idx: int) -> None:
+    """Release an in-flight API key index after a synthesis attempt finishes."""
+    with _QUOTA_THREAD_LOCK:
+        _IN_FLIGHT_KEY_INDICES.discard(idx)
+
+
+def record_tts_key_success(key_id: str, vertex_mode: bool = False) -> dict[str, Any]:
+    def _rec(st: dict[str, Any]) -> None:
+        st["vertex_mode"] = bool(vertex_mode)
+        st.setdefault("calls", {})[key_id] = int(st.get("calls", {}).get(key_id, 0)) + 1
+
+    return _update_quota_state(_rec)
+
+
+def record_tts_key_exhausted(key_id: str) -> dict[str, Any]:
+    def _exh(st: dict[str, Any]) -> None:
+        st.setdefault("exhausted", {})[key_id] = True
+
+    return _update_quota_state(_exh)
 
 
 def get_quota_summary(rpd_per_key: int = 10, calls_per_episode: int = 15) -> dict[str, Any]:
@@ -548,6 +614,7 @@ def build_beats_from_words(
 
 _WHISPER_MODEL_CACHE: Any = None
 _WHISPER_LOAD_FAILED = False
+_WHISPER_LOCK = threading.Lock()
 
 
 def _get_faster_whisper_model():
@@ -556,15 +623,20 @@ def _get_faster_whisper_model():
         return _WHISPER_MODEL_CACHE
     if _WHISPER_LOAD_FAILED or os.getenv("DISABLE_FASTER_WHISPER", "0") == "1":
         return None
-    try:
-        from faster_whisper import WhisperModel
+    with _WHISPER_LOCK:
+        if _WHISPER_MODEL_CACHE is not None:
+            return _WHISPER_MODEL_CACHE
+        if _WHISPER_LOAD_FAILED:
+            return None
+        try:
+            from faster_whisper import WhisperModel
 
-        model_name = os.getenv("FASTER_WHISPER_MODEL", "base.en")
-        _WHISPER_MODEL_CACHE = WhisperModel(model_name, device="cpu", compute_type="int8")
-        return _WHISPER_MODEL_CACHE
-    except Exception:
-        _WHISPER_LOAD_FAILED = True
-        return None
+            model_name = os.getenv("FASTER_WHISPER_MODEL", "base.en")
+            _WHISPER_MODEL_CACHE = WhisperModel(model_name, device="cpu", compute_type="int8")
+            return _WHISPER_MODEL_CACHE
+        except Exception:
+            _WHISPER_LOAD_FAILED = True
+            return None
 
 
 def _norm_token(tok: str) -> str:
@@ -765,39 +837,57 @@ def _load_wav_16k_float32(wav_path: Path) -> np.ndarray | None:
         return None
 
 
+def transcribe_wav_asr(wav_path: Path) -> list[tuple[str, float, float]] | None:
+    """Run local faster-whisper (base.en int8) once on a WAV and return [(word, start, end), ...]."""
+    if not wav_path.exists():
+        return None
+    model = _get_faster_whisper_model()
+    audio_16k = _load_wav_16k_float32(wav_path) if model is not None else None
+    if model is None or audio_16k is None:
+        return None
+    try:
+        segments, _ = model.transcribe(
+            audio_16k,
+            language="en",
+            word_timestamps=True,
+            vad_filter=True,
+            beam_size=1,
+        )
+        asr_words: list[tuple[str, float, float]] = []
+        for seg in segments:
+            for w in (getattr(seg, "words", None) or []):
+                wt = str(getattr(w, "word", "") or "").strip()
+                if wt:
+                    asr_words.append((wt, round(float(w.start), 3), round(float(w.end), 3)))
+        return asr_words
+    except Exception:
+        return None
+
+
 def align_words_acoustic(
     wav_path: Path,
     clean_text: str,
     total_dur_sec: float,
+    *,
+    cached_asr_words: list[tuple[str, float, float]] | None = None,
 ) -> tuple[list[dict[str, Any]], str, float]:
-    """v8.2 Acoustic Forced Aligner: faster-whisper (Tier 1) -> NumPy RMS VAD (Tier 2) -> weighted (Tier 3)."""
+    """v8.3 Acoustic Forced Aligner: faster-whisper (cached or live, Tier 1) -> NumPy RMS VAD (Tier 2) -> weighted (Tier 3)."""
     vad_info = measure_audio_silence_gaps(wav_path)
     max_silence = float(vad_info.get("maxInternalSilenceSec", 0.0))
 
-    # Tier 1: Local CPU faster-whisper acoustic word timestamps mapped 1:1 onto exact script text
+    # Tier 1a: Pre-computed cached ASR words (from --phase synth SHA-256 cache -> <5ms align!)
+    if cached_asr_words:
+        aligned = _align_script_to_asr_words(clean_text, cached_asr_words, total_dur_sec)
+        if aligned:
+            return aligned, "faster-whisper", max_silence
+
+    # Tier 1b: Local CPU faster-whisper acoustic word timestamps mapped 1:1 onto exact script text
     if wav_path.exists() and total_dur_sec > 0.2:
-        model = _get_faster_whisper_model()
-        audio_16k = _load_wav_16k_float32(wav_path) if model is not None else None
-        if model is not None and audio_16k is not None:
-            try:
-                segments, _ = model.transcribe(
-                    audio_16k,
-                    language="en",
-                    word_timestamps=True,
-                    vad_filter=True,
-                    beam_size=1,
-                )
-                asr_words: list[tuple[str, float, float]] = []
-                for seg in segments:
-                    for w in (getattr(seg, "words", None) or []):
-                        wt = str(getattr(w, "word", "") or "").strip()
-                        if wt:
-                            asr_words.append((wt, float(w.start), float(w.end)))
-                aligned = _align_script_to_asr_words(clean_text, asr_words, total_dur_sec)
-                if aligned:
-                    return aligned, "faster-whisper", max_silence
-            except Exception:
-                pass
+        asr_words = transcribe_wav_asr(wav_path)
+        if asr_words:
+            aligned = _align_script_to_asr_words(clean_text, asr_words, total_dur_sec)
+            if aligned:
+                return aligned, "faster-whisper", max_silence
 
     # Tier 2: Pure-NumPy RMS Speech-Island VAD forced alignment (never drifts across pauses)
     if wav_path.exists() and vad_info.get("speechIslands"):

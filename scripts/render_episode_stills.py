@@ -71,23 +71,127 @@ def clamp_frame(frame: int, dur: int) -> int:
     return max(0, min(max(0, dur - 1), int(round(frame))))
 
 
+def find_clip_tsx(ep: str, clip_id: str, comp_id: str = "", is_vertical: bool = False) -> Path | None:
+    """Locate the chapter or vertical TSX file for clip_id/comp_id when present."""
+    sub = "verticals" if is_vertical else "chapters"
+    folder = ROOT / "src" / "episodes" / ep / sub
+    if not folder.exists():
+        return None
+    if comp_id:
+        direct = folder / f"{comp_id}.tsx"
+        if direct.exists():
+            return direct
+    cid_low = clip_id.lower()
+    for fp in sorted(folder.glob("*.tsx")):
+        if cid_low and cid_low in fp.stem.lower():
+            return fp
+    return None
+
+
+def parse_diorama_3d_frames(ep: str, clip_id: str = "", comp_id: str = "") -> int | None:
+    """Parse DIORAMA_3D_FRAMES = <int> from the chapter TSX (typically EpXXCh05*.tsx) when present."""
+    candidates: list[Path] = []
+    direct = find_clip_tsx(ep, clip_id, comp_id, is_vertical=False)
+    if direct is not None:
+        candidates.append(direct)
+    ch_dir = ROOT / "src" / "episodes" / ep / "chapters"
+    if ch_dir.exists():
+        for fp in sorted(ch_dir.glob("*.tsx")):
+            if fp not in candidates and "ch05" in fp.stem.lower():
+                candidates.append(fp)
+        for fp in sorted(ch_dir.glob("*.tsx")):
+            if fp not in candidates:
+                candidates.append(fp)
+    for fp in candidates:
+        txt = fp.read_text(encoding="utf-8", errors="ignore")
+        m = re.search(r"\bDIORAMA_3D_FRAMES\s*=\s*(\d+)\b", txt)
+        if m:
+            return int(m.group(1))
+    return None
+
+
+def parse_beat_subshot_maxlens(tsx_path: Path | None, default_max_len: int) -> dict[int, int]:
+    """Parse sliceSubShots(B<n>, <maxLen>) / sliceVSubShots(B<n>, <maxLen>) from clip TSX."""
+    out: dict[int, int] = {}
+    if tsx_path is None or not tsx_path.exists():
+        return out
+    txt = tsx_path.read_text(encoding="utf-8", errors="ignore")
+    for m in re.finditer(r"\bsliceV?SubShots\s*\(\s*B(\d+)\s*(?:,\s*(\d+))?\s*\)", txt):
+        b_idx = int(m.group(1))
+        out[b_idx] = int(m.group(2)) if m.group(2) else default_max_len
+    return out
+
+
+def _beat_subshots(bs: int, bdur: int, max_len: int) -> list[tuple[int, int]]:
+    """Mirror sliceSubShots / sliceVSubShots partitioning for safe-frame nudging."""
+    total = max(1, bdur)
+    if max_len <= 0 or total <= max_len:
+        return [(bs, bs + total)]
+    count = (total + max_len - 1) // max_len
+    base = total // count
+    rem = total - base * count
+    subs: list[tuple[int, int]] = []
+    cur = bs
+    for i in range(count):
+        sd = base + (1 if i < rem else 0)
+        subs.append((cur, cur + sd))
+        cur += sd
+    return subs
+
+
+def _nudge_past_subshot_fade(cand: int, bs: int, bdur: int, max_len: int, dur: int, min_local: int = 18) -> int:
+    """Keep fractional picks past local f0-14 transitions inside sliced sub-shots."""
+    subs = _beat_subshots(bs, bdur, max_len)
+    for ss, se in subs:
+        if ss <= cand < se:
+            sdur = se - ss
+            safe_lo = ss + min(min_local, max(0, sdur // 3))
+            safe_hi = max(safe_lo, se - min(12, max(1, sdur // 4)))
+            return clamp_frame(max(safe_lo, min(safe_hi, cand)), dur)
+    return clamp_frame(cand, dur)
+
+
+def _diorama_safe_midpoint(bs: int, bdur: int, diorama_frames: int | None, dur: int) -> int:
+    """Pick guaranteed midpoint inside active 3D <Sequence> and past f120 when sequence allows."""
+    if diorama_frames is not None and diorama_frames > 0:
+        off = min(int(bdur * 0.35), int(diorama_frames * 0.55))
+        if diorama_frames > 145:
+            off = max(125, min(diorama_frames - 18, off))
+        else:
+            off = max(min(25, diorama_frames // 3), min(diorama_frames - 1, off))
+        return clamp_frame(bs + off, dur)
+    off = int(bdur * 0.55)
+    if bdur > 145:
+        off = max(125, min(bdur - 18, off))
+    return clamp_frame(bs + off, dur)
+
+
 def pick_frames_for_clip(
     clip_id: str,
     clip: dict,
     start_frame: int,
     fracs: list[float],
     edge_pad: int,
+    *,
+    diorama_frames: int | None = None,
+    subshot_maxlens: dict[int, int] | None = None,
+    default_subshot_maxlen: int = 136,
 ) -> list[tuple[int, str]]:
     dur = max(1, int(clip["durationFrames"]))
     beats = clip.get("beats") or []
     picked: list[tuple[int, str]] = []
     used: set[int] = set()
+    maxlens = subshot_maxlens or {}
+
+    def beat_info_at(frame: int) -> tuple[int, dict] | None:
+        for b_i, b in enumerate(beats, start=1):
+            if int(b["startFrame"]) <= frame < int(b["endFrame"]):
+                return b_i, b
+        return None
 
     def beat_at(frame: int) -> dict | None:
-        for b in beats:
-            if int(b["startFrame"]) <= frame < int(b["endFrame"]):
-                return b
-        return None
+        info = beat_info_at(frame)
+        return info[1] if info is not None else None
 
     def label_for(slot: int, frame: int, suffix: str) -> str:
         b = beat_at(frame)
@@ -100,17 +204,29 @@ def pick_frames_for_clip(
 
     for idx, frac in enumerate(fracs, start=2):
         target = clamp_frame(dur * frac, dur)
-        b = beat_at(target)
+        b_info = beat_info_at(target)
         cand = target
-        if b is not None:
+        if b_info is not None:
+            b_idx, b = b_info
             bs, be = int(b["startFrame"]), int(b["endFrame"])
             bdur = max(1, int(b.get("durationFrames", be - bs)))
-            lo = bs + min(edge_pad, bdur // 4)
-            hi = max(lo, be - 1 - min(edge_pad, bdur // 4))
-            mid = clamp_frame(bs + bdur * 0.48, dur)
-            cand = max(lo, min(hi, target if lo <= target <= hi else mid))
-            if cand in used:
-                cand = max(lo, min(hi, mid))
+            raw_tag = str(b.get("role") or b.get("id") or "")
+            if DIORAMA_TAG_RE.search(raw_tag) and diorama_frames is not None and diorama_frames > 0:
+                active_hi = bs + diorama_frames - 15
+                active_lo = bs + (125 if diorama_frames > 145 else min(25, diorama_frames // 3))
+                if target > active_hi or target < active_lo:
+                    cand = _diorama_safe_midpoint(bs, bdur, diorama_frames, dur)
+                else:
+                    cand = target
+            else:
+                lo = bs + min(edge_pad, bdur // 4)
+                hi = max(lo, be - 1 - min(edge_pad, bdur // 4))
+                mid = clamp_frame(bs + bdur * 0.48, dur)
+                cand = max(lo, min(hi, target if lo <= target <= hi else mid))
+                max_len = maxlens.get(b_idx, default_subshot_maxlen)
+                cand = _nudge_past_subshot_fade(cand, bs, bdur, max_len, dur)
+                if cand in used:
+                    cand = _nudge_past_subshot_fade(max(lo, min(hi, mid)), bs, bdur, max_len, dur)
 
         step = 1
         while cand in used and step < dur:
@@ -124,24 +240,24 @@ def pick_frames_for_clip(
         used.add(cand)
         picked.append((cand, label_for(idx, cand, f"p{int(round(frac * 100))}")))
 
-    # Auto-sample any _diorama_3d beat not already covered by fractional picks (EP22 Lesson #2)
-    covered_beats = {
-        id(beat_at(f)) for f, _ in picked if beat_at(f) is not None
-    }
+    # Auto-sample any _diorama_3d beat lacking an active mid-beat 3D frame past f120
     next_slot = len(picked) + 1
     for b in beats:
         raw_tag = str(b.get("role") or b.get("id") or "")
         if not DIORAMA_TAG_RE.search(raw_tag):
             continue
-        if id(b) in covered_beats:
-            continue
         bs, be = int(b["startFrame"]), int(b["endFrame"])
         bdur = max(1, int(b.get("durationFrames", be - bs)))
-        cand = clamp_frame(bs + bdur * 0.55, dur)
-        while cand in used and cand + 1 < dur:
+        active_end = bs + diorama_frames if (diorama_frames is not None and diorama_frames > 0) else be
+        active_dur = max(1, active_end - bs)
+        min_mid = bs + (121 if active_dur > 160 else 0)
+        already_mid_covered = any(min_mid <= f < active_end for f, _ in picked)
+        if already_mid_covered:
+            continue
+        cand = _diorama_safe_midpoint(bs, bdur, diorama_frames, dur)
+        while cand in used and cand + 1 < min(dur, active_end):
             cand += 1
         used.add(cand)
-        covered_beats.add(id(b))
         picked.append((cand, f"{clip_id}_{next_slot:02d}_{sanitize_tag(raw_tag)}"))
         next_slot += 1
 
@@ -165,6 +281,51 @@ def apply_safe_overlay(img_rgba: Image.Image) -> Image.Image:
 
 def mean_luma(path: Path) -> float:
     return round(float(np.asarray(Image.open(path).convert("L"), dtype=np.float32).mean()), 2)
+
+
+_EDITORIAL_SURFACE_RGB = (
+    np.array([250.0, 250.0, 247.0], dtype=np.float32),  # cream
+    np.array([245.0, 243.0, 236.0], dtype=np.float32),  # 3D bright studio
+    np.array([17.0, 17.0, 17.0], dtype=np.float32),     # ink
+    np.array([215.0, 38.0, 30.0], dtype=np.float32),    # crimson
+)
+
+
+def lower_half_roi_std(path: Path, tag: str = "") -> tuple[float, bool]:
+    """Compute pixel std-dev in 16:9 lower-half ROI [x: 120..1800, y: 650..960].
+
+    Returns (std_dev, is_non_broll_editorial). Full-bleed photographic B-roll frames
+    are distinguished by high outer-border texture variance off studio surface colors.
+    """
+    im = Image.open(path).convert("RGB")
+    w, h = im.size
+    if w <= h:
+        return 0.0, False
+    rgb = np.asarray(im, dtype=np.float32)
+    gray = np.asarray(im.convert("L"), dtype=np.float32)
+    x0, x1 = int(round(w * 120 / 1920)), int(round(w * 1800 / 1920))
+    y0, y1 = int(round(h * 650 / 1080)), int(round(h * 960 / 1080))
+    roi_std = round(float(gray[y0:y1, x0:x1].std()), 2)
+
+    low_tag = (tag or path.stem).lower()
+    if "broll" in low_tag or "split_footage" in low_tag:
+        return roi_std, False
+
+    border_gray = np.concatenate([
+        gray[:16, :].ravel(),
+        gray[:, :16].ravel(),
+        gray[:, -16:].ravel(),
+    ])
+    border_rgb = np.concatenate([
+        rgb[:16, :, :].reshape(-1, 3),
+        rgb[:, :16, :].reshape(-1, 3),
+        rgb[:, -16:, :].reshape(-1, 3),
+    ], axis=0)
+    border_std = float(border_gray.std())
+    med_rgb = np.median(border_rgb, axis=0)
+    near_editorial_surface = any(float(np.abs(med_rgb - ref).max()) <= 45.0 for ref in _EDITORIAL_SURFACE_RGB)
+    is_non_broll = near_editorial_surface or (border_std <= 22.0)
+    return roi_std, is_non_broll
 
 
 def build_contact_sheet(
@@ -290,7 +451,19 @@ def main() -> None:
         comp = str(ch.get("compId") or "")
         if not comp:
             raise SystemExit(f"Missing compId on chapter '{cid}' in {tl_path.name}")
-        for frame, tag in pick_frames_for_clip(cid, ch, start_frame=25, fracs=[0.30, 0.60, 0.88], edge_pad=12):
+        ch_tsx = find_clip_tsx(ep, cid, comp, is_vertical=False)
+        ch_diorama_frames = parse_diorama_3d_frames(ep, cid, comp)
+        ch_sub_maxlens = parse_beat_subshot_maxlens(ch_tsx, default_max_len=136)
+        for frame, tag in pick_frames_for_clip(
+            cid,
+            ch,
+            start_frame=25,
+            fracs=[0.30, 0.60, 0.88],
+            edge_pad=12,
+            diorama_frames=ch_diorama_frames,
+            subshot_maxlens=ch_sub_maxlens,
+            default_subshot_maxlen=136,
+        ):
             fp = out_dir / f"{tag}.png"
             chapter_meta.append((tag, frame, fp))
             if should_render(cid, comp, tag, fp, only_set):
@@ -303,7 +476,17 @@ def main() -> None:
         comp = str(v.get("compId") or "")
         if not comp:
             raise SystemExit(f"Missing compId on vertical '{vid}' in {vtl_path.name}")
-        for frame, tag in pick_frames_for_clip(vid, v, start_frame=20, fracs=[0.25, 0.45, 0.68, 0.88], edge_pad=10):
+        v_tsx = find_clip_tsx(ep, vid, comp, is_vertical=True)
+        v_sub_maxlens = parse_beat_subshot_maxlens(v_tsx, default_max_len=92)
+        for frame, tag in pick_frames_for_clip(
+            vid,
+            v,
+            start_frame=20,
+            fracs=[0.25, 0.45, 0.68, 0.88],
+            edge_pad=10,
+            subshot_maxlens=v_sub_maxlens,
+            default_subshot_maxlen=92,
+        ):
             fp = out_dir / f"{tag}.png"
             vertical_meta.append((tag, frame, fp))
             if should_render(vid, comp, tag, fp, only_set):
@@ -371,6 +554,13 @@ def main() -> None:
     luma_by_still = {tag: luma for tag, _f, _p, luma in ch_items + vt_items}
     diorama_luma = {k: v for k, v in luma_by_still.items() if DIORAMA_TAG_RE.search(k)}
     all_ok = all(v >= 165.0 for v in diorama_luma.values()) if diorama_luma else True
+
+    sparse_lower_half: list[dict[str, object]] = []
+    for tag, frame, fp, _luma in ch_items:
+        roi_std, is_non_broll = lower_half_roi_std(fp, tag=tag)
+        if is_non_broll and roi_std < 10.0:
+            sparse_lower_half.append({"still": tag, "frame": frame, "std": roi_std})
+
     report = {
         "episode": ep,
         "mode": mode_label,
@@ -381,6 +571,7 @@ def main() -> None:
         "sheets": sheets,
         "dioramaLuma": diorama_luma,
         "allDioramaGe165": all_ok,
+        "sparseLowerHalfStills": sparse_lower_half,
         "meanLumaByStill": luma_by_still,
     }
     (out_dir / "luma_report.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")

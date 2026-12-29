@@ -18,6 +18,7 @@ const V5_FILES = [
   "CinemaAudioBedNBE.tsx",
   "DioramaEditorialLayer.tsx",
   "EditorialTextReveal.tsx",
+  "EpisodeEditorialKit.tsx",
 ];
 
 const BPE_TRACK_TITLES = new Set([
@@ -51,12 +52,14 @@ test("all NBE v5 TSX components satisfy swangle, zero-2D-gold, zero-cyanotype-bl
   }
 });
 
-test("GraphPaperDesk exposes 3 forensic ledger surfaces (cream, ink, crimson) and editorial registration marks", () => {
+test("GraphPaperDesk exposes 3 forensic ledger surfaces, accentText tokens, NbeSurfaceContext, and editorial registration marks", () => {
   const src = fs.readFileSync(path.join(NBE_DIR, "GraphPaperDesk.tsx"), "utf-8");
   assert.ok(src.includes("NBE_SURFACES") && src.includes('surface = "cream"'), "GraphPaperDesk must default surface='cream' via NBE_SURFACES");
   assert.ok(src.includes("showRegistrationMarks"), "GraphPaperDesk must expose showRegistrationMarks");
+  assert.ok(src.includes("export const NbeSurfaceContext") && src.includes("export const useNbeSurface"), "GraphPaperDesk must export NbeSurfaceContext and useNbeSurface");
   const tok = fs.readFileSync(path.join(ROOT, "src", "design", "tokens.ts"), "utf-8");
   assert.ok(tok.includes("cream:") && tok.includes("ink:") && tok.includes("crimson:"), "NBE_SURFACES must define cream, ink, crimson");
+  assert.ok(tok.includes("accentText:") && tok.includes("#FF625B"), "NBE_SURFACES must define accentText including dark-ink #FF625B");
 });
 
 test("ForensicMapCanvas merges world-atlas polygons into 2 fast SVG paths and includes greedy 2D pin collision avoidance", () => {
@@ -65,10 +68,11 @@ test("ForensicMapCanvas merges world-atlas polygons into 2 fast SVG paths and in
   assert.ok(src.includes("placedBoxes") && src.includes("labelSide?:"), "ForensicMapCanvas must include greedy 2D pin collision solver and labelSide override");
 });
 
-test("VerticalEditorialKit exports staggered VerticalForensicSlab obeying zero-2D-gold and zero-cyanotype-blue guardrails", () => {
+test("VerticalEditorialKit exports staggered VerticalForensicSlab and TLD-normalizing VerticalCaptionBand obeying color firewall", () => {
   const src = fs.readFileSync(path.join(NBE_DIR, "VerticalEditorialKit.tsx"), "utf-8");
   assert.ok(src.includes("export const VerticalForensicSlab"), "VerticalEditorialKit must export VerticalForensicSlab");
   assert.ok(src.includes("revealStartFrame") && src.includes("bottomCallout"), "VerticalForensicSlab must support staggered reveal and bottomCallout");
+  assert.ok(src.includes("displayMap"), "VerticalCaptionBand must support displayMap normalization");
   assert.equal(/#(ffd43b|f5b800)\b/i.test(src), false, "VerticalEditorialKit must not use 2D gold tokens");
   assert.equal(/#(0e2a4d|1456a6|1a67b8)\b/i.test(src), false, "VerticalEditorialKit must not leak Blueprint Earth cyanotype blue");
 });
@@ -105,13 +109,13 @@ test("public/audio/nbe_studio/manifest.json contains 3 user-curated full-groove 
   }
 });
 
-test("next-remote-prompt.js emits clean plain-text English v5.3 episode & general prompts with single-track bgmActs rotation and zero markdown symbols", () => {
+test("next-remote-prompt.js emits lean <= 3.5 KB plain-text English v5.4 episode & general dispatch cards with single-track bgmActs rotation and zero markdown symbols", () => {
   const { prompt, nextBgmActs } = buildNextPrompt(ROOT);
   const general = buildGeneralPrompt();
   const reg = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "episode_registry.json"), "utf-8"));
   const completed = (reg.episodes || []).filter((e) => e.status === "completed");
   const lastEp = completed[completed.length - 1];
-  assert.ok(Array.isArray(nextBgmActs) && nextBgmActs.length === 1, "v5.3 buildNextPrompt must emit strictly 1 single rotated track per episode");
+  assert.ok(Array.isArray(nextBgmActs) && nextBgmActs.length === 1, "v5.4 buildNextPrompt must emit strictly 1 single rotated track per episode");
   if (Array.isArray(lastEp?.bgmActs) && lastEp.bgmActs.length > 0) {
     assert.notEqual(nextBgmActs[0], lastEp.bgmActs[0], `Next track must rotate away from ${lastEp.id}'s ${lastEp.bgmActs[0]}`);
   }
@@ -119,37 +123,47 @@ test("next-remote-prompt.js emits clean plain-text English v5.3 episode & genera
     ["episode", prompt],
     ["general", general],
   ]) {
-    assert.ok(text.includes("Not Boring Economics") && text.includes("v5.3"), `${name} prompt must reference NBE v5.3`);
-    assert.ok(text.includes("nbe-scriptwriter") && text.includes("nbe-script-reviewer") && text.includes("Gate S"), `${name} prompt must reference Gate S script skills`);
-    assert.ok(text.includes("192 WPM") && text.includes("180 WPM") && text.includes("0.88 to 1.12x"), `${name} prompt must reference v5.3 two-sided VO tempo lock`);
-    assert.ok(text.includes("strictly 1 single continuous") && text.includes("bgmActCount strictly 1"), `${name} prompt must enforce single-track BGM per episode`);
-    assert.ok(text.includes("public/audio/nbe_studio/") && text.includes("bgmActs") && text.includes("0.28") && text.includes('bgmMode="master"'), `${name} prompt must reference v5.3 rotated master audio`);
-    assert.ok(text.includes("EditorialTextReveal") && text.includes("EditorialBarChart") && text.includes("DioramaEditorialLayer") && text.includes("ForensicMapCanvas"), `${name} prompt must reference v5.3 components`);
+    assert.ok(Buffer.byteLength(text, "utf-8") <= 3500, `${name} v5.4 dispatch card must stay <= 3500 B (got ${Buffer.byteLength(text, "utf-8")} B)`);
+    assert.ok(text.includes("Not Boring Economics") && text.includes("v5.4"), `${name} prompt must reference NBE v5.4`);
+    assert.ok(text.includes("session_brief.py") && text.includes("closeout_episode.py"), `${name} prompt must wire v5.4 session_brief.py & closeout_episode.py`);
+    assert.ok(text.includes("Gate S") && text.includes("Gate A") && text.includes("Gate B"), `${name} prompt must reference 3-Gate Hybrid critics`);
+    assert.ok(text.includes("bgmActCount=1") && text.includes('bgmMode="master"') && text.includes("public/audio/nbe_studio/"), `${name} prompt must enforce single-track nbe_studio master BGM`);
+    assert.ok(text.includes("qa_thumbnail.py --compare-ab") && text.includes("--workers 4"), `${name} prompt must reference Orthogonal A/B Gate A and 4-wide Puck TTS`);
     assert.equal(text.includes("ledger_tension"), false, `${name} prompt must never reference banned ledger_tension mood`);
     assert.equal(text.includes("Beat One"), false, `${name} prompt must never reference retired Beat One`);
     assert.equal(text.includes("**"), false, `${name} prompt must contain zero ** markdown symbols`);
     assert.equal(text.includes("##"), false, `${name} prompt must contain zero ## markdown headings`);
     assert.equal(text.includes("`"), false, `${name} prompt must contain zero backticks`);
   }
-  assert.equal(/\bEP20\b|\bep20\b|\bEP19\b|\bep19\b|\bEP18\b|\bep18\b/.test(general), false, "general prompt must be episode-agnostic (no hardcoded EP18/EP19/EP20)");
+  assert.equal(/\bEP20\b|\bep20\b|\bEP19\b|\bep19\b|\bEP18\b|\bep18\b|\bEP25\b|\bep25\b/.test(general), false, "general prompt must be episode-agnostic");
 });
 
-test("EditorialTextReveal and EditorialBarChart export Swangle-safe kinetic explanatory primitives with Channel Firewall vs BPE", () => {
+test("EditorialTextReveal, MarkerCharts auto-dark/auto-fit, and EpisodeEditorialKit satisfy v5.4 craft & Channel Firewall contracts", () => {
   const txtSrc = fs.readFileSync(path.join(NBE_DIR, "EditorialTextReveal.tsx"), "utf-8");
   for (const sym of ["export function parseItalicSegments", "export const EditorialHeadlineReveal", "export const EditorialSubtitleReveal", "export const SyncedLabelWipe"]) {
     assert.ok(txtSrc.includes(sym), `EditorialTextReveal.tsx missing ${sym}`);
   }
   const chartsSrc = fs.readFileSync(path.join(NBE_DIR, "MarkerCharts.tsx"), "utf-8");
   assert.ok(chartsSrc.includes("export const EditorialBarChart"), "MarkerCharts.tsx must export EditorialBarChart");
+  assert.ok(chartsSrc.includes("useNbeSurface"), "MarkerCharts.tsx must consume useNbeSurface() for auto-dark support across all charts");
+  assert.ok(chartsSrc.includes("labelColW") && chartsSrc.includes("textOverflow"), "EditorialBarChart must auto-size labelColW and guard overflow");
   assert.ok(chartsSrc.includes("EditorialHeadlineReveal") && chartsSrc.includes("SyncedLabelWipe"), "MarkerCharts.tsx must wire EditorialTextReveal into ChartHeader and EditorialBarChart");
   assert.equal(/#(0e2a4d|1456a6|1a67b8)\b/i.test(chartsSrc), false, "MarkerCharts.tsx must never leak Blueprint Earth cyanotype blue");
+  const markerSingle = fs.readFileSync(path.join(NBE_DIR, "MarkerChart.tsx"), "utf-8");
+  assert.ok(markerSingle.includes("useNbeSurface"), "MarkerChart.tsx must consume useNbeSurface()");
+  const kitSrc = fs.readFileSync(path.join(NBE_DIR, "EpisodeEditorialKit.tsx"), "utf-8");
+  for (const sym of ["MotionHold", "SafeKicker", "ContrastPenTag", "SourceBadge", "HeroMetricCard", "CutoutSpecimenStrip", "LowerLedgerAnchor", "VerticalEvidenceStrip"]) {
+    assert.ok(kitSrc.includes(sym), `EpisodeEditorialKit.tsx missing ${sym}`);
+  }
+  const helpersSrc = fs.readFileSync(path.join(ROOT, "src", "lib", "episodeHelpers.ts"), "utf-8");
+  assert.ok(helpersSrc.includes("createChapterHelpers") && helpersSrc.includes("createVerticalHelpers"), "src/lib/episodeHelpers.ts must export chapter/vertical helper factories");
 });
 
-test("DioramaEditorialLayer provides kinetic 3D editorial overlays and SwapChainDiorama integrates it cleanly without episode-specific leaks", () => {
+test("DioramaEditorialLayer provides kinetic 3D editorial overlays with avoidRects and SwapChainDiorama integrates it cleanly", () => {
   const layerPath = path.join(NBE_DIR, "DioramaEditorialLayer.tsx");
   assert.ok(fs.existsSync(layerPath), "Missing src/components/nbe/DioramaEditorialLayer.tsx");
   const layerSrc = fs.readFileSync(layerPath, "utf-8");
-  for (const token of ["export const DioramaEditorialLayer", "showLedgerGrid", "notes", "markers", "stickers", "miniChart", "stamp"]) {
+  for (const token of ["export const DioramaEditorialLayer", "showLedgerGrid", "notes", "markers", "stickers", "miniChart", "stamp", "avoidRects"]) {
     assert.ok(layerSrc.includes(token), `DioramaEditorialLayer must support ${token}`);
   }
   const dioSrc = fs.readFileSync(path.join(NBE_DIR, "SwapChainDiorama.tsx"), "utf-8");
@@ -157,6 +171,24 @@ test("DioramaEditorialLayer provides kinetic 3D editorial overlays and SwapChain
   assert.ok(dioSrc.includes("BlockedAttemptStream"), "SwapChainDiorama DeadlockScene must include BlockedAttemptStream mid-beat physics");
   assert.ok(dioSrc.includes("editorialLayer?:"), "SwapChainDiorama must accept optional editorialLayer props");
   assert.equal(dioSrc.includes("media/ep21/"), false, "Shared SwapChainDiorama must never hardcode media/ep21/ paths");
+});
+
+test("v5.4 rules, skills, and rolling evolution-log stay strictly within SSOT byte budgets and sync-sheet supports EP08-EP26+ metadata schema", () => {
+  const budgets = [
+    ["AGENTS.md", 5000],
+    [".agents/skills/nbe-pipeline/SKILL.md", 3500],
+    [".agents/skills/nbe-studio-roles/SKILL.md", 7500],
+    [".agents/skills/nbe-script-reviewer/SKILL.md", 4000],
+    [".agents/skills/nbe-visual-craft/SKILL.md", 7500],
+    [".agents/skills/sec-10k-forensics/SKILL.md", 2200],
+    [".agents/skills/nbe-pipeline/references/evolution-log.md", 32000],
+  ];
+  for (const [rel, maxB] of budgets) {
+    const size = fs.statSync(path.join(ROOT, rel)).size;
+    assert.ok(size <= maxB, `${rel} exceeded v5.4 byte budget: ${size} > ${maxB}`);
+  }
+  const syncSrc = fs.readFileSync(path.join(ROOT, "scripts", "sync-sheet-episode.js"), "utf-8");
+  assert.ok(syncSrc.includes("meta.title") && syncSrc.includes("meta.description") && syncSrc.includes("meta.verticals"), "sync-sheet-episode.js must support modern EP08-EP26+ metadata schema");
 });
 
 test("render-episode.yml sparse-checkout includes public/audio/nbe_studio across bundle, render-matrix, and master-16x9 with --bgm-timeline and vault auto-restore", () => {

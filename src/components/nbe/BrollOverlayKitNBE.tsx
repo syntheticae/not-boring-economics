@@ -291,7 +291,8 @@ export const BrollFloatingStatChartNBE: React.FC<BrollFloatingStatChartNBEProps>
             easing: Easing.out(Easing.cubic),
           });
           const pct = Math.max(4, Math.min(100, (Math.abs(bar.value) / maxVal) * 100 * barP));
-          const fill = bar.isRed ? NBE_COLORS.red : isPaper ? NBE_COLORS.ink : "#D6D4CE";
+          const redAccent = isPaper ? NBE_COLORS.red : "#FF625B";
+          const fill = bar.isRed ? redAccent : isPaper ? NBE_COLORS.ink : "#D6D4CE";
           return (
             <div key={bar.label}>
               <div style={{ display: "flex", justifyContent: "space-between", marginBottom: 4 }}>
@@ -303,7 +304,7 @@ export const BrollFloatingStatChartNBE: React.FC<BrollFloatingStatChartNBEProps>
                     fontFamily: NBE_FONTS.mono,
                     fontSize: 15,
                     fontWeight: 700,
-                    color: bar.isRed ? NBE_COLORS.red : fg,
+                    color: bar.isRed ? redAccent : fg,
                   }}
                 >
                   {bar.displayValue}

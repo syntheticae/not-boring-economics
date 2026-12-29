@@ -90,6 +90,7 @@ export const NBE_SURFACES: Record<
     gridMinor: string;
     regMark: string;
     regAccent: string;
+    accentText: string;
     text: string;
     muted: string;
     landFill: string;
@@ -103,6 +104,7 @@ export const NBE_SURFACES: Record<
     gridMinor: "rgba(17, 17, 17, 0.052)",
     regMark: "rgba(17, 17, 17, 0.34)",
     regAccent: "#D7261E",
+    accentText: "#D7261E",
     text: "#111111",
     muted: "#5A5852",
     landFill: "#E8E3D6",
@@ -115,6 +117,7 @@ export const NBE_SURFACES: Record<
     gridMinor: "rgba(250, 250, 247, 0.055)",
     regMark: "rgba(250, 250, 247, 0.36)",
     regAccent: "#D7261E",
+    accentText: "#FF625B",
     text: "#FAFAF7",
     muted: "rgba(250, 250, 247, 0.68)",
     landFill: "#2A2F3A",
@@ -127,6 +130,7 @@ export const NBE_SURFACES: Record<
     gridMinor: "rgba(255, 250, 245, 0.075)",
     regMark: "rgba(255, 250, 245, 0.50)",
     regAccent: "#111111",
+    accentText: "#FFFFFF",
     text: "#FFFFFF",
     muted: "rgba(255, 250, 245, 0.80)",
     landFill: "#C62018",

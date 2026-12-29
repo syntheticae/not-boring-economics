@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Not Boring Economics v3 — Idempotent 1-Command Remote Linux Environment Bootstrap.
+# Not Boring Economics v5.4 — Idempotent 1-Command Remote Linux Environment Bootstrap.
 # Installs ONLY missing OS/Python/Node deps, pulls lightweight `ffmpeg-skill` scripts
 # into $HOME/.local/share/nbe-ffmpeg-skill (0 KB Git bloat!), and verifies shared audio vaults.
 set -euo pipefail
@@ -52,8 +52,11 @@ if [ ! -f "$FFSKILL_DIR/scripts/check.py" ]; then
   fi
 fi
 
-# 5. Verify reusable audio vaults
-GROOVE_COUNT="$(find "$ROOT_DIR/public/audio/nbe_grooves" -maxdepth 1 -type f -name '*.mp3' 2>/dev/null | wc -l | tr -d ' ')"
+# 5. Verify reusable audio vaults (3-track CC0 1.0 nbe_studio bank + SFX)
+STUDIO_COUNT="$(find "$ROOT_DIR/public/audio/nbe_studio" -maxdepth 1 -type f -name '*.mp3' 2>/dev/null | wc -l | tr -d ' ')"
 SFX_COUNT="$(find "$ROOT_DIR/public/audio/sfx" -maxdepth 1 -type f -name '*.wav' 2>/dev/null | wc -l | tr -d ' ')"
-echo "[nbe-bootstrap] Ready! Shared grooves=${GROOVE_COUNT}, SFX=${SFX_COUNT}."
+echo "[nbe-bootstrap] Ready! Studio BGM (nbe_studio)=${STUDIO_COUNT}/3, SFX=${SFX_COUNT}."
+if [ "$STUDIO_COUNT" -ne 3 ]; then
+  echo "[nbe-bootstrap] WARNING: expected 3 curated CC0 tracks in public/audio/nbe_studio, found ${STUDIO_COUNT}." >&2
+fi
 echo "[nbe-bootstrap] Optional Linux-only social trend scout: clone mvanhorn/last30days-skill outside this repo."

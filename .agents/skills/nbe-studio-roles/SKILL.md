@@ -1,102 +1,59 @@
 ---
 name: nbe-studio-roles
 description: >-
-  Autonomous 3-role studio separation (R&D Researcher, Builder, Fresh-Context Blind
-  Adversarial Critic) with 1-bet-per-episode innovation ratchet and Gate A/B veto
-  controls for Not Boring Economics (v4.1+). Activate whenever starting an episode,
-  evaluating thumbnails/stills, or running structural R&D upgrades.
+  Autonomous 3-role studio separation (R&D Researcher, Builder + 3-worker disjoint
+  TSX wave, Fresh-Context Blind Adversarial Critic) with unified Hybrid 1C (inherit
+  R1 -> flash R2 delta + R3 Tiebreaker) across Gates S, A, and B, 1-call orthogonal
+  A/B Gate A, and pre-dispatch promotion for Not Boring Economics (v5.4).
 ---
 
-# Not Boring Economics — Autonomous 3-Role Studio & QC Protocol (v4.1)
+# Not Boring Economics — Autonomous 3-Role Studio & QC Protocol (v5.4)
 
-No single agent may invent, build, **and** approve its own visual work. Separate roles cleanly so every episode compounds craft autonomously without bloating render time or shipping AI slop.
+No single agent may invent, build, **and** approve its own script, thumbnail, or video frames. Separate roles cleanly to compound craft within the `<= 75–85m` budget.
 
 ## 1. The 3 Separated Roles
 
-### Role 1 — R&D & Market Researcher (Step 0, `<= 5m`)
-1. Run:
-   ```bash
-   python3 scripts/nbe_topic_scout.py --out out/topic_queue.json --limit 10 --mine-hooks --rnd-board out/rnd_outlier_board.jpg
-   ```
-   (Windows: use `py`.)
-2. Inspect via `read_file`:
-   - `out/rnd_outlier_board.jpg` (top 6 live YouTube economics outlier thumbnails)
-   - `studio-brain/references/taste_anchor_board.jpg` (private user taste floor — never copy subjects/props)
-   - Latest row in `.agents/skills/nbe-pipeline/references/evolution-log.md`
-   - `data/asset_vault.json` (reuse before inventing)
-3. Write `out/<epXX>_rnd_brief.json` containing (respecting `curatedAssignment` in `out/topic_queue.json` when present; otherwise picking live #1 `Company Forensics`):
-   - `pillar`, `evidenceTrack` (`Track 1 | Track 2 | Track 3`), `topic`, `ticker` (nullable on non-company), `primaryTwist` (1 sentence contradiction/paradox), `yppGuardrail`
-   - `title`, `thumbText` (`0%` overlap verified via `title.py`)
-   - `thumbnailBrief`: `{family, layoutGeometry, activeVerb, heroSilhouette, bgPalette}`
-   - `innovationBet`: **EXACTLY `1`** scoped visual/editing/data-viz experiment tied directly to this episode's story (e.g., new chart variant, cutout choreography, or transition accent — zero random clutter!)
+### Role 1 — R&D Researcher (Wave 0, `<= 3m`)
+1. Run `python3 scripts/session_brief.py --episode auto` (`< 3 KB`) + `python3 scripts/nbe_topic_scout.py --out out/topic_queue.json --limit 10 --curated-fast --rnd-board out/rnd_outlier_board.jpg`.
+2. Inspect `out/rnd_outlier_board.jpg` + `studio-brain/references/taste_anchor_board.jpg` in 1 `view_file` turn.
+3. Write `out/<epXX>_rnd_brief.json` (honoring `curatedAssignment`, else live #1 Company Forensics): `pillar`, `evidenceTrack`, `topic`, `ticker`, `primaryTwist`, `yppGuardrail`, `title`, `thumbText` (`0–3` words, `0%` overlap via `title.py`), `bgmActs` (1 rotated `nbe_studio` track), `thumbnailBrief` (`{family, bgPalette, layoutGeometry, headlineStyle, activeVerb, heroSilhouette}` obeying the 3-Axis Tuple), and **1 scoped `innovationBet`**.
 
-### Role 2 — Director / Builder (Main Agent)
-- Executes the assigned **Primary Evidence Track** (`Track 1`: SEC 10-K, `Track 2`: official macro/institutional/academic archives, or `Track 3`: formal mechanism + empirical baseline), enforces any `yppGuardrail` (zero dark cells, war footage, medical gore, or partisan framing), builds script, `Puck` VO + `read_file` audio QA, screened daylight B-roll, direct Nano Banana thumbnail, TSX chapters/verticals, and prototypes the `1` `innovationBet` (verify isolated still before spreading across chapters).
-- **FORBIDDEN** from self-approving thumbnails (`--install`) or cloud dispatch without passing Blind Critic Gate A and Gate B.
+### Role 2 — Director / Builder + 3-Worker Disjoint TSX Wave
+- Owns Waves 1–4 (`studio-brain/runbook/cycle.md`): delegates Track 1/2/3 primary research to a subagent (`data/<epXX>_sources.md <= 8 KB`), drafts script + runs 4-wide `Puck` VO + screens `broll_1080p_crops.jpg`, builds the `1` `innovationBet` board & `Ch05` 3D diorama during async TTS, then fans out **3 disjoint TSX workers** (`W1: Ch01–Ch04`, `W2: Ch05–Ch07`, `W3: Short1+Short2`) with `< 2 KB` `timeline_summary.py` + `scaffold_episode_tsx.py`.
+- **FORBIDDEN** from self-approving TTS, `--install`, or cloud dispatch without clearing Gates S, A, and B.
 
-### Role 3 — Fresh-Context Blind Adversarial Critic (3-Gate Hybrid — v5.1)
-Always invoke via **`invoke_subagent`** with `TypeName: "research"` (read-only sandbox, **zero Builder chat history, zero Builder reasoning or excuses**):
-- **Gate S (Script — Pre-TTS):** **`Model: "inherit"`** per `.agents/skills/nbe-script-reviewer/SKILL.md` (runs BEFORE spending Gemini TTS quota; pass bar `>= 88/100` & `0` auto-fails after `audit_script_craft.py --strict` passes!).
-- **Gate A (Thumbnail)** & **Gate B R1 (Full Grid + R&D Verdict):** **`Model: "inherit"`** (maximum editorial rigor) with a **hard VISUAL-ONLY scope ban** (never read `.tsx`/`.ts` source files!).
-- **Gate B R2 / R3 (Delta Re-Check ONLY):** **`Model: "flash"`** (fast verification of R1's concrete fix checklist on updated contact sheets + lint/luma reports).
+### Role 3 — Fresh-Context Blind Critic (Unified Hybrid 1C Across ALL 3 Gates)
+Invoke via **`invoke_subagent`** (`TypeName: "research"`, read-only, **zero Builder history or excuses**):
+- **R1 (`Model: "inherit"`):** Maximum editorial rigor; tag every finding `"BLOCKER"` (hard objective fail) or `"POLISH"`.
+- **R2 / R3 (`Model: "flash"` — Delta Check ONLY):** Batch 100% of R1 fixes into 1 pass and send ONLY updated artifacts + R1's checklist. **Anti-Oscillation Rule:** verify fixes & regressions only — never veto a prior round's requested change or invent new subjective scope creep.
+- **Autonomous Round-3 Tiebreaker (Zero AFK Deadlock):** Max **2 forced rebuilds (3 passes)**. If R3 still vetoes strictly on subjective/oscillating polish with **0 Hard Objective Blockers**, **DO NOT pause for the user** — ship the highest-scoring clean candidate, honor any `KILL`, log transparently in `evolution-log.md`, and proceed. Pause ONLY on unrecoverable objective blockers or quota/credential outages.
 
-#### Gate S — Pre-TTS Blind Script Critic (BEFORE `generate_episode_vo.py`)
-1. Draft `data/<epXX>_chapters.json` & `data/<epXX>_verticals.json` via `.agents/skills/nbe-scriptwriter/SKILL.md`.
-2. Pass `python3 scripts/audit_script_craft.py --episode <epXX> --strict` AND `python3 scripts/pre_flight_lint.py --episode <epXX> --pre-tts` (`0` errors).
-3. Invoke fresh-context `research` subagent (`Model: "inherit"`) following `.agents/skills/nbe-script-reviewer/SKILL.md` (5 axes: Hook Velocity & Variety, Anti-Number-Wall, Spoken-Ear & `"you"`, Shorts Breathability & True Loop, Evidence & YPP; pass bar **`>= 88/100` & `0` auto-fails**, max 2 revision rounds). Only launch Gemini TTS after Gate S `PASS`.
+## 2. The 3 Mandatory Blind Gates
 
-#### Gate A — Early Packaging & Thumbnail Blind Critic (BEFORE TSX Assembly)
-1. **Parallel 2-Candidate R1 Generation:** In R1, generate **2 contrasting Nano Banana concepts in parallel** (distinct composition/lighting emphasis within the assigned family — can run concurrently during primary source research), run `scripts/qa_thumbnail.py` on both, discard the weaker candidate locally, and pass **ONLY the stronger clean candidate** to Gate A R1 (`Model: "inherit"`).
-2. Pass **ONLY**:
-   - Exact video `title` + `thumbText` string
-   - Raw paths: `1280x720`, `160x90`, and `safe_check` PNGs
-   - Last 3 shipped thumbnails (`Final/Episode */Ep*_Thumb*.png`)
-   - `studio-brain/references/taste_anchor_board.jpg`
+### Gate S — Pre-TTS Script Critic (Wave 2, BEFORE `generate_episode_vo.py`)
+- **Prereqs:** `audit_script_craft.py --strict` + `pre_flight_lint.py --pre-tts` (`0` errors).
+- **Handoff:** Subagent loads `.agents/skills/nbe-script-reviewer/SKILL.md` with `chapters.json`, `verticals.json`, `sources.md`, and `audit_script_craft.py --json` (`ungroundedFigures`, `ttsHazards`).
+- **Pass Bar:** R1 `inherit` **`>= 88/100` & `0` auto-fails**; R2 `flash` delta confirms checklist; R3 tiebreaker **`>= 85` & `0` hard auto-fails**.
 
-Paste this adversarial framing verbatim:
-> *"Adversarial Gate A packaging audit (VISUAL-ONLY — do not read code files). Assume the designer shipped AI slop. Find every reason a viewer scrolls past on mobile. Do NOT validate or summarize. Check all 5 binary VETO rules and compare honestly against taste_anchor_board.jpg and the previous 3 thumbnails."*
+### Gate A — Orthogonal A/B 1-Call Thumbnail Critic (Wave 1, BEFORE TSX)
+- **Prereqs:** Generate **2 orthogonal Nano Banana R1 candidates** differing in BOTH `bgPalette` and `layoutGeometry` (distinct from last 3 `bgPalette` & last 2 `layoutGeometry`). Run:
+  `python3 scripts/qa_thumbnail.py --compare-ab <srcA> <srcB> --out-dir out/thumb_qa_<epXX> --title "<TITLE>" --thumb "<HOOK>"`
+  Must clear deterministic checks (`pill_edge <= 12`, `pill_std <= 18`, `0%` overlap, `0–3` words) and emit ONE stitched **`gate_a_ab_board.png`**.
+- **Handoff (2 image reads total):** Pass ONLY `title`, `thumbText`, `gate_a_ab_board.png`, `qa_thumbnail.py` JSON, and `studio-brain/references/taste_anchor_board.jpg`.
+- **Prompt Framing (VISUAL-ONLY):**
+  > *"Adversarial Gate A A/B audit (VISUAL-ONLY — no code reads). Evaluate Candidate A vs B on `gate_a_ab_board.png` against `taste_anchor_board.jpg` and the last-3 strip. Check the 5 binary Hard Blockers, score each 0–100 for mobile scroll-stop, and pick `A` or `B` if `>= 86` with `0` Hard Blockers; else return `NONE` with concrete fixes for the stronger concept only."*
+- **5 Hard Objective Blockers:** (1) Misspelled glyph/digit; (2) `> 0%` title overlap or `> 3` words; (3) Bottom-right `140×44` pill intrusion; (4) Cropped hero silhouette / `< 0.2s` mobile fail / multi-prop desk clutter / neon slop; (5) Repeats last-3 `bgPalette` or last-2 `layoutGeometry` or clones reference.
+- **Strict JSON:** `{"winner":"A|B|NONE","scoreA":0,"scoreB":0,"hardBlockersA":[],"hardBlockersB":[],"concreteFix":""}`
+- **Pass Bar:** `winner` in `{"A","B"}` with **`>= 86/100` & `0` Hard Blockers** → `--install`. Else rebuild ONLY the higher-scoring concept and verify via R2 **`flash`** delta.
 
-**5 Hard Binary VETO Rules** (any `true` forces `"verdict": "VETO"`):
-1. **AI Slop / Chaos:** Messy floating collage, unanchored floating dollar rings/PCB scraps, neon CGI glow, or plastic clipart.
-2. **Cropped Hero Silhouette:** Defining extremities cut off (e.g., jetliner nose or vertical tailfin cropped) so silhouette fails instant `< 0.2s` recognition.
-3. **Weak Typography:** Headline too small, tilted/unsolid masking-tape feel, illegible at `160x90`, or lacking commanding weight/contrast.
-4. **Copycat / Repeat:** Repeats background family, layout geometry, or signature motif of last 3 episodes, or clones a reference prop/pose literally.
-5. **Defect / Safe-Zone Violation:** Misspelled character/digit, `> 0%` title-word overlap, or focal element/text colliding with bottom-right `140x44` timestamp pill.
+### Gate B — Pre-Dispatch Visual-Only Craft & R&D Critic (Wave 3, AFTER Stills)
+- **Prereqs:** `pre_flight_lint.py --pre-still` (`0` errors), `npx tsc --noEmit`, `render_episode_stills.py --build` (`sparseLowerHalfStills == []`, `allDioramaGe165 == true`), and `out/<epXX>_lint_report.txt`.
+- **Handoff (HARD BAN on reading `.tsx`/`.ts`!):** Pass ONLY `chapters_grid.png`, `teasers_grid.png`, isolated `innovationBet` still, `lint_report.txt`, `luma_report.json`, `rnd_brief.json` (contract only), and `N-1` row of `evolution-log.md` (plus R1 checklist on R2/R3 `flash` delta after `--only <changed_clips> --build`).
+- **Pass Bar:** **`>= 90/100` & `0` auto-fails** (R1/R2), or **`>= 86` & `0` auto-fails** (R3) / Autonomous R3 Tiebreaker.
+- **Strict JSON:** `{"verdict":"PASS|VETO","score":0,"autoFails":[],"fixes":[],"rndVerdict":"PROMOTE|EPISODE_ONLY|KILL","rndReason":""}`
+- **Pre-Dispatch Promotion Rule (v5.4):**
+  - **`PROMOTE`** → run `python3 scripts/closeout_episode.py promote --episode <epXX> --board <Board.tsx> [--diorama <Diorama.tsx>] --score <N> --fit "..."` **BEFORE** pushing to cloud so Actions compiles final `src/components/nbe/`.
+  - **`EPISODE_ONLY`** → keep in `src/episodes/<epXX>/`. **`KILL`** → swap before dispatch.
 
-Required strict JSON reply:
-```json
-{"verdict":"PASS|VETO","score":0,"vetoReasons":[],"concreteFix":""}
-```
-Max **2 forced regenerations** per episode (3 rounds total). **Autonomous Round-3 Tiebreaker (Zero AFK Deadlock):** If Round 3 still receives `VETO`, separate **Hard Objective Blockers** (gibberish/misspelled glyphs, `> 0%` title-word overlap, bottom-right `140×44` timestamp collision, cropped hero silhouette failing `< 0.2s` read, blatant AI slop/neon glow) from **Subjective / Oscillating Taste** (background vibe preferences, minor micro-copy opinions, conflicting R1–R3 notes). If **0 Hard Objective Blockers** remain across your candidates, **DO NOT pause or ask the user** — autonomously pick the highest-scoring / strongest clean candidate across R1–R3, run `--install`, log the tiebreaker transparently in `evolution-log.md`, and keep producing. Only hard-block and pause if an unrecoverable objective blocker or quota/credentials outage occurs.
-
-#### Gate B — Pre-Render Craft & R&D Promotion Blind Critic (AFTER Stills QA, BEFORE Cloud Dispatch)
-**Prerequisite:** `python3 scripts/pre_flight_lint.py --episode <epXX> --pre-still` **MUST exit `0`** (0 banned IDs, 0 bare `HeroMetricCard` beats, 0 tight `<RedPenWrap padY<8>`, 0 multi-word `<RedPenWrap mode="circle">` on EP08+, fresh `broll_verify.jpg`) before invoking Gate B R1.
-
-Builder saves `pre_flight_lint.py` + `audit_nbe_pacing.py` stdout to `out/<epXX>_lint_report.txt` and renders stills with `python3 scripts/render_episode_stills.py --episode <epXX> --build` (persistent-browser `scripts/render_stills_batch.mjs`). Pass **ONLY**:
-- `chapters_grid.png`, `teasers_grid.png`, and the isolated `innovationBet` still
-- `out/<epXX>_lint_report.txt` and `luma_report.json`
-- `out/<epXX>_rnd_brief.json` (contract only — strip Builder notes)
-- Latest `N-1` row of `.agents/skills/nbe-pipeline/references/evolution-log.md`
-- *(On R2/R3 delta re-check ONLY: also pass the R1 `autoFails`/`fixes` checklist so `Model: "flash"` verifies every requested fix.)*
-
-Paste this **VISUAL-ONLY** constraint verbatim into every Gate B prompt:
-> *"VISUAL-ONLY adversarial craft audit. Inspect ONLY the provided PNG contact sheets (`chapters_grid.png`, `teasers_grid.png`, `innovation_bet_isolated.png`), `lint_report.txt`, `luma_report.json`, `rnd_brief.json`, and the `N-1` row of `evolution-log.md`. **FORBIDDEN: DO NOT open, search, or read any `.tsx` or `.ts` source files** — static lint and TypeScript checks are already verified."*
-
-Pass Bar: **`score >= 90/100` AND `0` Auto-Fails** (0 plain text-only slides, `>= 3` distinct hand-drawn chart types on EP05+, 0 clipped labels / foreign signage, 0 bare static 3D diorama voids lacking `DioramaEditorialLayer` spidol/sticker/chart overlays on `Ch05 3D`, 0 banned dramatic BGM / `> 3` track violations, 0 `N-1` defect recurrences).
-
-**Round Cap, Hybrid Model Split, Delta Re-Render & Autonomous Round-3 Tiebreaker (Max 2 Forced Rebuilds = 3 Rounds Total):**
-- **R1 (`Model: "inherit"`):** Full adversarial audit + R&D verdict (`PROMOTE | EPISODE_ONLY | KILL`).
-- **R2 / R3 (`Model: "flash"`):** Delta re-check verifying every fix from R1's list; batch **100%** of findings into ONE fix pass per round and re-render **ONLY changed clips** via `python3 scripts/render_episode_stills.py --episode <epXX> --only <changed_clips> --build` (`--only` automatically refreshes matching `--extra` stills; run full rebuild only if a shared component changed).
-- If **R3** scores **`>= 86/100` with `0` Auto-Fails** (minor polish only), proceed to cloud dispatch and log residual polish to `evolution-log.md`.
-- **Autonomous Round-3 Tiebreaker (Zero AFK Deadlock):** If R3 still returns `VETO` ONLY on subjective/oscillating polish while **0 Hard Objective Blockers** remain (`pre_flight_lint.py --pre-still` exit `0`, `tsc` exit `0`, `allDioramaGe165 = true`, `0` foreign signage, `0` hard text clipping/overlap, `0` 2D-gold or stale template leaks), **DO NOT stall asking the user** — autonomously ship to cloud dispatch, honor any `KILL` verdict by swapping out the prototype, and log the tiebreaker + residual polish transparently in `evolution-log.md`. Pause only on an unrecoverable objective blocker or quota/credentials outage.
-
-Required strict JSON reply including mandatory **R&D Verdict**:
-```json
-{"verdict":"PASS|VETO","score":0,"autoFails":[],"fixes":[],"rndVerdict":"PROMOTE|EPISODE_ONLY|KILL","rndReason":""}
-```
-- **`PROMOTE`** → graduate the new component/pattern into `data/asset_vault.json` and `.agents/skills/nbe-visual-craft/SKILL.md` in Phase 4.
-- **`EPISODE_ONLY`** → keep cleanly inside `src/episodes/<epXX>/` (do not bloat shared engine).
-- **`KILL`** → revert/replace before cloud render so broken experiments never ship.
-
-## 2. Structural R&D Cadence
-Every **3 episodes** (or on-demand), audit the last 3 `evolution-log.md` rows + a fresh `out/rnd_outlier_board.jpg` to design major reusable upgrades inside `src/showcase/NBEVisualShowcase.tsx` outside live episode render deadlines.
+## 3. Structural R&D Cadence
+Every **3 episodes** (or on-demand), audit the last 3 `evolution-log.md` rows + fresh `out/rnd_outlier_board.jpg` to land shared upgrades outside live deadlines.

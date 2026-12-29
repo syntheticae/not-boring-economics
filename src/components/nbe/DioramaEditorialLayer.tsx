@@ -85,6 +85,13 @@ export interface DioramaStampCue {
   color?: string;
 }
 
+export interface DioramaAvoidRect {
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+}
+
 export interface DioramaEditorialLayerProps {
   width: number;
   height: number;
@@ -95,6 +102,7 @@ export interface DioramaEditorialLayerProps {
   stickers?: DioramaStickerCue[];
   miniChart?: DioramaMiniChartCue;
   stamp?: DioramaStampCue;
+  avoidRects?: DioramaAvoidRect[];
 }
 
 function resolveCorner(pos: DioramaCorner | "mid-right" | "mid-left", isVertical: boolean): React.CSSProperties {
@@ -119,19 +127,29 @@ function resolveCorner(pos: DioramaCorner | "mid-right" | "mid-left", isVertical
   }
 }
 
-const SpidolNoteItem: React.FC<{ note: DioramaSpidolNote; localFrame: number; width: number; height: number }> = ({
-  note,
-  localFrame,
-  width,
-  height,
-}) => {
+const SpidolNoteItem: React.FC<{
+  note: DioramaSpidolNote;
+  localFrame: number;
+  width: number;
+  height: number;
+  avoidRects?: DioramaAvoidRect[];
+}> = ({ note, localFrame, width, height, avoidRects }) => {
   const seed = note.seed ?? 31;
   const color = note.color ?? NBE_COLORS.red;
+  const isVertical = height > width;
+  const maxW = note.maxWidth ?? 380;
+  const minX = isVertical ? SAFE_9X16.left : 72;
+  const maxX = isVertical
+    ? Math.max(SAFE_9X16.left, SAFE_9X16.left + SAFE_9X16.width - maxW)
+    : Math.max(72, width - maxW - 72);
+  const safeX = Math.max(minX, Math.min(maxX, note.x));
+  const safeY = Math.max(176, note.y);
+
   const arrowData = useMemo(() => {
     if (note.targetX === undefined || note.targetY === undefined) return null;
-    const textW = Math.min(note.maxWidth ?? 330, 310);
-    const x1 = note.arrowStartX ?? (note.targetX > note.x ? note.x + textW + 14 : note.x - 16);
-    const y1 = note.arrowStartY ?? (note.y + (note.badge ? 66 : 36));
+    const textW = Math.min(maxW, 310);
+    const x1 = note.arrowStartX ?? (note.targetX > safeX ? safeX + textW + 14 : safeX - 16);
+    const y1 = note.arrowStartY ?? (safeY + (note.badge ? 66 : 36));
     const x2 = note.targetX;
     const y2 = note.targetY;
     const mx = (x1 + x2) / 2;
@@ -141,9 +159,26 @@ const SpidolNoteItem: React.FC<{ note: DioramaSpidolNote; localFrame: number; wi
     const dist = Math.max(1, Math.hypot(dx, dy));
     const nx = -dy / dist;
     const ny = dx / dist;
-    const off = note.curveOffset ?? -34;
-    const cx = mx + nx * off;
-    const cy = my + ny * off;
+    const baseOff = note.curveOffset ?? -34;
+    const evalCurve = (offset: number) => {
+      const cX = mx + nx * offset;
+      const cY = my + ny * offset;
+      return {
+        cx: cX,
+        cy: cY,
+        midX: 0.25 * x1 + 0.5 * cX + 0.25 * x2,
+        midY: 0.25 * y1 + 0.5 * cY + 0.25 * y2,
+      };
+    };
+    let curve = evalCurve(baseOff);
+    if (avoidRects && avoidRects.length > 0) {
+      const hitsAvoid = (px: number, py: number) =>
+        avoidRects.some((r) => px >= r.x && px <= r.x + r.w && py >= r.y && py <= r.y + r.h);
+      if (hitsAvoid(curve.midX, curve.midY)) {
+        curve = evalCurve(-baseOff);
+      }
+    }
+    const { cx, cy } = curve;
     const angle = Math.atan2(y2 - cy, x2 - cx);
     const hLen = 20;
     const gen = rough.generator();
@@ -155,7 +190,7 @@ const SpidolNoteItem: React.FC<{ note: DioramaSpidolNote; localFrame: number; wi
       head1D: gen.toPaths(h1)[0]?.d ?? "",
       head2D: gen.toPaths(h2)[0]?.d ?? "",
     };
-  }, [note.x, note.y, note.targetX, note.targetY, note.curveOffset, note.maxWidth, note.arrowStartX, note.arrowStartY, note.badge, seed]);
+  }, [safeX, safeY, maxW, note.targetX, note.targetY, note.curveOffset, note.arrowStartX, note.arrowStartY, note.badge, seed, avoidRects]);
 
   if (localFrame < note.startFrame) return null;
   if (note.endFrame !== undefined && localFrame > note.endFrame) return null;
@@ -191,9 +226,9 @@ const SpidolNoteItem: React.FC<{ note: DioramaSpidolNote; localFrame: number; wi
       <div
         style={{
           position: "absolute",
-          left: note.x,
-          top: note.y,
-          maxWidth: note.maxWidth ?? 380,
+          left: safeX,
+          top: safeY,
+          maxWidth: maxW,
           transform: `rotate(${note.rotationDeg ?? -2.2}deg)`,
           clipPath: `inset(-20% ${((1 - textP) * 100).toFixed(1)}% -20% -5%)`,
         }}
@@ -497,6 +532,7 @@ export const DioramaEditorialLayer: React.FC<DioramaEditorialLayerProps> = ({
   stickers = [],
   miniChart,
   stamp,
+  avoidRects,
 }) => {
   const isVertical = height > width;
   const gridPatternId = `diorama-grid-${width}x${height}`;
@@ -527,7 +563,7 @@ export const DioramaEditorialLayer: React.FC<DioramaEditorialLayerProps> = ({
         <MarkerAccentItem key={`m-${i}`} marker={m} localFrame={localFrame} />
       ))}
       {notes.map((n, i) => (
-        <SpidolNoteItem key={`n-${i}`} note={n} localFrame={localFrame} width={width} height={height} />
+        <SpidolNoteItem key={`n-${i}`} note={n} localFrame={localFrame} width={width} height={height} avoidRects={avoidRects} />
       ))}
       {stickers.map((s, i) => (
         <StickerCueItem key={`s-${i}`} sticker={s} localFrame={localFrame} isVertical={isVertical} />

@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
-"""Not Boring Economics v3 — Episode Production-Duration Telemetry CLI.
+"""Not Boring Economics v5.4 — Episode Production-Duration Telemetry CLI.
 
 Tracks wall-clock start, phase transitions, cloud render duration, pull/QA time,
 tempo/loudness quality gates, and cycle-over-cycle delta vs the previous episode,
 persisting `productionTiming` into:
   - data/episode_registry.json
-  - Final/<EpCap>_Metadata.json
+  - Final/Episode XX/<EpCap>_Metadata.json
+  - studio-brain/episodes/<EpCap>_Metadata.json
 
 Usage:
-  py scripts/episode_timer.py start --episode ep02
-  py scripts/episode_timer.py mark --episode ep02 --phase topic_scout
-  py scripts/episode_timer.py finish --episode ep02 --cloud-sec 900 --tempo-median 2.9 --lufs -14.4 --true-peak -2.1 --apply
+  python3 scripts/episode_timer.py start --episode ep26
+  python3 scripts/episode_timer.py mark --episode ep26 --phase topic_scout
+  python3 scripts/episode_timer.py finish --episode ep26 --cloud-sec 900 --lufs -14.4 --true-peak -2.1 --apply
 """
 
 from __future__ import annotations
@@ -263,7 +264,7 @@ def finish_timer(
 
     timing: dict[str, Any] = {
         "track": track,
-        "pipelineVersion": "v5.3",
+        "pipelineVersion": "v5.4",
         "startedUtc": started,
         "dispatchedUtc": dispatched,
         "completedUtc": now,
@@ -304,20 +305,23 @@ def finish_timer(
         sub_meta = ROOT_DIR / "Final" / f"Episode {ep_num:02d}" / f"{ep_cap}_Metadata.json"
         flat_meta = ROOT_DIR / "Final" / f"{ep_cap}_Metadata.json"
         meta_path = sub_meta if (ep_num > 0 and sub_meta.exists()) else flat_meta
+        meta_obj: dict[str, Any] | None = None
         if meta_path.exists():
-            meta = json.loads(meta_path.read_text(encoding="utf-8"))
-            meta["productionTiming"] = timing
-            meta_path.write_text(json.dumps(meta, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+            meta_obj = json.loads(meta_path.read_text(encoding="utf-8"))
+            meta_obj["productionTiming"] = timing
+            meta_path.write_text(json.dumps(meta_obj, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
             updated.append(str(meta_path.relative_to(ROOT_DIR)))
         else:
             skipped.append(f"Final/Episode {ep_num:02d}/{ep_cap}_Metadata.json (missing)")
-        brain_meta_path = ROOT_DIR / "studio-brain" / "episodes" / f"{ep_cap}_Metadata.json"
-        if brain_meta_path.exists():
-            bmeta = json.loads(brain_meta_path.read_text(encoding="utf-8"))
+        brain_root = ROOT_DIR / "studio-brain"
+        brain_meta_path = brain_root / "episodes" / f"{ep_cap}_Metadata.json"
+        if brain_root.is_dir() and (brain_meta_path.exists() or meta_obj is not None):
+            brain_meta_path.parent.mkdir(parents=True, exist_ok=True)
+            bmeta = json.loads(brain_meta_path.read_text(encoding="utf-8")) if brain_meta_path.exists() else dict(meta_obj or {})
             bmeta["productionTiming"] = timing
             brain_meta_path.write_text(json.dumps(bmeta, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
             updated.append(str(brain_meta_path.relative_to(ROOT_DIR)))
-        pending_path = ROOT_DIR / "studio-brain" / "state" / "pending_runs.json"
+        pending_path = brain_root / "state" / "pending_runs.json"
         if pending_path.exists():
             pdata = json.loads(pending_path.read_text(encoding="utf-8"))
             p_changed = False
@@ -341,7 +345,7 @@ def finish_timer(
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="NBE v4.2 Episode Production-Duration Telemetry CLI")
+    ap = argparse.ArgumentParser(description="NBE v5.4 Episode Production-Duration Telemetry CLI")
     sub = ap.add_subparsers(dest="cmd", required=True)
 
     p_s = sub.add_parser("start")

@@ -4,6 +4,9 @@ import { NBE_GRID, NBE_SURFACES, type NbeSurfaceVariant } from "../../design/tok
 
 export type { NbeSurfaceVariant };
 
+export const NbeSurfaceContext = React.createContext<NbeSurfaceVariant>("cream");
+export const useNbeSurface = (): NbeSurfaceVariant => React.useContext(NbeSurfaceContext);
+
 export interface GraphPaperDeskProps {
   /** Surface tonal register: warm archival "cream" (default), obsidian "ink", or Signal Red "crimson". */
   surface?: NbeSurfaceVariant;
@@ -112,7 +115,9 @@ export const GraphPaperDesk: React.FC<GraphPaperDeskProps> = ({
       )}
 
       {/* World content slot */}
-      <AbsoluteFill>{children}</AbsoluteFill>
+      <NbeSurfaceContext.Provider value={surface}>
+        <AbsoluteFill>{children}</AbsoluteFill>
+      </NbeSurfaceContext.Provider>
 
       {/* Subtle studio edge vignette */}
       {vignette && (

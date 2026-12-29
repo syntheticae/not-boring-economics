@@ -1,49 +1,28 @@
 ---
 name: yt-package
 description: >-
-  Write and lint the title and thumbnail for a YouTube video as one pairing,
-  checking truncation, duplication and vagueness before publish. Use for
-  "title ideas", "what should I call this", "thumbnail text", "my CTR is
-  bad", packaging, or any request to rename or repackage an existing video.
+  Write and lint YouTube title and thumbnail text as one unified click-surface
+  pairing, checking mobile truncation, word overlap, and specificity before Gate A.
+  Use for title drafting, thumbnail hooks, CTR packaging audits, or repackaging.
 ---
 
-# yt-package
+# NBE Title + Thumbnail Pairing (`yt-package`)
 
-The title and the thumbnail are ONE unit. Writing them separately is why most packaging fails: the
-thumbnail repeats the title, and half the click surface says the same thing twice.
+The title and thumbnail are ONE unit. Repeating words across both wastes half the click surface.
 
 ```bash
-python3 title.py --title "..." --thumb "AI RAN IT"
-python3 title.py titles.txt            # one per line, ranked
+python3 .agents/skills/nbe-yt-package/title.py --title "..." --thumb "FREE BANK"
+python3 .agents/skills/nbe-yt-package/title.py titles.txt   # one per line, ranked
 ```
 
-## Before you write
+`scripts/qa_thumbnail.py --title "..." --thumb "..."` runs this linter inline during Pre-Gate-A QA.
 
-1. Read `~/.claude/youtube/voice.md` if it exists. That is the user's voice profile: how they talk
-   on camera, the words they never use, who they are talking to, what they will not claim. If it
-   does not exist, ask for **three of their own videos**, read or transcribe them, infer the voice,
-   and write the file. A script in the wrong voice is worse than no script, because they have to
-   read it out loud.
-2. Never invent a number, a result or a source. If a figure would strengthen it and you do not have
-   one, ask for it or write the line without it.
+## Hard Pairing Rules
+- **Channel Voice & Grounding:** Match NBE's dry forensic voice (`.agents/skills/nbe-pipeline/references/voice.md`); ban hype adjectives (`amazing`, `insane`, `secret`, `ultimate`) and invented numbers. Prefer timeless non-numeric thumbnail phrases (`"FREE BANK"`, `"TOLL BOOTH"`) so thumbnails generate during Wave 1 research.
+- **`0%` Word Overlap (Hard Fail):** Non-stopword tokens in `--thumb` must never repeat in `--title`.
+- **`0–3` Words Max on Thumbnail (Hard Fail):** Four words smear at `160×90` mobile scale.
+- **Truncation:** Keep titles `<= 60c` desktop (`<= 54c` target) with core twist intact inside the **`<= 44c` mobile cut** (`40c` ideal).
+- **Specificity & Caps:** One concrete figure, date, or entity beats any adjective; cap ALL-CAPS emphasis at `2` words.
 
-## Rules the tool enforces, and why
-
-- **60 characters** is where desktop search truncates, **40** is a mobile home feed. Both are
-  reported because they fail differently: a desktop cut loses the tail, a mobile cut can lose the
-  subject.
-- **The thumbnail must not repeat the title.** Different words, same promise.
-- **Three words maximum on the thumbnail.** At feed size a fourth word is a grey smear.
-- **A number, a name or a date** beats every adjective available to you.
-- **Two all-caps words is the ceiling** before a title reads as spam.
-
-## Write ten, keep two
-
-Generate ten titles, run them all through `title.py`, show the user the top three with their scores
-and the specific issue on each. For the winner, write the thumbnail brief: the expression, the
-framing, the three words, and what the background has to do to hold contrast at feed size.
-
-## The gate
-
-Nothing here publishes. This skill writes and you publish. Every output ends in a block the user
-copies, and the last line of every run is the question: **ship it, or change it?**
+## Autonomous Flow
+Draft `5–10` titles + `2–3` zero-overlap hooks, rank via `title.py`, lock the winner into `out/<epXX>_rnd_brief.json`, and hand directly to `.agents/skills/nbe-thumbnail-art/SKILL.md` for orthogonal A/B generation and Gate A review (inspect boards via `view_file`).
