@@ -2973,6 +2973,15 @@
         },
         "topBottleneck": "stills_qa (60.4m across Gate B R1 72->R2 94/100 13-fix batch + cream-only MarkerChart surface audit) & script_vo/sec_research (78.6m incl. Gate A R1-R3 87/100 + Gate S R1-R3 88/100 + 3 verb+.ai TTS pronunciation re-synths) — cloud_render tied 14.5m (871s, 14/14 green first try: bundle 48s, Short2 3m25s, Short1 4m12s, Ch05 3D 4m42s, master-teasers 52s, master-16x9 4m56s, cleanup 7s)",
         "upgradeApplied": "Shipped v5.3 Track 2 Wild Money & History flagship: rotated single-track master BGM to bgm_nbe_market_a.mp3 Funkeriffic (bgmActCount=1, 0 audio rescues), ultra-tight 0.2 WPM Puck VO lock (191.6-191.8 WPM across 7 chapters), zero adjacent-chapter B-roll repeats (16 clean daylight clips, 38.33 MB), promoted DigitalTollRegistryBoard (Gate B R2 94/100 PROMOTE) & IslandDomainDiorama (luma 216.72-228.11, 0.35-metalness gleaming gold coins, 4m42s 3D cloud render) to src/components/nbe/, upgraded dark-ink red contrast in shared StagedMarkerLineChart (#FF625B/#E5E2DA) & DioramaEditorialLayer (#FF756E), cataloged 3 cutouts (ai_keycap, coral_island, tollgate_booth)"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 38.33,
+        "archiveMb": 38.32,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep25",
+        "archiveSha256": "fd334b13b792a9abd5814ca8a0c127091b810c52059f3153590f0b19e1c3e994",
+        "archivedUtc": "2026-12-29T04:38:12Z"
       }
     }
   ],
