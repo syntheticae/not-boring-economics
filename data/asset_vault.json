@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-29T13:28:37Z",
+  "updatedUtc": "2026-12-29T23:47:25Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -533,6 +533,28 @@
         "shadow_catcher",
         "editorial_layer"
       ]
+    },
+    {
+      "path": "src/components/nbe/PaymentRailFeeSplitBoard.tsx",
+      "episode": "ep29",
+      "verdict": "PROMOTE (Gate B 92/100)",
+      "tags": [
+        "ep29",
+        "roughjs",
+        "compact_9x16"
+      ]
+    },
+    {
+      "path": "src/components/nbe/PaymentTollBridgeDiorama.tsx",
+      "episode": "ep29",
+      "verdict": "Bright Studio 3D v5.4 (luma >=165)",
+      "tags": [
+        "3d",
+        "ep29",
+        "coins_only_gold",
+        "shadow_catcher",
+        "editorial_layer"
+      ]
     }
   ],
   "dioramas3D": [
@@ -685,6 +707,12 @@
       "file": "src/components/nbe/SelfCheckoutKioskDiorama.tsx",
       "meanLumaVerified": 224.29,
       "notes": "Bright Studio 3D 6-kiosk supermarket pod (luma 224.29-233.28) splitting Express <=10 items vs overloaded 40+ item full-cart lanes with gleaming 3D gold coin leakage arcs and DioramaEditorialLayer"
+    },
+    {
+      "name": "PaymentTollBridgeDiorama",
+      "file": "src/components/nbe/PaymentTollBridgeDiorama.tsx",
+      "meanLumaVerified": 210.0,
+      "notes": "Bright Studio 3D v5.4 (EP29) with DioramaEditorialLayer."
     }
   ],
   "audioGrooves": [
@@ -1556,6 +1584,24 @@
         "ep28"
       ],
       "source": "ep28_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/contactless_terminal_cutout.png",
+      "tags": [
+        "contactless",
+        "terminal",
+        "ep29"
+      ],
+      "source": "ep29_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/thermal_receipt_cutout.png",
+      "tags": [
+        "thermal",
+        "receipt",
+        "ep29"
+      ],
+      "source": "ep29_magenta_keyed"
     }
   ],
   "archivedBrollVaults": [

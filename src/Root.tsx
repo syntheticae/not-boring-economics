@@ -357,6 +357,18 @@ import { EP28_CHAPTER_COMP_IDS, getEp28Chapter } from "./episodes/ep28/chapters/
 import { Ep28Short1Vertical } from "./episodes/ep28/verticals/Ep28Short1Vertical";
 import { Ep28Short2Vertical } from "./episodes/ep28/verticals/Ep28Short2Vertical";
 import { EP28_VERTICAL_COMP_IDS, getEp28Vertical } from "./episodes/ep28/verticals/verticalHelpers";
+import { Ep29ThumbA } from "./episodes/ep29/Ep29Thumbnails";
+import { Ep29Ch01TollBoothHook } from "./episodes/ep29/chapters/Ep29Ch01TollBoothHook";
+import { Ep29Ch02FresnoChaosOrigin } from "./episodes/ep29/chapters/Ep29Ch02FresnoChaosOrigin";
+import { Ep29Ch03TheTollMath } from "./episodes/ep29/chapters/Ep29Ch03TheTollMath";
+import { Ep29Ch04ZeroRiskMachine } from "./episodes/ep29/chapters/Ep29Ch04ZeroRiskMachine";
+import { Ep29Ch05TollBridge3D } from "./episodes/ep29/chapters/Ep29Ch05TollBridge3D";
+import { Ep29Ch06RegulationThreat } from "./episodes/ep29/chapters/Ep29Ch06RegulationThreat";
+import { Ep29Ch07TollBoothTakeaway } from "./episodes/ep29/chapters/Ep29Ch07TollBoothTakeaway";
+import { EP29_CHAPTER_COMP_IDS, getEp29Chapter } from "./episodes/ep29/chapters/chapterHelpers";
+import { Ep29Short1Vertical } from "./episodes/ep29/verticals/Ep29Short1Vertical";
+import { Ep29Short2Vertical } from "./episodes/ep29/verticals/Ep29Short2Vertical";
+import { EP29_VERTICAL_COMP_IDS, getEp29Vertical } from "./episodes/ep29/verticals/verticalHelpers";
 
 const EP01_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
   { id: "ch01", comp: Ep01Ch01ColdOpen },
@@ -789,6 +801,21 @@ const EP28_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
 const EP28_VERTICALS: Array<{ id: string; comp: React.FC }> = [
   { id: "short1", comp: Ep28Short1Vertical },
   { id: "short2", comp: Ep28Short2Vertical },
+];
+
+const EP29_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
+  { id: "ch01", comp: Ep29Ch01TollBoothHook },
+  { id: "ch02", comp: Ep29Ch02FresnoChaosOrigin },
+  { id: "ch03", comp: Ep29Ch03TheTollMath },
+  { id: "ch04", comp: Ep29Ch04ZeroRiskMachine },
+  { id: "ch05", comp: Ep29Ch05TollBridge3D },
+  { id: "ch06", comp: Ep29Ch06RegulationThreat },
+  { id: "ch07", comp: Ep29Ch07TollBoothTakeaway },
+];
+
+const EP29_VERTICALS: Array<{ id: string; comp: React.FC }> = [
+  { id: "short1", comp: Ep29Short1Vertical },
+  { id: "short2", comp: Ep29Short2Vertical },
 ];
 
 export const RemotionRoot: React.FC = () => {
@@ -1904,6 +1931,46 @@ export const RemotionRoot: React.FC = () => {
         <Composition
           id="Ep28ThumbA"
           component={Ep28ThumbA}
+          durationInFrames={1}
+          fps={30}
+          width={1280}
+          height={720}
+        />
+      </Folder>
+      <Folder name="NotBoringEconomics-EP29">
+        {EP29_VERTICALS.map(({ id, comp }) => {
+          const v = getEp29Vertical(id);
+          const compId = v.compId || EP29_VERTICAL_COMP_IDS[id];
+          return (
+            <Composition
+              key={compId}
+              id={compId}
+              component={comp}
+              durationInFrames={v.durationFrames}
+              fps={30}
+              width={1080}
+              height={1920}
+            />
+          );
+        })}
+        {EP29_FULL_CHAPTERS.map(({ id, comp }) => {
+          const ch = getEp29Chapter(id);
+          const compId = ch.compId || EP29_CHAPTER_COMP_IDS[id];
+          return (
+            <Composition
+              key={compId}
+              id={compId}
+              component={comp}
+              durationInFrames={ch.durationFrames}
+              fps={30}
+              width={1920}
+              height={1080}
+            />
+          );
+        })}
+        <Composition
+          id="Ep29ThumbA"
+          component={Ep29ThumbA}
           durationInFrames={1}
           fps={30}
           width={1280}
