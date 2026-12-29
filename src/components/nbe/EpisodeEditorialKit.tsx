@@ -496,10 +496,10 @@ export const LowerLedgerAnchor: React.FC<LowerLedgerAnchorProps> = ({
             <div
               style={{
                 fontFamily: NBE_FONTS.mono,
-                fontSize: 12,
+                fontSize: 14,
                 fontWeight: 800,
                 letterSpacing: 1.5,
-                color: isDark ? "rgba(250,250,247,0.80)" : NBE_COLORS.muted,
+                color: isDark ? "rgba(250,250,247,0.88)" : NBE_COLORS.muted,
               }}
             >
               {it.label}

@@ -53,7 +53,8 @@ def canon_ep(ep: str) -> tuple[str, str, int, str]:
 
 
 def run_cmd(cmd: list[str], cwd: Path = ROOT_DIR, check: bool = True) -> subprocess.CompletedProcess[str]:
-    res = subprocess.run(cmd, cwd=str(cwd), text=True, capture_output=True)
+    resolved = [shutil.which(cmd[0]) or cmd[0], *cmd[1:]] if cmd else cmd
+    res = subprocess.run(resolved, cwd=str(cwd), text=True, capture_output=True)
     if check and res.returncode != 0:
         raise RuntimeError(f"Command failed ({res.returncode}): {' '.join(cmd)}\n{res.stderr or res.stdout}")
     return res

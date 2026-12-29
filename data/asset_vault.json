@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-29T11:30:09Z",
+  "updatedUtc": "2026-12-29T13:28:37Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -509,6 +509,30 @@
         "roughjs",
         "compact_9x16"
       ]
+    },
+    {
+      "path": "src/components/nbe/CheckoutLeakageLedgerBoard.tsx",
+      "episode": "ep28",
+      "verdict": "PROMOTE (Gate B 95/100)",
+      "tags": [
+        "ep28",
+        "roughjs",
+        "compact_9x16",
+        "labor_vs_shrink",
+        "unit_economics"
+      ]
+    },
+    {
+      "path": "src/components/nbe/SelfCheckoutKioskDiorama.tsx",
+      "episode": "ep28",
+      "verdict": "Bright Studio 3D v5.4 (luma 224.29)",
+      "tags": [
+        "3d",
+        "ep28",
+        "coins_only_gold",
+        "shadow_catcher",
+        "editorial_layer"
+      ]
     }
   ],
   "dioramas3D": [
@@ -655,6 +679,12 @@
       "file": "src/components/nbe/IslandDomainDiorama.tsx",
       "meanLumaVerified": 216.72,
       "notes": "Dual-mode Bright Studio 3D v5.3 (toll_concrete 16:9 216.72-228.11 & renewal_cliff; RoomEnvironment + ACESFilmic + Edges + continuous DNS packet stream, gleaming 0.35-metalness gold coin toll arcs, runway/treasury architecture & integrated DioramaEditorialLayer ledger grid, curved Caveat spidol arrow, tollgate cutout sticker, and floating mini-chart)."
+    },
+    {
+      "name": "SelfCheckoutKioskDiorama",
+      "file": "src/components/nbe/SelfCheckoutKioskDiorama.tsx",
+      "meanLumaVerified": 224.29,
+      "notes": "Bright Studio 3D 6-kiosk supermarket pod (luma 224.29-233.28) splitting Express <=10 items vs overloaded 40+ item full-cart lanes with gleaming 3D gold coin leakage arcs and DioramaEditorialLayer"
     }
   ],
   "audioGrooves": [
@@ -1508,6 +1538,24 @@
         "ep27"
       ],
       "source": "ep27_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/banana_bunch_cutout.png",
+      "tags": [
+        "banana",
+        "bunch",
+        "ep28"
+      ],
+      "source": "ep28_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/barcode_scanner_cutout.png",
+      "tags": [
+        "barcode",
+        "scanner",
+        "ep28"
+      ],
+      "source": "ep28_magenta_keyed"
     }
   ],
   "archivedBrollVaults": [

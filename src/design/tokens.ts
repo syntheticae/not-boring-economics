@@ -117,7 +117,7 @@ export const NBE_SURFACES: Record<
     gridMinor: "rgba(250, 250, 247, 0.055)",
     regMark: "rgba(250, 250, 247, 0.36)",
     regAccent: "#D7261E",
-    accentText: "#FF625B",
+    accentText: "#FF7A73",
     text: "#FAFAF7",
     muted: "rgba(250, 250, 247, 0.68)",
     landFill: "#2A2F3A",

@@ -1016,7 +1016,7 @@ export const VerticalForensicSlab: React.FC<VerticalForensicSlabProps> = ({
           }}
         >
           <div>
-            <div style={{ fontFamily: NBE_FONTS.mono, fontSize: 14, fontWeight: 700, letterSpacing: 1.8, color: "#FF625B" }}>
+            <div style={{ fontFamily: NBE_FONTS.mono, fontSize: 15, fontWeight: 800, letterSpacing: 1.8, color: "#FF7A73" }}>
               {bottomCallout.label}
             </div>
             {bottomCallout.note && (

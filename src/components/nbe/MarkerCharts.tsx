@@ -23,8 +23,8 @@ function getChartSurfaceTheme(surface: NbeSurfaceVariant) {
     muted: isCream ? NBE_COLORS.muted : pal.muted,
     axis: isCream ? NBE_COLORS.ink : pal.text,
     accentText: pal.accentText,
-    accentStroke: isCrimson ? "#FFFFFF" : isInk ? "#FF625B" : NBE_COLORS.red,
-    accentFill: isCrimson ? "#FFFFFF" : isInk ? "#FF625B" : NBE_COLORS.red,
+    accentStroke: isCrimson ? "#FFFFFF" : isInk ? "#FF7A73" : NBE_COLORS.red,
+    accentFill: isCrimson ? "#FFFFFF" : isInk ? "#FF7A73" : NBE_COLORS.red,
     neutralStroke: isCream ? NBE_COLORS.ink : isInk ? "#FAFAF7" : "rgba(255, 250, 245, 0.85)",
     neutralBar: isCream
       ? NBE_COLORS.barGrey
@@ -40,7 +40,7 @@ function getChartSurfaceTheme(surface: NbeSurfaceVariant) {
     haloBg: isCream ? NBE_COLORS.paper : isInk ? "#181B22" : "#C41F17",
     splitHaloBg: isCream ? NBE_COLORS.receipt : isInk ? "#181B22" : "#8F140E",
     boxFill: isCream ? NBE_COLORS.receipt : isInk ? "#181B22" : "#8F140E",
-    boxAccentFill: isCream ? NBE_COLORS.redWash : isInk ? "#2A1619" : "#111111",
+    boxAccentFill: isCream ? NBE_COLORS.redWash : isInk ? "#B81D16" : "#111111",
     pillFill: isCream ? NBE_COLORS.paper : isInk ? "#181B22" : "#8F140E",
     gapFill: isCream
       ? NBE_COLORS.redWash
@@ -871,11 +871,11 @@ export const MarkerFlowDiagram: React.FC<MarkerFlowDiagramProps> = ({
               {b.paths.map((pt, j) => (
                 <path key={j} d={pt.d} fill={pt.fill === "none" ? "none" : pt.fill} stroke={pt.stroke} strokeWidth={pt.strokeWidth} strokeLinecap="round" strokeLinejoin="round" />
               ))}
-              <text x={b.cx} y={b.cy - (b.node.sub ? 8 : -8)} textAnchor="middle" fontFamily={NBE_FONTS.condensed} fontSize={layout === "horizontal" ? 29 : 32} fontWeight={700} fill={b.node.isRed ? theme.accentText : theme.text}>
+              <text x={b.cx} y={b.cy - (b.node.sub ? 8 : -8)} textAnchor="middle" fontFamily={NBE_FONTS.condensed} fontSize={layout === "horizontal" ? 29 : 32} fontWeight={700} fill={b.node.isRed ? (theme.isInk ? "#FFFFFF" : theme.accentText) : theme.text}>
                 {b.node.label}
               </text>
               {b.node.sub && (
-                <text x={b.cx} y={b.cy + 26} textAnchor="middle" fontFamily={NBE_FONTS.mono} fontSize={layout === "horizontal" ? 14 : 16} fill={theme.muted}>
+                <text x={b.cx} y={b.cy + 26} textAnchor="middle" fontFamily={NBE_FONTS.mono} fontSize={layout === "horizontal" ? 14 : 16} fill={b.node.isRed && theme.isInk ? "rgba(255,255,255,0.92)" : theme.muted}>
                   {b.node.sub}
                 </text>
               )}
