@@ -3247,7 +3247,143 @@
         "archiveSha256": "0e46093ac535878bfba535c30233c8333b1e98dc8175f7f862fc72f01645a71f",
         "archivedUtc": "2026-12-29T12:01:44Z"
       }
+    },
+    {
+      "id": "ep28",
+      "status": "completed",
+      "title": "Why 2x Higher Loss Killed Self-Checkout",
+      "evidenceTrack": "Track 2",
+      "primaryFiling": "ECR Retail Loss (Prof. Adrian Beck 2018/2022 & June 2026) + BLS Cashiers OOH (May 2025) + FMI Food Retailing Speaks (2023-2025) + NRF NRSS (2023)",
+      "pillar": "Everyday Paradox",
+      "ticker": null,
+      "thumbnailFile": "Ep28_Thumb_A.png",
+      "openingArchetype": "CounterintuitiveNumberReveal",
+      "thumbnailArchetype": "EditorialFlatLayForensics",
+      "bgPalette": "BRUSHED_METAL",
+      "layoutGeometry": "Macro Edge-to-Edge",
+      "bgmActs": [
+        "bgm_nbe_market_a.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52531241597",
+      "distinctiveEntities": [
+        "Self-Checkout",
+        "ECR Retail Loss",
+        "Adrian Beck",
+        "University of Leicester",
+        "Dollar General",
+        "Target",
+        "Five Below",
+        "Booths",
+        "Walmart",
+        "Costco",
+        "Everseen",
+        "Diebold Nixdorf",
+        "FMI",
+        "BLS",
+        "NRF"
+      ],
+      "durationSec16x9": 454.41,
+      "verticalPack": {
+        "files": [
+          "Ep28_Short1_9x16.mp4",
+          "Ep28_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          45.31,
+          47.01
+        ],
+        "metrics": {
+          "lufs": [
+            -14.4,
+            -14.6
+          ],
+          "truePeak": [
+            -3.1,
+            -4.3
+          ],
+          "brollCoverageAvg": 46.8
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "round": 2,
+          "verdict": "PASS",
+          "score": 92,
+          "winner": "optB_R2",
+          "bgPalette": "BRUSHED_METAL",
+          "layoutGeometry": "Macro Edge-to-Edge",
+          "minDeltaE": 37.12,
+          "hardBlockers": []
+        },
+        "gateS": {
+          "round": 2,
+          "verdict": "PASS",
+          "score": 96,
+          "autoFails": [],
+          "ttsCalls": 9,
+          "resynths": 0
+        },
+        "gateB": {
+          "round": 2,
+          "verdict": "PASS",
+          "score": 95,
+          "autoFails": [],
+          "rndVerdict": "PROMOTE",
+          "promotedBoard": "CheckoutLeakageLedgerBoard.tsx",
+          "promotedDiorama": "SelfCheckoutKioskDiorama.tsx",
+          "dioramaLuma": [
+            224.29,
+            233.28
+          ]
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.6,
+        "truePeak16x9": -4.1,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 32.3,
+        "dioramaLumaMin": 224.29
+      },
+      "innovationBet": {
+        "name": "CheckoutLeakageLedgerBoard",
+        "path": "src/components/nbe/CheckoutLeakageLedgerBoard.tsx",
+        "diorama": "src/components/nbe/SelfCheckoutKioskDiorama.tsx",
+        "verdict": "PROMOTE",
+        "score": 95
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.4",
+        "startedUtc": "2026-12-29T12:24:10Z",
+        "dispatchedUtc": "2026-12-29T13:31:08Z",
+        "completedUtc": "2026-12-29T13:48:29Z",
+        "totalCycleMinutes": 84.3,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 84.3,
+        "preProdMinutes": 67.0,
+        "cloudRenderMinutes": 12.0,
+        "proofQaMinutes": 4.4,
+        "deltaVsPrevMinutes": -72.9,
+        "tempoMedianPct": null,
+        "lufs": -14.6,
+        "truePeak": -4.1,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 2.4,
+          "sec_research": 10.3,
+          "script_vo": 17.3,
+          "tsx": 13.0,
+          "stills_qa": 24.0,
+          "qa_handoff": 4.4,
+          "cloudRender": 12.0
+        },
+        "topBottleneck": "stills_qa (24.0m across pre-Gate-B asset/margin checks + Gate B R1 82->R2 95/100 3-blocker dark-ink contrast & flow-band pass) and script_vo (17.3m incl. Gate S R1->R2 96/100 + 2m58s 4-wide Puck TTS) — slashing preProd to 67.0m (-65.4m vs EP27 132.4m!)",
+        "upgradeApplied": "Slashed pre-prod -49% vs EP27 (132.4m->67.0m) via v5.4 parallel DAG, crf=27 autoCropdetect=False B-roll trims (31.03 MB), 9/9 zero-resynth 4-wide Puck VO (2m58s), Gate A R2 92/100 (BRUSHED_METAL), Gate S R2 96/100, Gate B R2 95/100; promoted CheckoutLeakageLedgerBoard + SelfCheckoutKioskDiorama pre-dispatch; globally upgraded dark-ink accentText (#FF7A73) & MarkerFlowDiagram solid #B81D16 isRed nodes."
+      }
     }
   ],
-  "updatedUtc": "2026-12-29T12:00:37Z"
+  "updatedUtc": "2026-12-29T13:48:29Z"
 }

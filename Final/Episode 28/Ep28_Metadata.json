@@ -1,0 +1,141 @@
+{
+  "episode": "ep28",
+  "title": "Why 2x Higher Loss Killed Self-Checkout",
+  "pillar": "Everyday Paradox",
+  "evidenceTrack": "Track 2",
+  "ticker": null,
+  "thumbnailText": "UNSCANNED",
+  "thumbnailFile": "Final/Episode 28/Ep28_Thumb_A.png",
+  "srtEnFile": "Final/Episode 28/Ep28_Master_16x9.en.srt",
+  "description": "Supermarkets installed self-checkout expecting one attendant watching four to six kiosks to slash front-end cashier wages by $98,640 a year per pod. Instead, independent retail loss audits from the University of Leicester and ECR Retail Loss found fixed self-checkout pushed missing inventory 33% to 147% higher (up to ~4% of sales vs. the 1.6% U.S. retail average), mixing honest scanning mistakes, produce PLU errors (code 4011), and deliberate skip-scans. On razor-thin ~2% grocery net margins (FMI), an extra 1.5% shrink on an $8M/yr pod drains $120,000 a year — wiping out 100%+ of base wage savings and forcing Target, Dollar General, Five Below, and Booths to cap or pull machines while chains deploy overhead AI vision cameras.\n\nDisclaimer: Educational economic and primary-source analysis only — never financial, tax, or investment advice.\n\nChapters:\n0:00 The $0 Cashier That Doubled Store Losses\n1:08 The $98,000 Payroll Pitch Behind Kiosks\n2:16 How Thin Grocery Margins Flip Into Net Loss\n3:21 Code 4011 and the Honest Mistake Problem\n4:29 Inside the Kiosk Bottleneck in 3D\n5:22 Why Target, Dollar General, and Booths Pulled Back\n6:28 Not Dead: The New Basket-Size Divide\n\nPrimary Sources:\n- ECR/Beck (2018): https://ecrloss.com/research-paper/self-checkout-loss-measurement/\n- ECR/Leicester (2026): https://ecrloss.com/research-paper/self-checkout-loss-report-2026/\n- BLS Cashiers (41-2011): https://www.bls.gov/ooh/sales/cashiers.htm\n- FMI Food Facts: https://www.fmi.org/our-research/food-industry-facts\n- Guardian (NRF/ORC): https://www.theguardian.com/business/2023/dec/07/retail-theft-losses-inventory-nrf\n- Target (Mar 2024): https://corporate.target.com/press/fact-sheet/2024/03/checkout-improvements\n- Grocery Dive (Dollar General): https://www.grocerydive.com/news/dollar-general-pull-back-self-checkout-shrink/717769/\n- Retail Dive (Five Below): https://www.retaildive.com/news/five-below-scales-back-self-checkout-shrink/710964/\n- Guardian (Booths UK): https://www.theguardian.com/business/2023/nov/10/booths-supermarkets-to-ditch-self-checkouts-in-north-of-england-stores\n- CNN (SCO Economics): https://edition.cnn.com/2023/11/13/business/self-checkout-stores-shopping",
+  "tags": [
+    "Not Boring Economics",
+    "self-checkout",
+    "retail economics",
+    "grocery store margins",
+    "retail shrink",
+    "Target self checkout",
+    "Dollar General self checkout",
+    "supermarket business model",
+    "code 4011 bananas",
+    "ECR Retail Loss",
+    "automation economics",
+    "everyday paradox"
+  ],
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep28Short1Vertical",
+      "role": "standalone_short",
+      "title": "Why One Unscanned Steak Wipes Out 10 Paid Grocery Carts",
+      "description": "Grocery stores keep barely ~2% net profit margins (FMI), so one unscanned $20 steak wipes out the net profit from nearly ten $100 grocery carts — explaining why up to 147% higher self-checkout shrink erased $98,640/yr in base cashier wage savings and forced Target and Dollar General to cap or pull kiosks.\n\nDisclaimer: Educational economic and primary-source analysis only — never financial, tax, or investment advice."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep28Short2Vertical",
+      "role": "standalone_short",
+      "title": "Why Honest Mistakes Broke Self-Checkout as Much as Theft",
+      "description": "Retail chains often blame shoplifters when pulling self-checkout, yet a University of Leicester / ECR global survey across 93 chains found deliberate theft drives under half (~48%) of self-checkout loss. Honest scanning mistakes, missed multipacks, and produce touchscreen friction drive the rest — forcing Dollar General (12,000 stores) and Target (10-item cap) to bring human cashiers back.\n\nDisclaimer: Educational economic and primary-source analysis only — never financial, tax, or investment advice."
+    }
+  ],
+  "openingArchetype": "CounterintuitiveNumberReveal",
+  "thumbnailArchetype": "EditorialFlatLayForensics",
+  "bgPalette": "BRUSHED_METAL",
+  "layoutGeometry": "Macro Edge-to-Edge",
+  "bgmActs": [
+    "bgm_nbe_market_a.mp3"
+  ],
+  "durationSec": 454.41,
+  "gateReviews": {
+    "gateA": {
+      "round": 2,
+      "verdict": "PASS",
+      "score": 92,
+      "winner": "optB_R2",
+      "bgPalette": "BRUSHED_METAL",
+      "layoutGeometry": "Macro Edge-to-Edge",
+      "minDeltaE": 37.12,
+      "hardBlockers": []
+    },
+    "gateS": {
+      "round": 2,
+      "verdict": "PASS",
+      "score": 96,
+      "autoFails": [],
+      "ttsCalls": 9,
+      "resynths": 0
+    },
+    "gateB": {
+      "round": 2,
+      "verdict": "PASS",
+      "score": 95,
+      "autoFails": [],
+      "rndVerdict": "PROMOTE",
+      "promotedBoard": "CheckoutLeakageLedgerBoard.tsx",
+      "promotedDiorama": "SelfCheckoutKioskDiorama.tsx",
+      "dioramaLuma": [
+        224.29,
+        233.28
+      ]
+    }
+  },
+  "cloudRunId": "52531241597",
+  "outputs": {
+    "master16x9": {
+      "file": "Ep28_Master_16x9.mp4",
+      "durationSec": 454.41,
+      "sizeMiB": 458.46,
+      "lufs": -14.6,
+      "truePeak": -4.1,
+      "bgmActCount": 1,
+      "sha256": "aa48d910a27d1de79d21c49e34cc609d777b9b7cad458177e545df11ef1f461d"
+    },
+    "verticals": [
+      {
+        "file": "Ep28_Short1_9x16.mp4",
+        "durationSec": 45.31,
+        "sizeMiB": 33.09,
+        "lufs": -14.4,
+        "truePeak": -3.1,
+        "sha256": "e99b7e895ee469d9da2ae87636e1562f3825fecb366739cabec5989b3525c95d"
+      },
+      {
+        "file": "Ep28_Short2_9x16.mp4",
+        "durationSec": 47.01,
+        "sizeMiB": 33.73,
+        "lufs": -14.6,
+        "truePeak": -4.3,
+        "sha256": "934adb8bdf231e5f95ea0812e87bbbf332d08090a1bb0e8e49a5ac578f72e2d9"
+      }
+    ]
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v5.4",
+    "startedUtc": "2026-12-29T12:24:10Z",
+    "dispatchedUtc": "2026-12-29T13:31:08Z",
+    "completedUtc": "2026-12-29T13:48:29Z",
+    "totalCycleMinutes": 84.3,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 84.3,
+    "preProdMinutes": 67.0,
+    "cloudRenderMinutes": 12.0,
+    "proofQaMinutes": 4.4,
+    "deltaVsPrevMinutes": -72.9,
+    "tempoMedianPct": null,
+    "lufs": -14.6,
+    "truePeak": -4.1,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 2.4,
+      "sec_research": 10.3,
+      "script_vo": 17.3,
+      "tsx": 13.0,
+      "stills_qa": 24.0,
+      "qa_handoff": 4.4,
+      "cloudRender": 12.0
+    },
+    "topBottleneck": "stills_qa (24.0m across pre-Gate-B asset/margin checks + Gate B R1 82->R2 95/100 3-blocker dark-ink contrast & flow-band pass) and script_vo (17.3m incl. Gate S R1->R2 96/100 + 2m58s 4-wide Puck TTS) — slashing preProd to 67.0m (-65.4m vs EP27 132.4m!)",
+    "upgradeApplied": "Slashed pre-prod -49% vs EP27 (132.4m->67.0m) via v5.4 parallel DAG, crf=27 autoCropdetect=False B-roll trims (31.03 MB), 9/9 zero-resynth 4-wide Puck VO (2m58s), Gate A R2 92/100 (BRUSHED_METAL), Gate S R2 96/100, Gate B R2 95/100; promoted CheckoutLeakageLedgerBoard + SelfCheckoutKioskDiorama pre-dispatch; globally upgraded dark-ink accentText (#FF7A73) & MarkerFlowDiagram solid #B81D16 isRed nodes."
+  }
+}
