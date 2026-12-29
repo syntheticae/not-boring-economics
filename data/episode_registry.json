@@ -3082,14 +3082,14 @@
         "pipelineVersion": "v5.4",
         "startedUtc": "2026-12-29T05:49:37Z",
         "dispatchedUtc": "2026-12-29T08:31:56Z",
-        "completedUtc": "2026-12-29T08:49:46Z",
-        "totalCycleMinutes": 180.2,
+        "completedUtc": "2026-12-29T08:52:02Z",
+        "totalCycleMinutes": 182.4,
         "pausedMinutes": 77.5,
-        "activeCycleMinutes": 102.7,
+        "activeCycleMinutes": 104.9,
         "preProdMinutes": 162.3,
         "cloudRenderMinutes": 13.4,
-        "proofQaMinutes": 3.2,
-        "deltaVsPrevMinutes": -88.3,
+        "proofQaMinutes": 5.5,
+        "deltaVsPrevMinutes": -86.1,
         "tempoMedianPct": null,
         "lufs": -14.5,
         "truePeak": -3.0,
@@ -3117,5 +3117,5 @@
       }
     }
   ],
-  "updatedUtc": "2026-12-29T08:49:46Z"
+  "updatedUtc": "2026-12-29T08:52:02Z"
 }
