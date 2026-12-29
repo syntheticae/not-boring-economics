@@ -309,6 +309,18 @@ import { EP24_CHAPTER_COMP_IDS, getEp24Chapter } from "./episodes/ep24/chapters/
 import { Ep24Short1Vertical } from "./episodes/ep24/verticals/Ep24Short1Vertical";
 import { Ep24Short2Vertical } from "./episodes/ep24/verticals/Ep24Short2Vertical";
 import { EP24_VERTICAL_COMP_IDS, getEp24Vertical } from "./episodes/ep24/verticals/verticalHelpers";
+import { Ep25ThumbA } from "./episodes/ep25/Ep25Thumbnails";
+import { Ep25Ch01ColdOpen } from "./episodes/ep25/chapters/Ep25Ch01ColdOpen";
+import { Ep25Ch02TollMath } from "./episodes/ep25/chapters/Ep25Ch02TollMath";
+import { Ep25Ch03Accident1995 } from "./episodes/ep25/chapters/Ep25Ch03Accident1995";
+import { Ep25Ch04DomainLottery } from "./episodes/ep25/chapters/Ep25Ch04DomainLottery";
+import { Ep25Ch05IslandDiorama } from "./episodes/ep25/chapters/Ep25Ch05IslandDiorama";
+import { Ep25Ch06RenewalCliff } from "./episodes/ep25/chapters/Ep25Ch06RenewalCliff";
+import { Ep25Ch07DigitalNorway } from "./episodes/ep25/chapters/Ep25Ch07DigitalNorway";
+import { EP25_CHAPTER_COMP_IDS, getEp25Chapter } from "./episodes/ep25/chapters/chapterHelpers";
+import { Ep25Short1Vertical } from "./episodes/ep25/verticals/Ep25Short1Vertical";
+import { Ep25Short2Vertical } from "./episodes/ep25/verticals/Ep25Short2Vertical";
+import { EP25_VERTICAL_COMP_IDS, getEp25Vertical } from "./episodes/ep25/verticals/verticalHelpers";
 
 const EP01_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
   { id: "ch01", comp: Ep01Ch01ColdOpen },
@@ -681,6 +693,21 @@ const EP24_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
 const EP24_VERTICALS: Array<{ id: string; comp: React.FC }> = [
   { id: "short1", comp: Ep24Short1Vertical },
   { id: "short2", comp: Ep24Short2Vertical },
+];
+
+const EP25_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
+  { id: "ch01", comp: Ep25Ch01ColdOpen },
+  { id: "ch02", comp: Ep25Ch02TollMath },
+  { id: "ch03", comp: Ep25Ch03Accident1995 },
+  { id: "ch04", comp: Ep25Ch04DomainLottery },
+  { id: "ch05", comp: Ep25Ch05IslandDiorama },
+  { id: "ch06", comp: Ep25Ch06RenewalCliff },
+  { id: "ch07", comp: Ep25Ch07DigitalNorway },
+];
+
+const EP25_VERTICALS: Array<{ id: string; comp: React.FC }> = [
+  { id: "short1", comp: Ep25Short1Vertical },
+  { id: "short2", comp: Ep25Short2Vertical },
 ];
 
 export const RemotionRoot: React.FC = () => {
@@ -1636,6 +1663,46 @@ export const RemotionRoot: React.FC = () => {
         <Composition
           id="Ep24ThumbA"
           component={Ep24ThumbA}
+          durationInFrames={1}
+          fps={30}
+          width={1280}
+          height={720}
+        />
+      </Folder>
+      <Folder name="NotBoringEconomics-EP25">
+        {EP25_VERTICALS.map(({ id, comp }) => {
+          const v = getEp25Vertical(id);
+          const compId = v.compId || EP25_VERTICAL_COMP_IDS[id];
+          return (
+            <Composition
+              key={compId}
+              id={compId}
+              component={comp}
+              durationInFrames={v.durationFrames}
+              fps={30}
+              width={1080}
+              height={1920}
+            />
+          );
+        })}
+        {EP25_FULL_CHAPTERS.map(({ id, comp }) => {
+          const ch = getEp25Chapter(id);
+          const compId = ch.compId || EP25_CHAPTER_COMP_IDS[id];
+          return (
+            <Composition
+              key={compId}
+              id={compId}
+              component={comp}
+              durationInFrames={ch.durationFrames}
+              fps={30}
+              width={1920}
+              height={1080}
+            />
+          );
+        })}
+        <Composition
+          id="Ep25ThumbA"
+          component={Ep25ThumbA}
           durationInFrames={1}
           fps={30}
           width={1280}

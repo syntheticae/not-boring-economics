@@ -1,0 +1,993 @@
+1
+00:00:00,000 --> 00:00:05,000
+Why does your .ai startup address cost
+registrars $160 wholesale while a tiny island
+
+2
+00:00:05,020 --> 00:00:07,360
+of 15,000 keeps nearly every dollar?
+
+3
+00:00:07,660 --> 00:00:11,220
+Most founders buy a .ai domain assuming
+their registration money wires to Silicon
+
+4
+00:00:11,240 --> 00:00:13,580
+Valley giants or some
+global internet council.
+
+5
+00:00:14,000 --> 00:00:15,000
+Follow the ledger instead.
+
+6
+00:00:15,320 --> 00:00:17,540
+Almost all of that wholesale
+toll lands in Anguilla,
+
+7
+00:00:17,560 --> 00:00:20,580
+a flat British coral island
+barely 35 square miles in total.
+
+8
+00:00:21,000 --> 00:00:23,500
+Think about how surreal that cash flow
+looks on a government balance sheet.
+
+9
+00:00:23,520 --> 00:00:25,320
+Anguilla doesn't
+manufacture computer chips.
+
+10
+00:00:25,480 --> 00:00:28,720
+It doesn't host massive cloud
+campuses or train frontier AI models.
+
+11
+00:00:29,160 --> 00:00:31,500
+You won't find venture firms
+lining its sandy main road either.
+
+12
+00:00:31,720 --> 00:00:35,280
+Yet official Ministry of Finance data
+shows dot-AI registration fees brought in
+
+13
+00:00:35,300 --> 00:00:38,040
+$85.4 million across 2025.
+
+14
+00:00:38,060 --> 00:00:40,660
+That surge accelerated
+even faster in 2026!
+
+15
+00:00:41,000 --> 00:00:45,480
+Through July, Anguilla's premier reported
+dot-AI fees hit 47.5% of all government
+
+16
+00:00:45,500 --> 00:00:46,200
+revenue.
+
+17
+00:00:46,220 --> 00:00:49,640
+Those web addresses alone collected more
+money than every local island tax combined.
+
+18
+00:00:50,060 --> 00:00:53,080
+Wait, it gets even wilder inside
+Anguilla's passed 2027 budget.
+
+19
+00:00:53,260 --> 00:00:56,660
+Records published by the Eastern Caribbean
+Central Bank show dot-AI fees budgeted at
+
+20
+00:00:56,680 --> 00:00:57,940
+$134 million,
+
+21
+00:00:58,600 --> 00:01:00,880
+crossing 51.5% of all government revenue!
+
+22
+00:01:01,300 --> 00:01:05,140
+That works out to well over $8,000 in
+annual public revenue for every resident on
+
+23
+00:01:05,160 --> 00:01:05,780
+the island.
+
+24
+00:01:05,800 --> 00:01:07,440
+All from two letters at
+the end of a web address.
+
+25
+00:01:07,840 --> 00:01:10,640
+You've probably seen viral posts treating
+Anguilla's boom like pure blind luck.
+
+26
+00:01:10,940 --> 00:01:13,020
+Open the actual IMF
+briefings, registry contracts,
+
+27
+00:01:13,300 --> 00:01:16,520
+and central bank tables instead, and a
+far sharper story jumps off the page.
+
+28
+00:01:16,860 --> 00:01:20,460
+One volunteer email built a sovereign
+digital tollbooth that crushed rival island
+
+29
+00:01:20,480 --> 00:01:23,860
+domains, right before central bankers
+spotted a sharp renewal cliff inside the
+
+30
+00:01:23,880 --> 00:01:24,880
+numbers.
+
+31
+00:01:25,733 --> 00:01:29,233
+Start by following your card swipe the
+moment you type a startup name into GoDaddy
+
+32
+00:01:29,253 --> 00:01:30,213
+or Namecheap.
+
+33
+00:01:30,233 --> 00:01:34,473
+When you register a standard .com website,
+you pay for one year at a low wholesale
+
+34
+00:01:34,493 --> 00:01:35,493
+fee near ten bucks.
+
+35
+00:01:35,893 --> 00:01:39,193
+Pick a .ai address instead, and
+Anguilla flips the rules completely.
+
+36
+00:01:39,693 --> 00:01:41,493
+You can't rent one for a
+quick twelve-month test.
+
+37
+00:01:41,893 --> 00:01:45,613
+The island enforces a mandatory two-year
+minimum upfront on every new registration,
+
+38
+00:01:45,993 --> 00:01:46,993
+renewal, and transfer!
+
+39
+00:01:47,213 --> 00:01:50,873
+In March 2026, Anguilla hiked that
+mandatory wholesale toll to $160,
+
+40
+00:01:51,853 --> 00:01:54,653
+while retail registrars often
+charge you closer to $200 upfront.
+
+41
+00:01:54,673 --> 00:01:55,993
+Now trace that fee split.
+
+42
+00:01:56,253 --> 00:02:00,253
+Global registrations blew past a
+million active .ai sites in early 2026.
+
+43
+00:02:00,273 --> 00:02:02,053
+Anguilla signed a five-year deal with U.S.
+
+44
+00:02:02,073 --> 00:02:05,513
+registry giant Identity Digital,
+backed by a guaranteed minimum floor.
+
+45
+00:02:05,753 --> 00:02:09,213
+Trade reports say the island keeps roughly
+90% of wholesale fees while Identity
+
+46
+00:02:09,233 --> 00:02:11,933
+Digital takes around 10% to run
+global servers and security.
+
+47
+00:02:12,533 --> 00:02:16,473
+Because Anguilla's resident base is so
+small, that steady split pushed .ai from
+
+48
+00:02:16,493 --> 00:02:19,413
+roughly a fifth of government revenue
+to more than half in the latest budget!
+
+49
+00:02:19,653 --> 00:02:22,433
+Before you assume Anguilla pockets
+every splashy headline sale,
+
+50
+00:02:22,453 --> 00:02:24,953
+separate the primary toll from
+the private resale market.
+
+51
+00:02:25,253 --> 00:02:29,883
+When tech blogs report that bot.ai
+changed hands for $1.2 million or you.ai
+
+52
+00:02:29,903 --> 00:02:32,813
+fetched $700,000, the island
+doesn't touch that check.
+
+53
+00:02:33,133 --> 00:02:35,873
+Private domain speculators and
+brokers keep secondary-market flips.
+
+54
+00:02:36,333 --> 00:02:39,193
+Still, Anguilla built a smart
+backstop into its registry design.
+
+55
+00:02:39,453 --> 00:02:42,433
+Whenever a startup shuts down or
+forgets to renew a prized .ai address,
+
+56
+00:02:42,733 --> 00:02:44,513
+the island doesn't toss it
+back at standard wholesale.
+
+57
+00:02:44,993 --> 00:02:47,213
+Instead, the registry auctions
+expired names directly.
+
+58
+00:02:47,233 --> 00:02:51,333
+Anguilla's IT minister even reported an
+individual expired-name auction fetching
+
+59
+00:02:51,353 --> 00:02:53,173
+$405,000!
+
+60
+00:02:53,193 --> 00:02:55,653
+New founders pay at the front gate,
+and lapsed buyers pay at the back.
+
+61
+00:02:57,066 --> 00:03:00,706
+You can't grasp how accidental this
+tollbooth really is without rewinding to
+
+62
+00:03:00,726 --> 00:03:01,726
+February 1995.
+
+63
+00:03:02,226 --> 00:03:05,176
+Back then, internet pioneer Jon Postel
+managed the root zone and assigned
+
+64
+00:03:05,196 --> 00:03:08,286
+country-code suffixes straight off the
+ISO international country-code list.
+
+65
+00:03:08,746 --> 00:03:10,966
+Nobody treated those letter pairs
+like commercial real estate.
+
+66
+00:03:11,306 --> 00:03:15,066
+In fact, Postel wrote explicitly in 1994
+that worrying about domain ownership was
+
+67
+00:03:15,086 --> 00:03:16,046
+inappropriate.
+
+68
+00:03:16,066 --> 00:03:19,266
+Running a national extension was supposed
+to be unpaid community service for local
+
+69
+00:03:19,286 --> 00:03:20,406
+networks, nothing more.
+
+70
+00:03:20,746 --> 00:03:23,786
+That's where an American computer
+scientist named Vince Cate stepped into history.
+
+71
+00:03:23,806 --> 00:03:27,066
+Cate wanted to move to an offshore
+Caribbean island to build a cryptography email
+
+72
+00:03:27,086 --> 00:03:27,746
+business.
+
+73
+00:03:27,766 --> 00:03:30,366
+Bermuda and the Cayman Islands cost
+far too much for his lean budget,
+
+74
+00:03:30,566 --> 00:03:34,446
+so he flew to Anguilla and rented a
+modest place for $470 a month instead.
+
+75
+00:03:34,766 --> 00:03:38,466
+Once he unpacked, Cate emailed Postel
+asking who administered Anguilla's .ai code.
+
+76
+00:03:38,726 --> 00:03:39,126
+Nobody did!
+
+77
+00:03:39,146 --> 00:03:41,646
+Postel promptly tapped
+Cate as volunteer manager.
+
+78
+00:03:41,986 --> 00:03:45,546
+For nearly three decades, Cate ran the
+.ai registry almost solo from the island.
+
+79
+00:03:45,866 --> 00:03:49,046
+He gave names to local shops first, then
+opened global registrations in 2009.
+
+80
+00:03:49,686 --> 00:03:53,226
+Meanwhile, Anguilla's real-world economy
+lived on a painful seasonal knife-edge.
+
+81
+00:03:53,246 --> 00:03:55,506
+According to the IMF,
+tourism accounts for 37%
+
+82
+00:03:56,026 --> 00:03:57,026
+of the island's GDP.
+
+83
+00:03:57,166 --> 00:03:59,486
+That sounds lovely during
+sunny winter peak season,
+
+84
+00:03:59,506 --> 00:04:02,106
+until an Atlantic storm or
+global travel shock hits.
+
+85
+00:04:02,426 --> 00:04:05,346
+When Hurricane Irma slammed
+Anguilla in 2017, hotels shut down,
+
+86
+00:04:05,566 --> 00:04:08,886
+the economy shrank, and government revenue
+fell more than 10% short of budget.
+
+87
+00:04:09,166 --> 00:04:11,524
+Three years later, the pandemic
+froze flights altogether,
+
+88
+00:04:11,544 --> 00:04:15,666
+and official government outlook tables
+show real GDP plunged nearly 30% in one
+
+89
+00:04:15,686 --> 00:04:16,686
+brutal year!
+
+90
+00:04:16,706 --> 00:04:20,786
+Throughout all of that turmoil, .ai barely
+contributed around 5% of public revenue.
+
+91
+00:04:20,806 --> 00:04:25,626
+Then ChatGPT launched in late 2022 and
+sparked a global branding stampede.
+
+92
+00:04:25,846 --> 00:04:30,086
+Better yet, in June 2023 Google formally
+added .ai to its generic country-code list
+
+93
+00:04:30,466 --> 00:04:33,226
+so your .ai site could rank
+globally right beside .com.
+
+94
+00:04:33,726 --> 00:04:36,046
+Almost overnight, annual
+registrations more than doubled,
+
+95
+00:04:36,506 --> 00:04:39,126
+and the tiny island's fiscal
+world flipped upside down.
+
+96
+00:04:40,599 --> 00:04:44,279
+If you assume any small island blessed
+with catchy letters automatically strikes
+
+97
+00:04:44,299 --> 00:04:46,559
+gold, open the global map
+of country-code winners.
+
+98
+00:04:47,099 --> 00:04:49,559
+Alphabet luck only brings
+buyers to your shoreline.
+
+99
+00:04:49,819 --> 00:04:53,159
+The actual contract structure you sign
+determines whether your public treasury ever
+
+100
+00:04:53,179 --> 00:04:54,179
+sees real cash.
+
+101
+00:04:54,519 --> 00:04:58,279
+Look first at Tuvalu in the South Pacific,
+legal home of the famous .tv extension.
+
+102
+00:04:58,759 --> 00:05:03,099
+Back when dot-com money rushed in, Tuvalu
+leased .tv out on fixed flat-fee deals to
+
+103
+00:05:03,119 --> 00:05:06,219
+VeriSign for roughly $2 million
+and later $5 million a year.
+
+104
+00:05:06,579 --> 00:05:07,219
+Think about what happened next.
+
+105
+00:05:07,239 --> 00:05:11,279
+Twitch and global video streaming exploded
+across .tv and turned those letters into
+
+106
+00:05:11,299 --> 00:05:14,939
+an entertainment juggernaut, yet Tuvalu's
+payout stayed locked at a flat ceiling!
+
+107
+00:05:15,419 --> 00:05:18,759
+Only after putting the registry out to
+competitive tender with GoDaddy did annual
+
+108
+00:05:18,779 --> 00:05:20,279
+payments climb near $10 million,
+
+109
+00:05:20,959 --> 00:05:22,219
+about 12% of government revenue.
+
+110
+00:05:22,639 --> 00:05:26,079
+That helps a tiny nation, yet it's
+barely a fraction of Anguilla's windfall.
+
+111
+00:05:26,379 --> 00:05:28,759
+Now check .io, the go-to web
+address for tech startups,
+
+112
+00:05:29,339 --> 00:05:31,799
+developer apps, and coding tools
+you probably use every week.
+
+113
+00:05:32,139 --> 00:05:35,539
+Geographically, .io belongs to the British
+Indian Ocean Territory in the Chagos
+
+114
+00:05:35,559 --> 00:05:36,239
+Archipelago.
+
+115
+00:05:36,259 --> 00:05:40,259
+A private British firm took over registry
+operations in 1997 and later sold for
+
+116
+00:05:40,279 --> 00:05:41,279
+roughly $70 million.
+
+117
+00:05:41,839 --> 00:05:45,639
+The UK Foreign Office confirmed zero .io
+royalties ever reach the government or
+
+118
+00:05:45,659 --> 00:05:46,659
+local administration!
+
+119
+00:05:46,699 --> 00:05:50,419
+Worse still for founders on .io, a
+UK-Mauritius sovereignty treaty sparked fierce
+
+120
+00:05:50,439 --> 00:05:51,139
+debate.
+
+121
+00:05:51,159 --> 00:05:52,959
+If the territory's ISO
+country code gets retired,
+
+122
+00:05:52,979 --> 00:05:55,139
+ICANN could eventually
+trigger a phase-out clock.
+
+123
+00:05:55,739 --> 00:05:57,579
+Finally, glance at
+Slovenia's .si extension.
+
+124
+00:05:58,059 --> 00:06:00,419
+Even when sudden tech headlines
+spark brief registration spikes,
+
+125
+00:06:00,719 --> 00:06:04,759
+its public academic institute charges
+registrars a flat cost-recovery fee of just 10
+
+126
+00:06:04,779 --> 00:06:05,419
+euros a year.
+
+127
+00:06:05,439 --> 00:06:07,279
+Zero budget windfall
+lands in the treasury.
+
+128
+00:06:07,299 --> 00:06:10,359
+Anguilla crushed every peer by
+keeping sovereign ownership,
+
+129
+00:06:10,619 --> 00:06:13,219
+pricing boldly upfront, and
+refusing a flat-fee ceiling.
+
+130
+00:06:14,732 --> 00:06:18,472
+Look closely at how global web traffic
+turns into physical island concrete.
+
+131
+00:06:19,012 --> 00:06:22,692
+Running a fast-growing global namespace
+off local servers on a low-lying Caribbean
+
+132
+00:06:22,712 --> 00:06:24,992
+island carried a glaring operational flaw.
+
+133
+00:06:25,272 --> 00:06:28,772
+What happens if another Category Five
+hurricane knocks out local power and fiber
+
+134
+00:06:28,792 --> 00:06:31,372
+lines while global AI
+startups depend on your DNS?
+
+135
+00:06:31,972 --> 00:06:35,172
+You can't run critical internet plumbing
+like a hobby shop once a million startup
+
+136
+00:06:35,192 --> 00:06:36,732
+websites depend on your uptime.
+
+137
+00:06:36,992 --> 00:06:40,432
+That's why Anguilla migrated dot-AI to
+the global server network run by Identity
+
+138
+00:06:40,452 --> 00:06:42,112
+Digital in January 2025.
+
+139
+00:06:42,132 --> 00:06:46,432
+That switch put dot-AI across registrars
+handling over 90% of global domain sales
+
+140
+00:06:46,452 --> 00:06:48,532
+while protecting Anguilla's
+majority revenue share.
+
+141
+00:06:48,852 --> 00:06:51,292
+Now watch where that digital
+toll lands on physical soil.
+
+142
+00:06:51,612 --> 00:06:54,572
+Central bank reviews show Anguilla's
+annual capital spending jumped more than
+
+143
+00:06:54,592 --> 00:06:56,132
+sevenfold since 2023.
+
+144
+00:06:56,452 --> 00:06:57,952
+The centerpiece is stretching Clayton J.
+
+145
+00:06:58,012 --> 00:07:00,912
+Lloyd International Airport's
+short runway out to 7,000 feet,
+
+146
+00:07:00,932 --> 00:07:04,452
+backed by roughly $41 million
+in the 2027 budget alone.
+
+147
+00:07:04,872 --> 00:07:08,272
+Soon, full-size commercial jets can land
+directly instead of dumping travelers onto
+
+148
+00:07:08,292 --> 00:07:09,332
+tiny hopper planes!
+
+149
+00:07:09,712 --> 00:07:12,172
+Follow the rest of the cash ledger
+and you'll spot paved roads,
+
+150
+00:07:12,252 --> 00:07:15,752
+clean water upgrades, expanded clinics,
+and steady debt paydowns that pull public
+
+151
+00:07:15,772 --> 00:07:17,112
+debt near 20% of GDP.
+
+152
+00:07:17,632 --> 00:07:20,792
+For a small territory that once scrambled
+for emergency relief after every big
+
+153
+00:07:20,812 --> 00:07:23,592
+storm, two invisible letters
+are pouring real runways,
+
+154
+00:07:23,792 --> 00:07:25,712
+roads, and clinics across 35 square miles.
+
+155
+00:07:27,332 --> 00:07:29,452
+Don't crown Anguilla's
+model bulletproof just yet.
+
+156
+00:07:29,672 --> 00:07:31,912
+Flip to the warning signs buried
+inside central bank tables.
+
+157
+00:07:32,312 --> 00:07:35,192
+A mandatory two-year toll feels
+effortless while startup hype climbs,
+
+158
+00:07:35,612 --> 00:07:39,252
+yet its real staying power only shows
+up when renewal invoices hit inboxes.
+
+159
+00:07:39,452 --> 00:07:44,472
+Back in May 2024, an IMF briefing cited
+early data showing roughly 90% of .ai names
+
+160
+00:07:44,492 --> 00:07:45,032
+renewing.
+
+161
+00:07:45,052 --> 00:07:49,472
+By late 2025, however, Anguilla's own IT
+minister reported registry renewals sliding
+
+162
+00:07:49,492 --> 00:07:51,912
+down to roughly 65%!
+
+163
+00:07:51,932 --> 00:07:53,332
+Run that math in your head for a second.
+
+164
+00:07:53,612 --> 00:07:56,312
+When roughly one in three buyers walks
+away after their initial term expires,
+
+165
+00:07:56,332 --> 00:07:59,692
+a booming annuity turns into a
+relentless acquisition treadmill.
+
+166
+00:08:00,212 --> 00:08:01,732
+You can't just coast on
+yesterday's registrations.
+
+167
+00:08:02,232 --> 00:08:05,912
+You have to hook hundreds of thousands
+of fresh buyers every cycle just to keep
+
+168
+00:08:05,932 --> 00:08:06,932
+treasury receipts flat.
+
+169
+00:08:07,092 --> 00:08:09,612
+That churn collides head-on with
+a much heavier government budget.
+
+170
+00:08:09,892 --> 00:08:10,112
+In U.S.
+
+171
+00:08:10,132 --> 00:08:13,892
+dollars, the central bank's 2027 summary
+puts annual operating spending at $165
+
+172
+00:08:13,912 --> 00:08:18,292
+million, with government payroll
+alone topping $76 million.
+
+173
+00:08:18,792 --> 00:08:20,572
+After construction bills
+and debt payments come out,
+
+174
+00:08:20,752 --> 00:08:23,752
+the island's cash cushion
+shrinks to barely $1.4 million!
+
+175
+00:08:24,272 --> 00:08:28,032
+Central bank economists explicitly warned
+that leaning over half the budget on one
+
+176
+00:08:28,052 --> 00:08:31,852
+digital fee leaves almost no
+safety net if global AI hype cools.
+
+177
+00:08:32,092 --> 00:08:34,672
+Meanwhile, tech giants aren't waiting
+around to pay Anguilla's toll forever.
+
+178
+00:08:34,692 --> 00:08:37,292
+In ICANN's newest top-level
+domain round, OpenAI,
+
+179
+00:08:37,312 --> 00:08:40,552
+Google, and Meta each lined up to
+chase fresh suffixes like .agent.
+
+180
+00:08:40,992 --> 00:08:42,772
+Even if those new extensions
+take years to reach browsers,
+
+181
+00:08:42,792 --> 00:08:46,392
+Anguilla doesn't control whether tech
+branding stays loyal to .ai forever.
+
+182
+00:08:48,099 --> 00:08:51,119
+Peel back the Silicon Valley buzzwords,
+and you're looking straight at classic
+
+183
+00:08:51,139 --> 00:08:52,139
+resource economics.
+
+184
+00:08:52,759 --> 00:08:55,499
+Economists have spent decades
+studying oil and mineral booms,
+
+185
+00:08:55,579 --> 00:08:59,539
+where sudden windfall cash tempts
+governments to lock in permanent payrolls right
+
+186
+00:08:59,559 --> 00:09:01,019
+before commodity prices slide.
+
+187
+00:09:01,499 --> 00:09:02,959
+Anguilla never drilled offshore crude.
+
+188
+00:09:03,339 --> 00:09:06,079
+It simply struck digital oil inside
+an old alphabetical spreadsheet.
+
+189
+00:09:06,539 --> 00:09:09,859
+To the island's credit, its leaders seem
+determined not to repeat old boom-and-bust
+
+190
+00:09:09,879 --> 00:09:10,659
+mistakes.
+
+191
+00:09:10,679 --> 00:09:14,459
+In late 2026, Anguillian officials met
+directly with advisors from Norway's famous
+
+192
+00:09:14,479 --> 00:09:18,339
+sovereign wealth fund and consulted IMF
+specialists on independent governance rules.
+
+193
+00:09:18,699 --> 00:09:21,239
+When the House of Assembly passed
+the 2027 budget in November,
+
+194
+00:09:21,499 --> 00:09:22,499
+it earmarked 20%
+
+195
+00:09:22,739 --> 00:09:26,379
+of .ai domain revenue —
+roughly $26.8 million a year —
+
+196
+00:09:26,399 --> 00:09:28,419
+to launch Anguilla's own
+sovereign wealth fund!
+
+197
+00:09:28,739 --> 00:09:32,139
+Setting aside a fifth of the cash turns
+a fragile hype cycle into compounding
+
+198
+00:09:32,159 --> 00:09:33,879
+permanent savings for future generations.
+
+199
+00:09:34,479 --> 00:09:37,986
+That choice captures the bigger economic
+rule behind every modern digital tollbooth.
+
+200
+00:09:38,006 --> 00:09:40,999
+Issuing two letters on a server
+costs almost nothing per extra buyer,
+
+201
+00:09:41,299 --> 00:09:44,519
+yet generates software-style margins
+whenever global demand locks onto your
+
+202
+00:09:44,539 --> 00:09:44,799
+standard.
+
+203
+00:09:44,819 --> 00:09:47,239
+Whether it's a tiny island
+treasury or a tech platform,
+
+204
+00:09:47,699 --> 00:09:49,199
+getting lucky is only half the game.
+
+205
+00:09:49,519 --> 00:09:52,399
+Keeping the wealth means owning the
+contract, refusing flat-fee caps,
+
+206
+00:09:52,839 --> 00:09:54,899
+and banking the surplus while
+the boom still runs hot.
+
+207
+00:09:55,179 --> 00:09:57,859
+Speaking of hidden upfront cash
+pools that work like a secret bank,
+
+208
+00:09:58,119 --> 00:10:02,059
+next time we're cracking open Starbucks'
+SEC filings to see how your everyday coffee
+
+209
+00:10:02,079 --> 00:10:06,299
+app holds $1.7 billion of customer
+cash at zero percent interest.

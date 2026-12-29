@@ -1,0 +1,23 @@
+{
+  "episode": "ep25",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep25Short1Vertical",
+      "kind": "standalone_short",
+      "title": "Why Your $160 .ai Domain Funds a Caribbean Island",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "text": "[[BEAT:hook]] Every time you buy a .ai domain, nobody tells you why a 15,000-person island keeps most of its $160 wholesale cost. [[BEAT:island_accident]] You'd expect registration cash to wire straight to Silicon Valley, right? It doesn't. Back in 1995, early internet engineers handed Anguilla, a flat British coral island in the Caribbean, the ISO country code .ai purely off its name. [[PAUSE:0.52]] [[BEAT:toll_boom]] Unlike cheap one-year .com renewals, Anguilla enforces a mandatory two-year lease upfront. Trade reports say the island keeps roughly 90% of those wholesale fees under its registry contract. Once ChatGPT ignited the global AI rush, active registrations exploded past a million sites! [[PAUSE:0.50]] [[BEAT:budget_loop]] Official Ministry of Finance data shows dot-AI pulled in $85 million in 2025 and is budgeted to fund over half the government's revenue, turning a tiny Caribbean territory into a global tollbooth — even though"
+    },
+    {
+      "id": "short2",
+      "compId": "Ep25Short2Vertical",
+      "kind": "standalone_short",
+      "title": "Why .ai Made Millions While .io Paid Its Island $0",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "text": "[[BEAT:hook]] Your registrar pays $50 wholesale for .io, yet nobody explains why a 1997 deal means its island territory never sees 1%. [[BEAT:io_zero_trap]] You spot .io on tech startups and coding apps everywhere because founders love the input-output nod. Yet .io is actually the ISO country code for the British Indian Ocean Territory. A private British firm took over operations back then and later sold for tens of millions. The UK Foreign Office confirmed zero royalties reach the territory's government. [[PAUSE:0.52]] [[BEAT:tv_vs_ai_contrast]] Even Tuvalu got trapped for years, leasing .tv on fixed flat-fee deals capped at $5 million a year while Twitch exploded. Anguilla refused a flat-fee ceiling on .ai, kept sovereign ownership, and signed a revenue share instead — pulling in $85 million in one year! [[PAUSE:0.50]] [[BEAT:contract_loop]] Alphabet luck only opens the door, because your contract decides who gets paid — which makes it wild that"
+    }
+  ]
+}

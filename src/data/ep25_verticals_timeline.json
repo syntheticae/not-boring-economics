@@ -1,0 +1,1703 @@
+{
+  "episode": "ep25",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep25Short1Vertical",
+      "title": "Why Your $160 .ai Domain Funds a Caribbean Island",
+      "voSrc": "audio/ep25/vertical/ep25_short1_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "voDurationSec": 48.004,
+      "wpm": 173.7,
+      "durationFrames": 1463,
+      "durationSec": 48.767,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.26,
+      "maxBeatSec": 15.4,
+      "pauseWindowsSec": [
+        [
+          20.37,
+          20.89
+        ],
+        [
+          35.82,
+          36.32
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 235,
+          "durationFrames": 235,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 78
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 78,
+              "durationFrames": 79
+            },
+            {
+              "id": "b01_hook_s03",
+              "startFrame": 157,
+              "durationFrames": 78
+            }
+          ]
+        },
+        {
+          "id": "b02_island_accident",
+          "role": "island_accident",
+          "startFrame": 235,
+          "endFrame": 634,
+          "durationFrames": 399,
+          "subBeats": [
+            {
+              "id": "b02_island_accident_s01",
+              "startFrame": 0,
+              "durationFrames": 76
+            },
+            {
+              "id": "b02_island_accident_s02",
+              "startFrame": 76,
+              "durationFrames": 84
+            },
+            {
+              "id": "b02_island_accident_s03",
+              "startFrame": 160,
+              "durationFrames": 79
+            },
+            {
+              "id": "b02_island_accident_s04",
+              "startFrame": 239,
+              "durationFrames": 80
+            },
+            {
+              "id": "b02_island_accident_s05",
+              "startFrame": 319,
+              "durationFrames": 80
+            }
+          ]
+        },
+        {
+          "id": "b03_toll_boom",
+          "role": "toll_boom",
+          "startFrame": 634,
+          "endFrame": 1096,
+          "durationFrames": 462,
+          "subBeats": [
+            {
+              "id": "b03_toll_boom_s01",
+              "startFrame": 0,
+              "durationFrames": 126
+            },
+            {
+              "id": "b03_toll_boom_s02",
+              "startFrame": 126,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_toll_boom_s03",
+              "startFrame": 201,
+              "durationFrames": 76
+            },
+            {
+              "id": "b03_toll_boom_s04",
+              "startFrame": 277,
+              "durationFrames": 93
+            },
+            {
+              "id": "b03_toll_boom_s05",
+              "startFrame": 370,
+              "durationFrames": 92
+            }
+          ]
+        },
+        {
+          "id": "b04_budget_loop",
+          "role": "budget_loop",
+          "startFrame": 1096,
+          "endFrame": 1463,
+          "durationFrames": 367,
+          "subBeats": [
+            {
+              "id": "b04_budget_loop_s01",
+              "startFrame": 0,
+              "durationFrames": 92
+            },
+            {
+              "id": "b04_budget_loop_s02",
+              "startFrame": 92,
+              "durationFrames": 92
+            },
+            {
+              "id": "b04_budget_loop_s03",
+              "startFrame": 184,
+              "durationFrames": 91
+            },
+            {
+              "id": "b04_budget_loop_s04",
+              "startFrame": 275,
+              "durationFrames": 92
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Every",
+          "startSec": 0.0,
+          "endSec": 0.16
+        },
+        {
+          "word": "time",
+          "startSec": 0.16,
+          "endSec": 0.32
+        },
+        {
+          "word": "you",
+          "startSec": 0.32,
+          "endSec": 0.44
+        },
+        {
+          "word": "buy",
+          "startSec": 0.44,
+          "endSec": 0.62
+        },
+        {
+          "word": "a",
+          "startSec": 0.62,
+          "endSec": 0.8
+        },
+        {
+          "word": ".ai",
+          "startSec": 0.8,
+          "endSec": 1.26
+        },
+        {
+          "word": "domain,",
+          "startSec": 1.26,
+          "endSec": 1.64
+        },
+        {
+          "word": "nobody",
+          "startSec": 1.94,
+          "endSec": 2.18
+        },
+        {
+          "word": "tells",
+          "startSec": 2.18,
+          "endSec": 2.52
+        },
+        {
+          "word": "you",
+          "startSec": 2.52,
+          "endSec": 2.7
+        },
+        {
+          "word": "why",
+          "startSec": 2.7,
+          "endSec": 2.92
+        },
+        {
+          "word": "a",
+          "startSec": 2.92,
+          "endSec": 3.06
+        },
+        {
+          "word": "15,000-person",
+          "startSec": 3.06,
+          "endSec": 4.22
+        },
+        {
+          "word": "island",
+          "startSec": 4.22,
+          "endSec": 4.5
+        },
+        {
+          "word": "keeps",
+          "startSec": 4.5,
+          "endSec": 4.86
+        },
+        {
+          "word": "most",
+          "startSec": 4.86,
+          "endSec": 5.22
+        },
+        {
+          "word": "of",
+          "startSec": 5.22,
+          "endSec": 5.46
+        },
+        {
+          "word": "its",
+          "startSec": 5.46,
+          "endSec": 5.54
+        },
+        {
+          "word": "$160",
+          "startSec": 5.54,
+          "endSec": 6.36
+        },
+        {
+          "word": "wholesale",
+          "startSec": 6.36,
+          "endSec": 6.42
+        },
+        {
+          "word": "cost.",
+          "startSec": 6.42,
+          "endSec": 7.42
+        },
+        {
+          "word": "You'd",
+          "startSec": 7.84,
+          "endSec": 7.94
+        },
+        {
+          "word": "expect",
+          "startSec": 7.94,
+          "endSec": 8.14
+        },
+        {
+          "word": "registration",
+          "startSec": 8.14,
+          "endSec": 8.46
+        },
+        {
+          "word": "cash",
+          "startSec": 8.46,
+          "endSec": 8.94
+        },
+        {
+          "word": "to",
+          "startSec": 8.94,
+          "endSec": 9.16
+        },
+        {
+          "word": "wire",
+          "startSec": 9.16,
+          "endSec": 9.3
+        },
+        {
+          "word": "straight",
+          "startSec": 9.3,
+          "endSec": 9.66
+        },
+        {
+          "word": "to",
+          "startSec": 9.66,
+          "endSec": 9.8
+        },
+        {
+          "word": "Silicon",
+          "startSec": 9.8,
+          "endSec": 9.96
+        },
+        {
+          "word": "Valley,",
+          "startSec": 9.96,
+          "endSec": 10.36
+        },
+        {
+          "word": "right?",
+          "startSec": 10.62,
+          "endSec": 10.68
+        },
+        {
+          "word": "It",
+          "startSec": 10.98,
+          "endSec": 11.08
+        },
+        {
+          "word": "doesn't.",
+          "startSec": 11.08,
+          "endSec": 11.48
+        },
+        {
+          "word": "Back",
+          "startSec": 11.68,
+          "endSec": 11.8
+        },
+        {
+          "word": "in",
+          "startSec": 11.8,
+          "endSec": 11.98
+        },
+        {
+          "word": "1995,",
+          "startSec": 11.98,
+          "endSec": 12.34
+        },
+        {
+          "word": "early",
+          "startSec": 12.42,
+          "endSec": 13.02
+        },
+        {
+          "word": "internet",
+          "startSec": 13.02,
+          "endSec": 13.24
+        },
+        {
+          "word": "engineers",
+          "startSec": 13.24,
+          "endSec": 13.74
+        },
+        {
+          "word": "handed",
+          "startSec": 13.74,
+          "endSec": 14.16
+        },
+        {
+          "word": "Anguilla,",
+          "startSec": 14.16,
+          "endSec": 14.76
+        },
+        {
+          "word": "a",
+          "startSec": 15.0,
+          "endSec": 15.04
+        },
+        {
+          "word": "flat",
+          "startSec": 15.04,
+          "endSec": 15.3
+        },
+        {
+          "word": "British",
+          "startSec": 15.3,
+          "endSec": 15.64
+        },
+        {
+          "word": "coral",
+          "startSec": 15.64,
+          "endSec": 15.9
+        },
+        {
+          "word": "island",
+          "startSec": 15.9,
+          "endSec": 16.26
+        },
+        {
+          "word": "in",
+          "startSec": 16.26,
+          "endSec": 16.42
+        },
+        {
+          "word": "the",
+          "startSec": 16.42,
+          "endSec": 16.46
+        },
+        {
+          "word": "Caribbean,",
+          "startSec": 16.46,
+          "endSec": 16.68
+        },
+        {
+          "word": "the",
+          "startSec": 17.12,
+          "endSec": 17.18
+        },
+        {
+          "word": "ISO",
+          "startSec": 17.18,
+          "endSec": 17.54
+        },
+        {
+          "word": "country",
+          "startSec": 17.54,
+          "endSec": 17.94
+        },
+        {
+          "word": "code",
+          "startSec": 17.94,
+          "endSec": 18.2
+        },
+        {
+          "word": ".ai",
+          "startSec": 18.2,
+          "endSec": 18.86
+        },
+        {
+          "word": "purely",
+          "startSec": 18.86,
+          "endSec": 19.46
+        },
+        {
+          "word": "off",
+          "startSec": 19.46,
+          "endSec": 19.82
+        },
+        {
+          "word": "its",
+          "startSec": 19.82,
+          "endSec": 19.92
+        },
+        {
+          "word": "name.",
+          "startSec": 19.92,
+          "endSec": 20.12
+        },
+        {
+          "word": "Unlike",
+          "startSec": 21.14,
+          "endSec": 21.18
+        },
+        {
+          "word": "cheap",
+          "startSec": 21.14,
+          "endSec": 21.34
+        },
+        {
+          "word": "one-year",
+          "startSec": 21.34,
+          "endSec": 21.82
+        },
+        {
+          "word": ".com",
+          "startSec": 21.82,
+          "endSec": 22.2
+        },
+        {
+          "word": "renewals,",
+          "startSec": 22.2,
+          "endSec": 22.6
+        },
+        {
+          "word": "Anguilla",
+          "startSec": 22.8,
+          "endSec": 23.1
+        },
+        {
+          "word": "enforces",
+          "startSec": 23.1,
+          "endSec": 23.5
+        },
+        {
+          "word": "a",
+          "startSec": 23.5,
+          "endSec": 23.7
+        },
+        {
+          "word": "mandatory",
+          "startSec": 23.7,
+          "endSec": 23.94
+        },
+        {
+          "word": "two-year",
+          "startSec": 23.94,
+          "endSec": 24.82
+        },
+        {
+          "word": "lease",
+          "startSec": 24.82,
+          "endSec": 25.02
+        },
+        {
+          "word": "upfront.",
+          "startSec": 25.02,
+          "endSec": 25.34
+        },
+        {
+          "word": "Trade",
+          "startSec": 25.9,
+          "endSec": 25.94
+        },
+        {
+          "word": "reports",
+          "startSec": 25.9,
+          "endSec": 26.12
+        },
+        {
+          "word": "say",
+          "startSec": 26.12,
+          "endSec": 26.42
+        },
+        {
+          "word": "the",
+          "startSec": 26.42,
+          "endSec": 26.52
+        },
+        {
+          "word": "island",
+          "startSec": 26.52,
+          "endSec": 26.78
+        },
+        {
+          "word": "keeps",
+          "startSec": 26.78,
+          "endSec": 27.02
+        },
+        {
+          "word": "roughly",
+          "startSec": 27.02,
+          "endSec": 27.3
+        },
+        {
+          "word": "90%",
+          "startSec": 27.3,
+          "endSec": 27.72
+        },
+        {
+          "word": "of",
+          "startSec": 27.72,
+          "endSec": 28.48
+        },
+        {
+          "word": "those",
+          "startSec": 28.48,
+          "endSec": 28.62
+        },
+        {
+          "word": "wholesale",
+          "startSec": 28.62,
+          "endSec": 28.82
+        },
+        {
+          "word": "fees",
+          "startSec": 28.82,
+          "endSec": 29.2
+        },
+        {
+          "word": "under",
+          "startSec": 29.2,
+          "endSec": 29.4
+        },
+        {
+          "word": "its",
+          "startSec": 29.4,
+          "endSec": 29.52
+        },
+        {
+          "word": "registry",
+          "startSec": 29.52,
+          "endSec": 29.66
+        },
+        {
+          "word": "contract.",
+          "startSec": 29.66,
+          "endSec": 30.08
+        },
+        {
+          "word": "Once",
+          "startSec": 30.62,
+          "endSec": 30.76
+        },
+        {
+          "word": "ChatGPT",
+          "startSec": 30.76,
+          "endSec": 31.44
+        },
+        {
+          "word": "ignited",
+          "startSec": 31.44,
+          "endSec": 31.74
+        },
+        {
+          "word": "the",
+          "startSec": 31.74,
+          "endSec": 32.08
+        },
+        {
+          "word": "global",
+          "startSec": 32.08,
+          "endSec": 32.22
+        },
+        {
+          "word": "AI",
+          "startSec": 32.22,
+          "endSec": 32.5
+        },
+        {
+          "word": "rush,",
+          "startSec": 32.5,
+          "endSec": 32.8
+        },
+        {
+          "word": "active",
+          "startSec": 33.04,
+          "endSec": 33.26
+        },
+        {
+          "word": "registrations",
+          "startSec": 33.26,
+          "endSec": 33.7
+        },
+        {
+          "word": "exploded",
+          "startSec": 33.7,
+          "endSec": 34.3
+        },
+        {
+          "word": "past",
+          "startSec": 34.3,
+          "endSec": 34.82
+        },
+        {
+          "word": "a",
+          "startSec": 34.82,
+          "endSec": 34.98
+        },
+        {
+          "word": "million",
+          "startSec": 34.98,
+          "endSec": 35.24
+        },
+        {
+          "word": "sites!",
+          "startSec": 35.24,
+          "endSec": 35.62
+        },
+        {
+          "word": "Official",
+          "startSec": 36.52,
+          "endSec": 36.72
+        },
+        {
+          "word": "Ministry",
+          "startSec": 36.72,
+          "endSec": 37.0
+        },
+        {
+          "word": "of",
+          "startSec": 37.0,
+          "endSec": 37.28
+        },
+        {
+          "word": "Finance",
+          "startSec": 37.28,
+          "endSec": 37.5
+        },
+        {
+          "word": "data",
+          "startSec": 37.5,
+          "endSec": 37.76
+        },
+        {
+          "word": "shows",
+          "startSec": 37.76,
+          "endSec": 38.08
+        },
+        {
+          "word": "dot-AI",
+          "startSec": 38.08,
+          "endSec": 38.64
+        },
+        {
+          "word": "pulled",
+          "startSec": 38.64,
+          "endSec": 39.0
+        },
+        {
+          "word": "in",
+          "startSec": 39.0,
+          "endSec": 39.16
+        },
+        {
+          "word": "$85",
+          "startSec": 39.16,
+          "endSec": 39.5
+        },
+        {
+          "word": "million",
+          "startSec": 39.5,
+          "endSec": 40.2
+        },
+        {
+          "word": "in",
+          "startSec": 40.2,
+          "endSec": 40.84
+        },
+        {
+          "word": "2025",
+          "startSec": 40.84,
+          "endSec": 41.34
+        },
+        {
+          "word": "and",
+          "startSec": 41.34,
+          "endSec": 41.74
+        },
+        {
+          "word": "is",
+          "startSec": 41.74,
+          "endSec": 41.84
+        },
+        {
+          "word": "budgeted",
+          "startSec": 41.84,
+          "endSec": 42.28
+        },
+        {
+          "word": "to",
+          "startSec": 42.28,
+          "endSec": 42.38
+        },
+        {
+          "word": "fund",
+          "startSec": 42.38,
+          "endSec": 42.58
+        },
+        {
+          "word": "over",
+          "startSec": 42.58,
+          "endSec": 42.84
+        },
+        {
+          "word": "half",
+          "startSec": 42.84,
+          "endSec": 43.2
+        },
+        {
+          "word": "the",
+          "startSec": 43.2,
+          "endSec": 43.38
+        },
+        {
+          "word": "government's",
+          "startSec": 43.38,
+          "endSec": 43.7
+        },
+        {
+          "word": "revenue,",
+          "startSec": 43.7,
+          "endSec": 43.96
+        },
+        {
+          "word": "turning",
+          "startSec": 44.26,
+          "endSec": 44.44
+        },
+        {
+          "word": "a",
+          "startSec": 44.44,
+          "endSec": 44.6
+        },
+        {
+          "word": "tiny",
+          "startSec": 44.6,
+          "endSec": 44.84
+        },
+        {
+          "word": "Caribbean",
+          "startSec": 44.84,
+          "endSec": 45.12
+        },
+        {
+          "word": "territory",
+          "startSec": 45.12,
+          "endSec": 45.64
+        },
+        {
+          "word": "into",
+          "startSec": 45.64,
+          "endSec": 46.12
+        },
+        {
+          "word": "a",
+          "startSec": 46.12,
+          "endSec": 46.24
+        },
+        {
+          "word": "global",
+          "startSec": 46.24,
+          "endSec": 46.56
+        },
+        {
+          "word": "tollbooth",
+          "startSec": 46.56,
+          "endSec": 47.146
+        },
+        {
+          "word": "\u2014",
+          "startSec": 47.146,
+          "endSec": 47.42
+        },
+        {
+          "word": "even",
+          "startSec": 47.42,
+          "endSec": 47.56
+        },
+        {
+          "word": "though",
+          "startSec": 47.56,
+          "endSec": 47.74
+        }
+      ]
+    },
+    {
+      "id": "short2",
+      "compId": "Ep25Short2Vertical",
+      "title": "Why .ai Made Millions While .io Paid Its Island $0",
+      "voSrc": "audio/ep25/vertical/ep25_short2_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "voDurationSec": 48.46,
+      "wpm": 179.6,
+      "durationFrames": 1477,
+      "durationSec": 49.233,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.3,
+      "maxBeatSec": 19.03,
+      "pauseWindowsSec": [
+        [
+          26.34,
+          26.86
+        ],
+        [
+          42.2,
+          42.7
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 240,
+          "durationFrames": 240,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 80
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 80,
+              "durationFrames": 80
+            },
+            {
+              "id": "b01_hook_s03",
+              "startFrame": 160,
+              "durationFrames": 80
+            }
+          ]
+        },
+        {
+          "id": "b02_io_zero_trap",
+          "role": "io_zero_trap",
+          "startFrame": 240,
+          "endFrame": 811,
+          "durationFrames": 571,
+          "subBeats": [
+            {
+              "id": "b02_io_zero_trap_s01",
+              "startFrame": 0,
+              "durationFrames": 82
+            },
+            {
+              "id": "b02_io_zero_trap_s02",
+              "startFrame": 82,
+              "durationFrames": 81
+            },
+            {
+              "id": "b02_io_zero_trap_s03",
+              "startFrame": 163,
+              "durationFrames": 82
+            },
+            {
+              "id": "b02_io_zero_trap_s04",
+              "startFrame": 245,
+              "durationFrames": 81
+            },
+            {
+              "id": "b02_io_zero_trap_s05",
+              "startFrame": 326,
+              "durationFrames": 82
+            },
+            {
+              "id": "b02_io_zero_trap_s06",
+              "startFrame": 408,
+              "durationFrames": 81
+            },
+            {
+              "id": "b02_io_zero_trap_s07",
+              "startFrame": 489,
+              "durationFrames": 82
+            }
+          ]
+        },
+        {
+          "id": "b03_tv_vs_ai_contrast",
+          "role": "tv_vs_ai_contrast",
+          "startFrame": 811,
+          "endFrame": 1286,
+          "durationFrames": 475,
+          "subBeats": [
+            {
+              "id": "b03_tv_vs_ai_contrast_s01",
+              "startFrame": 0,
+              "durationFrames": 79
+            },
+            {
+              "id": "b03_tv_vs_ai_contrast_s02",
+              "startFrame": 79,
+              "durationFrames": 79
+            },
+            {
+              "id": "b03_tv_vs_ai_contrast_s03",
+              "startFrame": 158,
+              "durationFrames": 80
+            },
+            {
+              "id": "b03_tv_vs_ai_contrast_s04",
+              "startFrame": 238,
+              "durationFrames": 85
+            },
+            {
+              "id": "b03_tv_vs_ai_contrast_s05",
+              "startFrame": 323,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_tv_vs_ai_contrast_s06",
+              "startFrame": 398,
+              "durationFrames": 77
+            }
+          ]
+        },
+        {
+          "id": "b04_contract_loop",
+          "role": "contract_loop",
+          "startFrame": 1286,
+          "endFrame": 1477,
+          "durationFrames": 191,
+          "subBeats": [
+            {
+              "id": "b04_contract_loop_s01",
+              "startFrame": 0,
+              "durationFrames": 96
+            },
+            {
+              "id": "b04_contract_loop_s02",
+              "startFrame": 96,
+              "durationFrames": 95
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Your",
+          "startSec": 0.0,
+          "endSec": 0.1
+        },
+        {
+          "word": "registrar",
+          "startSec": 0.1,
+          "endSec": 0.58
+        },
+        {
+          "word": "pays",
+          "startSec": 0.58,
+          "endSec": 0.76
+        },
+        {
+          "word": "$50",
+          "startSec": 0.76,
+          "endSec": 1.2
+        },
+        {
+          "word": "wholesale",
+          "startSec": 1.2,
+          "endSec": 1.66
+        },
+        {
+          "word": "for",
+          "startSec": 1.66,
+          "endSec": 2.02
+        },
+        {
+          "word": ".io,",
+          "startSec": 2.02,
+          "endSec": 2.48
+        },
+        {
+          "word": "yet",
+          "startSec": 2.68,
+          "endSec": 2.84
+        },
+        {
+          "word": "nobody",
+          "startSec": 2.84,
+          "endSec": 3.06
+        },
+        {
+          "word": "explains",
+          "startSec": 3.06,
+          "endSec": 3.48
+        },
+        {
+          "word": "why",
+          "startSec": 3.48,
+          "endSec": 3.78
+        },
+        {
+          "word": "a",
+          "startSec": 3.78,
+          "endSec": 3.88
+        },
+        {
+          "word": "1997",
+          "startSec": 3.88,
+          "endSec": 4.42
+        },
+        {
+          "word": "deal",
+          "startSec": 4.42,
+          "endSec": 5.14
+        },
+        {
+          "word": "means",
+          "startSec": 5.14,
+          "endSec": 5.38
+        },
+        {
+          "word": "its",
+          "startSec": 5.38,
+          "endSec": 5.6
+        },
+        {
+          "word": "island",
+          "startSec": 5.6,
+          "endSec": 5.96
+        },
+        {
+          "word": "territory",
+          "startSec": 5.96,
+          "endSec": 6.54
+        },
+        {
+          "word": "never",
+          "startSec": 6.54,
+          "endSec": 6.88
+        },
+        {
+          "word": "sees",
+          "startSec": 6.88,
+          "endSec": 7.1
+        },
+        {
+          "word": "1%.",
+          "startSec": 7.1,
+          "endSec": 8.0
+        },
+        {
+          "word": "You",
+          "startSec": 8.0,
+          "endSec": 8.2
+        },
+        {
+          "word": "spot",
+          "startSec": 8.2,
+          "endSec": 8.38
+        },
+        {
+          "word": ".io",
+          "startSec": 8.38,
+          "endSec": 8.9
+        },
+        {
+          "word": "on",
+          "startSec": 8.9,
+          "endSec": 9.08
+        },
+        {
+          "word": "tech",
+          "startSec": 9.08,
+          "endSec": 9.24
+        },
+        {
+          "word": "startups",
+          "startSec": 9.24,
+          "endSec": 9.46
+        },
+        {
+          "word": "and",
+          "startSec": 9.46,
+          "endSec": 9.82
+        },
+        {
+          "word": "coding",
+          "startSec": 9.82,
+          "endSec": 9.96
+        },
+        {
+          "word": "apps",
+          "startSec": 9.96,
+          "endSec": 10.22
+        },
+        {
+          "word": "everywhere",
+          "startSec": 10.22,
+          "endSec": 10.66
+        },
+        {
+          "word": "because",
+          "startSec": 10.66,
+          "endSec": 11.1
+        },
+        {
+          "word": "founders",
+          "startSec": 11.1,
+          "endSec": 11.56
+        },
+        {
+          "word": "love",
+          "startSec": 11.56,
+          "endSec": 11.88
+        },
+        {
+          "word": "the",
+          "startSec": 11.88,
+          "endSec": 12.14
+        },
+        {
+          "word": "input-output",
+          "startSec": 12.14,
+          "endSec": 12.94
+        },
+        {
+          "word": "nod.",
+          "startSec": 12.94,
+          "endSec": 13.2
+        },
+        {
+          "word": "Yet",
+          "startSec": 13.6,
+          "endSec": 13.8
+        },
+        {
+          "word": ".io",
+          "startSec": 13.8,
+          "endSec": 14.52
+        },
+        {
+          "word": "is",
+          "startSec": 14.52,
+          "endSec": 14.86
+        },
+        {
+          "word": "actually",
+          "startSec": 14.86,
+          "endSec": 15.3
+        },
+        {
+          "word": "the",
+          "startSec": 15.3,
+          "endSec": 15.46
+        },
+        {
+          "word": "ISO",
+          "startSec": 15.46,
+          "endSec": 15.76
+        },
+        {
+          "word": "country",
+          "startSec": 15.76,
+          "endSec": 16.14
+        },
+        {
+          "word": "code",
+          "startSec": 16.14,
+          "endSec": 16.42
+        },
+        {
+          "word": "for",
+          "startSec": 16.42,
+          "endSec": 16.6
+        },
+        {
+          "word": "the",
+          "startSec": 16.6,
+          "endSec": 16.7
+        },
+        {
+          "word": "British",
+          "startSec": 16.7,
+          "endSec": 16.98
+        },
+        {
+          "word": "Indian",
+          "startSec": 16.98,
+          "endSec": 17.24
+        },
+        {
+          "word": "Ocean",
+          "startSec": 17.24,
+          "endSec": 17.58
+        },
+        {
+          "word": "Territory.",
+          "startSec": 17.58,
+          "endSec": 17.96
+        },
+        {
+          "word": "A",
+          "startSec": 18.38,
+          "endSec": 18.44
+        },
+        {
+          "word": "private",
+          "startSec": 18.44,
+          "endSec": 18.62
+        },
+        {
+          "word": "British",
+          "startSec": 18.62,
+          "endSec": 18.92
+        },
+        {
+          "word": "firm",
+          "startSec": 18.92,
+          "endSec": 19.12
+        },
+        {
+          "word": "took",
+          "startSec": 19.12,
+          "endSec": 19.36
+        },
+        {
+          "word": "over",
+          "startSec": 19.36,
+          "endSec": 19.6
+        },
+        {
+          "word": "operations",
+          "startSec": 19.6,
+          "endSec": 19.98
+        },
+        {
+          "word": "back",
+          "startSec": 19.98,
+          "endSec": 20.3
+        },
+        {
+          "word": "then",
+          "startSec": 20.3,
+          "endSec": 20.54
+        },
+        {
+          "word": "and",
+          "startSec": 20.54,
+          "endSec": 20.98
+        },
+        {
+          "word": "later",
+          "startSec": 20.98,
+          "endSec": 21.2
+        },
+        {
+          "word": "sold",
+          "startSec": 21.2,
+          "endSec": 21.44
+        },
+        {
+          "word": "for",
+          "startSec": 21.44,
+          "endSec": 21.6
+        },
+        {
+          "word": "tens",
+          "startSec": 21.6,
+          "endSec": 21.92
+        },
+        {
+          "word": "of",
+          "startSec": 21.92,
+          "endSec": 22.18
+        },
+        {
+          "word": "millions.",
+          "startSec": 22.18,
+          "endSec": 22.4
+        },
+        {
+          "word": "The",
+          "startSec": 22.94,
+          "endSec": 22.98
+        },
+        {
+          "word": "UK",
+          "startSec": 22.96,
+          "endSec": 23.1
+        },
+        {
+          "word": "Foreign",
+          "startSec": 23.1,
+          "endSec": 23.34
+        },
+        {
+          "word": "Office",
+          "startSec": 23.34,
+          "endSec": 23.6
+        },
+        {
+          "word": "confirmed",
+          "startSec": 23.6,
+          "endSec": 23.82
+        },
+        {
+          "word": "zero",
+          "startSec": 23.82,
+          "endSec": 24.4
+        },
+        {
+          "word": "royalties",
+          "startSec": 24.4,
+          "endSec": 24.9
+        },
+        {
+          "word": "reach",
+          "startSec": 24.9,
+          "endSec": 25.3
+        },
+        {
+          "word": "the",
+          "startSec": 25.3,
+          "endSec": 25.48
+        },
+        {
+          "word": "territory's",
+          "startSec": 25.48,
+          "endSec": 25.86
+        },
+        {
+          "word": "government.",
+          "startSec": 25.86,
+          "endSec": 26.16
+        },
+        {
+          "word": "Even",
+          "startSec": 27.04,
+          "endSec": 27.2
+        },
+        {
+          "word": "Tuvalu",
+          "startSec": 27.2,
+          "endSec": 27.64
+        },
+        {
+          "word": "got",
+          "startSec": 27.64,
+          "endSec": 27.86
+        },
+        {
+          "word": "trapped",
+          "startSec": 27.86,
+          "endSec": 28.0
+        },
+        {
+          "word": "for",
+          "startSec": 28.0,
+          "endSec": 28.26
+        },
+        {
+          "word": "years,",
+          "startSec": 28.26,
+          "endSec": 28.48
+        },
+        {
+          "word": "leasing",
+          "startSec": 28.48,
+          "endSec": 28.88
+        },
+        {
+          "word": ".tv",
+          "startSec": 28.88,
+          "endSec": 29.54
+        },
+        {
+          "word": "on",
+          "startSec": 29.54,
+          "endSec": 29.78
+        },
+        {
+          "word": "fixed",
+          "startSec": 29.78,
+          "endSec": 30.16
+        },
+        {
+          "word": "flat-fee",
+          "startSec": 30.16,
+          "endSec": 30.74
+        },
+        {
+          "word": "deals",
+          "startSec": 30.74,
+          "endSec": 31.02
+        },
+        {
+          "word": "capped",
+          "startSec": 31.02,
+          "endSec": 31.32
+        },
+        {
+          "word": "at",
+          "startSec": 31.32,
+          "endSec": 31.56
+        },
+        {
+          "word": "$5",
+          "startSec": 31.56,
+          "endSec": 31.9
+        },
+        {
+          "word": "million",
+          "startSec": 31.9,
+          "endSec": 32.16
+        },
+        {
+          "word": "a",
+          "startSec": 32.16,
+          "endSec": 32.58
+        },
+        {
+          "word": "year",
+          "startSec": 32.58,
+          "endSec": 32.74
+        },
+        {
+          "word": "while",
+          "startSec": 32.74,
+          "endSec": 33.1
+        },
+        {
+          "word": "Twitch",
+          "startSec": 33.1,
+          "endSec": 33.28
+        },
+        {
+          "word": "exploded.",
+          "startSec": 33.28,
+          "endSec": 33.92
+        },
+        {
+          "word": "Anguilla",
+          "startSec": 33.92,
+          "endSec": 34.86
+        },
+        {
+          "word": "refused",
+          "startSec": 34.86,
+          "endSec": 35.1
+        },
+        {
+          "word": "a",
+          "startSec": 35.1,
+          "endSec": 35.28
+        },
+        {
+          "word": "flat-fee",
+          "startSec": 35.28,
+          "endSec": 35.6
+        },
+        {
+          "word": "ceiling",
+          "startSec": 35.6,
+          "endSec": 35.82
+        },
+        {
+          "word": "on",
+          "startSec": 35.82,
+          "endSec": 36.04
+        },
+        {
+          "word": ".ai,",
+          "startSec": 36.04,
+          "endSec": 36.44
+        },
+        {
+          "word": "kept",
+          "startSec": 36.86,
+          "endSec": 37.04
+        },
+        {
+          "word": "sovereign",
+          "startSec": 37.04,
+          "endSec": 37.38
+        },
+        {
+          "word": "ownership,",
+          "startSec": 37.38,
+          "endSec": 37.8
+        },
+        {
+          "word": "and",
+          "startSec": 37.8,
+          "endSec": 38.14
+        },
+        {
+          "word": "signed",
+          "startSec": 38.14,
+          "endSec": 38.32
+        },
+        {
+          "word": "a",
+          "startSec": 38.32,
+          "endSec": 38.48
+        },
+        {
+          "word": "revenue",
+          "startSec": 38.48,
+          "endSec": 38.78
+        },
+        {
+          "word": "share",
+          "startSec": 38.78,
+          "endSec": 39.06
+        },
+        {
+          "word": "instead",
+          "startSec": 39.06,
+          "endSec": 39.32
+        },
+        {
+          "word": "\u2014",
+          "startSec": 39.32,
+          "endSec": 39.7
+        },
+        {
+          "word": "pulling",
+          "startSec": 39.7,
+          "endSec": 39.9
+        },
+        {
+          "word": "in",
+          "startSec": 39.9,
+          "endSec": 40.08
+        },
+        {
+          "word": "$85",
+          "startSec": 40.08,
+          "endSec": 40.58
+        },
+        {
+          "word": "million",
+          "startSec": 40.58,
+          "endSec": 40.84
+        },
+        {
+          "word": "in",
+          "startSec": 40.84,
+          "endSec": 41.42
+        },
+        {
+          "word": "one",
+          "startSec": 41.42,
+          "endSec": 41.68
+        },
+        {
+          "word": "year!",
+          "startSec": 41.68,
+          "endSec": 42.02
+        },
+        {
+          "word": "Alphabet",
+          "startSec": 42.88,
+          "endSec": 43.08
+        },
+        {
+          "word": "luck",
+          "startSec": 43.08,
+          "endSec": 43.36
+        },
+        {
+          "word": "only",
+          "startSec": 43.36,
+          "endSec": 43.72
+        },
+        {
+          "word": "opens",
+          "startSec": 43.72,
+          "endSec": 44.08
+        },
+        {
+          "word": "the",
+          "startSec": 44.08,
+          "endSec": 44.26
+        },
+        {
+          "word": "door,",
+          "startSec": 44.26,
+          "endSec": 44.44
+        },
+        {
+          "word": "because",
+          "startSec": 44.44,
+          "endSec": 44.76
+        },
+        {
+          "word": "your",
+          "startSec": 44.76,
+          "endSec": 45.04
+        },
+        {
+          "word": "contract",
+          "startSec": 45.04,
+          "endSec": 45.42
+        },
+        {
+          "word": "decides",
+          "startSec": 45.42,
+          "endSec": 45.78
+        },
+        {
+          "word": "who",
+          "startSec": 45.78,
+          "endSec": 46.08
+        },
+        {
+          "word": "gets",
+          "startSec": 46.08,
+          "endSec": 46.22
+        },
+        {
+          "word": "paid",
+          "startSec": 46.22,
+          "endSec": 46.5
+        },
+        {
+          "word": "\u2014",
+          "startSec": 46.5,
+          "endSec": 46.88
+        },
+        {
+          "word": "which",
+          "startSec": 46.88,
+          "endSec": 47.0
+        },
+        {
+          "word": "makes",
+          "startSec": 47.0,
+          "endSec": 47.36
+        },
+        {
+          "word": "it",
+          "startSec": 47.36,
+          "endSec": 47.54
+        },
+        {
+          "word": "wild",
+          "startSec": 47.54,
+          "endSec": 47.84
+        },
+        {
+          "word": "that",
+          "startSec": 47.84,
+          "endSec": 48.18
+        }
+      ]
+    }
+  ]
+}

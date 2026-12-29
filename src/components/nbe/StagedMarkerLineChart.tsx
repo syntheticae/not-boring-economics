@@ -186,7 +186,7 @@ export const StagedMarkerLineChart: React.FC<StagedMarkerLineChartProps> = ({
                 fontFamily={NBE_FONTS.mono}
                 fontSize={16}
                 fontWeight={700}
-                fill={pal.muted}
+                fill={isDark ? "#E5E2DA" : pal.muted}
               >
                 {pt.label}
               </text>
@@ -195,7 +195,7 @@ export const StagedMarkerLineChart: React.FC<StagedMarkerLineChartProps> = ({
         })}
 
         {series.map((s, sIdx) => {
-          const col = s.isRed ? (surface === "crimson" ? "#FFFFFF" : NBE_COLORS.red) : pal.text;
+          const col = s.isRed ? (surface === "crimson" ? "#FFFFFF" : surface === "ink" ? "#FF625B" : NBE_COLORS.red) : pal.text;
           const lineD = s.points
             .map((pt, i) => `${i === 0 ? "M" : "L"} ${toX(i, s.points.length).toFixed(1)} ${toY(pt.value).toFixed(1)}`)
             .join(" ");

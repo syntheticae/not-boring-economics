@@ -422,7 +422,7 @@ const MiniChartItem: React.FC<{ chart: DioramaMiniChartCue; localFrame: number; 
             <div key={bar.label}>
               <div style={{ display: "flex", justifyContent: "space-between", marginBottom: 3 }}>
                 <span style={{ fontFamily: NBE_FONTS.body, fontSize: 14, fontWeight: 600, color: fg }}>{bar.label}</span>
-                <span style={{ fontFamily: NBE_FONTS.mono, fontSize: 14, fontWeight: 800, color: bar.isRed ? (isPaper ? NBE_COLORS.red : "#FF5A52") : fg }}>
+                <span style={{ fontFamily: NBE_FONTS.mono, fontSize: 14, fontWeight: 800, color: bar.isRed ? (isPaper ? NBE_COLORS.red : "#FF756E") : fg }}>
                   {bar.displayValue}
                 </span>
               </div>
