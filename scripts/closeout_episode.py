@@ -633,7 +633,7 @@ def cmd_finalize(args: argparse.Namespace) -> dict[str, Any]:
             dispatched_vault = True
 
         if (BRAIN_DIR / ".git").exists():
-            run_cmd(["git", "-C", str(BRAIN_DIR), "pull", "--rebase", "origin", "main"])
+            run_cmd(["git", "-C", str(BRAIN_DIR), "pull", "--rebase", "--autostash", "origin", "main"])
             (BRAIN_DIR / "episodes").mkdir(parents=True, exist_ok=True)
             (BRAIN_DIR / "data").mkdir(parents=True, exist_ok=True)
             shutil.copy2(meta_path, BRAIN_DIR / "episodes" / f"{ep_cap}_Metadata.json")
