@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep27",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep27",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep27",
+  "assetName": "ep27_broll_vault.tar.gz",
+  "archiveBytes": 39105704,
+  "archiveSha256": "0e46093ac535878bfba535c30233c8333b1e98dc8175f7f862fc72f01645a71f",
+  "rawTotalBytes": 39117374,
+  "clipCount": 16,
+  "archivedUtc": "2026-12-29T12:01:44Z",
+  "restoreCommand": "py scripts/archive_episode_media.py restore --episode ep27",
+  "files": [
+    {
+      "name": "broll_01_harbor_wharf.mp4",
+      "bytes": 2549637,
+      "sha256": "38d36fe23acedb13463e90077c9daccc86bde1e281775a6dc2694249da54d033"
+    },
+    {
+      "name": "broll_02_lighthouse_island.mp4",
+      "bytes": 1265791,
+      "sha256": "0e3462900b0f9926b80aeb054077bd3ed1ae51af2f2f0ff75e3312a52e728ee4"
+    },
+    {
+      "name": "broll_03_rocky_coast_waves.mp4",
+      "bytes": 4602451,
+      "sha256": "6813cdc35255b36e62aa4923e0c68df8990030ed6d64a91ba58cbe8e8d1b4816"
+    },
+    {
+      "name": "broll_04_lobster_plate.mp4",
+      "bytes": 1079741,
+      "sha256": "0c869ad17bdb85ab1272e158a0fd71330bf0fb99f43c9541bd465a219f7582fa"
+    },
+    {
+      "name": "broll_05_fishing_net_aerial.mp4",
+      "bytes": 775146,
+      "sha256": "8489e25fd599c3c67a57e9d9ffa688d31af059caa7572ce0477b20b4e7af110f"
+    },
+    {
+      "name": "broll_06_trawler_ocean.mp4",
+      "bytes": 4992367,
+      "sha256": "7a864971624f130dd73f82079f07e95e4982de9cefc9142203be85506886db67"
+    },
+    {
+      "name": "broll_07_cash_count.mp4",
+      "bytes": 1502564,
+      "sha256": "75bf2af7938fd26686cc85329e2bb0a62a07f87d57d44e562b7f1bdf0cee866c"
+    },
+    {
+      "name": "broll_08_granite_shore.mp4",
+      "bytes": 5763404,
+      "sha256": "1af289deb98e8de4b62ad98380f4df4e2d833128c1ea169f18f93264d3715362"
+    },
+    {
+      "name": "broll_09_wooden_pier.mp4",
+      "bytes": 3671667,
+      "sha256": "6c3c0bdb7b8731dff8855e92496095f6b115d2c1d94868ba92f0a2554b19a54e"
+    },
+    {
+      "name": "broll_10_overfishing_net.mp4",
+      "bytes": 1017164,
+      "sha256": "7bbcedd1b2fbf4e8a91e9f51488b377d9c203da7ef228badb6d7d006198b60a6"
+    },
+    {
+      "name": "broll_11_coastal_bay.mp4",
+      "bytes": 886813,
+      "sha256": "ef25b679409b71c65fcafd2f879408b9114062b5d3ea5d719561eab4589642e9"
+    },
+    {
+      "name": "broll_12_wooden_skiff.mp4",
+      "bytes": 1951609,
+      "sha256": "d679e0b1b7ffbd58e54694b9c98298335ce3f759a54dbb8b0f3e9695b2493430"
+    },
+    {
+      "name": "broll_13_seafood_ice.mp4",
+      "bytes": 2566561,
+      "sha256": "ca8b1f64265a4302c783b8ee48332d1562c696d8ec5a793f5f868ed020a7746e"
+    },
+    {
+      "name": "broll_14_us_capitol.mp4",
+      "bytes": 4003135,
+      "sha256": "9acdb447f9e3591de56da924b69f3e62d8a1d83e976b1b791bf4fe81cddde377"
+    },
+    {
+      "name": "broll_15_legislature_hall.mp4",
+      "bytes": 1250098,
+      "sha256": "ece65cd65212529f8629cf3393c74ebd685a9f4e23dd2937b87b86efd3ef5a32"
+    },
+    {
+      "name": "broll_16_coastal_headland.mp4",
+      "bytes": 1239226,
+      "sha256": "3f0b526111140029cf649f816695a24af00decb77f5ac7a2d124b3f2a33f9ffe"
+    }
+  ]
+}

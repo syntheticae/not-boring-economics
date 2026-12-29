@@ -3237,6 +3237,15 @@
         },
         "topBottleneck": "stills_qa (58.6m across Gate B R1->R2 3D arrow & z-depth-sandwich fixes + 2 fast delta rebuilds) and script_vo (36.7m incl. 4K Pixabay cropdetect timeout before switching to fast single-pass CRF 27 trim)",
         "upgradeApplied": "Validated v5.4 parallel DAG on Track 2 Wild Money & History: Gate A R2 93/100 (SIGNAL_RED minDeltaE=79.27), Gate S R2 94/100 (9/9 zero-resynth Puck VO w/ 0.1 WPM spread & Monhegan/Matinicus/Acheson/Ostrom overrides), Gate B R2 96/100 TIED ALL-TIME RECORD, pre-dispatch PROMOTE of CommonsTerritoryBoard.tsx -> src/components/nbe/ + 3 cutouts hoisted to public/media/nbe/."
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 37.31,
+        "archiveMb": 37.29,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep27",
+        "archiveSha256": "0e46093ac535878bfba535c30233c8333b1e98dc8175f7f862fc72f01645a71f",
+        "archivedUtc": "2026-12-29T12:01:44Z"
       }
     }
   ],
