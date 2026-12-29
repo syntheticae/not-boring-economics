@@ -1,0 +1,1648 @@
+{
+  "episode": "ep26",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep26Short1Vertical",
+      "title": "Why Starbucks Holds More Deposits Than 85% of U.S. Banks",
+      "voSrc": "audio/ep26/vertical/ep26_short1_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "voDurationSec": 47.471,
+      "wpm": 179.5,
+      "durationFrames": 1447,
+      "durationSec": 48.233,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.28,
+      "maxBeatSec": 16.97,
+      "pauseWindowsSec": [
+        [
+          24.67,
+          25.19
+        ],
+        [
+          41.71,
+          42.21
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 296,
+          "durationFrames": 296,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 99
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 99,
+              "durationFrames": 98
+            },
+            {
+              "id": "b01_hook_s03",
+              "startFrame": 197,
+              "durationFrames": 99
+            }
+          ]
+        },
+        {
+          "id": "b02_balance_sheet_proof",
+          "role": "balance_sheet_proof",
+          "startFrame": 296,
+          "endFrame": 764,
+          "durationFrames": 468,
+          "subBeats": [
+            {
+              "id": "b02_balance_sheet_proof_s01",
+              "startFrame": 0,
+              "durationFrames": 78
+            },
+            {
+              "id": "b02_balance_sheet_proof_s02",
+              "startFrame": 78,
+              "durationFrames": 78
+            },
+            {
+              "id": "b02_balance_sheet_proof_s03",
+              "startFrame": 156,
+              "durationFrames": 78
+            },
+            {
+              "id": "b02_balance_sheet_proof_s04",
+              "startFrame": 234,
+              "durationFrames": 78
+            },
+            {
+              "id": "b02_balance_sheet_proof_s05",
+              "startFrame": 312,
+              "durationFrames": 78
+            },
+            {
+              "id": "b02_balance_sheet_proof_s06",
+              "startFrame": 390,
+              "durationFrames": 78
+            }
+          ]
+        },
+        {
+          "id": "b03_fdic_shock",
+          "role": "fdic_shock",
+          "startFrame": 764,
+          "endFrame": 1273,
+          "durationFrames": 509,
+          "subBeats": [
+            {
+              "id": "b03_fdic_shock_s01",
+              "startFrame": 0,
+              "durationFrames": 85
+            },
+            {
+              "id": "b03_fdic_shock_s02",
+              "startFrame": 85,
+              "durationFrames": 85
+            },
+            {
+              "id": "b03_fdic_shock_s03",
+              "startFrame": 170,
+              "durationFrames": 105
+            },
+            {
+              "id": "b03_fdic_shock_s04",
+              "startFrame": 275,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_fdic_shock_s05",
+              "startFrame": 350,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_fdic_shock_s06",
+              "startFrame": 425,
+              "durationFrames": 84
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_turn",
+          "role": "loop_turn",
+          "startFrame": 1273,
+          "endFrame": 1447,
+          "durationFrames": 174,
+          "subBeats": [
+            {
+              "id": "b04_loop_turn_s01",
+              "startFrame": 0,
+              "durationFrames": 87
+            },
+            {
+              "id": "b04_loop_turn_s02",
+              "startFrame": 87,
+              "durationFrames": 87
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Most",
+          "startSec": 0.0,
+          "endSec": 0.2
+        },
+        {
+          "word": "American",
+          "startSec": 0.2,
+          "endSec": 0.36
+        },
+        {
+          "word": "banks",
+          "startSec": 0.36,
+          "endSec": 0.86
+        },
+        {
+          "word": "pay",
+          "startSec": 0.86,
+          "endSec": 1.1
+        },
+        {
+          "word": "dearly",
+          "startSec": 1.1,
+          "endSec": 1.44
+        },
+        {
+          "word": "for",
+          "startSec": 1.44,
+          "endSec": 1.86
+        },
+        {
+          "word": "customer",
+          "startSec": 1.86,
+          "endSec": 2.06
+        },
+        {
+          "word": "deposits,",
+          "startSec": 2.06,
+          "endSec": 2.44
+        },
+        {
+          "word": "yet",
+          "startSec": 3.06,
+          "endSec": 3.16
+        },
+        {
+          "word": "Starbucks",
+          "startSec": 3.16,
+          "endSec": 3.46
+        },
+        {
+          "word": "holds",
+          "startSec": 3.46,
+          "endSec": 3.86
+        },
+        {
+          "word": "$1.7",
+          "startSec": 3.86,
+          "endSec": 4.7
+        },
+        {
+          "word": "billion",
+          "startSec": 4.7,
+          "endSec": 5.18
+        },
+        {
+          "word": "of",
+          "startSec": 5.18,
+          "endSec": 5.72
+        },
+        {
+          "word": "your",
+          "startSec": 5.72,
+          "endSec": 5.88
+        },
+        {
+          "word": "cash",
+          "startSec": 5.88,
+          "endSec": 6.14
+        },
+        {
+          "word": "at",
+          "startSec": 6.14,
+          "endSec": 6.42
+        },
+        {
+          "word": "0%",
+          "startSec": 6.42,
+          "endSec": 6.86
+        },
+        {
+          "word": "interest",
+          "startSec": 7.22,
+          "endSec": 7.64
+        },
+        {
+          "word": "without",
+          "startSec": 7.64,
+          "endSec": 8.2
+        },
+        {
+          "word": "FDIC",
+          "startSec": 8.2,
+          "endSec": 8.92
+        },
+        {
+          "word": "insurance.",
+          "startSec": 8.92,
+          "endSec": 9.36
+        },
+        {
+          "word": "That",
+          "startSec": 9.86,
+          "endSec": 9.94
+        },
+        {
+          "word": "sounds",
+          "startSec": 9.94,
+          "endSec": 10.1
+        },
+        {
+          "word": "completely",
+          "startSec": 10.1,
+          "endSec": 10.44
+        },
+        {
+          "word": "made",
+          "startSec": 10.44,
+          "endSec": 10.76
+        },
+        {
+          "word": "up,",
+          "startSec": 10.76,
+          "endSec": 10.94
+        },
+        {
+          "word": "yet",
+          "startSec": 11.02,
+          "endSec": 11.1
+        },
+        {
+          "word": "Starbucks'",
+          "startSec": 11.1,
+          "endSec": 11.36
+        },
+        {
+          "word": "latest",
+          "startSec": 11.58,
+          "endSec": 11.9
+        },
+        {
+          "word": "audited",
+          "startSec": 11.9,
+          "endSec": 12.44
+        },
+        {
+          "word": "Form",
+          "startSec": 12.44,
+          "endSec": 12.66
+        },
+        {
+          "word": "10-K",
+          "startSec": 12.66,
+          "endSec": 13.16
+        },
+        {
+          "word": "proves",
+          "startSec": 13.16,
+          "endSec": 13.66
+        },
+        {
+          "word": "everyday",
+          "startSec": 13.66,
+          "endSec": 14.04
+        },
+        {
+          "word": "drinkers",
+          "startSec": 14.04,
+          "endSec": 14.44
+        },
+        {
+          "word": "actually",
+          "startSec": 14.44,
+          "endSec": 14.98
+        },
+        {
+          "word": "fund",
+          "startSec": 14.98,
+          "endSec": 15.34
+        },
+        {
+          "word": "it!",
+          "startSec": 15.34,
+          "endSec": 15.6
+        },
+        {
+          "word": "Every",
+          "startSec": 15.9,
+          "endSec": 16.02
+        },
+        {
+          "word": "time",
+          "startSec": 16.02,
+          "endSec": 16.18
+        },
+        {
+          "word": "you",
+          "startSec": 16.18,
+          "endSec": 16.3
+        },
+        {
+          "word": "top",
+          "startSec": 16.3,
+          "endSec": 16.5
+        },
+        {
+          "word": "up",
+          "startSec": 16.5,
+          "endSec": 16.7
+        },
+        {
+          "word": "your",
+          "startSec": 16.7,
+          "endSec": 16.84
+        },
+        {
+          "word": "Starbucks",
+          "startSec": 16.84,
+          "endSec": 17.06
+        },
+        {
+          "word": "app",
+          "startSec": 17.06,
+          "endSec": 17.38
+        },
+        {
+          "word": "chasing",
+          "startSec": 17.48,
+          "endSec": 17.7
+        },
+        {
+          "word": "bonus",
+          "startSec": 17.7,
+          "endSec": 17.96
+        },
+        {
+          "word": "Stars,",
+          "startSec": 17.96,
+          "endSec": 18.26
+        },
+        {
+          "word": "that",
+          "startSec": 18.6,
+          "endSec": 18.74
+        },
+        {
+          "word": "balance",
+          "startSec": 18.74,
+          "endSec": 18.98
+        },
+        {
+          "word": "doesn't",
+          "startSec": 18.98,
+          "endSec": 19.3
+        },
+        {
+          "word": "sit",
+          "startSec": 19.3,
+          "endSec": 19.48
+        },
+        {
+          "word": "in",
+          "startSec": 19.48,
+          "endSec": 19.64
+        },
+        {
+          "word": "an",
+          "startSec": 19.64,
+          "endSec": 19.7
+        },
+        {
+          "word": "escrow",
+          "startSec": 19.7,
+          "endSec": 20.12
+        },
+        {
+          "word": "account",
+          "startSec": 20.12,
+          "endSec": 20.3
+        },
+        {
+          "word": "earning",
+          "startSec": 20.3,
+          "endSec": 20.78
+        },
+        {
+          "word": "yield",
+          "startSec": 20.78,
+          "endSec": 21.06
+        },
+        {
+          "word": "for",
+          "startSec": 21.06,
+          "endSec": 21.32
+        },
+        {
+          "word": "you.",
+          "startSec": 21.32,
+          "endSec": 21.48
+        },
+        {
+          "word": "Instead,",
+          "startSec": 21.78,
+          "endSec": 22.06
+        },
+        {
+          "word": "it",
+          "startSec": 22.28,
+          "endSec": 22.48
+        },
+        {
+          "word": "flows",
+          "startSec": 22.48,
+          "endSec": 22.64
+        },
+        {
+          "word": "directly",
+          "startSec": 22.64,
+          "endSec": 23.06
+        },
+        {
+          "word": "into",
+          "startSec": 23.06,
+          "endSec": 23.4
+        },
+        {
+          "word": "Starbucks'",
+          "startSec": 23.4,
+          "endSec": 23.64
+        },
+        {
+          "word": "corporate",
+          "startSec": 23.64,
+          "endSec": 24.06
+        },
+        {
+          "word": "treasury.",
+          "startSec": 24.06,
+          "endSec": 24.38
+        },
+        {
+          "word": "Check",
+          "startSec": 25.48,
+          "endSec": 25.52
+        },
+        {
+          "word": "official",
+          "startSec": 25.48,
+          "endSec": 25.7
+        },
+        {
+          "word": "federal",
+          "startSec": 25.7,
+          "endSec": 26.18
+        },
+        {
+          "word": "banking",
+          "startSec": 26.18,
+          "endSec": 26.48
+        },
+        {
+          "word": "records",
+          "startSec": 26.48,
+          "endSec": 26.74
+        },
+        {
+          "word": "from",
+          "startSec": 26.74,
+          "endSec": 27.0
+        },
+        {
+          "word": "the",
+          "startSec": 27.0,
+          "endSec": 27.08
+        },
+        {
+          "word": "FDIC.",
+          "startSec": 27.08,
+          "endSec": 27.52
+        },
+        {
+          "word": "Out",
+          "startSec": 27.88,
+          "endSec": 28.04
+        },
+        {
+          "word": "of",
+          "startSec": 28.04,
+          "endSec": 28.14
+        },
+        {
+          "word": "all",
+          "startSec": 28.14,
+          "endSec": 28.38
+        },
+        {
+          "word": "active",
+          "startSec": 28.38,
+          "endSec": 28.72
+        },
+        {
+          "word": "insured",
+          "startSec": 28.72,
+          "endSec": 29.0
+        },
+        {
+          "word": "banks",
+          "startSec": 29.0,
+          "endSec": 29.32
+        },
+        {
+          "word": "across",
+          "startSec": 29.32,
+          "endSec": 29.56
+        },
+        {
+          "word": "America,",
+          "startSec": 29.56,
+          "endSec": 30.06
+        },
+        {
+          "word": "85%",
+          "startSec": 30.06,
+          "endSec": 30.6
+        },
+        {
+          "word": "hold",
+          "startSec": 31.44,
+          "endSec": 31.66
+        },
+        {
+          "word": "smaller",
+          "startSec": 31.66,
+          "endSec": 32.0
+        },
+        {
+          "word": "total",
+          "startSec": 32.0,
+          "endSec": 32.28
+        },
+        {
+          "word": "deposit",
+          "startSec": 32.28,
+          "endSec": 32.6
+        },
+        {
+          "word": "books",
+          "startSec": 32.6,
+          "endSec": 32.96
+        },
+        {
+          "word": "than",
+          "startSec": 32.96,
+          "endSec": 33.3
+        },
+        {
+          "word": "Starbucks'",
+          "startSec": 33.3,
+          "endSec": 33.56
+        },
+        {
+          "word": "prepaid",
+          "startSec": 33.56,
+          "endSec": 33.96
+        },
+        {
+          "word": "coffee",
+          "startSec": 33.96,
+          "endSec": 34.28
+        },
+        {
+          "word": "float!",
+          "startSec": 34.28,
+          "endSec": 34.62
+        },
+        {
+          "word": "Real",
+          "startSec": 34.96,
+          "endSec": 35.08
+        },
+        {
+          "word": "commercial",
+          "startSec": 35.08,
+          "endSec": 35.24
+        },
+        {
+          "word": "banks",
+          "startSec": 35.24,
+          "endSec": 35.6
+        },
+        {
+          "word": "have",
+          "startSec": 35.6,
+          "endSec": 35.8
+        },
+        {
+          "word": "to",
+          "startSec": 35.8,
+          "endSec": 35.92
+        },
+        {
+          "word": "pay",
+          "startSec": 35.92,
+          "endSec": 36.06
+        },
+        {
+          "word": "interest,",
+          "startSec": 36.06,
+          "endSec": 36.3
+        },
+        {
+          "word": "fund",
+          "startSec": 36.68,
+          "endSec": 36.78
+        },
+        {
+          "word": "compliance",
+          "startSec": 36.78,
+          "endSec": 37.06
+        },
+        {
+          "word": "teams,",
+          "startSec": 37.06,
+          "endSec": 37.48
+        },
+        {
+          "word": "and",
+          "startSec": 37.78,
+          "endSec": 37.86
+        },
+        {
+          "word": "follow",
+          "startSec": 37.86,
+          "endSec": 38.02
+        },
+        {
+          "word": "strict",
+          "startSec": 38.02,
+          "endSec": 38.26
+        },
+        {
+          "word": "reserve",
+          "startSec": 38.26,
+          "endSec": 38.58
+        },
+        {
+          "word": "ratios",
+          "startSec": 38.58,
+          "endSec": 39.02
+        },
+        {
+          "word": "just",
+          "startSec": 39.02,
+          "endSec": 39.22
+        },
+        {
+          "word": "to",
+          "startSec": 39.22,
+          "endSec": 39.32
+        },
+        {
+          "word": "gather",
+          "startSec": 39.32,
+          "endSec": 39.62
+        },
+        {
+          "word": "deposits.",
+          "startSec": 39.62,
+          "endSec": 39.96
+        },
+        {
+          "word": "Starbucks",
+          "startSec": 40.7,
+          "endSec": 40.74
+        },
+        {
+          "word": "pays",
+          "startSec": 40.72,
+          "endSec": 40.98
+        },
+        {
+          "word": "you",
+          "startSec": 40.98,
+          "endSec": 41.16
+        },
+        {
+          "word": "nothing!",
+          "startSec": 41.16,
+          "endSec": 41.48
+        },
+        {
+          "word": "You",
+          "startSec": 42.44,
+          "endSec": 42.5
+        },
+        {
+          "word": "can't",
+          "startSec": 42.5,
+          "endSec": 42.66
+        },
+        {
+          "word": "even",
+          "startSec": 42.66,
+          "endSec": 42.78
+        },
+        {
+          "word": "withdraw",
+          "startSec": 42.78,
+          "endSec": 43.04
+        },
+        {
+          "word": "your",
+          "startSec": 43.04,
+          "endSec": 43.26
+        },
+        {
+          "word": "balance",
+          "startSec": 43.26,
+          "endSec": 43.52
+        },
+        {
+          "word": "as",
+          "startSec": 43.52,
+          "endSec": 43.7
+        },
+        {
+          "word": "cash,",
+          "startSec": 43.7,
+          "endSec": 43.86
+        },
+        {
+          "word": "yet",
+          "startSec": 44.56,
+          "endSec": 44.6
+        },
+        {
+          "word": "millions",
+          "startSec": 44.58,
+          "endSec": 44.82
+        },
+        {
+          "word": "of",
+          "startSec": 44.82,
+          "endSec": 45.1
+        },
+        {
+          "word": "regulars",
+          "startSec": 45.1,
+          "endSec": 45.24
+        },
+        {
+          "word": "still",
+          "startSec": 45.24,
+          "endSec": 45.76
+        },
+        {
+          "word": "reload",
+          "startSec": 45.76,
+          "endSec": 45.96
+        },
+        {
+          "word": "their",
+          "startSec": 45.96,
+          "endSec": 46.18
+        },
+        {
+          "word": "phones",
+          "startSec": 46.18,
+          "endSec": 46.38
+        },
+        {
+          "word": "anyway,",
+          "startSec": 46.38,
+          "endSec": 46.66
+        },
+        {
+          "word": "even",
+          "startSec": 47.08,
+          "endSec": 47.12
+        },
+        {
+          "word": "though",
+          "startSec": 47.1,
+          "endSec": 47.44
+        }
+      ]
+    },
+    {
+      "id": "short2",
+      "compId": "Ep26Short2Vertical",
+      "title": "How Forgotten Gift Cards Pay Starbucks $222M a Year",
+      "voSrc": "audio/ep26/vertical/ep26_short2_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "voDurationSec": 44.477,
+      "wpm": 179.5,
+      "durationFrames": 1357,
+      "durationSec": 45.233,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.3,
+      "maxBeatSec": 21.5,
+      "pauseWindowsSec": [
+        [
+          17.88,
+          18.4
+        ],
+        [
+          39.36,
+          39.86
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 222,
+          "durationFrames": 222,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 111
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 111,
+              "durationFrames": 111
+            }
+          ]
+        },
+        {
+          "id": "b02_breakage_proof",
+          "role": "breakage_proof",
+          "startFrame": 222,
+          "endFrame": 557,
+          "durationFrames": 335,
+          "subBeats": [
+            {
+              "id": "b02_breakage_proof_s01",
+              "startFrame": 0,
+              "durationFrames": 84
+            },
+            {
+              "id": "b02_breakage_proof_s02",
+              "startFrame": 84,
+              "durationFrames": 83
+            },
+            {
+              "id": "b02_breakage_proof_s03",
+              "startFrame": 167,
+              "durationFrames": 84
+            },
+            {
+              "id": "b02_breakage_proof_s04",
+              "startFrame": 251,
+              "durationFrames": 84
+            }
+          ]
+        },
+        {
+          "id": "b03_washington_loophole",
+          "role": "washington_loophole",
+          "startFrame": 557,
+          "endFrame": 1202,
+          "durationFrames": 645,
+          "subBeats": [
+            {
+              "id": "b03_washington_loophole_s01",
+              "startFrame": 0,
+              "durationFrames": 81
+            },
+            {
+              "id": "b03_washington_loophole_s02",
+              "startFrame": 81,
+              "durationFrames": 107
+            },
+            {
+              "id": "b03_washington_loophole_s03",
+              "startFrame": 188,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_washington_loophole_s04",
+              "startFrame": 263,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_washington_loophole_s05",
+              "startFrame": 338,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_washington_loophole_s06",
+              "startFrame": 413,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_washington_loophole_s07",
+              "startFrame": 488,
+              "durationFrames": 76
+            },
+            {
+              "id": "b03_washington_loophole_s08",
+              "startFrame": 564,
+              "durationFrames": 81
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_turn",
+          "role": "loop_turn",
+          "startFrame": 1202,
+          "endFrame": 1357,
+          "durationFrames": 155,
+          "subBeats": [
+            {
+              "id": "b04_loop_turn_s01",
+              "startFrame": 0,
+              "durationFrames": 78
+            },
+            {
+              "id": "b04_loop_turn_s02",
+              "startFrame": 78,
+              "durationFrames": 77
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Never",
+          "startSec": 0.0,
+          "endSec": 0.2
+        },
+        {
+          "word": "toss",
+          "startSec": 0.2,
+          "endSec": 0.44
+        },
+        {
+          "word": "your",
+          "startSec": 0.44,
+          "endSec": 0.64
+        },
+        {
+          "word": "old",
+          "startSec": 0.64,
+          "endSec": 0.8
+        },
+        {
+          "word": "Starbucks",
+          "startSec": 0.8,
+          "endSec": 1.06
+        },
+        {
+          "word": "card",
+          "startSec": 1.06,
+          "endSec": 1.44
+        },
+        {
+          "word": "until",
+          "startSec": 1.44,
+          "endSec": 1.7
+        },
+        {
+          "word": "you",
+          "startSec": 1.7,
+          "endSec": 1.94
+        },
+        {
+          "word": "see",
+          "startSec": 1.94,
+          "endSec": 2.12
+        },
+        {
+          "word": "how",
+          "startSec": 2.12,
+          "endSec": 2.26
+        },
+        {
+          "word": "forgotten",
+          "startSec": 2.26,
+          "endSec": 2.48
+        },
+        {
+          "word": "balances",
+          "startSec": 2.48,
+          "endSec": 3.18
+        },
+        {
+          "word": "paid",
+          "startSec": 3.18,
+          "endSec": 3.58
+        },
+        {
+          "word": "Starbucks",
+          "startSec": 3.58,
+          "endSec": 3.98
+        },
+        {
+          "word": "$222",
+          "startSec": 3.98,
+          "endSec": 4.34
+        },
+        {
+          "word": "million",
+          "startSec": 4.34,
+          "endSec": 5.32
+        },
+        {
+          "word": "at",
+          "startSec": 5.88,
+          "endSec": 6.14
+        },
+        {
+          "word": "zero",
+          "startSec": 6.14,
+          "endSec": 6.46
+        },
+        {
+          "word": "cost.",
+          "startSec": 6.46,
+          "endSec": 6.9
+        },
+        {
+          "word": "Almost",
+          "startSec": 7.4,
+          "endSec": 7.54
+        },
+        {
+          "word": "everyone",
+          "startSec": 7.54,
+          "endSec": 7.78
+        },
+        {
+          "word": "has",
+          "startSec": 7.78,
+          "endSec": 8.0
+        },
+        {
+          "word": "a",
+          "startSec": 8.0,
+          "endSec": 8.12
+        },
+        {
+          "word": "half-spent",
+          "startSec": 8.12,
+          "endSec": 8.58
+        },
+        {
+          "word": "gift",
+          "startSec": 8.58,
+          "endSec": 8.76
+        },
+        {
+          "word": "card",
+          "startSec": 8.76,
+          "endSec": 9.06
+        },
+        {
+          "word": "buried",
+          "startSec": 9.06,
+          "endSec": 9.36
+        },
+        {
+          "word": "in",
+          "startSec": 9.36,
+          "endSec": 9.64
+        },
+        {
+          "word": "a",
+          "startSec": 9.64,
+          "endSec": 9.72
+        },
+        {
+          "word": "kitchen",
+          "startSec": 9.72,
+          "endSec": 9.9
+        },
+        {
+          "word": "drawer",
+          "startSec": 9.9,
+          "endSec": 10.2
+        },
+        {
+          "word": "or",
+          "startSec": 10.2,
+          "endSec": 10.5
+        },
+        {
+          "word": "a",
+          "startSec": 10.5,
+          "endSec": 10.6
+        },
+        {
+          "word": "few",
+          "startSec": 10.6,
+          "endSec": 10.74
+        },
+        {
+          "word": "stray",
+          "startSec": 10.74,
+          "endSec": 10.9
+        },
+        {
+          "word": "dollars",
+          "startSec": 10.9,
+          "endSec": 11.28
+        },
+        {
+          "word": "stranded",
+          "startSec": 11.28,
+          "endSec": 11.54
+        },
+        {
+          "word": "inside",
+          "startSec": 11.54,
+          "endSec": 11.98
+        },
+        {
+          "word": "an",
+          "startSec": 11.98,
+          "endSec": 12.2
+        },
+        {
+          "word": "old",
+          "startSec": 12.2,
+          "endSec": 12.38
+        },
+        {
+          "word": "app",
+          "startSec": 12.38,
+          "endSec": 12.66
+        },
+        {
+          "word": "login.",
+          "startSec": 12.66,
+          "endSec": 12.96
+        },
+        {
+          "word": "In",
+          "startSec": 13.4,
+          "endSec": 13.44
+        },
+        {
+          "word": "corporate",
+          "startSec": 13.44,
+          "endSec": 13.64
+        },
+        {
+          "word": "accounting,",
+          "startSec": 13.64,
+          "endSec": 14.06
+        },
+        {
+          "word": "those",
+          "startSec": 14.42,
+          "endSec": 14.56
+        },
+        {
+          "word": "permanently",
+          "startSec": 14.56,
+          "endSec": 14.94
+        },
+        {
+          "word": "unredeemed",
+          "startSec": 14.94,
+          "endSec": 15.56
+        },
+        {
+          "word": "card",
+          "startSec": 15.56,
+          "endSec": 15.74
+        },
+        {
+          "word": "balances",
+          "startSec": 15.74,
+          "endSec": 16.1
+        },
+        {
+          "word": "have",
+          "startSec": 16.1,
+          "endSec": 16.44
+        },
+        {
+          "word": "a",
+          "startSec": 16.44,
+          "endSec": 16.52
+        },
+        {
+          "word": "blunt",
+          "startSec": 16.52,
+          "endSec": 16.7
+        },
+        {
+          "word": "name:",
+          "startSec": 16.7,
+          "endSec": 17.02
+        },
+        {
+          "word": "breakage.",
+          "startSec": 17.3,
+          "endSec": 17.7
+        },
+        {
+          "word": "Starbucks'",
+          "startSec": 18.58,
+          "endSec": 18.82
+        },
+        {
+          "word": "latest",
+          "startSec": 18.82,
+          "endSec": 19.14
+        },
+        {
+          "word": "audited",
+          "startSec": 19.14,
+          "endSec": 19.58
+        },
+        {
+          "word": "Form",
+          "startSec": 19.58,
+          "endSec": 19.78
+        },
+        {
+          "word": "10-K",
+          "startSec": 19.78,
+          "endSec": 20.26
+        },
+        {
+          "word": "reveals",
+          "startSec": 20.26,
+          "endSec": 20.54
+        },
+        {
+          "word": "customers",
+          "startSec": 20.54,
+          "endSec": 20.84
+        },
+        {
+          "word": "abandoned",
+          "startSec": 20.84,
+          "endSec": 21.38
+        },
+        {
+          "word": "$222.2",
+          "startSec": 21.38,
+          "endSec": 23.0
+        },
+        {
+          "word": "million",
+          "startSec": 23.0,
+          "endSec": 23.32
+        },
+        {
+          "word": "in",
+          "startSec": 23.84,
+          "endSec": 24.06
+        },
+        {
+          "word": "one",
+          "startSec": 24.06,
+          "endSec": 24.22
+        },
+        {
+          "word": "fiscal",
+          "startSec": 24.22,
+          "endSec": 24.44
+        },
+        {
+          "word": "year.",
+          "startSec": 24.44,
+          "endSec": 24.84
+        },
+        {
+          "word": "That",
+          "startSec": 24.84,
+          "endSec": 25.073
+        },
+        {
+          "word": "supplied",
+          "startSec": 25.073,
+          "endSec": 25.54
+        },
+        {
+          "word": "6%",
+          "startSec": 25.54,
+          "endSec": 25.96
+        },
+        {
+          "word": "of",
+          "startSec": 26.4,
+          "endSec": 26.58
+        },
+        {
+          "word": "Starbucks'",
+          "startSec": 26.58,
+          "endSec": 26.84
+        },
+        {
+          "word": "entire",
+          "startSec": 26.84,
+          "endSec": 27.24
+        },
+        {
+          "word": "operating",
+          "startSec": 27.24,
+          "endSec": 27.86
+        },
+        {
+          "word": "profit",
+          "startSec": 27.86,
+          "endSec": 28.2
+        },
+        {
+          "word": "without",
+          "startSec": 28.2,
+          "endSec": 28.66
+        },
+        {
+          "word": "roasting",
+          "startSec": 28.66,
+          "endSec": 29.08
+        },
+        {
+          "word": "a",
+          "startSec": 29.08,
+          "endSec": 29.2
+        },
+        {
+          "word": "bean",
+          "startSec": 29.2,
+          "endSec": 29.38
+        },
+        {
+          "word": "or",
+          "startSec": 29.38,
+          "endSec": 29.68
+        },
+        {
+          "word": "steaming",
+          "startSec": 29.68,
+          "endSec": 30.0
+        },
+        {
+          "word": "milk!",
+          "startSec": 30.0,
+          "endSec": 30.24
+        },
+        {
+          "word": "Normally,",
+          "startSec": 30.7,
+          "endSec": 30.9
+        },
+        {
+          "word": "if",
+          "startSec": 31.0,
+          "endSec": 31.18
+        },
+        {
+          "word": "you",
+          "startSec": 31.18,
+          "endSec": 31.26
+        },
+        {
+          "word": "abandon",
+          "startSec": 31.26,
+          "endSec": 31.48
+        },
+        {
+          "word": "cash",
+          "startSec": 31.48,
+          "endSec": 31.78
+        },
+        {
+          "word": "in",
+          "startSec": 31.78,
+          "endSec": 32.0
+        },
+        {
+          "word": "a",
+          "startSec": 32.0,
+          "endSec": 32.08
+        },
+        {
+          "word": "checking",
+          "startSec": 32.08,
+          "endSec": 32.2
+        },
+        {
+          "word": "account,",
+          "startSec": 32.2,
+          "endSec": 32.64
+        },
+        {
+          "word": "your",
+          "startSec": 32.82,
+          "endSec": 32.86
+        },
+        {
+          "word": "state",
+          "startSec": 32.86,
+          "endSec": 33.12
+        },
+        {
+          "word": "seizes",
+          "startSec": 33.12,
+          "endSec": 33.56
+        },
+        {
+          "word": "it.",
+          "startSec": 33.56,
+          "endSec": 33.7
+        },
+        {
+          "word": "Yet",
+          "startSec": 33.94,
+          "endSec": 34.04
+        },
+        {
+          "word": "Starbucks",
+          "startSec": 34.04,
+          "endSec": 34.36
+        },
+        {
+          "word": "is",
+          "startSec": 34.36,
+          "endSec": 34.62
+        },
+        {
+          "word": "incorporated",
+          "startSec": 34.62,
+          "endSec": 35.0
+        },
+        {
+          "word": "in",
+          "startSec": 35.0,
+          "endSec": 35.38
+        },
+        {
+          "word": "Washington",
+          "startSec": 35.38,
+          "endSec": 35.64
+        },
+        {
+          "word": "State,",
+          "startSec": 35.64,
+          "endSec": 36.18
+        },
+        {
+          "word": "where",
+          "startSec": 36.44,
+          "endSec": 36.5
+        },
+        {
+          "word": "local",
+          "startSec": 36.6,
+          "endSec": 36.82
+        },
+        {
+          "word": "law",
+          "startSec": 36.82,
+          "endSec": 37.02
+        },
+        {
+          "word": "exempts",
+          "startSec": 37.02,
+          "endSec": 37.64
+        },
+        {
+          "word": "compliant",
+          "startSec": 37.64,
+          "endSec": 37.84
+        },
+        {
+          "word": "gift",
+          "startSec": 37.84,
+          "endSec": 38.16
+        },
+        {
+          "word": "cards",
+          "startSec": 38.16,
+          "endSec": 38.38
+        },
+        {
+          "word": "from",
+          "startSec": 38.38,
+          "endSec": 38.66
+        },
+        {
+          "word": "state",
+          "startSec": 38.66,
+          "endSec": 38.84
+        },
+        {
+          "word": "seizure.",
+          "startSec": 38.84,
+          "endSec": 39.14
+        },
+        {
+          "word": "Most",
+          "startSec": 40.08,
+          "endSec": 40.18
+        },
+        {
+          "word": "of",
+          "startSec": 40.18,
+          "endSec": 40.28
+        },
+        {
+          "word": "your",
+          "startSec": 40.28,
+          "endSec": 40.36
+        },
+        {
+          "word": "stray",
+          "startSec": 40.36,
+          "endSec": 40.56
+        },
+        {
+          "word": "coffee",
+          "startSec": 40.56,
+          "endSec": 40.8
+        },
+        {
+          "word": "change",
+          "startSec": 40.8,
+          "endSec": 41.22
+        },
+        {
+          "word": "turns",
+          "startSec": 41.22,
+          "endSec": 41.44
+        },
+        {
+          "word": "directly",
+          "startSec": 41.44,
+          "endSec": 41.86
+        },
+        {
+          "word": "into",
+          "startSec": 41.86,
+          "endSec": 42.22
+        },
+        {
+          "word": "pure",
+          "startSec": 42.22,
+          "endSec": 42.52
+        },
+        {
+          "word": "corporate",
+          "startSec": 42.52,
+          "endSec": 42.96
+        },
+        {
+          "word": "profit",
+          "startSec": 42.96,
+          "endSec": 43.3
+        },
+        {
+          "word": "on",
+          "startSec": 43.3,
+          "endSec": 43.44
+        },
+        {
+          "word": "the",
+          "startSec": 43.44,
+          "endSec": 43.52
+        },
+        {
+          "word": "books,",
+          "startSec": 43.52,
+          "endSec": 43.62
+        },
+        {
+          "word": "so",
+          "startSec": 44.16,
+          "endSec": 44.44
+        }
+      ]
+    }
+  ]
+}

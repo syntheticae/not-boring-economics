@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-29T04:23:48Z",
+  "updatedUtc": "2026-12-29T08:25:10Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -482,6 +482,22 @@
         "coins_only_gold",
         "shadow_catcher",
         "editorial_layer"
+      ]
+    },
+    {
+      "path": "src/components/nbe/FloatYieldLedgerBoard.tsx",
+      "episode": "ep26",
+      "verdict": "PROMOTE (Gate B 93/100)",
+      "tags": [
+        "float",
+        "yield",
+        "spread",
+        "prepaid",
+        "banking",
+        "treasury",
+        "breakage",
+        "coffee",
+        "starbucks"
       ]
     }
   ],
@@ -1437,6 +1453,25 @@
         "ep25"
       ],
       "source": "ep25_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/green_coffee_cup_cutout.png",
+      "tags": [
+        "green",
+        "coffee",
+        "cup",
+        "ep26"
+      ],
+      "source": "ep26_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/vault_wheel_cutout.png",
+      "tags": [
+        "vault",
+        "wheel",
+        "ep26"
+      ],
+      "source": "ep26_magenta_keyed"
     }
   ],
   "archivedBrollVaults": [
