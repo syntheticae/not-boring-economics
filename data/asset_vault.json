@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-29T08:25:10Z",
+  "updatedUtc": "2026-12-29T11:30:09Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -498,6 +498,16 @@
         "breakage",
         "coffee",
         "starbucks"
+      ]
+    },
+    {
+      "path": "src/components/nbe/CommonsTerritoryBoard.tsx",
+      "episode": "ep27",
+      "verdict": "PROMOTE (Gate B 96/100)",
+      "tags": [
+        "ep27",
+        "roughjs",
+        "compact_9x16"
       ]
     }
   ],
@@ -1472,6 +1482,32 @@
         "ep26"
       ],
       "source": "ep26_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/lobster_cutout.png",
+      "tags": [
+        "lobster",
+        "ep27"
+      ],
+      "source": "ep27_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/lobster_trap_cutout.png",
+      "tags": [
+        "lobster",
+        "trap",
+        "ep27"
+      ],
+      "source": "ep27_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/lobster_buoy_cutout.png",
+      "tags": [
+        "lobster",
+        "buoy",
+        "ep27"
+      ],
+      "source": "ep27_magenta_keyed"
     }
   ],
   "archivedBrollVaults": [

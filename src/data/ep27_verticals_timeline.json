@@ -1,0 +1,1618 @@
+{
+  "episode": "ep27",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep27Short1Vertical",
+      "title": "Why Maine's Lobster Gangs Cut Your Rope Without Police",
+      "voSrc": "audio/ep27/vertical/ep27_short1_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "voDurationSec": 45.456,
+      "wpm": 179.6,
+      "durationFrames": 1387,
+      "durationSec": 46.233,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.32,
+      "maxBeatSec": 18.67,
+      "pauseWindowsSec": [
+        [
+          20.95,
+          21.47
+        ],
+        [
+          39.74,
+          40.24
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 194,
+          "durationFrames": 194,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 97
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 97,
+              "durationFrames": 97
+            }
+          ]
+        },
+        {
+          "id": "b02_island_gang_rules",
+          "role": "island_gang_rules",
+          "startFrame": 194,
+          "endFrame": 653,
+          "durationFrames": 459,
+          "subBeats": [
+            {
+              "id": "b02_island_gang_rules_s01",
+              "startFrame": 0,
+              "durationFrames": 92
+            },
+            {
+              "id": "b02_island_gang_rules_s02",
+              "startFrame": 92,
+              "durationFrames": 92
+            },
+            {
+              "id": "b02_island_gang_rules_s03",
+              "startFrame": 184,
+              "durationFrames": 76
+            },
+            {
+              "id": "b02_island_gang_rules_s04",
+              "startFrame": 260,
+              "durationFrames": 120
+            },
+            {
+              "id": "b02_island_gang_rules_s05",
+              "startFrame": 380,
+              "durationFrames": 79
+            }
+          ]
+        },
+        {
+          "id": "b03_sanction_ladder",
+          "role": "sanction_ladder",
+          "startFrame": 653,
+          "endFrame": 1213,
+          "durationFrames": 560,
+          "subBeats": [
+            {
+              "id": "b03_sanction_ladder_s01",
+              "startFrame": 0,
+              "durationFrames": 103
+            },
+            {
+              "id": "b03_sanction_ladder_s02",
+              "startFrame": 103,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_sanction_ladder_s03",
+              "startFrame": 178,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_sanction_ladder_s04",
+              "startFrame": 253,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_sanction_ladder_s05",
+              "startFrame": 328,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_sanction_ladder_s06",
+              "startFrame": 403,
+              "durationFrames": 77
+            },
+            {
+              "id": "b03_sanction_ladder_s07",
+              "startFrame": 480,
+              "durationFrames": 80
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_turn",
+          "role": "loop_turn",
+          "startFrame": 1213,
+          "endFrame": 1387,
+          "durationFrames": 174,
+          "subBeats": [
+            {
+              "id": "b04_loop_turn_s01",
+              "startFrame": 0,
+              "durationFrames": 87
+            },
+            {
+              "id": "b04_loop_turn_s02",
+              "startFrame": 87,
+              "durationFrames": 87
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Even",
+          "startSec": 0.0,
+          "endSec": 0.2
+        },
+        {
+          "word": "with",
+          "startSec": 0.2,
+          "endSec": 0.38
+        },
+        {
+          "word": "a",
+          "startSec": 0.38,
+          "endSec": 0.54
+        },
+        {
+          "word": "legal",
+          "startSec": 0.54,
+          "endSec": 0.72
+        },
+        {
+          "word": "permit,",
+          "startSec": 0.72,
+          "endSec": 1.12
+        },
+        {
+          "word": "you",
+          "startSec": 1.44,
+          "endSec": 1.54
+        },
+        {
+          "word": "can",
+          "startSec": 1.54,
+          "endSec": 1.66
+        },
+        {
+          "word": "still",
+          "startSec": 1.66,
+          "endSec": 1.96
+        },
+        {
+          "word": "lose",
+          "startSec": 1.96,
+          "endSec": 2.32
+        },
+        {
+          "word": "your",
+          "startSec": 2.32,
+          "endSec": 2.46
+        },
+        {
+          "word": "$200",
+          "startSec": 2.46,
+          "endSec": 3.14
+        },
+        {
+          "word": "Maine",
+          "startSec": 3.14,
+          "endSec": 3.76
+        },
+        {
+          "word": "lobster",
+          "startSec": 3.76,
+          "endSec": 4.06
+        },
+        {
+          "word": "trap",
+          "startSec": 4.06,
+          "endSec": 4.44
+        },
+        {
+          "word": "without",
+          "startSec": 4.44,
+          "endSec": 4.76
+        },
+        {
+          "word": "police",
+          "startSec": 4.76,
+          "endSec": 5.2
+        },
+        {
+          "word": "ever",
+          "startSec": 5.2,
+          "endSec": 5.54
+        },
+        {
+          "word": "showing",
+          "startSec": 5.54,
+          "endSec": 5.84
+        },
+        {
+          "word": "up.",
+          "startSec": 5.84,
+          "endSec": 6.1
+        },
+        {
+          "word": "Maine's",
+          "startSec": 6.46,
+          "endSec": 6.8
+        },
+        {
+          "word": "rocky",
+          "startSec": 6.8,
+          "endSec": 6.96
+        },
+        {
+          "word": "coast",
+          "startSec": 6.96,
+          "endSec": 7.34
+        },
+        {
+          "word": "runs",
+          "startSec": 7.34,
+          "endSec": 7.68
+        },
+        {
+          "word": "on",
+          "startSec": 7.68,
+          "endSec": 7.9
+        },
+        {
+          "word": "unwritten",
+          "startSec": 7.9,
+          "endSec": 8.54
+        },
+        {
+          "word": "harbor",
+          "startSec": 8.54,
+          "endSec": 8.96
+        },
+        {
+          "word": "borders",
+          "startSec": 8.96,
+          "endSec": 9.46
+        },
+        {
+          "word": "guarded",
+          "startSec": 9.7,
+          "endSec": 9.92
+        },
+        {
+          "word": "by",
+          "startSec": 9.92,
+          "endSec": 10.18
+        },
+        {
+          "word": "tight",
+          "startSec": 10.18,
+          "endSec": 10.38
+        },
+        {
+          "word": "crews",
+          "startSec": 10.38,
+          "endSec": 10.76
+        },
+        {
+          "word": "of",
+          "startSec": 10.76,
+          "endSec": 10.94
+        },
+        {
+          "word": "eight",
+          "startSec": 10.94,
+          "endSec": 11.182
+        },
+        {
+          "word": "to",
+          "startSec": 11.182,
+          "endSec": 11.278
+        },
+        {
+          "word": "fifty",
+          "startSec": 11.278,
+          "endSec": 11.52
+        },
+        {
+          "word": "boats.",
+          "startSec": 11.52,
+          "endSec": 11.76
+        },
+        {
+          "word": "To",
+          "startSec": 12.18,
+          "endSec": 12.34
+        },
+        {
+          "word": "drop",
+          "startSec": 12.34,
+          "endSec": 12.52
+        },
+        {
+          "word": "traps",
+          "startSec": 12.52,
+          "endSec": 12.72
+        },
+        {
+          "word": "inside",
+          "startSec": 12.72,
+          "endSec": 13.18
+        },
+        {
+          "word": "an",
+          "startSec": 13.18,
+          "endSec": 13.4
+        },
+        {
+          "word": "island",
+          "startSec": 13.4,
+          "endSec": 13.62
+        },
+        {
+          "word": "territory,",
+          "startSec": 13.62,
+          "endSec": 13.84
+        },
+        {
+          "word": "you",
+          "startSec": 14.3,
+          "endSec": 14.4
+        },
+        {
+          "word": "have",
+          "startSec": 14.4,
+          "endSec": 14.5
+        },
+        {
+          "word": "to",
+          "startSec": 14.5,
+          "endSec": 14.64
+        },
+        {
+          "word": "live",
+          "startSec": 14.64,
+          "endSec": 14.8
+        },
+        {
+          "word": "in",
+          "startSec": 14.8,
+          "endSec": 14.92
+        },
+        {
+          "word": "town,",
+          "startSec": 14.92,
+          "endSec": 15.12
+        },
+        {
+          "word": "have",
+          "startSec": 15.48,
+          "endSec": 15.62
+        },
+        {
+          "word": "local",
+          "startSec": 15.62,
+          "endSec": 15.78
+        },
+        {
+          "word": "family",
+          "startSec": 15.78,
+          "endSec": 16.14
+        },
+        {
+          "word": "roots,",
+          "startSec": 16.14,
+          "endSec": 16.5
+        },
+        {
+          "word": "and",
+          "startSec": 16.8,
+          "endSec": 16.88
+        },
+        {
+          "word": "earn",
+          "startSec": 16.88,
+          "endSec": 17.18
+        },
+        {
+          "word": "acceptance.",
+          "startSec": 17.18,
+          "endSec": 17.76
+        },
+        {
+          "word": "Cross",
+          "startSec": 18.36,
+          "endSec": 18.46
+        },
+        {
+          "word": "the",
+          "startSec": 18.46,
+          "endSec": 18.7
+        },
+        {
+          "word": "line",
+          "startSec": 18.7,
+          "endSec": 18.86
+        },
+        {
+          "word": "anyway,",
+          "startSec": 18.86,
+          "endSec": 19.14
+        },
+        {
+          "word": "and",
+          "startSec": 19.54,
+          "endSec": 19.6
+        },
+        {
+          "word": "nobody",
+          "startSec": 19.6,
+          "endSec": 19.82
+        },
+        {
+          "word": "calls",
+          "startSec": 19.82,
+          "endSec": 20.12
+        },
+        {
+          "word": "the",
+          "startSec": 20.12,
+          "endSec": 20.28
+        },
+        {
+          "word": "Coast",
+          "startSec": 20.28,
+          "endSec": 20.46
+        },
+        {
+          "word": "Guard.",
+          "startSec": 20.46,
+          "endSec": 20.64
+        },
+        {
+          "word": "First,",
+          "startSec": 21.78,
+          "endSec": 21.82
+        },
+        {
+          "word": "locals",
+          "startSec": 21.92,
+          "endSec": 22.22
+        },
+        {
+          "word": "warn",
+          "startSec": 22.22,
+          "endSec": 22.62
+        },
+        {
+          "word": "you",
+          "startSec": 22.62,
+          "endSec": 22.84
+        },
+        {
+          "word": "or",
+          "startSec": 23.02,
+          "endSec": 23.08
+        },
+        {
+          "word": "tie",
+          "startSec": 23.08,
+          "endSec": 23.38
+        },
+        {
+          "word": "a",
+          "startSec": 23.38,
+          "endSec": 23.54
+        },
+        {
+          "word": "tight",
+          "startSec": 23.54,
+          "endSec": 23.76
+        },
+        {
+          "word": "half",
+          "startSec": 23.76,
+          "endSec": 24.2
+        },
+        {
+          "word": "hitch",
+          "startSec": 24.2,
+          "endSec": 24.38
+        },
+        {
+          "word": "right",
+          "startSec": 24.38,
+          "endSec": 24.7
+        },
+        {
+          "word": "around",
+          "startSec": 24.7,
+          "endSec": 24.92
+        },
+        {
+          "word": "your",
+          "startSec": 24.92,
+          "endSec": 25.04
+        },
+        {
+          "word": "buoy.",
+          "startSec": 25.04,
+          "endSec": 25.2
+        },
+        {
+          "word": "Ignore",
+          "startSec": 25.78,
+          "endSec": 25.9
+        },
+        {
+          "word": "that",
+          "startSec": 25.9,
+          "endSec": 26.16
+        },
+        {
+          "word": "signal,",
+          "startSec": 26.16,
+          "endSec": 26.4
+        },
+        {
+          "word": "and",
+          "startSec": 26.8,
+          "endSec": 26.84
+        },
+        {
+          "word": "your",
+          "startSec": 26.84,
+          "endSec": 26.96
+        },
+        {
+          "word": "rope",
+          "startSec": 26.96,
+          "endSec": 27.14
+        },
+        {
+          "word": "gets",
+          "startSec": 27.14,
+          "endSec": 27.32
+        },
+        {
+          "word": "sliced",
+          "startSec": 27.32,
+          "endSec": 27.62
+        },
+        {
+          "word": "clean",
+          "startSec": 27.62,
+          "endSec": 28.04
+        },
+        {
+          "word": "underwater.",
+          "startSec": 28.04,
+          "endSec": 28.46
+        },
+        {
+          "word": "It",
+          "startSec": 28.46,
+          "endSec": 28.8
+        },
+        {
+          "word": "sounds",
+          "startSec": 28.8,
+          "endSec": 29.4
+        },
+        {
+          "word": "harsh,",
+          "startSec": 29.4,
+          "endSec": 29.72
+        },
+        {
+          "word": "yet",
+          "startSec": 30.14,
+          "endSec": 30.32
+        },
+        {
+          "word": "researcher",
+          "startSec": 30.32,
+          "endSec": 30.74
+        },
+        {
+          "word": "James",
+          "startSec": 30.74,
+          "endSec": 31.18
+        },
+        {
+          "word": "Acheson",
+          "startSec": 31.18,
+          "endSec": 31.78
+        },
+        {
+          "word": "proved",
+          "startSec": 31.78,
+          "endSec": 32.02
+        },
+        {
+          "word": "those",
+          "startSec": 32.02,
+          "endSec": 32.34
+        },
+        {
+          "word": "strictly",
+          "startSec": 32.34,
+          "endSec": 32.68
+        },
+        {
+          "word": "defended",
+          "startSec": 32.68,
+          "endSec": 33.22
+        },
+        {
+          "word": "island",
+          "startSec": 33.22,
+          "endSec": 33.64
+        },
+        {
+          "word": "territories",
+          "startSec": 33.64,
+          "endSec": 34.18
+        },
+        {
+          "word": "produced",
+          "startSec": 34.5,
+          "endSec": 34.74
+        },
+        {
+          "word": "almost",
+          "startSec": 34.74,
+          "endSec": 35.1
+        },
+        {
+          "word": "40%",
+          "startSec": 35.1,
+          "endSec": 35.66
+        },
+        {
+          "word": "higher",
+          "startSec": 36.2,
+          "endSec": 36.52
+        },
+        {
+          "word": "income",
+          "startSec": 36.52,
+          "endSec": 36.92
+        },
+        {
+          "word": "and",
+          "startSec": 36.92,
+          "endSec": 37.22
+        },
+        {
+          "word": "double",
+          "startSec": 37.22,
+          "endSec": 37.58
+        },
+        {
+          "word": "the",
+          "startSec": 37.58,
+          "endSec": 37.76
+        },
+        {
+          "word": "productivity",
+          "startSec": 37.76,
+          "endSec": 38.2
+        },
+        {
+          "word": "of",
+          "startSec": 38.2,
+          "endSec": 38.56
+        },
+        {
+          "word": "looser",
+          "startSec": 38.56,
+          "endSec": 38.9
+        },
+        {
+          "word": "mainland",
+          "startSec": 38.9,
+          "endSec": 39.06
+        },
+        {
+          "word": "harbors.",
+          "startSec": 39.06,
+          "endSec": 39.56
+        },
+        {
+          "word": "Keeping",
+          "startSec": 40.42,
+          "endSec": 40.62
+        },
+        {
+          "word": "strangers",
+          "startSec": 40.62,
+          "endSec": 40.92
+        },
+        {
+          "word": "out",
+          "startSec": 40.92,
+          "endSec": 41.34
+        },
+        {
+          "word": "let",
+          "startSec": 41.52,
+          "endSec": 41.56
+        },
+        {
+          "word": "local",
+          "startSec": 41.56,
+          "endSec": 41.8
+        },
+        {
+          "word": "crews",
+          "startSec": 41.8,
+          "endSec": 42.12
+        },
+        {
+          "word": "leave",
+          "startSec": 42.12,
+          "endSec": 42.44
+        },
+        {
+          "word": "growing",
+          "startSec": 42.44,
+          "endSec": 42.7
+        },
+        {
+          "word": "lobsters",
+          "startSec": 42.7,
+          "endSec": 43.16
+        },
+        {
+          "word": "on",
+          "startSec": 43.16,
+          "endSec": 43.38
+        },
+        {
+          "word": "the",
+          "startSec": 43.38,
+          "endSec": 43.5
+        },
+        {
+          "word": "seabed",
+          "startSec": 43.5,
+          "endSec": 43.84
+        },
+        {
+          "word": "for",
+          "startSec": 43.84,
+          "endSec": 44.0
+        },
+        {
+          "word": "decades,",
+          "startSec": 44.0,
+          "endSec": 44.3
+        },
+        {
+          "word": "which",
+          "startSec": 44.9,
+          "endSec": 44.94
+        },
+        {
+          "word": "is",
+          "startSec": 44.9,
+          "endSec": 45.02
+        },
+        {
+          "word": "why",
+          "startSec": 45.02,
+          "endSec": 45.42
+        }
+      ]
+    },
+    {
+      "id": "short2",
+      "compId": "Ep27Short2Vertical",
+      "title": "How a Pocketknife Notch Beat Federal Fishing Quotas",
+      "voSrc": "audio/ep27/vertical/ep27_short2_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "voDurationSec": 44.796,
+      "wpm": 179.6,
+      "durationFrames": 1367,
+      "durationSec": 45.567,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.28,
+      "maxBeatSec": 22.17,
+      "pauseWindowsSec": [
+        [
+          16.86,
+          17.38
+        ],
+        [
+          39.02,
+          39.52
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 188,
+          "durationFrames": 188,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 94
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 94,
+              "durationFrames": 94
+            }
+          ]
+        },
+        {
+          "id": "b02_top_down_vs_bottom_up",
+          "role": "top_down_vs_bottom_up",
+          "startFrame": 188,
+          "endFrame": 521,
+          "durationFrames": 333,
+          "subBeats": [
+            {
+              "id": "b02_top_down_vs_bottom_up_s01",
+              "startFrame": 0,
+              "durationFrames": 83
+            },
+            {
+              "id": "b02_top_down_vs_bottom_up_s02",
+              "startFrame": 83,
+              "durationFrames": 83
+            },
+            {
+              "id": "b02_top_down_vs_bottom_up_s03",
+              "startFrame": 166,
+              "durationFrames": 85
+            },
+            {
+              "id": "b02_top_down_vs_bottom_up_s04",
+              "startFrame": 251,
+              "durationFrames": 82
+            }
+          ]
+        },
+        {
+          "id": "b03_pocketknife_biology",
+          "role": "pocketknife_biology",
+          "startFrame": 521,
+          "endFrame": 1186,
+          "durationFrames": 665,
+          "subBeats": [
+            {
+              "id": "b03_pocketknife_biology_s01",
+              "startFrame": 0,
+              "durationFrames": 83
+            },
+            {
+              "id": "b03_pocketknife_biology_s02",
+              "startFrame": 83,
+              "durationFrames": 83
+            },
+            {
+              "id": "b03_pocketknife_biology_s03",
+              "startFrame": 166,
+              "durationFrames": 118
+            },
+            {
+              "id": "b03_pocketknife_biology_s04",
+              "startFrame": 284,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_pocketknife_biology_s05",
+              "startFrame": 359,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_pocketknife_biology_s06",
+              "startFrame": 434,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_pocketknife_biology_s07",
+              "startFrame": 509,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_pocketknife_biology_s08",
+              "startFrame": 584,
+              "durationFrames": 81
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_turn",
+          "role": "loop_turn",
+          "startFrame": 1186,
+          "endFrame": 1367,
+          "durationFrames": 181,
+          "subBeats": [
+            {
+              "id": "b04_loop_turn_s01",
+              "startFrame": 0,
+              "durationFrames": 90
+            },
+            {
+              "id": "b04_loop_turn_s02",
+              "startFrame": 90,
+              "durationFrames": 91
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "You'd",
+          "startSec": 0.0,
+          "endSec": 0.18
+        },
+        {
+          "word": "never",
+          "startSec": 0.18,
+          "endSec": 0.42
+        },
+        {
+          "word": "guess",
+          "startSec": 0.42,
+          "endSec": 0.74
+        },
+        {
+          "word": "why",
+          "startSec": 0.74,
+          "endSec": 1.04
+        },
+        {
+          "word": "a",
+          "startSec": 1.04,
+          "endSec": 1.16
+        },
+        {
+          "word": "pocketknife",
+          "startSec": 1.16,
+          "endSec": 1.72
+        },
+        {
+          "word": "outlasted",
+          "startSec": 1.72,
+          "endSec": 2.38
+        },
+        {
+          "word": "federal",
+          "startSec": 2.38,
+          "endSec": 2.68
+        },
+        {
+          "word": "fishing",
+          "startSec": 2.68,
+          "endSec": 3.04
+        },
+        {
+          "word": "rules",
+          "startSec": 3.04,
+          "endSec": 3.34
+        },
+        {
+          "word": "while",
+          "startSec": 3.66,
+          "endSec": 3.78
+        },
+        {
+          "word": "Atlantic",
+          "startSec": 3.78,
+          "endSec": 4.1
+        },
+        {
+          "word": "cod",
+          "startSec": 4.1,
+          "endSec": 4.48
+        },
+        {
+          "word": "crashed",
+          "startSec": 4.48,
+          "endSec": 4.8
+        },
+        {
+          "word": "98.5%.",
+          "startSec": 4.8,
+          "endSec": 6.28
+        },
+        {
+          "word": "Back",
+          "startSec": 6.28,
+          "endSec": 6.72
+        },
+        {
+          "word": "in",
+          "startSec": 6.72,
+          "endSec": 6.86
+        },
+        {
+          "word": "1990,",
+          "startSec": 6.86,
+          "endSec": 7.24
+        },
+        {
+          "word": "both",
+          "startSec": 7.54,
+          "endSec": 7.74
+        },
+        {
+          "word": "New",
+          "startSec": 7.74,
+          "endSec": 7.9
+        },
+        {
+          "word": "England",
+          "startSec": 7.9,
+          "endSec": 8.14
+        },
+        {
+          "word": "fisheries",
+          "startSec": 8.14,
+          "endSec": 8.36
+        },
+        {
+          "word": "sat",
+          "startSec": 8.36,
+          "endSec": 8.703
+        },
+        {
+          "word": "tied",
+          "startSec": 8.703,
+          "endSec": 9.16
+        },
+        {
+          "word": "at",
+          "startSec": 9.16,
+          "endSec": 9.32
+        },
+        {
+          "word": "$61",
+          "startSec": 9.32,
+          "endSec": 9.74
+        },
+        {
+          "word": "million",
+          "startSec": 9.74,
+          "endSec": 10.14
+        },
+        {
+          "word": "at",
+          "startSec": 10.14,
+          "endSec": 10.52
+        },
+        {
+          "word": "the",
+          "startSec": 10.52,
+          "endSec": 10.62
+        },
+        {
+          "word": "dock.",
+          "startSec": 10.62,
+          "endSec": 10.78
+        },
+        {
+          "word": "Washington",
+          "startSec": 11.24,
+          "endSec": 11.46
+        },
+        {
+          "word": "policed",
+          "startSec": 11.46,
+          "endSec": 11.78
+        },
+        {
+          "word": "cod",
+          "startSec": 11.78,
+          "endSec": 12.16
+        },
+        {
+          "word": "from",
+          "startSec": 12.16,
+          "endSec": 12.38
+        },
+        {
+          "word": "the",
+          "startSec": 12.38,
+          "endSec": 12.5
+        },
+        {
+          "word": "top",
+          "startSec": 12.5,
+          "endSec": 12.68
+        },
+        {
+          "word": "down",
+          "startSec": 12.68,
+          "endSec": 13.06
+        },
+        {
+          "word": "with",
+          "startSec": 13.06,
+          "endSec": 13.28
+        },
+        {
+          "word": "rolling",
+          "startSec": 13.28,
+          "endSec": 13.64
+        },
+        {
+          "word": "quotas",
+          "startSec": 13.64,
+          "endSec": 13.94
+        },
+        {
+          "word": "and",
+          "startSec": 13.94,
+          "endSec": 14.22
+        },
+        {
+          "word": "patrol",
+          "startSec": 14.22,
+          "endSec": 14.4
+        },
+        {
+          "word": "boats,",
+          "startSec": 14.4,
+          "endSec": 14.62
+        },
+        {
+          "word": "while",
+          "startSec": 14.94,
+          "endSec": 15.14
+        },
+        {
+          "word": "Maine's",
+          "startSec": 15.14,
+          "endSec": 15.46
+        },
+        {
+          "word": "harbor",
+          "startSec": 15.46,
+          "endSec": 15.68
+        },
+        {
+          "word": "gangs",
+          "startSec": 15.68,
+          "endSec": 15.96
+        },
+        {
+          "word": "guarded",
+          "startSec": 15.96,
+          "endSec": 16.32
+        },
+        {
+          "word": "their",
+          "startSec": 16.32,
+          "endSec": 16.5
+        },
+        {
+          "word": "own",
+          "startSec": 16.5,
+          "endSec": 16.6
+        },
+        {
+          "word": "coves.",
+          "startSec": 16.6,
+          "endSec": 16.86
+        },
+        {
+          "word": "Lobstermen",
+          "startSec": 17.38,
+          "endSec": 18.2
+        },
+        {
+          "word": "didn't",
+          "startSec": 18.2,
+          "endSec": 18.52
+        },
+        {
+          "word": "wait",
+          "startSec": 18.52,
+          "endSec": 18.68
+        },
+        {
+          "word": "for",
+          "startSec": 18.68,
+          "endSec": 18.82
+        },
+        {
+          "word": "bureaucrats.",
+          "startSec": 18.82,
+          "endSec": 18.96
+        },
+        {
+          "word": "They",
+          "startSec": 19.62,
+          "endSec": 19.7
+        },
+        {
+          "word": "tossed",
+          "startSec": 19.7,
+          "endSec": 19.82
+        },
+        {
+          "word": "back",
+          "startSec": 19.82,
+          "endSec": 20.06
+        },
+        {
+          "word": "small",
+          "startSec": 20.06,
+          "endSec": 20.36
+        },
+        {
+          "word": "juveniles",
+          "startSec": 20.36,
+          "endSec": 20.54
+        },
+        {
+          "word": "and",
+          "startSec": 20.54,
+          "endSec": 21.04
+        },
+        {
+          "word": "giant",
+          "startSec": 21.04,
+          "endSec": 21.2
+        },
+        {
+          "word": "breeders,",
+          "startSec": 21.2,
+          "endSec": 21.7
+        },
+        {
+          "word": "then",
+          "startSec": 21.94,
+          "endSec": 22.06
+        },
+        {
+          "word": "used",
+          "startSec": 22.06,
+          "endSec": 22.24
+        },
+        {
+          "word": "a",
+          "startSec": 22.24,
+          "endSec": 22.44
+        },
+        {
+          "word": "pocketknife",
+          "startSec": 22.44,
+          "endSec": 22.98
+        },
+        {
+          "word": "to",
+          "startSec": 22.98,
+          "endSec": 23.22
+        },
+        {
+          "word": "clip",
+          "startSec": 23.22,
+          "endSec": 23.36
+        },
+        {
+          "word": "a",
+          "startSec": 23.36,
+          "endSec": 23.54
+        },
+        {
+          "word": "small",
+          "startSec": 23.54,
+          "endSec": 23.84
+        },
+        {
+          "word": "V-shaped",
+          "startSec": 23.84,
+          "endSec": 24.36
+        },
+        {
+          "word": "notch",
+          "startSec": 24.36,
+          "endSec": 24.8
+        },
+        {
+          "word": "into",
+          "startSec": 24.8,
+          "endSec": 25.3
+        },
+        {
+          "word": "every",
+          "startSec": 25.3,
+          "endSec": 25.72
+        },
+        {
+          "word": "egg-bearing",
+          "startSec": 25.72,
+          "endSec": 26.22
+        },
+        {
+          "word": "female's",
+          "startSec": 26.22,
+          "endSec": 26.64
+        },
+        {
+          "word": "tail.",
+          "startSec": 26.64,
+          "endSec": 26.82
+        },
+        {
+          "word": "No",
+          "startSec": 26.82,
+          "endSec": 27.38
+        },
+        {
+          "word": "boat",
+          "startSec": 27.38,
+          "endSec": 27.6
+        },
+        {
+          "word": "could",
+          "startSec": 27.6,
+          "endSec": 27.8
+        },
+        {
+          "word": "legally",
+          "startSec": 27.8,
+          "endSec": 27.94
+        },
+        {
+          "word": "sell",
+          "startSec": 27.94,
+          "endSec": 28.3
+        },
+        {
+          "word": "a",
+          "startSec": 28.3,
+          "endSec": 28.48
+        },
+        {
+          "word": "notched",
+          "startSec": 28.48,
+          "endSec": 28.7
+        },
+        {
+          "word": "hen",
+          "startSec": 28.7,
+          "endSec": 28.88
+        },
+        {
+          "word": "across",
+          "startSec": 28.88,
+          "endSec": 29.16
+        },
+        {
+          "word": "multiple",
+          "startSec": 29.16,
+          "endSec": 29.5
+        },
+        {
+          "word": "molts,",
+          "startSec": 29.5,
+          "endSec": 30.44
+        },
+        {
+          "word": "and",
+          "startSec": 30.44,
+          "endSec": 30.48
+        },
+        {
+          "word": "Maine",
+          "startSec": 30.46,
+          "endSec": 30.62
+        },
+        {
+          "word": "turned",
+          "startSec": 30.62,
+          "endSec": 30.96
+        },
+        {
+          "word": "that",
+          "startSec": 30.96,
+          "endSec": 31.14
+        },
+        {
+          "word": "voluntary",
+          "startSec": 31.14,
+          "endSec": 31.42
+        },
+        {
+          "word": "habit",
+          "startSec": 31.42,
+          "endSec": 31.86
+        },
+        {
+          "word": "into",
+          "startSec": 31.86,
+          "endSec": 32.06
+        },
+        {
+          "word": "binding",
+          "startSec": 32.06,
+          "endSec": 32.4
+        },
+        {
+          "word": "state",
+          "startSec": 32.4,
+          "endSec": 32.7
+        },
+        {
+          "word": "law",
+          "startSec": 32.7,
+          "endSec": 32.94
+        },
+        {
+          "word": "decades",
+          "startSec": 32.94,
+          "endSec": 33.28
+        },
+        {
+          "word": "before",
+          "startSec": 33.28,
+          "endSec": 33.76
+        },
+        {
+          "word": "federally",
+          "startSec": 33.76,
+          "endSec": 34.14
+        },
+        {
+          "word": "managed",
+          "startSec": 34.14,
+          "endSec": 34.46
+        },
+        {
+          "word": "cod",
+          "startSec": 34.46,
+          "endSec": 34.72
+        },
+        {
+          "word": "collapsed,",
+          "startSec": 34.72,
+          "endSec": 35.1
+        },
+        {
+          "word": "helping",
+          "startSec": 35.66,
+          "endSec": 35.74
+        },
+        {
+          "word": "Maine",
+          "startSec": 35.74,
+          "endSec": 35.86
+        },
+        {
+          "word": "lobster",
+          "startSec": 35.86,
+          "endSec": 36.12
+        },
+        {
+          "word": "later",
+          "startSec": 36.12,
+          "endSec": 36.52
+        },
+        {
+          "word": "hit",
+          "startSec": 36.52,
+          "endSec": 36.76
+        },
+        {
+          "word": "a",
+          "startSec": 36.76,
+          "endSec": 36.9
+        },
+        {
+          "word": "$743",
+          "startSec": 36.9,
+          "endSec": 37.56
+        },
+        {
+          "word": "million",
+          "startSec": 37.56,
+          "endSec": 38.16
+        },
+        {
+          "word": "dockside",
+          "startSec": 38.16,
+          "endSec": 38.82
+        },
+        {
+          "word": "peak.",
+          "startSec": 38.82,
+          "endSec": 39.02
+        },
+        {
+          "word": "Elinor",
+          "startSec": 39.52,
+          "endSec": 39.963
+        },
+        {
+          "word": "Ostrom",
+          "startSec": 39.963,
+          "endSec": 40.48
+        },
+        {
+          "word": "won",
+          "startSec": 40.48,
+          "endSec": 40.66
+        },
+        {
+          "word": "the",
+          "startSec": 40.66,
+          "endSec": 40.76
+        },
+        {
+          "word": "Economics",
+          "startSec": 40.76,
+          "endSec": 40.96
+        },
+        {
+          "word": "Nobel",
+          "startSec": 40.96,
+          "endSec": 41.32
+        },
+        {
+          "word": "proving",
+          "startSec": 41.32,
+          "endSec": 41.72
+        },
+        {
+          "word": "local",
+          "startSec": 41.72,
+          "endSec": 41.94
+        },
+        {
+          "word": "crews",
+          "startSec": 41.94,
+          "endSec": 42.3
+        },
+        {
+          "word": "can",
+          "startSec": 42.3,
+          "endSec": 42.5
+        },
+        {
+          "word": "outperform",
+          "startSec": 42.5,
+          "endSec": 43.12
+        },
+        {
+          "word": "distant",
+          "startSec": 43.12,
+          "endSec": 43.4
+        },
+        {
+          "word": "regulators,",
+          "startSec": 43.4,
+          "endSec": 43.82
+        },
+        {
+          "word": "even",
+          "startSec": 44.2,
+          "endSec": 44.42
+        },
+        {
+          "word": "though",
+          "startSec": 44.42,
+          "endSec": 44.76
+        }
+      ]
+    }
+  ]
+}

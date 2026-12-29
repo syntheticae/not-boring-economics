@@ -1,4 +1,4 @@
-# Not Boring Economics — Promoted Component Catalog (`src/components/nbe/`, EP05–EP26)
+# Not Boring Economics — Promoted Component Catalog (`src/components/nbe/`, EP05–EP27)
 
 Every component below graduated via Gate B `PROMOTE`, obeys zero-2D-gold and zero-cyanotype-blue guardrails, and supports both 16:9 and `compact` 9:16 `SAFE_9X16` layouts. Reuse from this catalog (and `data/asset_vault.json`) before building new boards.
 
@@ -26,4 +26,5 @@ Every component below graduated via Gate B `PROMOTE`, obeys zero-2D-gold and zer
 | `DeliveryBottleneckTrapBoard.tsx` | EP24 (`95/100`) | Two-stage physical delivery hub lock (`98%` vault gauge) -> roughjs `FLIP TO SHORT` reversal -> negative-value collapse bars |
 | `DigitalTollRegistryBoard.tsx` | EP25 (`94/100`) | Mandatory multi-year toll ticket -> roughjs `~90%` revenue-share conduit -> national budget-share surge ledger (`21% -> 51.5%`) |
 | `FloatYieldLedgerBoard.tsx` | EP26 (`93/100`) | 2-column zero-cost prepaid float & commercial yield-spread comparison ledger (16:9 + compact 9:16, NbeSurfaceContext cream/ink aware, roughjs conduit, 3-metric settlement tape) |
+| `CommonsTerritoryBoard.tsx` | EP27 (`96/100`) | Self-governing commons & territorial enforcement board: left roughjs parcel/harbor boundary map + right 3-rung graduated sanction ladder + 3-metric settlement tape (16:9 + compact 9:16, NbeSurfaceContext cream/ink/crimson aware; fits territorial cartels, quotas, zoning, spectrum, and Ostrom commons) |
 | `DioramaEditorialLayer.tsx` | v5.2 (Core Kit) | Reusable 3D overlay stage: subtle ledger grid, timed `Caveat` spidol arrows, `roughjs` markers, 3D cutout stickers, floating mini-chart, slamming stamp |

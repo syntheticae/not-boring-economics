@@ -333,6 +333,18 @@ import { EP26_CHAPTER_COMP_IDS, getEp26Chapter } from "./episodes/ep26/chapters/
 import { Ep26Short1Vertical } from "./episodes/ep26/verticals/Ep26Short1Vertical";
 import { Ep26Short2Vertical } from "./episodes/ep26/verticals/Ep26Short2Vertical";
 import { EP26_VERTICAL_COMP_IDS, getEp26Vertical } from "./episodes/ep26/verticals/verticalHelpers";
+import { Ep27ThumbA } from "./episodes/ep27/Ep27Thumbnails";
+import { Ep27Ch01PriceParadoxHook } from "./episodes/ep27/chapters/Ep27Ch01PriceParadoxHook";
+import { Ep27Ch02HarborGangMap } from "./episodes/ep27/chapters/Ep27Ch02HarborGangMap";
+import { Ep27Ch03RopeCuttingLadder } from "./episodes/ep27/chapters/Ep27Ch03RopeCuttingLadder";
+import { Ep27Ch04TailNotchRulebook } from "./episodes/ep27/chapters/Ep27Ch04TailNotchRulebook";
+import { Ep27Ch05Commons3DStage } from "./episodes/ep27/chapters/Ep27Ch05Commons3DStage";
+import { Ep27Ch06CodCounterfactual } from "./episodes/ep27/chapters/Ep27Ch06CodCounterfactual";
+import { Ep27Ch07WarmingStressTest } from "./episodes/ep27/chapters/Ep27Ch07WarmingStressTest";
+import { EP27_CHAPTER_COMP_IDS, getEp27Chapter } from "./episodes/ep27/chapters/chapterHelpers";
+import { Ep27Short1Vertical } from "./episodes/ep27/verticals/Ep27Short1Vertical";
+import { Ep27Short2Vertical } from "./episodes/ep27/verticals/Ep27Short2Vertical";
+import { EP27_VERTICAL_COMP_IDS, getEp27Vertical } from "./episodes/ep27/verticals/verticalHelpers";
 
 const EP01_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
   { id: "ch01", comp: Ep01Ch01ColdOpen },
@@ -735,6 +747,21 @@ const EP26_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
 const EP26_VERTICALS: Array<{ id: string; comp: React.FC }> = [
   { id: "short1", comp: Ep26Short1Vertical },
   { id: "short2", comp: Ep26Short2Vertical },
+];
+
+const EP27_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
+  { id: "ch01", comp: Ep27Ch01PriceParadoxHook },
+  { id: "ch02", comp: Ep27Ch02HarborGangMap },
+  { id: "ch03", comp: Ep27Ch03RopeCuttingLadder },
+  { id: "ch04", comp: Ep27Ch04TailNotchRulebook },
+  { id: "ch05", comp: Ep27Ch05Commons3DStage },
+  { id: "ch06", comp: Ep27Ch06CodCounterfactual },
+  { id: "ch07", comp: Ep27Ch07WarmingStressTest },
+];
+
+const EP27_VERTICALS: Array<{ id: string; comp: React.FC }> = [
+  { id: "short1", comp: Ep27Short1Vertical },
+  { id: "short2", comp: Ep27Short2Vertical },
 ];
 
 export const RemotionRoot: React.FC = () => {
@@ -1770,6 +1797,46 @@ export const RemotionRoot: React.FC = () => {
         <Composition
           id="Ep26ThumbA"
           component={Ep26ThumbA}
+          durationInFrames={1}
+          fps={30}
+          width={1280}
+          height={720}
+        />
+      </Folder>
+      <Folder name="NotBoringEconomics-EP27">
+        {EP27_VERTICALS.map(({ id, comp }) => {
+          const v = getEp27Vertical(id);
+          const compId = v.compId || EP27_VERTICAL_COMP_IDS[id];
+          return (
+            <Composition
+              key={compId}
+              id={compId}
+              component={comp}
+              durationInFrames={v.durationFrames}
+              fps={30}
+              width={1080}
+              height={1920}
+            />
+          );
+        })}
+        {EP27_FULL_CHAPTERS.map(({ id, comp }) => {
+          const ch = getEp27Chapter(id);
+          const compId = ch.compId || EP27_CHAPTER_COMP_IDS[id];
+          return (
+            <Composition
+              key={compId}
+              id={compId}
+              component={comp}
+              durationInFrames={ch.durationFrames}
+              fps={30}
+              width={1920}
+              height={1080}
+            />
+          );
+        })}
+        <Composition
+          id="Ep27ThumbA"
+          component={Ep27ThumbA}
           durationInFrames={1}
           fps={30}
           width={1280}

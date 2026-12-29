@@ -1,0 +1,27 @@
+{
+  "episode": "ep27",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "Acheson": "Atcheson",
+    "Ostrom": "Ahstrom"
+  },
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep27Short1Vertical",
+      "kind": "standalone_short",
+      "title": "Why Maine's Lobster Gangs Cut Your Rope Without Police",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "text": "[[BEAT:hook]] Even with a legal permit, you can still lose your $200 Maine lobster trap without police ever showing up. [[BEAT:island_gang_rules]] Maine's rocky coast runs on unwritten harbor borders guarded by tight crews of eight to fifty boats. To drop traps inside an island territory, you have to live in town, have local family roots, and earn acceptance. Cross the line anyway, and nobody calls the Coast Guard. [[PAUSE:0.52]] [[BEAT:sanction_ladder]] First, locals warn you or tie a tight half hitch right around your buoy. Ignore that signal, and your rope gets sliced clean underwater. It sounds harsh, yet researcher James Acheson proved those strictly defended island territories produced almost 40% higher income and double the productivity of looser mainland harbors. [[PAUSE:0.50]] [[BEAT:loop_turn]] Keeping strangers out let local crews leave growing lobsters on the seabed for decades, which is why"
+    },
+    {
+      "id": "short2",
+      "compId": "Ep27Short2Vertical",
+      "kind": "standalone_short",
+      "title": "How a Pocketknife Notch Beat Federal Fishing Quotas",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "text": "[[BEAT:hook]] You'd never guess why a pocketknife outlasted federal fishing rules while Atlantic cod crashed 98.5%. [[BEAT:top_down_vs_bottom_up]] Back in 1990, both New England fisheries sat tied at $61 million at the dock. Washington policed cod from the top down with rolling quotas and patrol boats, while Maine's harbor gangs guarded their own coves. [[PAUSE:0.52]] [[BEAT:pocketknife_biology]] Lobstermen didn't wait for bureaucrats. They tossed back small juveniles and giant breeders, then used a pocketknife to clip a small V-shaped notch into every egg-bearing female's tail. No boat could legally sell a notched hen across multiple molts, and Maine turned that voluntary habit into binding state law decades before federally managed cod collapsed, helping Maine lobster later hit a $743 million dockside peak. [[PAUSE:0.50]] [[BEAT:loop_turn]] Elinor Ostrom won the Economics Nobel proving local crews can outperform distant regulators, even though"
+    }
+  ]
+}

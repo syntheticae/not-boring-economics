@@ -1,0 +1,79 @@
+{
+  "episode": "ep27",
+  "title": "Maine's $743M Unwritten Lobster Cartel",
+  "thumbnail": "media/ep27/Ep27_Thumb_A.png",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "Monhegan": "Monheegan",
+    "Matinicus": "Matinickus",
+    "Acheson": "Atcheson",
+    "Ostrom": "Ahstrom",
+    "Ostrom's": "Ahstrom's"
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "compId": "Ep27Ch01PriceParadoxHook",
+      "title": "The $743 Million Peak With Unwritten Borders",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:harbor_line_hook]] Your state fishing permit is legal on paper, yet dropping one trap across Maine's invisible cove line still risks losing $200 without police. The Atlantic looks wide open on any nautical chart. Yet cross into an island harbor without local permission, and rival boats won't call the Coast Guard. Instead, repeat trespassers can find their buoy rope sliced clean. [[BEAT:dockside_scale]] Wait a second. How do crews policing unwritten harbor borders haul nearly 80% of America's lobster catch out of freezing northern water? Even though Maine's dockside harvest peaked at $743 million back in 2021 before cooling off in recent seasons, Maine boats still land the lion's share of America's lobster. Standard economic theory insists that shouldn't even be possible. [[BEAT:tragedy_textbook_bet]] Decades ago, biologist Garrett Hardin published his famous Tragedy of the Commons warning in Science. Give self-interested players open access to a shared natural resource, and everybody grabs fast before the neighbor strips the ocean bare. So mainstream economists only saw two ways out. Privatize the seabed, or let Washington enforce strict top-down quotas. [[BEAT:cartel_thesis]] Maine's lobstermen ignored both options. Back in 1990, Maine lobster and Atlantic cod both pulled roughly $61 million at the dock. One got federal patrol boats and rolling quotas. The other got backyard harbor gangs. So why did the federally managed fish collapse while the harbor-governed lobster cartel thrived?"
+      ]
+    },
+    {
+      "id": "ch02",
+      "compId": "Ep27Ch02HarborGangMap",
+      "title": "How Invisible Water Borders Beat Open Access",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:lobster_biology_moat]] You can't build a tight territorial cartel around tuna or cod that migrate across entire oceans. Lobsters, however, are stubborn homebodies. Tagging studies show most lobsters stay within two miles of where they're tagged. That biological quirk changes everything. Because the catch doesn't wander far, local harbor gangs can defend coastal patches smaller than 100 square miles. [[BEAT:gang_entry_rules]] Anthropologist James Acheson spent decades riding boats along Maine's rocky coast to map how these crews actually operate. Each harbor gang runs between eight and fifty boats. To drop traps inside their water, buying a state permit isn't enough. Instead, you have to live in town, have local family roots, and earn acceptance from veteran crews. Outsiders get frozen out fast. [[BEAT:perimeter_vs_nucleated]] Acheson discovered Maine's shoreline didn't follow one loose habit. It split into two completely different turf systems. Mainland harbors held looser nucleated territories where outer borders blurred out in deeper water. Offshore islands like Monhegan, Green Island, and Matinicus drew razor-sharp perimeter boundaries instead. Cross an island border by fifty yards, and every captain on the water recognizes your painted buoy colors within an hour. [[BEAT:island_income_payoff]] Does all that territorial defense actually pay off for the crews inside? Acheson's field data delivered a shock. Fishermen inside strictly defended island perimeters hauled heavier lobsters, logged twice the productivity, and earned almost 40% higher income than crews working looser mainland harbors. Keeping strangers out let locals leave growing lobsters safely on the seabed."
+      ]
+    },
+    {
+      "id": "ch03",
+      "compId": "Ep27Ch03RopeCuttingLadder",
+      "title": "Two Knots and a Knife: Enforcement Without Courts",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:covert_enforcement_rule]] Here's the legal twist most outsiders miss. Maine statutes never drew those harbor turf lines, and sabotaging another fisher's gear is actually a serious state offense. Get caught tampering with traps by a marine warden, and you automatically lose your license for three years. So you'd expect informal borders to crumble overnight. Instead, harbor gangs built an unmistakable escalation ladder. [[BEAT:half_hitch_warning]] Nobody starts a dock war on day one. Drift across an island line by mistake, and you first hear a blunt verbal warning or pull up your trap with its door left unlatched. Ignore that hint, and the next morning you find a tight half hitch knotted right around your buoy spindle. Push again, and you spot two half hitches tied cleanly on the line. Every lobsterman understands that exact signal. Move your traps today. [[BEAT:tangled_and_cut]] Keep trespassing, and the penalty turns expensive fast. Rival crews haul your traps and dump them together to tangle the trap lines, or slice the rope clean below the buoy. One flick of a pocketknife sinks a $150 to $200 trap forever. You can't prove who cut it in heavy Atlantic fog, because nobody at the wharf talks to wardens. [[BEAT:ostrom_graduated_sanctions]] Yet that ladder isn't random vigilante chaos. Political economist Elinor Ostrom spent decades studying self-governed commons worldwide, and later highlighted Maine's lobster coast in her Nobel Prize lecture. In her landmark book Governing the Commons, she distilled durable shared economies into eight design principles, with graduated sanctions as a core pillar. Cheap warnings fix honest mistakes without wrecking community trust, while steep penalties stop repeat cheaters cold."
+      ]
+    },
+    {
+      "id": "ch04",
+      "compId": "Ep27Ch04TailNotchRulebook",
+      "title": "The Pocketknife Rule That Multiplied Eggs by Sixteen",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:crisis_1933_gauge]] Guarding turf only keeps rival boats away. You still need biological rules, because insiders could otherwise strip their own harbor bare. Maine's fleet learned that lesson by 1933, after landings crashed below six million pounds and 32% of lobstermen had quit the water. So survival pushed local crews to back a clever size window. [[BEAT:double_gauge_window]] Under Maine's double-gauge law, you throw back every juvenile shorter than three and a quarter inches along the back shell. More surprisingly, you must also release every giant lobster over five inches! Why toss the heaviest catch back overboard? Small adults carry roughly 6,000 eggs, yet giant breeding females produce up to 100,000 eggs at once. Releasing giants protects the ocean's strongest breeding engines. [[BEAT:v_notch_honor_code]] Then Maine crews went even further with a pocketknife. Whenever you haul up an egg-bearing female, you clip a tiny V-shaped notch into her right tail flipper before sliding her back into the sea. That notch stays visible through multiple shell molts. Maine turned this voluntary fisherman habit into binding state law in 1948, so selling a notched female brings steep criminal fines today. [[BEAT:zone_law_1995]] Still, politicians stalled on statewide trap limits for decades while island gangs enforced their own caps. Then Maine's 1995 Zone Management Law flipped regulation upside down. Maine's statehouse divided the coast into seven local zones governed by elected lobstermen. Whenever two thirds of a zone's crews vote for stricter trap caps or entry limits, the state enforces their vote as law."
+      ]
+    },
+    {
+      "id": "ch05",
+      "compId": "Ep27Ch05Commons3DStage",
+      "title": "Inside Maine's Self-Governing Commons Machine",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:diorama_intro_plinth]] Zoom out over Maine's coast and watch how Ostrom's economic machine actually locks together. Under elected zone rules, most commercial licenses cap out at 800 traps, while strict island zones like Monhegan limit boats to just 400. You can't flood the water with unlimited plastic and rope. [[BEAT:apprentice_waitlist_gate]] Entry is even tighter. Before you touch a commercial trap tag, you must log 1,000 apprentice hours across two full years on a licensed boat. In the busiest coastal zones, five veteran lobstermen must retire before one newcomer earns a license. Supply stays disciplined from the dock up. [[BEAT:perimeter_yield_diorama_3d]] Watch the gap across that floating buoy boundary. Inside the defended harbor, fewer traps haul bigger catches, notched breeders keep seeding the seabed, and every crew monitors the shared asset because their families depend on the same cove for generations. Outside in open-access water, rival boats race until traps come up empty. That bottom-up proof helped Elinor Ostrom become the first woman to win the Economics Nobel in 2009. [[BEAT:diorama_takeaway]] No distant agency needed patrol boats inside every cove. Local crews owned the upside, so they policed the rules themselves."
+      ]
+    },
+    {
+      "id": "ch06",
+      "compId": "Ep27Ch06CodCounterfactual",
+      "title": "1990: Two $61 Million Fisheries, Opposite Fates",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:1990_split_screen]] To see why economists still debate Maine's harbor gangs, look at the fishing boat anchored right beside them. Back in 1990, U.S. Atlantic cod and Maine lobster stood in a virtual tie. Both brought in roughly $61 million at the dock. Then their paths split wide open. [[BEAT:cod_collapse_stats]] Washington managed New England cod from the top down with federal permits, rolling quotas, and shifting mesh rules. Yet crews treated distant regulators as rivals, raced against closing seasons, and hammered the stock alongside warming ocean waters. U.S. Atlantic cod plunged 98.5%, crashing down to just 1.4 million pounds nationwide! You can still see empty groundfish wharves across coastal New England today. [[BEAT:lobster_surge_nuance]] Compare that wreck against the lobster boats parked on the exact same pier. Over those same decades, Maine's lobster volume soared to an all-time 2016 record, before strong prices pushed dockside revenue to a $743 million peak in 2021. Be honest about biology here too. Marine scientists note that disappearing cod predators and early mild warming also helped young lobsters survive. Still, without local V-notching and trap caps, fleets would have stripped that windfall clean. [[BEAT:matinicus_failure_limit]] Backyard enforcement isn't a fairy tale either. During a bitter price slump in July 2009, a trap-cutting feud on remote Matinicus Island boiled over into a violent dockside confrontation, so Maine shut the island's fishery for two weeks in peak summer. When local consensus cracks under financial stress, unwritten justice can turn dangerous fast."
+      ]
+    },
+    {
+      "id": "ch07",
+      "compId": "Ep27Ch07WarmingStressTest",
+      "title": "The One Shock a Pocketknife Can't Cut",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:warming_ocean_shock]] Today, Maine's celebrated commons faces a shock no harbor gang can solve with knots or knives. Ocean scientists found the Gulf of Maine warmed faster than 99% of the global ocean over a decade. Lobsters hate warm water, so Southern New England stocks already collapsed. Now Maine's own harvest weight has dropped 40.6% below its peak year. [[BEAT:2025_squeeze_trips]] That shift is already squeezing working docks across the coast. Interstate regulators recently flagged Gulf of Maine lobsters as subject to overfishing after years of falling catches. Meanwhile, steep bait bills, diesel costs, and trade tariffs pushed Maine boats to skip over 21,000 trips in 2025, and preliminary dockside value fell to $461 million. [[BEAT:whale_gear_clash]] Federal endangered right whale rules expose another collision between local gangs and national law. Boats already rig weaker breakaway rope links, yet Congress paused stricter mandates until late 2028. Experimental ropeless traps cost $3,000 to $5,000 per unit, which could price small family boats right off the water. [[BEAT:ostrom_final_verdict]] That draws the honest boundary of Ostrom's breakthrough. Local communities can outperform distant regulators whenever users share clear borders, cheap monitoring, and real skin in the game. You don't need zero laws to protect a shared fortune. Instead, you need rules built by the people who actually pay when the ocean runs dry."
+      ]
+    }
+  ]
+}
