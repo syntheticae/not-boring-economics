@@ -3382,6 +3382,15 @@
         },
         "topBottleneck": "stills_qa (24.0m across pre-Gate-B asset/margin checks + Gate B R1 82->R2 95/100 3-blocker dark-ink contrast & flow-band pass) and script_vo (17.3m incl. Gate S R1->R2 96/100 + 2m58s 4-wide Puck TTS) — slashing preProd to 67.0m (-65.4m vs EP27 132.4m!)",
         "upgradeApplied": "Slashed pre-prod -49% vs EP27 (132.4m->67.0m) via v5.4 parallel DAG, crf=27 autoCropdetect=False B-roll trims (31.03 MB), 9/9 zero-resynth 4-wide Puck VO (2m58s), Gate A R2 92/100 (BRUSHED_METAL), Gate S R2 96/100, Gate B R2 95/100; promoted CheckoutLeakageLedgerBoard + SelfCheckoutKioskDiorama pre-dispatch; globally upgraded dark-ink accentText (#FF7A73) & MarkerFlowDiagram solid #B81D16 isRed nodes."
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 31.03,
+        "archiveMb": 31.01,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep28",
+        "archiveSha256": "957cda514eafa7d562893cff47e191a5db830d92c0408c03743cf7e66c31c4c2",
+        "archivedUtc": "2026-12-29T13:49:48Z"
       }
     }
   ],

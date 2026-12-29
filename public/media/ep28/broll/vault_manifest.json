@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep28",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep28",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep28",
+  "assetName": "ep28_broll_vault.tar.gz",
+  "archiveBytes": 32520623,
+  "archiveSha256": "957cda514eafa7d562893cff47e191a5db830d92c0408c03743cf7e66c31c4c2",
+  "rawTotalBytes": 32538775,
+  "clipCount": 16,
+  "archivedUtc": "2026-12-29T13:49:48Z",
+  "restoreCommand": "py scripts/archive_episode_media.py restore --episode ep28",
+  "files": [
+    {
+      "name": "broll_01_cart_aisle.mp4",
+      "bytes": 6207618,
+      "sha256": "5392dc8b13450de810ff3e8b96e767407dc51c2e5933f0218d08d53f4bb1ade0"
+    },
+    {
+      "name": "broll_02_cart_row.mp4",
+      "bytes": 2434821,
+      "sha256": "fa67e3c89904b90ec48c84d88d2309eb8e19bb354c288ce65a2c8091d472bd92"
+    },
+    {
+      "name": "broll_03_mall_dome.mp4",
+      "bytes": 3173517,
+      "sha256": "b7bf7ee73698615665b9d2402c7c88ef4044352ea3256acf95d090189311aa3f"
+    },
+    {
+      "name": "broll_04_cashier_count.mp4",
+      "bytes": 1001728,
+      "sha256": "13bbbc85ac30d291345f018b27b99f369ffd85d6c60a01daaa6dea932a3a2772"
+    },
+    {
+      "name": "broll_05_cashier_hand.mp4",
+      "bytes": 1036508,
+      "sha256": "b2d03dc669c11a51fe97f738301949370687b2c8333b07a2fc7423cd1eed8a05"
+    },
+    {
+      "name": "broll_06_mobile_pay.mp4",
+      "bytes": 1296723,
+      "sha256": "08f18d6b4cc0c5ffbd47645c6d9bc02d2fd71ee23065f253eb711105635ac313"
+    },
+    {
+      "name": "broll_07_customer_browse.mp4",
+      "bytes": 1194717,
+      "sha256": "47c06b50d52a88b2789e077b8755de2ee42e94e5d1ec8d884b6cae7113061a5d"
+    },
+    {
+      "name": "broll_08_dollar_fan.mp4",
+      "bytes": 1500307,
+      "sha256": "d7d4f981061b2a2606a94317d8ec89c34a4adac46637097cbcc3abaa3df4fcea"
+    },
+    {
+      "name": "broll_09_dollar_spread.mp4",
+      "bytes": 1365957,
+      "sha256": "8032ef6042827378fa16ca9381f8f4c53b0dade62ad939c98f07ea2add186411"
+    },
+    {
+      "name": "broll_10_cash_hands.mp4",
+      "bytes": 1813147,
+      "sha256": "1c45689cf114d132e0de4d8f7d5731b0109bc37da9c7e0967e6af922c5a98d28"
+    },
+    {
+      "name": "broll_11_apples_produce.mp4",
+      "bytes": 2109222,
+      "sha256": "de45e66dc7f163ffd7a4988bff14b920c9cd1d819cc6f78e753562c303994f1b"
+    },
+    {
+      "name": "broll_12_produce_fresh.mp4",
+      "bytes": 250529,
+      "sha256": "25d222c47656bb55eafc078800c5f0d391da7b9a6fd06c37ac4e82b978d028c6"
+    },
+    {
+      "name": "broll_13_warehouse_forklift.mp4",
+      "bytes": 1290026,
+      "sha256": "5a1d0f3afabe31214f0bb9ee55e2e2c353cd22808885c3800cc1735cc67af15f"
+    },
+    {
+      "name": "broll_14_lumber_warehouse.mp4",
+      "bytes": 1759435,
+      "sha256": "baea92f158d2716fe84cbd4baa05fe46abed7a30d5f6749a520ba391acd91b66"
+    },
+    {
+      "name": "broll_15_mall_escalators.mp4",
+      "bytes": 2876521,
+      "sha256": "fffae3d90e2488c869f2136561dea8a3eddf68c3d1e61ab3abc785d3aabf5cb4"
+    },
+    {
+      "name": "broll_16_retail_atrium.mp4",
+      "bytes": 3227999,
+      "sha256": "6c2f946b6ab61238403569c9e6b9de6e3c49397e43af5582a60af5ea61161d9d"
+    }
+  ]
+}
