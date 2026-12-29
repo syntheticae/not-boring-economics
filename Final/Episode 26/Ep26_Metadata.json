@@ -1,0 +1,134 @@
+{
+  "episode": "ep26",
+  "title": "Starbucks Holds $1.7B at 0% Interest",
+  "pillar": "Company Forensics",
+  "evidenceTrack": "Track 1",
+  "ticker": "SBUX",
+  "thumbnailText": "FREE BANK",
+  "thumbnailFile": "Final/Episode 26/Ep26_Thumb_A.png",
+  "srtEnFile": "Final/Episode 26/Ep26_Master_16x9.en.srt",
+  "description": "Every time you reload your Starbucks app, your spare coffee money lands inside a $1.68 billion zero-interest corporate cash vault — larger than the total deposit books of 85.4% of all active FDIC-insured U.S. banks. Using Starbucks' audited FY2026 Form 10-K (Notes 1, 9, and 11), live FDIC Q3 2026 BankFind data, and peer Form 10-K audits of Chipotle and McDonald's, we break down how a 2001 plastic card became a $15.13B/year deposit funnel, why forgotten gift cards generated $222.2M in pure breakage revenue under Washington State law, and why Starbucks still isn't a real bank.\n\nDisclaimer: Educational economic and primary-source analysis only — never financial, tax, or investment advice.\n\nChapters:\n0:00 The $1.7 Billion Line Item Hidden on a Coffee Balance Sheet\n1:22 How a 2001 Plastic Card Became a $15 Billion Deposit Funnel\n2:54 The Zero-Percent Math Commercial Banks Can't Touch\n4:09 Breakage: The $222 Million Jackpot From Forgotten Cards\n5:36 Inside the 42-Day Float Conveyor\n6:38 Why McDonald's and Chipotle Can't Copy the Float\n7:58 Why Starbucks Still Isn't a Bank\n\nPrimary Sources:\n- **SBUX FY2026 10-K** (ended 2026-09-27, filed 2026-11-12, `0000829224-26-000162`): https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/0000829224-26-000162-index.html *(FY25 `0000829224-25-000114`, FY24 `0000829224-24-000057`)*\n- **SBUX Q4 FY2026 8-K** (filed 2026-10-29, `0000829224-26-000154`): https://www.sec.gov/Archives/edgar/data/829224/000082922426000154/0000829224-26-000154-index.html\n- **MCD FY2025 10-K** (ended 2025-12-31, filed 2026-02-24, `0000063908-26-000035`): https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/0000063908-26-000035-index.html\n- **CMG FY2025 10-K** (ended 2025-12-31, filed 2026-02-04, `0001058090-26-000009`): https://www.sec.gov/Archives/edgar/data/1058090/000105809026000009/0001058090-26-000009-index.html\n- **Starbucks Rewards 2026 Relaunch (Jan 29 / Mar 10, 2026):** https://about.starbucks.com/press/2026/starbucks-unveils-reimagined-loyalty-program-to-deliver-more-meaningful-value-personalization-and-engagement-to-members/\n- **Starbucks Card 25-Year History (Dec 23, 2026):** https://about.starbucks.com/stories/2026/a-look-back-at-25-years-of-starbucks-cards/\n- **Starbucks Card Terms:** https://www.starbucks.com/terms/manage-gift-cards\n- **FDIC Q3 2026 Profile:** https://www.fdic.gov/quarterly-banking-profile/quarterly-banking-profile-q3-2026\n- **FDIC National Rates (Dec 21, 2026):** https://www.fdic.gov/national-rates-and-rate-caps\n- **CFPB Payment Apps & Deposit Insurance Spotlight (June 2023):** https://www.consumerfinance.gov/data-research/research-reports/issue-spotlight-analysis-of-deposit-insurance-coverage-on-funds-stored-through-payment-apps/",
+  "tags": [
+    "Starbucks economics",
+    "Starbucks bank",
+    "Starbucks gift card float",
+    "Starbucks breakage revenue",
+    "Starbucks Form 10-K",
+    "corporate finance",
+    "shadow banking",
+    "Chipotle vs Starbucks",
+    "McDonald's debt",
+    "FDIC banks",
+    "Not Boring Economics"
+  ],
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep26Short1Vertical",
+      "role": "standalone_short",
+      "title": "Why Starbucks Holds More Deposits Than 85% of U.S. Banks",
+      "description": "Starbucks' audited FY2026 Form 10-K reveals $1.68B in prepaid stored-value card and loyalty float at 0.00% interest — larger than the total deposits held by 85.4% (3,579 of 4,190) of active FDIC-insured U.S. banks, with zero FDIC protection. Educational economic analysis only, never financial advice. #economics #starbucks #finance #shorts"
+    },
+    {
+      "id": "short2",
+      "compId": "Ep26Short2Vertical",
+      "role": "standalone_short",
+      "title": "How Forgotten Gift Cards Pay Starbucks $222M a Year",
+      "description": "In FY2026 alone, customers left $222.2M unspent on Starbucks gift cards and app balances — pure zero-COGS breakage revenue supplying 6.02% of operating profit under Washington State's gift card exemption (RCW 63.30). Educational economic analysis only, never financial advice. #economics #starbucks #accounting #shorts"
+    }
+  ],
+  "openingArchetype": "Form10KLineAuditSlam",
+  "thumbnailArchetype": "TactilePhysicalMetaphor",
+  "bgPalette": "EMERALD",
+  "layoutGeometry": "Diagonal Close-Up",
+  "bgmActs": [
+    "bgm_nbe_forensic_a.mp3"
+  ],
+  "durationSec": 557.51,
+  "gateReviews": {
+    "gateA": {
+      "round": 1,
+      "verdict": "PASS",
+      "winner": "B",
+      "score": 91,
+      "hardBlockers": 0,
+      "bgPalette": "EMERALD",
+      "layoutGeometry": "Diagonal Close-Up",
+      "headlineStyle": "Side Asymmetric Print Stack",
+      "deltaE": 34.26
+    },
+    "gateS": {
+      "round": 2,
+      "verdict": "PASS",
+      "score": 93,
+      "autoFails": 0
+    },
+    "gateB": {
+      "round": 1,
+      "verdict": "PASS",
+      "score": 93,
+      "autoFails": 0,
+      "rndVerdict": "PROMOTE",
+      "promotedBoard": "src/components/nbe/FloatYieldLedgerBoard.tsx"
+    }
+  },
+  "cloudRunId": "52482374380",
+  "outputs": {
+    "master16x9": {
+      "file": "Ep26_Master_16x9.mp4",
+      "durationSec": 557.51,
+      "sizeMiB": 517.45,
+      "lufs": -14.5,
+      "truePeak": -3.0,
+      "bgmActCount": 1,
+      "sha256": "95d6c79f7b7f0591855432822bc6978a0535935e7dd112a59e68a81cea1109dd"
+    },
+    "verticals": [
+      {
+        "file": "Ep26_Short1_9x16.mp4",
+        "durationSec": 48.31,
+        "sizeMiB": 32.56,
+        "lufs": -14.5,
+        "truePeak": -4.0,
+        "sha256": "2ea0c1bad17f3b32ac6f262d9b34df62bfcb89f8d28cf7e4387efb77585121a3"
+      },
+      {
+        "file": "Ep26_Short2_9x16.mp4",
+        "durationSec": 45.31,
+        "sizeMiB": 31.56,
+        "lufs": -14.4,
+        "truePeak": -4.5,
+        "sha256": "10a20d66a66f94c1ea3bf2fe15c4ff5ddbe312cc7af5a276a65fb008192de4ea"
+      }
+    ]
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v5.4",
+    "startedUtc": "2026-12-29T05:49:37Z",
+    "dispatchedUtc": "2026-12-29T08:31:56Z",
+    "completedUtc": "2026-12-29T08:49:46Z",
+    "totalCycleMinutes": 180.2,
+    "pausedMinutes": 77.5,
+    "activeCycleMinutes": 102.7,
+    "preProdMinutes": 162.3,
+    "cloudRenderMinutes": 13.4,
+    "proofQaMinutes": 3.2,
+    "deltaVsPrevMinutes": -88.3,
+    "tempoMedianPct": null,
+    "lufs": -14.5,
+    "truePeak": -3.0,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 1.2,
+      "sec_research": 13.0,
+      "script_vo": 24.0,
+      "tsx": 16.9,
+      "stills_qa": 29.7,
+      "qa_handoff": 3.2,
+      "cloudRender": 13.4
+    },
+    "topBottleneck": "stills_qa (29.7m active incl. 11 bare HeroMetricCard pre-still lint anchors + ch01_03/ch06_02 delta rebuild + pre-dispatch promote; excl. 77.5m host sandbox midnight-PT quota reset pause) & script_vo (24.0m incl. Gate S R1->R2 93/100 + 4-wide Puck synth 3.1m)",
+    "upgradeApplied": "First full v5.4 parallel DAG validation: Gate A R1 PASS (91/100, orthogonal A/B EMERALD/Diagonal Close-Up), Gate S R2 PASS (93/100, 9/9 zero-resynth 4-wide Puck @ 0.1 WPM spread), FIRST-EVER Gate B R1 PASS (93/100, PROMOTE FloatYieldLedgerBoard pre-dispatch, StoredValueVaultDiorama 212.81-225.97 luma), single-track master BGM rotated to bgm_nbe_forensic_a.mp3 (bgmActCount=1), and pre-TSX 1080p B-roll crop screening (16 clips, 25 MB, 0 foreign signs)."
+  }
+}

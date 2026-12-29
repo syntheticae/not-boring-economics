@@ -2983,7 +2983,130 @@
         "archiveSha256": "fd334b13b792a9abd5814ca8a0c127091b810c52059f3153590f0b19e1c3e994",
         "archivedUtc": "2026-12-29T04:38:12Z"
       }
+    },
+    {
+      "id": "ep26",
+      "status": "completed",
+      "title": "Starbucks Holds $1.7B at 0% Interest",
+      "evidenceTrack": "Track 1",
+      "primaryFiling": "Starbucks Corp. FY2026 Form 10-K (FY ended 2026-09-27, filed 2026-11-12, Acc. 0000829224-26-000162) + MCD/CMG FY2025 10-K + FDIC Q3 2026 BankFind API",
+      "pillar": "Company Forensics",
+      "ticker": "SBUX",
+      "thumbnailFile": "Ep26_Thumb_A.png",
+      "openingArchetype": "Form10KLineAuditSlam",
+      "thumbnailArchetype": "TactilePhysicalMetaphor",
+      "bgPalette": "EMERALD",
+      "layoutGeometry": "Diagonal Close-Up",
+      "bgmActs": [
+        "bgm_nbe_forensic_a.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52482374380",
+      "distinctiveEntities": [
+        "Starbucks Corporation (SBUX)",
+        "Stored Value Card Liability ($1,678.7M Note 11 / $1,758.4M BS)",
+        "Breakage Revenue ($222.2M FY26 / $652.2M 3-yr)",
+        "FDIC Q3 2026 BankFind Ledger (3,579 of 4,190 U.S. banks <= $1.68B)",
+        "Washington State Escheatment Exemption (RCW 63.30.010 / ch. 19.240)",
+        "Chipotle Mexican Grill (CMG) & McDonald's Corp. (MCD)",
+        "CFPB Nonbank Payment Apps Spotlight"
+      ],
+      "durationSec16x9": 557.51,
+      "verticalPack": {
+        "files": [
+          "Ep26_Short1_9x16.mp4",
+          "Ep26_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          48.31,
+          45.31
+        ],
+        "metrics": {
+          "lufs": [
+            -14.5,
+            -14.4
+          ],
+          "truePeak": [
+            -4.0,
+            -4.5
+          ],
+          "brollCoverageAvg": 48.8
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "round": 1,
+          "verdict": "PASS",
+          "winner": "B",
+          "score": 91,
+          "hardBlockers": 0,
+          "bgPalette": "EMERALD",
+          "layoutGeometry": "Diagonal Close-Up",
+          "headlineStyle": "Side Asymmetric Print Stack",
+          "deltaE": 34.26
+        },
+        "gateS": {
+          "round": 2,
+          "verdict": "PASS",
+          "score": 93,
+          "autoFails": 0
+        },
+        "gateB": {
+          "round": 1,
+          "verdict": "PASS",
+          "score": 93,
+          "autoFails": 0,
+          "rndVerdict": "PROMOTE",
+          "promotedBoard": "src/components/nbe/FloatYieldLedgerBoard.tsx"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.5,
+        "truePeak16x9": -3.0,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 29.1,
+        "dioramaLumaMin": 212.81
+      },
+      "innovationBet": {
+        "component": "FloatYieldLedgerBoard.tsx",
+        "promotedPath": "src/components/nbe/FloatYieldLedgerBoard.tsx",
+        "diorama": "StoredValueVaultDiorama.tsx",
+        "dioramaStatus": "EPISODE_ONLY",
+        "verdict": "PROMOTE",
+        "score": 93
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.4",
+        "startedUtc": "2026-12-29T05:49:37Z",
+        "dispatchedUtc": "2026-12-29T08:31:56Z",
+        "completedUtc": "2026-12-29T08:49:46Z",
+        "totalCycleMinutes": 180.2,
+        "pausedMinutes": 77.5,
+        "activeCycleMinutes": 102.7,
+        "preProdMinutes": 162.3,
+        "cloudRenderMinutes": 13.4,
+        "proofQaMinutes": 3.2,
+        "deltaVsPrevMinutes": -88.3,
+        "tempoMedianPct": null,
+        "lufs": -14.5,
+        "truePeak": -3.0,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 1.2,
+          "sec_research": 13.0,
+          "script_vo": 24.0,
+          "tsx": 16.9,
+          "stills_qa": 29.7,
+          "qa_handoff": 3.2,
+          "cloudRender": 13.4
+        },
+        "topBottleneck": "stills_qa (29.7m active incl. 11 bare HeroMetricCard pre-still lint anchors + ch01_03/ch06_02 delta rebuild + pre-dispatch promote; excl. 77.5m host sandbox midnight-PT quota reset pause) & script_vo (24.0m incl. Gate S R1->R2 93/100 + 4-wide Puck synth 3.1m)",
+        "upgradeApplied": "First full v5.4 parallel DAG validation: Gate A R1 PASS (91/100, orthogonal A/B EMERALD/Diagonal Close-Up), Gate S R2 PASS (93/100, 9/9 zero-resynth 4-wide Puck @ 0.1 WPM spread), FIRST-EVER Gate B R1 PASS (93/100, PROMOTE FloatYieldLedgerBoard pre-dispatch, StoredValueVaultDiorama 212.81-225.97 luma), single-track master BGM rotated to bgm_nbe_forensic_a.mp3 (bgmActCount=1), and pre-TSX 1080p B-roll crop screening (16 clips, 25 MB, 0 foreign signs)."
+      }
     }
   ],
-  "updatedUtc": "2026-12-29T04:35:44Z"
+  "updatedUtc": "2026-12-29T08:49:46Z"
 }
