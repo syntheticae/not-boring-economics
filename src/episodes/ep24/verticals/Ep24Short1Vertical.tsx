@@ -13,7 +13,7 @@ import {
   VerticalProgressBar,
 } from "../../../components/nbe/VerticalEditorialKit";
 import { NBE_COLORS, NBE_FONTS } from "../../../design/tokens";
-import { DeliveryBottleneckTrapBoard } from "../DeliveryBottleneckTrapBoard";
+import { DeliveryBottleneckTrapBoard } from "../../../components/nbe/DeliveryBottleneckTrapBoard";
 import { CutoutSpecimenStrip, SourceBadge } from "../components/ep24Ui";
 import { buildVerticalBlooms, buildVerticalSfx, getEp24Vertical, getVBeat, sliceVSubShots } from "./verticalHelpers";
 

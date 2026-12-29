@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-28T17:29:00Z",
+  "updatedUtc": "2026-12-29T01:11:35Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -423,6 +423,37 @@
         "shadow_catcher",
         "editorial_layer"
       ]
+    },
+    {
+      "path": "src/components/nbe/DeliveryBottleneckTrapBoard.tsx",
+      "episode": "ep24",
+      "verdict": "PROMOTE (Gate B R2 95/100 \u2014 2-stage hub-lock squeeze to short-reversal negative-value collapse ledger)",
+      "tags": [
+        "commodities",
+        "futures",
+        "delivery_bottleneck",
+        "corner_squeeze",
+        "short_reversal",
+        "negative_price",
+        "roughjs",
+        "compact_9x16"
+      ]
+    },
+    {
+      "path": "src/components/nbe/OnionVaultDiorama.tsx",
+      "episode": "ep24",
+      "verdict": "Bright Studio 3D v5.3 (luma 216.71-218.75, continuous rail boxcar loop, gold settlement coin arc, tumbling pit tickets & DioramaEditorialLayer)",
+      "tags": [
+        "3d",
+        "commodities",
+        "futures",
+        "cold_storage",
+        "delivery_chokepoint",
+        "railcar_loop",
+        "coins_only_gold",
+        "shadow_catcher",
+        "editorial_layer"
+      ]
     }
   ],
   "dioramas3D": [
@@ -557,6 +588,12 @@
       "file": "src/components/nbe/CornerLandlordDiorama.tsx",
       "meanLumaVerified": 219.6,
       "notes": "Dual-mode Bright Studio 3D v5.3 (lease_enforcer 16:9 219.60 & master_sublease 9:16 233.88; RoomEnvironment + ACESFilmic + Edges + continuous golden rent coin arcs & 3-stage camera + seamless shadowMaterial floor + integrated DioramaEditorialLayer ledger grid, timed Caveat spidol arrows, floating mini-chart, and slamming stamp)."
+    },
+    {
+      "name": "OnionVaultDiorama",
+      "file": "src/components/nbe/OnionVaultDiorama.tsx",
+      "meanLumaVerified": 216.71,
+      "notes": "Dual-mode Bright Studio 3D v5.3 (chicago_squeeze 16:9 218.75/216.71 & recondition_loop; RoomEnvironment + ACESFilmic + Edges + continuous rail boxcars, golden settlement coin arcs & tumbling CME pit order tickets + seamless shadowMaterial floor + integrated DioramaEditorialLayer ledger grid, timed Caveat spidol arrows, hoisted 3D cutout sticker, floating mini-chart, and slamming stamp)."
     }
   ],
   "audioGrooves": [
@@ -1295,6 +1332,39 @@
         "property",
         "contract",
         "ep23_promoted"
+      ]
+    },
+    {
+      "path": "public/media/nbe/onion_sack_cutout.png",
+      "tags": [
+        "onion",
+        "burlap_sack",
+        "agriculture",
+        "commodity",
+        "futures",
+        "ep24_promoted"
+      ]
+    },
+    {
+      "path": "public/media/nbe/silver_dime_cutout.png",
+      "tags": [
+        "dime",
+        "coin",
+        "ten_cents",
+        "negative_price",
+        "currency",
+        "ep24_promoted"
+      ]
+    },
+    {
+      "path": "public/media/nbe/cinema_ticket_cutout.png",
+      "tags": [
+        "movie_ticket",
+        "box_office",
+        "hollywood",
+        "cinema",
+        "dodd_frank",
+        "ep24_promoted"
       ]
     }
   ],

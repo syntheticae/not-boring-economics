@@ -17,7 +17,7 @@ import { RedPenWrap } from "../../../components/nbe/RedPen";
 import { SplitFlapCounterNBE } from "../../../components/nbe/SplitFlapCounterNBE";
 import { SplitFootageDesk } from "../../../components/nbe/SplitFootageDesk";
 import { NBE_COLORS, NBE_FONTS } from "../../../design/tokens";
-import { DeliveryBottleneckTrapBoard } from "../DeliveryBottleneckTrapBoard";
+import { DeliveryBottleneckTrapBoard } from "../../../components/nbe/DeliveryBottleneckTrapBoard";
 import {
   CutoutSpecimenStrip,
   HeroMetricCard,

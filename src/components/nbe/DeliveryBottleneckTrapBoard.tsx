@@ -1,8 +1,8 @@
 import React, { useMemo } from "react";
 import { Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import rough from "roughjs";
-import { EditorialHeadlineReveal } from "../../components/nbe/EditorialTextReveal";
-import { RedPenWrap } from "../../components/nbe/RedPen";
+import { EditorialHeadlineReveal } from "./EditorialTextReveal";
+import { RedPenWrap } from "./RedPen";
 import { NBE_COLORS, NBE_FONTS } from "../../design/tokens";
 
 export interface BottleneckPhaseRow {

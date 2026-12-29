@@ -14,7 +14,7 @@ import { RedPenWrap } from "../../../components/nbe/RedPen";
 import { SplitFlapCounterNBE } from "../../../components/nbe/SplitFlapCounterNBE";
 import { SplitFootageDesk } from "../../../components/nbe/SplitFootageDesk";
 import { NBE_COLORS, NBE_FONTS } from "../../../design/tokens";
-import { OnionVaultDiorama } from "../components/OnionVaultDiorama";
+import { OnionVaultDiorama } from "../../../components/nbe/OnionVaultDiorama";
 import {
   CutoutSpecimenStrip,
   MotionHold,

@@ -22,4 +22,6 @@ Every component below graduated via Gate B `PROMOTE`, obeys zero-2D-gold and zer
 | `AssetCapCeilingBoard.tsx` | EP20 (`95/100`) | Hard regulatory ceiling bar chart -> ranked uncapped peer compounding divergence |
 | `MatchingChainBoard.tsx` | EP21 (`96/100`) | Barter deadlock (`$0` ban) -> 4-node sequential altruistic domino matching chain |
 | `WaitlistAllocationLedger.tsx` | EP22 (`95/100`) | Walk-in cash barrier (`Exhibition Only`) -> roughjs sorting filter -> purchase-history spend ladder |
+| `PropertyLeaseStackBoard.tsx` | EP23 (`96/100`) | Top-line rent/royalty lease stack -> roughjs margin-chasm conduit -> landlord vs operator split |
+| `DeliveryBottleneckTrapBoard.tsx` | EP24 (`95/100`) | Two-stage physical delivery hub lock (`98%` vault gauge) -> roughjs `FLIP TO SHORT` reversal -> negative-value collapse bars |
 | `DioramaEditorialLayer.tsx` | v5.2 (Core Kit) | Reusable 3D overlay stage: subtle ledger grid, timed `Caveat` spidol arrows, `roughjs` markers, 3D cutout stickers, floating mini-chart, slamming stamp |

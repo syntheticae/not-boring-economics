@@ -89,7 +89,7 @@
     {
       "id": "ep02",
       "status": "completed",
-      "title": "NVIDIA Prints $130B Profit — Then Pays Its Own Customers",
+      "title": "NVIDIA Prints $130B Profit \u2014 Then Pays Its Own Customers",
       "primaryFiling": "NVDA FY2026 Form 10-K (0001045810-26-000021)",
       "pillar": "Business Model / Forensic Accounting",
       "thumbnailFile": "Ep02_Thumb_A_v5.png",
@@ -272,7 +272,7 @@
     {
       "id": "ep04",
       "status": "completed",
-      "title": "Amazon Spent $103B on Free Shipping — and Made $80B",
+      "title": "Amazon Spent $103B on Free Shipping \u2014 and Made $80B",
       "primaryFiling": "AMZN FY2025 Form 10-K (0001018724-26-000004) & Q3 2026 10-Q (0001018724-26-000040) + WMT/GOOGL/META FY25/26 10-Ks",
       "pillar": "Business Model / Forensic Accounting",
       "thumbnailFile": "Ep04_Thumb_A_v5.png",
@@ -741,7 +741,7 @@
     {
       "id": "ep08",
       "status": "completed",
-      "title": "Google Made $201B — Then Borrowed $85B",
+      "title": "Google Made $201B \u2014 Then Borrowed $85B",
       "evidenceTrack": "Track 1",
       "primaryFiling": "Alphabet Inc. Q3 2026 Form 10-Q (0001652044-26-000084, filed Oct 29 2026) + Q1/Q2 2026 Form 10-Qs + FY2025 Form 10-K + 2026 SEC Peer Filings (AAPL FY26 10-K, MSFT FY26 10-K, META Q3 2026 10-Q, AMZN Q3 2026 10-Q)",
       "pillar": "Company Forensics",
@@ -1203,7 +1203,7 @@
           "qa_handoff": 6.1,
           "cloudRender": 15.9
         },
-        "topBottleneck": "stills_qa (55.1m across Gate B R1+R2 incl. Cyrillic/Georgian B-roll purge) + script_vo (20.9m incl. Gate A R1-R3 thumbnail rebuilds) — ALL-TIME RECORD cloud_render 15.9m (Ch05 3D 7m21s, master-16x9 7m16s, master-teasers 1m25s)",
+        "topBottleneck": "stills_qa (55.1m across Gate B R1+R2 incl. Cyrillic/Georgian B-roll purge) + script_vo (20.9m incl. Gate A R1-R3 thumbnail rebuilds) \u2014 ALL-TIME RECORD cloud_render 15.9m (Ch05 3D 7m21s, master-16x9 7m16s, master-teasers 1m25s)",
         "upgradeApplied": "Promoted FranchiseFeeSplitCard to src/components/nbe/ (Gate B R2 93/100, PROMOTE 23/25); lifted PaperVsCashReconciler stamp above card border; enforced HotelFranchiseDiorama >=100px 16:9 top safe margin + silver EMV card detail; banned pixabay_42701 (Cyrillic blueprints) & pixabay_239967 (Georgian Batumi hotel sign); shattered cloud render record at 15m53s (-31.8% vs EP10)"
       },
       "mediaArchive": {
@@ -1220,7 +1220,7 @@
       "id": "ep12",
       "status": "completed",
       "title": "Why Smart People Pay $3 for a $1 Bill",
-      "primaryFiling": "Shubik (1971) JCR 15(1):109-111; Teger (1980); O'Neill (1986) JCR 30(1):33-50; Murnighan (2002) JME 26(1):56-69; Augenblick (2016) ReStud 83(1):58-86; Morone et al. (2019); UK NAO (2001) & Binmore-Klemperer (2002); CESifo WP 584 (Germany €50.8B); U.S. FCC Auction 107 ($81.17B)",
+      "primaryFiling": "Shubik (1971) JCR 15(1):109-111; Teger (1980); O'Neill (1986) JCR 30(1):33-50; Murnighan (2002) JME 26(1):56-69; Augenblick (2016) ReStud 83(1):58-86; Morone et al. (2019); UK NAO (2001) & Binmore-Klemperer (2002); CESifo WP 584 (Germany \u20ac50.8B); U.S. FCC Auction 107 ($81.17B)",
       "pillar": "Everyday Paradox",
       "evidenceTrack": "Track 3",
       "thumbnailFile": "Ep12_Thumb_A.png",
@@ -1327,7 +1327,7 @@
           "qa_handoff": 9.4,
           "cloudRender": 11.9
         },
-        "topBottleneck": "script_vo wall-clock (204.5m incl. ~150m remote session pause/compaction gap; active pre-prod ~145m incl. Gate A R1-R2 + Gate B R1-R2 65.5m) — ALL-TIME STUDIO RECORD cloud_render 11.95m / 717s (Ch05 3D 4m59s, master-16x9 4m18s, master-teasers 1m26s)!",
+        "topBottleneck": "script_vo wall-clock (204.5m incl. ~150m remote session pause/compaction gap; active pre-prod ~145m incl. Gate A R1-R2 + Gate B R1-R2 65.5m) \u2014 ALL-TIME STUDIO RECORD cloud_render 11.95m / 717s (Ch05 3D 4m59s, master-16x9 4m18s, master-teasers 1m26s)!",
         "upgradeApplied": "Promoted EscalationBidLadder to src/components/nbe/ (Gate B R2 95/100, PROMOTE 23/25); pioneered seamless shadowMaterial floor on DollarAuctionDiorama (zero 9:16 horizon cutoff seam, luma 217.97-224.88) + un-tinted #FFFFFF CanvasTexture paddle material + Studio Gold coins + compact 9:16 floating data pills; hardened SplitFootageDesk top=108px safe margin & graph-grid split desk; added steep-drop auto-nudge to MarkerLineChart; shattered ALL-TIME cloud render record at 11m57s (-24.8% vs EP11)!"
       },
       "mediaArchive": {
@@ -1455,7 +1455,7 @@
           "qa_handoff": 9.4,
           "cloudRender": 12.3
         },
-        "topBottleneck": "stills_qa (72.2m incl. ~22m stuck inherit Gate B R1 -2010 server stall + Gate B R1->R2 B-roll/circle fixes) & sec_research/script_vo (42.2m incl. Gate A R1-R3 + Ch04 Cruzeiro re-synth) — cloud_render 12.3m (738s) w/ NEW RECORDS: Ch05 3D 4m36s, master-16x9 3m40s, master-teasers 1m20s!",
+        "topBottleneck": "stills_qa (72.2m incl. ~22m stuck inherit Gate B R1 -2010 server stall + Gate B R1->R2 B-roll/circle fixes) & sec_research/script_vo (42.2m incl. Gate A R1-R3 + Ch04 Cruzeiro re-synth) \u2014 cloud_render 12.3m (738s) w/ NEW RECORDS: Ch05 3D 4m36s, master-16x9 3m40s, master-teasers 1m20s!",
         "upgradeApplied": "Promoted DualPriceStickerTicker to src/components/nbe/ (Gate B R2 95/100, PROMOTE 24/25); built bright studio PlanoRealDiorama (luma 231.4-235.18, seamless shadowMaterial); widened VerticalFullBleedBroll left safe inset (+44px); banned pixabay_91679 (Euro coins) & pixabay_68062 (mirrored clock); set new cloud mastering records (master-16x9 3m40s, master-teasers 1m20s, Ch05 3D 4m36s)"
       },
       "mediaArchive": {
@@ -1575,7 +1575,7 @@
           "qa_handoff": 4.5,
           "cloudRender": 14.0
         },
-        "topBottleneck": "stills_qa (56.6m across Gate B R1+R2 incl. 18-clip CRF-26 B-roll re-trim & context compaction) — cloud_render 14.0m (842s) w/ NEW ALL-TIME RECORDS: Ch05 3D 4m15s & master-teasers 1m06s!",
+        "topBottleneck": "stills_qa (56.6m across Gate B R1+R2 incl. 18-clip CRF-26 B-roll re-trim & context compaction) \u2014 cloud_render 14.0m (842s) w/ NEW ALL-TIME RECORDS: Ch05 3D 4m15s & master-teasers 1m06s!",
         "upgradeApplied": "Retired Teaser1 on EP14+ (2 Standalone Shorts, 9 Puck TTS calls, 14/14 cloud jobs green); promoted MarketplaceFloatSiphonCard to src/components/nbe/ (Gate B R2 95/100, PROMOTE 24/25); fixed VerticalCaptionBand overflow shadow clip permanently; built UberFloatDiorama (luma 235.84-236.21); banned pixabay_349089 (Spanish Binance UI) & pixabay_132849 (Euro plates)"
       },
       "mediaArchive": {
@@ -1591,7 +1591,7 @@
     {
       "id": "ep15",
       "status": "completed",
-      "title": "Why 59¢ Ramen Became Money Inside Prison",
+      "title": "Why 59\u00a2 Ramen Became Money Inside Prison",
       "evidenceTrack": "Track 2",
       "primaryFiling": "Michael Gibson-Light (2018) Qualitative Sociology 41(2):199-220 (18-month Sunbelt state prison audit & Table 2) + R. A. Radford (1945) Economica 12(48):189-201 + Federal BOP 2004 Smoking Ban & TRUFACS Commissary Lists + The Appeal 46-State Prison Commissary Database (April 2024, Florida $1.06 soup & 35.6% Keefe $175M site commission) + Prison Policy Initiative (Raher 2018, $947/yr canteen spend) + ACLU & UChicago Captive Labor Report (2022, $0.14-$0.63/hr wages & 7 zero-wage states)",
       "pillar": "Wild Money & History",
@@ -1696,7 +1696,7 @@
           "qa_handoff": 5.3,
           "cloudRender": 12.7
         },
-        "topBottleneck": "stills_qa (45.1m across Gate B R1+R2 converting SplitFootageDesk split->fullbleed & yellow->red EvidenceHighlightCard wash) — cloud_render 12.7m (763s, 14/14 green first try: bundle 44s, Ch05 3D 4m52s, master-16x9 4m32s, master-teasers 1m33s)!",
+        "topBottleneck": "stills_qa (45.1m across Gate B R1+R2 converting SplitFootageDesk split->fullbleed & yellow->red EvidenceHighlightCard wash) \u2014 cloud_render 12.7m (763s, 14/14 green first try: bundle 44s, Ch05 3D 4m52s, master-16x9 4m32s, master-teasers 1m33s)!",
         "upgradeApplied": "Promoted CommodityBarterRateBoard to src/components/nbe/ (Gate B R2 95/100, PROMOTE); built bright studio PrisonCommissaryDiorama (luma 235.50-236.49, elevated pedestal above GoldCoinStream); standardized SplitFootageDesk mode=fullbleed + EvidenceHighlightCard highlightColor=red; cleared Gate A in 1 round (92/100); banned pixabay_117216, pixabay_21117 & pixabay_142755"
       },
       "mediaArchive": {
@@ -1818,7 +1818,7 @@
           "qa_handoff": 33.7,
           "cloudRender": 13.9
         },
-        "topBottleneck": "qa_handoff 826MB home download + stills_qa (24.6m across Gate B R1->R2) & broll (15.2m) — preProd 63.2m & cloud_render 13.95m (837s, 14/14 green first try: bundle 45s, master-teasers 1m13s)!",
+        "topBottleneck": "qa_handoff 826MB home download + stills_qa (24.6m across Gate B R1->R2) & broll (15.2m) \u2014 preProd 63.2m & cloud_render 13.95m (837s, 14/14 green first try: bundle 45s, master-teasers 1m13s)!",
         "upgradeApplied": "Mode Lokal Hybrid takeover after Remote limit; promoted HotellingLineArena (Gate B R2 96/100, PROMOTE) + HotellingCornerDiorama (luma 231.39-234.56) to src/components/nbe/; cleared Gate A in 1 round (86/100); added chunk-resume & Azure SAS token refresh to pull_cloud_artifacts.py; enforced highlightColor=yellow ban in pre_flight_lint.py & Windows npx resolution in render_episode_stills.py"
       },
       "mediaArchive": {
@@ -1947,7 +1947,7 @@
           "qa_handoff": 9.7,
           "cloudRender": 14.7
         },
-        "topBottleneck": "stills_qa (33.8m incl. pre-Gate-B polygon cutout recolor & PriceTagFlipCompare inputRange guard -> paid off w/ ALL-TIME RECORD Gate B R1 PASS 97/100 in 1 round!) + script_vo (24.2m across 9 Puck TTS calls + full audio QA) — cloud_render 14.7m (14/14 green first try, NEW ALL-TIME 3D RECORD Ch05 3m58s!)",
+        "topBottleneck": "stills_qa (33.8m incl. pre-Gate-B polygon cutout recolor & PriceTagFlipCompare inputRange guard -> paid off w/ ALL-TIME RECORD Gate B R1 PASS 97/100 in 1 round!) + script_vo (24.2m across 9 Puck TTS calls + full audio QA) \u2014 cloud_render 14.7m (14/14 green first try, NEW ALL-TIME 3D RECORD Ch05 3m58s!)",
         "upgradeApplied": "Promoted RazorBladeLockInBoard to src/components/nbe/ (ALL-TIME RECORD Gate B R1 97/100 PASS, PROMOTE in 1 round!) + ToastCounterDiorama (luma 231.78-234.99, ALL-TIME 3D CLOUD RECORD 3m58s); hardened PriceTagFlipCompare negative-startFrame stringDraw guard; full-res screened 18 daylight B-roll clips (28.67 MB) catching & banning pixabay_33256 (CLASSICO/GALLO bottle) + 5 Asian street-signage IDs pre-TSX"
       }
     },
@@ -1956,7 +1956,7 @@
       "status": "completed",
       "title": "In a $0 World, Who Gets the Beach House?",
       "evidenceTrack": "Track 3",
-      "primaryFiling": "Fred Hirsch (1976) Social Limits to Growth (Harvard Univ. Press) + Yoram Barzel (1974) JLE 17(1):73-95 + Bostadsförmedlingen i Stockholm AB Annual Queue Report (Jan 19, 2026: 894,592 queued, 21.0-yr Innerstaden wait) + U.S. Census Bureau (134M households) & NOAA Shoreline Mileage (~900 sandy residential miles / ~45,000 lots) + Alvin E. Roth (2015) & BLM Paria Canyon The Wave Lottery (64/day vs 168,317 entries) + R.A. Radford (1945) Economica 12(48):189-201 + János Kornai (1980) & Mikhail Voslensky (1984) + Henry George (1879) + William Vickrey (1961) Journal of Finance 16(1):8-37 + Posner & Weyl (2018) + Singapore HDB/SLA (~90% state land, 88.9% homeownership) + Alaska Permanent Fund FY2026 Annual Report ($91.9B fund, $1,200 PFD)",
+      "primaryFiling": "Fred Hirsch (1976) Social Limits to Growth (Harvard Univ. Press) + Yoram Barzel (1974) JLE 17(1):73-95 + Bostadsf\u00f6rmedlingen i Stockholm AB Annual Queue Report (Jan 19, 2026: 894,592 queued, 21.0-yr Innerstaden wait) + U.S. Census Bureau (134M households) & NOAA Shoreline Mileage (~900 sandy residential miles / ~45,000 lots) + Alvin E. Roth (2015) & BLM Paria Canyon The Wave Lottery (64/day vs 168,317 entries) + R.A. Radford (1945) Economica 12(48):189-201 + J\u00e1nos Kornai (1980) & Mikhail Voslensky (1984) + Henry George (1879) + William Vickrey (1961) Journal of Finance 16(1):8-37 + Posner & Weyl (2018) + Singapore HDB/SLA (~90% state land, 88.9% homeownership) + Alaska Permanent Fund FY2026 Annual Report ($91.9B fund, $1,200 PFD)",
       "pillar": "Economic Thought Experiments",
       "thumbnailFile": "Ep18_Thumb_A.png",
       "openingArchetype": "CounterintuitiveNumberReveal",
@@ -2071,7 +2071,7 @@
           "qa_handoff": 5.0,
           "cloudRender": 15.2
         },
-        "topBottleneck": "stills_qa (66.3m across pre-critic self-QA + Gate B R1->R2 + context compaction; persistent-browser 44 stills in ALL-TIME RECORD 46.7s & 21-still flash delta 14.2s) + sec_research/Gate A R1-R3 (31.7m) — cloud_render 15.2m (14/14 green first try: NEW RECORDS bundle 38s, Short1 2m41s, master-teasers 1m01s, cleanup 8s!)",
+        "topBottleneck": "stills_qa (66.3m across pre-critic self-QA + Gate B R1->R2 + context compaction; persistent-browser 44 stills in ALL-TIME RECORD 46.7s & 21-still flash delta 14.2s) + sec_research/Gate A R1-R3 (31.7m) \u2014 cloud_render 15.2m (14/14 green first try: NEW RECORDS bundle 38s, Short1 2m41s, master-teasers 1m01s, cleanup 8s!)",
         "upgradeApplied": "Promoted PositionalScarcityBoard (Gate B R2 95/100, PROMOTE) & PositionalCoastDiorama (luma 233.52-236.74) to src/components/nbe/; calibrated 16:9 transition SFX <= 0.22 landing Master 16:9 right on -14.8 LUFS / -3.5 dBTP (fixing EP17 -17.3 LUFS); increased PnLStatement row padding 13->18px & eliminated yellow row wash; extended broll_fetcher CRF auto-step to 29 for high-entropy surf footage; set new all-time stills batch (44 stills in 46.7s, 21-still delta 14.2s) & cloud mastering records (bundle 38s, Short1 2m41s, master-teasers 1m01s)"
       }
     },
@@ -2193,7 +2193,7 @@
           "qa_handoff": 3.4,
           "cloudRender": 15.2
         },
-        "topBottleneck": "stills_qa (39.7m across pre-critic self-QA + Gate B R1->R2 + compaction; 41 stills in 53s) & script_vo (32.3m across 9 Puck TTS calls + full audio QA) — preProd cut -54.0m vs EP18; cloud_render 15.2m (912s, 14/14 green w/ NEW ALL-TIME RECORD master-teasers 50s!)",
+        "topBottleneck": "stills_qa (39.7m across pre-critic self-QA + Gate B R1->R2 + compaction; 41 stills in 53s) & script_vo (32.3m across 9 Puck TTS calls + full audio QA) \u2014 preProd cut -54.0m vs EP18; cloud_render 15.2m (912s, 14/14 green w/ NEW ALL-TIME RECORD master-teasers 50s!)",
         "upgradeApplied": "Debuted NBE v5.0 flagship (3-surface GraphPaperDesk, 8-track CC0 nbe_studio BGM @ 0.28 + pauseBloomWindows, transient B-roll overlays, ForensicMapCanvas, StagedMarkerLineChart, SplitFlapCounterNBE); fixed render-episode.yml sparse-checkout to include public/audio/nbe_studio + added 7th v5 contract test; promoted SeigniorageFloorLedger (Gate B R2 95/100, PROMOTE) & StatelessMintDiorama (luma 234.32-238.51); raised SplitFlapCounterNBE tileH 1.44->1.68 & BrollOverlayKitNBE 9:16 botY +245; fixed .gitignore studio-brain symlink rule"
       }
     },
@@ -2316,16 +2316,16 @@
           "qa_handoff": 8.3,
           "cloudRender": 14.8
         },
-        "topBottleneck": "stills_qa (38.9m across Gate B R1->R2 + batched 10-fix pass; NEW STILLS RECORD 41 stills in 35.5s & 4-still micro-delta 13.3s) & script_vo (16.9m across 9 Puck TTS calls + audio QA) — preProd cut -28.0m vs EP19; cloud_render 14.8m (885s, 14/14 green first try w/ NEW ALL-TIME RECORDS Ch05 3D 3m31s & Short2 2m24s!)",
+        "topBottleneck": "stills_qa (38.9m across Gate B R1->R2 + batched 10-fix pass; NEW STILLS RECORD 41 stills in 35.5s & 4-still micro-delta 13.3s) & script_vo (16.9m across 9 Puck TTS calls + audio QA) \u2014 preProd cut -28.0m vs EP19; cloud_render 14.8m (885s, 14/14 green first try w/ NEW ALL-TIME RECORDS Ch05 3D 3m31s & Short2 2m24s!)",
         "upgradeApplied": "Promoted AssetCapCeilingBoard (Gate B R2 95/100, PROMOTE) & BankCapVaultDiorama (luma 231.18-231.81, ALL-TIME 3D CLOUD RECORD 3m31s) to src/components/nbe/; added noteColor/arrowColor props to CutoutStage.tsx (EP19 lesson #1); upgraded ForensicMapCanvas.tsx w/ SAFE_9X16 pin clamping, vertical progress-bar clearance scrim, white ink arc labels & labelDy; cleared Gate A in 1 round (91/100); hoisted 3 bank cutouts to public/media/nbe/; set new stills (41 in 35.5s) & Short2 (2m24s) records"
       }
     },
     {
       "id": "ep21",
       "status": "completed",
-      "title": "You Can't Buy a Kidney — The $0 Fix",
+      "title": "You Can't Buy a Kidney \u2014 The $0 Fix",
       "evidenceTrack": "Track 2",
-      "primaryFiling": "National Organ Transplant Act of 1984 (42 U.S.C. § 274e) & Charlie Norwood Living Organ Donation Act of 2007 (Pub. L. 110-144, CRS RL33902) + OPTN/HRSA 2024 Annual Kidney Transplant Data Report (~90,000 waitlist, 6,418 living donors) + Royal Swedish Academy of Sciences 2012 Nobel Prize Scientific Background (Roth & Shapley) + Roth (2007 JEP, Repugnance) & Roth, Sönmez & Ünver (2004 QJE / 2007 AER) + Rees, Roth et al. (2009 NEJM 360:1096-1101, NEAD chains) + National Kidney Registry Chain 124 (30 transplants, 17 hospitals, 11 states) & Multicenter KPD Review (PMC12646967: 1,744 NKR transplants in 2024, 10,000+ cumulative) + Ashlagi & Roth (2014 Theoretical Economics, Hospital Free Riding) + NIH/NIDDK USRDS 2026 Annual Data Report Ch. 9 ($57.1B ESKD Medicare spending, $111,070 vs $41,586 PPPY = $69,484/yr savings) + Veale & Gritsch UCLA/NKR Family Voucher 7-Year Audit (250 donations -> 573 transplants, 36-155 day match) + Prendergast (2017 JEP, Feeding America Choice System +100M lbs)",
+      "primaryFiling": "National Organ Transplant Act of 1984 (42 U.S.C. \u00a7 274e) & Charlie Norwood Living Organ Donation Act of 2007 (Pub. L. 110-144, CRS RL33902) + OPTN/HRSA 2024 Annual Kidney Transplant Data Report (~90,000 waitlist, 6,418 living donors) + Royal Swedish Academy of Sciences 2012 Nobel Prize Scientific Background (Roth & Shapley) + Roth (2007 JEP, Repugnance) & Roth, S\u00f6nmez & \u00dcnver (2004 QJE / 2007 AER) + Rees, Roth et al. (2009 NEJM 360:1096-1101, NEAD chains) + National Kidney Registry Chain 124 (30 transplants, 17 hospitals, 11 states) & Multicenter KPD Review (PMC12646967: 1,744 NKR transplants in 2024, 10,000+ cumulative) + Ashlagi & Roth (2014 Theoretical Economics, Hospital Free Riding) + NIH/NIDDK USRDS 2026 Annual Data Report Ch. 9 ($57.1B ESKD Medicare spending, $111,070 vs $41,586 PPPY = $69,484/yr savings) + Veale & Gritsch UCLA/NKR Family Voucher 7-Year Audit (250 donations -> 573 transplants, 36-155 day match) + Prendergast (2017 JEP, Feeding America Choice System +100M lbs)",
       "pillar": "Economic Thought Experiments",
       "ticker": null,
       "thumbnailFile": "Ep21_Thumb_A.png",
@@ -2443,7 +2443,7 @@
           "qa_handoff": 10.0,
           "cloudRender": 14.1
         },
-        "topBottleneck": "script_vo (62.2m incl. 4-round Gate S blind script polish + 9 Puck TTS + 16-clip B-roll re-trim) & stills_qa (33.6m across Gate B R1->R2 7-fix pass) — cloud_render 14.1m (844s, NEW ALL-TIME CLOUD RECORD, 14/14 green first try: bundle 43s, master-teasers 1m05s, master-16x9 4m38s, cleanup 7s!)",
+        "topBottleneck": "script_vo (62.2m incl. 4-round Gate S blind script polish + 9 Puck TTS + 16-clip B-roll re-trim) & stills_qa (33.6m across Gate B R1->R2 7-fix pass) \u2014 cloud_render 14.1m (844s, NEW ALL-TIME CLOUD RECORD, 14/14 green first try: bundle 43s, master-teasers 1m05s, master-16x9 4m38s, cleanup 7s!)",
         "upgradeApplied": "Upgraded to NBE v5.2 flagship & re-rendered (run 52225889495): permanently deleted & banned dramatic tension BGM (bgm_nbe_tension_a/b.mp3 -> 6 clean editorial tracks), built master-level continuous 2-act BGM engine in master_v5_singlepass.py (Act 1 Ch01-Ch04 forensic_a -> 3.0s qsin equal-power crossfade at 05:45 -> Act 2 Ch05-Ch07 market_a, 14s groove loop continuation, 0 chapter-seam cuts), promoted DioramaEditorialLayer.tsx & upgraded SwapChainDiorama.tsx (rebound physics, 3-stage camera, timed Caveat spidol notes/arrows, roughjs markers, hoisted 3D cutout stickers, floating mini-charts, slamming stamps), fixed Ch03 S3[1]+S3[2] 7.6s dead zone & Ch07 UK map pin collision, tightened mobile title to 35 chars"
       },
       "mediaArchive": {
@@ -2461,7 +2461,7 @@
       "status": "completed",
       "title": "Why Rolex Won't Sell You a $10K Watch",
       "evidenceTrack": "Track 2",
-      "primaryFiling": "Federation of the Swiss Watch Industry (FH / FHS) 2025 Export Statistics (CHF 25.6B, 14.6M units, -51% vs 2011) + Fondation Hans Wilsdorf Governance & History (Est. 1945, 100% owner since 1960) + Autorité de la concurrence Decision 23-D-13 (€91.6M online distribution fine, Dec 2023) + Watches of Switzerland Group PLC FY26 Results (£1.83B revenue, 35.6% gross margin, ~8.5% operating profit) + Cavalleri v. Hermès International (N.D. Cal. Sept 17 2025 dismissal, appeal pending in 9th Cir.) + Rolex Newsroom Bucherer Acquisition (100+ doors), Rolex Certified Pre-Owned (RCPO), & Bulle Campus (CHF 1B+, 288,000 m², 2,000+ staff, 2029) + Morgan Stanley & LuxeConsult Ninth Annual Swiss Watch Report (Feb 2026: est. CHF 11.0B wholesale, 1.15M units, 76% private profit pool) + WatchCharts / Morgan Stanley RCPO & Secondary Spreads (~$500M -> $1B pace, +22.6%-30.2% trust markup) + Gary S. Becker (1991 JPE 99(5):1109-1116) & Okhunjanov, McCluskey & Mittelhammer (2024 AEA)",
+      "primaryFiling": "Federation of the Swiss Watch Industry (FH / FHS) 2025 Export Statistics (CHF 25.6B, 14.6M units, -51% vs 2011) + Fondation Hans Wilsdorf Governance & History (Est. 1945, 100% owner since 1960) + Autorit\u00e9 de la concurrence Decision 23-D-13 (\u20ac91.6M online distribution fine, Dec 2023) + Watches of Switzerland Group PLC FY26 Results (\u00a31.83B revenue, 35.6% gross margin, ~8.5% operating profit) + Cavalleri v. Herm\u00e8s International (N.D. Cal. Sept 17 2025 dismissal, appeal pending in 9th Cir.) + Rolex Newsroom Bucherer Acquisition (100+ doors), Rolex Certified Pre-Owned (RCPO), & Bulle Campus (CHF 1B+, 288,000 m\u00b2, 2,000+ staff, 2029) + Morgan Stanley & LuxeConsult Ninth Annual Swiss Watch Report (Feb 2026: est. CHF 11.0B wholesale, 1.15M units, 76% private profit pool) + WatchCharts / Morgan Stanley RCPO & Secondary Spreads (~$500M -> $1B pace, +22.6%-30.2% trust markup) + Gary S. Becker (1991 JPE 99(5):1109-1116) & Okhunjanov, McCluskey & Mittelhammer (2024 AEA)",
       "pillar": "Everyday Paradox",
       "ticker": null,
       "thumbnailFile": "Ep22_Thumb_A.png",
@@ -2576,7 +2576,7 @@
           "qa_handoff": 9.0,
           "cloudRender": 14.4
         },
-        "topBottleneck": "stills_qa (65.7m across Gate B R1->R2 8-fix batch + Cyrillic watch clip swap pixabay_122809->43295) & script_vo (41.1m incl. 2-round Gate S 88/100 + 10 Puck TTS calls w/ Ch06 pronunciation fix) — cloud_render 14.4m (862s, 14/14 green first try: bundle 54s, Short2 3m07s, Short1 3m11s, Ch05 3D 7m48s, master-teasers 1m21s, master-16x9 4m31s, cleanup 12s)",
+        "topBottleneck": "stills_qa (65.7m across Gate B R1->R2 8-fix batch + Cyrillic watch clip swap pixabay_122809->43295) & script_vo (41.1m incl. 2-round Gate S 88/100 + 10 Puck TTS calls w/ Ch06 pronunciation fix) \u2014 cloud_render 14.4m (862s, 14/14 green first try: bundle 54s, Short2 3m07s, Short1 3m11s, Ch05 3D 7m48s, master-teasers 1m21s, master-16x9 4m31s, cleanup 12s)",
         "upgradeApplied": "Debuted NBE v5.2.1 curated 3-track rotated continuous master BGM (Act 1 Ch01-Ch04 market_a Funkeriffic -> 3.0s qsin crossfade -> Act 2 Ch05-Ch07 market_b Take the Ride; Shorts embedded forensic_a & market_b; 0 chapter-seam cuts); promoted WaitlistAllocationLedger (Gate B R2 95/100, PROMOTE) & BoutiqueVaultDiorama (luma 212.92-224.20, rebound cash physics + DioramaEditorialLayer) to src/components/nbe/; parameterized PnLStatement (unitNote, valueColLabel, pctColLabel); banned pixabay_122809 (Cyrillic watch dial) & hoisted 3 watch/seal cutouts to public/media/nbe/"
       },
       "mediaArchive": {
@@ -2706,7 +2706,7 @@
           "qa_handoff": 3.3,
           "cloudRender": 15.8
         },
-        "topBottleneck": "stills_qa (70.5m across Gate B R1->R2 10-fix batch + German aerial swap pixabay_223171->168811) & script_vo (47.4m incl. 4-round Gate S 89/100 + 9/9 zero-resynth Puck TTS calls) — cloud_render 15.8m (945s, 14/14 green first try: bundle 52s, Short2 3m27s, Short1 3m44s, Ch05 3D 7m26s, Ch07 7m55s, master-teasers 1m17s, master-16x9 6m15s, cleanup 11s)",
+        "topBottleneck": "stills_qa (70.5m across Gate B R1->R2 10-fix batch + German aerial swap pixabay_223171->168811) & script_vo (47.4m incl. 4-round Gate S 89/100 + 9/9 zero-resynth Puck TTS calls) \u2014 cloud_render 15.8m (945s, 14/14 green first try: bundle 52s, Short2 3m27s, Short1 3m44s, Ch05 3D 7m26s, Ch07 7m55s, master-teasers 1m17s, master-16x9 6m15s, cleanup 11s)",
         "upgradeApplied": "Debuted NBE v5.3 flagship: strictly 1 continuous single-track rotated master BGM (bgm_nbe_forensic_a.mp3 Gotta Keep On Movin, bgmActCount=1, 0 switches, 0 audio rescues), two-sided post-trim adaptive Puck VO tempo lock (186.4-191.9 WPM, 5.5 WPM spread <=12; Shorts 179.4-179.5 WPM; 9/9 zero-resynth calls), EditorialBarChart + EditorialTextReveal masked serif headlines; promoted PropertyLeaseStackBoard (Gate B R2 96/100 TIED ALL-TIME RECORD, PROMOTE 15/15) & CornerLandlordDiorama (luma 219.60-233.88) to src/components/nbe/; permanently fixed render_episode_stills.py auto-_diorama_3d sampling (EP22 Lesson #2), StagedMarkerLineChart dynamic pill width, & ForensicMapCanvas labelDx; banned pixabay_223171 & hoisted 3 QSR/deed cutouts to public/media/nbe/"
       },
       "mediaArchive": {
@@ -2718,7 +2718,136 @@
         "archiveSha256": "b72388c3b6f8aa062f3633fb1ba4984be281f64d2769c30df1899c84bc09856f",
         "archivedUtc": "2026-12-28T17:32:36Z"
       }
+    },
+    {
+      "id": "ep24",
+      "status": "completed",
+      "title": "The 1955 Onion Corner Congress Banned",
+      "evidenceTrack": "Track 2",
+      "primaryFiling": "7 U.S.C. \u00a7 13-1 (Onion Futures Act Pub. L. 85-839, Aug 28 1958 & Dodd-Frank \u00a7 721(e)(10) Pub. L. 111-203, July 21 2010) + USDA CEA Docket 72 (19 Agric. Dec. 603, 1960) + Kelly v. Kosuga 358 U.S. 516 (1959) + CME v. Tieken 178 F. Supp. 779 (1959) + Working (1960) Stanford FRI + Gray (1963) + Aaron Johnson (1973) USDA ERS Tech. Bull. 1470 + 2006-2008 USDA AMS Spot Records",
+      "pillar": "Wild Money & History",
+      "ticker": null,
+      "thumbnailFile": "Ep24_Thumb_A.png",
+      "openingArchetype": "PhysicalObjectTearDown",
+      "thumbnailArchetype": "MonumentalScaleDepth",
+      "bgmActs": [
+        "bgm_nbe_market_b.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52419489518",
+      "distinctiveEntities": [
+        "vincent kosuga",
+        "sam siegel",
+        "onion futures act",
+        "7 u.s.c. 13-1",
+        "chicago mercantile exchange",
+        "cme group",
+        "kelly v. kosuga",
+        "jack kelly",
+        "gerald ford",
+        "everette harris",
+        "leo melamed",
+        "milton friedman",
+        "holbrook working",
+        "roger gray",
+        "aaron johnson",
+        "bob debruyn",
+        "cantor exchange",
+        "dodd-frank box office futures"
+      ],
+      "durationSec16x9": 618.31,
+      "verticalPack": {
+        "files": [
+          "Ep24_Short1_9x16.mp4",
+          "Ep24_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          46.01,
+          48.31
+        ],
+        "metrics": {
+          "lufs": [
+            -14.5,
+            -14.5
+          ],
+          "truePeak": [
+            -4.2,
+            -4.2
+          ],
+          "brollCoverageAvg": 54.2
+        }
+      },
+      "gateReviews": {
+        "gateS": {
+          "verdict": "PASS",
+          "rounds": 5,
+          "finalScore": 88
+        },
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 1,
+          "finalScore": 88
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 82,
+          "finalScore": 95,
+          "rndVerdict": "PROMOTE",
+          "r2Model": "flash"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.6,
+        "truePeak16x9": -3.9,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 31.0,
+        "dioramaLumaMin": 216.71
+      },
+      "innovationBet": {
+        "name": "DeliveryBottleneckTrapBoard",
+        "gateBScore": 95,
+        "verdict": "PROMOTE",
+        "promotedPath": "src/components/nbe/DeliveryBottleneckTrapBoard.tsx"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.3",
+        "startedUtc": "2026-12-28T22:42:51Z",
+        "dispatchedUtc": "2026-12-29T00:45:28Z",
+        "completedUtc": "2026-12-29T01:09:50Z",
+        "totalCycleMinutes": 147.0,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 147.0,
+        "preProdMinutes": 122.6,
+        "cloudRenderMinutes": 14.5,
+        "proofQaMinutes": 8.3,
+        "deltaVsPrevMinutes": -34.1,
+        "tempoMedianPct": null,
+        "lufs": -14.6,
+        "truePeak": -3.9,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.1,
+          "topic_scout": 1.1,
+          "sec_research": 10.5,
+          "script_vo": 64.9,
+          "tsx": 12.7,
+          "stills_qa": 33.4,
+          "qa_handoff": 8.3,
+          "cloudRender": 14.5
+        },
+        "topBottleneck": "script_vo (64.9m incl. 5-round Gate S to 88/100 + 1 ch05 single-trader->individual trader re-synth + full 16-clip B-roll zoom screen/swap) & stills_qa (33.4m, cut -52.6% vs EP23 70.5m across Gate B R1 82->R2 95/100) \u2014 cloud_render 14.5m (871s, 14/14 green first try: bundle 59s, Short2 3m10s, Short1 4m01s, Ch05 3D 5m18s, master-teasers 1m26s, master-16x9 5m40s, cleanup 8s)",
+        "upgradeApplied": "Shipped v5.3 Track 2 Wild Money & History flagship: rotated single-track master BGM to bgm_nbe_market_b.mp3 Take the Ride (bgmActCount=1, 0 audio rescues), ultra-tight 0.2 WPM Puck VO lock (191.7-191.9 WPM across 7 chapters), zero adjacent-chapter B-roll repeats (max <=3 chapters across 16 clean clips, banned pixabay_197209 Spanish & pixabay_20910 German), promoted DeliveryBottleneckTrapBoard (Gate B R2 95/100 PROMOTE) & OnionVaultDiorama (luma 216.71-218.75) to src/components/nbe/, brightened dark-ink EditorialBarChart red label contrast (#FF524A), cut stills_qa -52.6% & tsx -46.2% vs EP23"
+      },
+      "mediaArchive": {
+        "status": "pending_workflow",
+        "totalMb": 36.45,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep24"
+      }
     }
   ],
-  "updatedUtc": "2026-12-28T17:28:00Z"
+  "updatedUtc": "2026-12-29T01:11:35Z"
 }
