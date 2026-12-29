@@ -3105,6 +3105,15 @@
         },
         "topBottleneck": "stills_qa (29.7m active incl. 11 bare HeroMetricCard pre-still lint anchors + ch01_03/ch06_02 delta rebuild + pre-dispatch promote; excl. 77.5m host sandbox midnight-PT quota reset pause) & script_vo (24.0m incl. Gate S R1->R2 93/100 + 4-wide Puck synth 3.1m)",
         "upgradeApplied": "First full v5.4 parallel DAG validation: Gate A R1 PASS (91/100, orthogonal A/B EMERALD/Diagonal Close-Up), Gate S R2 PASS (93/100, 9/9 zero-resynth 4-wide Puck @ 0.1 WPM spread), FIRST-EVER Gate B R1 PASS (93/100, PROMOTE FloatYieldLedgerBoard pre-dispatch, StoredValueVaultDiorama 212.81-225.97 luma), single-track master BGM rotated to bgm_nbe_forensic_a.mp3 (bgmActCount=1), and pre-TSX 1080p B-roll crop screening (16 clips, 25 MB, 0 foreign signs)."
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 24.68,
+        "archiveMb": 24.66,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep26",
+        "archiveSha256": "2765673e79c990724160ed0af3bae2b3a51a644d9d9e7e8b36a8de77ae30379d",
+        "archivedUtc": "2026-12-29T08:51:08Z"
       }
     }
   ],
