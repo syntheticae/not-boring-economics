@@ -1,0 +1,8503 @@
+{
+  "episode": "ep30",
+  "title": "Why Flying Farther Costs $200 Less",
+  "thumbnail": "media/ep30/Ep30_Thumb_A.png",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "fps": 30,
+  "bgmMode": "master",
+  "totalFrames": 14283,
+  "totalDurationSec": 476.1,
+  "chapters": [
+    {
+      "id": "ch01",
+      "compId": "Ep30Ch01HiddenCityHook",
+      "title": "Why Flying Farther Costs Over $200 Less",
+      "voSrc": "audio/ep30/full/ep30_ch01_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "voDurationSec": 63.518,
+      "wpm": 191.8,
+      "durationFrames": 1942,
+      "durationSec": 64.733,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.3,
+      "startSecInMaster": 0.0,
+      "silenceDipsSec": [],
+      "beats": [
+        {
+          "id": "b01_charlotte_fare_paradox",
+          "role": "charlotte_fare_paradox",
+          "startFrame": 0,
+          "endFrame": 543,
+          "durationFrames": 543,
+          "subBeats": [
+            {
+              "id": "b01_charlotte_fare_paradox_s01",
+              "startFrame": 0,
+              "durationFrames": 98
+            },
+            {
+              "id": "b01_charlotte_fare_paradox_s02",
+              "startFrame": 98,
+              "durationFrames": 131
+            },
+            {
+              "id": "b01_charlotte_fare_paradox_s03",
+              "startFrame": 229,
+              "durationFrames": 118
+            },
+            {
+              "id": "b01_charlotte_fare_paradox_s04",
+              "startFrame": 347,
+              "durationFrames": 86
+            },
+            {
+              "id": "b01_charlotte_fare_paradox_s05",
+              "startFrame": 433,
+              "durationFrames": 110
+            }
+          ]
+        },
+        {
+          "id": "b02_gate_cancellation",
+          "role": "gate_cancellation",
+          "startFrame": 543,
+          "endFrame": 962,
+          "durationFrames": 419,
+          "subBeats": [
+            {
+              "id": "b02_gate_cancellation_s01",
+              "startFrame": 0,
+              "durationFrames": 131
+            },
+            {
+              "id": "b02_gate_cancellation_s02",
+              "startFrame": 131,
+              "durationFrames": 90
+            },
+            {
+              "id": "b02_gate_cancellation_s03",
+              "startFrame": 221,
+              "durationFrames": 119
+            },
+            {
+              "id": "b02_gate_cancellation_s04",
+              "startFrame": 340,
+              "durationFrames": 79
+            }
+          ]
+        },
+        {
+          "id": "b03_hidden_city_scale",
+          "role": "hidden_city_scale",
+          "startFrame": 962,
+          "endFrame": 1476,
+          "durationFrames": 514,
+          "subBeats": [
+            {
+              "id": "b03_hidden_city_scale_s01",
+              "startFrame": 0,
+              "durationFrames": 110
+            },
+            {
+              "id": "b03_hidden_city_scale_s02",
+              "startFrame": 110,
+              "durationFrames": 96
+            },
+            {
+              "id": "b03_hidden_city_scale_s03",
+              "startFrame": 206,
+              "durationFrames": 102
+            },
+            {
+              "id": "b03_hidden_city_scale_s04",
+              "startFrame": 308,
+              "durationFrames": 107
+            },
+            {
+              "id": "b03_hidden_city_scale_s05",
+              "startFrame": 415,
+              "durationFrames": 99
+            }
+          ]
+        },
+        {
+          "id": "b04_pricing_puzzle",
+          "role": "pricing_puzzle",
+          "startFrame": 1476,
+          "endFrame": 1942,
+          "durationFrames": 466,
+          "subBeats": [
+            {
+              "id": "b04_pricing_puzzle_s01",
+              "startFrame": 0,
+              "durationFrames": 105
+            },
+            {
+              "id": "b04_pricing_puzzle_s02",
+              "startFrame": 105,
+              "durationFrames": 128
+            },
+            {
+              "id": "b04_pricing_puzzle_s03",
+              "startFrame": 233,
+              "durationFrames": 110
+            },
+            {
+              "id": "b04_pricing_puzzle_s04",
+              "startFrame": 343,
+              "durationFrames": 123
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "How",
+          "startSec": 0.0,
+          "endSec": 0.1
+        },
+        {
+          "word": "can",
+          "startSec": 0.1,
+          "endSec": 0.22
+        },
+        {
+          "word": "your",
+          "startSec": 0.22,
+          "endSec": 0.36
+        },
+        {
+          "word": "airline",
+          "startSec": 0.36,
+          "endSec": 0.56
+        },
+        {
+          "word": "charge",
+          "startSec": 0.56,
+          "endSec": 1.0
+        },
+        {
+          "word": "you",
+          "startSec": 1.0,
+          "endSec": 1.2
+        },
+        {
+          "word": "over",
+          "startSec": 1.2,
+          "endSec": 1.46
+        },
+        {
+          "word": "$400",
+          "startSec": 1.46,
+          "endSec": 1.88
+        },
+        {
+          "word": "to",
+          "startSec": 1.88,
+          "endSec": 2.66
+        },
+        {
+          "word": "stop",
+          "startSec": 2.66,
+          "endSec": 2.9
+        },
+        {
+          "word": "in",
+          "startSec": 2.9,
+          "endSec": 3.04
+        },
+        {
+          "word": "Charlotte,",
+          "startSec": 3.04,
+          "endSec": 3.28
+        },
+        {
+          "word": "yet",
+          "startSec": 3.72,
+          "endSec": 3.8
+        },
+        {
+          "word": "only",
+          "startSec": 3.8,
+          "endSec": 3.98
+        },
+        {
+          "word": "$150",
+          "startSec": 3.98,
+          "endSec": 4.52
+        },
+        {
+          "word": "to",
+          "startSec": 4.52,
+          "endSec": 5.46
+        },
+        {
+          "word": "fly",
+          "startSec": 5.46,
+          "endSec": 5.64
+        },
+        {
+          "word": "past",
+          "startSec": 5.64,
+          "endSec": 6.06
+        },
+        {
+          "word": "it",
+          "startSec": 6.06,
+          "endSec": 6.24
+        },
+        {
+          "word": "to",
+          "startSec": 6.24,
+          "endSec": 6.38
+        },
+        {
+          "word": "New",
+          "startSec": 6.38,
+          "endSec": 6.46
+        },
+        {
+          "word": "York?",
+          "startSec": 6.46,
+          "endSec": 6.72
+        },
+        {
+          "word": "Sounds",
+          "startSec": 7.04,
+          "endSec": 7.26
+        },
+        {
+          "word": "backward.",
+          "startSec": 7.26,
+          "endSec": 7.62
+        },
+        {
+          "word": "In",
+          "startSec": 8.06,
+          "endSec": 8.1
+        },
+        {
+          "word": "2023,",
+          "startSec": 8.08,
+          "endSec": 8.7
+        },
+        {
+          "word": "CBS",
+          "startSec": 8.86,
+          "endSec": 8.98
+        },
+        {
+          "word": "News",
+          "startSec": 8.98,
+          "endSec": 9.4
+        },
+        {
+          "word": "documented",
+          "startSec": 9.4,
+          "endSec": 9.88
+        },
+        {
+          "word": "a",
+          "startSec": 9.88,
+          "endSec": 10.18
+        },
+        {
+          "word": "teenager",
+          "startSec": 10.18,
+          "endSec": 10.46
+        },
+        {
+          "word": "flying",
+          "startSec": 10.46,
+          "endSec": 10.94
+        },
+        {
+          "word": "out",
+          "startSec": 10.94,
+          "endSec": 11.12
+        },
+        {
+          "word": "of",
+          "startSec": 11.12,
+          "endSec": 11.2
+        },
+        {
+          "word": "Gainesville,",
+          "startSec": 11.2,
+          "endSec": 11.56
+        },
+        {
+          "word": "Florida",
+          "startSec": 11.82,
+          "endSec": 11.98
+        },
+        {
+          "word": "on",
+          "startSec": 11.98,
+          "endSec": 12.4
+        },
+        {
+          "word": "that",
+          "startSec": 12.4,
+          "endSec": 12.52
+        },
+        {
+          "word": "exact",
+          "startSec": 12.52,
+          "endSec": 12.82
+        },
+        {
+          "word": "American",
+          "startSec": 12.82,
+          "endSec": 13.34
+        },
+        {
+          "word": "Airlines",
+          "startSec": 13.34,
+          "endSec": 13.78
+        },
+        {
+          "word": "itinerary.",
+          "startSec": 13.78,
+          "endSec": 14.44
+        },
+        {
+          "word": "Booking",
+          "startSec": 14.44,
+          "endSec": 14.82
+        },
+        {
+          "word": "past",
+          "startSec": 14.82,
+          "endSec": 15.16
+        },
+        {
+          "word": "Charlotte",
+          "startSec": 15.16,
+          "endSec": 15.52
+        },
+        {
+          "word": "to",
+          "startSec": 15.52,
+          "endSec": 15.74
+        },
+        {
+          "word": "New",
+          "startSec": 15.74,
+          "endSec": 15.82
+        },
+        {
+          "word": "York",
+          "startSec": 15.82,
+          "endSec": 16.04
+        },
+        {
+          "word": "cut",
+          "startSec": 16.18,
+          "endSec": 16.32
+        },
+        {
+          "word": "his",
+          "startSec": 16.32,
+          "endSec": 16.44
+        },
+        {
+          "word": "airfare",
+          "startSec": 16.44,
+          "endSec": 16.78
+        },
+        {
+          "word": "by",
+          "startSec": 16.78,
+          "endSec": 17.0
+        },
+        {
+          "word": "more",
+          "startSec": 17.0,
+          "endSec": 17.24
+        },
+        {
+          "word": "than",
+          "startSec": 17.24,
+          "endSec": 17.44
+        },
+        {
+          "word": "half.",
+          "startSec": 17.44,
+          "endSec": 17.76
+        },
+        {
+          "word": "He",
+          "startSec": 18.1,
+          "endSec": 18.26
+        },
+        {
+          "word": "didn't",
+          "startSec": 18.26,
+          "endSec": 18.42
+        },
+        {
+          "word": "want",
+          "startSec": 18.42,
+          "endSec": 18.56
+        },
+        {
+          "word": "New",
+          "startSec": 18.56,
+          "endSec": 18.7
+        },
+        {
+          "word": "York",
+          "startSec": 18.7,
+          "endSec": 18.84
+        },
+        {
+          "word": "at",
+          "startSec": 18.84,
+          "endSec": 18.96
+        },
+        {
+          "word": "all.",
+          "startSec": 18.96,
+          "endSec": 19.12
+        },
+        {
+          "word": "His",
+          "startSec": 19.46,
+          "endSec": 19.5
+        },
+        {
+          "word": "family",
+          "startSec": 19.5,
+          "endSec": 19.72
+        },
+        {
+          "word": "lived",
+          "startSec": 19.72,
+          "endSec": 19.98
+        },
+        {
+          "word": "near",
+          "startSec": 19.98,
+          "endSec": 20.16
+        },
+        {
+          "word": "Charlotte,",
+          "startSec": 20.16,
+          "endSec": 20.34
+        },
+        {
+          "word": "so",
+          "startSec": 20.8,
+          "endSec": 20.88
+        },
+        {
+          "word": "he",
+          "startSec": 20.88,
+          "endSec": 20.96
+        },
+        {
+          "word": "planned",
+          "startSec": 20.96,
+          "endSec": 21.12
+        },
+        {
+          "word": "to",
+          "startSec": 21.12,
+          "endSec": 21.3
+        },
+        {
+          "word": "walk",
+          "startSec": 21.3,
+          "endSec": 21.54
+        },
+        {
+          "word": "out",
+          "startSec": 21.54,
+          "endSec": 21.8
+        },
+        {
+          "word": "during",
+          "startSec": 21.8,
+          "endSec": 22.02
+        },
+        {
+          "word": "the",
+          "startSec": 22.02,
+          "endSec": 22.12
+        },
+        {
+          "word": "layover.",
+          "startSec": 22.12,
+          "endSec": 22.48
+        },
+        {
+          "word": "Instead,",
+          "startSec": 22.82,
+          "endSec": 23.16
+        },
+        {
+          "word": "gate",
+          "startSec": 23.64,
+          "endSec": 23.68
+        },
+        {
+          "word": "agents",
+          "startSec": 23.68,
+          "endSec": 24.0
+        },
+        {
+          "word": "spotted",
+          "startSec": 24.0,
+          "endSec": 24.34
+        },
+        {
+          "word": "his",
+          "startSec": 24.34,
+          "endSec": 24.62
+        },
+        {
+          "word": "North",
+          "startSec": 24.62,
+          "endSec": 24.8
+        },
+        {
+          "word": "Carolina",
+          "startSec": 24.8,
+          "endSec": 25.02
+        },
+        {
+          "word": "ID,",
+          "startSec": 25.02,
+          "endSec": 25.48
+        },
+        {
+          "word": "canceled",
+          "startSec": 26.16,
+          "endSec": 26.2
+        },
+        {
+          "word": "the",
+          "startSec": 26.16,
+          "endSec": 26.38
+        },
+        {
+          "word": "itinerary,",
+          "startSec": 26.38,
+          "endSec": 26.96
+        },
+        {
+          "word": "and",
+          "startSec": 26.96,
+          "endSec": 27.1
+        },
+        {
+          "word": "required",
+          "startSec": 27.1,
+          "endSec": 27.3
+        },
+        {
+          "word": "a",
+          "startSec": 27.3,
+          "endSec": 27.58
+        },
+        {
+          "word": "full-price",
+          "startSec": 27.58,
+          "endSec": 28.199
+        },
+        {
+          "word": "nonstop",
+          "startSec": 28.199,
+          "endSec": 28.68
+        },
+        {
+          "word": "replacement",
+          "startSec": 28.68,
+          "endSec": 29.1
+        },
+        {
+          "word": "ticket.",
+          "startSec": 29.1,
+          "endSec": 29.42
+        },
+        {
+          "word": "American",
+          "startSec": 29.42,
+          "endSec": 29.56
+        },
+        {
+          "word": "then",
+          "startSec": 29.56,
+          "endSec": 30.4
+        },
+        {
+          "word": "issued",
+          "startSec": 30.4,
+          "endSec": 30.64
+        },
+        {
+          "word": "a",
+          "startSec": 30.64,
+          "endSec": 30.9
+        },
+        {
+          "word": "three-year",
+          "startSec": 30.9,
+          "endSec": 31.42
+        },
+        {
+          "word": "ban.",
+          "startSec": 31.42,
+          "endSec": 31.66
+        },
+        {
+          "word": "Economists",
+          "startSec": 32.06,
+          "endSec": 32.5
+        },
+        {
+          "word": "call",
+          "startSec": 32.5,
+          "endSec": 32.66
+        },
+        {
+          "word": "this",
+          "startSec": 32.66,
+          "endSec": 32.82
+        },
+        {
+          "word": "pricing",
+          "startSec": 32.82,
+          "endSec": 33.02
+        },
+        {
+          "word": "quirk",
+          "startSec": 33.02,
+          "endSec": 33.42
+        },
+        {
+          "word": "hidden-city",
+          "startSec": 33.42,
+          "endSec": 33.98
+        },
+        {
+          "word": "ticketing,",
+          "startSec": 33.98,
+          "endSec": 34.44
+        },
+        {
+          "word": "and",
+          "startSec": 34.7,
+          "endSec": 34.74
+        },
+        {
+          "word": "it's",
+          "startSec": 34.74,
+          "endSec": 34.88
+        },
+        {
+          "word": "far",
+          "startSec": 34.88,
+          "endSec": 35.02
+        },
+        {
+          "word": "from",
+          "startSec": 35.02,
+          "endSec": 35.22
+        },
+        {
+          "word": "a",
+          "startSec": 35.22,
+          "endSec": 35.32
+        },
+        {
+          "word": "rare",
+          "startSec": 35.32,
+          "endSec": 35.46
+        },
+        {
+          "word": "glitch.",
+          "startSec": 35.46,
+          "endSec": 35.72
+        },
+        {
+          "word": "A",
+          "startSec": 36.22,
+          "endSec": 36.26
+        },
+        {
+          "word": "landmark",
+          "startSec": 36.22,
+          "endSec": 36.48
+        },
+        {
+          "word": "economic",
+          "startSec": 36.48,
+          "endSec": 36.74
+        },
+        {
+          "word": "study",
+          "startSec": 36.74,
+          "endSec": 37.26
+        },
+        {
+          "word": "by",
+          "startSec": 37.26,
+          "endSec": 37.44
+        },
+        {
+          "word": "Gaggero",
+          "startSec": 37.44,
+          "endSec": 37.78
+        },
+        {
+          "word": "and",
+          "startSec": 37.78,
+          "endSec": 37.94
+        },
+        {
+          "word": "Luttmann",
+          "startSec": 37.94,
+          "endSec": 38.24
+        },
+        {
+          "word": "tracked",
+          "startSec": 38.24,
+          "endSec": 38.4
+        },
+        {
+          "word": "nearly",
+          "startSec": 38.4,
+          "endSec": 38.72
+        },
+        {
+          "word": "half",
+          "startSec": 38.72,
+          "endSec": 39.06
+        },
+        {
+          "word": "a",
+          "startSec": 39.06,
+          "endSec": 39.22
+        },
+        {
+          "word": "million",
+          "startSec": 39.22,
+          "endSec": 39.44
+        },
+        {
+          "word": "fares",
+          "startSec": 39.44,
+          "endSec": 39.7
+        },
+        {
+          "word": "across",
+          "startSec": 39.7,
+          "endSec": 40.08
+        },
+        {
+          "word": "major",
+          "startSec": 40.08,
+          "endSec": 40.42
+        },
+        {
+          "word": "carriers.",
+          "startSec": 40.42,
+          "endSec": 40.78
+        },
+        {
+          "word": "Nearly",
+          "startSec": 41.46,
+          "endSec": 41.72
+        },
+        {
+          "word": "24%",
+          "startSec": 41.72,
+          "endSec": 42.14
+        },
+        {
+          "word": "of",
+          "startSec": 42.64,
+          "endSec": 42.8
+        },
+        {
+          "word": "legacy",
+          "startSec": 42.8,
+          "endSec": 42.94
+        },
+        {
+          "word": "airline",
+          "startSec": 42.94,
+          "endSec": 43.34
+        },
+        {
+          "word": "itineraries",
+          "startSec": 43.34,
+          "endSec": 43.96
+        },
+        {
+          "word": "were",
+          "startSec": 43.96,
+          "endSec": 44.12
+        },
+        {
+          "word": "cheaper",
+          "startSec": 44.12,
+          "endSec": 44.44
+        },
+        {
+          "word": "when",
+          "startSec": 44.44,
+          "endSec": 44.7
+        },
+        {
+          "word": "booking",
+          "startSec": 44.7,
+          "endSec": 44.96
+        },
+        {
+          "word": "a",
+          "startSec": 44.96,
+          "endSec": 45.12
+        },
+        {
+          "word": "farther",
+          "startSec": 45.12,
+          "endSec": 45.42
+        },
+        {
+          "word": "destination.",
+          "startSec": 45.42,
+          "endSec": 45.9
+        },
+        {
+          "word": "Budget",
+          "startSec": 46.44,
+          "endSec": 46.52
+        },
+        {
+          "word": "carriers",
+          "startSec": 46.52,
+          "endSec": 46.82
+        },
+        {
+          "word": "showed",
+          "startSec": 46.82,
+          "endSec": 47.16
+        },
+        {
+          "word": "that",
+          "startSec": 47.16,
+          "endSec": 47.34
+        },
+        {
+          "word": "inversion",
+          "startSec": 47.34,
+          "endSec": 47.7
+        },
+        {
+          "word": "under",
+          "startSec": 47.7,
+          "endSec": 47.94
+        },
+        {
+          "word": "4%",
+          "startSec": 47.94,
+          "endSec": 48.22
+        },
+        {
+          "word": "of",
+          "startSec": 48.54,
+          "endSec": 48.62
+        },
+        {
+          "word": "the",
+          "startSec": 48.62,
+          "endSec": 48.68
+        },
+        {
+          "word": "time.",
+          "startSec": 48.68,
+          "endSec": 48.9
+        },
+        {
+          "word": "Think",
+          "startSec": 49.2,
+          "endSec": 49.28
+        },
+        {
+          "word": "about",
+          "startSec": 49.28,
+          "endSec": 49.44
+        },
+        {
+          "word": "how",
+          "startSec": 49.44,
+          "endSec": 49.6
+        },
+        {
+          "word": "weird",
+          "startSec": 49.6,
+          "endSec": 49.82
+        },
+        {
+          "word": "that",
+          "startSec": 49.82,
+          "endSec": 50.02
+        },
+        {
+          "word": "looks",
+          "startSec": 50.02,
+          "endSec": 50.18
+        },
+        {
+          "word": "on",
+          "startSec": 50.18,
+          "endSec": 50.34
+        },
+        {
+          "word": "paper.",
+          "startSec": 50.34,
+          "endSec": 50.5
+        },
+        {
+          "word": "Flying",
+          "startSec": 51.1,
+          "endSec": 51.14
+        },
+        {
+          "word": "farther",
+          "startSec": 51.1,
+          "endSec": 51.5
+        },
+        {
+          "word": "burns",
+          "startSec": 51.5,
+          "endSec": 51.88
+        },
+        {
+          "word": "extra",
+          "startSec": 51.88,
+          "endSec": 52.1
+        },
+        {
+          "word": "jet",
+          "startSec": 52.1,
+          "endSec": 52.46
+        },
+        {
+          "word": "fuel,",
+          "startSec": 52.46,
+          "endSec": 52.7
+        },
+        {
+          "word": "uses",
+          "startSec": 53.0,
+          "endSec": 53.14
+        },
+        {
+          "word": "another",
+          "startSec": 53.14,
+          "endSec": 53.42
+        },
+        {
+          "word": "crew,",
+          "startSec": 53.42,
+          "endSec": 53.7
+        },
+        {
+          "word": "and",
+          "startSec": 54.12,
+          "endSec": 54.2
+        },
+        {
+          "word": "fills",
+          "startSec": 54.2,
+          "endSec": 54.36
+        },
+        {
+          "word": "another",
+          "startSec": 54.36,
+          "endSec": 54.54
+        },
+        {
+          "word": "seat.",
+          "startSec": 54.54,
+          "endSec": 54.94
+        },
+        {
+          "word": "Yet",
+          "startSec": 55.28,
+          "endSec": 55.32
+        },
+        {
+          "word": "the",
+          "startSec": 55.3,
+          "endSec": 55.44
+        },
+        {
+          "word": "longer",
+          "startSec": 55.44,
+          "endSec": 55.7
+        },
+        {
+          "word": "itinerary",
+          "startSec": 55.7,
+          "endSec": 56.32
+        },
+        {
+          "word": "costs",
+          "startSec": 56.32,
+          "endSec": 56.46
+        },
+        {
+          "word": "over",
+          "startSec": 56.46,
+          "endSec": 56.74
+        },
+        {
+          "word": "$200",
+          "startSec": 56.74,
+          "endSec": 57.26
+        },
+        {
+          "word": "less",
+          "startSec": 57.26,
+          "endSec": 57.84
+        },
+        {
+          "word": "than",
+          "startSec": 57.84,
+          "endSec": 58.14
+        },
+        {
+          "word": "getting",
+          "startSec": 58.14,
+          "endSec": 58.3
+        },
+        {
+          "word": "off",
+          "startSec": 58.3,
+          "endSec": 58.52
+        },
+        {
+          "word": "halfway.",
+          "startSec": 58.52,
+          "endSec": 58.68
+        },
+        {
+          "word": "You",
+          "startSec": 58.68,
+          "endSec": 59.32
+        },
+        {
+          "word": "aren't",
+          "startSec": 59.32,
+          "endSec": 59.6
+        },
+        {
+          "word": "looking",
+          "startSec": 59.6,
+          "endSec": 59.78
+        },
+        {
+          "word": "at",
+          "startSec": 59.78,
+          "endSec": 59.94
+        },
+        {
+          "word": "a",
+          "startSec": 59.94,
+          "endSec": 59.98
+        },
+        {
+          "word": "software",
+          "startSec": 59.98,
+          "endSec": 60.24
+        },
+        {
+          "word": "mistake.",
+          "startSec": 60.24,
+          "endSec": 60.64
+        },
+        {
+          "word": "You're",
+          "startSec": 61.06,
+          "endSec": 61.1
+        },
+        {
+          "word": "looking",
+          "startSec": 61.1,
+          "endSec": 61.3
+        },
+        {
+          "word": "at",
+          "startSec": 61.3,
+          "endSec": 61.46
+        },
+        {
+          "word": "the",
+          "startSec": 61.46,
+          "endSec": 61.56
+        },
+        {
+          "word": "hidden",
+          "startSec": 61.56,
+          "endSec": 61.76
+        },
+        {
+          "word": "architecture",
+          "startSec": 61.76,
+          "endSec": 62.16
+        },
+        {
+          "word": "of",
+          "startSec": 62.16,
+          "endSec": 62.62
+        },
+        {
+          "word": "modern",
+          "startSec": 62.62,
+          "endSec": 62.8
+        },
+        {
+          "word": "airfare.",
+          "startSec": 62.8,
+          "endSec": 63.26
+        }
+      ]
+    },
+    {
+      "id": "ch02",
+      "compId": "Ep30Ch02DeregulationOrigin",
+      "title": "How 1978 Deregulation Built Fortress Hubs",
+      "voSrc": "audio/ep30/full/ep30_ch02_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "voDurationSec": 64.217,
+      "wpm": 191.5,
+      "durationFrames": 1963,
+      "durationSec": 65.433,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.26,
+      "startSecInMaster": 64.733,
+      "silenceDipsSec": [],
+      "beats": [
+        {
+          "id": "b01_cab_regulated_era",
+          "role": "cab_regulated_era",
+          "startFrame": 0,
+          "endFrame": 435,
+          "durationFrames": 435,
+          "subBeats": [
+            {
+              "id": "b01_cab_regulated_era_s01",
+              "startFrame": 0,
+              "durationFrames": 105
+            },
+            {
+              "id": "b01_cab_regulated_era_s02",
+              "startFrame": 105,
+              "durationFrames": 86
+            },
+            {
+              "id": "b01_cab_regulated_era_s03",
+              "startFrame": 191,
+              "durationFrames": 165
+            },
+            {
+              "id": "b01_cab_regulated_era_s04",
+              "startFrame": 356,
+              "durationFrames": 79
+            }
+          ]
+        },
+        {
+          "id": "b02_deregulation_act",
+          "role": "deregulation_act",
+          "startFrame": 435,
+          "endFrame": 903,
+          "durationFrames": 468,
+          "subBeats": [
+            {
+              "id": "b02_deregulation_act_s01",
+              "startFrame": 0,
+              "durationFrames": 93
+            },
+            {
+              "id": "b02_deregulation_act_s02",
+              "startFrame": 93,
+              "durationFrames": 141
+            },
+            {
+              "id": "b02_deregulation_act_s03",
+              "startFrame": 234,
+              "durationFrames": 117
+            },
+            {
+              "id": "b02_deregulation_act_s04",
+              "startFrame": 351,
+              "durationFrames": 117
+            }
+          ]
+        },
+        {
+          "id": "b03_hub_spoke_funnel",
+          "role": "hub_spoke_funnel",
+          "startFrame": 903,
+          "endFrame": 1523,
+          "durationFrames": 620,
+          "subBeats": [
+            {
+              "id": "b03_hub_spoke_funnel_s01",
+              "startFrame": 0,
+              "durationFrames": 110
+            },
+            {
+              "id": "b03_hub_spoke_funnel_s02",
+              "startFrame": 110,
+              "durationFrames": 86
+            },
+            {
+              "id": "b03_hub_spoke_funnel_s03",
+              "startFrame": 196,
+              "durationFrames": 140
+            },
+            {
+              "id": "b03_hub_spoke_funnel_s04",
+              "startFrame": 336,
+              "durationFrames": 77
+            },
+            {
+              "id": "b03_hub_spoke_funnel_s05",
+              "startFrame": 413,
+              "durationFrames": 104
+            },
+            {
+              "id": "b03_hub_spoke_funnel_s06",
+              "startFrame": 517,
+              "durationFrames": 103
+            }
+          ]
+        },
+        {
+          "id": "b04_fortress_consolidation",
+          "role": "fortress_consolidation",
+          "startFrame": 1523,
+          "endFrame": 1963,
+          "durationFrames": 440,
+          "subBeats": [
+            {
+              "id": "b04_fortress_consolidation_s01",
+              "startFrame": 0,
+              "durationFrames": 110
+            },
+            {
+              "id": "b04_fortress_consolidation_s02",
+              "startFrame": 110,
+              "durationFrames": 88
+            },
+            {
+              "id": "b04_fortress_consolidation_s03",
+              "startFrame": 198,
+              "durationFrames": 151
+            },
+            {
+              "id": "b04_fortress_consolidation_s04",
+              "startFrame": 349,
+              "durationFrames": 91
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Airfares",
+          "startSec": 0.0,
+          "endSec": 0.4
+        },
+        {
+          "word": "didn't",
+          "startSec": 0.4,
+          "endSec": 0.64
+        },
+        {
+          "word": "always",
+          "startSec": 0.64,
+          "endSec": 0.78
+        },
+        {
+          "word": "bend",
+          "startSec": 0.78,
+          "endSec": 1.12
+        },
+        {
+          "word": "geometry",
+          "startSec": 1.12,
+          "endSec": 1.48
+        },
+        {
+          "word": "like",
+          "startSec": 1.48,
+          "endSec": 2.02
+        },
+        {
+          "word": "this.",
+          "startSec": 2.02,
+          "endSec": 2.24
+        },
+        {
+          "word": "Before",
+          "startSec": 2.62,
+          "endSec": 2.78
+        },
+        {
+          "word": "late",
+          "startSec": 2.78,
+          "endSec": 2.92
+        },
+        {
+          "word": "1978,",
+          "startSec": 2.92,
+          "endSec": 3.5
+        },
+        {
+          "word": "you",
+          "startSec": 3.66,
+          "endSec": 3.96
+        },
+        {
+          "word": "couldn't",
+          "startSec": 3.96,
+          "endSec": 4.3
+        },
+        {
+          "word": "stumble",
+          "startSec": 4.3,
+          "endSec": 4.52
+        },
+        {
+          "word": "onto",
+          "startSec": 4.52,
+          "endSec": 4.86
+        },
+        {
+          "word": "a",
+          "startSec": 4.86,
+          "endSec": 5.0
+        },
+        {
+          "word": "cheaper",
+          "startSec": 5.0,
+          "endSec": 5.18
+        },
+        {
+          "word": "connecting",
+          "startSec": 5.18,
+          "endSec": 5.58
+        },
+        {
+          "word": "flight",
+          "startSec": 5.58,
+          "endSec": 5.98
+        },
+        {
+          "word": "in",
+          "startSec": 5.98,
+          "endSec": 6.08
+        },
+        {
+          "word": "America.",
+          "startSec": 6.08,
+          "endSec": 6.38
+        },
+        {
+          "word": "A",
+          "startSec": 6.82,
+          "endSec": 6.86
+        },
+        {
+          "word": "federal",
+          "startSec": 6.86,
+          "endSec": 7.02
+        },
+        {
+          "word": "agency",
+          "startSec": 7.02,
+          "endSec": 7.4
+        },
+        {
+          "word": "called",
+          "startSec": 7.4,
+          "endSec": 7.7
+        },
+        {
+          "word": "the",
+          "startSec": 7.7,
+          "endSec": 7.84
+        },
+        {
+          "word": "Civil",
+          "startSec": 7.84,
+          "endSec": 8.1
+        },
+        {
+          "word": "Aeronautics",
+          "startSec": 8.1,
+          "endSec": 8.64
+        },
+        {
+          "word": "Board",
+          "startSec": 8.64,
+          "endSec": 8.84
+        },
+        {
+          "word": "approved",
+          "startSec": 8.84,
+          "endSec": 9.16
+        },
+        {
+          "word": "every",
+          "startSec": 9.16,
+          "endSec": 9.76
+        },
+        {
+          "word": "route",
+          "startSec": 9.76,
+          "endSec": 10.04
+        },
+        {
+          "word": "and",
+          "startSec": 10.04,
+          "endSec": 10.28
+        },
+        {
+          "word": "set",
+          "startSec": 10.28,
+          "endSec": 10.5
+        },
+        {
+          "word": "ticket",
+          "startSec": 10.5,
+          "endSec": 10.74
+        },
+        {
+          "word": "prices",
+          "startSec": 10.74,
+          "endSec": 10.96
+        },
+        {
+          "word": "strictly",
+          "startSec": 10.96,
+          "endSec": 11.36
+        },
+        {
+          "word": "by",
+          "startSec": 11.36,
+          "endSec": 11.62
+        },
+        {
+          "word": "distance.",
+          "startSec": 11.62,
+          "endSec": 11.88
+        },
+        {
+          "word": "Fly",
+          "startSec": 12.18,
+          "endSec": 12.34
+        },
+        {
+          "word": "more",
+          "startSec": 12.34,
+          "endSec": 12.5
+        },
+        {
+          "word": "miles,",
+          "startSec": 12.5,
+          "endSec": 12.74
+        },
+        {
+          "word": "pay",
+          "startSec": 13.02,
+          "endSec": 13.06
+        },
+        {
+          "word": "more",
+          "startSec": 13.06,
+          "endSec": 13.22
+        },
+        {
+          "word": "cash.",
+          "startSec": 13.22,
+          "endSec": 13.38
+        },
+        {
+          "word": "Simple",
+          "startSec": 13.8,
+          "endSec": 13.84
+        },
+        {
+          "word": "math.",
+          "startSec": 13.8,
+          "endSec": 14.0
+        },
+        {
+          "word": "Then",
+          "startSec": 14.5,
+          "endSec": 14.54
+        },
+        {
+          "word": "Congress",
+          "startSec": 14.5,
+          "endSec": 14.92
+        },
+        {
+          "word": "flipped",
+          "startSec": 14.92,
+          "endSec": 15.26
+        },
+        {
+          "word": "the",
+          "startSec": 15.26,
+          "endSec": 15.46
+        },
+        {
+          "word": "switch.",
+          "startSec": 15.46,
+          "endSec": 15.72
+        },
+        {
+          "word": "On",
+          "startSec": 16.18,
+          "endSec": 16.22
+        },
+        {
+          "word": "October",
+          "startSec": 16.22,
+          "endSec": 16.38
+        },
+        {
+          "word": "24,",
+          "startSec": 16.38,
+          "endSec": 16.66
+        },
+        {
+          "word": "1978,",
+          "startSec": 16.74,
+          "endSec": 17.6
+        },
+        {
+          "word": "President",
+          "startSec": 17.72,
+          "endSec": 18.02
+        },
+        {
+          "word": "Jimmy",
+          "startSec": 18.02,
+          "endSec": 18.3
+        },
+        {
+          "word": "Carter",
+          "startSec": 18.3,
+          "endSec": 18.54
+        },
+        {
+          "word": "signed",
+          "startSec": 18.54,
+          "endSec": 18.84
+        },
+        {
+          "word": "the",
+          "startSec": 18.84,
+          "endSec": 19.0
+        },
+        {
+          "word": "Airline",
+          "startSec": 19.0,
+          "endSec": 19.44
+        },
+        {
+          "word": "Deregulation",
+          "startSec": 19.44,
+          "endSec": 19.84
+        },
+        {
+          "word": "Act",
+          "startSec": 19.84,
+          "endSec": 20.32
+        },
+        {
+          "word": "into",
+          "startSec": 20.32,
+          "endSec": 20.52
+        },
+        {
+          "word": "law,",
+          "startSec": 20.52,
+          "endSec": 20.8
+        },
+        {
+          "word": "stripping",
+          "startSec": 21.44,
+          "endSec": 21.48
+        },
+        {
+          "word": "federal",
+          "startSec": 21.44,
+          "endSec": 21.8
+        },
+        {
+          "word": "regulators",
+          "startSec": 21.8,
+          "endSec": 22.16
+        },
+        {
+          "word": "of",
+          "startSec": 22.16,
+          "endSec": 22.5
+        },
+        {
+          "word": "control",
+          "startSec": 22.5,
+          "endSec": 22.74
+        },
+        {
+          "word": "over",
+          "startSec": 22.74,
+          "endSec": 23.12
+        },
+        {
+          "word": "routes",
+          "startSec": 23.12,
+          "endSec": 23.36
+        },
+        {
+          "word": "and",
+          "startSec": 23.36,
+          "endSec": 23.6
+        },
+        {
+          "word": "fares.",
+          "startSec": 23.6,
+          "endSec": 23.8
+        },
+        {
+          "word": "Airlines",
+          "startSec": 24.46,
+          "endSec": 24.5
+        },
+        {
+          "word": "could",
+          "startSec": 24.46,
+          "endSec": 24.66
+        },
+        {
+          "word": "suddenly",
+          "startSec": 24.66,
+          "endSec": 24.86
+        },
+        {
+          "word": "fly",
+          "startSec": 24.86,
+          "endSec": 25.12
+        },
+        {
+          "word": "anywhere",
+          "startSec": 25.12,
+          "endSec": 25.4
+        },
+        {
+          "word": "they",
+          "startSec": 25.4,
+          "endSec": 25.7
+        },
+        {
+          "word": "liked",
+          "startSec": 25.7,
+          "endSec": 25.88
+        },
+        {
+          "word": "and",
+          "startSec": 25.88,
+          "endSec": 26.2
+        },
+        {
+          "word": "charge",
+          "startSec": 26.2,
+          "endSec": 26.44
+        },
+        {
+          "word": "whatever",
+          "startSec": 26.44,
+          "endSec": 26.76
+        },
+        {
+          "word": "your",
+          "startSec": 26.76,
+          "endSec": 27.1
+        },
+        {
+          "word": "market",
+          "startSec": 27.1,
+          "endSec": 27.34
+        },
+        {
+          "word": "would",
+          "startSec": 27.34,
+          "endSec": 27.5
+        },
+        {
+          "word": "bear.",
+          "startSec": 27.5,
+          "endSec": 27.68
+        },
+        {
+          "word": "The",
+          "startSec": 27.68,
+          "endSec": 28.06
+        },
+        {
+          "word": "old",
+          "startSec": 28.06,
+          "endSec": 28.16
+        },
+        {
+          "word": "direct",
+          "startSec": 28.16,
+          "endSec": 28.38
+        },
+        {
+          "word": "route",
+          "startSec": 28.38,
+          "endSec": 28.58
+        },
+        {
+          "word": "map",
+          "startSec": 28.58,
+          "endSec": 28.74
+        },
+        {
+          "word": "shattered",
+          "startSec": 28.74,
+          "endSec": 29.18
+        },
+        {
+          "word": "fast.",
+          "startSec": 29.18,
+          "endSec": 29.6
+        },
+        {
+          "word": "Carriers",
+          "startSec": 30.1,
+          "endSec": 30.36
+        },
+        {
+          "word": "realized",
+          "startSec": 30.36,
+          "endSec": 30.56
+        },
+        {
+          "word": "flying",
+          "startSec": 30.56,
+          "endSec": 30.96
+        },
+        {
+          "word": "half-empty",
+          "startSec": 30.96,
+          "endSec": 31.5
+        },
+        {
+          "word": "planes",
+          "startSec": 31.5,
+          "endSec": 31.76
+        },
+        {
+          "word": "directly",
+          "startSec": 31.76,
+          "endSec": 32.06
+        },
+        {
+          "word": "between",
+          "startSec": 32.06,
+          "endSec": 32.48
+        },
+        {
+          "word": "small",
+          "startSec": 32.48,
+          "endSec": 32.7
+        },
+        {
+          "word": "towns",
+          "startSec": 32.7,
+          "endSec": 33.0
+        },
+        {
+          "word": "burned",
+          "startSec": 33.0,
+          "endSec": 33.38
+        },
+        {
+          "word": "cash.",
+          "startSec": 33.38,
+          "endSec": 33.76
+        },
+        {
+          "word": "So",
+          "startSec": 34.18,
+          "endSec": 34.32
+        },
+        {
+          "word": "they",
+          "startSec": 34.32,
+          "endSec": 34.4
+        },
+        {
+          "word": "rebuilt",
+          "startSec": 34.4,
+          "endSec": 34.7
+        },
+        {
+          "word": "America",
+          "startSec": 34.7,
+          "endSec": 35.04
+        },
+        {
+          "word": "around",
+          "startSec": 35.04,
+          "endSec": 35.62
+        },
+        {
+          "word": "hub",
+          "startSec": 35.62,
+          "endSec": 35.86
+        },
+        {
+          "word": "and",
+          "startSec": 35.86,
+          "endSec": 35.98
+        },
+        {
+          "word": "spoke",
+          "startSec": 35.98,
+          "endSec": 36.18
+        },
+        {
+          "word": "funnels.",
+          "startSec": 36.18,
+          "endSec": 36.62
+        },
+        {
+          "word": "Instead",
+          "startSec": 36.96,
+          "endSec": 37.16
+        },
+        {
+          "word": "of",
+          "startSec": 37.16,
+          "endSec": 37.26
+        },
+        {
+          "word": "linking",
+          "startSec": 37.26,
+          "endSec": 37.42
+        },
+        {
+          "word": "dozens",
+          "startSec": 37.42,
+          "endSec": 37.74
+        },
+        {
+          "word": "of",
+          "startSec": 37.74,
+          "endSec": 38.02
+        },
+        {
+          "word": "spoke",
+          "startSec": 38.02,
+          "endSec": 38.18
+        },
+        {
+          "word": "cities",
+          "startSec": 38.18,
+          "endSec": 38.46
+        },
+        {
+          "word": "directly,",
+          "startSec": 38.46,
+          "endSec": 38.84
+        },
+        {
+          "word": "an",
+          "startSec": 39.2,
+          "endSec": 39.24
+        },
+        {
+          "word": "airline",
+          "startSec": 39.24,
+          "endSec": 39.44
+        },
+        {
+          "word": "collects",
+          "startSec": 39.44,
+          "endSec": 39.74
+        },
+        {
+          "word": "travelers",
+          "startSec": 39.74,
+          "endSec": 40.08
+        },
+        {
+          "word": "from",
+          "startSec": 40.08,
+          "endSec": 40.42
+        },
+        {
+          "word": "every",
+          "startSec": 40.42,
+          "endSec": 40.64
+        },
+        {
+          "word": "nearby",
+          "startSec": 40.64,
+          "endSec": 40.82
+        },
+        {
+          "word": "town,",
+          "startSec": 40.82,
+          "endSec": 41.3
+        },
+        {
+          "word": "pours",
+          "startSec": 41.5,
+          "endSec": 41.74
+        },
+        {
+          "word": "them",
+          "startSec": 41.74,
+          "endSec": 41.86
+        },
+        {
+          "word": "into",
+          "startSec": 41.86,
+          "endSec": 42.02
+        },
+        {
+          "word": "a",
+          "startSec": 42.02,
+          "endSec": 42.1
+        },
+        {
+          "word": "central",
+          "startSec": 42.1,
+          "endSec": 42.28
+        },
+        {
+          "word": "hub,",
+          "startSec": 42.28,
+          "endSec": 42.6
+        },
+        {
+          "word": "and",
+          "startSec": 42.6,
+          "endSec": 42.88
+        },
+        {
+          "word": "connects",
+          "startSec": 42.88,
+          "endSec": 43.18
+        },
+        {
+          "word": "them",
+          "startSec": 43.18,
+          "endSec": 43.44
+        },
+        {
+          "word": "onward.",
+          "startSec": 43.44,
+          "endSec": 43.7
+        },
+        {
+          "word": "Economists",
+          "startSec": 43.7,
+          "endSec": 44.531
+        },
+        {
+          "word": "Jan",
+          "startSec": 44.531,
+          "endSec": 44.78
+        },
+        {
+          "word": "Brueckner",
+          "startSec": 44.78,
+          "endSec": 45.16
+        },
+        {
+          "word": "and",
+          "startSec": 45.16,
+          "endSec": 45.38
+        },
+        {
+          "word": "Pablo",
+          "startSec": 45.38,
+          "endSec": 45.56
+        },
+        {
+          "word": "Spiller",
+          "startSec": 45.56,
+          "endSec": 45.92
+        },
+        {
+          "word": "proved",
+          "startSec": 45.92,
+          "endSec": 46.26
+        },
+        {
+          "word": "in",
+          "startSec": 46.26,
+          "endSec": 46.42
+        },
+        {
+          "word": "1994",
+          "startSec": 46.42,
+          "endSec": 46.86
+        },
+        {
+          "word": "that",
+          "startSec": 46.86,
+          "endSec": 47.28
+        },
+        {
+          "word": "funneling",
+          "startSec": 47.28,
+          "endSec": 47.7
+        },
+        {
+          "word": "traffic",
+          "startSec": 47.7,
+          "endSec": 47.92
+        },
+        {
+          "word": "through",
+          "startSec": 47.92,
+          "endSec": 48.22
+        },
+        {
+          "word": "hubs",
+          "startSec": 48.22,
+          "endSec": 48.46
+        },
+        {
+          "word": "creates",
+          "startSec": 48.46,
+          "endSec": 48.86
+        },
+        {
+          "word": "massive",
+          "startSec": 48.86,
+          "endSec": 49.24
+        },
+        {
+          "word": "economies",
+          "startSec": 49.24,
+          "endSec": 49.82
+        },
+        {
+          "word": "of",
+          "startSec": 49.82,
+          "endSec": 50.08
+        },
+        {
+          "word": "density.",
+          "startSec": 50.08,
+          "endSec": 50.4
+        },
+        {
+          "word": "Bigger",
+          "startSec": 50.78,
+          "endSec": 50.88
+        },
+        {
+          "word": "planes",
+          "startSec": 50.88,
+          "endSec": 51.04
+        },
+        {
+          "word": "fly",
+          "startSec": 51.04,
+          "endSec": 51.38
+        },
+        {
+          "word": "fuller",
+          "startSec": 51.38,
+          "endSec": 51.56
+        },
+        {
+          "word": "cabins",
+          "startSec": 51.56,
+          "endSec": 52.04
+        },
+        {
+          "word": "and",
+          "startSec": 52.04,
+          "endSec": 52.2
+        },
+        {
+          "word": "leave",
+          "startSec": 52.2,
+          "endSec": 52.36
+        },
+        {
+          "word": "more",
+          "startSec": 52.36,
+          "endSec": 52.54
+        },
+        {
+          "word": "often,",
+          "startSec": 52.54,
+          "endSec": 52.76
+        },
+        {
+          "word": "slashing",
+          "startSec": 53.0,
+          "endSec": 53.36
+        },
+        {
+          "word": "per-seat",
+          "startSec": 53.36,
+          "endSec": 53.78
+        },
+        {
+          "word": "operating",
+          "startSec": 53.78,
+          "endSec": 54.14
+        },
+        {
+          "word": "costs.",
+          "startSec": 54.14,
+          "endSec": 54.44
+        },
+        {
+          "word": "Travelers",
+          "startSec": 54.8,
+          "endSec": 55.18
+        },
+        {
+          "word": "in",
+          "startSec": 55.18,
+          "endSec": 55.26
+        },
+        {
+          "word": "tiny",
+          "startSec": 55.26,
+          "endSec": 55.44
+        },
+        {
+          "word": "spoke",
+          "startSec": 55.44,
+          "endSec": 55.7
+        },
+        {
+          "word": "cities",
+          "startSec": 55.7,
+          "endSec": 56.06
+        },
+        {
+          "word": "gained",
+          "startSec": 56.06,
+          "endSec": 56.24
+        },
+        {
+          "word": "faster",
+          "startSec": 56.24,
+          "endSec": 56.58
+        },
+        {
+          "word": "nationwide",
+          "startSec": 56.58,
+          "endSec": 57.06
+        },
+        {
+          "word": "connections.",
+          "startSec": 57.06,
+          "endSec": 57.38
+        },
+        {
+          "word": "Yet",
+          "startSec": 57.92,
+          "endSec": 58.18
+        },
+        {
+          "word": "that",
+          "startSec": 58.18,
+          "endSec": 58.4
+        },
+        {
+          "word": "exact",
+          "startSec": 58.4,
+          "endSec": 58.54
+        },
+        {
+          "word": "same",
+          "startSec": 58.54,
+          "endSec": 58.94
+        },
+        {
+          "word": "funnel",
+          "startSec": 58.94,
+          "endSec": 59.24
+        },
+        {
+          "word": "handed",
+          "startSec": 59.24,
+          "endSec": 59.5
+        },
+        {
+          "word": "legacy",
+          "startSec": 59.5,
+          "endSec": 59.92
+        },
+        {
+          "word": "carriers",
+          "startSec": 59.92,
+          "endSec": 60.4
+        },
+        {
+          "word": "something",
+          "startSec": 60.4,
+          "endSec": 60.56
+        },
+        {
+          "word": "far",
+          "startSec": 60.56,
+          "endSec": 60.88
+        },
+        {
+          "word": "more",
+          "startSec": 60.88,
+          "endSec": 61.08
+        },
+        {
+          "word": "lucrative",
+          "startSec": 61.08,
+          "endSec": 61.4
+        },
+        {
+          "word": "at",
+          "startSec": 61.4,
+          "endSec": 61.64
+        },
+        {
+          "word": "the",
+          "startSec": 61.64,
+          "endSec": 61.68
+        },
+        {
+          "word": "center",
+          "startSec": 61.68,
+          "endSec": 61.94
+        },
+        {
+          "word": "of",
+          "startSec": 61.94,
+          "endSec": 62.1
+        },
+        {
+          "word": "the",
+          "startSec": 62.1,
+          "endSec": 62.18
+        },
+        {
+          "word": "wheel.",
+          "startSec": 62.18,
+          "endSec": 62.4
+        },
+        {
+          "word": "It",
+          "startSec": 62.4,
+          "endSec": 62.72
+        },
+        {
+          "word": "gave",
+          "startSec": 62.72,
+          "endSec": 62.86
+        },
+        {
+          "word": "them",
+          "startSec": 62.86,
+          "endSec": 63.0
+        },
+        {
+          "word": "fortress",
+          "startSec": 63.0,
+          "endSec": 63.28
+        },
+        {
+          "word": "hubs.",
+          "startSec": 63.28,
+          "endSec": 63.72
+        }
+      ]
+    },
+    {
+      "id": "ch03",
+      "compId": "Ep30Ch03FortressHubMath",
+      "title": "Fortress Hubs and Third-Degree Price Discrimination",
+      "voSrc": "audio/ep30/full/ep30_ch03_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "voDurationSec": 71.057,
+      "wpm": 191.7,
+      "durationFrames": 2168,
+      "durationSec": 72.267,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.28,
+      "startSecInMaster": 130.167,
+      "silenceDipsSec": [],
+      "beats": [
+        {
+          "id": "b01_fortress_share_data",
+          "role": "fortress_share_data",
+          "startFrame": 0,
+          "endFrame": 515,
+          "durationFrames": 515,
+          "subBeats": [
+            {
+              "id": "b01_fortress_share_data_s01",
+              "startFrame": 0,
+              "durationFrames": 103
+            },
+            {
+              "id": "b01_fortress_share_data_s02",
+              "startFrame": 103,
+              "durationFrames": 103
+            },
+            {
+              "id": "b01_fortress_share_data_s03",
+              "startFrame": 206,
+              "durationFrames": 98
+            },
+            {
+              "id": "b01_fortress_share_data_s04",
+              "startFrame": 304,
+              "durationFrames": 105
+            },
+            {
+              "id": "b01_fortress_share_data_s05",
+              "startFrame": 409,
+              "durationFrames": 106
+            }
+          ]
+        },
+        {
+          "id": "b02_hub_premium_proof",
+          "role": "hub_premium_proof",
+          "startFrame": 515,
+          "endFrame": 1087,
+          "durationFrames": 572,
+          "subBeats": [
+            {
+              "id": "b02_hub_premium_proof_s01",
+              "startFrame": 0,
+              "durationFrames": 114
+            },
+            {
+              "id": "b02_hub_premium_proof_s02",
+              "startFrame": 114,
+              "durationFrames": 115
+            },
+            {
+              "id": "b02_hub_premium_proof_s03",
+              "startFrame": 229,
+              "durationFrames": 145
+            },
+            {
+              "id": "b02_hub_premium_proof_s04",
+              "startFrame": 374,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_hub_premium_proof_s05",
+              "startFrame": 449,
+              "durationFrames": 123
+            }
+          ]
+        },
+        {
+          "id": "b03_pigou_price_split",
+          "role": "pigou_price_split",
+          "startFrame": 1087,
+          "endFrame": 1592,
+          "durationFrames": 505,
+          "subBeats": [
+            {
+              "id": "b03_pigou_price_split_s01",
+              "startFrame": 0,
+              "durationFrames": 138
+            },
+            {
+              "id": "b03_pigou_price_split_s02",
+              "startFrame": 138,
+              "durationFrames": 91
+            },
+            {
+              "id": "b03_pigou_price_split_s03",
+              "startFrame": 229,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_pigou_price_split_s04",
+              "startFrame": 304,
+              "durationFrames": 89
+            },
+            {
+              "id": "b03_pigou_price_split_s05",
+              "startFrame": 393,
+              "durationFrames": 112
+            }
+          ]
+        },
+        {
+          "id": "b04_arbitrage_board_split",
+          "role": "arbitrage_board_split",
+          "startFrame": 1592,
+          "endFrame": 2168,
+          "durationFrames": 576,
+          "subBeats": [
+            {
+              "id": "b04_arbitrage_board_split_s01",
+              "startFrame": 0,
+              "durationFrames": 120
+            },
+            {
+              "id": "b04_arbitrage_board_split_s02",
+              "startFrame": 120,
+              "durationFrames": 110
+            },
+            {
+              "id": "b04_arbitrage_board_split_s03",
+              "startFrame": 230,
+              "durationFrames": 104
+            },
+            {
+              "id": "b04_arbitrage_board_split_s04",
+              "startFrame": 334,
+              "durationFrames": 85
+            },
+            {
+              "id": "b04_arbitrage_board_split_s05",
+              "startFrame": 419,
+              "durationFrames": 157
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Look",
+          "startSec": 0.0,
+          "endSec": 0.1
+        },
+        {
+          "word": "at",
+          "startSec": 0.1,
+          "endSec": 0.2
+        },
+        {
+          "word": "federal",
+          "startSec": 0.2,
+          "endSec": 0.38
+        },
+        {
+          "word": "Department",
+          "startSec": 0.38,
+          "endSec": 0.82
+        },
+        {
+          "word": "of",
+          "startSec": 0.82,
+          "endSec": 1.54
+        },
+        {
+          "word": "Transportation",
+          "startSec": 1.54,
+          "endSec": 1.58
+        },
+        {
+          "word": "market-share",
+          "startSec": 1.58,
+          "endSec": 2.2
+        },
+        {
+          "word": "data,",
+          "startSec": 2.2,
+          "endSec": 2.48
+        },
+        {
+          "word": "and",
+          "startSec": 2.8,
+          "endSec": 2.84
+        },
+        {
+          "word": "you'll",
+          "startSec": 2.84,
+          "endSec": 2.94
+        },
+        {
+          "word": "see",
+          "startSec": 2.94,
+          "endSec": 3.14
+        },
+        {
+          "word": "why",
+          "startSec": 3.14,
+          "endSec": 3.38
+        },
+        {
+          "word": "hub",
+          "startSec": 3.38,
+          "endSec": 3.6
+        },
+        {
+          "word": "geography",
+          "startSec": 3.6,
+          "endSec": 4.02
+        },
+        {
+          "word": "rewires",
+          "startSec": 4.02,
+          "endSec": 4.78
+        },
+        {
+          "word": "ticket",
+          "startSec": 4.78,
+          "endSec": 5.02
+        },
+        {
+          "word": "prices.",
+          "startSec": 5.02,
+          "endSec": 5.38
+        },
+        {
+          "word": "American",
+          "startSec": 5.8,
+          "endSec": 5.94
+        },
+        {
+          "word": "Airlines",
+          "startSec": 5.94,
+          "endSec": 6.3
+        },
+        {
+          "word": "controls",
+          "startSec": 6.3,
+          "endSec": 6.56
+        },
+        {
+          "word": "nearly",
+          "startSec": 6.56,
+          "endSec": 6.88
+        },
+        {
+          "word": "89%",
+          "startSec": 6.88,
+          "endSec": 7.3
+        },
+        {
+          "word": "of",
+          "startSec": 7.76,
+          "endSec": 7.9
+        },
+        {
+          "word": "system",
+          "startSec": 7.9,
+          "endSec": 8.04
+        },
+        {
+          "word": "traffic",
+          "startSec": 8.04,
+          "endSec": 8.52
+        },
+        {
+          "word": "at",
+          "startSec": 8.52,
+          "endSec": 8.68
+        },
+        {
+          "word": "Charlotte",
+          "startSec": 8.68,
+          "endSec": 8.9
+        },
+        {
+          "word": "when",
+          "startSec": 8.9,
+          "endSec": 9.18
+        },
+        {
+          "word": "you",
+          "startSec": 9.18,
+          "endSec": 9.28
+        },
+        {
+          "word": "count",
+          "startSec": 9.28,
+          "endSec": 9.44
+        },
+        {
+          "word": "its",
+          "startSec": 9.44,
+          "endSec": 9.6
+        },
+        {
+          "word": "regional",
+          "startSec": 9.6,
+          "endSec": 9.84
+        },
+        {
+          "word": "partners.",
+          "startSec": 9.84,
+          "endSec": 10.12
+        },
+        {
+          "word": "Delta",
+          "startSec": 10.56,
+          "endSec": 10.72
+        },
+        {
+          "word": "commands",
+          "startSec": 10.72,
+          "endSec": 11.0
+        },
+        {
+          "word": "over",
+          "startSec": 11.0,
+          "endSec": 11.26
+        },
+        {
+          "word": "80%",
+          "startSec": 11.26,
+          "endSec": 11.5
+        },
+        {
+          "word": "of",
+          "startSec": 11.8,
+          "endSec": 11.92
+        },
+        {
+          "word": "traffic",
+          "startSec": 11.92,
+          "endSec": 12.14
+        },
+        {
+          "word": "in",
+          "startSec": 12.14,
+          "endSec": 12.28
+        },
+        {
+          "word": "Atlanta",
+          "startSec": 12.28,
+          "endSec": 12.52
+        },
+        {
+          "word": "with",
+          "startSec": 12.52,
+          "endSec": 12.88
+        },
+        {
+          "word": "its",
+          "startSec": 12.88,
+          "endSec": 13.08
+        },
+        {
+          "word": "regional",
+          "startSec": 13.08,
+          "endSec": 13.4
+        },
+        {
+          "word": "affiliates.",
+          "startSec": 13.4,
+          "endSec": 13.62
+        },
+        {
+          "word": "United",
+          "startSec": 14.22,
+          "endSec": 14.4
+        },
+        {
+          "word": "dominates",
+          "startSec": 14.4,
+          "endSec": 14.9
+        },
+        {
+          "word": "Newark",
+          "startSec": 14.9,
+          "endSec": 15.2
+        },
+        {
+          "word": "and",
+          "startSec": 15.2,
+          "endSec": 15.5
+        },
+        {
+          "word": "Houston",
+          "startSec": 15.5,
+          "endSec": 15.7
+        },
+        {
+          "word": "the",
+          "startSec": 15.7,
+          "endSec": 15.98
+        },
+        {
+          "word": "exact",
+          "startSec": 15.98,
+          "endSec": 16.12
+        },
+        {
+          "word": "same",
+          "startSec": 16.12,
+          "endSec": 16.56
+        },
+        {
+          "word": "way.",
+          "startSec": 16.56,
+          "endSec": 16.78
+        },
+        {
+          "word": "Dominance",
+          "startSec": 17.18,
+          "endSec": 17.46
+        },
+        {
+          "word": "shows",
+          "startSec": 17.46,
+          "endSec": 17.6
+        },
+        {
+          "word": "up",
+          "startSec": 17.6,
+          "endSec": 17.76
+        },
+        {
+          "word": "straight",
+          "startSec": 17.76,
+          "endSec": 18.02
+        },
+        {
+          "word": "on",
+          "startSec": 18.02,
+          "endSec": 18.3
+        },
+        {
+          "word": "your",
+          "startSec": 18.3,
+          "endSec": 18.38
+        },
+        {
+          "word": "receipt.",
+          "startSec": 18.38,
+          "endSec": 18.64
+        },
+        {
+          "word": "Economist",
+          "startSec": 19.26,
+          "endSec": 19.3
+        },
+        {
+          "word": "Severin",
+          "startSec": 19.26,
+          "endSec": 19.74
+        },
+        {
+          "word": "Borenstein",
+          "startSec": 19.74,
+          "endSec": 20.14
+        },
+        {
+          "word": "proved",
+          "startSec": 20.14,
+          "endSec": 20.38
+        },
+        {
+          "word": "that",
+          "startSec": 20.38,
+          "endSec": 20.6
+        },
+        {
+          "word": "an",
+          "startSec": 20.6,
+          "endSec": 20.68
+        },
+        {
+          "word": "airline",
+          "startSec": 20.68,
+          "endSec": 20.88
+        },
+        {
+          "word": "holding",
+          "startSec": 20.88,
+          "endSec": 21.28
+        },
+        {
+          "word": "half",
+          "startSec": 21.28,
+          "endSec": 21.7
+        },
+        {
+          "word": "an",
+          "startSec": 21.7,
+          "endSec": 21.86
+        },
+        {
+          "word": "endpoint",
+          "startSec": 21.86,
+          "endSec": 22.1
+        },
+        {
+          "word": "airport's",
+          "startSec": 22.1,
+          "endSec": 22.7
+        },
+        {
+          "word": "traffic",
+          "startSec": 22.7,
+          "endSec": 23.0
+        },
+        {
+          "word": "charges",
+          "startSec": 23.0,
+          "endSec": 23.46
+        },
+        {
+          "word": "roughly",
+          "startSec": 23.46,
+          "endSec": 23.78
+        },
+        {
+          "word": "12%",
+          "startSec": 23.78,
+          "endSec": 24.08
+        },
+        {
+          "word": "more",
+          "startSec": 24.5,
+          "endSec": 24.74
+        },
+        {
+          "word": "than",
+          "startSec": 24.74,
+          "endSec": 24.92
+        },
+        {
+          "word": "a",
+          "startSec": 24.92,
+          "endSec": 25.0
+        },
+        {
+          "word": "small",
+          "startSec": 25.0,
+          "endSec": 25.2
+        },
+        {
+          "word": "rival",
+          "startSec": 25.2,
+          "endSec": 25.5
+        },
+        {
+          "word": "on",
+          "startSec": 25.5,
+          "endSec": 25.82
+        },
+        {
+          "word": "comparable",
+          "startSec": 25.82,
+          "endSec": 26.1
+        },
+        {
+          "word": "routes.",
+          "startSec": 26.1,
+          "endSec": 26.5
+        },
+        {
+          "word": "Yet",
+          "startSec": 26.5,
+          "endSec": 27.0
+        },
+        {
+          "word": "a",
+          "startSec": 27.0,
+          "endSec": 27.14
+        },
+        {
+          "word": "landmark",
+          "startSec": 27.14,
+          "endSec": 27.42
+        },
+        {
+          "word": "2001",
+          "startSec": 27.42,
+          "endSec": 27.76
+        },
+        {
+          "word": "federal",
+          "startSec": 27.76,
+          "endSec": 28.44
+        },
+        {
+          "word": "audit",
+          "startSec": 28.44,
+          "endSec": 28.78
+        },
+        {
+          "word": "went",
+          "startSec": 28.78,
+          "endSec": 29.02
+        },
+        {
+          "word": "even",
+          "startSec": 29.02,
+          "endSec": 29.28
+        },
+        {
+          "word": "further.",
+          "startSec": 29.28,
+          "endSec": 29.64
+        },
+        {
+          "word": "Across",
+          "startSec": 30.04,
+          "endSec": 30.14
+        },
+        {
+          "word": "dominated",
+          "startSec": 30.14,
+          "endSec": 30.54
+        },
+        {
+          "word": "hubs",
+          "startSec": 30.54,
+          "endSec": 30.9
+        },
+        {
+          "word": "lacking",
+          "startSec": 30.9,
+          "endSec": 31.16
+        },
+        {
+          "word": "a",
+          "startSec": 31.16,
+          "endSec": 31.4
+        },
+        {
+          "word": "low-fare",
+          "startSec": 31.4,
+          "endSec": 31.68
+        },
+        {
+          "word": "competitor,",
+          "startSec": 31.68,
+          "endSec": 32.12
+        },
+        {
+          "word": "millions",
+          "startSec": 32.48,
+          "endSec": 32.68
+        },
+        {
+          "word": "of",
+          "startSec": 32.68,
+          "endSec": 32.96
+        },
+        {
+          "word": "passengers",
+          "startSec": 32.96,
+          "endSec": 33.28
+        },
+        {
+          "word": "paid",
+          "startSec": 33.28,
+          "endSec": 33.64
+        },
+        {
+          "word": "an",
+          "startSec": 33.64,
+          "endSec": 33.76
+        },
+        {
+          "word": "average",
+          "startSec": 33.76,
+          "endSec": 34.04
+        },
+        {
+          "word": "hub",
+          "startSec": 34.04,
+          "endSec": 34.28
+        },
+        {
+          "word": "premium",
+          "startSec": 34.28,
+          "endSec": 34.58
+        },
+        {
+          "word": "of",
+          "startSec": 34.58,
+          "endSec": 34.86
+        },
+        {
+          "word": "41%.",
+          "startSec": 34.86,
+          "endSec": 36.22
+        },
+        {
+          "word": "That's",
+          "startSec": 36.22,
+          "endSec": 36.64
+        },
+        {
+          "word": "textbook",
+          "startSec": 36.64,
+          "endSec": 37.08
+        },
+        {
+          "word": "third-degree",
+          "startSec": 37.08,
+          "endSec": 37.64
+        },
+        {
+          "word": "price",
+          "startSec": 37.64,
+          "endSec": 37.9
+        },
+        {
+          "word": "discrimination,",
+          "startSec": 37.9,
+          "endSec": 38.18
+        },
+        {
+          "word": "first",
+          "startSec": 38.7,
+          "endSec": 38.92
+        },
+        {
+          "word": "mapped",
+          "startSec": 38.92,
+          "endSec": 39.12
+        },
+        {
+          "word": "by",
+          "startSec": 39.12,
+          "endSec": 39.4
+        },
+        {
+          "word": "economist",
+          "startSec": 39.4,
+          "endSec": 39.76
+        },
+        {
+          "word": "Arthur",
+          "startSec": 39.76,
+          "endSec": 40.02
+        },
+        {
+          "word": "Pigou.",
+          "startSec": 40.02,
+          "endSec": 40.82
+        },
+        {
+          "word": "Airlines",
+          "startSec": 40.82,
+          "endSec": 40.92
+        },
+        {
+          "word": "don't",
+          "startSec": 40.92,
+          "endSec": 41.34
+        },
+        {
+          "word": "price",
+          "startSec": 41.34,
+          "endSec": 41.46
+        },
+        {
+          "word": "seats",
+          "startSec": 41.46,
+          "endSec": 41.68
+        },
+        {
+          "word": "by",
+          "startSec": 41.68,
+          "endSec": 41.88
+        },
+        {
+          "word": "miles",
+          "startSec": 41.88,
+          "endSec": 42.06
+        },
+        {
+          "word": "or",
+          "startSec": 42.06,
+          "endSec": 42.56
+        },
+        {
+          "word": "fuel",
+          "startSec": 42.56,
+          "endSec": 42.82
+        },
+        {
+          "word": "burned.",
+          "startSec": 42.82,
+          "endSec": 43.16
+        },
+        {
+          "word": "Instead,",
+          "startSec": 43.7,
+          "endSec": 43.88
+        },
+        {
+          "word": "they",
+          "startSec": 44.08,
+          "endSec": 44.16
+        },
+        {
+          "word": "price",
+          "startSec": 44.16,
+          "endSec": 44.36
+        },
+        {
+          "word": "competition",
+          "startSec": 44.36,
+          "endSec": 44.76
+        },
+        {
+          "word": "between",
+          "startSec": 44.76,
+          "endSec": 45.22
+        },
+        {
+          "word": "specific",
+          "startSec": 45.22,
+          "endSec": 45.72
+        },
+        {
+          "word": "city",
+          "startSec": 45.72,
+          "endSec": 46.16
+        },
+        {
+          "word": "pairs.",
+          "startSec": 46.16,
+          "endSec": 46.38
+        },
+        {
+          "word": "If",
+          "startSec": 46.74,
+          "endSec": 46.82
+        },
+        {
+          "word": "you",
+          "startSec": 46.82,
+          "endSec": 46.92
+        },
+        {
+          "word": "need",
+          "startSec": 46.92,
+          "endSec": 47.04
+        },
+        {
+          "word": "a",
+          "startSec": 47.04,
+          "endSec": 47.14
+        },
+        {
+          "word": "nonstop",
+          "startSec": 47.14,
+          "endSec": 47.56
+        },
+        {
+          "word": "flight",
+          "startSec": 47.56,
+          "endSec": 47.8
+        },
+        {
+          "word": "straight",
+          "startSec": 47.8,
+          "endSec": 48.16
+        },
+        {
+          "word": "into",
+          "startSec": 48.16,
+          "endSec": 48.34
+        },
+        {
+          "word": "Charlotte",
+          "startSec": 48.34,
+          "endSec": 48.58
+        },
+        {
+          "word": "for",
+          "startSec": 48.58,
+          "endSec": 48.84
+        },
+        {
+          "word": "a",
+          "startSec": 48.84,
+          "endSec": 48.88
+        },
+        {
+          "word": "client",
+          "startSec": 48.88,
+          "endSec": 49.06
+        },
+        {
+          "word": "meeting,",
+          "startSec": 49.06,
+          "endSec": 49.32
+        },
+        {
+          "word": "your",
+          "startSec": 49.62,
+          "endSec": 49.68
+        },
+        {
+          "word": "schedule",
+          "startSec": 49.68,
+          "endSec": 49.92
+        },
+        {
+          "word": "is",
+          "startSec": 49.92,
+          "endSec": 49.98
+        },
+        {
+          "word": "tight",
+          "startSec": 49.98,
+          "endSec": 50.36
+        },
+        {
+          "word": "and",
+          "startSec": 50.36,
+          "endSec": 50.6
+        },
+        {
+          "word": "your",
+          "startSec": 50.6,
+          "endSec": 50.7
+        },
+        {
+          "word": "choices",
+          "startSec": 50.7,
+          "endSec": 50.94
+        },
+        {
+          "word": "are",
+          "startSec": 50.94,
+          "endSec": 51.18
+        },
+        {
+          "word": "thin.",
+          "startSec": 51.18,
+          "endSec": 51.44
+        },
+        {
+          "word": "So",
+          "startSec": 51.74,
+          "endSec": 51.96
+        },
+        {
+          "word": "you",
+          "startSec": 51.96,
+          "endSec": 52.2
+        },
+        {
+          "word": "pay",
+          "startSec": 52.2,
+          "endSec": 52.36
+        },
+        {
+          "word": "the",
+          "startSec": 52.36,
+          "endSec": 52.54
+        },
+        {
+          "word": "fortress",
+          "startSec": 52.54,
+          "endSec": 52.797
+        },
+        {
+          "word": "toll.",
+          "startSec": 52.797,
+          "endSec": 53.06
+        },
+        {
+          "word": "Now",
+          "startSec": 53.06,
+          "endSec": 53.48
+        },
+        {
+          "word": "watch",
+          "startSec": 53.48,
+          "endSec": 53.72
+        },
+        {
+          "word": "what",
+          "startSec": 53.72,
+          "endSec": 53.8
+        },
+        {
+          "word": "happens",
+          "startSec": 53.8,
+          "endSec": 54.02
+        },
+        {
+          "word": "on",
+          "startSec": 54.02,
+          "endSec": 54.22
+        },
+        {
+          "word": "the",
+          "startSec": 54.22,
+          "endSec": 54.32
+        },
+        {
+          "word": "exact",
+          "startSec": 54.32,
+          "endSec": 54.5
+        },
+        {
+          "word": "same",
+          "startSec": 54.5,
+          "endSec": 54.9
+        },
+        {
+          "word": "morning",
+          "startSec": 54.9,
+          "endSec": 55.22
+        },
+        {
+          "word": "plane",
+          "startSec": 55.22,
+          "endSec": 55.48
+        },
+        {
+          "word": "if",
+          "startSec": 55.48,
+          "endSec": 55.94
+        },
+        {
+          "word": "your",
+          "startSec": 55.94,
+          "endSec": 56.02
+        },
+        {
+          "word": "ticket",
+          "startSec": 56.02,
+          "endSec": 56.18
+        },
+        {
+          "word": "continues",
+          "startSec": 56.18,
+          "endSec": 56.64
+        },
+        {
+          "word": "to",
+          "startSec": 56.64,
+          "endSec": 56.8
+        },
+        {
+          "word": "New",
+          "startSec": 56.8,
+          "endSec": 56.88
+        },
+        {
+          "word": "York.",
+          "startSec": 56.88,
+          "endSec": 57.08
+        },
+        {
+          "word": "On",
+          "startSec": 57.46,
+          "endSec": 57.52
+        },
+        {
+          "word": "Gainesville",
+          "startSec": 57.52,
+          "endSec": 57.94
+        },
+        {
+          "word": "to",
+          "startSec": 57.94,
+          "endSec": 58.08
+        },
+        {
+          "word": "New",
+          "startSec": 58.08,
+          "endSec": 58.14
+        },
+        {
+          "word": "York,",
+          "startSec": 58.14,
+          "endSec": 58.34
+        },
+        {
+          "word": "American",
+          "startSec": 58.54,
+          "endSec": 58.66
+        },
+        {
+          "word": "has",
+          "startSec": 58.66,
+          "endSec": 58.96
+        },
+        {
+          "word": "to",
+          "startSec": 58.96,
+          "endSec": 59.1
+        },
+        {
+          "word": "fight",
+          "startSec": 59.1,
+          "endSec": 59.34
+        },
+        {
+          "word": "Delta",
+          "startSec": 59.34,
+          "endSec": 59.58
+        },
+        {
+          "word": "through",
+          "startSec": 59.58,
+          "endSec": 59.92
+        },
+        {
+          "word": "Atlanta",
+          "startSec": 59.92,
+          "endSec": 60.22
+        },
+        {
+          "word": "plus",
+          "startSec": 60.22,
+          "endSec": 60.72
+        },
+        {
+          "word": "rival",
+          "startSec": 60.72,
+          "endSec": 61.1
+        },
+        {
+          "word": "airlines",
+          "startSec": 61.1,
+          "endSec": 61.38
+        },
+        {
+          "word": "serving",
+          "startSec": 61.38,
+          "endSec": 61.8
+        },
+        {
+          "word": "nearby",
+          "startSec": 61.8,
+          "endSec": 62.04
+        },
+        {
+          "word": "Florida",
+          "startSec": 62.04,
+          "endSec": 62.42
+        },
+        {
+          "word": "airports.",
+          "startSec": 62.42,
+          "endSec": 62.66
+        },
+        {
+          "word": "Suddenly",
+          "startSec": 63.34,
+          "endSec": 63.38
+        },
+        {
+          "word": "you've",
+          "startSec": 63.36,
+          "endSec": 63.76
+        },
+        {
+          "word": "got",
+          "startSec": 63.76,
+          "endSec": 63.86
+        },
+        {
+          "word": "options.",
+          "startSec": 63.86,
+          "endSec": 64.2
+        },
+        {
+          "word": "So",
+          "startSec": 64.8,
+          "endSec": 64.84
+        },
+        {
+          "word": "American",
+          "startSec": 64.82,
+          "endSec": 65.02
+        },
+        {
+          "word": "slashes",
+          "startSec": 65.02,
+          "endSec": 65.64
+        },
+        {
+          "word": "the",
+          "startSec": 65.64,
+          "endSec": 65.9
+        },
+        {
+          "word": "connecting",
+          "startSec": 65.9,
+          "endSec": 66.06
+        },
+        {
+          "word": "fare",
+          "startSec": 66.06,
+          "endSec": 66.38
+        },
+        {
+          "word": "to",
+          "startSec": 66.38,
+          "endSec": 66.5
+        },
+        {
+          "word": "match",
+          "startSec": 66.5,
+          "endSec": 66.62
+        },
+        {
+          "word": "competitors,",
+          "startSec": 66.62,
+          "endSec": 67.02
+        },
+        {
+          "word": "while",
+          "startSec": 67.48,
+          "endSec": 67.56
+        },
+        {
+          "word": "the",
+          "startSec": 67.56,
+          "endSec": 67.66
+        },
+        {
+          "word": "nonstop",
+          "startSec": 67.66,
+          "endSec": 68.02
+        },
+        {
+          "word": "flyer",
+          "startSec": 68.02,
+          "endSec": 68.26
+        },
+        {
+          "word": "pays",
+          "startSec": 68.26,
+          "endSec": 68.6
+        },
+        {
+          "word": "$250",
+          "startSec": 68.6,
+          "endSec": 69.04
+        },
+        {
+          "word": "more",
+          "startSec": 69.56,
+          "endSec": 69.8
+        },
+        {
+          "word": "for",
+          "startSec": 69.8,
+          "endSec": 70.1
+        },
+        {
+          "word": "a",
+          "startSec": 70.1,
+          "endSec": 70.2
+        },
+        {
+          "word": "shorter",
+          "startSec": 70.2,
+          "endSec": 70.4
+        },
+        {
+          "word": "ride.",
+          "startSec": 70.4,
+          "endSec": 70.76
+        }
+      ]
+    },
+    {
+      "id": "ch04",
+      "compId": "Ep30Ch04YieldManagementEngine",
+      "title": "Inside the Algorithms Pricing Your Seat",
+      "voSrc": "audio/ep30/full/ep30_ch04_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "voDurationSec": 67.954,
+      "wpm": 191.6,
+      "durationFrames": 2075,
+      "durationSec": 69.167,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.24,
+      "startSecInMaster": 202.433,
+      "silenceDipsSec": [],
+      "beats": [
+        {
+          "id": "b01_perishable_inventory",
+          "role": "perishable_inventory",
+          "startFrame": 0,
+          "endFrame": 461,
+          "durationFrames": 461,
+          "subBeats": [
+            {
+              "id": "b01_perishable_inventory_s01",
+              "startFrame": 0,
+              "durationFrames": 115
+            },
+            {
+              "id": "b01_perishable_inventory_s02",
+              "startFrame": 115,
+              "durationFrames": 145
+            },
+            {
+              "id": "b01_perishable_inventory_s03",
+              "startFrame": 260,
+              "durationFrames": 125
+            },
+            {
+              "id": "b01_perishable_inventory_s04",
+              "startFrame": 385,
+              "durationFrames": 76
+            }
+          ]
+        },
+        {
+          "id": "b02_tiny_marginal_cost",
+          "role": "tiny_marginal_cost",
+          "startFrame": 461,
+          "endFrame": 917,
+          "durationFrames": 456,
+          "subBeats": [
+            {
+              "id": "b02_tiny_marginal_cost_s01",
+              "startFrame": 0,
+              "durationFrames": 138
+            },
+            {
+              "id": "b02_tiny_marginal_cost_s02",
+              "startFrame": 138,
+              "durationFrames": 96
+            },
+            {
+              "id": "b02_tiny_marginal_cost_s03",
+              "startFrame": 234,
+              "durationFrames": 132
+            },
+            {
+              "id": "b02_tiny_marginal_cost_s04",
+              "startFrame": 366,
+              "durationFrames": 90
+            }
+          ]
+        },
+        {
+          "id": "b03_littlewood_emsr_math",
+          "role": "littlewood_emsr_math",
+          "startFrame": 917,
+          "endFrame": 1358,
+          "durationFrames": 441,
+          "subBeats": [
+            {
+              "id": "b03_littlewood_emsr_math_s01",
+              "startFrame": 0,
+              "durationFrames": 105
+            },
+            {
+              "id": "b03_littlewood_emsr_math_s02",
+              "startFrame": 105,
+              "durationFrames": 95
+            },
+            {
+              "id": "b03_littlewood_emsr_math_s03",
+              "startFrame": 200,
+              "durationFrames": 109
+            },
+            {
+              "id": "b03_littlewood_emsr_math_s04",
+              "startFrame": 309,
+              "durationFrames": 132
+            }
+          ]
+        },
+        {
+          "id": "b04_crandall_dinamo_win",
+          "role": "crandall_dinamo_win",
+          "startFrame": 1358,
+          "endFrame": 2075,
+          "durationFrames": 717,
+          "subBeats": [
+            {
+              "id": "b04_crandall_dinamo_win_s01",
+              "startFrame": 0,
+              "durationFrames": 102
+            },
+            {
+              "id": "b04_crandall_dinamo_win_s02",
+              "startFrame": 102,
+              "durationFrames": 103
+            },
+            {
+              "id": "b04_crandall_dinamo_win_s03",
+              "startFrame": 205,
+              "durationFrames": 82
+            },
+            {
+              "id": "b04_crandall_dinamo_win_s04",
+              "startFrame": 287,
+              "durationFrames": 123
+            },
+            {
+              "id": "b04_crandall_dinamo_win_s05",
+              "startFrame": 410,
+              "durationFrames": 145
+            },
+            {
+              "id": "b04_crandall_dinamo_win_s06",
+              "startFrame": 555,
+              "durationFrames": 75
+            },
+            {
+              "id": "b04_crandall_dinamo_win_s07",
+              "startFrame": 630,
+              "durationFrames": 87
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Why",
+          "startSec": 0.0,
+          "endSec": 0.18
+        },
+        {
+          "word": "would",
+          "startSec": 0.18,
+          "endSec": 0.36
+        },
+        {
+          "word": "an",
+          "startSec": 0.36,
+          "endSec": 0.48
+        },
+        {
+          "word": "airline",
+          "startSec": 0.48,
+          "endSec": 0.64
+        },
+        {
+          "word": "ever",
+          "startSec": 0.64,
+          "endSec": 1.04
+        },
+        {
+          "word": "discount",
+          "startSec": 1.04,
+          "endSec": 1.3
+        },
+        {
+          "word": "a",
+          "startSec": 1.3,
+          "endSec": 1.58
+        },
+        {
+          "word": "connecting",
+          "startSec": 1.58,
+          "endSec": 1.86
+        },
+        {
+          "word": "seat",
+          "startSec": 1.86,
+          "endSec": 2.34
+        },
+        {
+          "word": "down",
+          "startSec": 2.34,
+          "endSec": 2.52
+        },
+        {
+          "word": "to",
+          "startSec": 2.52,
+          "endSec": 2.64
+        },
+        {
+          "word": "$150",
+          "startSec": 2.64,
+          "endSec": 3.24
+        },
+        {
+          "word": "when",
+          "startSec": 3.24,
+          "endSec": 3.86
+        },
+        {
+          "word": "jet",
+          "startSec": 3.86,
+          "endSec": 4.08
+        },
+        {
+          "word": "fuel",
+          "startSec": 4.08,
+          "endSec": 4.34
+        },
+        {
+          "word": "and",
+          "startSec": 4.34,
+          "endSec": 4.6
+        },
+        {
+          "word": "pilots",
+          "startSec": 4.6,
+          "endSec": 4.84
+        },
+        {
+          "word": "cost",
+          "startSec": 4.84,
+          "endSec": 5.22
+        },
+        {
+          "word": "a",
+          "startSec": 5.22,
+          "endSec": 5.4
+        },
+        {
+          "word": "fortune?",
+          "startSec": 5.4,
+          "endSec": 5.66
+        },
+        {
+          "word": "Because",
+          "startSec": 6.06,
+          "endSec": 6.16
+        },
+        {
+          "word": "an",
+          "startSec": 6.16,
+          "endSec": 6.3
+        },
+        {
+          "word": "airplane",
+          "startSec": 6.3,
+          "endSec": 6.5
+        },
+        {
+          "word": "seat",
+          "startSec": 6.5,
+          "endSec": 6.92
+        },
+        {
+          "word": "is",
+          "startSec": 6.92,
+          "endSec": 7.06
+        },
+        {
+          "word": "the",
+          "startSec": 7.06,
+          "endSec": 7.14
+        },
+        {
+          "word": "most",
+          "startSec": 7.14,
+          "endSec": 7.26
+        },
+        {
+          "word": "perishable",
+          "startSec": 7.26,
+          "endSec": 7.74
+        },
+        {
+          "word": "product",
+          "startSec": 7.74,
+          "endSec": 8.1
+        },
+        {
+          "word": "on",
+          "startSec": 8.1,
+          "endSec": 8.38
+        },
+        {
+          "word": "earth.",
+          "startSec": 8.38,
+          "endSec": 8.68
+        },
+        {
+          "word": "Once",
+          "startSec": 9.12,
+          "endSec": 9.16
+        },
+        {
+          "word": "that",
+          "startSec": 9.16,
+          "endSec": 9.3
+        },
+        {
+          "word": "cabin",
+          "startSec": 9.3,
+          "endSec": 9.52
+        },
+        {
+          "word": "door",
+          "startSec": 9.52,
+          "endSec": 9.74
+        },
+        {
+          "word": "locks",
+          "startSec": 9.74,
+          "endSec": 9.94
+        },
+        {
+          "word": "before",
+          "startSec": 9.94,
+          "endSec": 10.2
+        },
+        {
+          "word": "takeoff,",
+          "startSec": 10.2,
+          "endSec": 10.5
+        },
+        {
+          "word": "an",
+          "startSec": 10.8,
+          "endSec": 10.84
+        },
+        {
+          "word": "empty",
+          "startSec": 10.8,
+          "endSec": 11.0
+        },
+        {
+          "word": "seat",
+          "startSec": 11.0,
+          "endSec": 11.36
+        },
+        {
+          "word": "earns",
+          "startSec": 11.36,
+          "endSec": 11.54
+        },
+        {
+          "word": "$0",
+          "startSec": 11.54,
+          "endSec": 12.14
+        },
+        {
+          "word": "forever.",
+          "startSec": 12.14,
+          "endSec": 12.84
+        },
+        {
+          "word": "Yet",
+          "startSec": 13.38,
+          "endSec": 13.46
+        },
+        {
+          "word": "you",
+          "startSec": 13.56,
+          "endSec": 13.7
+        },
+        {
+          "word": "can't",
+          "startSec": 13.7,
+          "endSec": 14.02
+        },
+        {
+          "word": "shelve",
+          "startSec": 14.02,
+          "endSec": 14.32
+        },
+        {
+          "word": "it",
+          "startSec": 14.32,
+          "endSec": 14.38
+        },
+        {
+          "word": "for",
+          "startSec": 14.38,
+          "endSec": 14.52
+        },
+        {
+          "word": "tomorrow.",
+          "startSec": 14.52,
+          "endSec": 14.76
+        },
+        {
+          "word": "Meanwhile,",
+          "startSec": 15.38,
+          "endSec": 15.42
+        },
+        {
+          "word": "federal",
+          "startSec": 15.68,
+          "endSec": 15.82
+        },
+        {
+          "word": "aviation",
+          "startSec": 15.82,
+          "endSec": 16.18
+        },
+        {
+          "word": "data",
+          "startSec": 16.18,
+          "endSec": 16.56
+        },
+        {
+          "word": "shows",
+          "startSec": 16.56,
+          "endSec": 16.78
+        },
+        {
+          "word": "U.S.",
+          "startSec": 16.78,
+          "endSec": 17.08
+        },
+        {
+          "word": "domestic",
+          "startSec": 17.08,
+          "endSec": 17.32
+        },
+        {
+          "word": "flights",
+          "startSec": 17.32,
+          "endSec": 17.72
+        },
+        {
+          "word": "already",
+          "startSec": 17.72,
+          "endSec": 18.02
+        },
+        {
+          "word": "run",
+          "startSec": 18.02,
+          "endSec": 18.28
+        },
+        {
+          "word": "over",
+          "startSec": 18.28,
+          "endSec": 18.48
+        },
+        {
+          "word": "80%",
+          "startSec": 18.48,
+          "endSec": 18.78
+        },
+        {
+          "word": "full",
+          "startSec": 19.2,
+          "endSec": 19.46
+        },
+        {
+          "word": "on",
+          "startSec": 19.46,
+          "endSec": 19.66
+        },
+        {
+          "word": "average.",
+          "startSec": 19.66,
+          "endSec": 19.96
+        },
+        {
+          "word": "The",
+          "startSec": 20.38,
+          "endSec": 20.42
+        },
+        {
+          "word": "jet,",
+          "startSec": 20.4,
+          "endSec": 20.62
+        },
+        {
+          "word": "the",
+          "startSec": 20.78,
+          "endSec": 20.82
+        },
+        {
+          "word": "pilots,",
+          "startSec": 20.82,
+          "endSec": 21.06
+        },
+        {
+          "word": "and",
+          "startSec": 21.34,
+          "endSec": 21.38
+        },
+        {
+          "word": "the",
+          "startSec": 21.36,
+          "endSec": 21.44
+        },
+        {
+          "word": "airport",
+          "startSec": 21.44,
+          "endSec": 21.64
+        },
+        {
+          "word": "gate",
+          "startSec": 21.64,
+          "endSec": 21.92
+        },
+        {
+          "word": "are",
+          "startSec": 21.92,
+          "endSec": 22.12
+        },
+        {
+          "word": "paid",
+          "startSec": 22.12,
+          "endSec": 22.3
+        },
+        {
+          "word": "for",
+          "startSec": 22.3,
+          "endSec": 22.54
+        },
+        {
+          "word": "either",
+          "startSec": 22.54,
+          "endSec": 22.78
+        },
+        {
+          "word": "way.",
+          "startSec": 22.78,
+          "endSec": 23.16
+        },
+        {
+          "word": "Putting",
+          "startSec": 23.46,
+          "endSec": 23.58
+        },
+        {
+          "word": "an",
+          "startSec": 23.58,
+          "endSec": 23.68
+        },
+        {
+          "word": "extra",
+          "startSec": 23.68,
+          "endSec": 23.88
+        },
+        {
+          "word": "passenger",
+          "startSec": 23.88,
+          "endSec": 24.2
+        },
+        {
+          "word": "into",
+          "startSec": 24.2,
+          "endSec": 24.54
+        },
+        {
+          "word": "an",
+          "startSec": 24.54,
+          "endSec": 24.66
+        },
+        {
+          "word": "open",
+          "startSec": 24.66,
+          "endSec": 24.82
+        },
+        {
+          "word": "seat",
+          "startSec": 24.82,
+          "endSec": 25.06
+        },
+        {
+          "word": "adds",
+          "startSec": 25.06,
+          "endSec": 25.26
+        },
+        {
+          "word": "under",
+          "startSec": 25.26,
+          "endSec": 25.52
+        },
+        {
+          "word": "$50",
+          "startSec": 25.52,
+          "endSec": 25.96
+        },
+        {
+          "word": "in",
+          "startSec": 25.96,
+          "endSec": 26.44
+        },
+        {
+          "word": "extra",
+          "startSec": 26.44,
+          "endSec": 26.56
+        },
+        {
+          "word": "fuel",
+          "startSec": 26.56,
+          "endSec": 26.92
+        },
+        {
+          "word": "weight",
+          "startSec": 26.92,
+          "endSec": 27.14
+        },
+        {
+          "word": "and",
+          "startSec": 27.14,
+          "endSec": 27.26
+        },
+        {
+          "word": "handling.",
+          "startSec": 27.26,
+          "endSec": 27.56
+        },
+        {
+          "word": "So",
+          "startSec": 27.56,
+          "endSec": 27.98
+        },
+        {
+          "word": "anything",
+          "startSec": 27.98,
+          "endSec": 28.26
+        },
+        {
+          "word": "above",
+          "startSec": 28.26,
+          "endSec": 28.54
+        },
+        {
+          "word": "that",
+          "startSec": 28.54,
+          "endSec": 28.94
+        },
+        {
+          "word": "helps",
+          "startSec": 28.94,
+          "endSec": 29.16
+        },
+        {
+          "word": "pay",
+          "startSec": 29.16,
+          "endSec": 29.42
+        },
+        {
+          "word": "down",
+          "startSec": 29.42,
+          "endSec": 29.62
+        },
+        {
+          "word": "fixed",
+          "startSec": 29.62,
+          "endSec": 29.84
+        },
+        {
+          "word": "overhead.",
+          "startSec": 29.84,
+          "endSec": 30.28
+        },
+        {
+          "word": "Airlines",
+          "startSec": 30.58,
+          "endSec": 30.76
+        },
+        {
+          "word": "turned",
+          "startSec": 30.76,
+          "endSec": 31.12
+        },
+        {
+          "word": "that",
+          "startSec": 31.12,
+          "endSec": 31.32
+        },
+        {
+          "word": "math",
+          "startSec": 31.32,
+          "endSec": 31.52
+        },
+        {
+          "word": "into",
+          "startSec": 31.52,
+          "endSec": 31.82
+        },
+        {
+          "word": "an",
+          "startSec": 31.82,
+          "endSec": 31.94
+        },
+        {
+          "word": "algorithmic",
+          "startSec": 31.94,
+          "endSec": 32.58
+        },
+        {
+          "word": "science.",
+          "startSec": 32.58,
+          "endSec": 32.84
+        },
+        {
+          "word": "Back",
+          "startSec": 33.3,
+          "endSec": 33.44
+        },
+        {
+          "word": "in",
+          "startSec": 33.44,
+          "endSec": 33.56
+        },
+        {
+          "word": "1972,",
+          "startSec": 33.56,
+          "endSec": 34.06
+        },
+        {
+          "word": "Kenneth",
+          "startSec": 34.46,
+          "endSec": 34.62
+        },
+        {
+          "word": "Littlewood",
+          "startSec": 34.62,
+          "endSec": 35.1
+        },
+        {
+          "word": "at",
+          "startSec": 35.1,
+          "endSec": 35.26
+        },
+        {
+          "word": "British",
+          "startSec": 35.26,
+          "endSec": 35.5
+        },
+        {
+          "word": "Overseas",
+          "startSec": 35.5,
+          "endSec": 36.1
+        },
+        {
+          "word": "Airways",
+          "startSec": 36.1,
+          "endSec": 36.2
+        },
+        {
+          "word": "wrote",
+          "startSec": 36.2,
+          "endSec": 36.54
+        },
+        {
+          "word": "a",
+          "startSec": 36.54,
+          "endSec": 36.7
+        },
+        {
+          "word": "crisp",
+          "startSec": 36.7,
+          "endSec": 36.92
+        },
+        {
+          "word": "rule:",
+          "startSec": 36.92,
+          "endSec": 37.22
+        },
+        {
+          "word": "sell",
+          "startSec": 37.42,
+          "endSec": 37.64
+        },
+        {
+          "word": "a",
+          "startSec": 37.64,
+          "endSec": 37.82
+        },
+        {
+          "word": "cheap",
+          "startSec": 37.82,
+          "endSec": 37.96
+        },
+        {
+          "word": "seat",
+          "startSec": 37.96,
+          "endSec": 38.16
+        },
+        {
+          "word": "only",
+          "startSec": 38.16,
+          "endSec": 38.5
+        },
+        {
+          "word": "if",
+          "startSec": 38.5,
+          "endSec": 38.66
+        },
+        {
+          "word": "it",
+          "startSec": 38.66,
+          "endSec": 38.74
+        },
+        {
+          "word": "beats",
+          "startSec": 38.74,
+          "endSec": 38.86
+        },
+        {
+          "word": "the",
+          "startSec": 38.86,
+          "endSec": 39.02
+        },
+        {
+          "word": "expected",
+          "startSec": 39.02,
+          "endSec": 39.36
+        },
+        {
+          "word": "value",
+          "startSec": 39.36,
+          "endSec": 39.72
+        },
+        {
+          "word": "of",
+          "startSec": 39.72,
+          "endSec": 39.92
+        },
+        {
+          "word": "holding",
+          "startSec": 39.92,
+          "endSec": 40.16
+        },
+        {
+          "word": "it",
+          "startSec": 40.16,
+          "endSec": 40.32
+        },
+        {
+          "word": "for",
+          "startSec": 40.32,
+          "endSec": 40.44
+        },
+        {
+          "word": "a",
+          "startSec": 40.44,
+          "endSec": 40.52
+        },
+        {
+          "word": "late",
+          "startSec": 40.52,
+          "endSec": 40.66
+        },
+        {
+          "word": "buyer.",
+          "startSec": 40.66,
+          "endSec": 40.86
+        },
+        {
+          "word": "MIT",
+          "startSec": 41.38,
+          "endSec": 41.42
+        },
+        {
+          "word": "researchers",
+          "startSec": 41.42,
+          "endSec": 41.88
+        },
+        {
+          "word": "later",
+          "startSec": 41.88,
+          "endSec": 42.32
+        },
+        {
+          "word": "expanded",
+          "startSec": 42.32,
+          "endSec": 42.62
+        },
+        {
+          "word": "that",
+          "startSec": 42.62,
+          "endSec": 42.86
+        },
+        {
+          "word": "rule",
+          "startSec": 42.86,
+          "endSec": 43.02
+        },
+        {
+          "word": "into",
+          "startSec": 43.02,
+          "endSec": 43.22
+        },
+        {
+          "word": "multi-class",
+          "startSec": 43.22,
+          "endSec": 43.72
+        },
+        {
+          "word": "yield",
+          "startSec": 43.72,
+          "endSec": 44.0
+        },
+        {
+          "word": "management",
+          "startSec": 44.0,
+          "endSec": 44.28
+        },
+        {
+          "word": "software.",
+          "startSec": 44.28,
+          "endSec": 44.76
+        },
+        {
+          "word": "Instead",
+          "startSec": 45.26,
+          "endSec": 45.44
+        },
+        {
+          "word": "of",
+          "startSec": 45.44,
+          "endSec": 45.54
+        },
+        {
+          "word": "cutting",
+          "startSec": 45.54,
+          "endSec": 45.7
+        },
+        {
+          "word": "every",
+          "startSec": 45.7,
+          "endSec": 46.1
+        },
+        {
+          "word": "fare",
+          "startSec": 46.1,
+          "endSec": 46.36
+        },
+        {
+          "word": "to",
+          "startSec": 46.36,
+          "endSec": 46.48
+        },
+        {
+          "word": "fight",
+          "startSec": 46.48,
+          "endSec": 46.66
+        },
+        {
+          "word": "budget",
+          "startSec": 46.66,
+          "endSec": 46.9
+        },
+        {
+          "word": "rivals,",
+          "startSec": 46.9,
+          "endSec": 47.14
+        },
+        {
+          "word": "American",
+          "startSec": 47.4,
+          "endSec": 47.6
+        },
+        {
+          "word": "Airlines",
+          "startSec": 47.6,
+          "endSec": 47.92
+        },
+        {
+          "word": "CEO",
+          "startSec": 48.12,
+          "endSec": 48.24
+        },
+        {
+          "word": "Robert",
+          "startSec": 48.58,
+          "endSec": 48.68
+        },
+        {
+          "word": "Crandall",
+          "startSec": 48.68,
+          "endSec": 49.16
+        },
+        {
+          "word": "launched",
+          "startSec": 49.5,
+          "endSec": 49.6
+        },
+        {
+          "word": "a",
+          "startSec": 49.6,
+          "endSec": 49.8
+        },
+        {
+          "word": "yield",
+          "startSec": 49.8,
+          "endSec": 50.04
+        },
+        {
+          "word": "engine",
+          "startSec": 50.04,
+          "endSec": 50.4
+        },
+        {
+          "word": "called",
+          "startSec": 50.4,
+          "endSec": 50.7
+        },
+        {
+          "word": "DINAMO",
+          "startSec": 50.7,
+          "endSec": 51.02
+        },
+        {
+          "word": "in",
+          "startSec": 51.02,
+          "endSec": 51.46
+        },
+        {
+          "word": "1985",
+          "startSec": 51.46,
+          "endSec": 51.9
+        },
+        {
+          "word": "alongside",
+          "startSec": 51.9,
+          "endSec": 52.44
+        },
+        {
+          "word": "discounted",
+          "startSec": 52.44,
+          "endSec": 53.06
+        },
+        {
+          "word": "Super",
+          "startSec": 53.06,
+          "endSec": 53.4
+        },
+        {
+          "word": "Saver",
+          "startSec": 53.4,
+          "endSec": 53.8
+        },
+        {
+          "word": "fares.",
+          "startSec": 53.8,
+          "endSec": 54.82
+        },
+        {
+          "word": "Upstart",
+          "startSec": 54.82,
+          "endSec": 54.98
+        },
+        {
+          "word": "rival",
+          "startSec": 54.98,
+          "endSec": 55.24
+        },
+        {
+          "word": "People",
+          "startSec": 55.24,
+          "endSec": 55.5
+        },
+        {
+          "word": "Express",
+          "startSec": 55.5,
+          "endSec": 55.96
+        },
+        {
+          "word": "collapsed",
+          "startSec": 55.96,
+          "endSec": 56.3
+        },
+        {
+          "word": "soon",
+          "startSec": 56.3,
+          "endSec": 56.82
+        },
+        {
+          "word": "after.",
+          "startSec": 56.82,
+          "endSec": 57.12
+        },
+        {
+          "word": "A",
+          "startSec": 57.12,
+          "endSec": 57.52
+        },
+        {
+          "word": "peer-reviewed",
+          "startSec": 57.52,
+          "endSec": 57.98
+        },
+        {
+          "word": "operations",
+          "startSec": 57.98,
+          "endSec": 58.46
+        },
+        {
+          "word": "journal",
+          "startSec": 58.46,
+          "endSec": 58.78
+        },
+        {
+          "word": "later",
+          "startSec": 58.78,
+          "endSec": 59.08
+        },
+        {
+          "word": "reported",
+          "startSec": 59.08,
+          "endSec": 59.38
+        },
+        {
+          "word": "American's",
+          "startSec": 59.38,
+          "endSec": 59.62
+        },
+        {
+          "word": "software",
+          "startSec": 59.62,
+          "endSec": 60.08
+        },
+        {
+          "word": "generated",
+          "startSec": 60.08,
+          "endSec": 60.52
+        },
+        {
+          "word": "$1.4",
+          "startSec": 60.52,
+          "endSec": 61.28
+        },
+        {
+          "word": "billion",
+          "startSec": 61.28,
+          "endSec": 61.68
+        },
+        {
+          "word": "in",
+          "startSec": 61.68,
+          "endSec": 62.36
+        },
+        {
+          "word": "added",
+          "startSec": 62.36,
+          "endSec": 62.56
+        },
+        {
+          "word": "revenue",
+          "startSec": 62.56,
+          "endSec": 62.86
+        },
+        {
+          "word": "over",
+          "startSec": 62.86,
+          "endSec": 63.28
+        },
+        {
+          "word": "three",
+          "startSec": 63.28,
+          "endSec": 63.54
+        },
+        {
+          "word": "years.",
+          "startSec": 63.54,
+          "endSec": 63.78
+        },
+        {
+          "word": "That",
+          "startSec": 64.22,
+          "endSec": 64.26
+        },
+        {
+          "word": "code",
+          "startSec": 64.26,
+          "endSec": 64.5
+        },
+        {
+          "word": "still",
+          "startSec": 64.5,
+          "endSec": 64.82
+        },
+        {
+          "word": "builds",
+          "startSec": 64.82,
+          "endSec": 65.12
+        },
+        {
+          "word": "invisible",
+          "startSec": 65.12,
+          "endSec": 65.46
+        },
+        {
+          "word": "price",
+          "startSec": 65.46,
+          "endSec": 65.88
+        },
+        {
+          "word": "fences",
+          "startSec": 65.88,
+          "endSec": 66.22
+        },
+        {
+          "word": "inside",
+          "startSec": 66.22,
+          "endSec": 66.54
+        },
+        {
+          "word": "every",
+          "startSec": 66.54,
+          "endSec": 66.9
+        },
+        {
+          "word": "cabin",
+          "startSec": 66.9,
+          "endSec": 67.24
+        },
+        {
+          "word": "today.",
+          "startSec": 67.24,
+          "endSec": 67.54
+        }
+      ]
+    },
+    {
+      "id": "ch05",
+      "compId": "Ep30Ch05HubSpokeRunway3D",
+      "title": "Inside the Fortress Hub Runway",
+      "voSrc": "audio/ep30/full/ep30_ch05_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "voDurationSec": 61.393,
+      "wpm": 191.6,
+      "durationFrames": 1878,
+      "durationSec": 62.6,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.32,
+      "startSecInMaster": 271.6,
+      "silenceDipsSec": [],
+      "beats": [
+        {
+          "id": "b01_runway_diorama_3d",
+          "role": "runway_diorama_3d",
+          "startFrame": 0,
+          "endFrame": 401,
+          "durationFrames": 401,
+          "subBeats": [
+            {
+              "id": "b01_runway_diorama_3d_s01",
+              "startFrame": 0,
+              "durationFrames": 124
+            },
+            {
+              "id": "b01_runway_diorama_3d_s02",
+              "startFrame": 124,
+              "durationFrames": 106
+            },
+            {
+              "id": "b01_runway_diorama_3d_s03",
+              "startFrame": 230,
+              "durationFrames": 75
+            },
+            {
+              "id": "b01_runway_diorama_3d_s04",
+              "startFrame": 305,
+              "durationFrames": 96
+            }
+          ]
+        },
+        {
+          "id": "b02_coin_stack_divergence_3d",
+          "role": "coin_stack_divergence_3d",
+          "startFrame": 401,
+          "endFrame": 950,
+          "durationFrames": 549,
+          "subBeats": [
+            {
+              "id": "b02_coin_stack_divergence_3d_s01",
+              "startFrame": 0,
+              "durationFrames": 99
+            },
+            {
+              "id": "b02_coin_stack_divergence_3d_s02",
+              "startFrame": 99,
+              "durationFrames": 148
+            },
+            {
+              "id": "b02_coin_stack_divergence_3d_s03",
+              "startFrame": 247,
+              "durationFrames": 82
+            },
+            {
+              "id": "b02_coin_stack_divergence_3d_s04",
+              "startFrame": 329,
+              "durationFrames": 114
+            },
+            {
+              "id": "b02_coin_stack_divergence_3d_s05",
+              "startFrame": 443,
+              "durationFrames": 106
+            }
+          ]
+        },
+        {
+          "id": "b03_price_fence_breach",
+          "role": "price_fence_breach",
+          "startFrame": 950,
+          "endFrame": 1423,
+          "durationFrames": 473,
+          "subBeats": [
+            {
+              "id": "b03_price_fence_breach_s01",
+              "startFrame": 0,
+              "durationFrames": 81
+            },
+            {
+              "id": "b03_price_fence_breach_s02",
+              "startFrame": 81,
+              "durationFrames": 108
+            },
+            {
+              "id": "b03_price_fence_breach_s03",
+              "startFrame": 189,
+              "durationFrames": 83
+            },
+            {
+              "id": "b03_price_fence_breach_s04",
+              "startFrame": 272,
+              "durationFrames": 79
+            },
+            {
+              "id": "b03_price_fence_breach_s05",
+              "startFrame": 351,
+              "durationFrames": 122
+            }
+          ]
+        },
+        {
+          "id": "b04_late_week_spike",
+          "role": "late_week_spike",
+          "startFrame": 1423,
+          "endFrame": 1878,
+          "durationFrames": 455,
+          "subBeats": [
+            {
+              "id": "b04_late_week_spike_s01",
+              "startFrame": 0,
+              "durationFrames": 114
+            },
+            {
+              "id": "b04_late_week_spike_s02",
+              "startFrame": 114,
+              "durationFrames": 117
+            },
+            {
+              "id": "b04_late_week_spike_s03",
+              "startFrame": 231,
+              "durationFrames": 117
+            },
+            {
+              "id": "b04_late_week_spike_s04",
+              "startFrame": 348,
+              "durationFrames": 107
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Picture",
+          "startSec": 0.0,
+          "endSec": 0.24
+        },
+        {
+          "word": "a",
+          "startSec": 0.24,
+          "endSec": 0.4
+        },
+        {
+          "word": "bright",
+          "startSec": 0.4,
+          "endSec": 0.7
+        },
+        {
+          "word": "fortress",
+          "startSec": 0.7,
+          "endSec": 1.0
+        },
+        {
+          "word": "hub",
+          "startSec": 1.0,
+          "endSec": 1.32
+        },
+        {
+          "word": "terminal",
+          "startSec": 1.32,
+          "endSec": 1.64
+        },
+        {
+          "word": "from",
+          "startSec": 1.64,
+          "endSec": 1.86
+        },
+        {
+          "word": "above",
+          "startSec": 1.86,
+          "endSec": 2.06
+        },
+        {
+          "word": "so",
+          "startSec": 2.44,
+          "endSec": 2.58
+        },
+        {
+          "word": "you",
+          "startSec": 2.58,
+          "endSec": 2.68
+        },
+        {
+          "word": "can",
+          "startSec": 2.68,
+          "endSec": 2.78
+        },
+        {
+          "word": "watch",
+          "startSec": 2.78,
+          "endSec": 2.96
+        },
+        {
+          "word": "both",
+          "startSec": 2.96,
+          "endSec": 3.26
+        },
+        {
+          "word": "fares",
+          "startSec": 3.26,
+          "endSec": 3.64
+        },
+        {
+          "word": "move",
+          "startSec": 3.64,
+          "endSec": 3.8
+        },
+        {
+          "word": "at",
+          "startSec": 3.8,
+          "endSec": 3.9
+        },
+        {
+          "word": "once.",
+          "startSec": 3.9,
+          "endSec": 4.12
+        },
+        {
+          "word": "A",
+          "startSec": 4.54,
+          "endSec": 4.58
+        },
+        {
+          "word": "commercial",
+          "startSec": 4.56,
+          "endSec": 4.72
+        },
+        {
+          "word": "jet",
+          "startSec": 4.72,
+          "endSec": 5.04
+        },
+        {
+          "word": "touches",
+          "startSec": 5.04,
+          "endSec": 5.32
+        },
+        {
+          "word": "down",
+          "startSec": 5.32,
+          "endSec": 5.62
+        },
+        {
+          "word": "on",
+          "startSec": 5.62,
+          "endSec": 5.7
+        },
+        {
+          "word": "the",
+          "startSec": 5.7,
+          "endSec": 5.78
+        },
+        {
+          "word": "Charlotte",
+          "startSec": 5.78,
+          "endSec": 5.98
+        },
+        {
+          "word": "runway",
+          "startSec": 5.98,
+          "endSec": 6.24
+        },
+        {
+          "word": "after",
+          "startSec": 6.24,
+          "endSec": 6.64
+        },
+        {
+          "word": "flying",
+          "startSec": 6.64,
+          "endSec": 6.98
+        },
+        {
+          "word": "in",
+          "startSec": 6.98,
+          "endSec": 7.16
+        },
+        {
+          "word": "from",
+          "startSec": 7.16,
+          "endSec": 7.28
+        },
+        {
+          "word": "Gainesville.",
+          "startSec": 7.28,
+          "endSec": 7.68
+        },
+        {
+          "word": "Inside",
+          "startSec": 7.96,
+          "endSec": 8.12
+        },
+        {
+          "word": "that",
+          "startSec": 8.12,
+          "endSec": 8.34
+        },
+        {
+          "word": "cabin,",
+          "startSec": 8.34,
+          "endSec": 8.62
+        },
+        {
+          "word": "passengers",
+          "startSec": 8.76,
+          "endSec": 9.02
+        },
+        {
+          "word": "sit",
+          "startSec": 9.02,
+          "endSec": 9.42
+        },
+        {
+          "word": "side",
+          "startSec": 9.42,
+          "endSec": 9.64
+        },
+        {
+          "word": "by",
+          "startSec": 9.64,
+          "endSec": 9.84
+        },
+        {
+          "word": "side.",
+          "startSec": 9.84,
+          "endSec": 10.12
+        },
+        {
+          "word": "They",
+          "startSec": 10.44,
+          "endSec": 10.48
+        },
+        {
+          "word": "eat",
+          "startSec": 10.48,
+          "endSec": 10.62
+        },
+        {
+          "word": "the",
+          "startSec": 10.62,
+          "endSec": 10.78
+        },
+        {
+          "word": "exact",
+          "startSec": 10.78,
+          "endSec": 11.08
+        },
+        {
+          "word": "same",
+          "startSec": 11.08,
+          "endSec": 11.3
+        },
+        {
+          "word": "pretzels",
+          "startSec": 11.3,
+          "endSec": 11.74
+        },
+        {
+          "word": "and",
+          "startSec": 11.74,
+          "endSec": 12.0
+        },
+        {
+          "word": "breathe",
+          "startSec": 12.0,
+          "endSec": 12.22
+        },
+        {
+          "word": "the",
+          "startSec": 12.22,
+          "endSec": 12.36
+        },
+        {
+          "word": "exact",
+          "startSec": 12.36,
+          "endSec": 12.52
+        },
+        {
+          "word": "same",
+          "startSec": 12.52,
+          "endSec": 12.86
+        },
+        {
+          "word": "air.",
+          "startSec": 12.86,
+          "endSec": 13.0
+        },
+        {
+          "word": "Yet",
+          "startSec": 13.38,
+          "endSec": 13.46
+        },
+        {
+          "word": "their",
+          "startSec": 13.46,
+          "endSec": 13.6
+        },
+        {
+          "word": "fare",
+          "startSec": 13.6,
+          "endSec": 13.86
+        },
+        {
+          "word": "stacks",
+          "startSec": 13.86,
+          "endSec": 14.12
+        },
+        {
+          "word": "look",
+          "startSec": 14.12,
+          "endSec": 14.54
+        },
+        {
+          "word": "totally",
+          "startSec": 14.54,
+          "endSec": 14.82
+        },
+        {
+          "word": "different.",
+          "startSec": 14.82,
+          "endSec": 15.24
+        },
+        {
+          "word": "At",
+          "startSec": 15.58,
+          "endSec": 15.62
+        },
+        {
+          "word": "the",
+          "startSec": 15.6,
+          "endSec": 15.66
+        },
+        {
+          "word": "Charlotte",
+          "startSec": 15.66,
+          "endSec": 15.9
+        },
+        {
+          "word": "nonstop",
+          "startSec": 15.9,
+          "endSec": 16.44
+        },
+        {
+          "word": "gate,",
+          "startSec": 16.44,
+          "endSec": 16.68
+        },
+        {
+          "word": "American",
+          "startSec": 16.84,
+          "endSec": 17.06
+        },
+        {
+          "word": "controls",
+          "startSec": 17.06,
+          "endSec": 17.48
+        },
+        {
+          "word": "nearly",
+          "startSec": 17.48,
+          "endSec": 17.86
+        },
+        {
+          "word": "89%",
+          "startSec": 17.86,
+          "endSec": 18.24
+        },
+        {
+          "word": "of",
+          "startSec": 18.74,
+          "endSec": 18.88
+        },
+        {
+          "word": "the",
+          "startSec": 18.88,
+          "endSec": 18.94
+        },
+        {
+          "word": "traffic,",
+          "startSec": 18.94,
+          "endSec": 19.22
+        },
+        {
+          "word": "so",
+          "startSec": 19.54,
+          "endSec": 19.74
+        },
+        {
+          "word": "the",
+          "startSec": 19.74,
+          "endSec": 19.86
+        },
+        {
+          "word": "nonstop",
+          "startSec": 19.86,
+          "endSec": 20.229
+        },
+        {
+          "word": "fare",
+          "startSec": 20.229,
+          "endSec": 20.44
+        },
+        {
+          "word": "towers",
+          "startSec": 20.44,
+          "endSec": 20.8
+        },
+        {
+          "word": "above",
+          "startSec": 20.8,
+          "endSec": 21.22
+        },
+        {
+          "word": "$400.",
+          "startSec": 21.22,
+          "endSec": 21.6
+        },
+        {
+          "word": "Just",
+          "startSec": 22.36,
+          "endSec": 22.54
+        },
+        {
+          "word": "past",
+          "startSec": 22.54,
+          "endSec": 22.78
+        },
+        {
+          "word": "that",
+          "startSec": 22.78,
+          "endSec": 23.06
+        },
+        {
+          "word": "gate,",
+          "startSec": 23.06,
+          "endSec": 23.26
+        },
+        {
+          "word": "the",
+          "startSec": 23.38,
+          "endSec": 23.48
+        },
+        {
+          "word": "connecting",
+          "startSec": 23.48,
+          "endSec": 23.7
+        },
+        {
+          "word": "leg",
+          "startSec": 23.7,
+          "endSec": 23.94
+        },
+        {
+          "word": "continues",
+          "startSec": 23.94,
+          "endSec": 24.34
+        },
+        {
+          "word": "toward",
+          "startSec": 24.34,
+          "endSec": 24.58
+        },
+        {
+          "word": "a",
+          "startSec": 24.58,
+          "endSec": 24.78
+        },
+        {
+          "word": "fiercely",
+          "startSec": 24.78,
+          "endSec": 25.12
+        },
+        {
+          "word": "contested",
+          "startSec": 25.12,
+          "endSec": 25.44
+        },
+        {
+          "word": "New",
+          "startSec": 25.44,
+          "endSec": 25.9
+        },
+        {
+          "word": "York",
+          "startSec": 25.9,
+          "endSec": 26.02
+        },
+        {
+          "word": "market,",
+          "startSec": 26.02,
+          "endSec": 26.34
+        },
+        {
+          "word": "dropping",
+          "startSec": 26.52,
+          "endSec": 26.8
+        },
+        {
+          "word": "the",
+          "startSec": 26.8,
+          "endSec": 26.96
+        },
+        {
+          "word": "combined",
+          "startSec": 26.96,
+          "endSec": 27.18
+        },
+        {
+          "word": "ticket",
+          "startSec": 27.18,
+          "endSec": 27.48
+        },
+        {
+          "word": "to",
+          "startSec": 27.48,
+          "endSec": 27.78
+        },
+        {
+          "word": "$150.",
+          "startSec": 27.78,
+          "endSec": 28.12
+        },
+        {
+          "word": "Same",
+          "startSec": 28.82,
+          "endSec": 29.34
+        },
+        {
+          "word": "plane.",
+          "startSec": 29.34,
+          "endSec": 29.54
+        },
+        {
+          "word": "Same",
+          "startSec": 29.92,
+          "endSec": 30.16
+        },
+        {
+          "word": "seat.",
+          "startSec": 30.16,
+          "endSec": 30.42
+        },
+        {
+          "word": "Wildly",
+          "startSec": 30.66,
+          "endSec": 31.04
+        },
+        {
+          "word": "different",
+          "startSec": 31.04,
+          "endSec": 31.4
+        },
+        {
+          "word": "leverage.",
+          "startSec": 31.4,
+          "endSec": 31.68
+        },
+        {
+          "word": "Hidden-city",
+          "startSec": 31.68,
+          "endSec": 32.4
+        },
+        {
+          "word": "ticketing",
+          "startSec": 32.4,
+          "endSec": 32.86
+        },
+        {
+          "word": "smashes",
+          "startSec": 32.86,
+          "endSec": 33.22
+        },
+        {
+          "word": "straight",
+          "startSec": 33.22,
+          "endSec": 33.64
+        },
+        {
+          "word": "through",
+          "startSec": 33.64,
+          "endSec": 33.86
+        },
+        {
+          "word": "that",
+          "startSec": 33.86,
+          "endSec": 33.98
+        },
+        {
+          "word": "price",
+          "startSec": 33.98,
+          "endSec": 34.14
+        },
+        {
+          "word": "fence.",
+          "startSec": 34.14,
+          "endSec": 34.38
+        },
+        {
+          "word": "A",
+          "startSec": 34.92,
+          "endSec": 34.98
+        },
+        {
+          "word": "hub",
+          "startSec": 34.98,
+          "endSec": 35.1
+        },
+        {
+          "word": "traveler",
+          "startSec": 35.1,
+          "endSec": 35.4
+        },
+        {
+          "word": "buys",
+          "startSec": 35.4,
+          "endSec": 35.62
+        },
+        {
+          "word": "the",
+          "startSec": 35.62,
+          "endSec": 35.84
+        },
+        {
+          "word": "cheaper",
+          "startSec": 35.84,
+          "endSec": 36.04
+        },
+        {
+          "word": "contested",
+          "startSec": 36.04,
+          "endSec": 36.36
+        },
+        {
+          "word": "ticket",
+          "startSec": 36.36,
+          "endSec": 36.82
+        },
+        {
+          "word": "and",
+          "startSec": 36.82,
+          "endSec": 37.12
+        },
+        {
+          "word": "walks",
+          "startSec": 37.12,
+          "endSec": 37.42
+        },
+        {
+          "word": "out",
+          "startSec": 37.42,
+          "endSec": 37.64
+        },
+        {
+          "word": "into",
+          "startSec": 37.64,
+          "endSec": 37.76
+        },
+        {
+          "word": "Charlotte.",
+          "startSec": 37.76,
+          "endSec": 37.98
+        },
+        {
+          "word": "Still,",
+          "startSec": 38.38,
+          "endSec": 38.56
+        },
+        {
+          "word": "the",
+          "startSec": 38.74,
+          "endSec": 38.8
+        },
+        {
+          "word": "airline's",
+          "startSec": 38.8,
+          "endSec": 39.16
+        },
+        {
+          "word": "physical",
+          "startSec": 39.16,
+          "endSec": 39.34
+        },
+        {
+          "word": "network",
+          "startSec": 39.34,
+          "endSec": 39.62
+        },
+        {
+          "word": "pushes",
+          "startSec": 39.62,
+          "endSec": 40.0
+        },
+        {
+          "word": "back",
+          "startSec": 40.0,
+          "endSec": 40.28
+        },
+        {
+          "word": "automatically.",
+          "startSec": 40.28,
+          "endSec": 40.72
+        },
+        {
+          "word": "Checked",
+          "startSec": 41.18,
+          "endSec": 41.42
+        },
+        {
+          "word": "suitcases",
+          "startSec": 41.42,
+          "endSec": 41.88
+        },
+        {
+          "word": "always",
+          "startSec": 41.88,
+          "endSec": 42.16
+        },
+        {
+          "word": "get",
+          "startSec": 42.16,
+          "endSec": 42.44
+        },
+        {
+          "word": "tagged",
+          "startSec": 42.44,
+          "endSec": 42.62
+        },
+        {
+          "word": "to",
+          "startSec": 42.62,
+          "endSec": 42.84
+        },
+        {
+          "word": "the",
+          "startSec": 42.84,
+          "endSec": 42.9
+        },
+        {
+          "word": "final",
+          "startSec": 42.9,
+          "endSec": 43.12
+        },
+        {
+          "word": "destination,",
+          "startSec": 43.12,
+          "endSec": 43.38
+        },
+        {
+          "word": "and",
+          "startSec": 43.84,
+          "endSec": 44.1
+        },
+        {
+          "word": "skipping",
+          "startSec": 44.1,
+          "endSec": 44.34
+        },
+        {
+          "word": "a",
+          "startSec": 44.34,
+          "endSec": 44.52
+        },
+        {
+          "word": "connecting",
+          "startSec": 44.52,
+          "endSec": 44.8
+        },
+        {
+          "word": "leg",
+          "startSec": 44.8,
+          "endSec": 45.08
+        },
+        {
+          "word": "cancels",
+          "startSec": 45.08,
+          "endSec": 45.52
+        },
+        {
+          "word": "every",
+          "startSec": 45.52,
+          "endSec": 45.74
+        },
+        {
+          "word": "remaining",
+          "startSec": 45.74,
+          "endSec": 46.12
+        },
+        {
+          "word": "flight",
+          "startSec": 46.12,
+          "endSec": 46.42
+        },
+        {
+          "word": "on",
+          "startSec": 46.42,
+          "endSec": 46.64
+        },
+        {
+          "word": "your",
+          "startSec": 46.64,
+          "endSec": 46.76
+        },
+        {
+          "word": "itinerary.",
+          "startSec": 46.76,
+          "endSec": 47.28
+        },
+        {
+          "word": "Remember",
+          "startSec": 47.42,
+          "endSec": 47.62
+        },
+        {
+          "word": "that",
+          "startSec": 47.62,
+          "endSec": 47.82
+        },
+        {
+          "word": "large",
+          "startSec": 47.82,
+          "endSec": 48.04
+        },
+        {
+          "word": "academic",
+          "startSec": 48.04,
+          "endSec": 48.34
+        },
+        {
+          "word": "study",
+          "startSec": 48.34,
+          "endSec": 48.74
+        },
+        {
+          "word": "of",
+          "startSec": 48.74,
+          "endSec": 48.96
+        },
+        {
+          "word": "airline",
+          "startSec": 48.96,
+          "endSec": 49.1
+        },
+        {
+          "word": "fares.",
+          "startSec": 49.1,
+          "endSec": 49.86
+        },
+        {
+          "word": "Early",
+          "startSec": 49.86,
+          "endSec": 49.94
+        },
+        {
+          "word": "bookings",
+          "startSec": 49.94,
+          "endSec": 50.28
+        },
+        {
+          "word": "showed",
+          "startSec": 50.28,
+          "endSec": 50.48
+        },
+        {
+          "word": "modest",
+          "startSec": 50.48,
+          "endSec": 50.78
+        },
+        {
+          "word": "hidden-city",
+          "startSec": 50.78,
+          "endSec": 51.38
+        },
+        {
+          "word": "gaps",
+          "startSec": 51.38,
+          "endSec": 51.58
+        },
+        {
+          "word": "around",
+          "startSec": 51.58,
+          "endSec": 51.88
+        },
+        {
+          "word": "$24",
+          "startSec": 51.88,
+          "endSec": 52.48
+        },
+        {
+          "word": "on",
+          "startSec": 52.48,
+          "endSec": 52.9
+        },
+        {
+          "word": "average.",
+          "startSec": 52.9,
+          "endSec": 53.14
+        },
+        {
+          "word": "Yet",
+          "startSec": 53.54,
+          "endSec": 53.66
+        },
+        {
+          "word": "inside",
+          "startSec": 53.82,
+          "endSec": 54.08
+        },
+        {
+          "word": "the",
+          "startSec": 54.08,
+          "endSec": 54.26
+        },
+        {
+          "word": "final",
+          "startSec": 54.26,
+          "endSec": 54.46
+        },
+        {
+          "word": "week",
+          "startSec": 54.46,
+          "endSec": 54.62
+        },
+        {
+          "word": "before",
+          "startSec": 54.62,
+          "endSec": 54.86
+        },
+        {
+          "word": "takeoff,",
+          "startSec": 54.86,
+          "endSec": 55.14
+        },
+        {
+          "word": "when",
+          "startSec": 55.56,
+          "endSec": 55.62
+        },
+        {
+          "word": "urgent",
+          "startSec": 55.62,
+          "endSec": 55.88
+        },
+        {
+          "word": "business",
+          "startSec": 55.88,
+          "endSec": 56.34
+        },
+        {
+          "word": "flyers",
+          "startSec": 56.34,
+          "endSec": 56.56
+        },
+        {
+          "word": "can't",
+          "startSec": 56.56,
+          "endSec": 56.98
+        },
+        {
+          "word": "wait,",
+          "startSec": 56.98,
+          "endSec": 57.12
+        },
+        {
+          "word": "average",
+          "startSec": 57.12,
+          "endSec": 57.66
+        },
+        {
+          "word": "savings",
+          "startSec": 57.66,
+          "endSec": 57.94
+        },
+        {
+          "word": "jumped",
+          "startSec": 57.94,
+          "endSec": 58.22
+        },
+        {
+          "word": "past",
+          "startSec": 58.22,
+          "endSec": 58.46
+        },
+        {
+          "word": "$100.",
+          "startSec": 58.46,
+          "endSec": 59.04
+        },
+        {
+          "word": "Timing",
+          "startSec": 59.66,
+          "endSec": 59.98
+        },
+        {
+          "word": "widens",
+          "startSec": 59.98,
+          "endSec": 60.34
+        },
+        {
+          "word": "the",
+          "startSec": 60.34,
+          "endSec": 60.46
+        },
+        {
+          "word": "fence",
+          "startSec": 60.46,
+          "endSec": 60.62
+        },
+        {
+          "word": "fast.",
+          "startSec": 60.62,
+          "endSec": 60.96
+        }
+      ]
+    },
+    {
+      "id": "ch06",
+      "compId": "Ep30Ch06SkiplaggedLawsuits",
+      "title": "Why Airlines Took Hidden-City Sites to Court",
+      "voSrc": "audio/ep30/full/ep30_ch06_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "voDurationSec": 71.368,
+      "wpm": 191.7,
+      "durationFrames": 2178,
+      "durationSec": 72.6,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.48,
+      "startSecInMaster": 334.2,
+      "silenceDipsSec": [],
+      "beats": [
+        {
+          "id": "b01_contract_not_crime",
+          "role": "contract_not_crime",
+          "startFrame": 0,
+          "endFrame": 446,
+          "durationFrames": 446,
+          "subBeats": [
+            {
+              "id": "b01_contract_not_crime_s01",
+              "startFrame": 0,
+              "durationFrames": 148
+            },
+            {
+              "id": "b01_contract_not_crime_s02",
+              "startFrame": 148,
+              "durationFrames": 115
+            },
+            {
+              "id": "b01_contract_not_crime_s03",
+              "startFrame": 263,
+              "durationFrames": 91
+            },
+            {
+              "id": "b01_contract_not_crime_s04",
+              "startFrame": 354,
+              "durationFrames": 92
+            }
+          ]
+        },
+        {
+          "id": "b02_united_zaman_dismissal",
+          "role": "united_zaman_dismissal",
+          "startFrame": 446,
+          "endFrame": 1039,
+          "durationFrames": 593,
+          "subBeats": [
+            {
+              "id": "b02_united_zaman_dismissal_s01",
+              "startFrame": 0,
+              "durationFrames": 131
+            },
+            {
+              "id": "b02_united_zaman_dismissal_s02",
+              "startFrame": 131,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_united_zaman_dismissal_s03",
+              "startFrame": 206,
+              "durationFrames": 76
+            },
+            {
+              "id": "b02_united_zaman_dismissal_s04",
+              "startFrame": 282,
+              "durationFrames": 97
+            },
+            {
+              "id": "b02_united_zaman_dismissal_s05",
+              "startFrame": 379,
+              "durationFrames": 115
+            },
+            {
+              "id": "b02_united_zaman_dismissal_s06",
+              "startFrame": 494,
+              "durationFrames": 99
+            }
+          ]
+        },
+        {
+          "id": "b03_lufthansa_berlin_loss",
+          "role": "lufthansa_berlin_loss",
+          "startFrame": 1039,
+          "endFrame": 1495,
+          "durationFrames": 456,
+          "subBeats": [
+            {
+              "id": "b03_lufthansa_berlin_loss_s01",
+              "startFrame": 0,
+              "durationFrames": 114
+            },
+            {
+              "id": "b03_lufthansa_berlin_loss_s02",
+              "startFrame": 114,
+              "durationFrames": 114
+            },
+            {
+              "id": "b03_lufthansa_berlin_loss_s03",
+              "startFrame": 228,
+              "durationFrames": 103
+            },
+            {
+              "id": "b03_lufthansa_berlin_loss_s04",
+              "startFrame": 331,
+              "durationFrames": 125
+            }
+          ]
+        },
+        {
+          "id": "b04_american_skiplagged_verdict",
+          "role": "american_skiplagged_verdict",
+          "startFrame": 1495,
+          "endFrame": 2178,
+          "durationFrames": 683,
+          "subBeats": [
+            {
+              "id": "b04_american_skiplagged_verdict_s01",
+              "startFrame": 0,
+              "durationFrames": 89
+            },
+            {
+              "id": "b04_american_skiplagged_verdict_s02",
+              "startFrame": 89,
+              "durationFrames": 97
+            },
+            {
+              "id": "b04_american_skiplagged_verdict_s03",
+              "startFrame": 186,
+              "durationFrames": 87
+            },
+            {
+              "id": "b04_american_skiplagged_verdict_s04",
+              "startFrame": 273,
+              "durationFrames": 105
+            },
+            {
+              "id": "b04_american_skiplagged_verdict_s05",
+              "startFrame": 378,
+              "durationFrames": 112
+            },
+            {
+              "id": "b04_american_skiplagged_verdict_s06",
+              "startFrame": 490,
+              "durationFrames": 95
+            },
+            {
+              "id": "b04_american_skiplagged_verdict_s07",
+              "startFrame": 585,
+              "durationFrames": 98
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Here's",
+          "startSec": 0.0,
+          "endSec": 0.22
+        },
+        {
+          "word": "the",
+          "startSec": 0.22,
+          "endSec": 0.3
+        },
+        {
+          "word": "legal",
+          "startSec": 0.3,
+          "endSec": 0.48
+        },
+        {
+          "word": "twist",
+          "startSec": 0.48,
+          "endSec": 0.74
+        },
+        {
+          "word": "most",
+          "startSec": 0.74,
+          "endSec": 1.1
+        },
+        {
+          "word": "travelers",
+          "startSec": 1.1,
+          "endSec": 1.48
+        },
+        {
+          "word": "miss.",
+          "startSec": 1.48,
+          "endSec": 1.8
+        },
+        {
+          "word": "Getting",
+          "startSec": 2.24,
+          "endSec": 2.32
+        },
+        {
+          "word": "off",
+          "startSec": 2.32,
+          "endSec": 2.52
+        },
+        {
+          "word": "a",
+          "startSec": 2.52,
+          "endSec": 2.58
+        },
+        {
+          "word": "plane",
+          "startSec": 2.58,
+          "endSec": 2.82
+        },
+        {
+          "word": "during",
+          "startSec": 2.82,
+          "endSec": 3.02
+        },
+        {
+          "word": "a",
+          "startSec": 3.02,
+          "endSec": 3.06
+        },
+        {
+          "word": "layover",
+          "startSec": 3.02,
+          "endSec": 3.48
+        },
+        {
+          "word": "isn't",
+          "startSec": 3.48,
+          "endSec": 3.84
+        },
+        {
+          "word": "a",
+          "startSec": 3.84,
+          "endSec": 3.88
+        },
+        {
+          "word": "crime",
+          "startSec": 3.88,
+          "endSec": 4.12
+        },
+        {
+          "word": "under",
+          "startSec": 4.12,
+          "endSec": 4.4
+        },
+        {
+          "word": "federal",
+          "startSec": 4.4,
+          "endSec": 4.62
+        },
+        {
+          "word": "law.",
+          "startSec": 4.62,
+          "endSec": 4.92
+        },
+        {
+          "word": "Instead,",
+          "startSec": 5.28,
+          "endSec": 5.48
+        },
+        {
+          "word": "airlines",
+          "startSec": 5.66,
+          "endSec": 5.86
+        },
+        {
+          "word": "ban",
+          "startSec": 5.86,
+          "endSec": 6.2
+        },
+        {
+          "word": "hidden-city",
+          "startSec": 6.2,
+          "endSec": 6.72
+        },
+        {
+          "word": "tickets",
+          "startSec": 6.72,
+          "endSec": 7.04
+        },
+        {
+          "word": "inside",
+          "startSec": 7.04,
+          "endSec": 7.3
+        },
+        {
+          "word": "their",
+          "startSec": 7.3,
+          "endSec": 7.64
+        },
+        {
+          "word": "private",
+          "startSec": 7.64,
+          "endSec": 7.94
+        },
+        {
+          "word": "Contract",
+          "startSec": 7.94,
+          "endSec": 8.452
+        },
+        {
+          "word": "of",
+          "startSec": 8.452,
+          "endSec": 8.58
+        },
+        {
+          "word": "Carriage.",
+          "startSec": 8.58,
+          "endSec": 8.76
+        },
+        {
+          "word": "Break",
+          "startSec": 9.3,
+          "endSec": 9.48
+        },
+        {
+          "word": "that",
+          "startSec": 9.48,
+          "endSec": 9.64
+        },
+        {
+          "word": "fine",
+          "startSec": 9.64,
+          "endSec": 9.8
+        },
+        {
+          "word": "print,",
+          "startSec": 9.8,
+          "endSec": 10.02
+        },
+        {
+          "word": "and",
+          "startSec": 10.02,
+          "endSec": 10.3
+        },
+        {
+          "word": "a",
+          "startSec": 10.3,
+          "endSec": 10.34
+        },
+        {
+          "word": "carrier",
+          "startSec": 10.34,
+          "endSec": 10.58
+        },
+        {
+          "word": "can",
+          "startSec": 10.58,
+          "endSec": 10.82
+        },
+        {
+          "word": "cancel",
+          "startSec": 10.82,
+          "endSec": 11.22
+        },
+        {
+          "word": "remaining",
+          "startSec": 11.22,
+          "endSec": 11.4
+        },
+        {
+          "word": "legs,",
+          "startSec": 11.4,
+          "endSec": 11.8
+        },
+        {
+          "word": "wipe",
+          "startSec": 12.12,
+          "endSec": 12.28
+        },
+        {
+          "word": "out",
+          "startSec": 12.28,
+          "endSec": 12.46
+        },
+        {
+          "word": "frequent-flyer",
+          "startSec": 12.46,
+          "endSec": 12.96
+        },
+        {
+          "word": "miles,",
+          "startSec": 12.96,
+          "endSec": 13.26
+        },
+        {
+          "word": "or",
+          "startSec": 13.48,
+          "endSec": 13.56
+        },
+        {
+          "word": "ban",
+          "startSec": 13.56,
+          "endSec": 13.86
+        },
+        {
+          "word": "you",
+          "startSec": 13.86,
+          "endSec": 14.06
+        },
+        {
+          "word": "from",
+          "startSec": 14.06,
+          "endSec": 14.22
+        },
+        {
+          "word": "flying.",
+          "startSec": 14.22,
+          "endSec": 14.46
+        },
+        {
+          "word": "Enforcing",
+          "startSec": 14.88,
+          "endSec": 15.08
+        },
+        {
+          "word": "rules",
+          "startSec": 15.08,
+          "endSec": 15.4
+        },
+        {
+          "word": "against",
+          "startSec": 15.4,
+          "endSec": 15.66
+        },
+        {
+          "word": "millions",
+          "startSec": 15.66,
+          "endSec": 15.94
+        },
+        {
+          "word": "of",
+          "startSec": 15.94,
+          "endSec": 16.26
+        },
+        {
+          "word": "flyers",
+          "startSec": 16.26,
+          "endSec": 16.48
+        },
+        {
+          "word": "is",
+          "startSec": 16.48,
+          "endSec": 16.68
+        },
+        {
+          "word": "messy,",
+          "startSec": 16.68,
+          "endSec": 16.96
+        },
+        {
+          "word": "so",
+          "startSec": 17.26,
+          "endSec": 17.3
+        },
+        {
+          "word": "airlines",
+          "startSec": 17.26,
+          "endSec": 17.48
+        },
+        {
+          "word": "went",
+          "startSec": 17.48,
+          "endSec": 17.74
+        },
+        {
+          "word": "after",
+          "startSec": 17.74,
+          "endSec": 17.94
+        },
+        {
+          "word": "the",
+          "startSec": 17.94,
+          "endSec": 18.08
+        },
+        {
+          "word": "websites",
+          "startSec": 18.08,
+          "endSec": 18.26
+        },
+        {
+          "word": "exposing",
+          "startSec": 18.26,
+          "endSec": 18.72
+        },
+        {
+          "word": "the",
+          "startSec": 18.72,
+          "endSec": 19.04
+        },
+        {
+          "word": "gaps.",
+          "startSec": 19.04,
+          "endSec": 19.22
+        },
+        {
+          "word": "In",
+          "startSec": 19.7,
+          "endSec": 19.74
+        },
+        {
+          "word": "November",
+          "startSec": 19.7,
+          "endSec": 19.82
+        },
+        {
+          "word": "2014,",
+          "startSec": 19.82,
+          "endSec": 20.42
+        },
+        {
+          "word": "United",
+          "startSec": 20.76,
+          "endSec": 20.98
+        },
+        {
+          "word": "Airlines",
+          "startSec": 20.98,
+          "endSec": 21.36
+        },
+        {
+          "word": "and",
+          "startSec": 21.36,
+          "endSec": 21.56
+        },
+        {
+          "word": "Orbitz",
+          "startSec": 21.56,
+          "endSec": 22.0
+        },
+        {
+          "word": "sued",
+          "startSec": 22.0,
+          "endSec": 22.2
+        },
+        {
+          "word": "the",
+          "startSec": 22.2,
+          "endSec": 22.32
+        },
+        {
+          "word": "founder",
+          "startSec": 22.32,
+          "endSec": 22.58
+        },
+        {
+          "word": "of",
+          "startSec": 22.58,
+          "endSec": 22.78
+        },
+        {
+          "word": "Skiplagged,",
+          "startSec": 22.78,
+          "endSec": 23.394
+        },
+        {
+          "word": "Aktarer",
+          "startSec": 23.394,
+          "endSec": 23.797
+        },
+        {
+          "word": "Zaman,",
+          "startSec": 23.797,
+          "endSec": 24.26
+        },
+        {
+          "word": "in",
+          "startSec": 24.26,
+          "endSec": 24.56
+        },
+        {
+          "word": "Chicago",
+          "startSec": 24.56,
+          "endSec": 24.8
+        },
+        {
+          "word": "for",
+          "startSec": 25.2,
+          "endSec": 25.44
+        },
+        {
+          "word": "$75,000",
+          "startSec": 25.44,
+          "endSec": 26.64
+        },
+        {
+          "word": "in",
+          "startSec": 26.64,
+          "endSec": 26.84
+        },
+        {
+          "word": "alleged",
+          "startSec": 26.84,
+          "endSec": 26.94
+        },
+        {
+          "word": "lost",
+          "startSec": 26.94,
+          "endSec": 27.24
+        },
+        {
+          "word": "revenue.",
+          "startSec": 27.24,
+          "endSec": 27.5
+        },
+        {
+          "word": "Orbitz",
+          "startSec": 28.16,
+          "endSec": 28.34
+        },
+        {
+          "word": "reached",
+          "startSec": 28.34,
+          "endSec": 28.48
+        },
+        {
+          "word": "a",
+          "startSec": 28.48,
+          "endSec": 28.62
+        },
+        {
+          "word": "settlement.",
+          "startSec": 28.62,
+          "endSec": 28.9
+        },
+        {
+          "word": "Months",
+          "startSec": 28.9,
+          "endSec": 29.32
+        },
+        {
+          "word": "later,",
+          "startSec": 29.32,
+          "endSec": 29.62
+        },
+        {
+          "word": "Judge",
+          "startSec": 29.86,
+          "endSec": 29.92
+        },
+        {
+          "word": "John",
+          "startSec": 29.92,
+          "endSec": 30.32
+        },
+        {
+          "word": "Robert",
+          "startSec": 30.32,
+          "endSec": 30.5
+        },
+        {
+          "word": "Blakey",
+          "startSec": 30.5,
+          "endSec": 30.98
+        },
+        {
+          "word": "dismissed",
+          "startSec": 30.98,
+          "endSec": 31.18
+        },
+        {
+          "word": "United's",
+          "startSec": 31.18,
+          "endSec": 31.64
+        },
+        {
+          "word": "suit",
+          "startSec": 31.64,
+          "endSec": 32.0
+        },
+        {
+          "word": "because",
+          "startSec": 32.0,
+          "endSec": 32.3
+        },
+        {
+          "word": "Zaman",
+          "startSec": 32.3,
+          "endSec": 32.56
+        },
+        {
+          "word": "operated",
+          "startSec": 32.56,
+          "endSec": 33.02
+        },
+        {
+          "word": "in",
+          "startSec": 33.02,
+          "endSec": 33.26
+        },
+        {
+          "word": "New",
+          "startSec": 33.26,
+          "endSec": 33.42
+        },
+        {
+          "word": "York,",
+          "startSec": 33.42,
+          "endSec": 33.6
+        },
+        {
+          "word": "not",
+          "startSec": 33.82,
+          "endSec": 33.94
+        },
+        {
+          "word": "Illinois.",
+          "startSec": 33.94,
+          "endSec": 34.24
+        },
+        {
+          "word": "European",
+          "startSec": 34.62,
+          "endSec": 34.8
+        },
+        {
+          "word": "courts",
+          "startSec": 34.8,
+          "endSec": 35.22
+        },
+        {
+          "word": "pushed",
+          "startSec": 35.22,
+          "endSec": 35.48
+        },
+        {
+          "word": "back",
+          "startSec": 35.48,
+          "endSec": 35.74
+        },
+        {
+          "word": "even",
+          "startSec": 35.74,
+          "endSec": 35.9
+        },
+        {
+          "word": "harder.",
+          "startSec": 35.9,
+          "endSec": 36.22
+        },
+        {
+          "word": "In",
+          "startSec": 36.58,
+          "endSec": 36.64
+        },
+        {
+          "word": "2019,",
+          "startSec": 36.64,
+          "endSec": 37.06
+        },
+        {
+          "word": "a",
+          "startSec": 37.36,
+          "endSec": 37.42
+        },
+        {
+          "word": "Berlin",
+          "startSec": 37.42,
+          "endSec": 37.54
+        },
+        {
+          "word": "court",
+          "startSec": 37.54,
+          "endSec": 37.92
+        },
+        {
+          "word": "rejected",
+          "startSec": 37.92,
+          "endSec": 38.36
+        },
+        {
+          "word": "Lufthansa's",
+          "startSec": 38.36,
+          "endSec": 38.82
+        },
+        {
+          "word": "claim",
+          "startSec": 38.82,
+          "endSec": 39.02
+        },
+        {
+          "word": "for",
+          "startSec": 39.02,
+          "endSec": 39.28
+        },
+        {
+          "word": "2,112",
+          "startSec": 39.28,
+          "endSec": 40.22
+        },
+        {
+          "word": "euros",
+          "startSec": 40.22,
+          "endSec": 40.74
+        },
+        {
+          "word": "against",
+          "startSec": 40.74,
+          "endSec": 41.0
+        },
+        {
+          "word": "a",
+          "startSec": 41.0,
+          "endSec": 41.12
+        },
+        {
+          "word": "passenger",
+          "startSec": 41.12,
+          "endSec": 41.38
+        },
+        {
+          "word": "who",
+          "startSec": 41.38,
+          "endSec": 41.66
+        },
+        {
+          "word": "skipped",
+          "startSec": 41.66,
+          "endSec": 41.86
+        },
+        {
+          "word": "the",
+          "startSec": 41.86,
+          "endSec": 42.1
+        },
+        {
+          "word": "final",
+          "startSec": 42.1,
+          "endSec": 42.42
+        },
+        {
+          "word": "return",
+          "startSec": 42.42,
+          "endSec": 42.6
+        },
+        {
+          "word": "leg",
+          "startSec": 42.6,
+          "endSec": 42.96
+        },
+        {
+          "word": "of",
+          "startSec": 42.96,
+          "endSec": 43.14
+        },
+        {
+          "word": "a",
+          "startSec": 43.14,
+          "endSec": 43.2
+        },
+        {
+          "word": "round-trip",
+          "startSec": 43.2,
+          "endSec": 43.52
+        },
+        {
+          "word": "business",
+          "startSec": 43.52,
+          "endSec": 43.78
+        },
+        {
+          "word": "ticket",
+          "startSec": 43.78,
+          "endSec": 44.02
+        },
+        {
+          "word": "between",
+          "startSec": 44.02,
+          "endSec": 44.34
+        },
+        {
+          "word": "Oslo",
+          "startSec": 44.34,
+          "endSec": 44.54
+        },
+        {
+          "word": "and",
+          "startSec": 44.54,
+          "endSec": 45.22
+        },
+        {
+          "word": "Seattle",
+          "startSec": 45.22,
+          "endSec": 45.26
+        },
+        {
+          "word": "via",
+          "startSec": 45.22,
+          "endSec": 45.38
+        },
+        {
+          "word": "Frankfurt.",
+          "startSec": 45.38,
+          "endSec": 45.66
+        },
+        {
+          "word": "The",
+          "startSec": 46.08,
+          "endSec": 46.16
+        },
+        {
+          "word": "judge",
+          "startSec": 46.16,
+          "endSec": 46.3
+        },
+        {
+          "word": "tossed",
+          "startSec": 46.3,
+          "endSec": 46.6
+        },
+        {
+          "word": "the",
+          "startSec": 46.6,
+          "endSec": 46.84
+        },
+        {
+          "word": "suit",
+          "startSec": 46.84,
+          "endSec": 47.0
+        },
+        {
+          "word": "over",
+          "startSec": 47.0,
+          "endSec": 47.28
+        },
+        {
+          "word": "opaque",
+          "startSec": 47.28,
+          "endSec": 47.52
+        },
+        {
+          "word": "fare",
+          "startSec": 47.52,
+          "endSec": 47.92
+        },
+        {
+          "word": "rules,",
+          "startSec": 47.92,
+          "endSec": 48.18
+        },
+        {
+          "word": "and",
+          "startSec": 48.18,
+          "endSec": 48.4
+        },
+        {
+          "word": "Lufthansa",
+          "startSec": 48.4,
+          "endSec": 48.9
+        },
+        {
+          "word": "dropped",
+          "startSec": 48.9,
+          "endSec": 49.06
+        },
+        {
+          "word": "its",
+          "startSec": 49.06,
+          "endSec": 49.18
+        },
+        {
+          "word": "appeal.",
+          "startSec": 49.18,
+          "endSec": 49.44
+        },
+        {
+          "word": "So",
+          "startSec": 49.82,
+          "endSec": 49.88
+        },
+        {
+          "word": "American",
+          "startSec": 49.88,
+          "endSec": 50.1
+        },
+        {
+          "word": "Airlines",
+          "startSec": 50.1,
+          "endSec": 50.48
+        },
+        {
+          "word": "tried",
+          "startSec": 50.48,
+          "endSec": 50.74
+        },
+        {
+          "word": "a",
+          "startSec": 50.74,
+          "endSec": 50.92
+        },
+        {
+          "word": "sharper",
+          "startSec": 50.92,
+          "endSec": 51.2
+        },
+        {
+          "word": "legal",
+          "startSec": 51.2,
+          "endSec": 51.48
+        },
+        {
+          "word": "weapon",
+          "startSec": 51.48,
+          "endSec": 51.76
+        },
+        {
+          "word": "in",
+          "startSec": 51.76,
+          "endSec": 51.96
+        },
+        {
+          "word": "Texas",
+          "startSec": 51.96,
+          "endSec": 52.26
+        },
+        {
+          "word": "federal",
+          "startSec": 52.26,
+          "endSec": 52.5
+        },
+        {
+          "word": "court.",
+          "startSec": 52.5,
+          "endSec": 52.8
+        },
+        {
+          "word": "Judge",
+          "startSec": 53.5,
+          "endSec": 53.54
+        },
+        {
+          "word": "Mark",
+          "startSec": 53.5,
+          "endSec": 53.68
+        },
+        {
+          "word": "Pittman",
+          "startSec": 53.68,
+          "endSec": 53.98
+        },
+        {
+          "word": "dismissed",
+          "startSec": 53.98,
+          "endSec": 54.16
+        },
+        {
+          "word": "American's",
+          "startSec": 54.16,
+          "endSec": 54.68
+        },
+        {
+          "word": "contract",
+          "startSec": 55.14,
+          "endSec": 55.22
+        },
+        {
+          "word": "and",
+          "startSec": 55.22,
+          "endSec": 55.38
+        },
+        {
+          "word": "interference",
+          "startSec": 55.22,
+          "endSec": 55.46
+        },
+        {
+          "word": "claims,",
+          "startSec": 55.46,
+          "endSec": 56.02
+        },
+        {
+          "word": "and",
+          "startSec": 56.02,
+          "endSec": 56.28
+        },
+        {
+          "word": "jurors",
+          "startSec": 56.28,
+          "endSec": 56.5
+        },
+        {
+          "word": "awarded",
+          "startSec": 56.5,
+          "endSec": 56.82
+        },
+        {
+          "word": "$0",
+          "startSec": 56.82,
+          "endSec": 57.34
+        },
+        {
+          "word": "on",
+          "startSec": 57.34,
+          "endSec": 57.8
+        },
+        {
+          "word": "trademark",
+          "startSec": 57.8,
+          "endSec": 57.96
+        },
+        {
+          "word": "claims.",
+          "startSec": 57.96,
+          "endSec": 58.34
+        },
+        {
+          "word": "However,",
+          "startSec": 58.34,
+          "endSec": 58.94
+        },
+        {
+          "word": "Judge",
+          "startSec": 59.16,
+          "endSec": 59.26
+        },
+        {
+          "word": "Pittman",
+          "startSec": 59.26,
+          "endSec": 59.58
+        },
+        {
+          "word": "had",
+          "startSec": 59.58,
+          "endSec": 59.68
+        },
+        {
+          "word": "already",
+          "startSec": 59.68,
+          "endSec": 60.0
+        },
+        {
+          "word": "found",
+          "startSec": 60.0,
+          "endSec": 60.32
+        },
+        {
+          "word": "copyright",
+          "startSec": 60.32,
+          "endSec": 60.6
+        },
+        {
+          "word": "infringement",
+          "startSec": 60.6,
+          "endSec": 60.9
+        },
+        {
+          "word": "over",
+          "startSec": 60.9,
+          "endSec": 61.38
+        },
+        {
+          "word": "American's",
+          "startSec": 61.38,
+          "endSec": 61.74
+        },
+        {
+          "word": "website",
+          "startSec": 61.92,
+          "endSec": 62.02
+        },
+        {
+          "word": "materials,",
+          "startSec": 62.02,
+          "endSec": 62.42
+        },
+        {
+          "word": "so",
+          "startSec": 62.82,
+          "endSec": 62.86
+        },
+        {
+          "word": "jurors",
+          "startSec": 62.84,
+          "endSec": 63.04
+        },
+        {
+          "word": "awarded",
+          "startSec": 63.04,
+          "endSec": 63.46
+        },
+        {
+          "word": "$9.4",
+          "startSec": 63.46,
+          "endSec": 64.2
+        },
+        {
+          "word": "million",
+          "startSec": 64.2,
+          "endSec": 64.52
+        },
+        {
+          "word": "in",
+          "startSec": 64.52,
+          "endSec": 65.02
+        },
+        {
+          "word": "damages",
+          "startSec": 65.02,
+          "endSec": 65.28
+        },
+        {
+          "word": "and",
+          "startSec": 65.28,
+          "endSec": 65.56
+        },
+        {
+          "word": "forfeited",
+          "startSec": 65.56,
+          "endSec": 65.94
+        },
+        {
+          "word": "profits.",
+          "startSec": 65.94,
+          "endSec": 66.18
+        },
+        {
+          "word": "Pittman",
+          "startSec": 66.72,
+          "endSec": 66.94
+        },
+        {
+          "word": "upheld",
+          "startSec": 66.94,
+          "endSec": 67.1
+        },
+        {
+          "word": "that",
+          "startSec": 67.1,
+          "endSec": 67.46
+        },
+        {
+          "word": "verdict",
+          "startSec": 67.46,
+          "endSec": 67.64
+        },
+        {
+          "word": "plus",
+          "startSec": 67.64,
+          "endSec": 68.1
+        },
+        {
+          "word": "a",
+          "startSec": 68.1,
+          "endSec": 68.26
+        },
+        {
+          "word": "permanent",
+          "startSec": 68.26,
+          "endSec": 68.5
+        },
+        {
+          "word": "injunction",
+          "startSec": 68.5,
+          "endSec": 68.74
+        },
+        {
+          "word": "in",
+          "startSec": 68.74,
+          "endSec": 69.12
+        },
+        {
+          "word": "2025,",
+          "startSec": 69.12,
+          "endSec": 69.34
+        },
+        {
+          "word": "and",
+          "startSec": 69.77,
+          "endSec": 70.06
+        },
+        {
+          "word": "both",
+          "startSec": 70.06,
+          "endSec": 70.26
+        },
+        {
+          "word": "sides",
+          "startSec": 70.26,
+          "endSec": 70.56
+        },
+        {
+          "word": "are",
+          "startSec": 70.56,
+          "endSec": 70.72
+        },
+        {
+          "word": "now",
+          "startSec": 70.72,
+          "endSec": 70.86
+        },
+        {
+          "word": "appealing.",
+          "startSec": 70.86,
+          "endSec": 71.02
+        }
+      ]
+    },
+    {
+      "id": "ch07",
+      "compId": "Ep30Ch07CrossSubsidyTrap",
+      "title": "Why Banning Hub Pricing Could Raise Your Fare",
+      "voSrc": "audio/ep30/full/ep30_ch07_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "voDurationSec": 66.081,
+      "wpm": 191.6,
+      "durationFrames": 2079,
+      "durationSec": 69.3,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.28,
+      "startSecInMaster": 406.8,
+      "silenceDipsSec": [],
+      "beats": [
+        {
+          "id": "b01_obvious_fix_trap",
+          "role": "obvious_fix_trap",
+          "startFrame": 0,
+          "endFrame": 412,
+          "durationFrames": 412,
+          "subBeats": [
+            {
+              "id": "b01_obvious_fix_trap_s01",
+              "startFrame": 0,
+              "durationFrames": 111
+            },
+            {
+              "id": "b01_obvious_fix_trap_s02",
+              "startFrame": 111,
+              "durationFrames": 113
+            },
+            {
+              "id": "b01_obvious_fix_trap_s03",
+              "startFrame": 224,
+              "durationFrames": 84
+            },
+            {
+              "id": "b01_obvious_fix_trap_s04",
+              "startFrame": 308,
+              "durationFrames": 104
+            }
+          ]
+        },
+        {
+          "id": "b02_gao_audit_warning",
+          "role": "gao_audit_warning",
+          "startFrame": 412,
+          "endFrame": 977,
+          "durationFrames": 565,
+          "subBeats": [
+            {
+              "id": "b02_gao_audit_warning_s01",
+              "startFrame": 0,
+              "durationFrames": 113
+            },
+            {
+              "id": "b02_gao_audit_warning_s02",
+              "startFrame": 113,
+              "durationFrames": 92
+            },
+            {
+              "id": "b02_gao_audit_warning_s03",
+              "startFrame": 205,
+              "durationFrames": 148
+            },
+            {
+              "id": "b02_gao_audit_warning_s04",
+              "startFrame": 353,
+              "durationFrames": 92
+            },
+            {
+              "id": "b02_gao_audit_warning_s05",
+              "startFrame": 445,
+              "durationFrames": 120
+            }
+          ]
+        },
+        {
+          "id": "b03_wang_ye_equilibrium",
+          "role": "wang_ye_equilibrium",
+          "startFrame": 977,
+          "endFrame": 1488,
+          "durationFrames": 511,
+          "subBeats": [
+            {
+              "id": "b03_wang_ye_equilibrium_s01",
+              "startFrame": 0,
+              "durationFrames": 102
+            },
+            {
+              "id": "b03_wang_ye_equilibrium_s02",
+              "startFrame": 102,
+              "durationFrames": 102
+            },
+            {
+              "id": "b03_wang_ye_equilibrium_s03",
+              "startFrame": 204,
+              "durationFrames": 109
+            },
+            {
+              "id": "b03_wang_ye_equilibrium_s04",
+              "startFrame": 313,
+              "durationFrames": 76
+            },
+            {
+              "id": "b03_wang_ye_equilibrium_s05",
+              "startFrame": 389,
+              "durationFrames": 122
+            }
+          ]
+        },
+        {
+          "id": "b04_final_boarding_takeaway",
+          "role": "final_boarding_takeaway",
+          "startFrame": 1488,
+          "endFrame": 2079,
+          "durationFrames": 591,
+          "subBeats": [
+            {
+              "id": "b04_final_boarding_takeaway_s01",
+              "startFrame": 0,
+              "durationFrames": 103
+            },
+            {
+              "id": "b04_final_boarding_takeaway_s02",
+              "startFrame": 103,
+              "durationFrames": 82
+            },
+            {
+              "id": "b04_final_boarding_takeaway_s03",
+              "startFrame": 185,
+              "durationFrames": 90
+            },
+            {
+              "id": "b04_final_boarding_takeaway_s04",
+              "startFrame": 275,
+              "durationFrames": 90
+            },
+            {
+              "id": "b04_final_boarding_takeaway_s05",
+              "startFrame": 365,
+              "durationFrames": 121
+            },
+            {
+              "id": "b04_final_boarding_takeaway_s06",
+              "startFrame": 486,
+              "durationFrames": 105
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "After",
+          "startSec": 0.0,
+          "endSec": 0.18
+        },
+        {
+          "word": "seeing",
+          "startSec": 0.18,
+          "endSec": 0.38
+        },
+        {
+          "word": "a",
+          "startSec": 0.38,
+          "endSec": 0.48
+        },
+        {
+          "word": "$400",
+          "startSec": 0.48,
+          "endSec": 0.92
+        },
+        {
+          "word": "nonstop",
+          "startSec": 0.92,
+          "endSec": 1.64
+        },
+        {
+          "word": "sit",
+          "startSec": 1.64,
+          "endSec": 1.749
+        },
+        {
+          "word": "beside",
+          "startSec": 1.749,
+          "endSec": 1.967
+        },
+        {
+          "word": "a",
+          "startSec": 1.967,
+          "endSec": 2.04
+        },
+        {
+          "word": "$150",
+          "startSec": 2.04,
+          "endSec": 2.56
+        },
+        {
+          "word": "connecting",
+          "startSec": 2.56,
+          "endSec": 3.3
+        },
+        {
+          "word": "ticket,",
+          "startSec": 3.3,
+          "endSec": 3.7
+        },
+        {
+          "word": "the",
+          "startSec": 3.98,
+          "endSec": 4.06
+        },
+        {
+          "word": "obvious",
+          "startSec": 4.06,
+          "endSec": 4.36
+        },
+        {
+          "word": "fix",
+          "startSec": 4.36,
+          "endSec": 4.62
+        },
+        {
+          "word": "sounds",
+          "startSec": 4.62,
+          "endSec": 5.02
+        },
+        {
+          "word": "easy.",
+          "startSec": 5.02,
+          "endSec": 5.4
+        },
+        {
+          "word": "Force",
+          "startSec": 5.8,
+          "endSec": 5.92
+        },
+        {
+          "word": "airlines",
+          "startSec": 5.92,
+          "endSec": 6.16
+        },
+        {
+          "word": "to",
+          "startSec": 6.16,
+          "endSec": 6.5
+        },
+        {
+          "word": "price",
+          "startSec": 6.5,
+          "endSec": 6.68
+        },
+        {
+          "word": "strictly",
+          "startSec": 6.68,
+          "endSec": 6.96
+        },
+        {
+          "word": "by",
+          "startSec": 6.96,
+          "endSec": 7.24
+        },
+        {
+          "word": "miles,",
+          "startSec": 7.24,
+          "endSec": 7.48
+        },
+        {
+          "word": "or",
+          "startSec": 7.74,
+          "endSec": 7.84
+        },
+        {
+          "word": "ban",
+          "startSec": 7.84,
+          "endSec": 8.1
+        },
+        {
+          "word": "them",
+          "startSec": 8.1,
+          "endSec": 8.3
+        },
+        {
+          "word": "from",
+          "startSec": 8.3,
+          "endSec": 8.46
+        },
+        {
+          "word": "enforcing",
+          "startSec": 8.46,
+          "endSec": 8.88
+        },
+        {
+          "word": "hidden-city",
+          "startSec": 8.88,
+          "endSec": 9.26
+        },
+        {
+          "word": "rules.",
+          "startSec": 9.26,
+          "endSec": 9.5
+        },
+        {
+          "word": "Problem",
+          "startSec": 9.86,
+          "endSec": 10.08
+        },
+        {
+          "word": "solved,",
+          "startSec": 10.08,
+          "endSec": 10.26
+        },
+        {
+          "word": "right?",
+          "startSec": 10.58,
+          "endSec": 10.68
+        },
+        {
+          "word": "Not",
+          "startSec": 10.96,
+          "endSec": 11.06
+        },
+        {
+          "word": "so",
+          "startSec": 11.06,
+          "endSec": 11.18
+        },
+        {
+          "word": "fast.",
+          "startSec": 11.18,
+          "endSec": 11.32
+        },
+        {
+          "word": "Economics",
+          "startSec": 12.14,
+          "endSec": 12.18
+        },
+        {
+          "word": "rarely",
+          "startSec": 12.14,
+          "endSec": 12.32
+        },
+        {
+          "word": "hands",
+          "startSec": 12.32,
+          "endSec": 12.68
+        },
+        {
+          "word": "out",
+          "startSec": 12.68,
+          "endSec": 12.86
+        },
+        {
+          "word": "free",
+          "startSec": 12.86,
+          "endSec": 13.0
+        },
+        {
+          "word": "lunches.",
+          "startSec": 13.0,
+          "endSec": 13.32
+        },
+        {
+          "word": "Back",
+          "startSec": 13.72,
+          "endSec": 13.76
+        },
+        {
+          "word": "in",
+          "startSec": 13.74,
+          "endSec": 13.84
+        },
+        {
+          "word": "2001,",
+          "startSec": 13.84,
+          "endSec": 14.36
+        },
+        {
+          "word": "federal",
+          "startSec": 14.54,
+          "endSec": 14.76
+        },
+        {
+          "word": "GAO",
+          "startSec": 14.76,
+          "endSec": 15.24
+        },
+        {
+          "word": "auditors",
+          "startSec": 15.24,
+          "endSec": 15.6
+        },
+        {
+          "word": "investigated",
+          "startSec": 15.6,
+          "endSec": 15.92
+        },
+        {
+          "word": "hidden-city",
+          "startSec": 15.92,
+          "endSec": 16.62
+        },
+        {
+          "word": "rules",
+          "startSec": 16.62,
+          "endSec": 16.9
+        },
+        {
+          "word": "after",
+          "startSec": 16.9,
+          "endSec": 17.12
+        },
+        {
+          "word": "finding",
+          "startSec": 17.12,
+          "endSec": 17.44
+        },
+        {
+          "word": "inverted",
+          "startSec": 17.44,
+          "endSec": 17.76
+        },
+        {
+          "word": "fares",
+          "startSec": 17.76,
+          "endSec": 18.2
+        },
+        {
+          "word": "in",
+          "startSec": 18.2,
+          "endSec": 18.48
+        },
+        {
+          "word": "roughly",
+          "startSec": 18.48,
+          "endSec": 18.62
+        },
+        {
+          "word": "17%",
+          "startSec": 18.62,
+          "endSec": 19.06
+        },
+        {
+          "word": "of",
+          "startSec": 19.54,
+          "endSec": 19.74
+        },
+        {
+          "word": "surveyed",
+          "startSec": 19.74,
+          "endSec": 19.96
+        },
+        {
+          "word": "domestic",
+          "startSec": 19.96,
+          "endSec": 20.1
+        },
+        {
+          "word": "markets.",
+          "startSec": 20.1,
+          "endSec": 20.56
+        },
+        {
+          "word": "Federal",
+          "startSec": 21.28,
+          "endSec": 21.32
+        },
+        {
+          "word": "analysts",
+          "startSec": 21.28,
+          "endSec": 21.66
+        },
+        {
+          "word": "reached",
+          "startSec": 21.66,
+          "endSec": 21.86
+        },
+        {
+          "word": "a",
+          "startSec": 21.86,
+          "endSec": 22.08
+        },
+        {
+          "word": "blunt",
+          "startSec": 22.08,
+          "endSec": 22.22
+        },
+        {
+          "word": "conclusion.",
+          "startSec": 22.22,
+          "endSec": 22.58
+        },
+        {
+          "word": "If",
+          "startSec": 23.06,
+          "endSec": 23.1
+        },
+        {
+          "word": "Congress",
+          "startSec": 23.1,
+          "endSec": 23.3
+        },
+        {
+          "word": "forced",
+          "startSec": 23.3,
+          "endSec": 23.76
+        },
+        {
+          "word": "airlines",
+          "startSec": 23.76,
+          "endSec": 24.1
+        },
+        {
+          "word": "to",
+          "startSec": 24.1,
+          "endSec": 24.38
+        },
+        {
+          "word": "allow",
+          "startSec": 24.38,
+          "endSec": 24.6
+        },
+        {
+          "word": "hidden-city",
+          "startSec": 24.6,
+          "endSec": 25.1
+        },
+        {
+          "word": "ticketing,",
+          "startSec": 25.1,
+          "endSec": 25.5
+        },
+        {
+          "word": "carriers",
+          "startSec": 25.86,
+          "endSec": 25.96
+        },
+        {
+          "word": "wouldn't",
+          "startSec": 25.96,
+          "endSec": 26.34
+        },
+        {
+          "word": "slash",
+          "startSec": 26.34,
+          "endSec": 26.58
+        },
+        {
+          "word": "nonstop",
+          "startSec": 26.58,
+          "endSec": 27.2
+        },
+        {
+          "word": "hub",
+          "startSec": 27.2,
+          "endSec": 27.38
+        },
+        {
+          "word": "prices",
+          "startSec": 27.38,
+          "endSec": 27.62
+        },
+        {
+          "word": "down",
+          "startSec": 27.62,
+          "endSec": 27.96
+        },
+        {
+          "word": "to",
+          "startSec": 27.96,
+          "endSec": 28.14
+        },
+        {
+          "word": "match",
+          "startSec": 28.14,
+          "endSec": 28.28
+        },
+        {
+          "word": "discounts.",
+          "startSec": 28.28,
+          "endSec": 28.56
+        },
+        {
+          "word": "Instead,",
+          "startSec": 28.56,
+          "endSec": 29.06
+        },
+        {
+          "word": "they'd",
+          "startSec": 29.64,
+          "endSec": 29.76
+        },
+        {
+          "word": "protect",
+          "startSec": 29.76,
+          "endSec": 30.04
+        },
+        {
+          "word": "hub",
+          "startSec": 30.04,
+          "endSec": 30.36
+        },
+        {
+          "word": "profits",
+          "startSec": 30.36,
+          "endSec": 30.78
+        },
+        {
+          "word": "by",
+          "startSec": 30.78,
+          "endSec": 31.02
+        },
+        {
+          "word": "hiking",
+          "startSec": 31.02,
+          "endSec": 31.38
+        },
+        {
+          "word": "connecting",
+          "startSec": 31.38,
+          "endSec": 31.7
+        },
+        {
+          "word": "fares.",
+          "startSec": 31.7,
+          "endSec": 32.02
+        },
+        {
+          "word": "Later",
+          "startSec": 32.58,
+          "endSec": 32.74
+        },
+        {
+          "word": "mathematical",
+          "startSec": 32.74,
+          "endSec": 32.98
+        },
+        {
+          "word": "modeling",
+          "startSec": 32.98,
+          "endSec": 33.58
+        },
+        {
+          "word": "backed",
+          "startSec": 33.58,
+          "endSec": 33.8
+        },
+        {
+          "word": "up",
+          "startSec": 33.8,
+          "endSec": 34.02
+        },
+        {
+          "word": "that",
+          "startSec": 34.02,
+          "endSec": 34.14
+        },
+        {
+          "word": "warning.",
+          "startSec": 34.14,
+          "endSec": 34.4
+        },
+        {
+          "word": "A",
+          "startSec": 34.4,
+          "endSec": 34.68
+        },
+        {
+          "word": "2016",
+          "startSec": 34.68,
+          "endSec": 34.98
+        },
+        {
+          "word": "Transportation",
+          "startSec": 34.98,
+          "endSec": 35.48
+        },
+        {
+          "word": "Science",
+          "startSec": 35.48,
+          "endSec": 35.94
+        },
+        {
+          "word": "study",
+          "startSec": 35.94,
+          "endSec": 36.32
+        },
+        {
+          "word": "by",
+          "startSec": 36.32,
+          "endSec": 36.5
+        },
+        {
+          "word": "Tong",
+          "startSec": 36.5,
+          "endSec": 36.68
+        },
+        {
+          "word": "Wang",
+          "startSec": 36.68,
+          "endSec": 36.96
+        },
+        {
+          "word": "and",
+          "startSec": 36.96,
+          "endSec": 37.12
+        },
+        {
+          "word": "Hengqing",
+          "startSec": 37.12,
+          "endSec": 37.585
+        },
+        {
+          "word": "Ye",
+          "startSec": 37.585,
+          "endSec": 37.74
+        },
+        {
+          "word": "showed",
+          "startSec": 37.74,
+          "endSec": 38.06
+        },
+        {
+          "word": "widespread",
+          "startSec": 38.06,
+          "endSec": 38.4
+        },
+        {
+          "word": "hidden-city",
+          "startSec": 38.4,
+          "endSec": 39.02
+        },
+        {
+          "word": "arbitrage",
+          "startSec": 39.02,
+          "endSec": 39.48
+        },
+        {
+          "word": "can",
+          "startSec": 39.48,
+          "endSec": 39.68
+        },
+        {
+          "word": "cut",
+          "startSec": 39.68,
+          "endSec": 39.86
+        },
+        {
+          "word": "airline",
+          "startSec": 39.86,
+          "endSec": 40.02
+        },
+        {
+          "word": "revenue",
+          "startSec": 40.02,
+          "endSec": 40.48
+        },
+        {
+          "word": "by",
+          "startSec": 40.48,
+          "endSec": 40.66
+        },
+        {
+          "word": "up",
+          "startSec": 40.66,
+          "endSec": 40.74
+        },
+        {
+          "word": "to",
+          "startSec": 40.74,
+          "endSec": 40.86
+        },
+        {
+          "word": "50%",
+          "startSec": 40.86,
+          "endSec": 41.12
+        },
+        {
+          "word": "in",
+          "startSec": 41.58,
+          "endSec": 41.82
+        },
+        {
+          "word": "the",
+          "startSec": 41.82,
+          "endSec": 41.86
+        },
+        {
+          "word": "worst",
+          "startSec": 41.86,
+          "endSec": 42.0
+        },
+        {
+          "word": "case.",
+          "startSec": 42.0,
+          "endSec": 42.24
+        },
+        {
+          "word": "To",
+          "startSec": 42.6,
+          "endSec": 42.64
+        },
+        {
+          "word": "stop",
+          "startSec": 42.64,
+          "endSec": 42.78
+        },
+        {
+          "word": "the",
+          "startSec": 42.78,
+          "endSec": 42.88
+        },
+        {
+          "word": "bleeding,",
+          "startSec": 42.88,
+          "endSec": 43.0
+        },
+        {
+          "word": "airlines",
+          "startSec": 43.34,
+          "endSec": 43.56
+        },
+        {
+          "word": "pull",
+          "startSec": 43.56,
+          "endSec": 43.86
+        },
+        {
+          "word": "cheap",
+          "startSec": 43.86,
+          "endSec": 44.08
+        },
+        {
+          "word": "fare",
+          "startSec": 44.08,
+          "endSec": 44.34
+        },
+        {
+          "word": "buckets",
+          "startSec": 44.34,
+          "endSec": 44.52
+        },
+        {
+          "word": "off",
+          "startSec": 44.52,
+          "endSec": 44.92
+        },
+        {
+          "word": "thin",
+          "startSec": 44.92,
+          "endSec": 45.14
+        },
+        {
+          "word": "spoke",
+          "startSec": 45.14,
+          "endSec": 45.36
+        },
+        {
+          "word": "routes.",
+          "startSec": 45.36,
+          "endSec": 45.54
+        },
+        {
+          "word": "Smaller",
+          "startSec": 45.9,
+          "endSec": 46.22
+        },
+        {
+          "word": "cities",
+          "startSec": 46.22,
+          "endSec": 46.36
+        },
+        {
+          "word": "lose",
+          "startSec": 46.36,
+          "endSec": 46.6
+        },
+        {
+          "word": "flights,",
+          "startSec": 46.6,
+          "endSec": 46.86
+        },
+        {
+          "word": "and",
+          "startSec": 47.24,
+          "endSec": 47.28
+        },
+        {
+          "word": "budget",
+          "startSec": 47.26,
+          "endSec": 47.54
+        },
+        {
+          "word": "connecting",
+          "startSec": 47.54,
+          "endSec": 47.78
+        },
+        {
+          "word": "travelers",
+          "startSec": 47.78,
+          "endSec": 48.24
+        },
+        {
+          "word": "pay",
+          "startSec": 48.24,
+          "endSec": 48.58
+        },
+        {
+          "word": "higher",
+          "startSec": 48.58,
+          "endSec": 48.86
+        },
+        {
+          "word": "prices.",
+          "startSec": 48.86,
+          "endSec": 49.16
+        },
+        {
+          "word": "So",
+          "startSec": 49.6,
+          "endSec": 49.74
+        },
+        {
+          "word": "your",
+          "startSec": 49.74,
+          "endSec": 49.84
+        },
+        {
+          "word": "airline",
+          "startSec": 49.84,
+          "endSec": 50.06
+        },
+        {
+          "word": "ticket",
+          "startSec": 50.06,
+          "endSec": 50.34
+        },
+        {
+          "word": "isn't",
+          "startSec": 50.34,
+          "endSec": 50.76
+        },
+        {
+          "word": "a",
+          "startSec": 50.76,
+          "endSec": 50.82
+        },
+        {
+          "word": "mileage",
+          "startSec": 50.82,
+          "endSec": 51.06
+        },
+        {
+          "word": "meter",
+          "startSec": 51.06,
+          "endSec": 51.46
+        },
+        {
+          "word": "measuring",
+          "startSec": 51.46,
+          "endSec": 51.78
+        },
+        {
+          "word": "jet",
+          "startSec": 51.78,
+          "endSec": 52.18
+        },
+        {
+          "word": "fuel",
+          "startSec": 52.18,
+          "endSec": 52.38
+        },
+        {
+          "word": "across",
+          "startSec": 52.38,
+          "endSec": 52.68
+        },
+        {
+          "word": "the",
+          "startSec": 52.68,
+          "endSec": 52.86
+        },
+        {
+          "word": "sky.",
+          "startSec": 52.86,
+          "endSec": 53.02
+        },
+        {
+          "word": "It's",
+          "startSec": 53.36,
+          "endSec": 53.4
+        },
+        {
+          "word": "a",
+          "startSec": 53.38,
+          "endSec": 53.48
+        },
+        {
+          "word": "live",
+          "startSec": 53.48,
+          "endSec": 53.74
+        },
+        {
+          "word": "map",
+          "startSec": 53.74,
+          "endSec": 54.04
+        },
+        {
+          "word": "of",
+          "startSec": 54.04,
+          "endSec": 54.22
+        },
+        {
+          "word": "market",
+          "startSec": 54.22,
+          "endSec": 54.52
+        },
+        {
+          "word": "power,",
+          "startSec": 54.52,
+          "endSec": 54.84
+        },
+        {
+          "word": "perishable",
+          "startSec": 55.12,
+          "endSec": 55.44
+        },
+        {
+          "word": "seats,",
+          "startSec": 55.44,
+          "endSec": 55.78
+        },
+        {
+          "word": "and",
+          "startSec": 56.02,
+          "endSec": 56.06
+        },
+        {
+          "word": "cross-subsidies",
+          "startSec": 56.06,
+          "endSec": 56.8
+        },
+        {
+          "word": "linking",
+          "startSec": 56.8,
+          "endSec": 57.0
+        },
+        {
+          "word": "small",
+          "startSec": 57.0,
+          "endSec": 57.36
+        },
+        {
+          "word": "towns",
+          "startSec": 57.36,
+          "endSec": 57.68
+        },
+        {
+          "word": "to",
+          "startSec": 57.68,
+          "endSec": 57.9
+        },
+        {
+          "word": "giant",
+          "startSec": 57.9,
+          "endSec": 58.22
+        },
+        {
+          "word": "fortress",
+          "startSec": 58.22,
+          "endSec": 58.46
+        },
+        {
+          "word": "hubs.",
+          "startSec": 58.46,
+          "endSec": 58.78
+        },
+        {
+          "word": "Every",
+          "startSec": 59.18,
+          "endSec": 59.28
+        },
+        {
+          "word": "time",
+          "startSec": 59.28,
+          "endSec": 59.42
+        },
+        {
+          "word": "a",
+          "startSec": 59.42,
+          "endSec": 59.5
+        },
+        {
+          "word": "longer",
+          "startSec": 59.5,
+          "endSec": 59.76
+        },
+        {
+          "word": "flight",
+          "startSec": 59.76,
+          "endSec": 60.04
+        },
+        {
+          "word": "costs",
+          "startSec": 60.04,
+          "endSec": 60.26
+        },
+        {
+          "word": "$200",
+          "startSec": 60.26,
+          "endSec": 60.58
+        },
+        {
+          "word": "less",
+          "startSec": 60.58,
+          "endSec": 61.12
+        },
+        {
+          "word": "than",
+          "startSec": 61.12,
+          "endSec": 61.28
+        },
+        {
+          "word": "a",
+          "startSec": 61.28,
+          "endSec": 61.34
+        },
+        {
+          "word": "direct",
+          "startSec": 61.34,
+          "endSec": 61.5
+        },
+        {
+          "word": "seat,",
+          "startSec": 61.5,
+          "endSec": 61.76
+        },
+        {
+          "word": "you're",
+          "startSec": 61.94,
+          "endSec": 62.06
+        },
+        {
+          "word": "watching",
+          "startSec": 62.06,
+          "endSec": 62.28
+        },
+        {
+          "word": "competition",
+          "startSec": 62.28,
+          "endSec": 62.72
+        },
+        {
+          "word": "win",
+          "startSec": 62.72,
+          "endSec": 63.16
+        },
+        {
+          "word": "across",
+          "startSec": 63.16,
+          "endSec": 63.5
+        },
+        {
+          "word": "the",
+          "startSec": 63.5,
+          "endSec": 63.7
+        },
+        {
+          "word": "full",
+          "startSec": 63.7,
+          "endSec": 63.88
+        },
+        {
+          "word": "route",
+          "startSec": 63.88,
+          "endSec": 64.08
+        },
+        {
+          "word": "while",
+          "startSec": 64.36,
+          "endSec": 64.52
+        },
+        {
+          "word": "monopoly",
+          "startSec": 64.52,
+          "endSec": 64.78
+        },
+        {
+          "word": "still",
+          "startSec": 64.78,
+          "endSec": 65.32
+        },
+        {
+          "word": "holds",
+          "startSec": 65.32,
+          "endSec": 65.58
+        },
+        {
+          "word": "the",
+          "startSec": 65.58,
+          "endSec": 65.7
+        },
+        {
+          "word": "hub.",
+          "startSec": 65.7,
+          "endSec": 65.8
+        }
+      ]
+    }
+  ]
+}

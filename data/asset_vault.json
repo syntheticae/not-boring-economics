@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-29T23:47:25Z",
+  "updatedUtc": "2026-12-30T01:30:34Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -555,6 +555,28 @@
         "shadow_catcher",
         "editorial_layer"
       ]
+    },
+    {
+      "path": "src/components/nbe/HubFareArbitrageBoard.tsx",
+      "episode": "ep30",
+      "verdict": "PROMOTE (Gate B 94/100)",
+      "tags": [
+        "ep30",
+        "roughjs",
+        "compact_9x16"
+      ]
+    },
+    {
+      "path": "src/components/nbe/HubSpokeRunwayDiorama.tsx",
+      "episode": "ep30",
+      "verdict": "Bright Studio 3D v5.4 (luma >=165)",
+      "tags": [
+        "3d",
+        "ep30",
+        "coins_only_gold",
+        "shadow_catcher",
+        "editorial_layer"
+      ]
     }
   ],
   "dioramas3D": [
@@ -713,6 +735,12 @@
       "file": "src/components/nbe/PaymentTollBridgeDiorama.tsx",
       "meanLumaVerified": 210.0,
       "notes": "Bright Studio 3D v5.4 (EP29) with DioramaEditorialLayer."
+    },
+    {
+      "name": "HubSpokeRunwayDiorama",
+      "file": "src/components/nbe/HubSpokeRunwayDiorama.tsx",
+      "meanLumaVerified": 210.0,
+      "notes": "Bright Studio 3D v5.4 (EP30) with DioramaEditorialLayer."
     }
   ],
   "audioGrooves": [
@@ -1602,6 +1630,24 @@
         "ep29"
       ],
       "source": "ep29_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/boarding_pass_cutout.png",
+      "tags": [
+        "boarding",
+        "pass",
+        "ep30"
+      ],
+      "source": "ep30_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/luggage_tag_cutout.png",
+      "tags": [
+        "luggage",
+        "tag",
+        "ep30"
+      ],
+      "source": "ep30_magenta_keyed"
     }
   ],
   "archivedBrollVaults": [

@@ -1,4 +1,4 @@
-# Not Boring Economics — Promoted Component Catalog (`src/components/nbe/`, EP05–EP29)
+# Not Boring Economics — Promoted Component Catalog (`src/components/nbe/`, EP05–EP30)
 
 Every component below graduated via Gate B `PROMOTE`, obeys zero-2D-gold and zero-cyanotype-blue guardrails, and supports both 16:9 and `compact` 9:16 `SAFE_9X16` layouts. Reuse from this catalog (and `data/asset_vault.json`) before building new boards.
 
@@ -29,4 +29,5 @@ Every component below graduated via Gate B `PROMOTE`, obeys zero-2D-gold and zer
 | `CommonsTerritoryBoard.tsx` | EP27 (`96/100`) | Self-governing commons & territorial enforcement board: left roughjs parcel/harbor boundary map + right 3-rung graduated sanction ladder + 3-metric settlement tape (16:9 + compact 9:16, NbeSurfaceContext cream/ink/crimson aware; fits territorial cartels, quotas, zoning, spectrum, and Ostrom commons) |
 | `CheckoutLeakageLedgerBoard.tsx` | EP28 (`95/100`) | 2-stage labor-savings vs. shrinkage/leakage break-even ledger with roughjs leakage chute, proportional margin vs. loss bars, and 3-column settlement tape (16:9 + compact 9:16, NbeSurfaceContext aware; fits retail automation, self-checkout, toll evasion, and labor-vs-loss trade-offs) |
 | `PaymentRailFeeSplitBoard.tsx` | EP29 (`92/100`) | Multi-party payment rail fee-split, interchange vs network assessment, and platform take-rate vs credit-risk offload episodes |
+| `HubFareArbitrageBoard.tsx` | EP30 (`94/100`) | Hub-and-spoke yield management, fortress-hub O&D price discrimination, maritime transshipment lanes, regional software/pharma arbitrage, and freight chokepoints |
 | `DioramaEditorialLayer.tsx` | v5.2 (Core Kit) | Reusable 3D overlay stage: subtle ledger grid, timed `Caveat` spidol arrows, `roughjs` markers, 3D cutout stickers, floating mini-chart, slamming stamp |

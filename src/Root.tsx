@@ -369,6 +369,18 @@ import { EP29_CHAPTER_COMP_IDS, getEp29Chapter } from "./episodes/ep29/chapters/
 import { Ep29Short1Vertical } from "./episodes/ep29/verticals/Ep29Short1Vertical";
 import { Ep29Short2Vertical } from "./episodes/ep29/verticals/Ep29Short2Vertical";
 import { EP29_VERTICAL_COMP_IDS, getEp29Vertical } from "./episodes/ep29/verticals/verticalHelpers";
+import { Ep30ThumbA } from "./episodes/ep30/Ep30Thumbnails";
+import { Ep30Ch01HiddenCityHook } from "./episodes/ep30/chapters/Ep30Ch01HiddenCityHook";
+import { Ep30Ch02DeregulationOrigin } from "./episodes/ep30/chapters/Ep30Ch02DeregulationOrigin";
+import { Ep30Ch03FortressHubMath } from "./episodes/ep30/chapters/Ep30Ch03FortressHubMath";
+import { Ep30Ch04YieldManagementEngine } from "./episodes/ep30/chapters/Ep30Ch04YieldManagementEngine";
+import { Ep30Ch05HubSpokeRunway3D } from "./episodes/ep30/chapters/Ep30Ch05HubSpokeRunway3D";
+import { Ep30Ch06SkiplaggedLawsuits } from "./episodes/ep30/chapters/Ep30Ch06SkiplaggedLawsuits";
+import { Ep30Ch07CrossSubsidyTrap } from "./episodes/ep30/chapters/Ep30Ch07CrossSubsidyTrap";
+import { EP30_CHAPTER_COMP_IDS, getEp30Chapter } from "./episodes/ep30/chapters/chapterHelpers";
+import { Ep30Short1Vertical } from "./episodes/ep30/verticals/Ep30Short1Vertical";
+import { Ep30Short2Vertical } from "./episodes/ep30/verticals/Ep30Short2Vertical";
+import { EP30_VERTICAL_COMP_IDS, getEp30Vertical } from "./episodes/ep30/verticals/verticalHelpers";
 
 const EP01_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
   { id: "ch01", comp: Ep01Ch01ColdOpen },
@@ -816,6 +828,21 @@ const EP29_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
 const EP29_VERTICALS: Array<{ id: string; comp: React.FC }> = [
   { id: "short1", comp: Ep29Short1Vertical },
   { id: "short2", comp: Ep29Short2Vertical },
+];
+
+const EP30_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
+  { id: "ch01", comp: Ep30Ch01HiddenCityHook },
+  { id: "ch02", comp: Ep30Ch02DeregulationOrigin },
+  { id: "ch03", comp: Ep30Ch03FortressHubMath },
+  { id: "ch04", comp: Ep30Ch04YieldManagementEngine },
+  { id: "ch05", comp: Ep30Ch05HubSpokeRunway3D },
+  { id: "ch06", comp: Ep30Ch06SkiplaggedLawsuits },
+  { id: "ch07", comp: Ep30Ch07CrossSubsidyTrap },
+];
+
+const EP30_VERTICALS: Array<{ id: string; comp: React.FC }> = [
+  { id: "short1", comp: Ep30Short1Vertical },
+  { id: "short2", comp: Ep30Short2Vertical },
 ];
 
 export const RemotionRoot: React.FC = () => {
@@ -1971,6 +1998,46 @@ export const RemotionRoot: React.FC = () => {
         <Composition
           id="Ep29ThumbA"
           component={Ep29ThumbA}
+          durationInFrames={1}
+          fps={30}
+          width={1280}
+          height={720}
+        />
+      </Folder>
+      <Folder name="NotBoringEconomics-EP30">
+        {EP30_VERTICALS.map(({ id, comp }) => {
+          const v = getEp30Vertical(id);
+          const compId = v.compId || EP30_VERTICAL_COMP_IDS[id];
+          return (
+            <Composition
+              key={compId}
+              id={compId}
+              component={comp}
+              durationInFrames={v.durationFrames}
+              fps={30}
+              width={1080}
+              height={1920}
+            />
+          );
+        })}
+        {EP30_FULL_CHAPTERS.map(({ id, comp }) => {
+          const ch = getEp30Chapter(id);
+          const compId = ch.compId || EP30_CHAPTER_COMP_IDS[id];
+          return (
+            <Composition
+              key={compId}
+              id={compId}
+              component={comp}
+              durationInFrames={ch.durationFrames}
+              fps={30}
+              width={1920}
+              height={1080}
+            />
+          );
+        })}
+        <Composition
+          id="Ep30ThumbA"
+          component={Ep30ThumbA}
           durationInFrames={1}
           fps={30}
           width={1280}
