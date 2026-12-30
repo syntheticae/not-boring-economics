@@ -3806,6 +3806,15 @@
         },
         "topBottleneck": "stills_qa (25.8m across pre-Gate-B ch03/ch04 checks + Gate B R1 81->R2 94/100 5-fix batch + pre-dispatch promote), script_vo (22.8m incl. Gate S R1->R2 95/100 + 3m06s 4-wide Puck TTS + 1 targeted ch07 odds re-synth), and Ch05 cloud 3D (11m09s due to mounting 3 separate 3D diorama sequences across B1/B2/B4).",
         "upgradeApplied": "Shipped v5.4 Track 2 Everyday Paradox flagship: Gate A R1 PASS 91/100 (SIGNAL_RED / Asymmetric Split 'CASH DRAIN', minDeltaE=75.85), Gate S R2 PASS 95/100 (0.2 WPM Puck VO spread 191.6-191.8 WPM, 180 EN-only SRT cues), 16 daylight B-roll clips screened on 1080p crops (21.69 MB, 30.1% 16:9 / 47.0% Shorts), 3 disjoint TSX workers in 12.4m (0 lint / 0 tsc errors first try), Gate B R2 PASS 94/100, pre-dispatch PROMOTE of PrimeCostSqueezeBoard.tsx -> src/components/nbe/ (+ 2 bar cutouts hoisted to public/media/nbe/), and global EditorialBarChart cream neutral-bar charcoal contrast upgrade in MarkerCharts.tsx."
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 21.69,
+        "archiveMb": 21.67,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep31",
+        "archiveSha256": "fa17e2381007066d6358d9522e10b7261da49f522eb1a8a6bbe9c55c17302a3a",
+        "archivedUtc": "2026-12-30T04:15:20Z"
       }
     }
   ],
