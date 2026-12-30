@@ -1,0 +1,137 @@
+{
+  "episode": "ep31",
+  "title": "Bars Charge 400% Markups — Most Go Broke",
+  "pillar": "Everyday Paradox",
+  "evidenceTrack": "Track 2",
+  "ticker": null,
+  "thumbnailText": "CASH DRAIN",
+  "thumbnailFile": "Final/Episode 31/Ep31_Thumb_A.png",
+  "srtEnFile": "Final/Episode 31/Ep31_Master_16x9.en.srt",
+  "description": "A $16 cocktail costs a bar roughly $3.20 in wholesale liquor, ice, and garnish — a 400% markup and 80% gross margin. Yet federal survival records show over 57% of hospitality businesses shut down within a decade, and surviving bars typically net less than $1 per drink. This forensic breakdown traces where the other $15 disappears: 20–25% bottle shrinkage, 57% prime cost, 168-hour fixed corridor leases vs. 10-hour Fri–Sat demand windows, $600,000–$1.6M liquor license quotas, and tenfold dram shop insurance spikes.\n\nDisclaimer: Educational economic and primary-source analysis only — never financial, legal, tax, or investment advice.\n\nChapters:\n0:00 Why 400% Drink Markups Hide Razor-Thin Margins\n1:10 The Pour-Cost Illusion and Hidden Shrinkage Bleed\n2:24 How Prime Cost, Rent, and Swipe Fees Crush a $16 Drink\n3:37 The 168-Hour Lease vs. the 10-Hour Cash Window\n4:50 Inside the Bar Floor: Friday Peak vs. Tuesday Burn\n5:54 How $600,000 Permits and Insurance Shock Close Bars\n7:12 Who Survives the Bar Trap and What It Teaches Every Business\n\nPrimary Sources:\n- BLS BED Survival (NAICS 72 Table 7): https://www.bls.gov/bdm/bdmage.htm\n- BLS OEWS — Drinking Places (`NAICS 722400`): https://www.bls.gov/oes/current/naics4_722400.htm\n- Parsa, Self, Njite & King (2005), *Cornell HRAQ*: https://doi.org/10.1177/0010880405275598\n- NRA (Jul 8, 2026, Profitability & Costs): https://restaurant.org/news-and-research/research/elevated-costs-continue-to-pressure-restaurant-profitability/\n- Sculpture Hospitality (Pour Cost & Shrinkage): https://www.sculpturehospitality.com/blog/average-liquor-cost-for-a-bar-benchmarks-guide\n- Toast POS (Bar Profit Margin Benchmarks): https://pos.toasttab.com/blog/on-the-line/what-is-the-average-bar-profit-margin\n- Union Hospitality *OnPrem Insights* (Saturday >25%): https://getunion.com/saturday-night-at-the-bar-a-data-driven-guide-to-maximizing-sales/\n- MA State Auditor (Oct 13, 2026, *License to Pour*): https://www.mass.gov/news/state-auditors-report-identifies-barriers-in-massachusetts-liquor-license-process\n- WHYY (Nurin, NJ `N.J.S.A. 33:1-12.14` Quota): https://whyy.org/articles/why-a-liquor-license-in-new-jersey-is-so-expensive/\n- SC General Assembly — H.3430 / Act 42 (`§ 61-2-145`): https://www.scstatehouse.gov/sess126_2025-2026/bills/3430.htm",
+  "tags": [
+    "Not Boring Economics",
+    "bar economics",
+    "why bars go broke",
+    "cocktail markup",
+    "400% markup",
+    "pour cost",
+    "prime cost",
+    "restaurant profit margin",
+    "operating leverage",
+    "liquor license cost",
+    "Boston liquor license",
+    "hospitality economics",
+    "unit economics",
+    "fixed costs",
+    "business documentary"
+  ],
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep31Short1Vertical",
+      "role": "standalone_short",
+      "title": "Why a $16 Cocktail Leaves Bars Less Than $1 in Profit",
+      "description": "A $16 cocktail costs a bar about $3.20 in liquid — yet prime cost (57%), bottle shrinkage, and 168-hour fixed rent leave healthy surviving bars with barely $0.96 in pre-tax profit. Educational economic analysis only. Sources: BLS BED, Toast POS, National Restaurant Association, Sculpture Hospitality. #economics #bareconomics #businesseconomics #shorts"
+    },
+    {
+      "id": "short2",
+      "compId": "Ep31Short2Vertical",
+      "role": "standalone_short",
+      "title": "Why One River Crossing Turns a $2,500 Bar Permit Into $600,000",
+      "description": "Cross one bridge from Cambridge to Boston and a liquor license jumps from $2,500 to $600,000 — a 240x price gap driven by a 1933 state quota cap across 302 Massachusetts towns, while New Jersey suburban permits hit $1.6M. Educational economic analysis only. Sources: MA State Auditor (Oct 2026), WHYY NJ. #economics #boston #liquorlicense #shorts"
+    }
+  ],
+  "openingArchetype": "Form10KLineAuditSlam",
+  "thumbnailArchetype": "TactilePhysicalMetaphor",
+  "bgPalette": "SIGNAL_RED",
+  "layoutGeometry": "Asymmetric Split",
+  "bgmActs": [
+    "bgm_nbe_market_a.mp3"
+  ],
+  "durationSec": 509.61,
+  "gateReviews": {
+    "gateA": {
+      "round": 1,
+      "verdict": "PASS",
+      "score": 91,
+      "winner": "A",
+      "bgPalette": "SIGNAL_RED",
+      "layoutGeometry": "Asymmetric Split",
+      "minDeltaE": 75.85
+    },
+    "gateS": {
+      "round": 2,
+      "verdict": "PASS",
+      "score": 95,
+      "autoFails": 0,
+      "lintErrors": 0,
+      "lintWarnings": 0
+    },
+    "gateB": {
+      "round": 2,
+      "verdict": "PASS",
+      "score": 94,
+      "autoFails": 0,
+      "rndVerdict": "PROMOTE"
+    }
+  },
+  "cloudRunId": "52674652102",
+  "outputs": {
+    "master16x9": {
+      "file": "Ep31_Master_16x9.mp4",
+      "durationSec": 509.61,
+      "sizeMiB": 474.83,
+      "lufs": -14.7,
+      "truePeak": -3.6,
+      "bgmActCount": 1,
+      "sha256": "62328597a3fad9b271a073480fa0b65999c59df95f8f62814182a9b576532ad6"
+    },
+    "verticals": [
+      {
+        "file": "Ep31_Short1_9x16.mp4",
+        "durationSec": 45.01,
+        "sizeMiB": 30.83,
+        "lufs": -14.7,
+        "truePeak": -4.3,
+        "sha256": "dc11add98bdaed7b6a1638d84f2056b16589a665d4260a724e979453dac2e4bc"
+      },
+      {
+        "file": "Ep31_Short2_9x16.mp4",
+        "durationSec": 52.41,
+        "sizeMiB": 34.54,
+        "lufs": -14.6,
+        "truePeak": -4.3,
+        "sha256": "d6e65c2e96f03b35867708e62cef51632e8c4804464b50683bd1d040ac872126"
+      }
+    ]
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v5.4",
+    "startedUtc": "2026-12-30T02:40:01Z",
+    "dispatchedUtc": "2026-12-30T03:54:07Z",
+    "completedUtc": "2026-12-30T04:14:05Z",
+    "totalCycleMinutes": 94.1,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 94.1,
+    "preProdMinutes": 74.1,
+    "cloudRenderMinutes": 17.6,
+    "proofQaMinutes": 1.3,
+    "deltaVsPrevMinutes": 21.7,
+    "tempoMedianPct": null,
+    "lufs": -14.7,
+    "truePeak": -3.6,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 2.4,
+      "sec_research": 10.8,
+      "script_vo": 22.8,
+      "tsx": 12.4,
+      "stills_qa": 25.8,
+      "qa_handoff": 1.3,
+      "cloudRender": 17.6
+    },
+    "topBottleneck": "stills_qa (25.8m across pre-Gate-B ch03/ch04 checks + Gate B R1 81->R2 94/100 5-fix batch + pre-dispatch promote), script_vo (22.8m incl. Gate S R1->R2 95/100 + 3m06s 4-wide Puck TTS + 1 targeted ch07 odds re-synth), and Ch05 cloud 3D (11m09s due to mounting 3 separate 3D diorama sequences across B1/B2/B4).",
+    "upgradeApplied": "Shipped v5.4 Track 2 Everyday Paradox flagship: Gate A R1 PASS 91/100 (SIGNAL_RED / Asymmetric Split 'CASH DRAIN', minDeltaE=75.85), Gate S R2 PASS 95/100 (0.2 WPM Puck VO spread 191.6-191.8 WPM, 180 EN-only SRT cues), 16 daylight B-roll clips screened on 1080p crops (21.69 MB, 30.1% 16:9 / 47.0% Shorts), 3 disjoint TSX workers in 12.4m (0 lint / 0 tsc errors first try), Gate B R2 PASS 94/100, pre-dispatch PROMOTE of PrimeCostSqueezeBoard.tsx -> src/components/nbe/ (+ 2 bar cutouts hoisted to public/media/nbe/), and global EditorialBarChart cream neutral-bar charcoal contrast upgrade in MarkerCharts.tsx."
+  }
+}
