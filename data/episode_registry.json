@@ -3934,6 +3934,15 @@
         },
         "topBottleneck": "stills_qa (41.9m incl. 15m Windows npx tsc hang before switching to direct node tsc 1m09s + Gate B R1 73->R2 97/100 batch fix) & script_vo (15.9m incl. Gate S R1->R2 95/100 + 4-wide Puck TTS 3m17s + 1 targeted ch04 re-synth).",
         "upgradeApplied": "Promoted CaptiveSupplyChainBoard (Gate B R2 97/100 TIED ALL-TIME RECORD) pre-dispatch to src/components/nbe/ (+ pizza_box_cutout.png & dough_ball_cutout.png hoisted to public/media/nbe/), updated HeroMetricCard default startFrame=-12 globally in EpisodeEditorialKit.tsx, locked Ch05 DoughCommissaryDiorama strictly to 1 continuous B2 beat (453f, luma 233.18-235.83), and cleared Gate A R1 (91/100) + Gate S R2 (95/100) + Gate B R2 (97/100)."
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 35.17,
+        "archiveMb": 35.16,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep32",
+        "archiveSha256": "9940bbac81ad589e34b66493807038c552420a6c59c8f3e822839bccff8bf7a9",
+        "archivedUtc": "2026-12-30T05:57:52Z"
       }
     }
   ],
