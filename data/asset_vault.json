@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-30T01:30:34Z",
+  "updatedUtc": "2026-12-30T03:50:58Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -576,6 +576,16 @@
         "coins_only_gold",
         "shadow_catcher",
         "editorial_layer"
+      ]
+    },
+    {
+      "path": "src/components/nbe/PrimeCostSqueezeBoard.tsx",
+      "episode": "ep31",
+      "verdict": "PROMOTE (Gate B 94/100)",
+      "tags": [
+        "ep31",
+        "roughjs",
+        "compact_9x16"
       ]
     }
   ],
@@ -1648,6 +1658,24 @@
         "ep30"
       ],
       "source": "ep30_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/cocktail_glass_cutout.png",
+      "tags": [
+        "cocktail",
+        "glass",
+        "ep31"
+      ],
+      "source": "ep31_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/liquor_bottle_cutout.png",
+      "tags": [
+        "liquor",
+        "bottle",
+        "ep31"
+      ],
+      "source": "ep31_magenta_keyed"
     }
   ],
   "archivedBrollVaults": [

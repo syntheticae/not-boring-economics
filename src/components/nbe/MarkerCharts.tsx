@@ -1008,17 +1008,17 @@ export const EditorialBarChart: React.FC<EditorialBarChartProps> = ({
       const fillCol = row.isRed
         ? theme.accentFill
         : theme.isCream
-          ? NBE_COLORS.inkSoft
+          ? NBE_COLORS.ink
           : theme.neutralBar;
       const strokeCol = row.isRed ? theme.accentStroke : theme.neutralStroke;
       const rect = gen.rectangle(2, 2, bw, barH, {
         fill: fillCol,
         fillStyle: "hachure",
         hachureAngle: -42,
-        hachureGap: row.isRed ? 6 : 8,
-        fillWeight: row.isRed ? 3.6 : 2.6,
+        hachureGap: row.isRed ? 6 : 6.5,
+        fillWeight: row.isRed ? 3.6 : 3.2,
         stroke: strokeCol,
-        strokeWidth: row.isRed ? 3.2 : 2.2,
+        strokeWidth: row.isRed ? 3.2 : 2.5,
         roughness: 1.45,
         seed: seed + idx * 13,
       });

@@ -381,6 +381,18 @@ import { EP30_CHAPTER_COMP_IDS, getEp30Chapter } from "./episodes/ep30/chapters/
 import { Ep30Short1Vertical } from "./episodes/ep30/verticals/Ep30Short1Vertical";
 import { Ep30Short2Vertical } from "./episodes/ep30/verticals/Ep30Short2Vertical";
 import { EP30_VERTICAL_COMP_IDS, getEp30Vertical } from "./episodes/ep30/verticals/verticalHelpers";
+import { Ep31ThumbA } from "./episodes/ep31/Ep31Thumbnails";
+import { Ep31Ch01MarkupParadoxHook } from "./episodes/ep31/chapters/Ep31Ch01MarkupParadoxHook";
+import { Ep31Ch02PourCostIllusion } from "./episodes/ep31/chapters/Ep31Ch02PourCostIllusion";
+import { Ep31Ch03PrimeCostSqueeze } from "./episodes/ep31/chapters/Ep31Ch03PrimeCostSqueeze";
+import { Ep31Ch04EmptyTuesdayBurn } from "./episodes/ep31/chapters/Ep31Ch04EmptyTuesdayBurn";
+import { Ep31Ch05BarFloorDiorama } from "./episodes/ep31/chapters/Ep31Ch05BarFloorDiorama";
+import { Ep31Ch06QuotaAndLiabilityTrap } from "./episodes/ep31/chapters/Ep31Ch06QuotaAndLiabilityTrap";
+import { Ep31Ch07WhoActuallySurvives } from "./episodes/ep31/chapters/Ep31Ch07WhoActuallySurvives";
+import { EP31_CHAPTER_COMP_IDS, getEp31Chapter } from "./episodes/ep31/chapters/chapterHelpers";
+import { Ep31Short1Vertical } from "./episodes/ep31/verticals/Ep31Short1Vertical";
+import { Ep31Short2Vertical } from "./episodes/ep31/verticals/Ep31Short2Vertical";
+import { EP31_VERTICAL_COMP_IDS, getEp31Vertical } from "./episodes/ep31/verticals/verticalHelpers";
 
 const EP01_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
   { id: "ch01", comp: Ep01Ch01ColdOpen },
@@ -843,6 +855,21 @@ const EP30_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
 const EP30_VERTICALS: Array<{ id: string; comp: React.FC }> = [
   { id: "short1", comp: Ep30Short1Vertical },
   { id: "short2", comp: Ep30Short2Vertical },
+];
+
+const EP31_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
+  { id: "ch01", comp: Ep31Ch01MarkupParadoxHook },
+  { id: "ch02", comp: Ep31Ch02PourCostIllusion },
+  { id: "ch03", comp: Ep31Ch03PrimeCostSqueeze },
+  { id: "ch04", comp: Ep31Ch04EmptyTuesdayBurn },
+  { id: "ch05", comp: Ep31Ch05BarFloorDiorama },
+  { id: "ch06", comp: Ep31Ch06QuotaAndLiabilityTrap },
+  { id: "ch07", comp: Ep31Ch07WhoActuallySurvives },
+];
+
+const EP31_VERTICALS: Array<{ id: string; comp: React.FC }> = [
+  { id: "short1", comp: Ep31Short1Vertical },
+  { id: "short2", comp: Ep31Short2Vertical },
 ];
 
 export const RemotionRoot: React.FC = () => {
@@ -2038,6 +2065,46 @@ export const RemotionRoot: React.FC = () => {
         <Composition
           id="Ep30ThumbA"
           component={Ep30ThumbA}
+          durationInFrames={1}
+          fps={30}
+          width={1280}
+          height={720}
+        />
+      </Folder>
+      <Folder name="NotBoringEconomics-EP31">
+        {EP31_VERTICALS.map(({ id, comp }) => {
+          const v = getEp31Vertical(id);
+          const compId = v.compId || EP31_VERTICAL_COMP_IDS[id];
+          return (
+            <Composition
+              key={compId}
+              id={compId}
+              component={comp}
+              durationInFrames={v.durationFrames}
+              fps={30}
+              width={1080}
+              height={1920}
+            />
+          );
+        })}
+        {EP31_FULL_CHAPTERS.map(({ id, comp }) => {
+          const ch = getEp31Chapter(id);
+          const compId = ch.compId || EP31_CHAPTER_COMP_IDS[id];
+          return (
+            <Composition
+              key={compId}
+              id={compId}
+              component={comp}
+              durationInFrames={ch.durationFrames}
+              fps={30}
+              width={1920}
+              height={1080}
+            />
+          );
+        })}
+        <Composition
+          id="Ep31ThumbA"
+          component={Ep31ThumbA}
           durationInFrames={1}
           fps={30}
           width={1280}

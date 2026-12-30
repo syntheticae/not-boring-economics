@@ -1,0 +1,26 @@
+{
+  "episode": "ep31",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "$0.96": "ninety-six cents"
+  },
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep31Short1Vertical",
+      "kind": "standalone_short",
+      "title": "Why a $16 Cocktail Leaves Bars Less Than $1 in Profit",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "text": "[[BEAT:hook]] You hand a bartender $16 for $3.20 of liquor, yet your favorite bar still keeps under a dollar in cash. [[BEAT:prime_cost_bite]] On paper, that drink looks like an unstoppable money printer. In reality, heavy free-pours, spillage, and staff payroll quickly eat 57% of the tab before the landlord even sends a bill or the card network takes its cut. [[PAUSE:0.52]] [[BEAT:empty_tuesday_trap]] Then comes the real killer. A bar pays rent, walk-in coolers, insurance, and build-out debt across all 168 hours of the week, while crowds mostly pack the stools on Friday and Saturday nights. Empty midweek shifts burn through weekend profits fast, leaving healthy surviving bars with barely $0.96 in pre-tax profit per drink. [[PAUSE:0.50]] [[BEAT:loop_turn]] You aren't really buying overpriced booze at the counter. You're subsidizing an empty Tuesday room, which is why"
+    },
+    {
+      "id": "short2",
+      "compId": "Ep31Short2Vertical",
+      "kind": "standalone_short",
+      "title": "Why One River Crossing Turns a $2,500 Bar Permit Into $600,000",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "text": "[[BEAT:hook]] You pay up to $600,000 for a Boston bar permit, yet Cambridge across the bridge still charges just $2,500. [[BEAT:quota_scarcity]] Both cities sit right across the Charles River, but a 1933 quota law capped liquor licenses across hundreds of Massachusetts towns after Prohibition ended. Cambridge won local control and issues municipal permits directly. Boston stayed locked under strict state quotas, turning private resale licenses into scarce assets traded like real estate. [[PAUSE:0.52]] [[BEAT:hidden_debt_toll]] A state auditor report estimated those caps cost Massachusetts roughly 490 restaurants before lawmakers finally created fresh, mostly non-transferable Boston permits. New Jersey runs a similar postwar population bottleneck where suburban licenses have sold for up to $1.6 million. Financing that permit piles crushing debt onto every drink before opening night. [[PAUSE:0.50]] [[BEAT:loop_turn]] When state quotas freeze supply on one side of a city border, artificial scarcity explodes the resale price, which is why"
+    }
+  ]
+}
