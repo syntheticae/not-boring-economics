@@ -3527,6 +3527,15 @@
         },
         "topBottleneck": "stills_qa (19.3m across pre-Gate-B board contrast fix + Gate B R1 84->R2 88->R3 92/100 + pre-dispatch promote) and script_vo (17.6m incl. Gate S R1->R2 95/100 + 2m55s 4-wide Puck TTS + 1 targeted short2 re-synth) — setting a NEW ALL-TIME preProd RECORD of 63.2m (-3.8m vs EP28 67.0m!)",
         "upgradeApplied": "NEW ALL-TIME pre-prod record (63.2m vs EP28 67.0m) via v5.4 parallel DAG: live FY2026 Visa 10-K SEC audit via edgartools (61.2% GAAP vs 65.1% ex-litigation reconciliation + Class B Retrospective Responsibility Plan shield), Gate A R1 PASS 92/100 (WARM_CREAM / Diagonal Close-Up 'TOLL BOOTH'), Gate S R2 PASS 95/100, 10-call 4-wide Puck VO (2m55s, 0.2 WPM spread), 16 daylight B-roll clips (22.94 MB, 0 repeats, 0 foreign signs), 3 disjoint TSX workers in 11.0m (0 tsc errors first try), and pre-dispatch PROMOTE of PaymentRailFeeSplitBoard.tsx + PaymentTollBridgeDiorama.tsx (216.68-222.86 luma) + 2 cutouts to public/media/nbe/."
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 22.94,
+        "archiveMb": 22.92,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep29",
+        "archiveSha256": "209a3f8f25bd3f0d3ec2b4d2b36e412684aef45daf1a05f673d39791d2b88435",
+        "archivedUtc": "2026-12-30T00:06:11Z"
       }
     }
   ],
