@@ -3675,6 +3675,15 @@
         },
         "topBottleneck": "stills_qa (17.9m across 3 pre-Gate-B layout polishes + Gate B R1 88->R2 94/100 1-blocker opacity fix + pre-dispatch promote) and script_vo (14.9m incl. Gate S R1->R2 96/100 + 2m40s 4-wide Puck TTS + 2 targeted diction re-synths) — setting a NEW ALL-TIME preProd RECORD of 56.3m (-6.9m vs EP29 63.2m!)",
         "upgradeApplied": "NEW ALL-TIME pre-prod record (56.3m vs EP29 63.2m) via v5.4 parallel DAG: Track 3 primary-source airline economics dossier (7.58 KB, 10 official/academic/court URLs), Gate A R1 PASS 91/100 (OBSIDIAN / Z-Depth Breakthrough 'HIDDEN CITY', minDeltaE=61.29), Gate S R2 PASS 96/100 (0 errors/0 warnings), 4-wide Puck VO (2m40s, 0.3 WPM spread 191.5-191.8 WPM, 175 EN-only SRT cues), 16 daylight B-roll clips trimmed inside W1 (20.98 MB, 0 repeats, 0 foreign signs), 3 disjoint TSX workers in 12.0m (0 tsc / 0 lint errors first try), Gate B R2 PASS 94/100, and pre-dispatch PROMOTE of HubFareArbitrageBoard.tsx + HubSpokeRunwayDiorama.tsx (226.29-229.91 luma) + 2 cutouts to public/media/nbe/."
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 20.98,
+        "archiveMb": 20.96,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep30",
+        "archiveSha256": "4272313e626b6d6adc3658cb7a2a92927de2ff17e9afa3e943f3299f069d11f7",
+        "archivedUtc": "2026-12-30T01:50:53Z"
       }
     }
   ],
