@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-30T05:35:28Z",
+  "updatedUtc": "2026-12-30T07:29:50Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -600,6 +600,16 @@
         "commissary",
         "royalty",
         "profit-sharing"
+      ]
+    },
+    {
+      "path": "src/components/nbe/AsymmetricLemonCollapseBoard.tsx",
+      "episode": "ep33",
+      "verdict": "PROMOTE (Gate B 96/100)",
+      "tags": [
+        "ep33",
+        "roughjs",
+        "compact_9x16"
       ]
     }
   ],
@@ -1708,6 +1718,34 @@
         "ep32"
       ],
       "source": "ep32_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/car_key_fob_cutout.png",
+      "tags": [
+        "car",
+        "key",
+        "fob",
+        "ep33"
+      ],
+      "source": "ep33_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/fresh_lemon_cutout.png",
+      "tags": [
+        "fresh",
+        "lemon",
+        "ep33"
+      ],
+      "source": "ep33_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/red_sedan_cutout.png",
+      "tags": [
+        "red",
+        "sedan",
+        "ep33"
+      ],
+      "source": "ep33_magenta_keyed"
     }
   ],
   "archivedBrollVaults": [

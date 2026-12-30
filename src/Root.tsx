@@ -405,6 +405,18 @@ import { EP32_CHAPTER_COMP_IDS, getEp32Chapter } from "./episodes/ep32/chapters/
 import { Ep32Short1Vertical } from "./episodes/ep32/verticals/Ep32Short1Vertical";
 import { Ep32Short2Vertical } from "./episodes/ep32/verticals/Ep32Short2Vertical";
 import { EP32_VERTICAL_COMP_IDS, getEp32Vertical } from "./episodes/ep32/verticals/verticalHelpers";
+import { Ep33ThumbA } from "./episodes/ep33/Ep33Thumbnails";
+import { Ep33Ch01CurbDropParadoxHook } from "./episodes/ep33/chapters/Ep33Ch01CurbDropParadoxHook";
+import { Ep33Ch02RejectedNobelPaper } from "./episodes/ep33/chapters/Ep33Ch02RejectedNobelPaper";
+import { Ep33Ch03AkerlofUnravelingMath } from "./episodes/ep33/chapters/Ep33Ch03AkerlofUnravelingMath";
+import { Ep33Ch04EmpiricalDepreciationCurve } from "./episodes/ep33/chapters/Ep33Ch04EmpiricalDepreciationCurve";
+import { Ep33Ch05RealWorldAutoTests } from "./episodes/ep33/chapters/Ep33Ch05RealWorldAutoTests";
+import { Ep33Ch06CounteractingInstitutions } from "./episodes/ep33/chapters/Ep33Ch06CounteractingInstitutions";
+import { Ep33Ch07BeyondTheCarLot } from "./episodes/ep33/chapters/Ep33Ch07BeyondTheCarLot";
+import { EP33_CHAPTER_COMP_IDS, getEp33Chapter } from "./episodes/ep33/chapters/chapterHelpers";
+import { Ep33Short1Vertical } from "./episodes/ep33/verticals/Ep33Short1Vertical";
+import { Ep33Short2Vertical } from "./episodes/ep33/verticals/Ep33Short2Vertical";
+import { EP33_VERTICAL_COMP_IDS, getEp33Vertical } from "./episodes/ep33/verticals/verticalHelpers";
 
 const EP01_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
   { id: "ch01", comp: Ep01Ch01ColdOpen },
@@ -897,6 +909,21 @@ const EP32_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
 const EP32_VERTICALS: Array<{ id: string; comp: React.FC }> = [
   { id: "short1", comp: Ep32Short1Vertical },
   { id: "short2", comp: Ep32Short2Vertical },
+];
+
+const EP33_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
+  { id: "ch01", comp: Ep33Ch01CurbDropParadoxHook },
+  { id: "ch02", comp: Ep33Ch02RejectedNobelPaper },
+  { id: "ch03", comp: Ep33Ch03AkerlofUnravelingMath },
+  { id: "ch04", comp: Ep33Ch04EmpiricalDepreciationCurve },
+  { id: "ch05", comp: Ep33Ch05RealWorldAutoTests },
+  { id: "ch06", comp: Ep33Ch06CounteractingInstitutions },
+  { id: "ch07", comp: Ep33Ch07BeyondTheCarLot },
+];
+
+const EP33_VERTICALS: Array<{ id: string; comp: React.FC }> = [
+  { id: "short1", comp: Ep33Short1Vertical },
+  { id: "short2", comp: Ep33Short2Vertical },
 ];
 
 export const RemotionRoot: React.FC = () => {
@@ -2172,6 +2199,46 @@ export const RemotionRoot: React.FC = () => {
         <Composition
           id="Ep32ThumbA"
           component={Ep32ThumbA}
+          durationInFrames={1}
+          fps={30}
+          width={1280}
+          height={720}
+        />
+      </Folder>
+      <Folder name="NotBoringEconomics-EP33">
+        {EP33_VERTICALS.map(({ id, comp }) => {
+          const v = getEp33Vertical(id);
+          const compId = v.compId || EP33_VERTICAL_COMP_IDS[id];
+          return (
+            <Composition
+              key={compId}
+              id={compId}
+              component={comp}
+              durationInFrames={v.durationFrames}
+              fps={30}
+              width={1080}
+              height={1920}
+            />
+          );
+        })}
+        {EP33_FULL_CHAPTERS.map(({ id, comp }) => {
+          const ch = getEp33Chapter(id);
+          const compId = ch.compId || EP33_CHAPTER_COMP_IDS[id];
+          return (
+            <Composition
+              key={compId}
+              id={compId}
+              component={comp}
+              durationInFrames={ch.durationFrames}
+              fps={30}
+              width={1920}
+              height={1080}
+            />
+          );
+        })}
+        <Composition
+          id="Ep33ThumbA"
+          component={Ep33ThumbA}
           durationInFrames={1}
           fps={30}
           width={1280}

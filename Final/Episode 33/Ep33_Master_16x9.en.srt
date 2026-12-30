@@ -1,0 +1,703 @@
+1
+00:00:00,000 --> 00:00:05,020
+Why do you instantly lose $5,100
+driving a brand-new car 10 feet,
+
+2
+00:00:05,280 --> 00:00:06,680
+even though nothing inside it broke?
+
+3
+00:00:07,140 --> 00:00:07,840
+Wait a second.
+
+4
+00:00:07,860 --> 00:00:11,960
+You've probably heard the showroom
+rumor that a shiny new car loses 20%
+
+5
+00:00:12,440 --> 00:00:13,840
+the moment its tires touch the street.
+
+6
+00:00:14,240 --> 00:00:15,420
+That part is actually a myth.
+
+7
+00:00:15,980 --> 00:00:19,120
+Auto trackers like Edmunds show that
+steeper slide takes a full year,
+
+8
+00:00:19,680 --> 00:00:23,320
+while Edmunds and CARFAX put the instant
+title-transfer hit roughly half as deep.
+
+9
+00:00:23,640 --> 00:00:27,320
+Still, that curb drop hurts plenty when
+Kelley Blue Book puts the average American
+
+10
+00:00:27,340 --> 00:00:30,520
+new-car price at $51,091.
+
+11
+00:00:30,540 --> 00:00:35,020
+Roll past the dealership exit gate, and
+about 10% evaporates right away before you
+
+12
+00:00:35,040 --> 00:00:36,720
+even count non-refundable sales tax.
+
+13
+00:00:37,140 --> 00:00:38,140
+Your tires aren't worn.
+
+14
+00:00:38,400 --> 00:00:39,680
+The engine oil is spotless.
+
+15
+00:00:40,060 --> 00:00:43,880
+Mechanically, that car is identical to the
+showroom model parked right behind you.
+
+16
+00:00:44,140 --> 00:00:47,060
+So why won't a stranger pay you what
+you just paid the dealer moments ago?
+
+17
+00:00:47,520 --> 00:00:49,800
+Because the second you try to
+resell a barely touched car,
+
+18
+00:00:49,980 --> 00:00:52,280
+you walk straight into
+a brutal economic trap.
+
+19
+00:00:52,700 --> 00:00:56,160
+Buyers can't peer inside your
+transmission, yet they assume you already have.
+
+20
+00:00:56,180 --> 00:00:58,540
+That hidden suspicion
+carries a Nobel Prize name,
+
+21
+00:00:58,560 --> 00:01:00,400
+and it shapes far more than car lots.
+
+22
+00:01:00,820 --> 00:01:01,820
+Let's run the math.
+
+23
+00:01:02,867 --> 00:01:06,967
+Back in the late 1960s, a young Berkeley
+economist named George Akerlof explained
+
+24
+00:01:06,987 --> 00:01:10,827
+that exact curb drop in a 13-page
+paper about bad used cars.
+
+25
+00:01:11,287 --> 00:01:12,607
+Journal editors hated it.
+
+26
+00:01:12,887 --> 00:01:15,327
+First, the American Economic Review
+rejected it for being trivial.
+
+27
+00:01:15,847 --> 00:01:18,687
+Next, the Journal of Political
+Economy rejected it as flat-out wrong,
+
+28
+00:01:19,127 --> 00:01:22,727
+arguing that if Akerlof were right,
+everyday goods like eggs couldn't even trade.
+
+29
+00:01:23,087 --> 00:01:25,327
+Yet another elite journal, the
+Review of Economic Studies,
+
+30
+00:01:25,847 --> 00:01:27,187
+turned it down for triviality too.
+
+31
+00:01:27,427 --> 00:01:31,247
+Imagine getting laughed out of top
+editorial offices over used sedans.
+
+32
+00:01:31,267 --> 00:01:34,727
+Instead of quitting, Akerlof tried again,
+and the Quarterly Journal of Economics
+
+33
+00:01:34,747 --> 00:01:38,267
+finally published it in August
+1970 under a playful title:
+
+34
+00:01:38,627 --> 00:01:39,687
+The Market for Lemons.
+
+35
+00:01:39,967 --> 00:01:44,047
+Decades later, that rejected manuscript
+won him the 2001 Nobel Prize alongside
+
+36
+00:01:44,067 --> 00:01:45,987
+Michael Spence and Joseph Stiglitz.
+
+37
+00:01:46,007 --> 00:01:48,727
+So why did brilliant editors
+miss such a huge idea?
+
+38
+00:01:49,067 --> 00:01:52,567
+Old textbooks assumed you and a seller
+stare at the exact same facts before shaking
+
+39
+00:01:52,587 --> 00:01:52,867
+hands.
+
+40
+00:01:52,887 --> 00:01:54,607
+Akerlof flipped a vital switch.
+
+41
+00:01:55,107 --> 00:01:58,207
+What happens when the seller knows whether
+a car is a clean peach or a defective
+
+42
+00:01:58,227 --> 00:02:00,567
+lemon, while you're stuck
+guessing from shiny paint?
+
+43
+00:02:00,587 --> 00:02:03,627
+Once information tilts,
+healthy markets can snap shut.
+
+44
+00:02:05,134 --> 00:02:09,154
+Picture a stripped-down used-car
+lot modeled on Akerlof's 1970 proof.
+
+45
+00:02:09,674 --> 00:02:11,854
+Half the cars parked there
+are spotless peaches,
+
+46
+00:02:12,254 --> 00:02:15,674
+and half are hidden lemons worth only
+a fraction as much to their owners.
+
+47
+00:02:16,194 --> 00:02:19,634
+Better yet, suppose you value every
+car higher than its owner does,
+
+48
+00:02:19,894 --> 00:02:22,534
+so mutually profitable deals
+ought to clear the entire lot.
+
+49
+00:02:22,894 --> 00:02:25,814
+In a transparent world, peaches
+trade high and lemons trade cheap.
+
+50
+00:02:26,334 --> 00:02:27,614
+Now blindfold the buyer.
+
+51
+00:02:28,094 --> 00:02:30,354
+You can't tell which hood
+hides a cracked engine block,
+
+52
+00:02:30,634 --> 00:02:32,474
+so you refuse to pay full peach money.
+
+53
+00:02:32,874 --> 00:02:35,254
+Instead, you bid for the average
+car sitting on the asphalt.
+
+54
+00:02:35,874 --> 00:02:37,894
+That midpoint bid poisons the lot.
+
+55
+00:02:38,234 --> 00:02:41,714
+Every lemon owner sprints to grab your
+cash, while peach owners see a lowball offer
+
+56
+00:02:41,734 --> 00:02:42,734
+and drive home.
+
+57
+00:02:43,074 --> 00:02:46,054
+Once the good cars leave, average
+quality on the lot sinks fast.
+
+58
+00:02:46,574 --> 00:02:48,334
+You catch on, so you
+slash your offer lower.
+
+59
+00:02:48,814 --> 00:02:53,534
+In Akerlof's formal model, buyers value
+every car at 1.5 times the seller's floor.
+
+60
+00:02:53,934 --> 00:02:57,794
+Yet at any asking price, your top bid
+still lands at just three-quarters of that
+
+61
+00:02:57,814 --> 00:02:58,554
+price.
+
+62
+00:02:58,574 --> 00:03:01,654
+Good cars vanish, bad cars crowd
+them out, and trade collapses.
+
+63
+00:03:03,534 --> 00:03:06,534
+You can watch that buyer suspicion play
+out across real American depreciation
+
+64
+00:03:06,554 --> 00:03:07,554
+curves.
+
+65
+00:03:07,654 --> 00:03:10,974
+Steer a typical $51,091
+new car past the gate,
+
+66
+00:03:10,994 --> 00:03:14,474
+and resale value drops right away
+before the odometer even turns.
+
+67
+00:03:14,994 --> 00:03:17,934
+Keep it through the first year, and Kelley
+Blue Book and Edmunds track total losses
+
+68
+00:03:17,954 --> 00:03:18,954
+near 20%,
+
+69
+00:03:19,194 --> 00:03:20,894
+well before major mechanical wear begins.
+
+70
+00:03:21,554 --> 00:03:24,674
+Zoom out over a longer ownership stretch,
+and the gap across vehicle classes gets
+
+71
+00:03:24,694 --> 00:03:25,654
+wild.
+
+72
+00:03:25,674 --> 00:03:30,534
+An iSeeCars study tracking over 950,000
+used vehicles sold into 2026 found an
+
+73
+00:03:30,554 --> 00:03:33,254
+average 41.8% drop after half a decade.
+
+74
+00:03:33,674 --> 00:03:34,674
+Not every car falls alike.
+
+75
+00:03:34,994 --> 00:03:37,854
+Instead, pickup trucks held their ground
+best, with hybrids staying nearly as
+
+76
+00:03:37,874 --> 00:03:38,574
+resilient.
+
+77
+00:03:38,594 --> 00:03:39,914
+Now glance at the opposite end of the lot.
+
+78
+00:03:40,394 --> 00:03:43,134
+Electric vehicles dropped
+57.2% over the same span,
+
+79
+00:03:43,474 --> 00:03:45,694
+while the Nissan LEAF fell 63.1%.
+
+80
+00:03:45,714 --> 00:03:49,934
+Why do simple trucks age gently, yet
+luxury SUVs and electric cars plunge so hard?
+
+81
+00:03:50,314 --> 00:03:53,634
+Because buyers worry about hidden battery
+wear and steep electronics repairs they
+
+82
+00:03:53,654 --> 00:03:55,074
+can't verify on a short test drive.
+
+83
+00:03:55,354 --> 00:03:58,254
+So wherever uncertainty widens, you
+demand a deeper discount upfront.
+
+84
+00:03:59,901 --> 00:04:00,441
+Wait a minute.
+
+85
+00:04:00,461 --> 00:04:04,121
+If Akerlof's model predicts total
+collapse, how do millions of used cars still
+
+86
+00:04:04,141 --> 00:04:05,201
+change hands every year?
+
+87
+00:04:05,481 --> 00:04:07,661
+In 1982, economist Eric Bond audited U.S.
+
+88
+00:04:07,681 --> 00:04:09,281
+Census truck records and hit a surprise.
+
+89
+00:04:09,301 --> 00:04:13,121
+Same-age pickups bought used didn't
+actually need more repairs than ones bought new.
+
+90
+00:04:13,501 --> 00:04:14,881
+Bond hadn't broken Akerlof's theory.
+
+91
+00:04:15,281 --> 00:04:17,101
+Instead, look closely
+at where lemons hide.
+
+92
+00:04:17,561 --> 00:04:20,881
+A landmark wholesale auction study caught
+used-car dealers keeping clean cream puffs
+
+93
+00:04:20,901 --> 00:04:23,601
+on their own lots while offloading
+weaker vehicles at auction.
+
+94
+00:04:23,981 --> 00:04:26,721
+Next time you compare a franchised
+showroom against private classifieds,
+
+95
+00:04:26,741 --> 00:04:27,761
+the gap looks even sharper.
+
+96
+00:04:27,781 --> 00:04:32,221
+Swiss researchers tracked 5,333 official
+vehicle inspections and measured that split
+
+97
+00:04:32,241 --> 00:04:33,221
+directly.
+
+98
+00:04:33,241 --> 00:04:36,861
+Only 52.7% of privately sold used
+cars passed completely defect-free,
+
+99
+00:04:36,881 --> 00:04:39,541
+compared with 83.3% of dealer-sold cars.
+
+100
+00:04:39,561 --> 00:04:41,681
+Where sellers can hide flaws
+behind a friendly handshake,
+
+101
+00:04:42,081 --> 00:04:43,081
+lemon risk surges.
+
+102
+00:04:43,301 --> 00:04:46,741
+Yet economist Gregory Lewis analyzed over
+80,000 eBay Motors auctions and proved a
+
+103
+00:04:46,761 --> 00:04:47,721
+sharp fix.
+
+104
+00:04:47,741 --> 00:04:50,701
+Sellers who posted extra detailed photos
+and honest defect notes won noticeably
+
+105
+00:04:50,721 --> 00:04:53,841
+higher bids, because clear evidence
+works like an enforceable promise.
+
+106
+00:04:55,368 --> 00:04:58,888
+That's why Akerlof closed his paper with
+a survival manual for uncertain markets.
+
+107
+00:04:59,268 --> 00:05:02,748
+Real industries escape total collapse by
+building counteracting institutions that
+
+108
+00:05:02,768 --> 00:05:04,328
+push defect risk back onto the seller.
+
+109
+00:05:04,348 --> 00:05:06,368
+Warranties, brand
+reputations, inspections,
+
+110
+00:05:06,828 --> 00:05:08,588
+and strict legal rules
+all fight hidden secrets.
+
+111
+00:05:09,148 --> 00:05:11,768
+Today, you can measure the exact
+market price of killing uncertainty.
+
+112
+00:05:12,388 --> 00:05:15,288
+Automakers inspect late-model trade-ins
+and attach factory Certified Pre-Owned
+
+113
+00:05:15,308 --> 00:05:16,108
+warranties.
+
+114
+00:05:16,128 --> 00:05:19,628
+Americans bought 2.61 million
+certified used vehicles in 2025,
+
+115
+00:05:19,888 --> 00:05:24,208
+willingly paying an average 3.6% premium
+over comparable uncertified cars just to
+
+116
+00:05:24,228 --> 00:05:25,228
+erase lemon fear.
+
+117
+00:05:25,528 --> 00:05:26,828
+That premium buys peace of mind.
+
+118
+00:05:27,148 --> 00:05:28,948
+Independent data networks
+shrink the blindfold too,
+
+119
+00:05:29,188 --> 00:05:30,748
+so sellers can't easily hide a rough past.
+
+120
+00:05:30,768 --> 00:05:35,148
+CARFAX launched in 1984 to fight odometer
+rollbacks and now draws on over 35 billion
+
+121
+00:05:35,168 --> 00:05:37,308
+vehicle records from police
+departments, repair shops,
+
+122
+00:05:37,328 --> 00:05:38,328
+and state registries.
+
+123
+00:05:38,568 --> 00:05:41,748
+In seconds, you can check whether a
+gleaming sedan survived a flood or salvage
+
+124
+00:05:41,768 --> 00:05:42,428
+crash.
+
+125
+00:05:42,448 --> 00:05:44,288
+Lawmakers built a floor
+underneath buyers as well.
+
+126
+00:05:44,628 --> 00:05:47,408
+Congress passed the federal
+Magnuson-Moss Warranty Act in 1975.
+
+127
+00:05:48,068 --> 00:05:51,888
+Then in 1982, Connecticut enacted
+America's first state auto Lemon Law so automakers
+
+128
+00:05:51,908 --> 00:05:53,568
+had to buy back
+chronically defective cars.
+
+129
+00:05:54,108 --> 00:05:55,828
+None of these shields wipes
+out the curb discount,
+
+130
+00:05:56,128 --> 00:05:58,248
+yet together they keep the
+used-car market moving.
+
+131
+00:05:59,801 --> 00:06:01,241
+Once you recognize asymmetric information,
+
+132
+00:06:01,781 --> 00:06:04,741
+you spot the exact same spiral
+far beyond car dealerships.
+
+133
+00:06:05,121 --> 00:06:06,121
+Look at health insurance.
+
+134
+00:06:06,201 --> 00:06:08,601
+When Harvard switched employees
+to a fixed voucher in 1995,
+
+135
+00:06:09,121 --> 00:06:11,981
+healthier workers exited its
+generous plan for cheaper coverage.
+
+136
+00:06:12,001 --> 00:06:16,441
+Economists David Cutler and Sarah Reber
+watched annual premiums jump roughly $1,000
+
+137
+00:06:16,461 --> 00:06:18,581
+the next year as sicker
+members stayed behind.
+
+138
+00:06:19,041 --> 00:06:20,541
+Within three years, that plan collapsed.
+
+139
+00:06:21,281 --> 00:06:22,301
+Banking runs into the same wall.
+
+140
+00:06:22,321 --> 00:06:26,441
+Nobel laureate Joseph Stiglitz and Andrew
+Weiss proved in 1981 that lenders can't
+
+141
+00:06:26,461 --> 00:06:29,561
+just crank interest rates sky-high
+until every borrower gets funded.
+
+142
+00:06:29,981 --> 00:06:32,381
+Raise rates too far, and
+safe borrowers walk away,
+
+143
+00:06:32,601 --> 00:06:34,641
+leaving mostly risky
+applicants likely to default.
+
+144
+00:06:35,081 --> 00:06:36,541
+So banks ration credit instead.
+
+145
+00:06:37,101 --> 00:06:39,281
+Return policies, credit
+bureaus, factory warranties,
+
+146
+00:06:39,901 --> 00:06:42,761
+and college diplomas all exist for
+the exact same practical reason.
+
+147
+00:06:43,201 --> 00:06:46,361
+They bridge the costly gap between what
+one side knows and what the other side
+
+148
+00:06:46,381 --> 00:06:47,101
+fears.
+
+149
+00:06:47,121 --> 00:06:50,621
+You aren't really paying for worn rubber
+when you roll a spotless new car off a
+
+150
+00:06:50,641 --> 00:06:51,481
+showroom lot.
+
+151
+00:06:51,501 --> 00:06:56,401
+That instant $5,100 haircut is simply the
+toll you pay for becoming a stranger in a
+
+152
+00:06:56,421 --> 00:06:57,421
+market built on trust.
