@@ -4069,6 +4069,15 @@
         },
         "topBottleneck": "stills_qa (32.4m incl. ch05 diorama alignment + Gate B R1 88->R2 96/100) & script_vo (27.7m incl. Pixabay 429 cooldown + vault raw hydration + 9/9 zero-resynth 4-wide Puck VO).",
         "upgradeApplied": "Eliminated Windows npx tsc 15m hang via direct node --max-old-space-size=8192 tsc (~1m); promoted AsymmetricLemonCollapseBoard.tsx (Gate B R2 96/100 PROMOTE) pre-dispatch to src/components/nbe/ (+ 3 cutouts hoisted to public/media/nbe/); hydrated cached vault raw B-roll on Pixabay 429 to ship 16 screened daylight clips (22.62 MB) with 0 foreign signs; cleared Gate A R1 (92/100), Gate S R2 (95/100, 9/9 zero-resynth Puck), Gate B R2 (96/100)."
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 22.62,
+        "archiveMb": 22.6,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep33",
+        "archiveSha256": "904285958bd9e27dee6c7fc181be6ce1e8fc84745f1f0bf3d014d88675de897b",
+        "archivedUtc": "2026-12-30T07:50:32Z"
       }
     }
   ],
