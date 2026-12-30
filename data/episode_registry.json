@@ -3944,7 +3944,133 @@
         "archiveSha256": "9940bbac81ad589e34b66493807038c552420a6c59c8f3e822839bccff8bf7a9",
         "archivedUtc": "2026-12-30T05:57:52Z"
       }
+    },
+    {
+      "id": "ep33",
+      "status": "completed",
+      "title": "Drive a New Car 10 Feet and Lose $5,100",
+      "evidenceTrack": "Track 3",
+      "primaryFiling": "George A. Akerlof (1970, QJE 84(3), pp. 488-500) + KBB/Cox Auto Nov 2026 ATP ($51,091) + iSeeCars 2026 (>950K vehicles) + Emons & Sheldon (2009) + Lewis (2011, AER)",
+      "pillar": "Economic Thought Experiments",
+      "ticker": null,
+      "thumbnailFile": "Ep33_Thumb_A.png",
+      "openingArchetype": "CounterintuitiveNumberReveal",
+      "thumbnailArchetype": "SurrealMaterialTransform",
+      "bgPalette": "WARM_CREAM",
+      "layoutGeometry": "Z-Depth Breakthrough",
+      "bgmActs": [
+        "bgm_nbe_market_b.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52703996952",
+      "distinctiveEntities": [
+        "George Akerlof (1970 QJE)",
+        "Michael Spence",
+        "Joseph Stiglitz",
+        "Kelley Blue Book ($51,091)",
+        "Edmunds",
+        "CARFAX",
+        "iSeeCars 2026 (>950K cars)",
+        "Eric Bond (1982 AER)",
+        "David Genesove (1993 JPE)",
+        "Emons & Sheldon (2009)",
+        "Gregory Lewis (2011 AER)",
+        "Magnuson-Moss Warranty Act (1975)",
+        "Connecticut Lemon Law (1982)",
+        "Cutler & Reber (1998 QJE)",
+        "Stiglitz & Weiss (1981 AER)"
+      ],
+      "durationSec16x9": 421.01,
+      "verticalPack": {
+        "files": [
+          "Ep33_Short1_9x16.mp4",
+          "Ep33_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          43.91,
+          47.71
+        ],
+        "metrics": {
+          "lufs": [
+            -14.4,
+            -14.5
+          ],
+          "truePeak": [
+            -4.3,
+            -4.0
+          ],
+          "brollCoverageAvg": 49.1
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "rounds": 1,
+          "verdict": "PASS",
+          "score": 92,
+          "winner": "OptA (WARM_CREAM / Z-Depth Breakthrough / Top Massive Solid Banner / LEMON TAX)",
+          "minDeltaE": 71.56
+        },
+        "gateS": {
+          "rounds": 2,
+          "verdict": "PASS",
+          "score": 95,
+          "puckZeroResynth": true,
+          "wpmRange16x9": "191.3-193.0",
+          "wpmRangeShorts": "179.3-179.6"
+        },
+        "gateB": {
+          "rounds": 2,
+          "verdict": "PASS",
+          "score": 96,
+          "rndVerdict": "PROMOTE",
+          "promotedComponent": "AsymmetricLemonCollapseBoard.tsx"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.7,
+        "truePeak16x9": -4.0,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 30.2,
+        "dioramaLumaMin": 231.28
+      },
+      "innovationBet": {
+        "component": "src/components/nbe/AsymmetricLemonCollapseBoard.tsx",
+        "verdict": "PROMOTE",
+        "score": 96,
+        "fit": "Information-asymmetry and adverse-selection episodes (used cars, health insurance death spirals, credit rationing, warranties, hiring credentials)"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.4",
+        "startedUtc": "2026-12-30T06:01:49Z",
+        "dispatchedUtc": "2026-12-30T07:33:39Z",
+        "completedUtc": "2026-12-30T07:49:38Z",
+        "totalCycleMinutes": 107.8,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 107.8,
+        "preProdMinutes": 91.8,
+        "cloudRenderMinutes": 10.5,
+        "proofQaMinutes": 3.7,
+        "deltaVsPrevMinutes": 7.8,
+        "tempoMedianPct": null,
+        "lufs": -14.7,
+        "truePeak": -4.0,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 1.7,
+          "sec_research": 13.4,
+          "script_vo": 27.7,
+          "tsx": 16.6,
+          "stills_qa": 32.4,
+          "qa_handoff": 3.7,
+          "cloudRender": 10.5
+        },
+        "topBottleneck": "stills_qa (32.4m incl. ch05 diorama alignment + Gate B R1 88->R2 96/100) & script_vo (27.7m incl. Pixabay 429 cooldown + vault raw hydration + 9/9 zero-resynth 4-wide Puck VO).",
+        "upgradeApplied": "Eliminated Windows npx tsc 15m hang via direct node --max-old-space-size=8192 tsc (~1m); promoted AsymmetricLemonCollapseBoard.tsx (Gate B R2 96/100 PROMOTE) pre-dispatch to src/components/nbe/ (+ 3 cutouts hoisted to public/media/nbe/); hydrated cached vault raw B-roll on Pixabay 429 to ship 16 screened daylight clips (22.62 MB) with 0 foreign signs; cleared Gate A R1 (92/100), Gate S R2 (95/100, 9/9 zero-resynth Puck), Gate B R2 (96/100)."
+      }
     }
   ],
-  "updatedUtc": "2026-12-30T05:56:39Z"
+  "updatedUtc": "2026-12-30T07:49:38Z"
 }
