@@ -3816,7 +3816,126 @@
         "archiveSha256": "fa17e2381007066d6358d9522e10b7261da49f522eb1a8a6bbe9c55c17302a3a",
         "archivedUtc": "2026-12-30T04:15:20Z"
       }
+    },
+    {
+      "id": "ep32",
+      "status": "completed",
+      "title": "Domino's Makes 60% of Revenue From Dough",
+      "evidenceTrack": "Track 1",
+      "primaryFiling": "DPZ FY2025 Form 10-K (FY ended 2025-12-28, filed 2026-02-23, Accession 0001193125-26-062321) + PZZA FY25 10-K + YUM FY25 10-K",
+      "pillar": "Company Forensics",
+      "ticker": "DPZ",
+      "thumbnailFile": "Ep32_Thumb_A.png",
+      "openingArchetype": "PriceTagParadoxSplit",
+      "thumbnailArchetype": "SurrealMaterialTransform",
+      "bgPalette": "EMERALD",
+      "layoutGeometry": "Macro Edge-to-Edge",
+      "bgmActs": [
+        "bgm_nbe_forensic_a.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52688381996",
+      "distinctiveEntities": [
+        "Domino's Pizza",
+        "DPZ",
+        "Papa John's",
+        "PZZA",
+        "Pizza Hut",
+        "Yum! Brands",
+        "RSCS",
+        "McLane",
+        "CME"
+      ],
+      "durationSec16x9": 439.01,
+      "verticalPack": {
+        "files": [
+          "Ep32_Short1_9x16.mp4",
+          "Ep32_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          48.61,
+          47.01
+        ],
+        "metrics": {
+          "lufs": [
+            -14.5,
+            -14.5
+          ],
+          "truePeak": [
+            -4.3,
+            -4.4
+          ],
+          "brollCoverageAvg": 47.54
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "rounds": 1,
+          "score": 91,
+          "winner": "OptB (EMERALD / Macro Edge-to-Edge / Side Asymmetric Print Stack / NOT PIZZA)",
+          "verdict": "PASS"
+        },
+        "gateS": {
+          "rounds": 2,
+          "score": 95,
+          "verdict": "PASS",
+          "puckCalls": 10,
+          "wpmSpread": 0.2
+        },
+        "gateB": {
+          "rounds": 2,
+          "score": 97,
+          "verdict": "PASS",
+          "rndVerdict": "PROMOTE (CaptiveSupplyChainBoard) / EPISODE_ONLY (DoughCommissaryDiorama)"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.5,
+        "truePeak16x9": -4.0,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 30.28,
+        "dioramaLumaMin": 233.18
+      },
+      "innovationBet": {
+        "name": "CaptiveSupplyChainBoard",
+        "promotedPath": "src/components/nbe/CaptiveSupplyChainBoard.tsx",
+        "dioramaName": "DoughCommissaryDiorama",
+        "dioramaStatus": "EPISODE_ONLY",
+        "gateBScore": 97,
+        "verdict": "PROMOTE"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.4",
+        "startedUtc": "2026-12-30T04:16:36Z",
+        "dispatchedUtc": "2026-12-30T05:39:08Z",
+        "completedUtc": "2026-12-30T05:56:39Z",
+        "totalCycleMinutes": 100.0,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 100.0,
+        "preProdMinutes": 82.5,
+        "cloudRenderMinutes": 10.6,
+        "proofQaMinutes": 3.1,
+        "deltaVsPrevMinutes": 5.9,
+        "tempoMedianPct": null,
+        "lufs": -14.5,
+        "truePeak": -4.0,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 0.9,
+          "sec_research": 12.8,
+          "script_vo": 15.9,
+          "tsx": 11.1,
+          "stills_qa": 41.9,
+          "qa_handoff": 3.1,
+          "cloudRender": 10.6
+        },
+        "topBottleneck": "stills_qa (41.9m incl. 15m Windows npx tsc hang before switching to direct node tsc 1m09s + Gate B R1 73->R2 97/100 batch fix) & script_vo (15.9m incl. Gate S R1->R2 95/100 + 4-wide Puck TTS 3m17s + 1 targeted ch04 re-synth).",
+        "upgradeApplied": "Promoted CaptiveSupplyChainBoard (Gate B R2 97/100 TIED ALL-TIME RECORD) pre-dispatch to src/components/nbe/ (+ pizza_box_cutout.png & dough_ball_cutout.png hoisted to public/media/nbe/), updated HeroMetricCard default startFrame=-12 globally in EpisodeEditorialKit.tsx, locked Ch05 DoughCommissaryDiorama strictly to 1 continuous B2 beat (453f, luma 233.18-235.83), and cleared Gate A R1 (91/100) + Gate S R2 (95/100) + Gate B R2 (97/100)."
+      }
     }
   ],
-  "updatedUtc": "2026-12-30T04:14:05Z"
+  "updatedUtc": "2026-12-30T05:56:39Z"
 }
