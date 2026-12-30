@@ -267,7 +267,7 @@ export const HeroMetricCard: React.FC<HeroMetricCardProps> = ({
   children,
   sub,
   accent = "light",
-  startFrame = 0,
+  startFrame = -12,
   width = 470,
 }) => {
   const frame = useCurrentFrame();

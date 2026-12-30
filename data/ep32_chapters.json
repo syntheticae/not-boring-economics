@@ -1,0 +1,86 @@
+{
+  "episode": "ep32",
+  "title": "Domino's Makes 60% of Revenue From Dough",
+  "thumbnail": "media/ep32/Ep32_Thumb_A.png",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "EBITDA": "ee bit dah",
+    "CME": "C M E",
+    "RSCS": "R S C S",
+    "Ypsilanti": "ip sih lan tee",
+    "DomiNick's": "Dom eh Nicks",
+    "Papa John's": "Papa Johns",
+    "Pizza Hut's": "Pizza Huts",
+    "Yum!": "Yum",
+    "$2.99 billion": "two point nine nine billion dollars",
+    "$4.94 billion": "four point nine four billion dollars",
+    "$1.02 billion": "one point zero two billion dollars",
+    "$20.13 billion": "twenty point one three billion dollars"
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "compId": "Ep32Ch01DoughParadoxHook",
+      "title": "Why Domino's Bills 60% of Revenue Before Baking a Pie",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "parts": [
+        "[[BEAT:pizza_box_paradox]] You pay your local Domino's for a hot pie, yet corporate still takes over 60% of its revenue shipping raw dough, cheese, and cardboard boxes. Look past the pepperoni. Check the company's latest annual filing with federal regulators, and you'll spot a logistics giant disguised as a restaurant. Out of $4.94 billion in total revenue, $2.99 billion flowed straight from its wholesale supply chain. [[BEAT:franchise_scale_gap]] Almost none of that food ever gets baked by corporate staff. Across 22,142 global locations, independent owners run nearly the entire brand. Headquarters operates just 262 company stores in America. You don't hand your cash to corporate at the counter. Instead, you pay a local franchise owner, and across North America, that owner buys pallets of fresh dough and mozzarella straight from headquarters. [[BEAT:voluntary_twist_tease]] That setup hides two sharper surprises inside the accounting ledger. First, corporate doesn't even legally force American store owners to buy its food, yet almost everyone does anyway. Second, that massive freight division isn't where Domino's makes most of its profit. [[BEAT:audit_opening_promise]] So why would a global pizza brand pour tens of millions in capital each year into dough factories and supply logistics for thin margins? Because that supply chain is the lock guarding fast food's cleanest royalty engine. Let's open the books."
+      ]
+    },
+    {
+      "id": "ch02",
+      "compId": "Ep32Ch02OriginOfTheCommissary",
+      "title": "How a 1968 Fire Built a 30-Center Dough Network",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "parts": [
+        "[[BEAT:ypsilanti_origin]] You can trace this logistics machine back to a tiny shop in Michigan. Domino's annual filing records that the chain started in 1960, adopted the Domino's Pizza name in 1965, and opened its first franchise right after. Historical accounts add that brothers Tom and James Monaghan bought a shop called DomiNick's in Ypsilanti before James traded his stake for a used Volkswagen Beetle. [[BEAT:commissary_fire_pivot]] Then disaster forced a smarter blueprint. In 1968, historical records describe a fire wiping out headquarters alongside the company's first supply commissary. Rather than letting every new store mix flour in cramped back rooms, Domino's doubled down on centralized regional dough hubs. That choice changed store economics forever. [[BEAT:kitchen_footprint_cut]] Walk into your neighborhood Domino's today, and the layout looks shockingly tight. Because fresh dough balls arrive pre-mixed in trays, franchisees don't need giant industrial mixers, huge dry-storage rooms, or extra morning prep shifts. Smaller storefronts mean lower commercial rent, so owners can push carryout orders out the door faster. [[BEAT:thirty_center_footprint]] Over the decades, that local bakery workaround scaled into an industrial freight grid. According to Domino's latest filing, corporate now runs 30 supply centers across the U.S. and Canada, backed by over 1,100 leased trucks and trailers. You see a pizza shop on the corner, yet behind it sits a wholesale food distributor."
+      ]
+    },
+    {
+      "id": "ch03",
+      "compId": "Ep32Ch03RevenueMixVsProfit",
+      "title": "The Profit Inversion: 60% of Revenue, 27% of Income",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "parts": [
+        "[[BEAT:revenue_stack_audit]] Now stack Domino's audited revenue streams side by side, and the business splits into two very different worlds. Supply chain dominates the top line at 60.5% of total revenue. U.S. and international franchise royalties bring in a much smaller slice, while company stores and a zero-profit national ad fund round out the rest. [[BEAT:profit_inversion_board]] Flip to the segment profit footnote, though, and that picture turns upside down. Shipping dough, cheese, and boxes is heavy, low-margin work, earning an 11.5% gross margin. That sprawling wholesale network delivered $320.1 million in segment income, or just 27% of total segment earnings. [[BEAT:royalty_cash_engine]] Meanwhile, franchise royalties carry zero cost of sales on the income statement. Combined domestic and foreign royalties totaled roughly $1.02 billion, yet delivered nearly 72% of Domino's gross profit excluding pass-through ads. International franchising alone ran an extraordinary 85.2% segment margin. [[BEAT:why_keep_the_trucks]] Look at the paradox staring right back at you. Corporate could boost its headline profit percentage overnight by spinning off its trucks and dough factories. Most Wall Street playbooks would urge executives to do it. Yet Domino's refuses to let go of the dough."
+      ]
+    },
+    {
+      "id": "ch04",
+      "compId": "Ep32Ch04FiftyFiftyRebateTrap",
+      "title": "Why 99.5% of Franchisees Buy Corporate Dough Voluntarily",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "parts": [
+        "[[BEAT:voluntary_buying_shock]] Ask yourself how Domino's keeps thousands of independent store owners buying from corporate without a legal mandate. Under Domino's U.S. franchise contracts, owners stay free to source approved ingredients elsewhere. Yet the annual filing confirms over 7,800 of its North American stores still buy from corporate centers, crossing 99.5% participation. [[BEAT:fifty_fifty_rebate]] The hook is a clever profit-sharing contract. When a U.S. or Canadian franchisee agrees to buy all of its food from Domino's, corporate hands back 50% of its pre-tax supply chain profits to participating stores. In the latest fiscal year, those rebates reached $193 million, rising sharply from $138.7 million a couple years earlier. [[BEAT:store_dividend_math]] Spread that pool across franchised North American stores, and the average location pockets roughly $25,500 a year in rebate checks. That math flips owner psychology overnight. When you run a store, corporate's dough truck stops feeling like a greedy middleman tax and starts working like your own bulk-buying co-op. [[BEAT:cheese_formula_shield]] Better still, Domino's shields its own ledger from volatile dairy markets. Mozzarella cheese is the biggest food cost in every box, so corporate prices cheese off the CME cheddar block benchmark plus a fixed dollar markup. Even when dairy prices swing wildly, headquarters protects its dollar profit per pound."
+      ]
+    },
+    {
+      "id": "ch05",
+      "compId": "Ep32Ch05DoughCommissaryDiorama",
+      "title": "Inside the Dough Loop: Trucks, Rebates, and Pure Royalties",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "parts": [
+        "[[BEAT:capex_steel_floor]] Step inside the supply chain network and watch how physical steel feeds the royalty ledger. Running dough factories isn't cheap, so corporate absorbs the heavy lifting itself. Supply chain took $57.4 million in capital spending, or 85% of segment investment across mixers, centers, and supply logistics. [[BEAT:commissary_diorama_3d]] Now trace every dollar around this loop. Regional centers mix fresh dough balls into trays and roll trucks straight to franchised ovens. Half the pre-tax center surplus rebounds as year-end rebates, leaving corporate a steady 10.7% segment margin. In return, thriving kitchens mail back clean 5.5% U.S. royalties. [[BEAT:store_ebitda_anchor]] That closed loop keeps franchisees eager to build instead of fighting headquarters. Unaudited investor data estimates the average U.S. franchised store earned $166,000 in EBITDA last year, supporting a 99% renewal rate across the system. You don't walk away from a supplier that helps fund your next storefront. [[BEAT:moat_punchline]] The trucks aren't dead weight dragging down corporate margins. Instead, they're the moat keeping every franchisee stocked, profitable, and opening another shop down the street."
+      ]
+    },
+    {
+      "id": "ch06",
+      "compId": "Ep32Ch06PizzaWarsPeerAudit",
+      "title": "Domino's vs. Papa John's vs. Pizza Hut: Three Supply Bets",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "parts": [
+        "[[BEAT:three_way_setup]] To see how hard this model is to copy, put America's three biggest pizza chains on the same desk. Each brand made a totally different supply-chain bet, and their latest annual filings show sharply different results. [[BEAT:papa_johns_mandate]] Start with Papa John's. Like Domino's, it owns its dough factories, running regional quality control centers that bring in 45.3% of revenue. Unlike Domino's, Papa John's legally requires domestic franchisees to buy corporate dough and sauce. Yet without Domino's store density, and weighed down by company-owned stores and overseas drag, Papa John's finished the year at just a 4.3% consolidated operating margin. [[BEAT:pizza_hut_outsource]] Now swing to the opposite extreme at Pizza Hut. Parent Yum! Brands owns zero dough commissaries, outsourcing U.S. buying to a co-op called RSCS and distributor McLane. On paper, that asset-light setup shines: Pizza Hut posted a 33.6% division operating margin. Yet its operating profit fell sharply, its footprint shrank by 251 net stores, and Yum! launched a strategic review. [[BEAT:dominos_sweet_spot]] Domino's sits right in the sweet spot between both rivals. Its consolidated operating margin sits lower than Pizza Hut's at 19.3%, yet Domino's delivered $954 million in operating income and added 776 net stores worldwide. You can't eat a pretty paper margin if your stores stop growing."
+      ]
+    },
+    {
+      "id": "ch07",
+      "compId": "Ep32Ch07LogisticsEmpireTakeaway",
+      "title": "The Freight Blueprint Hidden Inside a Cardboard Box",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "parts": [
+        "[[BEAT:insider_franchisees]] Pull back and look at who actually runs the ovens inside this machine. Across the United States, just 754 independent owners operate Domino's franchised footprint, averaging roughly nine stores apiece. Almost all of them started inside a shop answering phones or delivering pies, so corporate isn't managing passive Wall Street investors. [[BEAT:cash_flow_machine]] Because headquarters shares supply chain scale and keeps store labor lean, those longtime operators keep reinvesting. Global retail sales topped $20.13 billion last year, with over 85% of U.S. orders arriving digitally. Corporate turned that steady volume into $671.5 million in free cash flow while carrying the heavy dough hubs on its own balance sheet. [[BEAT:two_engine_lesson]] That's the real lesson hiding inside Domino's annual filing. You don't have to maximize margin on every division to build an unstoppable franchise. Instead, you can deliberately run a boring wholesale freight grid at modest margins, split the surplus with your partners, and let your royalty stream compound untouched. [[BEAT:final_box_callback]] Next time a hot cardboard box lands on your doorstep, remember what you're really holding. The pizza is just the storefront for a wholesale dough and ingredients empire pulling in $2.99 billion a year."
+      ]
+    }
+  ]
+}

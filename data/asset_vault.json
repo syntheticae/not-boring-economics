@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-30T03:50:58Z",
+  "updatedUtc": "2026-12-30T05:35:28Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -586,6 +586,20 @@
         "ep31",
         "roughjs",
         "compact_9x16"
+      ]
+    },
+    {
+      "path": "src/components/nbe/CaptiveSupplyChainBoard.tsx",
+      "episode": "ep32",
+      "verdict": "PROMOTE (Gate B 97/100)",
+      "tags": [
+        "pizza",
+        "dough",
+        "supply-chain",
+        "franchise",
+        "commissary",
+        "royalty",
+        "profit-sharing"
       ]
     }
   ],
@@ -1676,6 +1690,24 @@
         "ep31"
       ],
       "source": "ep31_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/pizza_box_cutout.png",
+      "tags": [
+        "pizza",
+        "box",
+        "ep32"
+      ],
+      "source": "ep32_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/dough_ball_cutout.png",
+      "tags": [
+        "dough",
+        "ball",
+        "ep32"
+      ],
+      "source": "ep32_magenta_keyed"
     }
   ],
   "archivedBrollVaults": [

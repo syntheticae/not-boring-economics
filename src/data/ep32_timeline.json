@@ -1,0 +1,7858 @@
+{
+  "episode": "ep32",
+  "title": "Domino's Makes 60% of Revenue From Dough",
+  "thumbnail": "media/ep32/Ep32_Thumb_A.png",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "fps": 30,
+  "bgmMode": "master",
+  "totalFrames": 13167,
+  "totalDurationSec": 438.9,
+  "chapters": [
+    {
+      "id": "ch01",
+      "compId": "Ep32Ch01DoughParadoxHook",
+      "title": "Why Domino's Bills 60% of Revenue Before Baking a Pie",
+      "voSrc": "audio/ep32/full/ep32_ch01_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "voDurationSec": 65.429,
+      "wpm": 191.7,
+      "durationFrames": 1999,
+      "durationSec": 66.633,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.42,
+      "startSecInMaster": 0.0,
+      "silenceDipsSec": [],
+      "beats": [
+        {
+          "id": "b01_pizza_box_paradox",
+          "role": "pizza_box_paradox",
+          "startFrame": 0,
+          "endFrame": 653,
+          "durationFrames": 653,
+          "subBeats": [
+            {
+              "id": "b01_pizza_box_paradox_s01",
+              "startFrame": 0,
+              "durationFrames": 109
+            },
+            {
+              "id": "b01_pizza_box_paradox_s02",
+              "startFrame": 109,
+              "durationFrames": 126
+            },
+            {
+              "id": "b01_pizza_box_paradox_s03",
+              "startFrame": 235,
+              "durationFrames": 128
+            },
+            {
+              "id": "b01_pizza_box_paradox_s04",
+              "startFrame": 363,
+              "durationFrames": 85
+            },
+            {
+              "id": "b01_pizza_box_paradox_s05",
+              "startFrame": 448,
+              "durationFrames": 82
+            },
+            {
+              "id": "b01_pizza_box_paradox_s06",
+              "startFrame": 530,
+              "durationFrames": 123
+            }
+          ]
+        },
+        {
+          "id": "b02_franchise_scale_gap",
+          "role": "franchise_scale_gap",
+          "startFrame": 653,
+          "endFrame": 1262,
+          "durationFrames": 609,
+          "subBeats": [
+            {
+              "id": "b02_franchise_scale_gap_s01",
+              "startFrame": 0,
+              "durationFrames": 102
+            },
+            {
+              "id": "b02_franchise_scale_gap_s02",
+              "startFrame": 102,
+              "durationFrames": 119
+            },
+            {
+              "id": "b02_franchise_scale_gap_s03",
+              "startFrame": 221,
+              "durationFrames": 98
+            },
+            {
+              "id": "b02_franchise_scale_gap_s04",
+              "startFrame": 319,
+              "durationFrames": 83
+            },
+            {
+              "id": "b02_franchise_scale_gap_s05",
+              "startFrame": 402,
+              "durationFrames": 83
+            },
+            {
+              "id": "b02_franchise_scale_gap_s06",
+              "startFrame": 485,
+              "durationFrames": 124
+            }
+          ]
+        },
+        {
+          "id": "b03_voluntary_twist_tease",
+          "role": "voluntary_twist_tease",
+          "startFrame": 1262,
+          "endFrame": 1622,
+          "durationFrames": 360,
+          "subBeats": [
+            {
+              "id": "b03_voluntary_twist_tease_s01",
+              "startFrame": 0,
+              "durationFrames": 101
+            },
+            {
+              "id": "b03_voluntary_twist_tease_s02",
+              "startFrame": 101,
+              "durationFrames": 139
+            },
+            {
+              "id": "b03_voluntary_twist_tease_s03",
+              "startFrame": 240,
+              "durationFrames": 120
+            }
+          ]
+        },
+        {
+          "id": "b04_audit_opening_promise",
+          "role": "audit_opening_promise",
+          "startFrame": 1622,
+          "endFrame": 1999,
+          "durationFrames": 377,
+          "subBeats": [
+            {
+              "id": "b04_audit_opening_promise_s01",
+              "startFrame": 0,
+              "durationFrames": 94
+            },
+            {
+              "id": "b04_audit_opening_promise_s02",
+              "startFrame": 94,
+              "durationFrames": 88
+            },
+            {
+              "id": "b04_audit_opening_promise_s03",
+              "startFrame": 182,
+              "durationFrames": 101
+            },
+            {
+              "id": "b04_audit_opening_promise_s04",
+              "startFrame": 283,
+              "durationFrames": 94
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "You",
+          "startSec": 0.0,
+          "endSec": 0.1
+        },
+        {
+          "word": "pay",
+          "startSec": 0.1,
+          "endSec": 0.28
+        },
+        {
+          "word": "your",
+          "startSec": 0.28,
+          "endSec": 0.42
+        },
+        {
+          "word": "local",
+          "startSec": 0.42,
+          "endSec": 0.58
+        },
+        {
+          "word": "Domino's",
+          "startSec": 0.58,
+          "endSec": 1.26
+        },
+        {
+          "word": "for",
+          "startSec": 1.26,
+          "endSec": 1.42
+        },
+        {
+          "word": "a",
+          "startSec": 1.42,
+          "endSec": 1.54
+        },
+        {
+          "word": "hot",
+          "startSec": 1.54,
+          "endSec": 1.7
+        },
+        {
+          "word": "pie,",
+          "startSec": 1.7,
+          "endSec": 2.0
+        },
+        {
+          "word": "yet",
+          "startSec": 2.42,
+          "endSec": 2.48
+        },
+        {
+          "word": "corporate",
+          "startSec": 2.48,
+          "endSec": 2.66
+        },
+        {
+          "word": "still",
+          "startSec": 2.66,
+          "endSec": 3.08
+        },
+        {
+          "word": "takes",
+          "startSec": 3.08,
+          "endSec": 3.34
+        },
+        {
+          "word": "over",
+          "startSec": 3.34,
+          "endSec": 3.54
+        },
+        {
+          "word": "60%",
+          "startSec": 3.54,
+          "endSec": 3.88
+        },
+        {
+          "word": "of",
+          "startSec": 4.4,
+          "endSec": 4.56
+        },
+        {
+          "word": "its",
+          "startSec": 4.56,
+          "endSec": 4.66
+        },
+        {
+          "word": "revenue",
+          "startSec": 4.66,
+          "endSec": 4.94
+        },
+        {
+          "word": "shipping",
+          "startSec": 5.2,
+          "endSec": 5.48
+        },
+        {
+          "word": "raw",
+          "startSec": 5.48,
+          "endSec": 5.72
+        },
+        {
+          "word": "dough,",
+          "startSec": 5.72,
+          "endSec": 6.04
+        },
+        {
+          "word": "cheese,",
+          "startSec": 6.28,
+          "endSec": 6.46
+        },
+        {
+          "word": "and",
+          "startSec": 6.78,
+          "endSec": 6.82
+        },
+        {
+          "word": "cardboard",
+          "startSec": 6.8,
+          "endSec": 7.24
+        },
+        {
+          "word": "boxes.",
+          "startSec": 7.24,
+          "endSec": 7.84
+        },
+        {
+          "word": "Look",
+          "startSec": 8.38,
+          "endSec": 8.52
+        },
+        {
+          "word": "past",
+          "startSec": 8.52,
+          "endSec": 8.86
+        },
+        {
+          "word": "the",
+          "startSec": 8.86,
+          "endSec": 9.04
+        },
+        {
+          "word": "pepperoni.",
+          "startSec": 9.04,
+          "endSec": 9.44
+        },
+        {
+          "word": "Check",
+          "startSec": 9.7,
+          "endSec": 9.84
+        },
+        {
+          "word": "the",
+          "startSec": 9.84,
+          "endSec": 9.98
+        },
+        {
+          "word": "company's",
+          "startSec": 9.98,
+          "endSec": 10.32
+        },
+        {
+          "word": "latest",
+          "startSec": 10.32,
+          "endSec": 10.9
+        },
+        {
+          "word": "annual",
+          "startSec": 10.9,
+          "endSec": 10.94
+        },
+        {
+          "word": "filing",
+          "startSec": 10.9,
+          "endSec": 11.16
+        },
+        {
+          "word": "with",
+          "startSec": 11.16,
+          "endSec": 11.48
+        },
+        {
+          "word": "federal",
+          "startSec": 11.48,
+          "endSec": 11.68
+        },
+        {
+          "word": "regulators,",
+          "startSec": 11.68,
+          "endSec": 12.1
+        },
+        {
+          "word": "and",
+          "startSec": 12.44,
+          "endSec": 12.48
+        },
+        {
+          "word": "you'll",
+          "startSec": 12.48,
+          "endSec": 12.68
+        },
+        {
+          "word": "spot",
+          "startSec": 12.68,
+          "endSec": 12.88
+        },
+        {
+          "word": "a",
+          "startSec": 12.88,
+          "endSec": 13.0
+        },
+        {
+          "word": "logistics",
+          "startSec": 13.0,
+          "endSec": 13.22
+        },
+        {
+          "word": "giant",
+          "startSec": 13.22,
+          "endSec": 13.72
+        },
+        {
+          "word": "disguised",
+          "startSec": 13.72,
+          "endSec": 14.06
+        },
+        {
+          "word": "as",
+          "startSec": 14.06,
+          "endSec": 14.54
+        },
+        {
+          "word": "a",
+          "startSec": 14.54,
+          "endSec": 14.58
+        },
+        {
+          "word": "restaurant.",
+          "startSec": 14.58,
+          "endSec": 14.94
+        },
+        {
+          "word": "Out",
+          "startSec": 15.36,
+          "endSec": 15.44
+        },
+        {
+          "word": "of",
+          "startSec": 15.44,
+          "endSec": 15.5
+        },
+        {
+          "word": "$4.94",
+          "startSec": 15.5,
+          "endSec": 15.872
+        },
+        {
+          "word": "billion",
+          "startSec": 15.872,
+          "endSec": 16.74
+        },
+        {
+          "word": "in",
+          "startSec": 16.58,
+          "endSec": 17.16
+        },
+        {
+          "word": "total",
+          "startSec": 17.16,
+          "endSec": 17.3
+        },
+        {
+          "word": "revenue,",
+          "startSec": 17.3,
+          "endSec": 17.66
+        },
+        {
+          "word": "$2.99",
+          "startSec": 17.66,
+          "endSec": 18.194
+        },
+        {
+          "word": "billion",
+          "startSec": 18.194,
+          "endSec": 19.44
+        },
+        {
+          "word": "flowed",
+          "startSec": 19.28,
+          "endSec": 19.74
+        },
+        {
+          "word": "straight",
+          "startSec": 19.74,
+          "endSec": 20.1
+        },
+        {
+          "word": "from",
+          "startSec": 20.1,
+          "endSec": 20.34
+        },
+        {
+          "word": "its",
+          "startSec": 20.34,
+          "endSec": 20.46
+        },
+        {
+          "word": "wholesale",
+          "startSec": 20.46,
+          "endSec": 20.66
+        },
+        {
+          "word": "supply",
+          "startSec": 20.66,
+          "endSec": 21.16
+        },
+        {
+          "word": "chain.",
+          "startSec": 21.16,
+          "endSec": 21.5
+        },
+        {
+          "word": "Almost",
+          "startSec": 21.78,
+          "endSec": 21.9
+        },
+        {
+          "word": "none",
+          "startSec": 21.9,
+          "endSec": 22.08
+        },
+        {
+          "word": "of",
+          "startSec": 22.08,
+          "endSec": 22.18
+        },
+        {
+          "word": "that",
+          "startSec": 22.18,
+          "endSec": 22.28
+        },
+        {
+          "word": "food",
+          "startSec": 22.28,
+          "endSec": 22.44
+        },
+        {
+          "word": "ever",
+          "startSec": 22.44,
+          "endSec": 22.66
+        },
+        {
+          "word": "gets",
+          "startSec": 22.66,
+          "endSec": 22.84
+        },
+        {
+          "word": "baked",
+          "startSec": 22.84,
+          "endSec": 23.0
+        },
+        {
+          "word": "by",
+          "startSec": 23.0,
+          "endSec": 23.28
+        },
+        {
+          "word": "corporate",
+          "startSec": 23.28,
+          "endSec": 23.44
+        },
+        {
+          "word": "staff.",
+          "startSec": 23.44,
+          "endSec": 23.8
+        },
+        {
+          "word": "Across",
+          "startSec": 24.2,
+          "endSec": 24.36
+        },
+        {
+          "word": "22,142",
+          "startSec": 24.36,
+          "endSec": 25.72
+        },
+        {
+          "word": "global",
+          "startSec": 25.72,
+          "endSec": 26.22
+        },
+        {
+          "word": "locations,",
+          "startSec": 26.22,
+          "endSec": 26.8
+        },
+        {
+          "word": "independent",
+          "startSec": 27.06,
+          "endSec": 27.28
+        },
+        {
+          "word": "owners",
+          "startSec": 27.28,
+          "endSec": 27.8
+        },
+        {
+          "word": "run",
+          "startSec": 27.8,
+          "endSec": 28.08
+        },
+        {
+          "word": "nearly",
+          "startSec": 28.08,
+          "endSec": 28.3
+        },
+        {
+          "word": "the",
+          "startSec": 28.3,
+          "endSec": 28.52
+        },
+        {
+          "word": "entire",
+          "startSec": 28.52,
+          "endSec": 28.82
+        },
+        {
+          "word": "brand.",
+          "startSec": 28.82,
+          "endSec": 29.12
+        },
+        {
+          "word": "Headquarters",
+          "startSec": 29.12,
+          "endSec": 29.84
+        },
+        {
+          "word": "operates",
+          "startSec": 29.84,
+          "endSec": 30.2
+        },
+        {
+          "word": "just",
+          "startSec": 30.2,
+          "endSec": 30.44
+        },
+        {
+          "word": "262",
+          "startSec": 30.44,
+          "endSec": 30.72
+        },
+        {
+          "word": "company",
+          "startSec": 30.72,
+          "endSec": 31.72
+        },
+        {
+          "word": "stores",
+          "startSec": 31.72,
+          "endSec": 31.96
+        },
+        {
+          "word": "in",
+          "startSec": 31.96,
+          "endSec": 32.2
+        },
+        {
+          "word": "America.",
+          "startSec": 32.2,
+          "endSec": 32.4
+        },
+        {
+          "word": "You",
+          "startSec": 33.02,
+          "endSec": 33.16
+        },
+        {
+          "word": "don't",
+          "startSec": 33.16,
+          "endSec": 33.3
+        },
+        {
+          "word": "hand",
+          "startSec": 33.3,
+          "endSec": 33.44
+        },
+        {
+          "word": "your",
+          "startSec": 33.44,
+          "endSec": 33.58
+        },
+        {
+          "word": "cash",
+          "startSec": 33.58,
+          "endSec": 33.76
+        },
+        {
+          "word": "to",
+          "startSec": 33.76,
+          "endSec": 33.94
+        },
+        {
+          "word": "corporate",
+          "startSec": 33.94,
+          "endSec": 34.12
+        },
+        {
+          "word": "at",
+          "startSec": 34.12,
+          "endSec": 34.28
+        },
+        {
+          "word": "the",
+          "startSec": 34.28,
+          "endSec": 34.34
+        },
+        {
+          "word": "counter.",
+          "startSec": 34.34,
+          "endSec": 34.54
+        },
+        {
+          "word": "Instead,",
+          "startSec": 34.88,
+          "endSec": 35.16
+        },
+        {
+          "word": "you",
+          "startSec": 35.28,
+          "endSec": 35.42
+        },
+        {
+          "word": "pay",
+          "startSec": 35.42,
+          "endSec": 35.56
+        },
+        {
+          "word": "a",
+          "startSec": 35.56,
+          "endSec": 35.68
+        },
+        {
+          "word": "local",
+          "startSec": 35.68,
+          "endSec": 35.94
+        },
+        {
+          "word": "franchise",
+          "startSec": 35.94,
+          "endSec": 36.26
+        },
+        {
+          "word": "owner,",
+          "startSec": 36.26,
+          "endSec": 36.76
+        },
+        {
+          "word": "and",
+          "startSec": 37.1,
+          "endSec": 37.2
+        },
+        {
+          "word": "across",
+          "startSec": 37.2,
+          "endSec": 37.34
+        },
+        {
+          "word": "North",
+          "startSec": 37.34,
+          "endSec": 37.56
+        },
+        {
+          "word": "America,",
+          "startSec": 37.56,
+          "endSec": 37.92
+        },
+        {
+          "word": "that",
+          "startSec": 38.16,
+          "endSec": 38.22
+        },
+        {
+          "word": "owner",
+          "startSec": 38.22,
+          "endSec": 38.44
+        },
+        {
+          "word": "buys",
+          "startSec": 38.44,
+          "endSec": 38.72
+        },
+        {
+          "word": "pallets",
+          "startSec": 38.72,
+          "endSec": 39.16
+        },
+        {
+          "word": "of",
+          "startSec": 39.16,
+          "endSec": 39.26
+        },
+        {
+          "word": "fresh",
+          "startSec": 39.26,
+          "endSec": 39.46
+        },
+        {
+          "word": "dough",
+          "startSec": 39.46,
+          "endSec": 39.72
+        },
+        {
+          "word": "and",
+          "startSec": 39.72,
+          "endSec": 39.92
+        },
+        {
+          "word": "mozzarella",
+          "startSec": 39.92,
+          "endSec": 40.38
+        },
+        {
+          "word": "straight",
+          "startSec": 40.38,
+          "endSec": 40.96
+        },
+        {
+          "word": "from",
+          "startSec": 40.96,
+          "endSec": 41.26
+        },
+        {
+          "word": "headquarters.",
+          "startSec": 41.26,
+          "endSec": 41.44
+        },
+        {
+          "word": "That",
+          "startSec": 42.06,
+          "endSec": 42.16
+        },
+        {
+          "word": "setup",
+          "startSec": 42.16,
+          "endSec": 42.44
+        },
+        {
+          "word": "hides",
+          "startSec": 42.44,
+          "endSec": 42.6
+        },
+        {
+          "word": "two",
+          "startSec": 42.6,
+          "endSec": 42.92
+        },
+        {
+          "word": "sharper",
+          "startSec": 42.92,
+          "endSec": 43.3
+        },
+        {
+          "word": "surprises",
+          "startSec": 43.3,
+          "endSec": 43.82
+        },
+        {
+          "word": "inside",
+          "startSec": 43.82,
+          "endSec": 44.08
+        },
+        {
+          "word": "the",
+          "startSec": 44.08,
+          "endSec": 44.3
+        },
+        {
+          "word": "accounting",
+          "startSec": 44.3,
+          "endSec": 44.46
+        },
+        {
+          "word": "ledger.",
+          "startSec": 44.46,
+          "endSec": 44.82
+        },
+        {
+          "word": "First,",
+          "startSec": 45.26,
+          "endSec": 45.42
+        },
+        {
+          "word": "corporate",
+          "startSec": 45.58,
+          "endSec": 45.8
+        },
+        {
+          "word": "doesn't",
+          "startSec": 45.8,
+          "endSec": 46.12
+        },
+        {
+          "word": "even",
+          "startSec": 46.12,
+          "endSec": 46.24
+        },
+        {
+          "word": "legally",
+          "startSec": 46.24,
+          "endSec": 46.44
+        },
+        {
+          "word": "force",
+          "startSec": 46.44,
+          "endSec": 46.98
+        },
+        {
+          "word": "American",
+          "startSec": 46.98,
+          "endSec": 47.32
+        },
+        {
+          "word": "store",
+          "startSec": 47.32,
+          "endSec": 47.7
+        },
+        {
+          "word": "owners",
+          "startSec": 47.7,
+          "endSec": 47.98
+        },
+        {
+          "word": "to",
+          "startSec": 47.98,
+          "endSec": 48.16
+        },
+        {
+          "word": "buy",
+          "startSec": 48.16,
+          "endSec": 48.38
+        },
+        {
+          "word": "its",
+          "startSec": 48.38,
+          "endSec": 48.56
+        },
+        {
+          "word": "food,",
+          "startSec": 48.56,
+          "endSec": 48.8
+        },
+        {
+          "word": "yet",
+          "startSec": 49.12,
+          "endSec": 49.16
+        },
+        {
+          "word": "almost",
+          "startSec": 49.14,
+          "endSec": 49.4
+        },
+        {
+          "word": "everyone",
+          "startSec": 49.4,
+          "endSec": 49.62
+        },
+        {
+          "word": "does",
+          "startSec": 49.62,
+          "endSec": 49.86
+        },
+        {
+          "word": "anyway.",
+          "startSec": 49.86,
+          "endSec": 50.08
+        },
+        {
+          "word": "Second,",
+          "startSec": 50.44,
+          "endSec": 50.62
+        },
+        {
+          "word": "that",
+          "startSec": 50.84,
+          "endSec": 50.92
+        },
+        {
+          "word": "massive",
+          "startSec": 50.92,
+          "endSec": 51.22
+        },
+        {
+          "word": "freight",
+          "startSec": 51.22,
+          "endSec": 51.56
+        },
+        {
+          "word": "division",
+          "startSec": 51.56,
+          "endSec": 51.86
+        },
+        {
+          "word": "isn't",
+          "startSec": 51.86,
+          "endSec": 52.38
+        },
+        {
+          "word": "where",
+          "startSec": 52.38,
+          "endSec": 52.54
+        },
+        {
+          "word": "Domino's",
+          "startSec": 52.54,
+          "endSec": 52.96
+        },
+        {
+          "word": "makes",
+          "startSec": 52.96,
+          "endSec": 53.08
+        },
+        {
+          "word": "most",
+          "startSec": 53.08,
+          "endSec": 53.28
+        },
+        {
+          "word": "of",
+          "startSec": 53.28,
+          "endSec": 53.42
+        },
+        {
+          "word": "its",
+          "startSec": 53.42,
+          "endSec": 53.5
+        },
+        {
+          "word": "profit.",
+          "startSec": 53.5,
+          "endSec": 53.82
+        },
+        {
+          "word": "So",
+          "startSec": 54.06,
+          "endSec": 54.2
+        },
+        {
+          "word": "why",
+          "startSec": 54.2,
+          "endSec": 54.38
+        },
+        {
+          "word": "would",
+          "startSec": 54.38,
+          "endSec": 54.5
+        },
+        {
+          "word": "a",
+          "startSec": 54.5,
+          "endSec": 54.58
+        },
+        {
+          "word": "global",
+          "startSec": 54.58,
+          "endSec": 54.72
+        },
+        {
+          "word": "pizza",
+          "startSec": 54.72,
+          "endSec": 55.02
+        },
+        {
+          "word": "brand",
+          "startSec": 55.02,
+          "endSec": 55.3
+        },
+        {
+          "word": "pour",
+          "startSec": 55.3,
+          "endSec": 55.54
+        },
+        {
+          "word": "tens",
+          "startSec": 55.54,
+          "endSec": 55.76
+        },
+        {
+          "word": "of",
+          "startSec": 55.76,
+          "endSec": 56.0
+        },
+        {
+          "word": "millions",
+          "startSec": 56.0,
+          "endSec": 56.18
+        },
+        {
+          "word": "in",
+          "startSec": 56.18,
+          "endSec": 56.44
+        },
+        {
+          "word": "capital",
+          "startSec": 56.44,
+          "endSec": 56.62
+        },
+        {
+          "word": "each",
+          "startSec": 56.62,
+          "endSec": 57.08
+        },
+        {
+          "word": "year",
+          "startSec": 57.08,
+          "endSec": 57.28
+        },
+        {
+          "word": "into",
+          "startSec": 57.28,
+          "endSec": 57.5
+        },
+        {
+          "word": "dough",
+          "startSec": 57.5,
+          "endSec": 57.7
+        },
+        {
+          "word": "factories",
+          "startSec": 57.7,
+          "endSec": 58.12
+        },
+        {
+          "word": "and",
+          "startSec": 58.12,
+          "endSec": 58.52
+        },
+        {
+          "word": "supply",
+          "startSec": 58.52,
+          "endSec": 58.8
+        },
+        {
+          "word": "logistics",
+          "startSec": 58.8,
+          "endSec": 59.2
+        },
+        {
+          "word": "for",
+          "startSec": 59.2,
+          "endSec": 59.62
+        },
+        {
+          "word": "thin",
+          "startSec": 59.62,
+          "endSec": 59.8
+        },
+        {
+          "word": "margins?",
+          "startSec": 59.8,
+          "endSec": 60.12
+        },
+        {
+          "word": "Because",
+          "startSec": 60.72,
+          "endSec": 60.84
+        },
+        {
+          "word": "that",
+          "startSec": 60.84,
+          "endSec": 61.0
+        },
+        {
+          "word": "supply",
+          "startSec": 61.0,
+          "endSec": 61.18
+        },
+        {
+          "word": "chain",
+          "startSec": 61.18,
+          "endSec": 61.64
+        },
+        {
+          "word": "is",
+          "startSec": 61.64,
+          "endSec": 61.76
+        },
+        {
+          "word": "the",
+          "startSec": 61.76,
+          "endSec": 61.86
+        },
+        {
+          "word": "lock",
+          "startSec": 61.86,
+          "endSec": 62.1
+        },
+        {
+          "word": "guarding",
+          "startSec": 62.1,
+          "endSec": 62.44
+        },
+        {
+          "word": "fast",
+          "startSec": 62.44,
+          "endSec": 62.7
+        },
+        {
+          "word": "food's",
+          "startSec": 62.7,
+          "endSec": 63.02
+        },
+        {
+          "word": "cleanest",
+          "startSec": 63.02,
+          "endSec": 63.56
+        },
+        {
+          "word": "royalty",
+          "startSec": 63.56,
+          "endSec": 63.8
+        },
+        {
+          "word": "engine.",
+          "startSec": 63.8,
+          "endSec": 64.18
+        },
+        {
+          "word": "Let's",
+          "startSec": 64.52,
+          "endSec": 64.74
+        },
+        {
+          "word": "open",
+          "startSec": 64.74,
+          "endSec": 64.84
+        },
+        {
+          "word": "the",
+          "startSec": 64.84,
+          "endSec": 65.0
+        },
+        {
+          "word": "books.",
+          "startSec": 65.0,
+          "endSec": 65.1
+        }
+      ]
+    },
+    {
+      "id": "ch02",
+      "compId": "Ep32Ch02OriginOfTheCommissary",
+      "title": "How a 1968 Fire Built a 30-Center Dough Network",
+      "voSrc": "audio/ep32/full/ep32_ch02_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "voDurationSec": 67.005,
+      "wpm": 191.6,
+      "durationFrames": 2047,
+      "durationSec": 68.233,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.24,
+      "startSecInMaster": 66.633,
+      "silenceDipsSec": [],
+      "beats": [
+        {
+          "id": "b01_ypsilanti_origin",
+          "role": "ypsilanti_origin",
+          "startFrame": 0,
+          "endFrame": 596,
+          "durationFrames": 596,
+          "subBeats": [
+            {
+              "id": "b01_ypsilanti_origin_s01",
+              "startFrame": 0,
+              "durationFrames": 94
+            },
+            {
+              "id": "b01_ypsilanti_origin_s02",
+              "startFrame": 94,
+              "durationFrames": 100
+            },
+            {
+              "id": "b01_ypsilanti_origin_s03",
+              "startFrame": 194,
+              "durationFrames": 77
+            },
+            {
+              "id": "b01_ypsilanti_origin_s04",
+              "startFrame": 271,
+              "durationFrames": 126
+            },
+            {
+              "id": "b01_ypsilanti_origin_s05",
+              "startFrame": 397,
+              "durationFrames": 100
+            },
+            {
+              "id": "b01_ypsilanti_origin_s06",
+              "startFrame": 497,
+              "durationFrames": 99
+            }
+          ]
+        },
+        {
+          "id": "b02_commissary_fire_pivot",
+          "role": "commissary_fire_pivot",
+          "startFrame": 596,
+          "endFrame": 1106,
+          "durationFrames": 510,
+          "subBeats": [
+            {
+              "id": "b02_commissary_fire_pivot_s01",
+              "startFrame": 0,
+              "durationFrames": 81
+            },
+            {
+              "id": "b02_commissary_fire_pivot_s02",
+              "startFrame": 81,
+              "durationFrames": 123
+            },
+            {
+              "id": "b02_commissary_fire_pivot_s03",
+              "startFrame": 204,
+              "durationFrames": 134
+            },
+            {
+              "id": "b02_commissary_fire_pivot_s04",
+              "startFrame": 338,
+              "durationFrames": 91
+            },
+            {
+              "id": "b02_commissary_fire_pivot_s05",
+              "startFrame": 429,
+              "durationFrames": 81
+            }
+          ]
+        },
+        {
+          "id": "b03_kitchen_footprint_cut",
+          "role": "kitchen_footprint_cut",
+          "startFrame": 1106,
+          "endFrame": 1571,
+          "durationFrames": 465,
+          "subBeats": [
+            {
+              "id": "b03_kitchen_footprint_cut_s01",
+              "startFrame": 0,
+              "durationFrames": 97
+            },
+            {
+              "id": "b03_kitchen_footprint_cut_s02",
+              "startFrame": 97,
+              "durationFrames": 142
+            },
+            {
+              "id": "b03_kitchen_footprint_cut_s03",
+              "startFrame": 239,
+              "durationFrames": 80
+            },
+            {
+              "id": "b03_kitchen_footprint_cut_s04",
+              "startFrame": 319,
+              "durationFrames": 146
+            }
+          ]
+        },
+        {
+          "id": "b04_thirty_center_footprint",
+          "role": "thirty_center_footprint",
+          "startFrame": 1571,
+          "endFrame": 2047,
+          "durationFrames": 476,
+          "subBeats": [
+            {
+              "id": "b04_thirty_center_footprint_s01",
+              "startFrame": 0,
+              "durationFrames": 106
+            },
+            {
+              "id": "b04_thirty_center_footprint_s02",
+              "startFrame": 106,
+              "durationFrames": 121
+            },
+            {
+              "id": "b04_thirty_center_footprint_s03",
+              "startFrame": 227,
+              "durationFrames": 86
+            },
+            {
+              "id": "b04_thirty_center_footprint_s04",
+              "startFrame": 313,
+              "durationFrames": 75
+            },
+            {
+              "id": "b04_thirty_center_footprint_s05",
+              "startFrame": 388,
+              "durationFrames": 88
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "You",
+          "startSec": 0.0,
+          "endSec": 0.12
+        },
+        {
+          "word": "can",
+          "startSec": 0.12,
+          "endSec": 0.24
+        },
+        {
+          "word": "trace",
+          "startSec": 0.24,
+          "endSec": 0.46
+        },
+        {
+          "word": "this",
+          "startSec": 0.46,
+          "endSec": 0.66
+        },
+        {
+          "word": "logistics",
+          "startSec": 0.66,
+          "endSec": 0.86
+        },
+        {
+          "word": "machine",
+          "startSec": 0.86,
+          "endSec": 1.44
+        },
+        {
+          "word": "back",
+          "startSec": 1.44,
+          "endSec": 1.68
+        },
+        {
+          "word": "to",
+          "startSec": 1.68,
+          "endSec": 1.84
+        },
+        {
+          "word": "a",
+          "startSec": 1.84,
+          "endSec": 1.94
+        },
+        {
+          "word": "tiny",
+          "startSec": 1.94,
+          "endSec": 2.22
+        },
+        {
+          "word": "shop",
+          "startSec": 2.22,
+          "endSec": 2.74
+        },
+        {
+          "word": "in",
+          "startSec": 2.74,
+          "endSec": 2.94
+        },
+        {
+          "word": "Michigan.",
+          "startSec": 2.94,
+          "endSec": 3.12
+        },
+        {
+          "word": "Domino's",
+          "startSec": 3.48,
+          "endSec": 3.84
+        },
+        {
+          "word": "annual",
+          "startSec": 3.84,
+          "endSec": 4.0
+        },
+        {
+          "word": "filing",
+          "startSec": 4.0,
+          "endSec": 4.34
+        },
+        {
+          "word": "records",
+          "startSec": 4.34,
+          "endSec": 4.72
+        },
+        {
+          "word": "that",
+          "startSec": 4.72,
+          "endSec": 5.04
+        },
+        {
+          "word": "the",
+          "startSec": 5.04,
+          "endSec": 5.1
+        },
+        {
+          "word": "chain",
+          "startSec": 5.1,
+          "endSec": 5.34
+        },
+        {
+          "word": "started",
+          "startSec": 5.34,
+          "endSec": 5.6
+        },
+        {
+          "word": "in",
+          "startSec": 5.6,
+          "endSec": 5.88
+        },
+        {
+          "word": "1960,",
+          "startSec": 5.88,
+          "endSec": 6.48
+        },
+        {
+          "word": "adopted",
+          "startSec": 6.48,
+          "endSec": 7.2
+        },
+        {
+          "word": "the",
+          "startSec": 7.2,
+          "endSec": 7.46
+        },
+        {
+          "word": "Domino's",
+          "startSec": 7.46,
+          "endSec": 7.94
+        },
+        {
+          "word": "Pizza",
+          "startSec": 7.94,
+          "endSec": 8.08
+        },
+        {
+          "word": "name",
+          "startSec": 8.08,
+          "endSec": 8.42
+        },
+        {
+          "word": "in",
+          "startSec": 8.42,
+          "endSec": 8.58
+        },
+        {
+          "word": "1965,",
+          "startSec": 8.58,
+          "endSec": 9.02
+        },
+        {
+          "word": "and",
+          "startSec": 9.52,
+          "endSec": 9.8
+        },
+        {
+          "word": "opened",
+          "startSec": 9.8,
+          "endSec": 10.04
+        },
+        {
+          "word": "its",
+          "startSec": 10.04,
+          "endSec": 10.22
+        },
+        {
+          "word": "first",
+          "startSec": 10.22,
+          "endSec": 10.38
+        },
+        {
+          "word": "franchise",
+          "startSec": 10.38,
+          "endSec": 10.74
+        },
+        {
+          "word": "right",
+          "startSec": 10.74,
+          "endSec": 11.1
+        },
+        {
+          "word": "after.",
+          "startSec": 11.1,
+          "endSec": 11.38
+        },
+        {
+          "word": "Historical",
+          "startSec": 11.88,
+          "endSec": 11.92
+        },
+        {
+          "word": "accounts",
+          "startSec": 11.88,
+          "endSec": 12.38
+        },
+        {
+          "word": "add",
+          "startSec": 12.38,
+          "endSec": 12.58
+        },
+        {
+          "word": "that",
+          "startSec": 12.58,
+          "endSec": 12.72
+        },
+        {
+          "word": "brothers",
+          "startSec": 12.72,
+          "endSec": 12.92
+        },
+        {
+          "word": "Tom",
+          "startSec": 12.92,
+          "endSec": 13.2
+        },
+        {
+          "word": "and",
+          "startSec": 13.2,
+          "endSec": 13.42
+        },
+        {
+          "word": "James",
+          "startSec": 13.42,
+          "endSec": 13.58
+        },
+        {
+          "word": "Monaghan",
+          "startSec": 13.58,
+          "endSec": 13.98
+        },
+        {
+          "word": "bought",
+          "startSec": 13.98,
+          "endSec": 14.26
+        },
+        {
+          "word": "a",
+          "startSec": 14.26,
+          "endSec": 14.38
+        },
+        {
+          "word": "shop",
+          "startSec": 14.38,
+          "endSec": 14.66
+        },
+        {
+          "word": "called",
+          "startSec": 14.66,
+          "endSec": 15.1
+        },
+        {
+          "word": "DomiNick's",
+          "startSec": 15.1,
+          "endSec": 15.72
+        },
+        {
+          "word": "in",
+          "startSec": 15.72,
+          "endSec": 15.94
+        },
+        {
+          "word": "Ypsilanti",
+          "startSec": 15.94,
+          "endSec": 16.54
+        },
+        {
+          "word": "before",
+          "startSec": 16.54,
+          "endSec": 17.08
+        },
+        {
+          "word": "James",
+          "startSec": 17.08,
+          "endSec": 17.42
+        },
+        {
+          "word": "traded",
+          "startSec": 17.42,
+          "endSec": 17.86
+        },
+        {
+          "word": "his",
+          "startSec": 17.86,
+          "endSec": 18.02
+        },
+        {
+          "word": "stake",
+          "startSec": 18.02,
+          "endSec": 18.24
+        },
+        {
+          "word": "for",
+          "startSec": 18.24,
+          "endSec": 18.46
+        },
+        {
+          "word": "a",
+          "startSec": 18.46,
+          "endSec": 18.58
+        },
+        {
+          "word": "used",
+          "startSec": 18.58,
+          "endSec": 18.76
+        },
+        {
+          "word": "Volkswagen",
+          "startSec": 18.76,
+          "endSec": 19.18
+        },
+        {
+          "word": "Beetle.",
+          "startSec": 19.18,
+          "endSec": 19.5
+        },
+        {
+          "word": "Then",
+          "startSec": 19.88,
+          "endSec": 19.98
+        },
+        {
+          "word": "disaster",
+          "startSec": 19.98,
+          "endSec": 20.46
+        },
+        {
+          "word": "forced",
+          "startSec": 20.46,
+          "endSec": 20.96
+        },
+        {
+          "word": "a",
+          "startSec": 20.96,
+          "endSec": 21.22
+        },
+        {
+          "word": "smarter",
+          "startSec": 21.22,
+          "endSec": 21.38
+        },
+        {
+          "word": "blueprint.",
+          "startSec": 21.38,
+          "endSec": 21.72
+        },
+        {
+          "word": "In",
+          "startSec": 22.14,
+          "endSec": 22.18
+        },
+        {
+          "word": "1968,",
+          "startSec": 22.16,
+          "endSec": 22.58
+        },
+        {
+          "word": "historical",
+          "startSec": 22.94,
+          "endSec": 23.16
+        },
+        {
+          "word": "records",
+          "startSec": 23.16,
+          "endSec": 23.54
+        },
+        {
+          "word": "describe",
+          "startSec": 23.54,
+          "endSec": 23.9
+        },
+        {
+          "word": "a",
+          "startSec": 23.9,
+          "endSec": 24.12
+        },
+        {
+          "word": "fire",
+          "startSec": 24.12,
+          "endSec": 24.46
+        },
+        {
+          "word": "wiping",
+          "startSec": 24.46,
+          "endSec": 24.96
+        },
+        {
+          "word": "out",
+          "startSec": 24.96,
+          "endSec": 25.32
+        },
+        {
+          "word": "headquarters",
+          "startSec": 25.32,
+          "endSec": 25.76
+        },
+        {
+          "word": "alongside",
+          "startSec": 25.76,
+          "endSec": 26.32
+        },
+        {
+          "word": "the",
+          "startSec": 26.32,
+          "endSec": 26.64
+        },
+        {
+          "word": "company's",
+          "startSec": 26.64,
+          "endSec": 27.02
+        },
+        {
+          "word": "first",
+          "startSec": 27.02,
+          "endSec": 27.16
+        },
+        {
+          "word": "supply",
+          "startSec": 27.16,
+          "endSec": 27.56
+        },
+        {
+          "word": "commissary.",
+          "startSec": 27.56,
+          "endSec": 28.2
+        },
+        {
+          "word": "Rather",
+          "startSec": 28.4,
+          "endSec": 28.56
+        },
+        {
+          "word": "than",
+          "startSec": 28.56,
+          "endSec": 28.78
+        },
+        {
+          "word": "letting",
+          "startSec": 28.78,
+          "endSec": 28.9
+        },
+        {
+          "word": "every",
+          "startSec": 28.9,
+          "endSec": 29.1
+        },
+        {
+          "word": "new",
+          "startSec": 29.1,
+          "endSec": 29.3
+        },
+        {
+          "word": "store",
+          "startSec": 29.3,
+          "endSec": 29.52
+        },
+        {
+          "word": "mix",
+          "startSec": 29.52,
+          "endSec": 29.78
+        },
+        {
+          "word": "flour",
+          "startSec": 29.78,
+          "endSec": 30.1
+        },
+        {
+          "word": "in",
+          "startSec": 30.1,
+          "endSec": 30.36
+        },
+        {
+          "word": "cramped",
+          "startSec": 30.36,
+          "endSec": 30.6
+        },
+        {
+          "word": "back",
+          "startSec": 30.6,
+          "endSec": 30.86
+        },
+        {
+          "word": "rooms,",
+          "startSec": 30.86,
+          "endSec": 31.14
+        },
+        {
+          "word": "Domino's",
+          "startSec": 31.46,
+          "endSec": 31.9
+        },
+        {
+          "word": "doubled",
+          "startSec": 31.9,
+          "endSec": 32.0
+        },
+        {
+          "word": "down",
+          "startSec": 32.0,
+          "endSec": 32.28
+        },
+        {
+          "word": "on",
+          "startSec": 32.28,
+          "endSec": 32.5
+        },
+        {
+          "word": "centralized",
+          "startSec": 32.5,
+          "endSec": 32.8
+        },
+        {
+          "word": "regional",
+          "startSec": 32.8,
+          "endSec": 33.54
+        },
+        {
+          "word": "dough",
+          "startSec": 33.54,
+          "endSec": 33.86
+        },
+        {
+          "word": "hubs.",
+          "startSec": 33.86,
+          "endSec": 34.18
+        },
+        {
+          "word": "That",
+          "startSec": 34.52,
+          "endSec": 34.64
+        },
+        {
+          "word": "choice",
+          "startSec": 34.64,
+          "endSec": 34.9
+        },
+        {
+          "word": "changed",
+          "startSec": 34.9,
+          "endSec": 35.46
+        },
+        {
+          "word": "store",
+          "startSec": 35.46,
+          "endSec": 35.72
+        },
+        {
+          "word": "economics",
+          "startSec": 35.72,
+          "endSec": 35.96
+        },
+        {
+          "word": "forever.",
+          "startSec": 35.96,
+          "endSec": 36.42
+        },
+        {
+          "word": "Walk",
+          "startSec": 36.86,
+          "endSec": 37.0
+        },
+        {
+          "word": "into",
+          "startSec": 37.0,
+          "endSec": 37.18
+        },
+        {
+          "word": "your",
+          "startSec": 37.18,
+          "endSec": 37.34
+        },
+        {
+          "word": "neighborhood",
+          "startSec": 37.34,
+          "endSec": 37.54
+        },
+        {
+          "word": "Domino's",
+          "startSec": 37.54,
+          "endSec": 38.1
+        },
+        {
+          "word": "today,",
+          "startSec": 38.1,
+          "endSec": 38.24
+        },
+        {
+          "word": "and",
+          "startSec": 38.24,
+          "endSec": 38.58
+        },
+        {
+          "word": "the",
+          "startSec": 38.58,
+          "endSec": 38.7
+        },
+        {
+          "word": "layout",
+          "startSec": 38.7,
+          "endSec": 38.96
+        },
+        {
+          "word": "looks",
+          "startSec": 38.96,
+          "endSec": 39.24
+        },
+        {
+          "word": "shockingly",
+          "startSec": 39.24,
+          "endSec": 39.58
+        },
+        {
+          "word": "tight.",
+          "startSec": 39.58,
+          "endSec": 40.1
+        },
+        {
+          "word": "Because",
+          "startSec": 40.1,
+          "endSec": 40.52
+        },
+        {
+          "word": "fresh",
+          "startSec": 40.52,
+          "endSec": 40.72
+        },
+        {
+          "word": "dough",
+          "startSec": 40.72,
+          "endSec": 40.96
+        },
+        {
+          "word": "balls",
+          "startSec": 40.96,
+          "endSec": 41.14
+        },
+        {
+          "word": "arrive",
+          "startSec": 41.14,
+          "endSec": 41.4
+        },
+        {
+          "word": "pre-mixed",
+          "startSec": 41.4,
+          "endSec": 42.04
+        },
+        {
+          "word": "in",
+          "startSec": 42.04,
+          "endSec": 42.2
+        },
+        {
+          "word": "trays,",
+          "startSec": 42.2,
+          "endSec": 42.56
+        },
+        {
+          "word": "franchisees",
+          "startSec": 42.86,
+          "endSec": 43.24
+        },
+        {
+          "word": "don't",
+          "startSec": 43.24,
+          "endSec": 43.5
+        },
+        {
+          "word": "need",
+          "startSec": 43.5,
+          "endSec": 43.6
+        },
+        {
+          "word": "giant",
+          "startSec": 43.6,
+          "endSec": 43.86
+        },
+        {
+          "word": "industrial",
+          "startSec": 43.86,
+          "endSec": 44.22
+        },
+        {
+          "word": "mixers,",
+          "startSec": 44.22,
+          "endSec": 44.84
+        },
+        {
+          "word": "huge",
+          "startSec": 44.98,
+          "endSec": 45.14
+        },
+        {
+          "word": "dry-storage",
+          "startSec": 45.14,
+          "endSec": 45.72
+        },
+        {
+          "word": "rooms,",
+          "startSec": 45.72,
+          "endSec": 46.14
+        },
+        {
+          "word": "or",
+          "startSec": 46.14,
+          "endSec": 46.46
+        },
+        {
+          "word": "extra",
+          "startSec": 46.46,
+          "endSec": 46.72
+        },
+        {
+          "word": "morning",
+          "startSec": 46.72,
+          "endSec": 47.06
+        },
+        {
+          "word": "prep",
+          "startSec": 47.06,
+          "endSec": 47.24
+        },
+        {
+          "word": "shifts.",
+          "startSec": 47.24,
+          "endSec": 47.5
+        },
+        {
+          "word": "Smaller",
+          "startSec": 47.86,
+          "endSec": 48.2
+        },
+        {
+          "word": "storefronts",
+          "startSec": 48.2,
+          "endSec": 48.7
+        },
+        {
+          "word": "mean",
+          "startSec": 48.7,
+          "endSec": 48.78
+        },
+        {
+          "word": "lower",
+          "startSec": 48.78,
+          "endSec": 48.96
+        },
+        {
+          "word": "commercial",
+          "startSec": 48.96,
+          "endSec": 49.2
+        },
+        {
+          "word": "rent,",
+          "startSec": 49.2,
+          "endSec": 49.52
+        },
+        {
+          "word": "so",
+          "startSec": 49.86,
+          "endSec": 49.98
+        },
+        {
+          "word": "owners",
+          "startSec": 49.98,
+          "endSec": 50.22
+        },
+        {
+          "word": "can",
+          "startSec": 50.22,
+          "endSec": 50.42
+        },
+        {
+          "word": "push",
+          "startSec": 50.42,
+          "endSec": 50.6
+        },
+        {
+          "word": "carryout",
+          "startSec": 50.6,
+          "endSec": 50.98
+        },
+        {
+          "word": "orders",
+          "startSec": 50.98,
+          "endSec": 51.18
+        },
+        {
+          "word": "out",
+          "startSec": 51.18,
+          "endSec": 51.44
+        },
+        {
+          "word": "the",
+          "startSec": 51.44,
+          "endSec": 51.56
+        },
+        {
+          "word": "door",
+          "startSec": 51.56,
+          "endSec": 51.68
+        },
+        {
+          "word": "faster.",
+          "startSec": 51.68,
+          "endSec": 52.0
+        },
+        {
+          "word": "Over",
+          "startSec": 52.38,
+          "endSec": 52.44
+        },
+        {
+          "word": "the",
+          "startSec": 52.44,
+          "endSec": 52.56
+        },
+        {
+          "word": "decades,",
+          "startSec": 52.56,
+          "endSec": 52.8
+        },
+        {
+          "word": "that",
+          "startSec": 53.0,
+          "endSec": 53.1
+        },
+        {
+          "word": "local",
+          "startSec": 53.1,
+          "endSec": 53.32
+        },
+        {
+          "word": "bakery",
+          "startSec": 53.32,
+          "endSec": 53.58
+        },
+        {
+          "word": "workaround",
+          "startSec": 53.58,
+          "endSec": 54.16
+        },
+        {
+          "word": "scaled",
+          "startSec": 54.16,
+          "endSec": 54.44
+        },
+        {
+          "word": "into",
+          "startSec": 54.44,
+          "endSec": 54.8
+        },
+        {
+          "word": "an",
+          "startSec": 54.8,
+          "endSec": 54.88
+        },
+        {
+          "word": "industrial",
+          "startSec": 54.88,
+          "endSec": 55.18
+        },
+        {
+          "word": "freight",
+          "startSec": 55.18,
+          "endSec": 55.64
+        },
+        {
+          "word": "grid.",
+          "startSec": 55.64,
+          "endSec": 55.9
+        },
+        {
+          "word": "According",
+          "startSec": 55.9,
+          "endSec": 56.28
+        },
+        {
+          "word": "to",
+          "startSec": 56.28,
+          "endSec": 56.46
+        },
+        {
+          "word": "Domino's",
+          "startSec": 56.46,
+          "endSec": 56.82
+        },
+        {
+          "word": "latest",
+          "startSec": 56.82,
+          "endSec": 57.0
+        },
+        {
+          "word": "filing,",
+          "startSec": 57.0,
+          "endSec": 57.24
+        },
+        {
+          "word": "corporate",
+          "startSec": 57.62,
+          "endSec": 57.74
+        },
+        {
+          "word": "now",
+          "startSec": 57.74,
+          "endSec": 58.0
+        },
+        {
+          "word": "runs",
+          "startSec": 58.0,
+          "endSec": 58.18
+        },
+        {
+          "word": "30",
+          "startSec": 58.18,
+          "endSec": 58.46
+        },
+        {
+          "word": "supply",
+          "startSec": 58.46,
+          "endSec": 58.78
+        },
+        {
+          "word": "centers",
+          "startSec": 58.78,
+          "endSec": 59.22
+        },
+        {
+          "word": "across",
+          "startSec": 59.22,
+          "endSec": 59.52
+        },
+        {
+          "word": "the",
+          "startSec": 59.52,
+          "endSec": 59.76
+        },
+        {
+          "word": "U.S.",
+          "startSec": 59.76,
+          "endSec": 59.94
+        },
+        {
+          "word": "and",
+          "startSec": 59.94,
+          "endSec": 60.06
+        },
+        {
+          "word": "Canada,",
+          "startSec": 60.06,
+          "endSec": 60.34
+        },
+        {
+          "word": "backed",
+          "startSec": 60.6,
+          "endSec": 60.76
+        },
+        {
+          "word": "by",
+          "startSec": 60.76,
+          "endSec": 60.98
+        },
+        {
+          "word": "over",
+          "startSec": 60.98,
+          "endSec": 61.14
+        },
+        {
+          "word": "1,100",
+          "startSec": 61.14,
+          "endSec": 61.556
+        },
+        {
+          "word": "leased",
+          "startSec": 61.556,
+          "endSec": 62.18
+        },
+        {
+          "word": "trucks",
+          "startSec": 62.18,
+          "endSec": 62.38
+        },
+        {
+          "word": "and",
+          "startSec": 62.38,
+          "endSec": 62.58
+        },
+        {
+          "word": "trailers.",
+          "startSec": 62.58,
+          "endSec": 62.8
+        },
+        {
+          "word": "You",
+          "startSec": 63.24,
+          "endSec": 63.28
+        },
+        {
+          "word": "see",
+          "startSec": 63.26,
+          "endSec": 63.44
+        },
+        {
+          "word": "a",
+          "startSec": 63.44,
+          "endSec": 63.52
+        },
+        {
+          "word": "pizza",
+          "startSec": 63.52,
+          "endSec": 63.6
+        },
+        {
+          "word": "shop",
+          "startSec": 63.6,
+          "endSec": 63.92
+        },
+        {
+          "word": "on",
+          "startSec": 63.92,
+          "endSec": 64.04
+        },
+        {
+          "word": "the",
+          "startSec": 64.04,
+          "endSec": 64.12
+        },
+        {
+          "word": "corner,",
+          "startSec": 64.12,
+          "endSec": 64.32
+        },
+        {
+          "word": "yet",
+          "startSec": 64.68,
+          "endSec": 64.82
+        },
+        {
+          "word": "behind",
+          "startSec": 64.82,
+          "endSec": 65.1
+        },
+        {
+          "word": "it",
+          "startSec": 65.1,
+          "endSec": 65.28
+        },
+        {
+          "word": "sits",
+          "startSec": 65.28,
+          "endSec": 65.46
+        },
+        {
+          "word": "a",
+          "startSec": 65.46,
+          "endSec": 65.62
+        },
+        {
+          "word": "wholesale",
+          "startSec": 65.62,
+          "endSec": 65.84
+        },
+        {
+          "word": "food",
+          "startSec": 65.84,
+          "endSec": 66.26
+        },
+        {
+          "word": "distributor.",
+          "startSec": 66.26,
+          "endSec": 66.56
+        }
+      ]
+    },
+    {
+      "id": "ch03",
+      "compId": "Ep32Ch03RevenueMixVsProfit",
+      "title": "The Profit Inversion: 60% of Revenue, 27% of Income",
+      "voSrc": "audio/ep32/full/ep32_ch03_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "voDurationSec": 56.971,
+      "wpm": 191.7,
+      "durationFrames": 1746,
+      "durationSec": 58.2,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.28,
+      "startSecInMaster": 134.867,
+      "silenceDipsSec": [],
+      "beats": [
+        {
+          "id": "b01_revenue_stack_audit",
+          "role": "revenue_stack_audit",
+          "startFrame": 0,
+          "endFrame": 476,
+          "durationFrames": 476,
+          "subBeats": [
+            {
+              "id": "b01_revenue_stack_audit_s01",
+              "startFrame": 0,
+              "durationFrames": 83
+            },
+            {
+              "id": "b01_revenue_stack_audit_s02",
+              "startFrame": 83,
+              "durationFrames": 107
+            },
+            {
+              "id": "b01_revenue_stack_audit_s03",
+              "startFrame": 190,
+              "durationFrames": 89
+            },
+            {
+              "id": "b01_revenue_stack_audit_s04",
+              "startFrame": 279,
+              "durationFrames": 80
+            },
+            {
+              "id": "b01_revenue_stack_audit_s05",
+              "startFrame": 359,
+              "durationFrames": 117
+            }
+          ]
+        },
+        {
+          "id": "b02_profit_inversion_board",
+          "role": "profit_inversion_board",
+          "startFrame": 476,
+          "endFrame": 926,
+          "durationFrames": 450,
+          "subBeats": [
+            {
+              "id": "b02_profit_inversion_board_s01",
+              "startFrame": 0,
+              "durationFrames": 109
+            },
+            {
+              "id": "b02_profit_inversion_board_s02",
+              "startFrame": 109,
+              "durationFrames": 133
+            },
+            {
+              "id": "b02_profit_inversion_board_s03",
+              "startFrame": 242,
+              "durationFrames": 126
+            },
+            {
+              "id": "b02_profit_inversion_board_s04",
+              "startFrame": 368,
+              "durationFrames": 82
+            }
+          ]
+        },
+        {
+          "id": "b03_royalty_cash_engine",
+          "role": "royalty_cash_engine",
+          "startFrame": 926,
+          "endFrame": 1391,
+          "durationFrames": 465,
+          "subBeats": [
+            {
+              "id": "b03_royalty_cash_engine_s01",
+              "startFrame": 0,
+              "durationFrames": 85
+            },
+            {
+              "id": "b03_royalty_cash_engine_s02",
+              "startFrame": 85,
+              "durationFrames": 123
+            },
+            {
+              "id": "b03_royalty_cash_engine_s03",
+              "startFrame": 208,
+              "durationFrames": 118
+            },
+            {
+              "id": "b03_royalty_cash_engine_s04",
+              "startFrame": 326,
+              "durationFrames": 139
+            }
+          ]
+        },
+        {
+          "id": "b04_why_keep_the_trucks",
+          "role": "why_keep_the_trucks",
+          "startFrame": 1391,
+          "endFrame": 1746,
+          "durationFrames": 355,
+          "subBeats": [
+            {
+              "id": "b04_why_keep_the_trucks_s01",
+              "startFrame": 0,
+              "durationFrames": 118
+            },
+            {
+              "id": "b04_why_keep_the_trucks_s02",
+              "startFrame": 118,
+              "durationFrames": 131
+            },
+            {
+              "id": "b04_why_keep_the_trucks_s03",
+              "startFrame": 249,
+              "durationFrames": 106
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Now",
+          "startSec": 0.0,
+          "endSec": 0.14
+        },
+        {
+          "word": "stack",
+          "startSec": 0.14,
+          "endSec": 0.461
+        },
+        {
+          "word": "Domino's",
+          "startSec": 0.461,
+          "endSec": 0.911
+        },
+        {
+          "word": "audited",
+          "startSec": 0.911,
+          "endSec": 1.36
+        },
+        {
+          "word": "revenue",
+          "startSec": 1.36,
+          "endSec": 1.54
+        },
+        {
+          "word": "streams",
+          "startSec": 1.54,
+          "endSec": 1.9
+        },
+        {
+          "word": "side",
+          "startSec": 1.9,
+          "endSec": 2.18
+        },
+        {
+          "word": "by",
+          "startSec": 2.18,
+          "endSec": 2.42
+        },
+        {
+          "word": "side,",
+          "startSec": 2.42,
+          "endSec": 2.76
+        },
+        {
+          "word": "and",
+          "startSec": 2.76,
+          "endSec": 2.94
+        },
+        {
+          "word": "the",
+          "startSec": 2.94,
+          "endSec": 3.02
+        },
+        {
+          "word": "business",
+          "startSec": 3.02,
+          "endSec": 3.22
+        },
+        {
+          "word": "splits",
+          "startSec": 3.22,
+          "endSec": 3.52
+        },
+        {
+          "word": "into",
+          "startSec": 3.52,
+          "endSec": 3.82
+        },
+        {
+          "word": "two",
+          "startSec": 3.82,
+          "endSec": 4.08
+        },
+        {
+          "word": "very",
+          "startSec": 4.08,
+          "endSec": 4.56
+        },
+        {
+          "word": "different",
+          "startSec": 4.56,
+          "endSec": 4.9
+        },
+        {
+          "word": "worlds.",
+          "startSec": 4.9,
+          "endSec": 5.16
+        },
+        {
+          "word": "Supply",
+          "startSec": 5.6,
+          "endSec": 5.72
+        },
+        {
+          "word": "chain",
+          "startSec": 5.72,
+          "endSec": 6.04
+        },
+        {
+          "word": "dominates",
+          "startSec": 6.04,
+          "endSec": 6.28
+        },
+        {
+          "word": "the",
+          "startSec": 6.28,
+          "endSec": 6.64
+        },
+        {
+          "word": "top",
+          "startSec": 6.64,
+          "endSec": 6.76
+        },
+        {
+          "word": "line",
+          "startSec": 6.76,
+          "endSec": 7.02
+        },
+        {
+          "word": "at",
+          "startSec": 7.02,
+          "endSec": 7.2
+        },
+        {
+          "word": "60.5%",
+          "startSec": 7.2,
+          "endSec": 8.24
+        },
+        {
+          "word": "of",
+          "startSec": 8.24,
+          "endSec": 8.34
+        },
+        {
+          "word": "total",
+          "startSec": 8.34,
+          "endSec": 8.52
+        },
+        {
+          "word": "revenue.",
+          "startSec": 8.52,
+          "endSec": 8.88
+        },
+        {
+          "word": "U.S.",
+          "startSec": 9.08,
+          "endSec": 9.3
+        },
+        {
+          "word": "and",
+          "startSec": 9.3,
+          "endSec": 9.5
+        },
+        {
+          "word": "international",
+          "startSec": 9.5,
+          "endSec": 9.7
+        },
+        {
+          "word": "franchise",
+          "startSec": 9.7,
+          "endSec": 10.1
+        },
+        {
+          "word": "royalties",
+          "startSec": 10.1,
+          "endSec": 10.62
+        },
+        {
+          "word": "bring",
+          "startSec": 10.62,
+          "endSec": 10.96
+        },
+        {
+          "word": "in",
+          "startSec": 10.96,
+          "endSec": 11.1
+        },
+        {
+          "word": "a",
+          "startSec": 11.1,
+          "endSec": 11.22
+        },
+        {
+          "word": "much",
+          "startSec": 11.22,
+          "endSec": 11.4
+        },
+        {
+          "word": "smaller",
+          "startSec": 11.4,
+          "endSec": 11.66
+        },
+        {
+          "word": "slice,",
+          "startSec": 11.66,
+          "endSec": 11.96
+        },
+        {
+          "word": "while",
+          "startSec": 12.24,
+          "endSec": 12.34
+        },
+        {
+          "word": "company",
+          "startSec": 12.34,
+          "endSec": 12.64
+        },
+        {
+          "word": "stores",
+          "startSec": 12.64,
+          "endSec": 12.96
+        },
+        {
+          "word": "and",
+          "startSec": 12.96,
+          "endSec": 13.22
+        },
+        {
+          "word": "a",
+          "startSec": 13.22,
+          "endSec": 13.32
+        },
+        {
+          "word": "zero-profit",
+          "startSec": 13.32,
+          "endSec": 13.82
+        },
+        {
+          "word": "national",
+          "startSec": 13.82,
+          "endSec": 14.1
+        },
+        {
+          "word": "ad",
+          "startSec": 14.1,
+          "endSec": 14.46
+        },
+        {
+          "word": "fund",
+          "startSec": 14.46,
+          "endSec": 14.66
+        },
+        {
+          "word": "round",
+          "startSec": 14.66,
+          "endSec": 14.92
+        },
+        {
+          "word": "out",
+          "startSec": 14.92,
+          "endSec": 15.12
+        },
+        {
+          "word": "the",
+          "startSec": 15.12,
+          "endSec": 15.24
+        },
+        {
+          "word": "rest.",
+          "startSec": 15.24,
+          "endSec": 15.4
+        },
+        {
+          "word": "Flip",
+          "startSec": 15.88,
+          "endSec": 15.92
+        },
+        {
+          "word": "to",
+          "startSec": 15.88,
+          "endSec": 16.0
+        },
+        {
+          "word": "the",
+          "startSec": 16.0,
+          "endSec": 16.08
+        },
+        {
+          "word": "segment",
+          "startSec": 16.08,
+          "endSec": 16.3
+        },
+        {
+          "word": "profit",
+          "startSec": 16.3,
+          "endSec": 16.54
+        },
+        {
+          "word": "footnote,",
+          "startSec": 16.54,
+          "endSec": 17.02
+        },
+        {
+          "word": "though,",
+          "startSec": 17.02,
+          "endSec": 17.3
+        },
+        {
+          "word": "and",
+          "startSec": 17.48,
+          "endSec": 17.52
+        },
+        {
+          "word": "that",
+          "startSec": 17.5,
+          "endSec": 17.62
+        },
+        {
+          "word": "picture",
+          "startSec": 17.62,
+          "endSec": 17.86
+        },
+        {
+          "word": "turns",
+          "startSec": 17.86,
+          "endSec": 18.1
+        },
+        {
+          "word": "upside",
+          "startSec": 18.1,
+          "endSec": 18.32
+        },
+        {
+          "word": "down.",
+          "startSec": 18.32,
+          "endSec": 18.86
+        },
+        {
+          "word": "Shipping",
+          "startSec": 19.2,
+          "endSec": 19.3
+        },
+        {
+          "word": "dough,",
+          "startSec": 19.3,
+          "endSec": 19.5
+        },
+        {
+          "word": "cheese,",
+          "startSec": 19.72,
+          "endSec": 19.86
+        },
+        {
+          "word": "and",
+          "startSec": 20.1,
+          "endSec": 20.14
+        },
+        {
+          "word": "boxes",
+          "startSec": 20.12,
+          "endSec": 20.36
+        },
+        {
+          "word": "is",
+          "startSec": 20.36,
+          "endSec": 20.64
+        },
+        {
+          "word": "heavy,",
+          "startSec": 20.64,
+          "endSec": 20.88
+        },
+        {
+          "word": "low-margin",
+          "startSec": 20.88,
+          "endSec": 21.6
+        },
+        {
+          "word": "work,",
+          "startSec": 21.6,
+          "endSec": 21.88
+        },
+        {
+          "word": "earning",
+          "startSec": 22.12,
+          "endSec": 22.3
+        },
+        {
+          "word": "an",
+          "startSec": 22.3,
+          "endSec": 22.46
+        },
+        {
+          "word": "11.5%",
+          "startSec": 22.46,
+          "endSec": 23.42
+        },
+        {
+          "word": "gross",
+          "startSec": 23.42,
+          "endSec": 23.6
+        },
+        {
+          "word": "margin.",
+          "startSec": 23.6,
+          "endSec": 23.92
+        },
+        {
+          "word": "That",
+          "startSec": 24.34,
+          "endSec": 24.38
+        },
+        {
+          "word": "sprawling",
+          "startSec": 24.36,
+          "endSec": 24.62
+        },
+        {
+          "word": "wholesale",
+          "startSec": 24.62,
+          "endSec": 24.94
+        },
+        {
+          "word": "network",
+          "startSec": 24.94,
+          "endSec": 25.24
+        },
+        {
+          "word": "delivered",
+          "startSec": 25.24,
+          "endSec": 25.5
+        },
+        {
+          "word": "$320.1",
+          "startSec": 25.5,
+          "endSec": 26.92
+        },
+        {
+          "word": "million",
+          "startSec": 26.92,
+          "endSec": 27.06
+        },
+        {
+          "word": "in",
+          "startSec": 27.44,
+          "endSec": 27.58
+        },
+        {
+          "word": "segment",
+          "startSec": 27.58,
+          "endSec": 27.76
+        },
+        {
+          "word": "income,",
+          "startSec": 27.76,
+          "endSec": 28.12
+        },
+        {
+          "word": "or",
+          "startSec": 28.12,
+          "endSec": 28.48
+        },
+        {
+          "word": "just",
+          "startSec": 28.48,
+          "endSec": 28.6
+        },
+        {
+          "word": "27%",
+          "startSec": 28.6,
+          "endSec": 28.92
+        },
+        {
+          "word": "of",
+          "startSec": 29.42,
+          "endSec": 29.54
+        },
+        {
+          "word": "total",
+          "startSec": 29.54,
+          "endSec": 29.66
+        },
+        {
+          "word": "segment",
+          "startSec": 29.66,
+          "endSec": 29.98
+        },
+        {
+          "word": "earnings.",
+          "startSec": 29.98,
+          "endSec": 30.18
+        },
+        {
+          "word": "Meanwhile,",
+          "startSec": 30.86,
+          "endSec": 30.9
+        },
+        {
+          "word": "franchise",
+          "startSec": 30.98,
+          "endSec": 31.24
+        },
+        {
+          "word": "royalties",
+          "startSec": 31.24,
+          "endSec": 31.52
+        },
+        {
+          "word": "carry",
+          "startSec": 31.52,
+          "endSec": 31.9
+        },
+        {
+          "word": "zero",
+          "startSec": 31.9,
+          "endSec": 32.3
+        },
+        {
+          "word": "cost",
+          "startSec": 32.3,
+          "endSec": 32.6
+        },
+        {
+          "word": "of",
+          "startSec": 32.6,
+          "endSec": 32.76
+        },
+        {
+          "word": "sales",
+          "startSec": 32.76,
+          "endSec": 32.94
+        },
+        {
+          "word": "on",
+          "startSec": 32.94,
+          "endSec": 33.1
+        },
+        {
+          "word": "the",
+          "startSec": 33.1,
+          "endSec": 33.16
+        },
+        {
+          "word": "income",
+          "startSec": 33.16,
+          "endSec": 33.28
+        },
+        {
+          "word": "statement.",
+          "startSec": 33.28,
+          "endSec": 33.7
+        },
+        {
+          "word": "Combined",
+          "startSec": 33.9,
+          "endSec": 34.12
+        },
+        {
+          "word": "domestic",
+          "startSec": 34.12,
+          "endSec": 34.54
+        },
+        {
+          "word": "and",
+          "startSec": 34.54,
+          "endSec": 34.76
+        },
+        {
+          "word": "foreign",
+          "startSec": 34.76,
+          "endSec": 34.94
+        },
+        {
+          "word": "royalties",
+          "startSec": 34.94,
+          "endSec": 35.24
+        },
+        {
+          "word": "totaled",
+          "startSec": 35.24,
+          "endSec": 35.56
+        },
+        {
+          "word": "roughly",
+          "startSec": 35.56,
+          "endSec": 35.9
+        },
+        {
+          "word": "$1.02",
+          "startSec": 35.9,
+          "endSec": 36.47
+        },
+        {
+          "word": "billion,",
+          "startSec": 36.47,
+          "endSec": 37.8
+        },
+        {
+          "word": "yet",
+          "startSec": 38.02,
+          "endSec": 38.14
+        },
+        {
+          "word": "delivered",
+          "startSec": 38.14,
+          "endSec": 38.36
+        },
+        {
+          "word": "nearly",
+          "startSec": 38.36,
+          "endSec": 38.56
+        },
+        {
+          "word": "72%",
+          "startSec": 38.56,
+          "endSec": 38.94
+        },
+        {
+          "word": "of",
+          "startSec": 39.44,
+          "endSec": 39.6
+        },
+        {
+          "word": "Domino's",
+          "startSec": 39.6,
+          "endSec": 40.02
+        },
+        {
+          "word": "gross",
+          "startSec": 40.02,
+          "endSec": 40.14
+        },
+        {
+          "word": "profit",
+          "startSec": 40.14,
+          "endSec": 40.5
+        },
+        {
+          "word": "excluding",
+          "startSec": 40.5,
+          "endSec": 40.94
+        },
+        {
+          "word": "pass-through",
+          "startSec": 40.94,
+          "endSec": 41.48
+        },
+        {
+          "word": "ads.",
+          "startSec": 41.48,
+          "endSec": 41.72
+        },
+        {
+          "word": "International",
+          "startSec": 42.3,
+          "endSec": 42.34
+        },
+        {
+          "word": "franchising",
+          "startSec": 42.3,
+          "endSec": 42.98
+        },
+        {
+          "word": "alone",
+          "startSec": 42.98,
+          "endSec": 43.16
+        },
+        {
+          "word": "ran",
+          "startSec": 43.16,
+          "endSec": 43.52
+        },
+        {
+          "word": "an",
+          "startSec": 43.52,
+          "endSec": 43.66
+        },
+        {
+          "word": "extraordinary",
+          "startSec": 43.66,
+          "endSec": 43.96
+        },
+        {
+          "word": "85.2%",
+          "startSec": 43.96,
+          "endSec": 45.4
+        },
+        {
+          "word": "segment",
+          "startSec": 45.4,
+          "endSec": 45.7
+        },
+        {
+          "word": "margin.",
+          "startSec": 45.7,
+          "endSec": 45.9
+        },
+        {
+          "word": "Look",
+          "startSec": 46.38,
+          "endSec": 46.42
+        },
+        {
+          "word": "at",
+          "startSec": 46.4,
+          "endSec": 46.48
+        },
+        {
+          "word": "the",
+          "startSec": 46.48,
+          "endSec": 46.56
+        },
+        {
+          "word": "paradox",
+          "startSec": 46.56,
+          "endSec": 46.76
+        },
+        {
+          "word": "staring",
+          "startSec": 46.76,
+          "endSec": 47.08
+        },
+        {
+          "word": "right",
+          "startSec": 47.08,
+          "endSec": 47.34
+        },
+        {
+          "word": "back",
+          "startSec": 47.34,
+          "endSec": 47.56
+        },
+        {
+          "word": "at",
+          "startSec": 47.56,
+          "endSec": 47.8
+        },
+        {
+          "word": "you.",
+          "startSec": 47.8,
+          "endSec": 47.94
+        },
+        {
+          "word": "Corporate",
+          "startSec": 48.28,
+          "endSec": 48.32
+        },
+        {
+          "word": "could",
+          "startSec": 48.28,
+          "endSec": 48.46
+        },
+        {
+          "word": "boost",
+          "startSec": 48.46,
+          "endSec": 48.74
+        },
+        {
+          "word": "its",
+          "startSec": 48.74,
+          "endSec": 48.94
+        },
+        {
+          "word": "headline",
+          "startSec": 48.94,
+          "endSec": 49.14
+        },
+        {
+          "word": "profit",
+          "startSec": 49.14,
+          "endSec": 49.44
+        },
+        {
+          "word": "percentage",
+          "startSec": 49.44,
+          "endSec": 49.84
+        },
+        {
+          "word": "overnight",
+          "startSec": 49.84,
+          "endSec": 50.14
+        },
+        {
+          "word": "by",
+          "startSec": 50.14,
+          "endSec": 50.62
+        },
+        {
+          "word": "spinning",
+          "startSec": 50.62,
+          "endSec": 50.86
+        },
+        {
+          "word": "off",
+          "startSec": 50.86,
+          "endSec": 51.08
+        },
+        {
+          "word": "its",
+          "startSec": 51.08,
+          "endSec": 51.18
+        },
+        {
+          "word": "trucks",
+          "startSec": 51.18,
+          "endSec": 51.36
+        },
+        {
+          "word": "and",
+          "startSec": 51.36,
+          "endSec": 51.58
+        },
+        {
+          "word": "dough",
+          "startSec": 51.58,
+          "endSec": 51.68
+        },
+        {
+          "word": "factories.",
+          "startSec": 51.68,
+          "endSec": 51.94
+        },
+        {
+          "word": "Most",
+          "startSec": 52.5,
+          "endSec": 52.58
+        },
+        {
+          "word": "Wall",
+          "startSec": 52.58,
+          "endSec": 52.76
+        },
+        {
+          "word": "Street",
+          "startSec": 52.76,
+          "endSec": 52.94
+        },
+        {
+          "word": "playbooks",
+          "startSec": 52.94,
+          "endSec": 53.26
+        },
+        {
+          "word": "would",
+          "startSec": 53.26,
+          "endSec": 53.46
+        },
+        {
+          "word": "urge",
+          "startSec": 53.46,
+          "endSec": 53.72
+        },
+        {
+          "word": "executives",
+          "startSec": 53.72,
+          "endSec": 53.98
+        },
+        {
+          "word": "to",
+          "startSec": 53.98,
+          "endSec": 54.4
+        },
+        {
+          "word": "do",
+          "startSec": 54.4,
+          "endSec": 54.52
+        },
+        {
+          "word": "it.",
+          "startSec": 54.52,
+          "endSec": 54.66
+        },
+        {
+          "word": "Yet",
+          "startSec": 54.9,
+          "endSec": 54.94
+        },
+        {
+          "word": "Domino's",
+          "startSec": 54.94,
+          "endSec": 55.4
+        },
+        {
+          "word": "refuses",
+          "startSec": 55.4,
+          "endSec": 55.76
+        },
+        {
+          "word": "to",
+          "startSec": 55.76,
+          "endSec": 56.12
+        },
+        {
+          "word": "let",
+          "startSec": 56.12,
+          "endSec": 56.223
+        },
+        {
+          "word": "go",
+          "startSec": 56.223,
+          "endSec": 56.291
+        },
+        {
+          "word": "of",
+          "startSec": 56.291,
+          "endSec": 56.36
+        },
+        {
+          "word": "the",
+          "startSec": 56.36,
+          "endSec": 56.54
+        },
+        {
+          "word": "dough.",
+          "startSec": 56.54,
+          "endSec": 56.64
+        }
+      ]
+    },
+    {
+      "id": "ch04",
+      "compId": "Ep32Ch04FiftyFiftyRebateTrap",
+      "title": "Why 99.5% of Franchisees Buy Corporate Dough Voluntarily",
+      "voSrc": "audio/ep32/full/ep32_ch04_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "voDurationSec": 63.232,
+      "wpm": 191.7,
+      "durationFrames": 1933,
+      "durationSec": 64.433,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.32,
+      "startSecInMaster": 193.067,
+      "silenceDipsSec": [],
+      "beats": [
+        {
+          "id": "b01_voluntary_buying_shock",
+          "role": "voluntary_buying_shock",
+          "startFrame": 0,
+          "endFrame": 533,
+          "durationFrames": 533,
+          "subBeats": [
+            {
+              "id": "b01_voluntary_buying_shock_s01",
+              "startFrame": 0,
+              "durationFrames": 107
+            },
+            {
+              "id": "b01_voluntary_buying_shock_s02",
+              "startFrame": 107,
+              "durationFrames": 102
+            },
+            {
+              "id": "b01_voluntary_buying_shock_s03",
+              "startFrame": 209,
+              "durationFrames": 111
+            },
+            {
+              "id": "b01_voluntary_buying_shock_s04",
+              "startFrame": 320,
+              "durationFrames": 129
+            },
+            {
+              "id": "b01_voluntary_buying_shock_s05",
+              "startFrame": 449,
+              "durationFrames": 84
+            }
+          ]
+        },
+        {
+          "id": "b02_fifty_fifty_rebate",
+          "role": "fifty_fifty_rebate",
+          "startFrame": 533,
+          "endFrame": 1049,
+          "durationFrames": 516,
+          "subBeats": [
+            {
+              "id": "b02_fifty_fifty_rebate_s01",
+              "startFrame": 0,
+              "durationFrames": 77
+            },
+            {
+              "id": "b02_fifty_fifty_rebate_s02",
+              "startFrame": 77,
+              "durationFrames": 129
+            },
+            {
+              "id": "b02_fifty_fifty_rebate_s03",
+              "startFrame": 206,
+              "durationFrames": 112
+            },
+            {
+              "id": "b02_fifty_fifty_rebate_s04",
+              "startFrame": 318,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_fifty_fifty_rebate_s05",
+              "startFrame": 393,
+              "durationFrames": 123
+            }
+          ]
+        },
+        {
+          "id": "b03_store_dividend_math",
+          "role": "store_dividend_math",
+          "startFrame": 1049,
+          "endFrame": 1493,
+          "durationFrames": 444,
+          "subBeats": [
+            {
+              "id": "b03_store_dividend_math_s01",
+              "startFrame": 0,
+              "durationFrames": 111
+            },
+            {
+              "id": "b03_store_dividend_math_s02",
+              "startFrame": 111,
+              "durationFrames": 83
+            },
+            {
+              "id": "b03_store_dividend_math_s03",
+              "startFrame": 194,
+              "durationFrames": 139
+            },
+            {
+              "id": "b03_store_dividend_math_s04",
+              "startFrame": 333,
+              "durationFrames": 111
+            }
+          ]
+        },
+        {
+          "id": "b04_cheese_formula_shield",
+          "role": "cheese_formula_shield",
+          "startFrame": 1493,
+          "endFrame": 1933,
+          "durationFrames": 440,
+          "subBeats": [
+            {
+              "id": "b04_cheese_formula_shield_s01",
+              "startFrame": 0,
+              "durationFrames": 82
+            },
+            {
+              "id": "b04_cheese_formula_shield_s02",
+              "startFrame": 82,
+              "durationFrames": 138
+            },
+            {
+              "id": "b04_cheese_formula_shield_s03",
+              "startFrame": 220,
+              "durationFrames": 114
+            },
+            {
+              "id": "b04_cheese_formula_shield_s04",
+              "startFrame": 334,
+              "durationFrames": 106
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Ask",
+          "startSec": 0.0,
+          "endSec": 0.18
+        },
+        {
+          "word": "yourself",
+          "startSec": 0.18,
+          "endSec": 0.36
+        },
+        {
+          "word": "how",
+          "startSec": 0.36,
+          "endSec": 0.6
+        },
+        {
+          "word": "Domino's",
+          "startSec": 0.6,
+          "endSec": 1.16
+        },
+        {
+          "word": "keeps",
+          "startSec": 1.16,
+          "endSec": 1.28
+        },
+        {
+          "word": "thousands",
+          "startSec": 1.28,
+          "endSec": 1.64
+        },
+        {
+          "word": "of",
+          "startSec": 1.64,
+          "endSec": 2.02
+        },
+        {
+          "word": "independent",
+          "startSec": 2.02,
+          "endSec": 2.3
+        },
+        {
+          "word": "store",
+          "startSec": 2.3,
+          "endSec": 2.58
+        },
+        {
+          "word": "owners",
+          "startSec": 2.58,
+          "endSec": 2.86
+        },
+        {
+          "word": "buying",
+          "startSec": 2.86,
+          "endSec": 3.2
+        },
+        {
+          "word": "from",
+          "startSec": 3.2,
+          "endSec": 3.42
+        },
+        {
+          "word": "corporate",
+          "startSec": 3.42,
+          "endSec": 3.68
+        },
+        {
+          "word": "without",
+          "startSec": 3.68,
+          "endSec": 4.12
+        },
+        {
+          "word": "a",
+          "startSec": 4.12,
+          "endSec": 4.62
+        },
+        {
+          "word": "legal",
+          "startSec": 4.62,
+          "endSec": 4.8
+        },
+        {
+          "word": "mandate.",
+          "startSec": 4.8,
+          "endSec": 5.08
+        },
+        {
+          "word": "Under",
+          "startSec": 5.44,
+          "endSec": 5.54
+        },
+        {
+          "word": "Domino's",
+          "startSec": 5.54,
+          "endSec": 6.02
+        },
+        {
+          "word": "U.S.",
+          "startSec": 6.02,
+          "endSec": 6.12
+        },
+        {
+          "word": "franchise",
+          "startSec": 6.12,
+          "endSec": 6.42
+        },
+        {
+          "word": "contracts,",
+          "startSec": 6.42,
+          "endSec": 6.96
+        },
+        {
+          "word": "owners",
+          "startSec": 7.32,
+          "endSec": 7.48
+        },
+        {
+          "word": "stay",
+          "startSec": 7.48,
+          "endSec": 7.82
+        },
+        {
+          "word": "free",
+          "startSec": 7.82,
+          "endSec": 8.12
+        },
+        {
+          "word": "to",
+          "startSec": 8.12,
+          "endSec": 8.28
+        },
+        {
+          "word": "source",
+          "startSec": 8.28,
+          "endSec": 8.46
+        },
+        {
+          "word": "approved",
+          "startSec": 8.46,
+          "endSec": 8.82
+        },
+        {
+          "word": "ingredients",
+          "startSec": 8.82,
+          "endSec": 9.18
+        },
+        {
+          "word": "elsewhere.",
+          "startSec": 9.18,
+          "endSec": 9.44
+        },
+        {
+          "word": "Yet",
+          "startSec": 9.98,
+          "endSec": 10.06
+        },
+        {
+          "word": "the",
+          "startSec": 10.06,
+          "endSec": 10.26
+        },
+        {
+          "word": "annual",
+          "startSec": 10.26,
+          "endSec": 10.5
+        },
+        {
+          "word": "filing",
+          "startSec": 10.5,
+          "endSec": 10.74
+        },
+        {
+          "word": "confirms",
+          "startSec": 10.74,
+          "endSec": 11.22
+        },
+        {
+          "word": "over",
+          "startSec": 11.22,
+          "endSec": 11.54
+        },
+        {
+          "word": "7,800",
+          "startSec": 11.54,
+          "endSec": 12.14
+        },
+        {
+          "word": "of",
+          "startSec": 12.14,
+          "endSec": 12.64
+        },
+        {
+          "word": "its",
+          "startSec": 12.64,
+          "endSec": 12.74
+        },
+        {
+          "word": "North",
+          "startSec": 12.74,
+          "endSec": 12.84
+        },
+        {
+          "word": "American",
+          "startSec": 12.84,
+          "endSec": 13.16
+        },
+        {
+          "word": "stores",
+          "startSec": 13.16,
+          "endSec": 13.44
+        },
+        {
+          "word": "still",
+          "startSec": 13.44,
+          "endSec": 14.0
+        },
+        {
+          "word": "buy",
+          "startSec": 14.0,
+          "endSec": 14.28
+        },
+        {
+          "word": "from",
+          "startSec": 14.28,
+          "endSec": 14.5
+        },
+        {
+          "word": "corporate",
+          "startSec": 14.5,
+          "endSec": 14.66
+        },
+        {
+          "word": "centers,",
+          "startSec": 14.66,
+          "endSec": 14.98
+        },
+        {
+          "word": "crossing",
+          "startSec": 15.26,
+          "endSec": 15.44
+        },
+        {
+          "word": "99.5%",
+          "startSec": 15.44,
+          "endSec": 16.9
+        },
+        {
+          "word": "participation.",
+          "startSec": 16.9,
+          "endSec": 17.12
+        },
+        {
+          "word": "The",
+          "startSec": 17.76,
+          "endSec": 17.82
+        },
+        {
+          "word": "hook",
+          "startSec": 17.82,
+          "endSec": 17.96
+        },
+        {
+          "word": "is",
+          "startSec": 17.96,
+          "endSec": 18.34
+        },
+        {
+          "word": "a",
+          "startSec": 18.34,
+          "endSec": 18.42
+        },
+        {
+          "word": "clever",
+          "startSec": 18.42,
+          "endSec": 18.58
+        },
+        {
+          "word": "profit-sharing",
+          "startSec": 18.58,
+          "endSec": 19.24
+        },
+        {
+          "word": "contract.",
+          "startSec": 19.24,
+          "endSec": 19.56
+        },
+        {
+          "word": "When",
+          "startSec": 20.02,
+          "endSec": 20.08
+        },
+        {
+          "word": "a",
+          "startSec": 20.08,
+          "endSec": 20.14
+        },
+        {
+          "word": "U.S.",
+          "startSec": 20.14,
+          "endSec": 20.34
+        },
+        {
+          "word": "or",
+          "startSec": 20.34,
+          "endSec": 20.5
+        },
+        {
+          "word": "Canadian",
+          "startSec": 20.5,
+          "endSec": 20.7
+        },
+        {
+          "word": "franchisee",
+          "startSec": 20.7,
+          "endSec": 21.5
+        },
+        {
+          "word": "agrees",
+          "startSec": 21.5,
+          "endSec": 21.6
+        },
+        {
+          "word": "to",
+          "startSec": 21.6,
+          "endSec": 21.8
+        },
+        {
+          "word": "buy",
+          "startSec": 21.8,
+          "endSec": 21.92
+        },
+        {
+          "word": "all",
+          "startSec": 21.92,
+          "endSec": 22.18
+        },
+        {
+          "word": "of",
+          "startSec": 22.18,
+          "endSec": 22.32
+        },
+        {
+          "word": "its",
+          "startSec": 22.32,
+          "endSec": 22.42
+        },
+        {
+          "word": "food",
+          "startSec": 22.42,
+          "endSec": 22.54
+        },
+        {
+          "word": "from",
+          "startSec": 22.54,
+          "endSec": 22.72
+        },
+        {
+          "word": "Domino's,",
+          "startSec": 22.72,
+          "endSec": 23.18
+        },
+        {
+          "word": "corporate",
+          "startSec": 23.36,
+          "endSec": 23.62
+        },
+        {
+          "word": "hands",
+          "startSec": 23.62,
+          "endSec": 23.88
+        },
+        {
+          "word": "back",
+          "startSec": 23.88,
+          "endSec": 24.1
+        },
+        {
+          "word": "50%",
+          "startSec": 24.1,
+          "endSec": 24.4
+        },
+        {
+          "word": "of",
+          "startSec": 24.7,
+          "endSec": 24.84
+        },
+        {
+          "word": "its",
+          "startSec": 24.84,
+          "endSec": 24.96
+        },
+        {
+          "word": "pre-tax",
+          "startSec": 24.96,
+          "endSec": 25.36
+        },
+        {
+          "word": "supply",
+          "startSec": 25.36,
+          "endSec": 25.6
+        },
+        {
+          "word": "chain",
+          "startSec": 25.6,
+          "endSec": 25.88
+        },
+        {
+          "word": "profits",
+          "startSec": 25.88,
+          "endSec": 26.12
+        },
+        {
+          "word": "to",
+          "startSec": 26.12,
+          "endSec": 26.4
+        },
+        {
+          "word": "participating",
+          "startSec": 26.4,
+          "endSec": 26.58
+        },
+        {
+          "word": "stores.",
+          "startSec": 26.58,
+          "endSec": 27.12
+        },
+        {
+          "word": "In",
+          "startSec": 27.12,
+          "endSec": 27.6
+        },
+        {
+          "word": "the",
+          "startSec": 27.6,
+          "endSec": 27.72
+        },
+        {
+          "word": "latest",
+          "startSec": 27.72,
+          "endSec": 27.88
+        },
+        {
+          "word": "fiscal",
+          "startSec": 27.88,
+          "endSec": 28.06
+        },
+        {
+          "word": "year,",
+          "startSec": 28.06,
+          "endSec": 28.38
+        },
+        {
+          "word": "those",
+          "startSec": 28.58,
+          "endSec": 28.7
+        },
+        {
+          "word": "rebates",
+          "startSec": 28.7,
+          "endSec": 29.0
+        },
+        {
+          "word": "reached",
+          "startSec": 29.0,
+          "endSec": 29.2
+        },
+        {
+          "word": "$193",
+          "startSec": 29.2,
+          "endSec": 29.72
+        },
+        {
+          "word": "million,",
+          "startSec": 29.72,
+          "endSec": 30.86
+        },
+        {
+          "word": "rising",
+          "startSec": 31.36,
+          "endSec": 31.64
+        },
+        {
+          "word": "sharply",
+          "startSec": 31.64,
+          "endSec": 31.96
+        },
+        {
+          "word": "from",
+          "startSec": 31.96,
+          "endSec": 32.26
+        },
+        {
+          "word": "$138.7",
+          "startSec": 32.26,
+          "endSec": 33.46
+        },
+        {
+          "word": "million",
+          "startSec": 33.46,
+          "endSec": 33.66
+        },
+        {
+          "word": "a",
+          "startSec": 33.66,
+          "endSec": 34.04
+        },
+        {
+          "word": "couple",
+          "startSec": 34.04,
+          "endSec": 34.18
+        },
+        {
+          "word": "years",
+          "startSec": 34.18,
+          "endSec": 34.34
+        },
+        {
+          "word": "earlier.",
+          "startSec": 34.34,
+          "endSec": 34.66
+        },
+        {
+          "word": "Spread",
+          "startSec": 34.96,
+          "endSec": 35.1
+        },
+        {
+          "word": "that",
+          "startSec": 35.1,
+          "endSec": 35.26
+        },
+        {
+          "word": "pool",
+          "startSec": 35.26,
+          "endSec": 35.42
+        },
+        {
+          "word": "across",
+          "startSec": 35.42,
+          "endSec": 35.7
+        },
+        {
+          "word": "franchised",
+          "startSec": 35.7,
+          "endSec": 35.94
+        },
+        {
+          "word": "North",
+          "startSec": 35.94,
+          "endSec": 36.3
+        },
+        {
+          "word": "American",
+          "startSec": 36.3,
+          "endSec": 36.56
+        },
+        {
+          "word": "stores,",
+          "startSec": 36.56,
+          "endSec": 36.9
+        },
+        {
+          "word": "and",
+          "startSec": 37.2,
+          "endSec": 37.4
+        },
+        {
+          "word": "the",
+          "startSec": 37.4,
+          "endSec": 37.48
+        },
+        {
+          "word": "average",
+          "startSec": 37.48,
+          "endSec": 37.7
+        },
+        {
+          "word": "location",
+          "startSec": 37.7,
+          "endSec": 38.04
+        },
+        {
+          "word": "pockets",
+          "startSec": 38.04,
+          "endSec": 38.38
+        },
+        {
+          "word": "roughly",
+          "startSec": 38.38,
+          "endSec": 38.64
+        },
+        {
+          "word": "$25,500",
+          "startSec": 38.64,
+          "endSec": 39.94
+        },
+        {
+          "word": "a",
+          "startSec": 39.94,
+          "endSec": 40.58
+        },
+        {
+          "word": "year",
+          "startSec": 40.58,
+          "endSec": 40.78
+        },
+        {
+          "word": "in",
+          "startSec": 40.78,
+          "endSec": 40.94
+        },
+        {
+          "word": "rebate",
+          "startSec": 40.94,
+          "endSec": 41.14
+        },
+        {
+          "word": "checks.",
+          "startSec": 41.14,
+          "endSec": 41.42
+        },
+        {
+          "word": "That",
+          "startSec": 41.74,
+          "endSec": 41.88
+        },
+        {
+          "word": "math",
+          "startSec": 41.88,
+          "endSec": 42.1
+        },
+        {
+          "word": "flips",
+          "startSec": 42.1,
+          "endSec": 42.38
+        },
+        {
+          "word": "owner",
+          "startSec": 42.38,
+          "endSec": 42.6
+        },
+        {
+          "word": "psychology",
+          "startSec": 42.6,
+          "endSec": 42.98
+        },
+        {
+          "word": "overnight.",
+          "startSec": 42.98,
+          "endSec": 43.4
+        },
+        {
+          "word": "When",
+          "startSec": 43.88,
+          "endSec": 44.02
+        },
+        {
+          "word": "you",
+          "startSec": 44.02,
+          "endSec": 44.1
+        },
+        {
+          "word": "run",
+          "startSec": 44.1,
+          "endSec": 44.22
+        },
+        {
+          "word": "a",
+          "startSec": 44.22,
+          "endSec": 44.3
+        },
+        {
+          "word": "store,",
+          "startSec": 44.3,
+          "endSec": 44.54
+        },
+        {
+          "word": "corporate's",
+          "startSec": 44.54,
+          "endSec": 44.993
+        },
+        {
+          "word": "dough",
+          "startSec": 44.993,
+          "endSec": 45.22
+        },
+        {
+          "word": "truck",
+          "startSec": 45.22,
+          "endSec": 45.48
+        },
+        {
+          "word": "stops",
+          "startSec": 45.48,
+          "endSec": 45.8
+        },
+        {
+          "word": "feeling",
+          "startSec": 45.8,
+          "endSec": 45.96
+        },
+        {
+          "word": "like",
+          "startSec": 45.96,
+          "endSec": 46.2
+        },
+        {
+          "word": "a",
+          "startSec": 46.2,
+          "endSec": 46.28
+        },
+        {
+          "word": "greedy",
+          "startSec": 46.28,
+          "endSec": 46.46
+        },
+        {
+          "word": "middleman",
+          "startSec": 46.46,
+          "endSec": 46.92
+        },
+        {
+          "word": "tax",
+          "startSec": 46.92,
+          "endSec": 47.12
+        },
+        {
+          "word": "and",
+          "startSec": 47.12,
+          "endSec": 47.52
+        },
+        {
+          "word": "starts",
+          "startSec": 47.52,
+          "endSec": 47.72
+        },
+        {
+          "word": "working",
+          "startSec": 47.72,
+          "endSec": 47.92
+        },
+        {
+          "word": "like",
+          "startSec": 47.92,
+          "endSec": 48.16
+        },
+        {
+          "word": "your",
+          "startSec": 48.16,
+          "endSec": 48.28
+        },
+        {
+          "word": "own",
+          "startSec": 48.28,
+          "endSec": 48.54
+        },
+        {
+          "word": "bulk-buying",
+          "startSec": 48.54,
+          "endSec": 49.221
+        },
+        {
+          "word": "co-op.",
+          "startSec": 49.221,
+          "endSec": 49.78
+        },
+        {
+          "word": "Better",
+          "startSec": 49.78,
+          "endSec": 49.84
+        },
+        {
+          "word": "still,",
+          "startSec": 49.84,
+          "endSec": 50.06
+        },
+        {
+          "word": "Domino's",
+          "startSec": 50.06,
+          "endSec": 50.54
+        },
+        {
+          "word": "shields",
+          "startSec": 50.54,
+          "endSec": 50.78
+        },
+        {
+          "word": "its",
+          "startSec": 50.78,
+          "endSec": 51.04
+        },
+        {
+          "word": "own",
+          "startSec": 51.04,
+          "endSec": 51.24
+        },
+        {
+          "word": "ledger",
+          "startSec": 51.24,
+          "endSec": 51.46
+        },
+        {
+          "word": "from",
+          "startSec": 51.46,
+          "endSec": 51.72
+        },
+        {
+          "word": "volatile",
+          "startSec": 51.72,
+          "endSec": 51.9
+        },
+        {
+          "word": "dairy",
+          "startSec": 51.9,
+          "endSec": 52.18
+        },
+        {
+          "word": "markets.",
+          "startSec": 52.18,
+          "endSec": 52.5
+        },
+        {
+          "word": "Mozzarella",
+          "startSec": 52.94,
+          "endSec": 53.14
+        },
+        {
+          "word": "cheese",
+          "startSec": 53.14,
+          "endSec": 53.4
+        },
+        {
+          "word": "is",
+          "startSec": 53.4,
+          "endSec": 53.64
+        },
+        {
+          "word": "the",
+          "startSec": 53.64,
+          "endSec": 53.74
+        },
+        {
+          "word": "biggest",
+          "startSec": 53.74,
+          "endSec": 53.96
+        },
+        {
+          "word": "food",
+          "startSec": 53.96,
+          "endSec": 54.16
+        },
+        {
+          "word": "cost",
+          "startSec": 54.16,
+          "endSec": 54.38
+        },
+        {
+          "word": "in",
+          "startSec": 54.38,
+          "endSec": 54.54
+        },
+        {
+          "word": "every",
+          "startSec": 54.54,
+          "endSec": 54.7
+        },
+        {
+          "word": "box,",
+          "startSec": 54.7,
+          "endSec": 54.94
+        },
+        {
+          "word": "so",
+          "startSec": 54.94,
+          "endSec": 55.38
+        },
+        {
+          "word": "corporate",
+          "startSec": 55.5,
+          "endSec": 55.64
+        },
+        {
+          "word": "prices",
+          "startSec": 55.64,
+          "endSec": 55.96
+        },
+        {
+          "word": "cheese",
+          "startSec": 55.96,
+          "endSec": 56.3
+        },
+        {
+          "word": "off",
+          "startSec": 56.3,
+          "endSec": 56.6
+        },
+        {
+          "word": "the",
+          "startSec": 56.6,
+          "endSec": 56.74
+        },
+        {
+          "word": "CME",
+          "startSec": 56.74,
+          "endSec": 57.06
+        },
+        {
+          "word": "cheddar",
+          "startSec": 57.06,
+          "endSec": 57.3
+        },
+        {
+          "word": "block",
+          "startSec": 57.3,
+          "endSec": 57.5
+        },
+        {
+          "word": "benchmark",
+          "startSec": 57.5,
+          "endSec": 57.86
+        },
+        {
+          "word": "plus",
+          "startSec": 57.86,
+          "endSec": 58.32
+        },
+        {
+          "word": "a",
+          "startSec": 58.32,
+          "endSec": 58.52
+        },
+        {
+          "word": "fixed",
+          "startSec": 58.52,
+          "endSec": 58.68
+        },
+        {
+          "word": "dollar",
+          "startSec": 58.68,
+          "endSec": 58.92
+        },
+        {
+          "word": "markup.",
+          "startSec": 58.92,
+          "endSec": 59.18
+        },
+        {
+          "word": "Even",
+          "startSec": 59.6,
+          "endSec": 59.66
+        },
+        {
+          "word": "when",
+          "startSec": 59.66,
+          "endSec": 59.82
+        },
+        {
+          "word": "dairy",
+          "startSec": 59.82,
+          "endSec": 59.92
+        },
+        {
+          "word": "prices",
+          "startSec": 59.92,
+          "endSec": 60.26
+        },
+        {
+          "word": "swing",
+          "startSec": 60.26,
+          "endSec": 60.48
+        },
+        {
+          "word": "wildly,",
+          "startSec": 60.48,
+          "endSec": 60.9
+        },
+        {
+          "word": "headquarters",
+          "startSec": 61.2,
+          "endSec": 61.28
+        },
+        {
+          "word": "protects",
+          "startSec": 61.28,
+          "endSec": 61.76
+        },
+        {
+          "word": "its",
+          "startSec": 61.76,
+          "endSec": 61.96
+        },
+        {
+          "word": "dollar",
+          "startSec": 61.96,
+          "endSec": 62.22
+        },
+        {
+          "word": "profit",
+          "startSec": 62.22,
+          "endSec": 62.52
+        },
+        {
+          "word": "per",
+          "startSec": 62.52,
+          "endSec": 62.68
+        },
+        {
+          "word": "pound.",
+          "startSec": 62.68,
+          "endSec": 62.86
+        }
+      ]
+    },
+    {
+      "id": "ch05",
+      "compId": "Ep32Ch05DoughCommissaryDiorama",
+      "title": "Inside the Dough Loop: Trucks, Rebates, and Pure Royalties",
+      "voSrc": "audio/ep32/full/ep32_ch05_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "voDurationSec": 52.303,
+      "wpm": 191.6,
+      "durationFrames": 1606,
+      "durationSec": 53.533,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.24,
+      "startSecInMaster": 257.5,
+      "silenceDipsSec": [],
+      "beats": [
+        {
+          "id": "b01_capex_steel_floor",
+          "role": "capex_steel_floor",
+          "startFrame": 0,
+          "endFrame": 463,
+          "durationFrames": 463,
+          "subBeats": [
+            {
+              "id": "b01_capex_steel_floor_s01",
+              "startFrame": 0,
+              "durationFrames": 125
+            },
+            {
+              "id": "b01_capex_steel_floor_s02",
+              "startFrame": 125,
+              "durationFrames": 104
+            },
+            {
+              "id": "b01_capex_steel_floor_s03",
+              "startFrame": 229,
+              "durationFrames": 96
+            },
+            {
+              "id": "b01_capex_steel_floor_s04",
+              "startFrame": 325,
+              "durationFrames": 138
+            }
+          ]
+        },
+        {
+          "id": "b02_commissary_diorama_3d",
+          "role": "commissary_diorama_3d",
+          "startFrame": 463,
+          "endFrame": 916,
+          "durationFrames": 453,
+          "subBeats": [
+            {
+              "id": "b02_commissary_diorama_3d_s01",
+              "startFrame": 0,
+              "durationFrames": 113
+            },
+            {
+              "id": "b02_commissary_diorama_3d_s02",
+              "startFrame": 113,
+              "durationFrames": 137
+            },
+            {
+              "id": "b02_commissary_diorama_3d_s03",
+              "startFrame": 250,
+              "durationFrames": 92
+            },
+            {
+              "id": "b02_commissary_diorama_3d_s04",
+              "startFrame": 342,
+              "durationFrames": 111
+            }
+          ]
+        },
+        {
+          "id": "b03_store_ebitda_anchor",
+          "role": "store_ebitda_anchor",
+          "startFrame": 916,
+          "endFrame": 1360,
+          "durationFrames": 444,
+          "subBeats": [
+            {
+              "id": "b03_store_ebitda_anchor_s01",
+              "startFrame": 0,
+              "durationFrames": 93
+            },
+            {
+              "id": "b03_store_ebitda_anchor_s02",
+              "startFrame": 93,
+              "durationFrames": 129
+            },
+            {
+              "id": "b03_store_ebitda_anchor_s03",
+              "startFrame": 222,
+              "durationFrames": 139
+            },
+            {
+              "id": "b03_store_ebitda_anchor_s04",
+              "startFrame": 361,
+              "durationFrames": 83
+            }
+          ]
+        },
+        {
+          "id": "b04_moat_punchline",
+          "role": "moat_punchline",
+          "startFrame": 1360,
+          "endFrame": 1606,
+          "durationFrames": 246,
+          "subBeats": [
+            {
+              "id": "b04_moat_punchline_s01",
+              "startFrame": 0,
+              "durationFrames": 138
+            },
+            {
+              "id": "b04_moat_punchline_s02",
+              "startFrame": 138,
+              "durationFrames": 108
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Step",
+          "startSec": 0.0,
+          "endSec": 0.18
+        },
+        {
+          "word": "inside",
+          "startSec": 0.18,
+          "endSec": 0.4
+        },
+        {
+          "word": "the",
+          "startSec": 0.4,
+          "endSec": 0.64
+        },
+        {
+          "word": "supply",
+          "startSec": 0.64,
+          "endSec": 0.82
+        },
+        {
+          "word": "chain",
+          "startSec": 0.82,
+          "endSec": 1.16
+        },
+        {
+          "word": "network",
+          "startSec": 1.16,
+          "endSec": 1.34
+        },
+        {
+          "word": "and",
+          "startSec": 1.34,
+          "endSec": 1.64
+        },
+        {
+          "word": "watch",
+          "startSec": 1.64,
+          "endSec": 1.82
+        },
+        {
+          "word": "how",
+          "startSec": 1.82,
+          "endSec": 2.0
+        },
+        {
+          "word": "physical",
+          "startSec": 2.0,
+          "endSec": 2.28
+        },
+        {
+          "word": "steel",
+          "startSec": 2.28,
+          "endSec": 2.78
+        },
+        {
+          "word": "feeds",
+          "startSec": 2.78,
+          "endSec": 3.32
+        },
+        {
+          "word": "the",
+          "startSec": 3.32,
+          "endSec": 3.62
+        },
+        {
+          "word": "royalty",
+          "startSec": 3.62,
+          "endSec": 3.76
+        },
+        {
+          "word": "ledger.",
+          "startSec": 3.76,
+          "endSec": 4.16
+        },
+        {
+          "word": "Running",
+          "startSec": 4.5,
+          "endSec": 4.68
+        },
+        {
+          "word": "dough",
+          "startSec": 4.68,
+          "endSec": 4.88
+        },
+        {
+          "word": "factories",
+          "startSec": 4.88,
+          "endSec": 5.14
+        },
+        {
+          "word": "isn't",
+          "startSec": 5.14,
+          "endSec": 5.56
+        },
+        {
+          "word": "cheap,",
+          "startSec": 5.56,
+          "endSec": 5.72
+        },
+        {
+          "word": "so",
+          "startSec": 5.9,
+          "endSec": 5.98
+        },
+        {
+          "word": "corporate",
+          "startSec": 5.98,
+          "endSec": 6.28
+        },
+        {
+          "word": "absorbs",
+          "startSec": 6.28,
+          "endSec": 6.68
+        },
+        {
+          "word": "the",
+          "startSec": 6.68,
+          "endSec": 6.94
+        },
+        {
+          "word": "heavy",
+          "startSec": 6.94,
+          "endSec": 7.04
+        },
+        {
+          "word": "lifting",
+          "startSec": 7.04,
+          "endSec": 7.34
+        },
+        {
+          "word": "itself.",
+          "startSec": 7.34,
+          "endSec": 7.64
+        },
+        {
+          "word": "Supply",
+          "startSec": 7.9,
+          "endSec": 8.14
+        },
+        {
+          "word": "chain",
+          "startSec": 8.14,
+          "endSec": 8.42
+        },
+        {
+          "word": "took",
+          "startSec": 8.42,
+          "endSec": 8.52
+        },
+        {
+          "word": "$57.4",
+          "startSec": 8.52,
+          "endSec": 9.56
+        },
+        {
+          "word": "million",
+          "startSec": 9.56,
+          "endSec": 9.88
+        },
+        {
+          "word": "in",
+          "startSec": 9.88,
+          "endSec": 10.3
+        },
+        {
+          "word": "capital",
+          "startSec": 10.3,
+          "endSec": 10.5
+        },
+        {
+          "word": "spending,",
+          "startSec": 10.5,
+          "endSec": 10.84
+        },
+        {
+          "word": "or",
+          "startSec": 11.1,
+          "endSec": 11.16
+        },
+        {
+          "word": "85%",
+          "startSec": 11.16,
+          "endSec": 11.58
+        },
+        {
+          "word": "of",
+          "startSec": 12.12,
+          "endSec": 12.22
+        },
+        {
+          "word": "segment",
+          "startSec": 12.22,
+          "endSec": 12.38
+        },
+        {
+          "word": "investment",
+          "startSec": 12.38,
+          "endSec": 12.78
+        },
+        {
+          "word": "across",
+          "startSec": 12.78,
+          "endSec": 13.26
+        },
+        {
+          "word": "mixers,",
+          "startSec": 13.26,
+          "endSec": 13.76
+        },
+        {
+          "word": "centers,",
+          "startSec": 13.92,
+          "endSec": 14.1
+        },
+        {
+          "word": "and",
+          "startSec": 14.38,
+          "endSec": 14.42
+        },
+        {
+          "word": "supply",
+          "startSec": 14.38,
+          "endSec": 14.62
+        },
+        {
+          "word": "logistics.",
+          "startSec": 14.62,
+          "endSec": 14.88
+        },
+        {
+          "word": "Now",
+          "startSec": 15.44,
+          "endSec": 15.5
+        },
+        {
+          "word": "trace",
+          "startSec": 15.58,
+          "endSec": 15.72
+        },
+        {
+          "word": "every",
+          "startSec": 15.72,
+          "endSec": 15.98
+        },
+        {
+          "word": "dollar",
+          "startSec": 15.98,
+          "endSec": 16.34
+        },
+        {
+          "word": "around",
+          "startSec": 16.34,
+          "endSec": 16.58
+        },
+        {
+          "word": "this",
+          "startSec": 16.58,
+          "endSec": 16.74
+        },
+        {
+          "word": "loop.",
+          "startSec": 16.74,
+          "endSec": 16.92
+        },
+        {
+          "word": "Regional",
+          "startSec": 17.26,
+          "endSec": 17.46
+        },
+        {
+          "word": "centers",
+          "startSec": 17.46,
+          "endSec": 17.74
+        },
+        {
+          "word": "mix",
+          "startSec": 17.74,
+          "endSec": 17.96
+        },
+        {
+          "word": "fresh",
+          "startSec": 17.96,
+          "endSec": 18.2
+        },
+        {
+          "word": "dough",
+          "startSec": 18.2,
+          "endSec": 18.42
+        },
+        {
+          "word": "balls",
+          "startSec": 18.42,
+          "endSec": 18.56
+        },
+        {
+          "word": "into",
+          "startSec": 18.56,
+          "endSec": 18.74
+        },
+        {
+          "word": "trays",
+          "startSec": 18.74,
+          "endSec": 19.06
+        },
+        {
+          "word": "and",
+          "startSec": 19.06,
+          "endSec": 19.26
+        },
+        {
+          "word": "roll",
+          "startSec": 19.26,
+          "endSec": 19.42
+        },
+        {
+          "word": "trucks",
+          "startSec": 19.42,
+          "endSec": 19.6
+        },
+        {
+          "word": "straight",
+          "startSec": 19.6,
+          "endSec": 19.98
+        },
+        {
+          "word": "to",
+          "startSec": 19.98,
+          "endSec": 20.14
+        },
+        {
+          "word": "franchised",
+          "startSec": 20.14,
+          "endSec": 20.36
+        },
+        {
+          "word": "ovens.",
+          "startSec": 20.36,
+          "endSec": 20.9
+        },
+        {
+          "word": "Half",
+          "startSec": 21.06,
+          "endSec": 21.32
+        },
+        {
+          "word": "the",
+          "startSec": 21.32,
+          "endSec": 21.5
+        },
+        {
+          "word": "pre-tax",
+          "startSec": 21.5,
+          "endSec": 21.8
+        },
+        {
+          "word": "center",
+          "startSec": 21.8,
+          "endSec": 22.12
+        },
+        {
+          "word": "surplus",
+          "startSec": 22.12,
+          "endSec": 22.34
+        },
+        {
+          "word": "rebounds",
+          "startSec": 22.34,
+          "endSec": 22.78
+        },
+        {
+          "word": "as",
+          "startSec": 22.78,
+          "endSec": 23.12
+        },
+        {
+          "word": "year-end",
+          "startSec": 23.12,
+          "endSec": 23.42
+        },
+        {
+          "word": "rebates,",
+          "startSec": 23.42,
+          "endSec": 23.76
+        },
+        {
+          "word": "leaving",
+          "startSec": 23.9,
+          "endSec": 24.12
+        },
+        {
+          "word": "corporate",
+          "startSec": 24.12,
+          "endSec": 24.32
+        },
+        {
+          "word": "a",
+          "startSec": 24.32,
+          "endSec": 24.54
+        },
+        {
+          "word": "steady",
+          "startSec": 24.54,
+          "endSec": 24.7
+        },
+        {
+          "word": "10.7%",
+          "startSec": 24.7,
+          "endSec": 25.7
+        },
+        {
+          "word": "segment",
+          "startSec": 25.7,
+          "endSec": 26.02
+        },
+        {
+          "word": "margin.",
+          "startSec": 26.02,
+          "endSec": 26.18
+        },
+        {
+          "word": "In",
+          "startSec": 26.52,
+          "endSec": 26.58
+        },
+        {
+          "word": "return,",
+          "startSec": 26.58,
+          "endSec": 26.82
+        },
+        {
+          "word": "thriving",
+          "startSec": 27.1,
+          "endSec": 27.36
+        },
+        {
+          "word": "kitchens",
+          "startSec": 27.36,
+          "endSec": 27.58
+        },
+        {
+          "word": "mail",
+          "startSec": 27.58,
+          "endSec": 27.84
+        },
+        {
+          "word": "back",
+          "startSec": 27.84,
+          "endSec": 28.0
+        },
+        {
+          "word": "clean",
+          "startSec": 28.06,
+          "endSec": 28.3
+        },
+        {
+          "word": "5.5%",
+          "startSec": 28.3,
+          "endSec": 29.42
+        },
+        {
+          "word": "U.S.",
+          "startSec": 29.42,
+          "endSec": 29.66
+        },
+        {
+          "word": "royalties.",
+          "startSec": 29.66,
+          "endSec": 29.96
+        },
+        {
+          "word": "That",
+          "startSec": 30.54,
+          "endSec": 30.58
+        },
+        {
+          "word": "closed",
+          "startSec": 30.58,
+          "endSec": 30.86
+        },
+        {
+          "word": "loop",
+          "startSec": 30.86,
+          "endSec": 31.22
+        },
+        {
+          "word": "keeps",
+          "startSec": 31.22,
+          "endSec": 31.48
+        },
+        {
+          "word": "franchisees",
+          "startSec": 31.48,
+          "endSec": 32.0
+        },
+        {
+          "word": "eager",
+          "startSec": 32.0,
+          "endSec": 32.3
+        },
+        {
+          "word": "to",
+          "startSec": 32.3,
+          "endSec": 32.5
+        },
+        {
+          "word": "build",
+          "startSec": 32.5,
+          "endSec": 32.68
+        },
+        {
+          "word": "instead",
+          "startSec": 32.68,
+          "endSec": 33.02
+        },
+        {
+          "word": "of",
+          "startSec": 33.02,
+          "endSec": 33.1
+        },
+        {
+          "word": "fighting",
+          "startSec": 33.1,
+          "endSec": 33.38
+        },
+        {
+          "word": "headquarters.",
+          "startSec": 33.38,
+          "endSec": 33.62
+        },
+        {
+          "word": "Unaudited",
+          "startSec": 34.2,
+          "endSec": 34.58
+        },
+        {
+          "word": "investor",
+          "startSec": 34.58,
+          "endSec": 34.86
+        },
+        {
+          "word": "data",
+          "startSec": 34.86,
+          "endSec": 35.2
+        },
+        {
+          "word": "estimates",
+          "startSec": 35.2,
+          "endSec": 35.48
+        },
+        {
+          "word": "the",
+          "startSec": 35.48,
+          "endSec": 35.84
+        },
+        {
+          "word": "average",
+          "startSec": 35.84,
+          "endSec": 36.08
+        },
+        {
+          "word": "U.S.",
+          "startSec": 36.08,
+          "endSec": 36.42
+        },
+        {
+          "word": "franchised",
+          "startSec": 36.42,
+          "endSec": 36.68
+        },
+        {
+          "word": "store",
+          "startSec": 36.68,
+          "endSec": 37.08
+        },
+        {
+          "word": "earned",
+          "startSec": 37.08,
+          "endSec": 37.36
+        },
+        {
+          "word": "$166,000",
+          "startSec": 37.36,
+          "endSec": 39.04
+        },
+        {
+          "word": "in",
+          "startSec": 39.04,
+          "endSec": 39.46
+        },
+        {
+          "word": "EBITDA",
+          "startSec": 39.46,
+          "endSec": 39.76
+        },
+        {
+          "word": "last",
+          "startSec": 39.76,
+          "endSec": 39.9
+        },
+        {
+          "word": "year,",
+          "startSec": 39.9,
+          "endSec": 40.16
+        },
+        {
+          "word": "supporting",
+          "startSec": 40.28,
+          "endSec": 40.54
+        },
+        {
+          "word": "a",
+          "startSec": 40.54,
+          "endSec": 40.74
+        },
+        {
+          "word": "99%",
+          "startSec": 40.74,
+          "endSec": 41.06
+        },
+        {
+          "word": "renewal",
+          "startSec": 41.46,
+          "endSec": 41.6
+        },
+        {
+          "word": "rate",
+          "startSec": 41.6,
+          "endSec": 41.9
+        },
+        {
+          "word": "across",
+          "startSec": 41.9,
+          "endSec": 42.1
+        },
+        {
+          "word": "the",
+          "startSec": 42.1,
+          "endSec": 42.3
+        },
+        {
+          "word": "system.",
+          "startSec": 42.3,
+          "endSec": 42.56
+        },
+        {
+          "word": "You",
+          "startSec": 42.86,
+          "endSec": 42.94
+        },
+        {
+          "word": "don't",
+          "startSec": 42.94,
+          "endSec": 43.06
+        },
+        {
+          "word": "walk",
+          "startSec": 43.06,
+          "endSec": 43.14
+        },
+        {
+          "word": "away",
+          "startSec": 43.14,
+          "endSec": 43.32
+        },
+        {
+          "word": "from",
+          "startSec": 43.32,
+          "endSec": 43.5
+        },
+        {
+          "word": "a",
+          "startSec": 43.5,
+          "endSec": 43.54
+        },
+        {
+          "word": "supplier",
+          "startSec": 43.5,
+          "endSec": 43.78
+        },
+        {
+          "word": "that",
+          "startSec": 43.78,
+          "endSec": 43.96
+        },
+        {
+          "word": "helps",
+          "startSec": 43.96,
+          "endSec": 44.08
+        },
+        {
+          "word": "fund",
+          "startSec": 44.08,
+          "endSec": 44.34
+        },
+        {
+          "word": "your",
+          "startSec": 44.34,
+          "endSec": 44.52
+        },
+        {
+          "word": "next",
+          "startSec": 44.52,
+          "endSec": 44.62
+        },
+        {
+          "word": "storefront.",
+          "startSec": 44.62,
+          "endSec": 44.92
+        },
+        {
+          "word": "The",
+          "startSec": 45.34,
+          "endSec": 45.38
+        },
+        {
+          "word": "trucks",
+          "startSec": 45.38,
+          "endSec": 45.52
+        },
+        {
+          "word": "aren't",
+          "startSec": 45.52,
+          "endSec": 45.82
+        },
+        {
+          "word": "dead",
+          "startSec": 45.82,
+          "endSec": 45.96
+        },
+        {
+          "word": "weight",
+          "startSec": 45.96,
+          "endSec": 46.16
+        },
+        {
+          "word": "dragging",
+          "startSec": 46.16,
+          "endSec": 46.4
+        },
+        {
+          "word": "down",
+          "startSec": 46.4,
+          "endSec": 46.72
+        },
+        {
+          "word": "corporate",
+          "startSec": 46.72,
+          "endSec": 46.92
+        },
+        {
+          "word": "margins.",
+          "startSec": 46.92,
+          "endSec": 47.12
+        },
+        {
+          "word": "Instead,",
+          "startSec": 47.82,
+          "endSec": 47.86
+        },
+        {
+          "word": "they're",
+          "startSec": 48.04,
+          "endSec": 48.18
+        },
+        {
+          "word": "the",
+          "startSec": 48.18,
+          "endSec": 48.26
+        },
+        {
+          "word": "moat",
+          "startSec": 48.26,
+          "endSec": 48.58
+        },
+        {
+          "word": "keeping",
+          "startSec": 48.58,
+          "endSec": 48.72
+        },
+        {
+          "word": "every",
+          "startSec": 48.72,
+          "endSec": 49.04
+        },
+        {
+          "word": "franchisee",
+          "startSec": 49.04,
+          "endSec": 49.66
+        },
+        {
+          "word": "stocked,",
+          "startSec": 49.66,
+          "endSec": 49.92
+        },
+        {
+          "word": "profitable,",
+          "startSec": 50.24,
+          "endSec": 50.48
+        },
+        {
+          "word": "and",
+          "startSec": 50.8,
+          "endSec": 50.84
+        },
+        {
+          "word": "opening",
+          "startSec": 50.84,
+          "endSec": 51.1
+        },
+        {
+          "word": "another",
+          "startSec": 51.1,
+          "endSec": 51.38
+        },
+        {
+          "word": "shop",
+          "startSec": 51.38,
+          "endSec": 51.6
+        },
+        {
+          "word": "down",
+          "startSec": 51.6,
+          "endSec": 51.8
+        },
+        {
+          "word": "the",
+          "startSec": 51.8,
+          "endSec": 51.92
+        },
+        {
+          "word": "street.",
+          "startSec": 51.92,
+          "endSec": 52.1
+        }
+      ]
+    },
+    {
+      "id": "ch06",
+      "compId": "Ep32Ch06PizzaWarsPeerAudit",
+      "title": "Domino's vs. Papa John's vs. Pizza Hut: Three Supply Bets",
+      "voSrc": "audio/ep32/full/ep32_ch06_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "voDurationSec": 64.215,
+      "wpm": 191.5,
+      "durationFrames": 1963,
+      "durationSec": 65.433,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.24,
+      "startSecInMaster": 311.033,
+      "silenceDipsSec": [],
+      "beats": [
+        {
+          "id": "b01_three_way_setup",
+          "role": "three_way_setup",
+          "startFrame": 0,
+          "endFrame": 300,
+          "durationFrames": 300,
+          "subBeats": [
+            {
+              "id": "b01_three_way_setup_s01",
+              "startFrame": 0,
+              "durationFrames": 126
+            },
+            {
+              "id": "b01_three_way_setup_s02",
+              "startFrame": 126,
+              "durationFrames": 76
+            },
+            {
+              "id": "b01_three_way_setup_s03",
+              "startFrame": 202,
+              "durationFrames": 98
+            }
+          ]
+        },
+        {
+          "id": "b02_papa_johns_mandate",
+          "role": "papa_johns_mandate",
+          "startFrame": 300,
+          "endFrame": 868,
+          "durationFrames": 568,
+          "subBeats": [
+            {
+              "id": "b02_papa_johns_mandate_s01",
+              "startFrame": 0,
+              "durationFrames": 79
+            },
+            {
+              "id": "b02_papa_johns_mandate_s02",
+              "startFrame": 79,
+              "durationFrames": 144
+            },
+            {
+              "id": "b02_papa_johns_mandate_s03",
+              "startFrame": 223,
+              "durationFrames": 108
+            },
+            {
+              "id": "b02_papa_johns_mandate_s04",
+              "startFrame": 331,
+              "durationFrames": 123
+            },
+            {
+              "id": "b02_papa_johns_mandate_s05",
+              "startFrame": 454,
+              "durationFrames": 114
+            }
+          ]
+        },
+        {
+          "id": "b03_pizza_hut_outsource",
+          "role": "pizza_hut_outsource",
+          "startFrame": 868,
+          "endFrame": 1451,
+          "durationFrames": 583,
+          "subBeats": [
+            {
+              "id": "b03_pizza_hut_outsource_s01",
+              "startFrame": 0,
+              "durationFrames": 78
+            },
+            {
+              "id": "b03_pizza_hut_outsource_s02",
+              "startFrame": 78,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_pizza_hut_outsource_s03",
+              "startFrame": 153,
+              "durationFrames": 139
+            },
+            {
+              "id": "b03_pizza_hut_outsource_s04",
+              "startFrame": 292,
+              "durationFrames": 102
+            },
+            {
+              "id": "b03_pizza_hut_outsource_s05",
+              "startFrame": 394,
+              "durationFrames": 92
+            },
+            {
+              "id": "b03_pizza_hut_outsource_s06",
+              "startFrame": 486,
+              "durationFrames": 97
+            }
+          ]
+        },
+        {
+          "id": "b04_dominos_sweet_spot",
+          "role": "dominos_sweet_spot",
+          "startFrame": 1451,
+          "endFrame": 1963,
+          "durationFrames": 512,
+          "subBeats": [
+            {
+              "id": "b04_dominos_sweet_spot_s01",
+              "startFrame": 0,
+              "durationFrames": 77
+            },
+            {
+              "id": "b04_dominos_sweet_spot_s02",
+              "startFrame": 77,
+              "durationFrames": 124
+            },
+            {
+              "id": "b04_dominos_sweet_spot_s03",
+              "startFrame": 201,
+              "durationFrames": 106
+            },
+            {
+              "id": "b04_dominos_sweet_spot_s04",
+              "startFrame": 307,
+              "durationFrames": 76
+            },
+            {
+              "id": "b04_dominos_sweet_spot_s05",
+              "startFrame": 383,
+              "durationFrames": 129
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "To",
+          "startSec": 0.0,
+          "endSec": 0.06
+        },
+        {
+          "word": "see",
+          "startSec": 0.06,
+          "endSec": 0.2
+        },
+        {
+          "word": "how",
+          "startSec": 0.2,
+          "endSec": 0.34
+        },
+        {
+          "word": "hard",
+          "startSec": 0.34,
+          "endSec": 0.68
+        },
+        {
+          "word": "this",
+          "startSec": 0.68,
+          "endSec": 0.84
+        },
+        {
+          "word": "model",
+          "startSec": 0.84,
+          "endSec": 1.08
+        },
+        {
+          "word": "is",
+          "startSec": 1.08,
+          "endSec": 1.3
+        },
+        {
+          "word": "to",
+          "startSec": 1.3,
+          "endSec": 1.4
+        },
+        {
+          "word": "copy,",
+          "startSec": 1.4,
+          "endSec": 1.62
+        },
+        {
+          "word": "put",
+          "startSec": 1.96,
+          "endSec": 2.04
+        },
+        {
+          "word": "America's",
+          "startSec": 2.04,
+          "endSec": 2.44
+        },
+        {
+          "word": "three",
+          "startSec": 2.44,
+          "endSec": 2.66
+        },
+        {
+          "word": "biggest",
+          "startSec": 2.66,
+          "endSec": 3.0
+        },
+        {
+          "word": "pizza",
+          "startSec": 3.0,
+          "endSec": 3.2
+        },
+        {
+          "word": "chains",
+          "startSec": 3.2,
+          "endSec": 3.58
+        },
+        {
+          "word": "on",
+          "startSec": 3.58,
+          "endSec": 3.74
+        },
+        {
+          "word": "the",
+          "startSec": 3.74,
+          "endSec": 3.82
+        },
+        {
+          "word": "same",
+          "startSec": 3.82,
+          "endSec": 3.98
+        },
+        {
+          "word": "desk.",
+          "startSec": 3.98,
+          "endSec": 4.2
+        },
+        {
+          "word": "Each",
+          "startSec": 4.58,
+          "endSec": 4.7
+        },
+        {
+          "word": "brand",
+          "startSec": 4.7,
+          "endSec": 4.96
+        },
+        {
+          "word": "made",
+          "startSec": 4.96,
+          "endSec": 5.24
+        },
+        {
+          "word": "a",
+          "startSec": 5.24,
+          "endSec": 5.34
+        },
+        {
+          "word": "totally",
+          "startSec": 5.34,
+          "endSec": 5.7
+        },
+        {
+          "word": "different",
+          "startSec": 5.7,
+          "endSec": 6.02
+        },
+        {
+          "word": "supply-chain",
+          "startSec": 6.02,
+          "endSec": 6.58
+        },
+        {
+          "word": "bet,",
+          "startSec": 6.58,
+          "endSec": 6.72
+        },
+        {
+          "word": "and",
+          "startSec": 6.96,
+          "endSec": 7.0
+        },
+        {
+          "word": "their",
+          "startSec": 6.96,
+          "endSec": 7.12
+        },
+        {
+          "word": "latest",
+          "startSec": 7.12,
+          "endSec": 7.4
+        },
+        {
+          "word": "annual",
+          "startSec": 7.4,
+          "endSec": 7.7
+        },
+        {
+          "word": "filings",
+          "startSec": 7.7,
+          "endSec": 8.04
+        },
+        {
+          "word": "show",
+          "startSec": 8.04,
+          "endSec": 8.44
+        },
+        {
+          "word": "sharply",
+          "startSec": 8.44,
+          "endSec": 8.92
+        },
+        {
+          "word": "different",
+          "startSec": 8.92,
+          "endSec": 9.14
+        },
+        {
+          "word": "results.",
+          "startSec": 9.14,
+          "endSec": 9.58
+        },
+        {
+          "word": "Start",
+          "startSec": 10.0,
+          "endSec": 10.14
+        },
+        {
+          "word": "with",
+          "startSec": 10.14,
+          "endSec": 10.26
+        },
+        {
+          "word": "Papa",
+          "startSec": 10.26,
+          "endSec": 10.4
+        },
+        {
+          "word": "John's.",
+          "startSec": 10.4,
+          "endSec": 10.8
+        },
+        {
+          "word": "Like",
+          "startSec": 11.02,
+          "endSec": 11.14
+        },
+        {
+          "word": "Domino's,",
+          "startSec": 11.14,
+          "endSec": 11.64
+        },
+        {
+          "word": "it",
+          "startSec": 11.7,
+          "endSec": 11.74
+        },
+        {
+          "word": "owns",
+          "startSec": 11.74,
+          "endSec": 11.98
+        },
+        {
+          "word": "its",
+          "startSec": 11.98,
+          "endSec": 12.2
+        },
+        {
+          "word": "dough",
+          "startSec": 12.2,
+          "endSec": 12.34
+        },
+        {
+          "word": "factories,",
+          "startSec": 12.34,
+          "endSec": 12.64
+        },
+        {
+          "word": "running",
+          "startSec": 12.9,
+          "endSec": 13.1
+        },
+        {
+          "word": "regional",
+          "startSec": 13.1,
+          "endSec": 13.44
+        },
+        {
+          "word": "quality",
+          "startSec": 13.44,
+          "endSec": 13.64
+        },
+        {
+          "word": "control",
+          "startSec": 13.64,
+          "endSec": 13.98
+        },
+        {
+          "word": "centers",
+          "startSec": 13.98,
+          "endSec": 14.44
+        },
+        {
+          "word": "that",
+          "startSec": 14.44,
+          "endSec": 14.6
+        },
+        {
+          "word": "bring",
+          "startSec": 14.6,
+          "endSec": 14.72
+        },
+        {
+          "word": "in",
+          "startSec": 14.72,
+          "endSec": 14.82
+        },
+        {
+          "word": "45.3%",
+          "startSec": 14.82,
+          "endSec": 16.04
+        },
+        {
+          "word": "of",
+          "startSec": 16.04,
+          "endSec": 16.12
+        },
+        {
+          "word": "revenue.",
+          "startSec": 16.12,
+          "endSec": 16.4
+        },
+        {
+          "word": "Unlike",
+          "startSec": 16.68,
+          "endSec": 16.8
+        },
+        {
+          "word": "Domino's,",
+          "startSec": 16.8,
+          "endSec": 17.42
+        },
+        {
+          "word": "Papa",
+          "startSec": 17.46,
+          "endSec": 17.56
+        },
+        {
+          "word": "John's",
+          "startSec": 17.56,
+          "endSec": 17.88
+        },
+        {
+          "word": "legally",
+          "startSec": 17.88,
+          "endSec": 18.02
+        },
+        {
+          "word": "requires",
+          "startSec": 18.02,
+          "endSec": 18.62
+        },
+        {
+          "word": "domestic",
+          "startSec": 18.62,
+          "endSec": 18.98
+        },
+        {
+          "word": "franchisees",
+          "startSec": 18.98,
+          "endSec": 19.76
+        },
+        {
+          "word": "to",
+          "startSec": 19.76,
+          "endSec": 19.92
+        },
+        {
+          "word": "buy",
+          "startSec": 19.92,
+          "endSec": 20.08
+        },
+        {
+          "word": "corporate",
+          "startSec": 20.08,
+          "endSec": 20.36
+        },
+        {
+          "word": "dough",
+          "startSec": 20.36,
+          "endSec": 20.66
+        },
+        {
+          "word": "and",
+          "startSec": 20.66,
+          "endSec": 20.82
+        },
+        {
+          "word": "sauce.",
+          "startSec": 20.82,
+          "endSec": 21.02
+        },
+        {
+          "word": "Yet",
+          "startSec": 21.4,
+          "endSec": 21.56
+        },
+        {
+          "word": "without",
+          "startSec": 21.56,
+          "endSec": 21.74
+        },
+        {
+          "word": "Domino's",
+          "startSec": 21.74,
+          "endSec": 22.24
+        },
+        {
+          "word": "store",
+          "startSec": 22.24,
+          "endSec": 22.38
+        },
+        {
+          "word": "density,",
+          "startSec": 22.38,
+          "endSec": 22.64
+        },
+        {
+          "word": "and",
+          "startSec": 22.64,
+          "endSec": 23.0
+        },
+        {
+          "word": "weighed",
+          "startSec": 23.0,
+          "endSec": 23.12
+        },
+        {
+          "word": "down",
+          "startSec": 23.12,
+          "endSec": 23.34
+        },
+        {
+          "word": "by",
+          "startSec": 23.34,
+          "endSec": 23.52
+        },
+        {
+          "word": "company-owned",
+          "startSec": 23.52,
+          "endSec": 23.98
+        },
+        {
+          "word": "stores",
+          "startSec": 23.98,
+          "endSec": 24.28
+        },
+        {
+          "word": "and",
+          "startSec": 24.28,
+          "endSec": 24.54
+        },
+        {
+          "word": "overseas",
+          "startSec": 24.54,
+          "endSec": 24.76
+        },
+        {
+          "word": "drag,",
+          "startSec": 24.76,
+          "endSec": 25.12
+        },
+        {
+          "word": "Papa",
+          "startSec": 25.36,
+          "endSec": 25.5
+        },
+        {
+          "word": "John's",
+          "startSec": 25.5,
+          "endSec": 25.84
+        },
+        {
+          "word": "finished",
+          "startSec": 25.84,
+          "endSec": 26.0
+        },
+        {
+          "word": "the",
+          "startSec": 26.0,
+          "endSec": 26.2
+        },
+        {
+          "word": "year",
+          "startSec": 26.2,
+          "endSec": 26.34
+        },
+        {
+          "word": "at",
+          "startSec": 26.34,
+          "endSec": 26.48
+        },
+        {
+          "word": "just",
+          "startSec": 26.48,
+          "endSec": 26.6
+        },
+        {
+          "word": "a",
+          "startSec": 26.6,
+          "endSec": 26.72
+        },
+        {
+          "word": "4.3%",
+          "startSec": 26.72,
+          "endSec": 27.72
+        },
+        {
+          "word": "consolidated",
+          "startSec": 27.72,
+          "endSec": 28.16
+        },
+        {
+          "word": "operating",
+          "startSec": 28.16,
+          "endSec": 28.5
+        },
+        {
+          "word": "margin.",
+          "startSec": 28.5,
+          "endSec": 28.94
+        },
+        {
+          "word": "Now",
+          "startSec": 28.94,
+          "endSec": 29.38
+        },
+        {
+          "word": "swing",
+          "startSec": 29.5,
+          "endSec": 29.56
+        },
+        {
+          "word": "to",
+          "startSec": 29.56,
+          "endSec": 29.68
+        },
+        {
+          "word": "the",
+          "startSec": 29.68,
+          "endSec": 29.74
+        },
+        {
+          "word": "opposite",
+          "startSec": 29.74,
+          "endSec": 30.02
+        },
+        {
+          "word": "extreme",
+          "startSec": 30.02,
+          "endSec": 30.4
+        },
+        {
+          "word": "at",
+          "startSec": 30.4,
+          "endSec": 30.54
+        },
+        {
+          "word": "Pizza",
+          "startSec": 30.54,
+          "endSec": 30.68
+        },
+        {
+          "word": "Hut.",
+          "startSec": 30.68,
+          "endSec": 30.96
+        },
+        {
+          "word": "Parent",
+          "startSec": 31.2,
+          "endSec": 31.36
+        },
+        {
+          "word": "Yum!",
+          "startSec": 31.36,
+          "endSec": 31.52
+        },
+        {
+          "word": "Brands",
+          "startSec": 31.52,
+          "endSec": 31.72
+        },
+        {
+          "word": "owns",
+          "startSec": 31.72,
+          "endSec": 32.02
+        },
+        {
+          "word": "zero",
+          "startSec": 32.02,
+          "endSec": 32.44
+        },
+        {
+          "word": "dough",
+          "startSec": 32.44,
+          "endSec": 32.7
+        },
+        {
+          "word": "commissaries,",
+          "startSec": 32.7,
+          "endSec": 33.24
+        },
+        {
+          "word": "outsourcing",
+          "startSec": 33.44,
+          "endSec": 33.7
+        },
+        {
+          "word": "U.S.",
+          "startSec": 33.7,
+          "endSec": 34.02
+        },
+        {
+          "word": "buying",
+          "startSec": 34.02,
+          "endSec": 34.3
+        },
+        {
+          "word": "to",
+          "startSec": 34.3,
+          "endSec": 34.5
+        },
+        {
+          "word": "a",
+          "startSec": 34.5,
+          "endSec": 34.6
+        },
+        {
+          "word": "co-op",
+          "startSec": 34.6,
+          "endSec": 34.88
+        },
+        {
+          "word": "called",
+          "startSec": 34.88,
+          "endSec": 35.0
+        },
+        {
+          "word": "RSCS",
+          "startSec": 35.0,
+          "endSec": 35.74
+        },
+        {
+          "word": "and",
+          "startSec": 35.74,
+          "endSec": 35.92
+        },
+        {
+          "word": "distributor",
+          "startSec": 35.92,
+          "endSec": 36.16
+        },
+        {
+          "word": "McLane.",
+          "startSec": 36.16,
+          "endSec": 36.94
+        },
+        {
+          "word": "On",
+          "startSec": 36.94,
+          "endSec": 37.0
+        },
+        {
+          "word": "paper,",
+          "startSec": 37.0,
+          "endSec": 37.24
+        },
+        {
+          "word": "that",
+          "startSec": 37.4,
+          "endSec": 37.58
+        },
+        {
+          "word": "asset-light",
+          "startSec": 37.58,
+          "endSec": 38.18
+        },
+        {
+          "word": "setup",
+          "startSec": 38.18,
+          "endSec": 38.48
+        },
+        {
+          "word": "shines:",
+          "startSec": 38.48,
+          "endSec": 38.68
+        },
+        {
+          "word": "Pizza",
+          "startSec": 39.12,
+          "endSec": 39.24
+        },
+        {
+          "word": "Hut",
+          "startSec": 39.24,
+          "endSec": 39.46
+        },
+        {
+          "word": "posted",
+          "startSec": 39.46,
+          "endSec": 39.72
+        },
+        {
+          "word": "a",
+          "startSec": 39.72,
+          "endSec": 39.9
+        },
+        {
+          "word": "33.6%",
+          "startSec": 39.9,
+          "endSec": 41.04
+        },
+        {
+          "word": "division",
+          "startSec": 41.04,
+          "endSec": 41.48
+        },
+        {
+          "word": "operating",
+          "startSec": 41.48,
+          "endSec": 41.76
+        },
+        {
+          "word": "margin.",
+          "startSec": 41.76,
+          "endSec": 42.06
+        },
+        {
+          "word": "Yet",
+          "startSec": 42.36,
+          "endSec": 42.58
+        },
+        {
+          "word": "its",
+          "startSec": 42.58,
+          "endSec": 42.76
+        },
+        {
+          "word": "operating",
+          "startSec": 42.76,
+          "endSec": 43.12
+        },
+        {
+          "word": "profit",
+          "startSec": 43.12,
+          "endSec": 43.46
+        },
+        {
+          "word": "fell",
+          "startSec": 43.46,
+          "endSec": 43.7
+        },
+        {
+          "word": "sharply,",
+          "startSec": 43.7,
+          "endSec": 43.94
+        },
+        {
+          "word": "its",
+          "startSec": 44.36,
+          "endSec": 44.4
+        },
+        {
+          "word": "footprint",
+          "startSec": 44.4,
+          "endSec": 44.58
+        },
+        {
+          "word": "shrank",
+          "startSec": 44.58,
+          "endSec": 45.1
+        },
+        {
+          "word": "by",
+          "startSec": 45.1,
+          "endSec": 46.04
+        },
+        {
+          "word": "251",
+          "startSec": 46.04,
+          "endSec": 46.08
+        },
+        {
+          "word": "net",
+          "startSec": 46.04,
+          "endSec": 46.3
+        },
+        {
+          "word": "stores,",
+          "startSec": 46.3,
+          "endSec": 46.58
+        },
+        {
+          "word": "and",
+          "startSec": 46.58,
+          "endSec": 46.9
+        },
+        {
+          "word": "Yum!",
+          "startSec": 46.9,
+          "endSec": 47.2
+        },
+        {
+          "word": "launched",
+          "startSec": 47.2,
+          "endSec": 47.44
+        },
+        {
+          "word": "a",
+          "startSec": 47.44,
+          "endSec": 47.64
+        },
+        {
+          "word": "strategic",
+          "startSec": 47.64,
+          "endSec": 47.88
+        },
+        {
+          "word": "review.",
+          "startSec": 47.88,
+          "endSec": 48.38
+        },
+        {
+          "word": "Domino's",
+          "startSec": 48.38,
+          "endSec": 48.94
+        },
+        {
+          "word": "sits",
+          "startSec": 48.94,
+          "endSec": 49.18
+        },
+        {
+          "word": "right",
+          "startSec": 49.18,
+          "endSec": 49.56
+        },
+        {
+          "word": "in",
+          "startSec": 49.56,
+          "endSec": 49.74
+        },
+        {
+          "word": "the",
+          "startSec": 49.74,
+          "endSec": 49.82
+        },
+        {
+          "word": "sweet",
+          "startSec": 49.82,
+          "endSec": 49.98
+        },
+        {
+          "word": "spot",
+          "startSec": 49.98,
+          "endSec": 50.16
+        },
+        {
+          "word": "between",
+          "startSec": 50.16,
+          "endSec": 50.46
+        },
+        {
+          "word": "both",
+          "startSec": 50.46,
+          "endSec": 50.7
+        },
+        {
+          "word": "rivals.",
+          "startSec": 50.7,
+          "endSec": 50.94
+        },
+        {
+          "word": "Its",
+          "startSec": 51.44,
+          "endSec": 51.48
+        },
+        {
+          "word": "consolidated",
+          "startSec": 51.46,
+          "endSec": 51.82
+        },
+        {
+          "word": "operating",
+          "startSec": 51.82,
+          "endSec": 52.38
+        },
+        {
+          "word": "margin",
+          "startSec": 52.38,
+          "endSec": 52.68
+        },
+        {
+          "word": "sits",
+          "startSec": 52.68,
+          "endSec": 53.0
+        },
+        {
+          "word": "lower",
+          "startSec": 53.0,
+          "endSec": 53.26
+        },
+        {
+          "word": "than",
+          "startSec": 53.26,
+          "endSec": 53.44
+        },
+        {
+          "word": "Pizza",
+          "startSec": 53.44,
+          "endSec": 53.58
+        },
+        {
+          "word": "Hut's",
+          "startSec": 53.58,
+          "endSec": 53.88
+        },
+        {
+          "word": "at",
+          "startSec": 53.88,
+          "endSec": 54.04
+        },
+        {
+          "word": "19.3%,",
+          "startSec": 54.04,
+          "endSec": 55.08
+        },
+        {
+          "word": "yet",
+          "startSec": 55.08,
+          "endSec": 55.38
+        },
+        {
+          "word": "Domino's",
+          "startSec": 55.38,
+          "endSec": 55.88
+        },
+        {
+          "word": "delivered",
+          "startSec": 55.88,
+          "endSec": 56.04
+        },
+        {
+          "word": "$954",
+          "startSec": 56.04,
+          "endSec": 57.0
+        },
+        {
+          "word": "million",
+          "startSec": 57.0,
+          "endSec": 57.54
+        },
+        {
+          "word": "in",
+          "startSec": 57.54,
+          "endSec": 58.04
+        },
+        {
+          "word": "operating",
+          "startSec": 58.04,
+          "endSec": 58.3
+        },
+        {
+          "word": "income",
+          "startSec": 58.3,
+          "endSec": 58.7
+        },
+        {
+          "word": "and",
+          "startSec": 58.7,
+          "endSec": 58.94
+        },
+        {
+          "word": "added",
+          "startSec": 58.94,
+          "endSec": 59.14
+        },
+        {
+          "word": "776",
+          "startSec": 59.14,
+          "endSec": 60.02
+        },
+        {
+          "word": "net",
+          "startSec": 60.02,
+          "endSec": 60.42
+        },
+        {
+          "word": "stores",
+          "startSec": 60.42,
+          "endSec": 60.64
+        },
+        {
+          "word": "worldwide.",
+          "startSec": 60.64,
+          "endSec": 61.12
+        },
+        {
+          "word": "You",
+          "startSec": 61.56,
+          "endSec": 61.64
+        },
+        {
+          "word": "can't",
+          "startSec": 61.64,
+          "endSec": 61.92
+        },
+        {
+          "word": "eat",
+          "startSec": 61.92,
+          "endSec": 62.02
+        },
+        {
+          "word": "a",
+          "startSec": 62.02,
+          "endSec": 62.1
+        },
+        {
+          "word": "pretty",
+          "startSec": 62.1,
+          "endSec": 62.3
+        },
+        {
+          "word": "paper",
+          "startSec": 62.3,
+          "endSec": 62.58
+        },
+        {
+          "word": "margin",
+          "startSec": 62.58,
+          "endSec": 62.82
+        },
+        {
+          "word": "if",
+          "startSec": 62.82,
+          "endSec": 63.1
+        },
+        {
+          "word": "your",
+          "startSec": 63.1,
+          "endSec": 63.2
+        },
+        {
+          "word": "stores",
+          "startSec": 63.2,
+          "endSec": 63.38
+        },
+        {
+          "word": "stop",
+          "startSec": 63.38,
+          "endSec": 63.68
+        },
+        {
+          "word": "growing.",
+          "startSec": 63.68,
+          "endSec": 63.92
+        }
+      ]
+    },
+    {
+      "id": "ch07",
+      "compId": "Ep32Ch07LogisticsEmpireTakeaway",
+      "title": "The Freight Blueprint Hidden Inside a Cardboard Box",
+      "voSrc": "audio/ep32/full/ep32_ch07_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "voDurationSec": 59.22,
+      "wpm": 191.5,
+      "durationFrames": 1873,
+      "durationSec": 62.433,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.26,
+      "startSecInMaster": 376.467,
+      "silenceDipsSec": [],
+      "beats": [
+        {
+          "id": "b01_insider_franchisees",
+          "role": "insider_franchisees",
+          "startFrame": 0,
+          "endFrame": 490,
+          "durationFrames": 490,
+          "subBeats": [
+            {
+              "id": "b01_insider_franchisees_s01",
+              "startFrame": 0,
+              "durationFrames": 85
+            },
+            {
+              "id": "b01_insider_franchisees_s02",
+              "startFrame": 85,
+              "durationFrames": 149
+            },
+            {
+              "id": "b01_insider_franchisees_s03",
+              "startFrame": 234,
+              "durationFrames": 75
+            },
+            {
+              "id": "b01_insider_franchisees_s04",
+              "startFrame": 309,
+              "durationFrames": 88
+            },
+            {
+              "id": "b01_insider_franchisees_s05",
+              "startFrame": 397,
+              "durationFrames": 93
+            }
+          ]
+        },
+        {
+          "id": "b02_cash_flow_machine",
+          "role": "cash_flow_machine",
+          "startFrame": 490,
+          "endFrame": 1037,
+          "durationFrames": 547,
+          "subBeats": [
+            {
+              "id": "b02_cash_flow_machine_s01",
+              "startFrame": 0,
+              "durationFrames": 87
+            },
+            {
+              "id": "b02_cash_flow_machine_s02",
+              "startFrame": 87,
+              "durationFrames": 167
+            },
+            {
+              "id": "b02_cash_flow_machine_s03",
+              "startFrame": 254,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_cash_flow_machine_s04",
+              "startFrame": 329,
+              "durationFrames": 109
+            },
+            {
+              "id": "b02_cash_flow_machine_s05",
+              "startFrame": 438,
+              "durationFrames": 109
+            }
+          ]
+        },
+        {
+          "id": "b03_two_engine_lesson",
+          "role": "two_engine_lesson",
+          "startFrame": 1037,
+          "endFrame": 1486,
+          "durationFrames": 449,
+          "subBeats": [
+            {
+              "id": "b03_two_engine_lesson_s01",
+              "startFrame": 0,
+              "durationFrames": 112
+            },
+            {
+              "id": "b03_two_engine_lesson_s02",
+              "startFrame": 112,
+              "durationFrames": 108
+            },
+            {
+              "id": "b03_two_engine_lesson_s03",
+              "startFrame": 220,
+              "durationFrames": 103
+            },
+            {
+              "id": "b03_two_engine_lesson_s04",
+              "startFrame": 323,
+              "durationFrames": 126
+            }
+          ]
+        },
+        {
+          "id": "b04_final_box_callback",
+          "role": "final_box_callback",
+          "startFrame": 1486,
+          "endFrame": 1873,
+          "durationFrames": 387,
+          "subBeats": [
+            {
+              "id": "b04_final_box_callback_s01",
+              "startFrame": 0,
+              "durationFrames": 102
+            },
+            {
+              "id": "b04_final_box_callback_s02",
+              "startFrame": 102,
+              "durationFrames": 92
+            },
+            {
+              "id": "b04_final_box_callback_s03",
+              "startFrame": 194,
+              "durationFrames": 87
+            },
+            {
+              "id": "b04_final_box_callback_s04",
+              "startFrame": 281,
+              "durationFrames": 106
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Pull",
+          "startSec": 0.0,
+          "endSec": 0.1
+        },
+        {
+          "word": "back",
+          "startSec": 0.1,
+          "endSec": 0.28
+        },
+        {
+          "word": "and",
+          "startSec": 0.28,
+          "endSec": 0.5
+        },
+        {
+          "word": "look",
+          "startSec": 0.5,
+          "endSec": 0.64
+        },
+        {
+          "word": "at",
+          "startSec": 0.64,
+          "endSec": 0.76
+        },
+        {
+          "word": "who",
+          "startSec": 0.76,
+          "endSec": 0.88
+        },
+        {
+          "word": "actually",
+          "startSec": 0.88,
+          "endSec": 1.22
+        },
+        {
+          "word": "runs",
+          "startSec": 1.22,
+          "endSec": 1.68
+        },
+        {
+          "word": "the",
+          "startSec": 1.68,
+          "endSec": 1.84
+        },
+        {
+          "word": "ovens",
+          "startSec": 1.84,
+          "endSec": 2.16
+        },
+        {
+          "word": "inside",
+          "startSec": 2.16,
+          "endSec": 2.36
+        },
+        {
+          "word": "this",
+          "startSec": 2.36,
+          "endSec": 2.56
+        },
+        {
+          "word": "machine.",
+          "startSec": 2.56,
+          "endSec": 2.84
+        },
+        {
+          "word": "Across",
+          "startSec": 3.2,
+          "endSec": 3.32
+        },
+        {
+          "word": "the",
+          "startSec": 3.32,
+          "endSec": 3.52
+        },
+        {
+          "word": "United",
+          "startSec": 3.52,
+          "endSec": 3.7
+        },
+        {
+          "word": "States,",
+          "startSec": 3.7,
+          "endSec": 4.04
+        },
+        {
+          "word": "just",
+          "startSec": 4.24,
+          "endSec": 4.34
+        },
+        {
+          "word": "754",
+          "startSec": 4.34,
+          "endSec": 5.3
+        },
+        {
+          "word": "independent",
+          "startSec": 5.3,
+          "endSec": 5.7
+        },
+        {
+          "word": "owners",
+          "startSec": 5.7,
+          "endSec": 6.28
+        },
+        {
+          "word": "operate",
+          "startSec": 6.28,
+          "endSec": 6.68
+        },
+        {
+          "word": "Domino's",
+          "startSec": 6.68,
+          "endSec": 7.2
+        },
+        {
+          "word": "franchised",
+          "startSec": 7.2,
+          "endSec": 7.36
+        },
+        {
+          "word": "footprint,",
+          "startSec": 7.36,
+          "endSec": 7.8
+        },
+        {
+          "word": "averaging",
+          "startSec": 8.16,
+          "endSec": 8.44
+        },
+        {
+          "word": "roughly",
+          "startSec": 8.44,
+          "endSec": 8.78
+        },
+        {
+          "word": "nine",
+          "startSec": 8.78,
+          "endSec": 9.14
+        },
+        {
+          "word": "stores",
+          "startSec": 9.14,
+          "endSec": 9.32
+        },
+        {
+          "word": "apiece.",
+          "startSec": 9.32,
+          "endSec": 9.54
+        },
+        {
+          "word": "Almost",
+          "startSec": 10.12,
+          "endSec": 10.3
+        },
+        {
+          "word": "all",
+          "startSec": 10.3,
+          "endSec": 10.6
+        },
+        {
+          "word": "of",
+          "startSec": 10.6,
+          "endSec": 10.7
+        },
+        {
+          "word": "them",
+          "startSec": 10.7,
+          "endSec": 10.84
+        },
+        {
+          "word": "started",
+          "startSec": 10.84,
+          "endSec": 11.04
+        },
+        {
+          "word": "inside",
+          "startSec": 11.04,
+          "endSec": 11.4
+        },
+        {
+          "word": "a",
+          "startSec": 11.4,
+          "endSec": 11.64
+        },
+        {
+          "word": "shop",
+          "startSec": 11.64,
+          "endSec": 11.78
+        },
+        {
+          "word": "answering",
+          "startSec": 11.78,
+          "endSec": 12.04
+        },
+        {
+          "word": "phones",
+          "startSec": 12.04,
+          "endSec": 12.5
+        },
+        {
+          "word": "or",
+          "startSec": 12.5,
+          "endSec": 12.68
+        },
+        {
+          "word": "delivering",
+          "startSec": 12.68,
+          "endSec": 12.92
+        },
+        {
+          "word": "pies,",
+          "startSec": 12.92,
+          "endSec": 13.22
+        },
+        {
+          "word": "so",
+          "startSec": 13.52,
+          "endSec": 13.66
+        },
+        {
+          "word": "corporate",
+          "startSec": 13.66,
+          "endSec": 14.1
+        },
+        {
+          "word": "isn't",
+          "startSec": 14.1,
+          "endSec": 14.46
+        },
+        {
+          "word": "managing",
+          "startSec": 14.46,
+          "endSec": 14.72
+        },
+        {
+          "word": "passive",
+          "startSec": 14.72,
+          "endSec": 15.14
+        },
+        {
+          "word": "Wall",
+          "startSec": 15.14,
+          "endSec": 15.3
+        },
+        {
+          "word": "Street",
+          "startSec": 15.3,
+          "endSec": 15.46
+        },
+        {
+          "word": "investors.",
+          "startSec": 15.46,
+          "endSec": 15.72
+        },
+        {
+          "word": "Because",
+          "startSec": 16.34,
+          "endSec": 16.46
+        },
+        {
+          "word": "headquarters",
+          "startSec": 16.46,
+          "endSec": 16.74
+        },
+        {
+          "word": "shares",
+          "startSec": 16.74,
+          "endSec": 17.14
+        },
+        {
+          "word": "supply",
+          "startSec": 17.14,
+          "endSec": 17.44
+        },
+        {
+          "word": "chain",
+          "startSec": 17.44,
+          "endSec": 17.74
+        },
+        {
+          "word": "scale",
+          "startSec": 17.74,
+          "endSec": 17.94
+        },
+        {
+          "word": "and",
+          "startSec": 17.94,
+          "endSec": 18.32
+        },
+        {
+          "word": "keeps",
+          "startSec": 18.32,
+          "endSec": 18.54
+        },
+        {
+          "word": "store",
+          "startSec": 18.54,
+          "endSec": 18.78
+        },
+        {
+          "word": "labor",
+          "startSec": 18.78,
+          "endSec": 18.98
+        },
+        {
+          "word": "lean,",
+          "startSec": 18.98,
+          "endSec": 19.24
+        },
+        {
+          "word": "those",
+          "startSec": 19.56,
+          "endSec": 19.68
+        },
+        {
+          "word": "longtime",
+          "startSec": 19.68,
+          "endSec": 19.96
+        },
+        {
+          "word": "operators",
+          "startSec": 19.96,
+          "endSec": 20.52
+        },
+        {
+          "word": "keep",
+          "startSec": 20.52,
+          "endSec": 20.86
+        },
+        {
+          "word": "reinvesting.",
+          "startSec": 20.86,
+          "endSec": 21.54
+        },
+        {
+          "word": "Global",
+          "startSec": 21.8,
+          "endSec": 21.92
+        },
+        {
+          "word": "retail",
+          "startSec": 21.92,
+          "endSec": 22.14
+        },
+        {
+          "word": "sales",
+          "startSec": 22.14,
+          "endSec": 22.56
+        },
+        {
+          "word": "topped",
+          "startSec": 22.56,
+          "endSec": 22.72
+        },
+        {
+          "word": "$20.13",
+          "startSec": 22.72,
+          "endSec": 23.251
+        },
+        {
+          "word": "billion",
+          "startSec": 23.251,
+          "endSec": 24.18
+        },
+        {
+          "word": "last",
+          "startSec": 24.02,
+          "endSec": 24.58
+        },
+        {
+          "word": "year,",
+          "startSec": 24.58,
+          "endSec": 24.8
+        },
+        {
+          "word": "with",
+          "startSec": 25.08,
+          "endSec": 25.26
+        },
+        {
+          "word": "over",
+          "startSec": 25.26,
+          "endSec": 25.36
+        },
+        {
+          "word": "85%",
+          "startSec": 25.36,
+          "endSec": 25.56
+        },
+        {
+          "word": "of",
+          "startSec": 26.08,
+          "endSec": 26.18
+        },
+        {
+          "word": "U.S.",
+          "startSec": 26.18,
+          "endSec": 26.34
+        },
+        {
+          "word": "orders",
+          "startSec": 26.34,
+          "endSec": 26.58
+        },
+        {
+          "word": "arriving",
+          "startSec": 26.58,
+          "endSec": 27.0
+        },
+        {
+          "word": "digitally.",
+          "startSec": 27.0,
+          "endSec": 27.24
+        },
+        {
+          "word": "Corporate",
+          "startSec": 27.24,
+          "endSec": 27.84
+        },
+        {
+          "word": "turned",
+          "startSec": 27.84,
+          "endSec": 28.12
+        },
+        {
+          "word": "that",
+          "startSec": 28.12,
+          "endSec": 28.3
+        },
+        {
+          "word": "steady",
+          "startSec": 28.3,
+          "endSec": 28.52
+        },
+        {
+          "word": "volume",
+          "startSec": 28.52,
+          "endSec": 28.8
+        },
+        {
+          "word": "into",
+          "startSec": 28.8,
+          "endSec": 29.18
+        },
+        {
+          "word": "$671.5",
+          "startSec": 29.18,
+          "endSec": 30.74
+        },
+        {
+          "word": "million",
+          "startSec": 30.74,
+          "endSec": 31.14
+        },
+        {
+          "word": "in",
+          "startSec": 31.14,
+          "endSec": 31.32
+        },
+        {
+          "word": "free",
+          "startSec": 31.32,
+          "endSec": 31.48
+        },
+        {
+          "word": "cash",
+          "startSec": 31.48,
+          "endSec": 31.7
+        },
+        {
+          "word": "flow",
+          "startSec": 31.7,
+          "endSec": 31.94
+        },
+        {
+          "word": "while",
+          "startSec": 32.26,
+          "endSec": 32.42
+        },
+        {
+          "word": "carrying",
+          "startSec": 32.42,
+          "endSec": 32.68
+        },
+        {
+          "word": "the",
+          "startSec": 32.68,
+          "endSec": 32.82
+        },
+        {
+          "word": "heavy",
+          "startSec": 32.82,
+          "endSec": 32.96
+        },
+        {
+          "word": "dough",
+          "startSec": 32.96,
+          "endSec": 33.18
+        },
+        {
+          "word": "hubs",
+          "startSec": 33.18,
+          "endSec": 33.4
+        },
+        {
+          "word": "on",
+          "startSec": 33.4,
+          "endSec": 33.6
+        },
+        {
+          "word": "its",
+          "startSec": 33.6,
+          "endSec": 33.7
+        },
+        {
+          "word": "own",
+          "startSec": 33.7,
+          "endSec": 33.8
+        },
+        {
+          "word": "balance",
+          "startSec": 33.8,
+          "endSec": 34.0
+        },
+        {
+          "word": "sheet.",
+          "startSec": 34.0,
+          "endSec": 34.3
+        },
+        {
+          "word": "That's",
+          "startSec": 34.56,
+          "endSec": 34.8
+        },
+        {
+          "word": "the",
+          "startSec": 34.8,
+          "endSec": 34.92
+        },
+        {
+          "word": "real",
+          "startSec": 34.92,
+          "endSec": 35.08
+        },
+        {
+          "word": "lesson",
+          "startSec": 35.08,
+          "endSec": 35.48
+        },
+        {
+          "word": "hiding",
+          "startSec": 35.48,
+          "endSec": 35.74
+        },
+        {
+          "word": "inside",
+          "startSec": 35.74,
+          "endSec": 36.08
+        },
+        {
+          "word": "Domino's",
+          "startSec": 36.08,
+          "endSec": 36.52
+        },
+        {
+          "word": "annual",
+          "startSec": 36.52,
+          "endSec": 36.66
+        },
+        {
+          "word": "filing.",
+          "startSec": 36.66,
+          "endSec": 36.92
+        },
+        {
+          "word": "You",
+          "startSec": 37.36,
+          "endSec": 37.48
+        },
+        {
+          "word": "don't",
+          "startSec": 37.48,
+          "endSec": 37.66
+        },
+        {
+          "word": "have",
+          "startSec": 37.66,
+          "endSec": 37.96
+        },
+        {
+          "word": "to",
+          "startSec": 37.96,
+          "endSec": 38.16
+        },
+        {
+          "word": "maximize",
+          "startSec": 38.16,
+          "endSec": 38.5
+        },
+        {
+          "word": "margin",
+          "startSec": 38.5,
+          "endSec": 38.86
+        },
+        {
+          "word": "on",
+          "startSec": 38.86,
+          "endSec": 39.22
+        },
+        {
+          "word": "every",
+          "startSec": 39.22,
+          "endSec": 39.46
+        },
+        {
+          "word": "division",
+          "startSec": 39.46,
+          "endSec": 39.94
+        },
+        {
+          "word": "to",
+          "startSec": 39.94,
+          "endSec": 40.14
+        },
+        {
+          "word": "build",
+          "startSec": 40.14,
+          "endSec": 40.28
+        },
+        {
+          "word": "an",
+          "startSec": 40.28,
+          "endSec": 40.4
+        },
+        {
+          "word": "unstoppable",
+          "startSec": 40.4,
+          "endSec": 40.66
+        },
+        {
+          "word": "franchise.",
+          "startSec": 40.66,
+          "endSec": 41.12
+        },
+        {
+          "word": "Instead,",
+          "startSec": 41.68,
+          "endSec": 41.9
+        },
+        {
+          "word": "you",
+          "startSec": 42.14,
+          "endSec": 42.32
+        },
+        {
+          "word": "can",
+          "startSec": 42.32,
+          "endSec": 42.42
+        },
+        {
+          "word": "deliberately",
+          "startSec": 42.42,
+          "endSec": 42.58
+        },
+        {
+          "word": "run",
+          "startSec": 42.58,
+          "endSec": 43.06
+        },
+        {
+          "word": "a",
+          "startSec": 43.06,
+          "endSec": 43.24
+        },
+        {
+          "word": "boring",
+          "startSec": 43.24,
+          "endSec": 43.46
+        },
+        {
+          "word": "wholesale",
+          "startSec": 43.46,
+          "endSec": 44.02
+        },
+        {
+          "word": "freight",
+          "startSec": 44.02,
+          "endSec": 44.32
+        },
+        {
+          "word": "grid",
+          "startSec": 44.32,
+          "endSec": 44.56
+        },
+        {
+          "word": "at",
+          "startSec": 44.56,
+          "endSec": 44.76
+        },
+        {
+          "word": "modest",
+          "startSec": 44.76,
+          "endSec": 44.92
+        },
+        {
+          "word": "margins,",
+          "startSec": 44.92,
+          "endSec": 45.32
+        },
+        {
+          "word": "split",
+          "startSec": 45.76,
+          "endSec": 45.98
+        },
+        {
+          "word": "the",
+          "startSec": 45.98,
+          "endSec": 46.12
+        },
+        {
+          "word": "surplus",
+          "startSec": 46.12,
+          "endSec": 46.24
+        },
+        {
+          "word": "with",
+          "startSec": 46.24,
+          "endSec": 46.54
+        },
+        {
+          "word": "your",
+          "startSec": 46.54,
+          "endSec": 46.66
+        },
+        {
+          "word": "partners,",
+          "startSec": 46.66,
+          "endSec": 46.92
+        },
+        {
+          "word": "and",
+          "startSec": 47.22,
+          "endSec": 47.26
+        },
+        {
+          "word": "let",
+          "startSec": 47.24,
+          "endSec": 47.38
+        },
+        {
+          "word": "your",
+          "startSec": 47.38,
+          "endSec": 47.52
+        },
+        {
+          "word": "royalty",
+          "startSec": 47.52,
+          "endSec": 47.74
+        },
+        {
+          "word": "stream",
+          "startSec": 47.74,
+          "endSec": 48.08
+        },
+        {
+          "word": "compound",
+          "startSec": 48.08,
+          "endSec": 48.48
+        },
+        {
+          "word": "untouched.",
+          "startSec": 48.48,
+          "endSec": 48.92
+        },
+        {
+          "word": "Next",
+          "startSec": 49.54,
+          "endSec": 49.68
+        },
+        {
+          "word": "time",
+          "startSec": 49.68,
+          "endSec": 49.88
+        },
+        {
+          "word": "a",
+          "startSec": 49.88,
+          "endSec": 49.98
+        },
+        {
+          "word": "hot",
+          "startSec": 49.98,
+          "endSec": 50.08
+        },
+        {
+          "word": "cardboard",
+          "startSec": 50.08,
+          "endSec": 50.38
+        },
+        {
+          "word": "box",
+          "startSec": 50.38,
+          "endSec": 50.6
+        },
+        {
+          "word": "lands",
+          "startSec": 50.6,
+          "endSec": 50.88
+        },
+        {
+          "word": "on",
+          "startSec": 50.88,
+          "endSec": 51.06
+        },
+        {
+          "word": "your",
+          "startSec": 51.06,
+          "endSec": 51.14
+        },
+        {
+          "word": "doorstep,",
+          "startSec": 51.14,
+          "endSec": 51.52
+        },
+        {
+          "word": "remember",
+          "startSec": 51.82,
+          "endSec": 52.02
+        },
+        {
+          "word": "what",
+          "startSec": 52.02,
+          "endSec": 52.3
+        },
+        {
+          "word": "you're",
+          "startSec": 52.3,
+          "endSec": 52.4
+        },
+        {
+          "word": "really",
+          "startSec": 52.4,
+          "endSec": 52.62
+        },
+        {
+          "word": "holding.",
+          "startSec": 52.62,
+          "endSec": 52.94
+        },
+        {
+          "word": "The",
+          "startSec": 52.94,
+          "endSec": 53.36
+        },
+        {
+          "word": "pizza",
+          "startSec": 53.36,
+          "endSec": 53.5
+        },
+        {
+          "word": "is",
+          "startSec": 53.5,
+          "endSec": 53.84
+        },
+        {
+          "word": "just",
+          "startSec": 53.84,
+          "endSec": 53.98
+        },
+        {
+          "word": "the",
+          "startSec": 53.98,
+          "endSec": 54.14
+        },
+        {
+          "word": "storefront",
+          "startSec": 54.14,
+          "endSec": 54.42
+        },
+        {
+          "word": "for",
+          "startSec": 54.42,
+          "endSec": 54.78
+        },
+        {
+          "word": "a",
+          "startSec": 54.78,
+          "endSec": 54.84
+        },
+        {
+          "word": "wholesale",
+          "startSec": 54.84,
+          "endSec": 55.06
+        },
+        {
+          "word": "dough",
+          "startSec": 55.06,
+          "endSec": 55.46
+        },
+        {
+          "word": "and",
+          "startSec": 55.46,
+          "endSec": 55.66
+        },
+        {
+          "word": "ingredients",
+          "startSec": 55.66,
+          "endSec": 55.9
+        },
+        {
+          "word": "empire",
+          "startSec": 55.9,
+          "endSec": 56.42
+        },
+        {
+          "word": "pulling",
+          "startSec": 56.42,
+          "endSec": 56.84
+        },
+        {
+          "word": "in",
+          "startSec": 56.84,
+          "endSec": 57.02
+        },
+        {
+          "word": "$2.99",
+          "startSec": 57.02,
+          "endSec": 57.416
+        },
+        {
+          "word": "billion",
+          "startSec": 57.416,
+          "endSec": 58.34
+        },
+        {
+          "word": "a",
+          "startSec": 58.18,
+          "endSec": 58.74
+        },
+        {
+          "word": "year.",
+          "startSec": 58.74,
+          "endSec": 58.9
+        }
+      ]
+    }
+  ]
+}

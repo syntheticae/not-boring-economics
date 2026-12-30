@@ -1,0 +1,758 @@
+1
+00:00:00,000 --> 00:00:03,880
+You pay your local Domino's for a hot
+pie, yet corporate still takes over 60%
+
+2
+00:00:04,400 --> 00:00:07,840
+of its revenue shipping raw dough,
+cheese, and cardboard boxes.
+
+3
+00:00:08,380 --> 00:00:09,440
+Look past the pepperoni.
+
+4
+00:00:09,700 --> 00:00:12,100
+Check the company's latest annual
+filing with federal regulators,
+
+5
+00:00:12,440 --> 00:00:14,940
+and you'll spot a logistics
+giant disguised as a restaurant.
+
+6
+00:00:15,360 --> 00:00:17,640
+Out of $4.94 billion in total revenue,
+
+7
+00:00:17,660 --> 00:00:21,500
+$2.99 billion flowed straight
+from its wholesale supply chain.
+
+8
+00:00:21,780 --> 00:00:23,800
+Almost none of that food ever
+gets baked by corporate staff.
+
+9
+00:00:24,200 --> 00:00:26,800
+Across 22,142 global locations,
+
+10
+00:00:27,060 --> 00:00:29,100
+independent owners run
+nearly the entire brand.
+
+11
+00:00:29,120 --> 00:00:32,400
+Headquarters operates just
+262 company stores in America.
+
+12
+00:00:33,020 --> 00:00:34,540
+You don't hand your cash to
+corporate at the counter.
+
+13
+00:00:34,880 --> 00:00:37,920
+Instead, you pay a local franchise
+owner, and across North America,
+
+14
+00:00:38,160 --> 00:00:41,440
+that owner buys pallets of fresh dough
+and mozzarella straight from headquarters.
+
+15
+00:00:42,060 --> 00:00:44,820
+That setup hides two sharper surprises
+inside the accounting ledger.
+
+16
+00:00:45,260 --> 00:00:48,800
+First, corporate doesn't even legally
+force American store owners to buy its food,
+
+17
+00:00:49,120 --> 00:00:50,120
+yet almost everyone does anyway.
+
+18
+00:00:50,440 --> 00:00:53,820
+Second, that massive freight division
+isn't where Domino's makes most of its profit.
+
+19
+00:00:54,060 --> 00:00:57,480
+So why would a global pizza brand pour
+tens of millions in capital each year into
+
+20
+00:00:57,500 --> 00:01:00,120
+dough factories and supply
+logistics for thin margins?
+
+21
+00:01:00,720 --> 00:01:04,180
+Because that supply chain is the lock
+guarding fast food's cleanest royalty engine.
+
+22
+00:01:04,520 --> 00:01:05,520
+Let's open the books.
+
+23
+00:01:06,633 --> 00:01:09,753
+You can trace this logistics machine
+back to a tiny shop in Michigan.
+
+24
+00:01:10,113 --> 00:01:13,093
+Domino's annual filing records
+that the chain started in 1960,
+
+25
+00:01:13,113 --> 00:01:15,653
+adopted the Domino's Pizza name in 1965,
+
+26
+00:01:16,153 --> 00:01:18,013
+and opened its first
+franchise right after.
+
+27
+00:01:18,513 --> 00:01:21,713
+Historical accounts add that brothers Tom
+and James Monaghan bought a shop called
+
+28
+00:01:21,733 --> 00:01:26,133
+DomiNick's in Ypsilanti before James
+traded his stake for a used Volkswagen Beetle.
+
+29
+00:01:26,513 --> 00:01:28,353
+Then disaster forced a smarter blueprint.
+
+30
+00:01:28,773 --> 00:01:33,253
+In 1968, historical records describe a
+fire wiping out headquarters alongside the
+
+31
+00:01:33,273 --> 00:01:34,833
+company's first supply commissary.
+
+32
+00:01:35,033 --> 00:01:37,773
+Rather than letting every new store
+mix flour in cramped back rooms,
+
+33
+00:01:38,093 --> 00:01:40,813
+Domino's doubled down on
+centralized regional dough hubs.
+
+34
+00:01:41,153 --> 00:01:43,053
+That choice changed
+store economics forever.
+
+35
+00:01:43,493 --> 00:01:46,713
+Walk into your neighborhood Domino's
+today, and the layout looks shockingly tight.
+
+36
+00:01:46,733 --> 00:01:49,193
+Because fresh dough balls
+arrive pre-mixed in trays,
+
+37
+00:01:49,493 --> 00:01:52,753
+franchisees don't need giant industrial
+mixers, huge dry-storage rooms,
+
+38
+00:01:52,773 --> 00:01:54,133
+or extra morning prep shifts.
+
+39
+00:01:54,493 --> 00:01:57,793
+Smaller storefronts mean lower commercial
+rent, so owners can push carryout orders
+
+40
+00:01:57,813 --> 00:01:58,813
+out the door faster.
+
+41
+00:01:59,013 --> 00:02:02,253
+Over the decades, that local bakery
+workaround scaled into an industrial freight
+
+42
+00:02:02,273 --> 00:02:02,513
+grid.
+
+43
+00:02:02,533 --> 00:02:06,373
+According to Domino's latest filing,
+corporate now runs 30 supply centers across the
+
+44
+00:02:06,393 --> 00:02:06,553
+U.S.
+
+45
+00:02:06,573 --> 00:02:09,433
+and Canada, backed by over 1,100
+leased trucks and trailers.
+
+46
+00:02:09,873 --> 00:02:13,193
+You see a pizza shop on the corner, yet
+behind it sits a wholesale food distributor.
+
+47
+00:02:14,866 --> 00:02:17,606
+Now stack Domino's audited
+revenue streams side by side,
+
+48
+00:02:17,626 --> 00:02:20,026
+and the business splits into
+two very different worlds.
+
+49
+00:02:20,466 --> 00:02:23,746
+Supply chain dominates the top
+line at 60.5% of total revenue.
+
+50
+00:02:23,946 --> 00:02:24,146
+U.S.
+
+51
+00:02:24,166 --> 00:02:26,826
+and international franchise royalties
+bring in a much smaller slice,
+
+52
+00:02:27,106 --> 00:02:30,266
+while company stores and a zero-profit
+national ad fund round out the rest.
+
+53
+00:02:30,746 --> 00:02:33,726
+Flip to the segment profit footnote,
+though, and that picture turns upside down.
+
+54
+00:02:34,066 --> 00:02:36,746
+Shipping dough, cheese, and
+boxes is heavy, low-margin work,
+
+55
+00:02:36,986 --> 00:02:38,786
+earning an 11.5% gross margin.
+
+56
+00:02:39,206 --> 00:02:42,966
+That sprawling wholesale network delivered
+$320.1 million in segment income,
+
+57
+00:02:42,986 --> 00:02:43,986
+or just 27%
+
+58
+00:02:44,286 --> 00:02:45,286
+of total segment earnings.
+
+59
+00:02:45,726 --> 00:02:48,566
+Meanwhile, franchise royalties carry zero
+cost of sales on the income statement.
+
+60
+00:02:48,766 --> 00:02:52,666
+Combined domestic and foreign royalties
+totaled roughly $1.02 billion,
+
+61
+00:02:52,886 --> 00:02:53,886
+yet delivered nearly 72%
+
+62
+00:02:54,306 --> 00:02:56,586
+of Domino's gross profit
+excluding pass-through ads.
+
+63
+00:02:57,166 --> 00:03:00,766
+International franchising alone ran
+an extraordinary 85.2% segment margin.
+
+64
+00:03:01,246 --> 00:03:02,806
+Look at the paradox
+staring right back at you.
+
+65
+00:03:03,146 --> 00:03:06,026
+Corporate could boost its headline profit
+percentage overnight by spinning off its
+
+66
+00:03:06,046 --> 00:03:07,046
+trucks and dough factories.
+
+67
+00:03:07,366 --> 00:03:09,526
+Most Wall Street playbooks
+would urge executives to do it.
+
+68
+00:03:09,766 --> 00:03:11,506
+Yet Domino's refuses
+to let go of the dough.
+
+69
+00:03:13,066 --> 00:03:16,466
+Ask yourself how Domino's keeps thousands
+of independent store owners buying from
+
+70
+00:03:16,486 --> 00:03:18,146
+corporate without a legal mandate.
+
+71
+00:03:18,506 --> 00:03:19,166
+Under Domino's U.S.
+
+72
+00:03:19,186 --> 00:03:22,506
+franchise contracts, owners stay free to
+source approved ingredients elsewhere.
+
+73
+00:03:23,046 --> 00:03:27,326
+Yet the annual filing confirms over 7,800
+of its North American stores still buy
+
+74
+00:03:27,346 --> 00:03:30,186
+from corporate centers,
+crossing 99.5% participation.
+
+75
+00:03:30,826 --> 00:03:32,626
+The hook is a clever
+profit-sharing contract.
+
+76
+00:03:33,086 --> 00:03:33,386
+When a U.S.
+
+77
+00:03:33,406 --> 00:03:36,246
+or Canadian franchisee agrees to
+buy all of its food from Domino's,
+
+78
+00:03:36,426 --> 00:03:39,626
+corporate hands back 50% of its pre-tax
+supply chain profits to participating
+
+79
+00:03:39,646 --> 00:03:40,166
+stores.
+
+80
+00:03:40,186 --> 00:03:43,926
+In the latest fiscal year, those
+rebates reached $193 million,
+
+81
+00:03:44,426 --> 00:03:47,726
+rising sharply from $138.7
+million a couple years earlier.
+
+82
+00:03:48,026 --> 00:03:49,966
+Spread that pool across
+franchised North American stores,
+
+83
+00:03:50,266 --> 00:03:54,486
+and the average location pockets
+roughly $25,500 a year in rebate checks.
+
+84
+00:03:54,806 --> 00:03:56,466
+That math flips owner
+psychology overnight.
+
+85
+00:03:56,946 --> 00:03:59,966
+When you run a store, corporate's dough
+truck stops feeling like a greedy middleman
+
+86
+00:03:59,986 --> 00:04:02,826
+tax and starts working like
+your own bulk-buying co-op.
+
+87
+00:04:02,846 --> 00:04:05,566
+Better still, Domino's shields its own
+ledger from volatile dairy markets.
+
+88
+00:04:06,006 --> 00:04:07,986
+Mozzarella cheese is the
+biggest food cost in every box,
+
+89
+00:04:08,006 --> 00:04:11,966
+so corporate prices cheese off the CME
+cheddar block benchmark plus a fixed dollar
+
+90
+00:04:11,986 --> 00:04:12,646
+markup.
+
+91
+00:04:12,666 --> 00:04:15,726
+Even when dairy prices swing wildly,
+headquarters protects its dollar profit per
+
+92
+00:04:15,746 --> 00:04:16,746
+pound.
+
+93
+00:04:17,499 --> 00:04:21,239
+Step inside the supply chain network and
+watch how physical steel feeds the royalty
+
+94
+00:04:21,259 --> 00:04:21,979
+ledger.
+
+95
+00:04:21,999 --> 00:04:25,139
+Running dough factories isn't cheap, so
+corporate absorbs the heavy lifting itself.
+
+96
+00:04:25,399 --> 00:04:28,339
+Supply chain took $57.4
+million in capital spending,
+
+97
+00:04:28,599 --> 00:04:31,259
+or 85% of segment
+investment across mixers,
+
+98
+00:04:31,419 --> 00:04:32,419
+centers, and supply logistics.
+
+99
+00:04:32,939 --> 00:04:34,419
+Now trace every dollar around this loop.
+
+100
+00:04:34,759 --> 00:04:37,619
+Regional centers mix fresh dough balls
+into trays and roll trucks straight to
+
+101
+00:04:37,639 --> 00:04:38,539
+franchised ovens.
+
+102
+00:04:38,559 --> 00:04:41,259
+Half the pre-tax center surplus
+rebounds as year-end rebates,
+
+103
+00:04:41,399 --> 00:04:43,679
+leaving corporate a steady
+10.7% segment margin.
+
+104
+00:04:44,019 --> 00:04:47,139
+In return, thriving kitchens
+mail back clean 5.5% U.S.
+
+105
+00:04:47,159 --> 00:04:48,019
+royalties.
+
+106
+00:04:48,039 --> 00:04:51,119
+That closed loop keeps franchisees eager
+to build instead of fighting headquarters.
+
+107
+00:04:51,699 --> 00:04:53,899
+Unaudited investor data
+estimates the average U.S.
+
+108
+00:04:53,919 --> 00:04:57,659
+franchised store earned
+$166,000 in EBITDA last year,
+
+109
+00:04:57,779 --> 00:05:00,059
+supporting a 99% renewal
+rate across the system.
+
+110
+00:05:00,359 --> 00:05:02,419
+You don't walk away from a supplier
+that helps fund your next storefront.
+
+111
+00:05:02,839 --> 00:05:04,619
+The trucks aren't dead weight
+dragging down corporate margins.
+
+112
+00:05:05,319 --> 00:05:07,419
+Instead, they're the moat
+keeping every franchisee stocked,
+
+113
+00:05:07,739 --> 00:05:09,599
+profitable, and opening
+another shop down the street.
+
+114
+00:05:11,032 --> 00:05:14,752
+To see how hard this model is to copy, put
+America's three biggest pizza chains on
+
+115
+00:05:14,772 --> 00:05:15,592
+the same desk.
+
+116
+00:05:15,612 --> 00:05:17,752
+Each brand made a totally
+different supply-chain bet,
+
+117
+00:05:17,992 --> 00:05:20,612
+and their latest annual filings
+show sharply different results.
+
+118
+00:05:21,032 --> 00:05:22,032
+Start with Papa John's.
+
+119
+00:05:22,052 --> 00:05:25,452
+Like Domino's, it owns its dough
+factories, running regional quality control centers
+
+120
+00:05:25,472 --> 00:05:27,432
+that bring in 45.3% of revenue.
+
+121
+00:05:27,712 --> 00:05:31,372
+Unlike Domino's, Papa John's legally
+requires domestic franchisees to buy corporate
+
+122
+00:05:31,392 --> 00:05:32,392
+dough and sauce.
+
+123
+00:05:32,432 --> 00:05:35,552
+Yet without Domino's store density, and
+weighed down by company-owned stores and
+
+124
+00:05:35,572 --> 00:05:39,512
+overseas drag, Papa John's finished the
+year at just a 4.3% consolidated operating
+
+125
+00:05:39,532 --> 00:05:39,952
+margin.
+
+126
+00:05:39,972 --> 00:05:41,992
+Now swing to the opposite
+extreme at Pizza Hut.
+
+127
+00:05:42,232 --> 00:05:42,532
+Parent Yum!
+
+128
+00:05:42,552 --> 00:05:45,032
+Brands owns zero dough
+commissaries, outsourcing U.S.
+
+129
+00:05:45,052 --> 00:05:47,952
+buying to a co-op called
+RSCS and distributor McLane.
+
+130
+00:05:47,972 --> 00:05:52,772
+On paper, that asset-light setup shines:
+Pizza Hut posted a 33.6% division operating
+
+131
+00:05:52,792 --> 00:05:53,372
+margin.
+
+132
+00:05:53,392 --> 00:05:57,592
+Yet its operating profit fell sharply,
+its footprint shrank by 251 net stores,
+
+133
+00:05:57,612 --> 00:05:58,212
+and Yum!
+
+134
+00:05:58,232 --> 00:05:59,392
+launched a strategic review.
+
+135
+00:05:59,412 --> 00:06:01,972
+Domino's sits right in the
+sweet spot between both rivals.
+
+136
+00:06:02,472 --> 00:06:06,092
+Its consolidated operating margin
+sits lower than Pizza Hut's at 19.3%,
+
+137
+00:06:06,112 --> 00:06:11,032
+yet Domino's delivered $954 million
+in operating income and added 776
+
+138
+00:06:11,052 --> 00:06:12,152
+net stores worldwide.
+
+139
+00:06:12,592 --> 00:06:14,952
+You can't eat a pretty paper
+margin if your stores stop growing.
+
+140
+00:06:16,465 --> 00:06:19,305
+Pull back and look at who actually
+runs the ovens inside this machine.
+
+141
+00:06:19,665 --> 00:06:23,805
+Across the United States, just 754
+independent owners operate Domino's franchised
+
+142
+00:06:23,825 --> 00:06:26,005
+footprint, averaging
+roughly nine stores apiece.
+
+143
+00:06:26,585 --> 00:06:29,685
+Almost all of them started inside a shop
+answering phones or delivering pies,
+
+144
+00:06:29,985 --> 00:06:32,185
+so corporate isn't managing
+passive Wall Street investors.
+
+145
+00:06:32,805 --> 00:06:35,705
+Because headquarters shares supply
+chain scale and keeps store labor lean,
+
+146
+00:06:36,025 --> 00:06:38,005
+those longtime operators keep reinvesting.
+
+147
+00:06:38,265 --> 00:06:41,265
+Global retail sales topped
+$20.13 billion last year,
+
+148
+00:06:41,545 --> 00:06:42,785
+with over 85% of U.S.
+
+149
+00:06:42,805 --> 00:06:43,685
+orders arriving digitally.
+
+150
+00:06:43,705 --> 00:06:48,865
+Corporate turned that steady volume into
+$671.5 million in free cash flow while
+
+151
+00:06:48,885 --> 00:06:50,765
+carrying the heavy dough hubs
+on its own balance sheet.
+
+152
+00:06:51,025 --> 00:06:53,385
+That's the real lesson hiding
+inside Domino's annual filing.
+
+153
+00:06:53,825 --> 00:06:57,105
+You don't have to maximize margin on
+every division to build an unstoppable
+
+154
+00:06:57,125 --> 00:06:58,125
+franchise.
+
+155
+00:06:58,145 --> 00:07:01,785
+Instead, you can deliberately run a boring
+wholesale freight grid at modest margins,
+
+156
+00:07:02,225 --> 00:07:04,925
+split the surplus with your partners,
+and let your royalty stream compound
+
+157
+00:07:04,945 --> 00:07:05,945
+untouched.
+
+158
+00:07:06,005 --> 00:07:07,985
+Next time a hot cardboard
+box lands on your doorstep,
+
+159
+00:07:08,285 --> 00:07:09,385
+remember what you're really holding.
+
+160
+00:07:09,405 --> 00:07:12,865
+The pizza is just the storefront for a
+wholesale dough and ingredients empire
+
+161
+00:07:12,885 --> 00:07:15,365
+pulling in $2.99 billion a year.

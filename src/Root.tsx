@@ -393,6 +393,18 @@ import { EP31_CHAPTER_COMP_IDS, getEp31Chapter } from "./episodes/ep31/chapters/
 import { Ep31Short1Vertical } from "./episodes/ep31/verticals/Ep31Short1Vertical";
 import { Ep31Short2Vertical } from "./episodes/ep31/verticals/Ep31Short2Vertical";
 import { EP31_VERTICAL_COMP_IDS, getEp31Vertical } from "./episodes/ep31/verticals/verticalHelpers";
+import { Ep32ThumbA } from "./episodes/ep32/Ep32Thumbnails";
+import { Ep32Ch01DoughParadoxHook } from "./episodes/ep32/chapters/Ep32Ch01DoughParadoxHook";
+import { Ep32Ch02OriginOfTheCommissary } from "./episodes/ep32/chapters/Ep32Ch02OriginOfTheCommissary";
+import { Ep32Ch03RevenueMixVsProfit } from "./episodes/ep32/chapters/Ep32Ch03RevenueMixVsProfit";
+import { Ep32Ch04FiftyFiftyRebateTrap } from "./episodes/ep32/chapters/Ep32Ch04FiftyFiftyRebateTrap";
+import { Ep32Ch05DoughCommissaryDiorama } from "./episodes/ep32/chapters/Ep32Ch05DoughCommissaryDiorama";
+import { Ep32Ch06PizzaWarsPeerAudit } from "./episodes/ep32/chapters/Ep32Ch06PizzaWarsPeerAudit";
+import { Ep32Ch07LogisticsEmpireTakeaway } from "./episodes/ep32/chapters/Ep32Ch07LogisticsEmpireTakeaway";
+import { EP32_CHAPTER_COMP_IDS, getEp32Chapter } from "./episodes/ep32/chapters/chapterHelpers";
+import { Ep32Short1Vertical } from "./episodes/ep32/verticals/Ep32Short1Vertical";
+import { Ep32Short2Vertical } from "./episodes/ep32/verticals/Ep32Short2Vertical";
+import { EP32_VERTICAL_COMP_IDS, getEp32Vertical } from "./episodes/ep32/verticals/verticalHelpers";
 
 const EP01_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
   { id: "ch01", comp: Ep01Ch01ColdOpen },
@@ -870,6 +882,21 @@ const EP31_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
 const EP31_VERTICALS: Array<{ id: string; comp: React.FC }> = [
   { id: "short1", comp: Ep31Short1Vertical },
   { id: "short2", comp: Ep31Short2Vertical },
+];
+
+const EP32_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
+  { id: "ch01", comp: Ep32Ch01DoughParadoxHook },
+  { id: "ch02", comp: Ep32Ch02OriginOfTheCommissary },
+  { id: "ch03", comp: Ep32Ch03RevenueMixVsProfit },
+  { id: "ch04", comp: Ep32Ch04FiftyFiftyRebateTrap },
+  { id: "ch05", comp: Ep32Ch05DoughCommissaryDiorama },
+  { id: "ch06", comp: Ep32Ch06PizzaWarsPeerAudit },
+  { id: "ch07", comp: Ep32Ch07LogisticsEmpireTakeaway },
+];
+
+const EP32_VERTICALS: Array<{ id: string; comp: React.FC }> = [
+  { id: "short1", comp: Ep32Short1Vertical },
+  { id: "short2", comp: Ep32Short2Vertical },
 ];
 
 export const RemotionRoot: React.FC = () => {
@@ -2105,6 +2132,46 @@ export const RemotionRoot: React.FC = () => {
         <Composition
           id="Ep31ThumbA"
           component={Ep31ThumbA}
+          durationInFrames={1}
+          fps={30}
+          width={1280}
+          height={720}
+        />
+      </Folder>
+      <Folder name="NotBoringEconomics-EP32">
+        {EP32_VERTICALS.map(({ id, comp }) => {
+          const v = getEp32Vertical(id);
+          const compId = v.compId || EP32_VERTICAL_COMP_IDS[id];
+          return (
+            <Composition
+              key={compId}
+              id={compId}
+              component={comp}
+              durationInFrames={v.durationFrames}
+              fps={30}
+              width={1080}
+              height={1920}
+            />
+          );
+        })}
+        {EP32_FULL_CHAPTERS.map(({ id, comp }) => {
+          const ch = getEp32Chapter(id);
+          const compId = ch.compId || EP32_CHAPTER_COMP_IDS[id];
+          return (
+            <Composition
+              key={compId}
+              id={compId}
+              component={comp}
+              durationInFrames={ch.durationFrames}
+              fps={30}
+              width={1920}
+              height={1080}
+            />
+          );
+        })}
+        <Composition
+          id="Ep32ThumbA"
+          component={Ep32ThumbA}
           durationInFrames={1}
           fps={30}
           width={1280}
