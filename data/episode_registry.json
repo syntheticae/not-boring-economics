@@ -3537,7 +3537,146 @@
         "archiveSha256": "209a3f8f25bd3f0d3ec2b4d2b36e412684aef45daf1a05f673d39791d2b88435",
         "archivedUtc": "2026-12-30T00:06:11Z"
       }
+    },
+    {
+      "id": "ep30",
+      "status": "completed",
+      "title": "Why Flying Farther Costs $200 Less",
+      "evidenceTrack": "Track 3",
+      "primaryFiling": "U.S. DOT BTS T-100 Airport Shares (2024-25) + U.S. GAO-01-831 & GAO-01-518T + Borenstein (1989) + Brueckner & Spiller (1994) + Smith et al. (1992) + Gaggero & Luttmann (2023) + Wang & Ye (2016) + N.D. Ill. 1:14-cv-09214 + N.D. Tex. 4:23-cv-00860-P + CBS News (Jul 2023)",
+      "pillar": "Economic Thought Experiments",
+      "ticker": null,
+      "thumbnailFile": "Ep30_Thumb_A.png",
+      "openingArchetype": "LiveWarehouseReceiptHook",
+      "thumbnailArchetype": "TactilePhysicalMetaphor",
+      "bgPalette": "OBSIDIAN",
+      "layoutGeometry": "Z-Depth Breakthrough",
+      "bgmActs": [
+        "bgm_nbe_market_b.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52655503002",
+      "distinctiveEntities": [
+        "American Airlines",
+        "Charlotte Douglas (CLT)",
+        "Skiplagged",
+        "Aktarer Zaman",
+        "United Airlines",
+        "Lufthansa",
+        "Civil Aeronautics Board",
+        "Airline Deregulation Act of 1978",
+        "Arthur Pigou",
+        "Severin Borenstein",
+        "Jan Brueckner",
+        "Pablo Spiller",
+        "Kenneth Littlewood",
+        "Peter Belobaba",
+        "Robert Crandall",
+        "DINAMO",
+        "People Express",
+        "U.S. GAO"
+      ],
+      "durationSec16x9": 476.31,
+      "verticalPack": {
+        "files": [
+          "Ep30_Short1_9x16.mp4",
+          "Ep30_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          48.31,
+          45.61
+        ],
+        "metrics": {
+          "lufs": [
+            -14.5,
+            -14.7
+          ],
+          "truePeak": [
+            -2.0,
+            -4.1
+          ],
+          "brollCoverageAvg": 40.3
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "round": 1,
+          "verdict": "PASS",
+          "score": 91,
+          "winner": "optA",
+          "bgPalette": "OBSIDIAN",
+          "layoutGeometry": "Z-Depth Breakthrough",
+          "minDeltaE": 61.29,
+          "hardBlockers": []
+        },
+        "gateS": {
+          "round": 2,
+          "verdict": "PASS",
+          "score": 96,
+          "autoFails": [],
+          "ttsCalls": 12,
+          "resynths": 3
+        },
+        "gateB": {
+          "round": 2,
+          "verdict": "PASS",
+          "score": 94,
+          "autoFails": [],
+          "rndVerdict": "PROMOTE",
+          "promotedBoard": "HubFareArbitrageBoard.tsx",
+          "promotedDiorama": "HubSpokeRunwayDiorama.tsx",
+          "dioramaLuma": [
+            226.29,
+            229.91
+          ]
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.6,
+        "truePeak16x9": -4.0,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 28.8,
+        "dioramaLumaMin": 226.29
+      },
+      "innovationBet": {
+        "name": "HubFareArbitrageBoard",
+        "path": "src/components/nbe/HubFareArbitrageBoard.tsx",
+        "diorama": "src/components/nbe/HubSpokeRunwayDiorama.tsx",
+        "verdict": "PROMOTE",
+        "score": 94
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.4",
+        "startedUtc": "2026-12-30T00:37:16Z",
+        "dispatchedUtc": "2026-12-30T01:33:29Z",
+        "completedUtc": "2026-12-30T01:49:41Z",
+        "totalCycleMinutes": 72.4,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 72.4,
+        "preProdMinutes": 56.2,
+        "cloudRenderMinutes": 11.9,
+        "proofQaMinutes": 1.9,
+        "deltaVsPrevMinutes": -6.5,
+        "tempoMedianPct": null,
+        "lufs": -14.6,
+        "truePeak": -4.0,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 1.2,
+          "sec_research": 10.3,
+          "script_vo": 14.9,
+          "tsx": 12.0,
+          "stills_qa": 17.9,
+          "qa_handoff": 1.9,
+          "cloudRender": 11.9
+        },
+        "topBottleneck": "stills_qa (17.9m across 3 pre-Gate-B layout polishes + Gate B R1 88->R2 94/100 1-blocker opacity fix + pre-dispatch promote) and script_vo (14.9m incl. Gate S R1->R2 96/100 + 2m40s 4-wide Puck TTS + 2 targeted diction re-synths) — setting a NEW ALL-TIME preProd RECORD of 56.3m (-6.9m vs EP29 63.2m!)",
+        "upgradeApplied": "NEW ALL-TIME pre-prod record (56.3m vs EP29 63.2m) via v5.4 parallel DAG: Track 3 primary-source airline economics dossier (7.58 KB, 10 official/academic/court URLs), Gate A R1 PASS 91/100 (OBSIDIAN / Z-Depth Breakthrough 'HIDDEN CITY', minDeltaE=61.29), Gate S R2 PASS 96/100 (0 errors/0 warnings), 4-wide Puck VO (2m40s, 0.3 WPM spread 191.5-191.8 WPM, 175 EN-only SRT cues), 16 daylight B-roll clips trimmed inside W1 (20.98 MB, 0 repeats, 0 foreign signs), 3 disjoint TSX workers in 12.0m (0 tsc / 0 lint errors first try), Gate B R2 PASS 94/100, and pre-dispatch PROMOTE of HubFareArbitrageBoard.tsx + HubSpokeRunwayDiorama.tsx (226.29-229.91 luma) + 2 cutouts to public/media/nbe/."
+      }
     }
   ],
-  "updatedUtc": "2026-12-30T00:05:03Z"
+  "updatedUtc": "2026-12-30T01:49:41Z"
 }

@@ -1,0 +1,141 @@
+{
+  "episode": "ep30",
+  "title": "Why Flying Farther Costs $200 Less",
+  "pillar": "Economic Thought Experiments",
+  "evidenceTrack": "Track 3",
+  "ticker": null,
+  "thumbnailText": "HIDDEN CITY",
+  "thumbnailFile": "Final/Episode 30/Ep30_Thumb_A.png",
+  "srtEnFile": "Final/Episode 30/Ep30_Master_16x9.en.srt",
+  "description": "How can an airline charge over $400 to land in Charlotte, yet sell a seat on the exact same plane for $150 if your ticket continues to New York? In this primary-source economic breakdown, we trace how the Airline Deregulation Act of 1978 replaced federal distance pricing with hub-and-spoke fortress hubs (American ~89% at CLT, Delta >80% at ATL), how Arthur Pigou's third-degree price discrimination and American's $1.4B DINAMO yield-management software turn perishable airline seats ($0 salvage value at door close, ~$20-$50 marginal cost) into invisible price fences, why hidden-city fare inversions appear on 23.8% of legacy itineraries (Gaggero & Luttmann 2023, N=473,562), what really happened in United v. Zaman, Lufthansa's Berlin dismissal, and American Airlines' $9.4M Texas copyright verdict against Skiplagged, and why U.S. GAO auditors warned banning hub pricing rules could raise fares for smaller spoke cities.\n\nDisclaimer: Educational economic, market-structure, and public court-record analysis only — never financial advice and never instructions or encouragement to violate any airline's Contract of Carriage.\n\nChapters:\n0:00 Why Flying Farther Costs Over $200 Less\n1:05 How 1978 Deregulation Built Fortress Hubs\n2:10 Fortress Hubs and Third-Degree Price Discrimination\n3:22 Inside the Algorithms Pricing Your Seat\n4:32 Inside the Fortress Hub Runway\n5:34 Why Airlines Took Hidden-City Sites to Court\n6:47 Why Banning Hub Pricing Could Raise Your Fare\n\nPrimary Sources:\n- GAO-01-831 (2001): https://www.gao.gov/products/gao-01-831\n- GAO-01-518T (2001, DOT 41% Hub Premium): https://www.gao.gov/products/gao-01-518t\n- DOT BTS Airport Market Share: https://www.transtats.bts.gov/airports.asp\n- Borenstein (1989), *RAND J. Econ.*: https://doi.org/10.2307/2555575\n- Brueckner & Spiller (1994), *J. Law & Econ.*: https://doi.org/10.1086/467318\n- Smith, Leimkuhler & Darrow (1992), *Interfaces*: https://doi.org/10.1287/inte.22.1.8\n- Gaggero & Luttmann (2023), *Transp. Res. Part E*: https://doi.org/10.1016/j.tre.2023.103086\n- *United v. Zaman* (`1:14-cv-09214`, GovInfo PDF): https://www.govinfo.gov/content/pkg/USCOURTS-ilnd-1_14-cv-09214/pdf/USCOURTS-ilnd-1_14-cv-09214-0.pdf\n- *AA v. Skiplagged* (`4:23-cv-00860-P`, GovInfo): https://www.govinfo.gov/app/details/USCOURTS-txnd-4_23-cv-00860\n- CBS News (Jul 2023, `$150` vs `$400+` CLT): https://www.cbsnews.com/news/what-is-skiplagging-airline-ticket-legal-fine/",
+  "tags": [
+    "Not Boring Economics",
+    "why longer flights cost less",
+    "hidden city ticketing explained",
+    "skiplagging economics",
+    "airline pricing explained",
+    "fortress hubs airlines",
+    "hub and spoke network economics",
+    "airline yield management",
+    "third degree price discrimination",
+    "American Airlines vs Skiplagged",
+    "Airline Deregulation Act 1978",
+    "economic thought experiments"
+  ],
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep30Short1Vertical",
+      "role": "standalone_short",
+      "title": "Why a Longer Flight Costs Over $200 Less Than Direct",
+      "description": "Why would an airline charge over $400 to land in Charlotte, yet only $150 to keep flying past it on the exact same plane? Airlines don't price boarding passes by miles or fuel burned — they price city-pair competition. At Charlotte, American controls nearly 89% of traffic with regional partners, while flights past Charlotte to New York face fierce rival hub competition.\n\nDisclaimer: Educational economic analysis only — never financial advice or travel-contract evasion instructions."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep30Short2Vertical",
+      "role": "standalone_short",
+      "title": "Why Airlines Won $9.4M Fighting Hidden-City Tickets",
+      "description": "Getting off a plane during a layover isn't a federal crime, yet American Airlines won a $9.4 million Texas jury verdict against Skiplagged (upheld May 2025, now on appeal in the 5th Circuit). Here's the legal and economic twist: the court dismissed contract claims and jurors awarded $0 on trademark claims, finding copyright infringement over American's website materials — while federal GAO auditors warned scrapping hidden-city rules could raise fares for connecting flyers.\n\nDisclaimer: Educational economic and public court-record analysis only — never financial advice or travel-contract evasion instructions."
+    }
+  ],
+  "openingArchetype": "LiveWarehouseReceiptHook",
+  "thumbnailArchetype": "TactilePhysicalMetaphor",
+  "bgPalette": "OBSIDIAN",
+  "layoutGeometry": "Z-Depth Breakthrough",
+  "bgmActs": [
+    "bgm_nbe_market_b.mp3"
+  ],
+  "durationSec": 476.31,
+  "gateReviews": {
+    "gateA": {
+      "round": 1,
+      "verdict": "PASS",
+      "score": 91,
+      "winner": "optA",
+      "bgPalette": "OBSIDIAN",
+      "layoutGeometry": "Z-Depth Breakthrough",
+      "minDeltaE": 61.29,
+      "hardBlockers": []
+    },
+    "gateS": {
+      "round": 2,
+      "verdict": "PASS",
+      "score": 96,
+      "autoFails": [],
+      "ttsCalls": 12,
+      "resynths": 3
+    },
+    "gateB": {
+      "round": 2,
+      "verdict": "PASS",
+      "score": 94,
+      "autoFails": [],
+      "rndVerdict": "PROMOTE",
+      "promotedBoard": "HubFareArbitrageBoard.tsx",
+      "promotedDiorama": "HubSpokeRunwayDiorama.tsx",
+      "dioramaLuma": [
+        226.29,
+        229.91
+      ]
+    }
+  },
+  "cloudRunId": "52655503002",
+  "outputs": {
+    "master16x9": {
+      "file": "Ep30_Master_16x9.mp4",
+      "durationSec": 476.31,
+      "sizeMiB": 449.98,
+      "lufs": -14.6,
+      "truePeak": -4.0,
+      "bgmActCount": 1,
+      "sha256": "07baa93e21152aee76c3947bd681d90ffd51706ef7ffb1ef3097f595f515934b"
+    },
+    "verticals": [
+      {
+        "file": "Ep30_Short1_9x16.mp4",
+        "durationSec": 48.31,
+        "sizeMiB": 29.2,
+        "lufs": -14.5,
+        "truePeak": -2.0,
+        "sha256": "d69dc282564900dcfc2aef4cc1b3a3ef1ab3b6126068aad81ecc676757ba923a"
+      },
+      {
+        "file": "Ep30_Short2_9x16.mp4",
+        "durationSec": 45.61,
+        "sizeMiB": 27.51,
+        "lufs": -14.7,
+        "truePeak": -4.1,
+        "sha256": "862419c0b2c93b0ed1279b0ce00c733bfeacbc8676fb44c6940e0107056202a0"
+      }
+    ]
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v5.4",
+    "startedUtc": "2026-12-30T00:37:16Z",
+    "dispatchedUtc": "2026-12-30T01:33:29Z",
+    "completedUtc": "2026-12-30T01:49:41Z",
+    "totalCycleMinutes": 72.4,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 72.4,
+    "preProdMinutes": 56.2,
+    "cloudRenderMinutes": 11.9,
+    "proofQaMinutes": 1.9,
+    "deltaVsPrevMinutes": -6.5,
+    "tempoMedianPct": null,
+    "lufs": -14.6,
+    "truePeak": -4.0,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 1.2,
+      "sec_research": 10.3,
+      "script_vo": 14.9,
+      "tsx": 12.0,
+      "stills_qa": 17.9,
+      "qa_handoff": 1.9,
+      "cloudRender": 11.9
+    },
+    "topBottleneck": "stills_qa (17.9m across 3 pre-Gate-B layout polishes + Gate B R1 88->R2 94/100 1-blocker opacity fix + pre-dispatch promote) and script_vo (14.9m incl. Gate S R1->R2 96/100 + 2m40s 4-wide Puck TTS + 2 targeted diction re-synths) — setting a NEW ALL-TIME preProd RECORD of 56.3m (-6.9m vs EP29 63.2m!)",
+    "upgradeApplied": "NEW ALL-TIME pre-prod record (56.3m vs EP29 63.2m) via v5.4 parallel DAG: Track 3 primary-source airline economics dossier (7.58 KB, 10 official/academic/court URLs), Gate A R1 PASS 91/100 (OBSIDIAN / Z-Depth Breakthrough 'HIDDEN CITY', minDeltaE=61.29), Gate S R2 PASS 96/100 (0 errors/0 warnings), 4-wide Puck VO (2m40s, 0.3 WPM spread 191.5-191.8 WPM, 175 EN-only SRT cues), 16 daylight B-roll clips trimmed inside W1 (20.98 MB, 0 repeats, 0 foreign signs), 3 disjoint TSX workers in 12.0m (0 tsc / 0 lint errors first try), Gate B R2 PASS 94/100, and pre-dispatch PROMOTE of HubFareArbitrageBoard.tsx + HubSpokeRunwayDiorama.tsx (226.29-229.91 luma) + 2 cutouts to public/media/nbe/."
+  }
+}
