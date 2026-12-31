@@ -4649,6 +4649,24 @@
         },
         "topBottleneck": "stills_qa (43.4m incl. Gate B R1 82->R2 95/100 across 4 blockers + 6 polish items & delta re-render) and script_vo (33.6m incl. Gate S R1 77->R2 95/100 + 4 ear-caught Puck re-synths for subtle articulation slurs).",
         "upgradeApplied": "Promoted OversoldCapacityGridBoard.tsx (Gate B R2 95/100 PROMOTE) pre-dispatch to src/components/nbe/ (+ 3 cutouts hoisted to public/media/nbe/); added compact='vertical' portrait mode to FlatFeeAdverseSelectionBoard.tsx; globally fixed StagedMarkerLineChart.tsx series-2 near-axis label flip (py > baseY - 36 -> above circle) preventing X-axis collisions across all future episodes; first 16:9 master clearing the EP35+ mid-roll budget law (1,677w / 8m55.6s)."
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 27.39,
+        "archiveMb": 27.37,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep35",
+        "archiveSha256": "9ddb35de10e884510a58f02292341c96e9aea1ecb6f287d015586f9cd3d96076",
+        "archivedUtc": "2026-12-31T06:27:50Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 20.38,
+        "archiveMb": 18.51,
+        "fileCount": 12,
+        "releaseTag": "asset-vault-ep35",
+        "archiveSha256": "dfa03f3bd6bc17d69bed1190c6206daca65975570694922b12118026793936a7",
+        "archivedUtc": "2026-12-31T06:28:08Z"
       }
     }
   ],

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep35",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep35",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep35",
+  "assetName": "ep35_assets_vault.tar.gz",
+  "archiveBytes": 19407304,
+  "archiveSha256": "dfa03f3bd6bc17d69bed1190c6206daca65975570694922b12118026793936a7",
+  "rawTotalBytes": 21374652,
+  "fileCount": 12,
+  "archivedUtc": "2026-12-31T06:28:08Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep35 --scope all",
+  "files": [
+    {
+      "path": "public/audio/ep35/full/ep35_ch01_vo.mp3",
+      "bytes": 2456877,
+      "sha256": "c25fcea70db2b06ae15a838b6b0d9ba8f007fa160adcab37b39c9c6854bb54b7"
+    },
+    {
+      "path": "public/audio/ep35/full/ep35_ch02_vo.mp3",
+      "bytes": 2486061,
+      "sha256": "3b20ceb4c860efcf8fcd19e8268b9b842ee15c2568fb8142653b0e0fd55700eb"
+    },
+    {
+      "path": "public/audio/ep35/full/ep35_ch03_vo.mp3",
+      "bytes": 2486061,
+      "sha256": "eee0790cf4af8d1eeed8934fd4c62c14f2d45d2b1cb455c080182a9e99ecc82a"
+    },
+    {
+      "path": "public/audio/ep35/full/ep35_ch04_vo.mp3",
+      "bytes": 2365485,
+      "sha256": "e06f4d64e35cb3575e62927a478d1c351d6db80b2b408d8be188d3014695cabf"
+    },
+    {
+      "path": "public/audio/ep35/full/ep35_ch05_vo.mp3",
+      "bytes": 2185773,
+      "sha256": "0465423d582efb45756872312096c192c5d9b1b1f5a3b93e9790f9ba9cbd4e67"
+    },
+    {
+      "path": "public/audio/ep35/full/ep35_ch06_vo.mp3",
+      "bytes": 2496813,
+      "sha256": "ca868e75e1d0a064260611bd735030fd0bd66ef10fcb15eded52e43acffd48ab"
+    },
+    {
+      "path": "public/audio/ep35/full/ep35_ch07_vo.mp3",
+      "bytes": 2336301,
+      "sha256": "ffddbedf28a0b959497f84e9e6f426f383e7f4dd6325ee249fb803a7d708ec28"
+    },
+    {
+      "path": "public/audio/ep35/vertical/ep35_short1_vo.mp3",
+      "bytes": 1648941,
+      "sha256": "973bb22f6d3724aab42bad97daeccf3ecb8201f321f291d341d19304298bfe64"
+    },
+    {
+      "path": "public/audio/ep35/vertical/ep35_short2_vo.mp3",
+      "bytes": 1607469,
+      "sha256": "d7c762f4db3ab7f8e14f4e2662089175933f5b536b4baeb194e763ed82bb95b1"
+    },
+    {
+      "path": "public/media/ep35/gym_dumbbell_cutout.png",
+      "bytes": 403141,
+      "sha256": "aa63e5298fbf96901a3b71ec44954bd36ed56c3a123c282831a8cb990444f38c"
+    },
+    {
+      "path": "public/media/ep35/gym_padlock_cutout.png",
+      "bytes": 521105,
+      "sha256": "bbca2f75ad0ef5864327911e6e4270c94d7fc8ca61465aad4d786c4322915758"
+    },
+    {
+      "path": "public/media/ep35/gym_treadmill_cutout.png",
+      "bytes": 380625,
+      "sha256": "413973ca1246de63269b553a55d32b126aa67e16f1439181f2eb2d91e8d7f746"
+    }
+  ]
+}
