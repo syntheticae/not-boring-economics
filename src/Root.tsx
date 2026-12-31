@@ -453,6 +453,18 @@ import { EP36_CHAPTER_COMP_IDS, getEp36Chapter } from "./episodes/ep36/chapters/
 import { Ep36Short1Vertical } from "./episodes/ep36/verticals/Ep36Short1Vertical";
 import { Ep36Short2Vertical } from "./episodes/ep36/verticals/Ep36Short2Vertical";
 import { EP36_VERTICAL_COMP_IDS, getEp36Vertical } from "./episodes/ep36/verticals/verticalHelpers";
+import { Ep37ThumbA } from "./episodes/ep37/Ep37Thumbnails";
+import { Ep37Ch01 } from "./episodes/ep37/chapters/Ep37Ch01";
+import { Ep37Ch02 } from "./episodes/ep37/chapters/Ep37Ch02";
+import { Ep37Ch03 } from "./episodes/ep37/chapters/Ep37Ch03";
+import { Ep37Ch04 } from "./episodes/ep37/chapters/Ep37Ch04";
+import { Ep37Ch05 } from "./episodes/ep37/chapters/Ep37Ch05";
+import { Ep37Ch06 } from "./episodes/ep37/chapters/Ep37Ch06";
+import { Ep37Ch07 } from "./episodes/ep37/chapters/Ep37Ch07";
+import { EP37_CHAPTER_COMP_IDS, getEp37Chapter } from "./episodes/ep37/chapters/chapterHelpers";
+import { Ep37Short1Vertical } from "./episodes/ep37/verticals/Ep37Short1Vertical";
+import { Ep37Short2Vertical } from "./episodes/ep37/verticals/Ep37Short2Vertical";
+import { EP37_VERTICAL_COMP_IDS, getEp37Vertical } from "./episodes/ep37/verticals/verticalHelpers";
 
 const EP01_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
   { id: "ch01", comp: Ep01Ch01ColdOpen },
@@ -1005,6 +1017,21 @@ const EP36_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
 const EP36_VERTICALS: Array<{ id: string; comp: React.FC }> = [
   { id: "short1", comp: Ep36Short1Vertical },
   { id: "short2", comp: Ep36Short2Vertical },
+];
+
+const EP37_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
+  { id: "ch01", comp: Ep37Ch01 },
+  { id: "ch02", comp: Ep37Ch02 },
+  { id: "ch03", comp: Ep37Ch03 },
+  { id: "ch04", comp: Ep37Ch04 },
+  { id: "ch05", comp: Ep37Ch05 },
+  { id: "ch06", comp: Ep37Ch06 },
+  { id: "ch07", comp: Ep37Ch07 },
+];
+
+const EP37_VERTICALS: Array<{ id: string; comp: React.FC }> = [
+  { id: "short1", comp: Ep37Short1Vertical },
+  { id: "short2", comp: Ep37Short2Vertical },
 ];
 
 export const RemotionRoot: React.FC = () => {
@@ -2440,6 +2467,46 @@ export const RemotionRoot: React.FC = () => {
         <Composition
           id="Ep36ThumbA"
           component={Ep36ThumbA}
+          durationInFrames={1}
+          fps={30}
+          width={1280}
+          height={720}
+        />
+      </Folder>
+      <Folder name="NotBoringEconomics-EP37">
+        {EP37_VERTICALS.map(({ id, comp }) => {
+          const v = getEp37Vertical(id);
+          const compId = v.compId || EP37_VERTICAL_COMP_IDS[id];
+          return (
+            <Composition
+              key={compId}
+              id={compId}
+              component={comp}
+              durationInFrames={v.durationFrames}
+              fps={30}
+              width={1080}
+              height={1920}
+            />
+          );
+        })}
+        {EP37_FULL_CHAPTERS.map(({ id, comp }) => {
+          const ch = getEp37Chapter(id);
+          const compId = ch.compId || EP37_CHAPTER_COMP_IDS[id];
+          return (
+            <Composition
+              key={compId}
+              id={compId}
+              component={comp}
+              durationInFrames={ch.durationFrames}
+              fps={30}
+              width={1920}
+              height={1080}
+            />
+          );
+        })}
+        <Composition
+          id="Ep37ThumbA"
+          component={Ep37ThumbA}
           durationInFrames={1}
           fps={30}
           width={1280}

@@ -1,0 +1,877 @@
+1
+00:00:00,000 --> 00:00:01,320
+Engineers promise you a 75%
+
+2
+00:00:01,840 --> 00:00:05,060
+lower power bill, yet why can better
+efficiency still cost you more?
+
+3
+00:00:05,400 --> 00:00:08,340
+Common sense says leaner machines
+should shrink total fuel use right away.
+
+4
+00:00:08,640 --> 00:00:10,880
+Swap an old factory boiler
+for a sleek modern model,
+
+5
+00:00:10,900 --> 00:00:13,120
+so your monthly coal deliveries
+ought to fall off a cliff.
+
+6
+00:00:13,400 --> 00:00:15,300
+Economics rarely obeys
+that tidy arithmetic.
+
+7
+00:00:15,920 --> 00:00:18,420
+Time after time, better
+engineering slashes unit costs,
+
+8
+00:00:18,820 --> 00:00:21,860
+yet total resource consumption ends
+up climbing faster than before.
+
+9
+00:00:22,400 --> 00:00:26,340
+William Stanley Jevons spotted this
+shockwave back in 1865 when Britain's coal piles
+
+10
+00:00:26,360 --> 00:00:28,700
+kept expanding alongside
+smarter steam engines.
+
+11
+00:00:28,720 --> 00:00:32,460
+Today, you're watching the exact same
+loop unfold inside modern artificial
+
+12
+00:00:32,480 --> 00:00:33,460
+intelligence.
+
+13
+00:00:33,480 --> 00:00:36,940
+In just a couple of years, researchers at
+Stanford and Epoch AI tracked mainstream
+
+14
+00:00:36,960 --> 00:00:39,980
+chatbot inference getting
+over 280x cheaper,
+
+15
+00:00:40,300 --> 00:00:43,120
+dropping from $20 down to
+seven cents per million tokens.
+
+16
+00:00:43,680 --> 00:00:45,400
+Did global data centers
+power down and celebrate?
+
+17
+00:00:45,860 --> 00:00:46,860
+Not a chance.
+
+18
+00:00:47,100 --> 00:00:50,200
+Instead, the International Energy Agency
+projects global data center electricity
+
+19
+00:00:50,220 --> 00:00:52,660
+demand more than doubling
+before the decade closes.
+
+20
+00:00:53,100 --> 00:00:55,900
+Hold on to a stubborn puzzle before
+you blame every upgrade in your house.
+
+21
+00:00:56,200 --> 00:00:59,580
+New American refrigerators slashed
+their electricity load by 75%,
+
+22
+00:00:59,600 --> 00:01:01,400
+so kitchen fridge bills genuinely dropped.
+
+23
+00:01:01,880 --> 00:01:04,740
+Nobody bought extra spare fridges
+just because cold storage got cheap.
+
+24
+00:01:05,160 --> 00:01:08,460
+Yet leaner steam engines and AI chips
+triggered runaway consumption while your
+
+25
+00:01:08,480 --> 00:01:09,480
+refrigerator didn't.
+
+26
+00:01:09,540 --> 00:01:13,140
+To crack why those outcomes split, we have
+to step back into a flooded English coal
+
+27
+00:01:13,160 --> 00:01:14,160
+mine.
+
+28
+00:01:14,800 --> 00:01:17,280
+Picture industrial Britain at the
+start of the eighteenth century.
+
+29
+00:01:17,500 --> 00:01:21,360
+Thomas Newcomen built the first practical
+steam engine in 1712 to pump groundwater
+
+30
+00:01:21,380 --> 00:01:23,960
+out of deep mines, yet
+it wasted roughly 99%
+
+31
+00:01:24,580 --> 00:01:25,420
+of its coal heat.
+
+32
+00:01:25,440 --> 00:01:28,600
+Because the machine burned mountains of
+fuel, factories couldn't afford to haul coal
+
+33
+00:01:28,620 --> 00:01:29,400
+inland.
+
+34
+00:01:29,420 --> 00:01:31,220
+Steam stayed chained right
+next to the coal pit.
+
+35
+00:01:31,540 --> 00:01:33,180
+Then James Watt changed the math.
+
+36
+00:01:33,600 --> 00:01:35,940
+His separate condenser,
+commercialized in 1776,
+
+37
+00:01:36,380 --> 00:01:39,080
+cut coal burned per unit of
+horsepower by roughly 75%
+
+38
+00:01:39,940 --> 00:01:41,300
+compared to standard Newcomen engines.
+
+39
+00:01:41,660 --> 00:01:44,820
+You suddenly got far more mechanical
+work from the same shovel of fuel,
+
+40
+00:01:45,220 --> 00:01:47,300
+so British coal merchants
+looked doomed on paper.
+
+41
+00:01:47,740 --> 00:01:49,980
+Instead, cheap steam
+escaped the mine shaft.
+
+42
+00:01:50,000 --> 00:01:53,160
+Cotton mills, iron foundries, and
+railways could finally run steam engines
+
+43
+00:01:53,180 --> 00:01:55,640
+profitably miles away from any coalfield.
+
+44
+00:01:55,660 --> 00:01:58,940
+Economic historian Tony Wrigley tracked
+England and Wales coal energy surging
+
+45
+00:01:58,960 --> 00:02:00,880
+twelvefold across the industrial boom.
+
+46
+00:02:01,240 --> 00:02:04,680
+By the mid-nineteenth century, British
+coal output had climbed to roughly 95 million
+
+47
+00:02:04,700 --> 00:02:05,240
+tons a year.
+
+48
+00:02:05,260 --> 00:02:07,280
+Jevons put the verdict
+bluntly in The Coal Question:
+
+49
+00:02:07,740 --> 00:02:11,920
+supposing that economical fuel use reduces
+total consumption is a complete confusion
+
+50
+00:02:11,940 --> 00:02:12,520
+of ideas.
+
+51
+00:02:12,540 --> 00:02:16,000
+He even documented Scottish ironworks
+slashing coal per ton of iron,
+
+52
+00:02:16,200 --> 00:02:18,980
+yet that leap sparked a tenfold
+jump in total coal burned.
+
+53
+00:02:19,480 --> 00:02:20,980
+Still, Jevons wasn't infallible.
+
+54
+00:02:21,340 --> 00:02:24,680
+British coal didn't climb forever,
+peaking in 1913 once oil stepped in.
+
+55
+00:02:24,920 --> 00:02:28,620
+Yet another everyday upgrade right over
+your head pushed this paradox even further.
+
+56
+00:02:30,167 --> 00:02:31,787
+Glance up at the lamp
+glowing over your desk.
+
+57
+00:02:32,207 --> 00:02:36,027
+For most of recorded history, artificial
+light was an outrageous luxury reserved for
+
+58
+00:02:36,047 --> 00:02:37,447
+royalty and rare winter nights.
+
+59
+00:02:37,847 --> 00:02:40,947
+Economic historians Roger Fouquet and
+Peter Pearson found that back in 1300,
+
+60
+00:02:41,527 --> 00:02:45,567
+an average English household consumed less
+light across an entire year than a modern
+
+61
+00:02:45,587 --> 00:02:47,667
+LED bulb delivers in under an hour.
+
+62
+00:02:48,007 --> 00:02:50,907
+Over the centuries that followed,
+engineers transformed how fuel turned into
+
+63
+00:02:50,927 --> 00:02:51,707
+brightness.
+
+64
+00:02:51,727 --> 00:02:54,987
+A medieval tallow candle squeezed out
+barely a tiny fraction of a lumen per watt,
+
+65
+00:02:55,267 --> 00:02:58,247
+whereas today's LEDs regularly
+clear 100 lumens per watt.
+
+66
+00:02:58,507 --> 00:03:02,207
+Across Britain's lighting mix, average
+efficiency climbed roughly 1,000x higher,
+
+67
+00:03:02,527 --> 00:03:04,867
+so darkness steadily lost its
+monopoly over the evening.
+
+68
+00:03:05,207 --> 00:03:08,547
+That leap crushed the real price of light
+to a tiny sliver of its historic cost.
+
+69
+00:03:08,567 --> 00:03:12,187
+Economist William Nordhaus calculated that
+a standard bundle of illumination once
+
+70
+00:03:12,207 --> 00:03:14,487
+cost 5.4 hours of average wages,
+
+71
+00:03:14,767 --> 00:03:16,987
+yet shrank to a blink of
+work by the modern era.
+
+72
+00:03:17,367 --> 00:03:19,427
+Did households keep rooms
+dim and pocket the savings?
+
+73
+00:03:19,987 --> 00:03:20,707
+Hardly.
+
+74
+00:03:20,727 --> 00:03:25,187
+Instead, British light output per person
+climbed 6,500x higher while real income per
+
+75
+00:03:25,207 --> 00:03:26,887
+person rose just 15x higher.
+
+76
+00:03:26,907 --> 00:03:30,327
+Cities lit highways, offices,
+storefronts, and bedrooms all night long.
+
+77
+00:03:30,687 --> 00:03:34,267
+Keep an essential boundary clear here,
+because climbing 25,000x higher in total
+
+78
+00:03:34,287 --> 00:03:36,687
+light tracks illumination
+rather than raw power.
+
+79
+00:03:36,987 --> 00:03:39,887
+Something surprising happened once
+wealthy homes finally lit every corner.
+
+80
+00:03:40,207 --> 00:03:42,787
+Switching from old bulbs to LEDs recently
+cut the average American household's
+
+81
+00:03:42,807 --> 00:03:46,567
+annual lighting spend
+from $147 down to $91.
+
+82
+00:03:46,587 --> 00:03:50,567
+So what exact line separates a
+bill-shrinking upgrade from a runaway boom?
+
+83
+00:03:52,134 --> 00:03:55,054
+Microeconomics hands you a clean
+rule that settles the entire puzzle.
+
+84
+00:03:55,314 --> 00:03:58,614
+Efficiency lowers the effective price
+you pay per unit of useful service,
+
+85
+00:03:58,854 --> 00:04:01,614
+whether that's a bright room, a
+highway mile, or cloud compute.
+
+86
+00:04:02,014 --> 00:04:05,814
+Whether total energy demand shrinks or
+spikes depends on price elasticity of demand,
+
+87
+00:04:06,254 --> 00:04:07,834
+so engineers have to look
+past the machine itself.
+
+88
+00:04:08,194 --> 00:04:11,014
+Think of elasticity as how aggressively
+buyers react to a cheaper service.
+
+89
+00:04:11,314 --> 00:04:14,394
+When demand stays inelastic, lower
+unit costs create a modest rebound,
+
+90
+00:04:14,774 --> 00:04:16,334
+yet total energy use still drops.
+
+91
+00:04:16,774 --> 00:04:17,874
+At the exact breakeven threshold,
+
+92
+00:04:18,334 --> 00:04:20,274
+extra usage wipes out
+engineering gains completely.
+
+93
+00:04:20,294 --> 00:04:22,714
+Elastic demand flips
+that math upside down.
+
+94
+00:04:22,974 --> 00:04:25,854
+Only when demand turns elastic
+do you hit true Jevons backfire,
+
+95
+00:04:26,114 --> 00:04:28,854
+so surging volume outruns efficiency
+and total consumption climbs.
+
+96
+00:04:29,334 --> 00:04:30,374
+Now revisit your kitchen refrigerator.
+
+97
+00:04:30,914 --> 00:04:34,794
+Back in the mid-seventies, a new American
+fridge drew roughly 1,800 kilowatt-hours a
+
+98
+00:04:34,814 --> 00:04:35,174
+year.
+
+99
+00:04:35,194 --> 00:04:37,554
+Better compressors and
+insulation cut that load by 75%
+
+100
+00:04:38,234 --> 00:04:42,834
+down to 450 kilowatt-hours, even as
+cabinets grew roomier and real retail prices
+
+101
+00:04:42,854 --> 00:04:43,674
+plunged.
+
+102
+00:04:43,694 --> 00:04:45,774
+Yet your family didn't pack
+spare fridges into the hallway,
+
+103
+00:04:45,794 --> 00:04:48,054
+because cold food storage
+was already satiated.
+
+104
+00:04:48,254 --> 00:04:49,454
+Your kitchen simply hit its limit.
+
+105
+00:04:49,474 --> 00:04:53,214
+That's why empirical researchers reject
+lazy headlines claiming every efficiency
+
+106
+00:04:53,234 --> 00:04:54,194
+gain backfires.
+
+107
+00:04:54,214 --> 00:04:57,414
+Major surveys by Steve Sorrell, alongside
+a landmark Nature paper led by Kenneth
+
+108
+00:04:57,434 --> 00:04:59,434
+Gillingham, found that for
+mature home appliances,
+
+109
+00:04:59,854 --> 00:05:03,914
+heating, and passenger cars, direct
+behavioral rebound usually shaves just 5% to 30%
+
+110
+00:05:04,194 --> 00:05:07,954
+off expected savings, and rarely tops
+60% even with broader economic ripples.
+
+111
+00:05:08,414 --> 00:05:09,954
+Backfire skips satiated appliances.
+
+112
+00:05:10,594 --> 00:05:13,894
+It strikes general-purpose inputs where
+human appetite isn't anywhere close to full.
+
+113
+00:05:15,367 --> 00:05:18,707
+Which brings you straight to the fastest
+efficiency machine humanity ever built:
+
+114
+00:05:18,987 --> 00:05:19,467
+silicon computing.
+
+115
+00:05:19,487 --> 00:05:23,127
+Researcher Jonathan Koomey documented
+computations per kilowatt-hour doubling every
+
+116
+00:05:23,147 --> 00:05:27,187
+1.57 years for generations before slowing
+to every 2.6 years in the modern era.
+
+117
+00:05:27,487 --> 00:05:29,287
+Computing power didn't
+shrink into quiet savings.
+
+118
+00:05:29,887 --> 00:05:32,527
+Instead, it escaped giant corporate
+mainframes and filled every pocket,
+
+119
+00:05:32,547 --> 00:05:33,987
+warehouse, and cloud cluster on Earth.
+
+120
+00:05:34,227 --> 00:05:36,727
+Cheap transistors didn't cap
+computing; they democratized it.
+
+121
+00:05:36,927 --> 00:05:39,927
+Today, artificial intelligence is
+replaying Watt's steam engine inside massive
+
+122
+00:05:39,947 --> 00:05:40,847
+server racks.
+
+123
+00:05:40,867 --> 00:05:44,867
+The Stanford AI Index reports hardware
+energy efficiency rising 40% every year while
+
+124
+00:05:44,887 --> 00:05:46,027
+hardware costs steadily fall.
+
+125
+00:05:46,367 --> 00:05:49,067
+Paired with leaner software models,
+matching flagship model quality got more than
+
+126
+00:05:49,087 --> 00:05:52,247
+200x cheaper, so enterprise
+AI adoption climbed to 78%.
+
+127
+00:05:52,267 --> 00:05:55,427
+Suddenly, tasks that once looked
+absurdly expensive became pocket change.
+
+128
+00:05:55,787 --> 00:05:57,647
+Every cheaper token invited
+another wave of apps.
+
+129
+00:05:57,947 --> 00:05:59,807
+Look at what that price collapse
+does to electricity demand.
+
+130
+00:06:00,207 --> 00:06:03,167
+Excluding crypto, the International Energy
+Agency puts recent global data center
+
+131
+00:06:03,187 --> 00:06:05,367
+electricity near 415 terawatt-hours,
+
+132
+00:06:05,387 --> 00:06:07,887
+and projects around 945
+terawatt-hours by decade's end.
+
+133
+00:06:07,907 --> 00:06:10,327
+Per-task AI efficiency
+keeps soaring every year,
+
+134
+00:06:10,467 --> 00:06:11,687
+yet total wattage isn't falling.
+
+135
+00:06:11,987 --> 00:06:12,237
+Why?
+
+136
+00:06:12,237 --> 00:06:14,587
+Because cheaper tokens
+unlocked deep reasoning chains,
+
+137
+00:06:14,787 --> 00:06:18,287
+video generation, and always-on coding
+agents burning over 100x more energy than
+
+138
+00:06:18,307 --> 00:06:19,307
+simple text chats.
+
+139
+00:06:20,500 --> 00:06:23,460
+Set steam, lighting, fridges,
+and silicon side by side,
+
+140
+00:06:23,600 --> 00:06:26,020
+and you can spot Jevons backfire
+before it hits your bill.
+
+141
+00:06:26,280 --> 00:06:29,060
+True backfire needs a tight set
+of ingredients working together.
+
+142
+00:06:29,500 --> 00:06:33,160
+First, the efficiency leap must slash the
+main cost of doing the job rather than
+
+143
+00:06:33,180 --> 00:06:34,240
+some minor line item.
+
+144
+00:06:34,760 --> 00:06:36,960
+Second, the resource must act
+as a general-purpose input,
+
+145
+00:06:37,220 --> 00:06:40,680
+so cheaper operation unlocks brand-new
+workflows nobody tried when it was pricey.
+
+146
+00:06:41,320 --> 00:06:43,880
+Third, buyers must still carry
+deep unsatisfied appetite.
+
+147
+00:06:44,440 --> 00:06:46,040
+Cheap cold air won't push
+you to buy an extra freezer.
+
+148
+00:06:46,460 --> 00:06:50,060
+Yet when inference gets roughly 50x
+cheaper every year across leading benchmarks,
+
+149
+00:06:50,440 --> 00:06:53,760
+software teams immediately wrap hidden
+reasoning loops around every click you make.
+
+150
+00:06:54,080 --> 00:06:58,260
+That's why Microsoft leader Satya Nadella
+publicly cited Jevons in early 2025 as
+
+151
+00:06:58,280 --> 00:07:00,860
+leaner AI models sparked
+speculation about lower chip demand.
+
+152
+00:07:01,240 --> 00:07:03,200
+Still, no rebound spiral
+climbs to infinity.
+
+153
+00:07:03,660 --> 00:07:06,020
+Every Jevons wave eventually
+slams into a hard ceiling.
+
+154
+00:07:06,400 --> 00:07:09,760
+The first wall is human satiation, just
+like bright LED rooms stopped American
+
+155
+00:07:09,780 --> 00:07:11,040
+lighting spend from climbing forever.
+
+156
+00:07:11,460 --> 00:07:14,160
+The second wall is physical
+scarcity: land, substations,
+
+157
+00:07:14,380 --> 00:07:18,060
+transformers, and generation capacity
+pushing effective power costs right back up.
+
+158
+00:07:18,080 --> 00:07:22,040
+Even the International Energy Agency
+maps how wide that split gets by 2035.
+
+159
+00:07:22,500 --> 00:07:25,620
+Under tight grid bottlenecks, global
+data center power could settle near 700
+
+160
+00:07:25,640 --> 00:07:30,160
+terawatt-hours, whereas an unconstrained
+boom could pass 1,700 terawatt-hours.
+
+161
+00:07:30,180 --> 00:07:32,200
+Better engineering never
+cancels physical limits.
+
+162
+00:07:32,580 --> 00:07:34,380
+It simply moves the choke
+point down the chain.
+
+163
+00:07:35,867 --> 00:07:39,007
+Strip away the textbook label and look
+at what William Stanley Jevons actually
+
+164
+00:07:39,027 --> 00:07:40,847
+uncovered 160 years ago.
+
+165
+00:07:41,107 --> 00:07:43,427
+Engineering efficiency isn't
+a magic conservation switch.
+
+166
+00:07:43,787 --> 00:07:46,687
+Inside a real market, efficiency
+works like a disguised price cut.
+
+167
+00:07:46,967 --> 00:07:49,447
+Whenever engineers slash the effective
+price of a scarce bottleneck,
+
+168
+00:07:49,887 --> 00:07:52,627
+buyers don't freeze their old habits
+and mail back the leftover fuel.
+
+169
+00:07:53,087 --> 00:07:55,067
+They immediately test whether
+their appetite is full.
+
+170
+00:07:55,367 --> 00:07:58,787
+If the task is satiated, like chilling
+groceries or lighting an already bright
+
+171
+00:07:58,807 --> 00:08:01,747
+living room, leaner hardware wins
+cleanly and shrinks your total bill.
+
+172
+00:08:01,767 --> 00:08:04,227
+Yet if the task is starving
+for brand-new uses,
+
+173
+00:08:04,247 --> 00:08:07,147
+like Victorian steam power or
+modern machine intelligence,
+
+174
+00:08:07,567 --> 00:08:11,287
+slashing unit costs tenfold hands the
+whole economy a much bigger shovel.
+
+175
+00:08:11,627 --> 00:08:15,027
+That's why smarter hardware rarely caps
+total usage on its own during an expansion
+
+176
+00:08:15,047 --> 00:08:18,547
+boom, so forecasts built on flat
+demand keep getting blindsided.
+
+177
+00:08:18,847 --> 00:08:21,687
+Efficiency multiplies what each
+watt can buy, while satiation,
+
+178
+00:08:21,947 --> 00:08:25,167
+input prices, and grid capacity decide
+where total demand finally stops.
+
+179
+00:08:25,547 --> 00:08:29,267
+Right now, that exact grid wall is
+colliding head-on with utility bills across the
+
+180
+00:08:29,287 --> 00:08:29,607
+country.
+
+181
+00:08:29,627 --> 00:08:34,027
+When 280x cheaper compute forces power
+companies to pour capital into new
+
+182
+00:08:34,047 --> 00:08:37,967
+substations and transmission lines, the
+regulated pricing formula deciding who
+
+183
+00:08:37,987 --> 00:08:42,107
+actually pays for those upgrades hides an
+even wilder incentive trap waiting right
+
+184
+00:08:42,127 --> 00:08:43,127
+up next.

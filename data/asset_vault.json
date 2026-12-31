@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-31T12:21:37Z",
+  "updatedUtc": "2026-12-31T14:56:24Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -647,6 +647,16 @@
         "drawdown",
         "history",
         "psychology"
+      ]
+    },
+    {
+      "path": "src/components/nbe/ReboundElasticityBoard.tsx",
+      "episode": "ep37",
+      "verdict": "PROMOTE (Gate B 96/100)",
+      "tags": [
+        "ep37",
+        "roughjs",
+        "compact_9x16"
       ]
     }
   ],
@@ -1864,6 +1874,24 @@
         "ep36"
       ],
       "source": "ep36_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/brass_gauge_cutout.png",
+      "tags": [
+        "brass",
+        "gauge",
+        "ep37"
+      ],
+      "source": "ep37_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/led_bulb_cutout.png",
+      "tags": [
+        "led",
+        "bulb",
+        "ep37"
+      ],
+      "source": "ep37_magenta_keyed"
     }
   ],
   "archivedBrollVaults": [

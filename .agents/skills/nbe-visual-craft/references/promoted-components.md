@@ -1,4 +1,4 @@
-# Not Boring Economics — Promoted Component Catalog (`src/components/nbe/`, EP05–EP36)
+# Not Boring Economics — Promoted Component Catalog (`src/components/nbe/`, EP05–EP37)
 
 Every component below graduated via Gate B `PROMOTE`, obeys zero-2D-gold and zero-cyanotype-blue guardrails, and supports both 16:9 and `compact` 9:16 `SAFE_9X16` layouts. Reuse from this catalog (and `data/asset_vault.json`) before building new boards.
 
@@ -36,4 +36,5 @@ Every component below graduated via Gate B `PROMOTE`, obeys zero-2D-gold and zer
 | `FlatFeeAdverseSelectionBoard.tsx` | EP34 (`94/100`) | General flat-fee cross-subsidy, adverse-selection exit spiral, and marginal consumption ledger (buffets, MoviePass, unlimited gyms, ClassPass, airline passes) |
 | `OversoldCapacityGridBoard.tsx` | EP35 (`95/100`) | Reusable NbeSurfaceContext-aware 16:9 + stacked compact='vertical' 9:16 subscription-overselling & utilization-breakage board (10x10 capacity matrix + oversell conduit + margin-inversion bars; gyms, airlines, SaaS seats, cloud capacity, telecom). |
 | `BubbleReEntryTrapBoard.tsx` | EP36 (`95/100`) | Reusable NbeSurfaceContext-aware 16:9 + stacked compact='vertical' 9:16 bubble exit-regret & FOMO re-entry collapse board (roughjs annotated bubble path with zero-collision solid pills + 3-strategy hachure audit + 3-metric settlement tape + >=14px mobile legibility; fits 1720 South Sea, 1929, dot-com, housing, crypto, and meme-stock manias) |
+| `ReboundElasticityBoard.tsx` | EP37 (`96/100`) | Reusable NbeSurfaceContext-aware 16:9 + native 760px stacked compact='vertical' 9:16 price-elasticity & rebound backfire board (roughjs Naive-vs-Actual curve with zero-collision solid pills & red hachure Rebound Surplus + 3-regime |Ed| ledger + 3-metric settlement tape + >=14px unscaled mobile legibility; fits Jevons Paradox, induced demand, energy/compute/bandwidth/transport/cloud cost-curve unlocks) |
 | `DioramaEditorialLayer.tsx` | v5.2 (Core Kit) | Reusable 3D overlay stage: subtle ledger grid, timed `Caveat` spidol arrows, `roughjs` markers, 3D cutout stickers, floating mini-chart, slamming stamp |

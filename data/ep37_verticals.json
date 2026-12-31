@@ -1,0 +1,28 @@
+{
+  "episode": "ep37",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "280x": "two hundred eighty times",
+    "100x": "one hundred times",
+    "AI": "A I"
+  },
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep37Short1Vertical",
+      "kind": "standalone_short",
+      "title": "Why Cutting Engine Coal 75% Made Britain Burn 12x More",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "text": "[[BEAT:hook]] How does cutting your coal 75% trap you burning far more? [[BEAT:watt_breakthrough]] In 1776, James Watt rolled out a smarter steam condenser that slashed fuel per horsepower by three quarters. Common sense said coal mines were finished. [[PAUSE:0.52]] [[BEAT:coal_explosion]] Instead, cheaper power broke steam out of the coal pits and into textile mills, ironworks, and railways. Economic historians tracked England and Wales coal energy surging twelvefold across Britain's industrial century. In 1865, William Stanley Jevons explained why: efficiency acts like a hidden price cut. [[PAUSE:0.50]] [[BEAT:loop_turn]] When demand isn't full yet, leaner tech grows total fuel use, and the full elasticity formula is linked right below."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep37Short2Vertical",
+      "kind": "standalone_short",
+      "title": "Why 280x Cheaper AI Still Doubles Data Center Power",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "text": "[[BEAT:hook]] Why do you pay 280x less for AI while grids double? [[BEAT:fridge_contrast]] When American fridges cut their power draw 75%, fridge electricity use actually plunged because nobody buys spare fridges. Cold food storage was already full. [[PAUSE:0.52]] [[BEAT:ai_rebound]] Compute isn't full. As inference prices collapsed, developers unlocked video tools and coding agents burning over 100x more energy than plain text. That's why the International Energy Agency projects global data center power more than doubling to roughly 945 terawatt hours by 2030. [[PAUSE:0.50]] [[BEAT:loop_turn]] Efficiency shrinks bills in satiated markets yet expands hungry ones, and the full elasticity breakdown is linked right below."
+    }
+  ]
+}
