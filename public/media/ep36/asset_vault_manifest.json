@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep36",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep36",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep36",
+  "assetName": "ep36_assets_vault.tar.gz",
+  "archiveBytes": 19808118,
+  "archiveSha256": "2b230f9e4aefc4dcf687046fe2fe248002bbf63d22ec94f785a8be992ec758b0",
+  "rawTotalBytes": 21757969,
+  "fileCount": 12,
+  "archivedUtc": "2026-12-31T12:46:46Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep36 --scope all",
+  "files": [
+    {
+      "path": "public/audio/ep36/full/ep36_ch01_vo.mp3",
+      "bytes": 2374701,
+      "sha256": "47e196d6719ce6d0c9e09a313e204225ea2c871e9890183252c956ca019ed9c3"
+    },
+    {
+      "path": "public/audio/ep36/full/ep36_ch02_vo.mp3",
+      "bytes": 2367021,
+      "sha256": "3be1b7c80a20712ebb28247422f5fad7e75d2269099bbc7fcf249143d7103608"
+    },
+    {
+      "path": "public/audio/ep36/full/ep36_ch03_vo.mp3",
+      "bytes": 2406189,
+      "sha256": "1161f3d65a6b85a66d6d840cd91cc6405c531a8000240660070d5cacafa04886"
+    },
+    {
+      "path": "public/audio/ep36/full/ep36_ch04_vo.mp3",
+      "bytes": 2415405,
+      "sha256": "f6c265c5c719749fe4b68d187a1081b7e039a7a8983ce8a2cd23607ca487b3ec"
+    },
+    {
+      "path": "public/audio/ep36/full/ep36_ch05_vo.mp3",
+      "bytes": 2225709,
+      "sha256": "6704cdda216da66750b7490f271327d11a047a81b8ffc35ffb85d2ffbf71c2ee"
+    },
+    {
+      "path": "public/audio/ep36/full/ep36_ch06_vo.mp3",
+      "bytes": 2344749,
+      "sha256": "a53309aacecd1afe0159cde79cb34048b886e2ebed8e045aebe537c1a7f32875"
+    },
+    {
+      "path": "public/audio/ep36/full/ep36_ch07_vo.mp3",
+      "bytes": 2396205,
+      "sha256": "9827f304b8c225c603416d0bc1480b637a25833767cb7e9e55627ad16bb2dedb"
+    },
+    {
+      "path": "public/audio/ep36/vertical/ep36_short1_vo.mp3",
+      "bytes": 1542189,
+      "sha256": "8362fb380a93475671b133ab98e9c13140d3c3e441165a1f1ce2c85b4f058c1d"
+    },
+    {
+      "path": "public/audio/ep36/vertical/ep36_short2_vo.mp3",
+      "bytes": 1584429,
+      "sha256": "4731c073c03941d136c2692d6bce2cb78983f0676116625e3ffc8b69abfa3657"
+    },
+    {
+      "path": "public/media/ep36/mint_scale_cutout.png",
+      "bytes": 364146,
+      "sha256": "d5b88612ed547c415cf254f502a2bd25b12b84cc9265ed5ed36f28897386d36c"
+    },
+    {
+      "path": "public/media/ep36/newton_bust_cutout.png",
+      "bytes": 589326,
+      "sha256": "d8e24a5ff01393ceac001bb1f7841223e07fa70465e45ead98afbffbf319cd1e"
+    },
+    {
+      "path": "public/media/ep36/share_cert_cutout.png",
+      "bytes": 1147900,
+      "sha256": "36275c01d9a0703fa2697476f5ae2a3d0e2f1eab73c4b1be79f192303ef52949"
+    }
+  ]
+}

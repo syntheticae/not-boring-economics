@@ -4786,6 +4786,24 @@
         },
         "topBottleneck": "stills_qa (34.5m incl. consolidating 4 within-chapter duplicate B-roll errors in Ch01-Ch04 + Gate B R1 84->R2 95/100 PROMOTE fixing off-palette green & curve tag clearance on BubbleReEntryTrapBoard) and script_vo (28.4m incl. Gate S R1 76->R2 94/100 + 9/9 zero-resynth 4-wide Puck VO).",
         "upgradeApplied": "Promoted BubbleReEntryTrapBoard.tsx (Gate B R2 95/100 PROMOTE, strict 3-color Cream/Ink/Red NbeSurfaceContext 16:9 + compact='vertical' >=14px mobile typography, zero-collision roughjs bubble curve) pre-dispatch to src/components/nbe/ (+ 3 cutouts hoisted to public/media/nbe/); achieved 9/9 zero-resynth 4-wide Puck VO (0.2 WPM spread, 8m46.6s mid-roll master); caught and replaced 2 non-English-text B-roll clips on native 1:1 1080p crops prior to TSX."
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 33.97,
+        "archiveMb": 33.95,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep36",
+        "archiveSha256": "e7e52bd30f2480d08a298c6486b23e1acebd63b7027ef49d93e07dc83ca0cbc1",
+        "archivedUtc": "2026-12-31T12:46:42Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 20.75,
+        "archiveMb": 18.89,
+        "fileCount": 12,
+        "releaseTag": "asset-vault-ep36",
+        "archiveSha256": "2b230f9e4aefc4dcf687046fe2fe248002bbf63d22ec94f785a8be992ec758b0",
+        "archivedUtc": "2026-12-31T12:46:46Z"
       }
     }
   ],
