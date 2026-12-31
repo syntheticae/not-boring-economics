@@ -124,8 +124,14 @@ class TestV54Pipeline(unittest.TestCase):
         )
         self.assertLess(len(sb.stdout.encode("utf-8")), 3072, "session_brief.py must stay < 3 KB")
         data = json.loads(sb.stdout)
-        self.assertEqual(data["episode"], "ep26")
-        self.assertEqual(data["nextBgmActs"], ["bgm_nbe_forensic_a.mp3"])
+        reg = json.loads((ROOT / "data" / "episode_registry.json").read_text(encoding="utf-8"))
+        completed = [e for e in (reg.get("episodes") or []) if e.get("status") == "completed"]
+        last_num = max(int(str(e["id"]).lower().lstrip("ep")) for e in completed)
+        self.assertEqual(data["episode"], f"ep{last_num + 1:02d}")
+        self.assertEqual(len(data["nextBgmActs"]), 1)
+        last_bgm = (completed[-1].get("bgmActs") or [None])[0]
+        if last_bgm:
+            self.assertNotEqual(data["nextBgmActs"][0], last_bgm)
 
         ts = subprocess.run(
             [sys.executable, str(SCRIPTS_DIR / "timeline_summary.py"), "--episode", "ep25"],

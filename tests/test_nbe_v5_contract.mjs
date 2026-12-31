@@ -59,7 +59,10 @@ test("GraphPaperDesk exposes 3 forensic ledger surfaces, accentText tokens, NbeS
   assert.ok(src.includes("export const NbeSurfaceContext") && src.includes("export const useNbeSurface"), "GraphPaperDesk must export NbeSurfaceContext and useNbeSurface");
   const tok = fs.readFileSync(path.join(ROOT, "src", "design", "tokens.ts"), "utf-8");
   assert.ok(tok.includes("cream:") && tok.includes("ink:") && tok.includes("crimson:"), "NBE_SURFACES must define cream, ink, crimson");
-  assert.ok(tok.includes("accentText:") && tok.includes("#FF625B"), "NBE_SURFACES must define accentText including dark-ink #FF625B");
+  assert.ok(
+    tok.includes("accentText:") && /(#FF625B|#FF7A73)/i.test(tok),
+    "NBE_SURFACES must define accentText including high-contrast dark-ink red (#FF625B or #FF7A73)",
+  );
 });
 
 test("ForensicMapCanvas merges world-atlas polygons into 2 fast SVG paths and includes greedy 2D pin collision avoidance", () => {

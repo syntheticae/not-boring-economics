@@ -472,7 +472,13 @@ def _derive_cloud_sec(run_id: str, ep_low: str, explicit_sec: float | None) -> f
     return None
 
 
-def _append_and_rotate_evolution_log(ep_code: str, critique: dict[str, str], dry_run: bool, max_rows: int = 10) -> dict[str, Any]:
+def _append_and_rotate_evolution_log(
+    ep_code: str,
+    critique: dict[str, str],
+    dry_run: bool,
+    max_rows: int = 10,
+    max_bytes: int = 30000,
+) -> dict[str, Any]:
     if not EVO_PATH.exists() or not critique:
         return {"appended": False, "rotated": 0}
     lines = EVO_PATH.read_text(encoding="utf-8").splitlines()
@@ -495,8 +501,10 @@ def _append_and_rotate_evolution_log(ep_code: str, critique: dict[str, str], dry
     data_rows.append(new_row)
     rotated_rows: list[str] = []
     if len(data_rows) > max_rows:
-        rotated_rows = data_rows[:-max_rows]
+        rotated_rows.extend(data_rows[:-max_rows])
         data_rows = data_rows[-max_rows:]
+    while len(data_rows) > 3 and len(("\n".join(header + data_rows) + "\n").encode("utf-8")) > max_bytes:
+        rotated_rows.append(data_rows.pop(0))
     if not dry_run:
         EVO_PATH.write_text("\n".join(header + data_rows) + "\n", encoding="utf-8")
         if rotated_rows:

@@ -27,7 +27,7 @@ jobs:
         uses: actions/checkout@v7
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
-          fetch-depth: 0
+          fetch-depth: 1
 
       - name: Validate episode ID & check idempotency
         id: check
@@ -35,39 +35,52 @@ jobs:
           EP: ${{ inputs.episode }}
         run: |
           EP="$(echo "$EP" | tr '[:upper:]' '[:lower:]' | xargs)"
+          echo "ep=$EP" >> "$GITHUB_OUTPUT"
+          if [ "$EP" = "all" ]; then
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            echo "[all] Batch-archiving all completed episodes & retired legacy grooves."
+            exit 0
+          fi
           if [[ ! "$EP" =~ ^ep[0-9]{2,}$ ]]; then
-            echo "Invalid episode ID: '$EP' (expected epXX)" >&2
+            echo "Invalid episode ID: '$EP' (expected epXX or 'all')" >&2
             exit 1
           fi
           BROLL_DIR="public/media/${EP}/broll"
-          if [ ! -d "$BROLL_DIR" ]; then
-            echo "B-roll directory missing: $BROLL_DIR" >&2
-            exit 1
-          fi
-          COUNT=$(find "$BROLL_DIR" -maxdepth 1 -type f -name '*.mp4' | wc -l | tr -d ' ')
-          echo "ep=$EP" >> "$GITHUB_OUTPUT"
-          echo "mp4_count=$COUNT" >> "$GITHUB_OUTPUT"
-          if [ "$COUNT" -eq 0 ]; then
-            if [ -f "$BROLL_DIR/vault_manifest.json" ]; then
+          AUDIO_DIR="public/audio/${EP}"
+          MEDIA_DIR="public/media/${EP}"
+          BROLL_COUNT=0
+          [ -d "$BROLL_DIR" ] && BROLL_COUNT=$(find "$BROLL_DIR" -maxdepth 1 -type f -name '*.mp4' | wc -l | tr -d ' ')
+          AUDIO_COUNT=0
+          [ -d "$AUDIO_DIR" ] && AUDIO_COUNT=$(find "$AUDIO_DIR" -type f | wc -l | tr -d ' ')
+          MEDIA_OTHER_COUNT=0
+          [ -d "$MEDIA_DIR" ] && MEDIA_OTHER_COUNT=$(find "$MEDIA_DIR" -type f ! -path "$BROLL_DIR/*" ! -name "asset_vault_manifest.json" | wc -l | tr -d ' ')
+          TOTAL_COUNT=$((BROLL_COUNT + AUDIO_COUNT + MEDIA_OTHER_COUNT))
+          echo "mp4_count=$BROLL_COUNT" >> "$GITHUB_OUTPUT"
+          if [ "$TOTAL_COUNT" -eq 0 ]; then
+            if [ -f "$BROLL_DIR/vault_manifest.json" ] || [ -f "$MEDIA_DIR/asset_vault_manifest.json" ]; then
               echo "skip=true" >> "$GITHUB_OUTPUT"
-              echo "[$EP] Already archived and pruned (vault_manifest.json present, 0 mp4s) — idempotent skip."
+              echo "[$EP] Already archived and pruned (0 raw MP4s, 0 audio/media left) — idempotent skip."
             else
-              echo "No MP4s found in $BROLL_DIR and no vault_manifest.json present." >&2
+              echo "No archivable B-roll, audio, or media files found for $EP and no vault manifest present." >&2
               exit 1
             fi
           else
             echo "skip=false" >> "$GITHUB_OUTPUT"
-            echo "[$EP] Found $COUNT raw MP4 clip(s) ready to archive."
+            echo "[$EP] Found $BROLL_COUNT B-roll MP4(s), $AUDIO_COUNT audio file(s), $MEDIA_OTHER_COUNT episode media file(s) to archive."
           fi
 
-      - name: Archive B-roll to GitHub Release & update registry
+      - name: Archive B-roll & episode assets to GitHub Release & update registry
         if: steps.check.outputs.skip == 'false'
         env:
           EP: ${{ steps.check.outputs.ep }}
           PRUNE: ${{ inputs.prune }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          ARGS=("archive" "--episode" "$EP" "--repo" "${{ github.repository }}")
+          if [ "$EP" = "all" ]; then
+            ARGS=("archive-all" "--repo" "${{ github.repository }}" "--workers" "4")
+          else
+            ARGS=("archive" "--episode" "$EP" "--scope" "all" "--repo" "${{ github.repository }}")
+          fi
           if [ "$PRUNE" = "true" ]; then
             ARGS+=("--prune")
           fi
@@ -77,16 +90,21 @@ jobs:
           from datetime import datetime, timezone
           from pathlib import Path
 
-          ep = os.environ["EP"]
-          vm_path = Path("public/media") / ep / "broll" / "vault_manifest.json"
+          target_ep = os.environ["EP"]
           reg_path = Path("data/episode_registry.json")
-          if vm_path.exists() and reg_path.exists():
-              vm = json.loads(vm_path.read_text(encoding="utf-8"))
+          if reg_path.exists():
               reg = json.loads(reg_path.read_text(encoding="utf-8"))
               now_iso = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
-              updated = False
+              updated = 0
               for row in reg.get("episodes", []):
-                  if str(row.get("id", "")).lower() == ep:
+                  ep = str(row.get("id", "")).lower()
+                  if target_ep != "all" and ep != target_ep:
+                      continue
+                  vm_path = Path("public/media") / ep / "broll" / "vault_manifest.json"
+                  av_path = Path("public/media") / ep / "asset_vault_manifest.json"
+                  row_changed = False
+                  if vm_path.exists():
+                      vm = json.loads(vm_path.read_text(encoding="utf-8"))
                       row["mediaArchive"] = {
                           "status": "archived",
                           "totalMb": round(vm["rawTotalBytes"] / (1024 * 1024), 2),
@@ -96,29 +114,49 @@ jobs:
                           "archiveSha256": vm["archiveSha256"],
                           "archivedUtc": vm.get("archivedUtc", now_iso),
                       }
-                      updated = True
+                      row_changed = True
+                  if av_path.exists():
+                      av = json.loads(av_path.read_text(encoding="utf-8"))
+                      row["assetArchive"] = {
+                          "status": "archived",
+                          "totalMb": round(av["rawTotalBytes"] / (1024 * 1024), 2),
+                          "archiveMb": round(av["archiveBytes"] / (1024 * 1024), 2),
+                          "fileCount": av["fileCount"],
+                          "releaseTag": av["releaseTag"],
+                          "archiveSha256": av["archiveSha256"],
+                          "archivedUtc": av.get("archivedUtc", now_iso),
+                      }
+                      row_changed = True
+                  if row_changed:
+                      updated += 1
               if updated:
                   reg_path.write_text(json.dumps(reg, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-                  print(f"Updated data/episode_registry.json mediaArchive for {ep}")
+                  print(f"Updated data/episode_registry.json archive metadata for {updated} episode(s)")
           PY
 
       - name: Public-repo zero-leak preflight
         if: steps.check.outputs.skip == 'false'
         run: node scripts/preflight-public-repo.js
 
-      - name: Commit & push vault manifest + pruned tree
+      - name: Commit & push vault manifests + pruned tree
         if: steps.check.outputs.skip == 'false'
         env:
           EP: ${{ steps.check.outputs.ep }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "public/media/${EP}/broll" data/episode_registry.json
+          if [ "$EP" = "all" ]; then
+            git add -A -- public/media public/audio data/episode_registry.json
+            MSG="chore(vault): batch-archive completed episode audio/media & retired grooves to GitHub Releases"
+          else
+            git add -A -- "public/media/${EP}" "public/audio/${EP}" data/episode_registry.json
+            MSG="chore(vault): archive ${EP} B-roll & audio/media assets to GitHub Release & prune"
+          fi
           if git diff --cached --quiet; then
             echo "No changes to commit."
             exit 0
           fi
-          git commit -m "chore(vault): archive ${EP} raw B-roll to GitHub Release & prune"
+          git commit -m "$MSG"
           for attempt in 1 2 3; do
             if git pull --rebase origin main && git push origin main; then
               echo "Push succeeded on attempt $attempt"

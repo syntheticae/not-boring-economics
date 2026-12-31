@@ -77,7 +77,6 @@ jobs:
             scripts
             public/audio/sfx
             public/audio/nbe_studio
-            public/audio/nbe_grooves
             public/audio/cc0_bank
             public/media/film_grain_256.png
             public/media/nbe
@@ -88,14 +87,20 @@ jobs:
         with:
           node-version: "22"
           cache: "npm"
-      - name: Auto-restore archived B-roll if vaulted (re-render support)
+      - name: Auto-restore archived B-roll & episode assets if vaulted (re-render support)
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           BROLL_DIR="public/media/${{ inputs.episode }}/broll"
+          AUDIO_DIR="public/audio/${{ inputs.episode }}"
+          MEDIA_DIR="public/media/${{ inputs.episode }}"
           if [ -f "$BROLL_DIR/vault_manifest.json" ] && [ -z "$(ls -A "$BROLL_DIR"/*.mp4 2>/dev/null)" ]; then
             echo "Restoring archived B-roll from asset-vault-${{ inputs.episode }}..."
-            python3 scripts/archive_episode_media.py restore --episode "${{ inputs.episode }}"
+            python3 scripts/archive_episode_media.py restore --episode "${{ inputs.episode }}" --scope broll
+          fi
+          if [ -f "$MEDIA_DIR/asset_vault_manifest.json" ] && [ -z "$(find "$AUDIO_DIR" -type f 2>/dev/null | head -n 1)" ]; then
+            echo "Restoring archived VO audio & media from asset-vault-${{ inputs.episode }}..."
+            python3 scripts/archive_episode_media.py restore --episode "${{ inputs.episode }}" --scope assets
           fi
       - name: Public-repo zero-leak preflight audit
         run: node scripts/preflight-public-repo.js
@@ -136,7 +141,6 @@ jobs:
             scripts
             public/audio/sfx
             public/audio/nbe_studio
-            public/audio/nbe_grooves
             public/audio/cc0_bank
             public/media/film_grain_256.png
             public/media/nbe

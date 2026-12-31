@@ -52,11 +52,23 @@ if [ ! -f "$FFSKILL_DIR/scripts/check.py" ]; then
   fi
 fi
 
-# 5. Verify reusable audio vaults (3-track CC0 1.0 nbe_studio bank + SFX)
+# 5. Auto-link sibling mounted private brain repo (prevents accidental duplicate clones)
+SIBLING_BRAIN="$ROOT_DIR/../not-boring-economics-brain"
+if [ -d "$SIBLING_BRAIN/.git" ] && [ ! -e "$ROOT_DIR/studio-brain" ]; then
+  ln -sfn ../not-boring-economics-brain "$ROOT_DIR/studio-brain"
+  echo "[nbe-bootstrap] Linked studio-brain -> ../not-boring-economics-brain"
+fi
+
+# 6. Verify reusable audio vaults (3-track CC0 1.0 nbe_studio bank + SFX) & repo pack budget
 STUDIO_COUNT="$(find "$ROOT_DIR/public/audio/nbe_studio" -maxdepth 1 -type f -name '*.mp3' 2>/dev/null | wc -l | tr -d ' ')"
 SFX_COUNT="$(find "$ROOT_DIR/public/audio/sfx" -maxdepth 1 -type f -name '*.wav' 2>/dev/null | wc -l | tr -d ' ')"
-echo "[nbe-bootstrap] Ready! Studio BGM (nbe_studio)=${STUDIO_COUNT}/3, SFX=${SFX_COUNT}."
+GIT_KB="$(du -sk "$ROOT_DIR/.git" 2>/dev/null | awk '{print $1}')"
+GIT_MB="$(( ${GIT_KB:-0} / 1024 ))"
+echo "[nbe-bootstrap] Ready! Studio BGM (nbe_studio)=${STUDIO_COUNT}/3, SFX=${SFX_COUNT}, .git=${GIT_MB} MB."
 if [ "$STUDIO_COUNT" -ne 3 ]; then
   echo "[nbe-bootstrap] WARNING: expected 3 curated CC0 tracks in public/audio/nbe_studio, found ${STUDIO_COUNT}." >&2
+fi
+if [ "$GIT_MB" -gt 500 ]; then
+  echo "[nbe-bootstrap] WARNING: .git pack is ${GIT_MB} MB (> 500 MB). Schedule a preventive vault+squash before approaching VM clone timeout." >&2
 fi
 echo "[nbe-bootstrap] Optional Linux-only social trend scout: clone mvanhorn/last30days-skill outside this repo."
