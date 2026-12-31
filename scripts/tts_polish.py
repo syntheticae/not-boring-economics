@@ -238,7 +238,7 @@ def polish_audio(
         f"atempo={tempo:.4f}",
         "equalizer=f=3200:width_type=q:w=1.2:g=1.8",
         "equalizer=f=180:width_type=q:w=1.0:g=-1.2",
-        "alimiter=limit=0.95",
+        "alimiter=limit=0.92:attack=5:release=50:level=disabled:latency=1",
         "apad=pad_dur=0.12",
     ]
     cmd = [
@@ -328,7 +328,7 @@ def polish_adaptive_audio(
             f"atempo={tempo:.4f}",
             "equalizer=f=3200:width_type=q:w=1.2:g=1.8",
             "equalizer=f=180:width_type=q:w=1.0:g=-1.2",
-            "alimiter=limit=0.95",
+            "alimiter=limit=0.92:attack=5:release=50:level=disabled:latency=1",
             "apad=pad_dur=0.12",
         ])
         proc_b = subprocess.run(

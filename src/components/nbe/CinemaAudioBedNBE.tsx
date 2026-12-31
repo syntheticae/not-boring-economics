@@ -119,20 +119,53 @@ export const CinemaAudioBedNBE: React.FC<CinemaAudioBedNBEProps> = ({
 
   const finalBgmVol = Math.min(0.65, baseBgm * bloomMult * dipMult);
 
+  // Deduplicate tight SFX stacks (<14f apart): if an explicit transition cue fires 1-4f after a generic
+  // beat cue, keep the intentional cue and drop the redundant overlap; otherwise drop rapid <14f repeats.
+  const dedupedSfx: SfxCue[] = [];
+  const sortedCues = [...sfxCues].sort((a, b) => a.frame - b.frame);
+  for (const cue of sortedCues) {
+    const prev = dedupedSfx[dedupedSfx.length - 1];
+    if (!prev) {
+      dedupedSfx.push(cue);
+      continue;
+    }
+    const gap = cue.frame - prev.frame;
+    if (gap <= 4) {
+      // Explicit +2f transition cue replaces generic beat cue at same boundary
+      dedupedSfx[dedupedSfx.length - 1] = cue;
+    } else if (gap >= 14) {
+      dedupedSfx.push(cue);
+    }
+  }
+
   return (
     <>
       <Audio src={staticFile(voSrc)} volume={voVolume} />
       {bgmMode !== "master" && <Audio src={staticFile(bgmSrc)} volume={finalBgmVol} loop />}
       {ambienceSrc && <Audio src={staticFile(ambienceSrc)} volume={ambienceVol * dipMult} loop />}
-      {sfxCues.map((cue, idx) => (
-        <Sequence
-          key={`${cue.src}-${cue.frame}-${idx}`}
-          from={Math.max(0, cue.frame)}
-          durationInFrames={cue.durationFrames ?? 60}
-        >
-          <Audio src={staticFile(cue.src)} volume={cue.volume ?? 0.45} />
-        </Sequence>
-      ))}
+      {dedupedSfx.map((cue, idx) => {
+        const startF = Math.max(0, cue.frame);
+        const durF = Math.max(20, cue.durationFrames ?? 36);
+        const peakVol = Math.min(0.22, (cue.volume ?? 0.24) * 0.8);
+        const fadeOutStart = Math.max(1, durF - 4);
+        return (
+          <Sequence
+            key={`${cue.src}-${cue.frame}-${idx}`}
+            from={startF}
+            durationInFrames={durF}
+          >
+            <Audio
+              src={staticFile(cue.src)}
+              volume={(f) =>
+                interpolate(f, [0, 1, fadeOutStart, durF - 1], [peakVol * 0.5, peakVol, peakVol, 0], {
+                  extrapolateLeft: "clamp",
+                  extrapolateRight: "clamp",
+                })
+              }
+            />
+          </Sequence>
+        );
+      })}
     </>
   );
 };

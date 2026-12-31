@@ -169,27 +169,34 @@ export interface BuildBeatSfxOptions {
   sfxCycle?: readonly string[];
 }
 
-/** Build beat-boundary transition SFX cues capped <= 0.22 volume so loudnorm hits -14 LUFS cleanly. */
+/** Build beat-boundary transition SFX cues (deduplicated against explicit extra cues within 12f). */
 export function buildBeatSfx(
   beats: BeatSpec[],
   extra: SfxCue[] = [],
   options: BuildBeatSfxOptions = {},
 ): SfxCue[] {
   const cycle = options.sfxCycle && options.sfxCycle.length > 0 ? options.sfxCycle : CHAPTER_TRANSITION_SFX;
-  const durationFrames = options.durationFrames ?? 18;
-  const cues: SfxCue[] = beats.map((b, i) => ({
-    frame: Math.max(0, b.startFrame),
-    src: cycle[i % cycle.length],
-    volume: i === 0 ? 0.22 : 0.2,
-    durationFrames,
-  }));
+  const durationFrames = options.durationFrames ?? 24;
+  const cues: SfxCue[] = [];
+  beats.forEach((b, i) => {
+    const f = Math.max(0, b.startFrame);
+    const hasExplicitNear = extra.some((e) => Math.abs(e.frame - f) <= 12);
+    if (!hasExplicitNear) {
+      cues.push({
+        frame: f,
+        src: cycle[i % cycle.length],
+        volume: i === 0 ? 0.16 : 0.14,
+        durationFrames,
+      });
+    }
+  });
   return [...cues, ...extra].sort((a, b) => a.frame - b.frame);
 }
 
-/** 9:16 convenience wrapper for beat-boundary transition SFX (16f duration). */
+/** 9:16 convenience wrapper for beat-boundary transition SFX (20f duration). */
 export function buildVerticalSfx(beats: BeatSpec[], extra: SfxCue[] = []): SfxCue[] {
   return buildBeatSfx(beats, extra, {
-    durationFrames: 16,
+    durationFrames: 20,
     sfxCycle: VERTICAL_TRANSITION_SFX,
   });
 }
