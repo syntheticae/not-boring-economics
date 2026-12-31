@@ -4199,6 +4199,15 @@
         },
         "topBottleneck": "stills_qa (34.8m incl. Ch05 3D window centering + Gate B R1 86->R2 94/100) & script_vo (31.0m incl. Gate S R1 75->R2 93/100 + 1 targeted ch01 25s Puck re-synth).",
         "upgradeApplied": "Promoted FlatFeeAdverseSelectionBoard.tsx (Gate B R2 94/100 PROMOTE) pre-dispatch to src/components/nbe/ (+ 3 cutouts hoisted to public/media/nbe/); globally upgraded MarkerSplitBar solid value pills in MarkerCharts.tsx and StagedMarkerLineChart point-0 padding + #FF7A73 dark-ink contrast; shipped Gate A R1 (92/100), Gate S R2 (93/100), 16 screened daylight B-roll clips (24 MB, 0 foreign signs), and Bright Studio 3D BuffetSteamTableDiorama (luma 233.74-235.16)."
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 23.02,
+        "archiveMb": 23.0,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep34",
+        "archiveSha256": "5e63376a39e994b66b7576dc09cdef18977c067ee6fa9e89aa54834813260af6",
+        "archivedUtc": "2026-12-31T03:00:22Z"
       }
     }
   ],
