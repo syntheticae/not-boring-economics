@@ -2,11 +2,11 @@
 "use strict";
 
 /**
- * Not Boring Economics v5.4 — Lean Plain-Text Remote Dispatch Card Generator (<= 2.5 KB).
+ * Not Boring Economics v5.6 — Lean Plain-Text Remote Dispatch Card Generator (<= 3.5 KB).
  *
  * Usage:
- *   node scripts/next-remote-prompt.js             # episode-specific v5.4 dispatch card
- *   node scripts/next-remote-prompt.js --general   # evergreen episode-agnostic v5.4 dispatch card
+ *   node scripts/next-remote-prompt.js             # episode-specific v5.6 dispatch card
+ *   node scripts/next-remote-prompt.js --general   # evergreen episode-agnostic v5.6 dispatch card
  *   node scripts/next-remote-prompt.js --copy      # copy output to Windows clipboard
  */
 
@@ -59,14 +59,14 @@ function extractLastNextUpgrade(evoPath, maxLen = 220) {
 
 function buildGeneralPrompt() {
   return [
-    "Run the autonomous Not Boring Economics v5.4 flagship cycle (target <= 75-85m active) for the next sequential episode in this Remote session.",
+    "Run the autonomous Not Boring Economics v5.6 flagship cycle (target <= 75-85m active) for the next sequential episode in this Remote session.",
     "",
     "Invariants: Follow AGENTS.md and studio-brain/runbook/cycle.md, loading .agents/skills/ JIT per wave (nbe-studio-roles, nbe-thumbnail-art, sec-10k-forensics, nbe-scriptwriter, nbe-script-reviewer, nbe-visual-craft, nbe-pipeline). Self-initiate 1 scoped innovationBet; lock 1 single continuous BGM track rotated from public/audio/nbe_studio/ (bgmMode=\"master\", bgmActCount=1), strict Puck VO (gemini-3.8-flash-tts, 4-wide, 0 fallback), EN-only .en.srt, and 3-Axis Thumbnail Tuple (avoid last 3 bgPalette and last 2 layoutGeometry).",
     "",
     "W0 (2m): Pull public + studio-brain, run bash scripts/bootstrap_remote_env.sh + python3 scripts/session_brief.py --episode auto (check Smart Queue Cap, curated slot, rotated bgmActs, N-1 upgrades), claim lock.json, start episode_timer.py, run nbe_topic_scout.py --curated-fast, write out/<epXX>_rnd_brief.json.",
     "W1 (10m parallel): Research subagent -> <= 8 KB data/<epXX>_sources.md (Track 1: scripts/sec_audit.py) || 2 orthogonal Nano Banana thumbs -> qa_thumbnail.py --compare-ab -> 1-call Gate A (gate_a_ab_board.png, >= 86) || broll_fetcher.py --mode search + cutouts.",
-    "W2 (18m overlapped): Draft 16:9 + 2 Shorts (clean display text + pronunciationOverrides) -> audit_script_craft.py --strict + Gate S Hybrid 1C (>= 88, flash R2). Launch generate_episode_vo.py --phase synth --target all --workers 4 async while trimming B-roll (screen broll_1080p_crops.jpg) and building innovationBet + Ch05 3D diorama -> view_file QA MP3s + qa_diff_report.json -> --phase align + srt_exporter.py.",
-    "W3-W4 (39m): scaffold_episode_tsx.py + timeline_summary.py -> 3 disjoint TSX workers (Ch01-04, Ch05-07, Shorts) -> pre_flight_lint --pre-still + tsc + stills --build -> Gate B Hybrid 1C -> closeout_episode.py promote BEFORE push -> preflight (0 leaks) + 1 render-episode.yml run + background gh run watch while staging closeout_episode.py stage-metadata -> inspect 3 proof sheets -> closeout_episode.py finalize --archive-broll --push.",
+    "W2 (18m overlapped): Draft 16:9 (>= 1,550w / >= 8:30 mid-roll, 2 open loops Ch02-Ch04) + 2 Shorts (90-115w / 30-38s, <= 11w hook, 1A linked-below micro-bridge or open loop) -> audit_script_craft.py --strict + Gate S Hybrid 1C (>= 88, flash R2). Launch generate_episode_vo.py --phase synth --target all --workers 4 async while trimming B-roll & building innovationBet + Ch05 3D -> view_file QA MP3s + qa_diff_report.json -> --phase align + srt_exporter.py.",
+    "W3-W4 (39m): scaffold_episode_tsx.py + timeline_summary.py -> 3 disjoint TSX workers (Ch01-04, Ch05-07, Shorts) -> pre_flight_lint --pre-still + tsc + stills --build -> Gate B Hybrid 1C -> closeout_episode.py promote BEFORE push -> preflight (0 leaks) + 1 render-episode.yml run + background gh run watch while staging closeout_episode.py stage-metadata (incl. pinnedComment) -> inspect 3 proof sheets -> closeout_episode.py finalize --archive-broll --push.",
   ].join("\n");
 }
 
@@ -122,7 +122,7 @@ function buildNextPrompt(rootDir = ROOT) {
   const tupleLine = `Thumb 3-Axis Tuple: avoid last-3 bgPalette (${avoidPalettes.length ? avoidPalettes.join(", ") : `see ${last3Ids}`}) + last-2 layoutGeometry (${avoidGeoms.length ? avoidGeoms.join(", ") : "vary vs last 2"}); run 2 orthogonal A/B -> qa_thumbnail.py --compare-ab -> 1-call Gate A.`;
 
   const prompt = [
-    `Run Not Boring Economics v5.4 autonomous flagship cycle for ${nextCode} (${nextId}) in this Remote session (target <= 75-85m active).`,
+    `Run Not Boring Economics v5.6 autonomous flagship cycle for ${nextCode} (${nextId}) in this Remote session (target <= 75-85m active).`,
     ``,
     slotLine,
     `Locks: Queue ${cap.parkedCount}/${cap.maxParkedEpisodes} | Opening: ${nextArchetype} | Single BGM (bgmMode="master", bgmActCount=1): public/audio/nbe_studio/${nextTrackLabel} | Strict Puck VO (4-wide, 0 fallback) | EN-only .en.srt.`,
@@ -132,8 +132,8 @@ function buildNextPrompt(rootDir = ROOT) {
     `Follow studio-brain/runbook/cycle.md (Wave 0-4 DAG) + AGENTS.md invariants, loading .agents/skills/ JIT per wave:`,
     `- W0 (2m): git pull public+brain, bootstrap_remote_env.sh, python3 scripts/session_brief.py --episode ${nextId}, claim lock.json, episode_timer.py start, nbe_topic_scout.py --curated-fast, write out/${nextId}_rnd_brief.json (1 scoped innovationBet).`,
     `- W1 (10m parallel): Research subagent -> <= 8 KB data/${nextId}_sources.md (Track 1: sec_audit.py) || 2 orthogonal thumbs -> qa_thumbnail.py --compare-ab -> Gate A (>= 86) || broll_fetcher.py --mode search + cutouts.`,
-    `- W2 (18m overlapped): Draft 16:9 + 2 Shorts (nbe-scriptwriter, pronunciationOverrides) -> audit_script_craft.py --strict + Gate S Hybrid 1C (>= 88, flash R2). Launch generate_episode_vo.py --phase synth --target all --workers 4 async while trimming B-roll (screen broll_1080p_crops.jpg) & building innovationBet + Ch05 3D -> view_file QA MP3s + qa_diff_report.json -> --phase align + srt_exporter.py.`,
-    `- W3-W4 (39m): scaffold_episode_tsx.py + timeline_summary.py -> 3 disjoint TSX workers (Ch01-04, Ch05-07, Shorts) -> pre_flight_lint --pre-still + tsc + stills --build -> Gate B Hybrid 1C -> closeout_episode.py promote BEFORE push -> preflight (0 leaks) + 1 render-episode.yml run + background gh run watch while running closeout_episode.py stage-metadata -> view 3 proof sheets -> closeout_episode.py finalize --archive-broll --push.`,
+    `- W2 (18m overlapped): Draft 16:9 (>= 1,550w / >= 8:30 mid-roll, 2 open loops Ch02-Ch04) + 2 Shorts (90-115w / 30-38s, <= 11w hook, 1A linked-below or open loop) -> audit_script_craft.py --strict + Gate S Hybrid 1C (>= 88, flash R2). Launch generate_episode_vo.py --phase synth --target all --workers 4 async while trimming B-roll & building innovationBet + Ch05 3D -> view_file QA MP3s -> --phase align + srt_exporter.py.`,
+    `- W3-W4 (39m): scaffold_episode_tsx.py + timeline_summary.py -> 3 disjoint TSX workers (Ch01-04, Ch05-07, Shorts) -> pre_flight_lint --pre-still + tsc + stills --build -> Gate B Hybrid 1C -> closeout_episode.py promote BEFORE push -> preflight (0 leaks) + 1 render-episode.yml run + background gh run watch while running closeout_episode.py stage-metadata (incl. pinnedComment) -> view 3 proof sheets -> closeout_episode.py finalize --archive-broll --push.`,
   ].join("\n");
 
   return {
@@ -159,7 +159,7 @@ function main() {
     console.log(prompt);
     if (copy && process.platform === "win32") {
       execFileSync("clip", [], { input: prompt, encoding: "utf8" });
-      console.log("\n[next-remote-prompt] Copied evergreen general NBE v5.4 prompt to Windows clipboard!");
+      console.log("\n[next-remote-prompt] Copied evergreen general NBE v5.6 prompt to Windows clipboard!");
     }
     return;
   }

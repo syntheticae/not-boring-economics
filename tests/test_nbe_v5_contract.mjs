@@ -127,7 +127,7 @@ test("next-remote-prompt.js emits lean <= 3.5 KB plain-text English v5.4 episode
     ["general", general],
   ]) {
     assert.ok(Buffer.byteLength(text, "utf-8") <= 3500, `${name} v5.4 dispatch card must stay <= 3500 B (got ${Buffer.byteLength(text, "utf-8")} B)`);
-    assert.ok(text.includes("Not Boring Economics") && text.includes("v5.4"), `${name} prompt must reference NBE v5.4`);
+    assert.ok(text.includes("Not Boring Economics") && text.includes("v5.6"), `${name} prompt must reference NBE v5.6`);
     assert.ok(text.includes("session_brief.py") && text.includes("closeout_episode.py"), `${name} prompt must wire v5.4 session_brief.py & closeout_episode.py`);
     assert.ok(text.includes("Gate S") && text.includes("Gate A") && text.includes("Gate B"), `${name} prompt must reference 3-Gate Hybrid critics`);
     assert.ok(text.includes("bgmActCount=1") && text.includes('bgmMode="master"') && text.includes("public/audio/nbe_studio/"), `${name} prompt must enforce single-track nbe_studio master BGM`);

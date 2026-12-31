@@ -1,11 +1,11 @@
 ---
 name: nbe-script-reviewer
 description: >-
-  Gate S — Fresh-Context Blind Script Critic for Not Boring Economics (v5.5).
+  Gate S — Fresh-Context Blind Script Critic for Not Boring Economics (v5.6).
   Audits 16:9 chapters & 2 Shorts BEFORE spending Gemini TTS quota.
 ---
 
-# Not Boring Economics — Gate S: Blind Script Critic (`nbe-script-reviewer`, v5.5)
+# Not Boring Economics — Gate S: Blind Script Critic (`nbe-script-reviewer`, v5.6)
 
 Never self-approve scripts before TTS. Run **R1** in a fresh `research` subagent (`Model: "inherit"`) with ZERO Builder chat history.
 
@@ -21,15 +21,15 @@ R1 adversarial framing:
 
 | Axis | Wt | Passes (Synced with `audit_script_craft.py`) | Instant Failure Signs |
 | :--- | :-: | :--- | :--- |
-| **1. Hooks & Arc** | 25 | Ch01/Shorts `>= 65`; stakes before `<= 3` nums; distinct vs `N-1`; unique Short stems; twist in 40c title; Ch03/04 reversal; 10–15s End-Screen bridge. | Hook `< 65`; stem clone; `"Wait a second."`/`"Sounds..."` filler; `"You aren't really"`/`"Next time you"` wrap. |
+| **1. Hooks & Arc** | 25 | Ch01/Shorts `>= 65`; stakes before `<= 3` nums; distinct vs `N-1`; unique Short stems; twist in 40c title; 2 open loops (`Ch02`+`Ch03/04`); End-Screen bridge. | Hook `< 65`; stem clone; `"Wait a second."`/`"Sounds..."` filler; `"You aren't really"`/`"Next time you"` wrap. |
 | **2. Anti-Number-Wall** | 20 | `<= 14/300w` (`<= 12` target); `<= 3` nums/beat (`> 4` fail); `< 6` nums in 3 sentences; `>= 1` causal turn/120w. | `>= 6` nums in 3 sentences (Auto-Fail #3); `> 14/300w` wall. |
-| **3. Spoken-Ear & `"You"`** | 20 | Crisp for `Puck` (`192/180 WPM`); `>= 60%` contractions; `"you"` in `>= 5/7` chs (`0` consecutive `ch02–ch06` deserts); `maxRunNoShort <= 14`; `stdev >= 5.5`; `0` buzzwords or `dot-AI` hacks. | Consecutive middle `"you"` desert; `> 20`-sent run; `dot-AI` hack or `cautiously`/`single-` slurs. |
-| **4. Shorts & Loop** | 20 | `125–155w` (`105–165w` hard), `<= 6` nums, `1–2` `[[PAUSE:0.45..0.65]]`, `0` promos, tokens `<= 16c`, **open-bridge** loop (no `.`/`!`). | `> 165w` or `> 6` nums; `0` pauses; promo outro; closed/broken loop. |
+| **3. Spoken-Ear & `"You"`** | 20 | Crisp for `Puck` (`192/180 WPM`); `>= 60%` contractions; `"you"` in `>= 5/7` chs (`0` consecutive `ch02–ch06` deserts); `maxRunNoShort <= 14`; `stdev >= 5.5`; `0` buzzwords/`dot-AI` hacks. | Consecutive middle `"you"` desert; `> 20`-sent run; `dot-AI` hack or `cautiously`/`single-` slurs. |
+| **4. Shorts & Loop** | 20 | `90–115w` (`75–125w` hard `EP36+`), `<= 11w` hook (`<= 14w` hard), `<= 6` nums, `1–2` `[[PAUSE:0.45..0.65]]`, `0` spam, tokens `<= 16c`, **1A** `"linked right below"` OR open-bridge loop. | `> 125w`/`> 14w` hook (`EP36+`); `0` pauses; spam outro; broken loop. |
 | **5. Evidence & YPP** | 15 | Stats match `sources.md` (`ungroundedFigures` audited); press vs filing separated; zero financial advice or YPP risk. | Contradicted stat; investment advice; YPP breach. |
 
 ## 3. Hard Auto-Fails (Any `true` Forces `"verdict": "REVISE"`)
 1. `audit_script_craft.py --strict` exited non-zero.
-2. Any Short's `END --> OPEN` loop seam breaks grammar/logic or ends on `.`/`!`.
+2. Short lacks Option 1A `"linked right below"` AND loop seam breaks grammar/ends on `.`/`!`.
 3. `>= 6` numeric concepts in 3 consecutive sentences.
 4. Any spoken figure contradicts `sources.md` or breaches financial-advice/YPP rules.
 5. (`EP35+`) Total 16:9 words `< 1,550` (`< 8:30` mid-roll risk) or closed cliché closer lacking an End-Screen bridge.

@@ -284,6 +284,60 @@ class TestNbeV51ScriptCraftAndTempo(unittest.TestCase):
         bef_line = "Your bank drains $500 from your cash before lunch."
         self.assertEqual(hs_mod.curiosity(base_line), hs_mod.curiosity(bef_line))
 
+    def test_v56_shorts_30_38s_hook_punch_and_option_1a_related_pointer(self) -> None:
+        chs, _, titles = _make_clean_ep21_scripts()
+        pad_sentence = (
+            " Every morning you step up to the counter, so the ledger shifts steadily under your feet, "
+            "yet managers still chase steady traffic. Costs climb fast. Margins stay razor thin. "
+        )
+        padded_chs = {cid: txt + (pad_sentence * 8) for cid, txt in chs.items()}
+        vts_ok = {
+            "short1": (
+                "[[BEAT:hook]] Why can't you keep $10 monthly inside your wallet? "
+                "Your bank loses cash every single month while treadmills sit empty across the room. "
+                "Wait — rent and staff stay completely flat once doors open, so silent members turn straight into pure profit. "
+                "[[PAUSE:0.55]] Every active card acts like a tiny tax on your habits, and it gets worse "
+                "when owners make canceling painfully slow at the front desk. "
+                "You think you saved money until you audit the real contract math inside those filings, "
+                "so check the full breakdown linked right below."
+            ),
+            "short2": (
+                "[[BEAT:hook]] If you pay $10 monthly, who loses your cash? "
+                "You hand money over while your sneakers stay home collecting dust inside the closet. "
+                "[[PAUSE:0.50]] Rent and staff stay fixed once doors open, so absent members cost almost nothing to hold. "
+                "More signups drop pure margin straight into corporate pockets while crowded nights push regulars out early. "
+                "That friction keeps floors manageable and your card charging month after month without pause, "
+                "even after you swore you would cancel next week, proving why—"
+            ),
+        }
+        errs_ok, _, rep_ok = craft.audit_script_spec(
+            padded_chs, vts_ok, titles, strict=True, v54_strict=True, v55_strict=True, v56_strict=True, min_hook_score=55
+        )
+        self.assertEqual(errs_ok, [], f"Expected v5.6 clean Shorts (1A pointer + loop) to pass, got: {errs_ok}")
+        self.assertTrue(rep_ok["v56Strict"])
+        self.assertTrue(rep_ok["shorts"]["short1"]["hasRelatedPointer"])
+
+        # Sluggish >14w opener + spam 'subscribe' + >125w Short must FAIL v56_strict
+        bad_vts = {
+            "short1": (
+                "[[BEAT:hook]] Today we are going to carefully look at why a giant fitness company makes so much money off empty treadmills. "
+                "[[PAUSE:0.50]] You pay and forget. " + " ".join(["Please subscribe for more videos."] * 22)
+            )
+        }
+        errs_bad, _, _ = craft.audit_script_spec(
+            padded_chs, bad_vts, titles, strict=True, v54_strict=True, v55_strict=True, v56_strict=True, min_hook_score=55
+        )
+        joined_bad = "\n".join(errs_bad)
+        self.assertIn("> 14w v5.6 0-2s anti-swipe cap", joined_bad)
+        self.assertIn("banned promo outro", joined_bad)
+        self.assertIn("> 125 v5.6 30-38s Short cap", joined_bad)
+
+        # Legacy ep34 (v56_strict=False) must NOT trigger v5.6 Short cap on 140w Short
+        _, _, rep_legacy = craft.audit_script_spec(
+            chs, _make_clean_ep21_scripts()[1], titles, strict=True, v56_strict=False, min_hook_score=65
+        )
+        self.assertFalse(rep_legacy["v56Strict"])
+
 
 if __name__ == "__main__":
     unittest.main()

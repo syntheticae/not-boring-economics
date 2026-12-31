@@ -118,6 +118,12 @@ SHORT_PROMO_OUTRO_RE = re.compile(
     r"link\s+in\s+(?:the\s+)?(?:bio|description|comments)|part\s+two|launch\s+teaser)\b",
     re.I,
 )
+# NBE v5.6 Option 1A micro-pointer & mid-video open-loop escalations (EP36+)
+RELATED_POINTER_RE = re.compile(r"\blinked\s+(?:right\s+)?below\b", re.I)
+MID_ESCALATION_RE = re.compile(
+    r"(?:\?|\b(?:except|until|backfires?|breaks?|collapses?|worse|trapped|hidden\s+catch|turns\s+out)\b)",
+    re.I,
+)
 CLICHE_RE = re.compile(
     r"\b(?:every single|with zero warning|in one stroke|without lifting a finger|"
     r"vanish into thin air|slap on the wrist)\b",
@@ -571,6 +577,7 @@ def audit_script_spec(
     strict: bool = False,
     v54_strict: bool = False,
     v55_strict: bool = False,
+    v56_strict: bool = False,
     min_hook_score: int = 65,
     hookscore_path: Path | None = None,
     episode_title: str = "",
@@ -585,6 +592,7 @@ def audit_script_spec(
     bucket = errors if strict else warnings
     v54_bucket = errors if (strict and v54_strict) else warnings
     v55_bucket = errors if (strict and v55_strict) else warnings
+    v56_bucket = errors if (strict and v56_strict) else warnings
     titles = vertical_titles or {}
     ov_map = overrides_by_unit or {}
 
@@ -862,6 +870,7 @@ def audit_script_spec(
         vyou = len(YOU_RE.findall(clean_v))
         promo_hits = [m.group(0) for m in SHORT_PROMO_OUTRO_RE.finditer(clean_v + " " + titles.get(vid, ""))]
         tail_trimmed = clean_v.rstrip()
+        has_related_pointer = bool(RELATED_POINTER_RE.search(last_sentence(clean_v)))
         closed_stop = bool(CLOSED_LOOP_STOP_RE.search(tail_trimmed))
         open_bridge = (not closed_stop) and bool(OPEN_LOOP_TAIL_RE.search(tail_trimmed))
         long_tokens = [
@@ -913,12 +922,29 @@ def audit_script_spec(
             "validPauseCount": len(valid_pauses),
             "youCount": vyou,
             "promoHits": promo_hits,
+            "hasRelatedPointer": has_related_pointer,
             "openLoopBridge": open_bridge,
             "closedLoopStop": closed_stop,
             "longTokensGt16": long_tokens,
             "loopSeam": seam,
         }
-        if vwords > 165:
+        if v56_strict:
+            if vwords > 125:
+                v56_bucket.append(f"ScriptCraft: {vid} has {vwords} spoken words > 125 v5.6 30-38s Short cap (target 90-115w)")
+            elif vwords < 75:
+                v56_bucket.append(f"ScriptCraft: {vid} has only {vwords} spoken words < 75 v5.6 floor (target 90-115w)")
+            elif vwords < 90 or vwords > 115:
+                warnings.append(f"ScriptCraft: {vid} has {vwords} spoken words outside ideal 90-115w v5.6 Short sweet spot")
+            s_open = first_sentence(clean_v)
+            s_open_wc = len(s_open.split())
+            s_open_nums = count_numeric_concepts(s_open)
+            if s_open_wc > 14:
+                v56_bucket.append(f"ScriptCraft: {vid} Short opener has {s_open_wc}w > 14w v5.6 0-2s anti-swipe cap (target <= 11w)")
+            elif s_open_wc > 11:
+                warnings.append(f"ScriptCraft: {vid} Short opener has {s_open_wc}w > 11w target (tighten for 0-2s scroll stop)")
+            if len(s_open_nums) >= 2:
+                warnings.append(f"ScriptCraft: {vid} Short opener packs {len(s_open_nums)} numeric concepts (keep <= 1 for 0-2s punch)")
+        elif vwords > 165:
             bucket.append(f"ScriptCraft: {vid} has {vwords} spoken words > 165 crisp Short cap (target 125-155w)")
         elif vwords < 105:
             v54_bucket.append(f"ScriptCraft: {vid} has only {vwords} spoken words < 105 floor (target 125-155w)")
@@ -943,14 +969,15 @@ def audit_script_spec(
                 v54_bucket.append(
                     f"ScriptCraft: {vid} pause markers {vpauses} outside required 0.45..0.65s window"
                 )
-        if closed_stop:
-            v54_bucket.append(
-                f"ScriptCraft: {vid} final sentence ends with closed '.'/'!' instead of an open grammatical loop connector"
-            )
-        elif not open_bridge:
-            warnings.append(
-                f"ScriptCraft: {vid} loop tail '{tail_trimmed[-36:]}' lacks an explicit open grammatical connector"
-            )
+        if not (v56_strict and has_related_pointer):
+            if closed_stop:
+                v54_bucket.append(
+                    f"ScriptCraft: {vid} final sentence ends with closed '.'/'!' instead of an open grammatical loop connector"
+                )
+            elif not open_bridge:
+                warnings.append(
+                    f"ScriptCraft: {vid} loop tail '{tail_trimmed[-36:]}' lacks an explicit open grammatical connector"
+                )
         if long_tokens:
             too_huge = [t for t in long_tokens if len(t) > 20]
             if too_huge:
@@ -998,10 +1025,21 @@ def audit_script_spec(
             f"ScriptCraft: {len(ungrounded)} figure(s) not directly matched in sources.md (verify in Gate S): {sample}"
         )
 
+    # 7b. NBE v5.6 Mid-video open-loop escalation check (ch02-ch04 anti-slide)
+    mid_chs = [chapters_clean[k] for k in ("ch02", "ch03", "ch04") if k in chapters_clean]
+    mid_escalation_hits = sum(len(MID_ESCALATION_RE.findall(t)) for t in mid_chs)
+    if mid_chs and mid_escalation_hits == 0:
+        warnings.append(
+            "ScriptCraft: v5.6 mid-video slide risk — 0 open-loop escalation pivots across ch02-ch04 "
+            "(plant at least 2 nested mysteries/reversals to hold 0:30 -> 4:30 retention)"
+        )
+
     report: dict[str, Any] = {
         "strict": strict,
         "v54Strict": v54_strict,
         "v55Strict": v55_strict,
+        "v56Strict": v56_strict,
+        "midEscalationHits": mid_escalation_hits,
         "totalMasterWords": total_master_words,
         "ch01FillerHits": ch01_filler_hits,
         "closerClicheHits": closer_cliche_hits,
@@ -1057,6 +1095,7 @@ def audit_nbe_episode(
     strict: bool = False,
     v54_strict: bool | None = None,
     v55_strict: bool | None = None,
+    v56_strict: bool | None = None,
     min_hook_score: int = 65,
     root_dir: Path = ROOT_DIR,
 ) -> tuple[list[str], list[str], dict[str, Any]]:
@@ -1076,6 +1115,7 @@ def audit_nbe_episode(
     ep_num = int(ep_m.group(1)) if ep_m else 0
     eff_v54 = (ep_num == 0 or ep_num >= 26) if v54_strict is None else bool(v54_strict)
     eff_v55 = (ep_num >= 35) if v55_strict is None else bool(v55_strict)
+    eff_v56 = (ep_num >= 36) if v56_strict is None else bool(v56_strict)
 
     prev_opener = _load_prev_ch01_opener(ep_num, root_dir) if ep_num >= 2 else ""
     sources_path = root_dir / "data" / f"{ep}_sources.md"
@@ -1089,6 +1129,7 @@ def audit_nbe_episode(
         strict=strict,
         v54_strict=eff_v54,
         v55_strict=eff_v55,
+        v56_strict=eff_v56,
         min_hook_score=min_hook_score,
         hookscore_path=root_dir / ".agents" / "skills" / "nbe-yt-hooks" / "hookscore.py",
         episode_title=ep_title,
@@ -1102,11 +1143,12 @@ def audit_nbe_episode(
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="Not Boring Economics v5.5 Pre-TTS Script Craft Auditor")
-    ap.add_argument("--episode", required=True, help="Episode id, e.g. ep35")
+    ap = argparse.ArgumentParser(description="Not Boring Economics v5.6 Pre-TTS Script Craft Auditor")
+    ap.add_argument("--episode", required=True, help="Episode id, e.g. ep36")
     ap.add_argument("--strict", action="store_true", help="Fail with exit code 1 on craft violations")
     ap.add_argument("--v54-strict", action="store_true", help="Force v5.4 strict caps even on historical EP01-EP25")
     ap.add_argument("--v55-strict", action="store_true", help="Force v5.5 strict caps even on historical EP01-EP34")
+    ap.add_argument("--v56-strict", action="store_true", help="Force v5.6 strict caps even on historical EP01-EP35")
     ap.add_argument("--warn-only", action="store_true", help="Report all findings as warnings (exit 0)")
     ap.add_argument("--json", action="store_true", help="Emit JSON output (default format; kept for CLI compatibility)")
     ap.add_argument("--min-hook-score", type=int, default=65)
@@ -1118,12 +1160,14 @@ def main() -> None:
     strict = bool(args.strict or (not args.warn_only and ep_num >= 21))
     v54_strict = True if args.v54_strict else None
     v55_strict = True if args.v55_strict else None
+    v56_strict = True if args.v56_strict else None
 
     errs, warns, rep = audit_nbe_episode(
         ep,
         strict=strict,
         v54_strict=v54_strict,
         v55_strict=v55_strict,
+        v56_strict=v56_strict,
         min_hook_score=args.min_hook_score,
     )
     out = {
