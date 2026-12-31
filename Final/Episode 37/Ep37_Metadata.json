@@ -1,0 +1,136 @@
+{
+  "episode": "ep37",
+  "title": "Why 10x Efficiency Raises Total Demand",
+  "pillar": "Economic Thought Experiments",
+  "evidenceTrack": "Track 3",
+  "ticker": null,
+  "thumbnailText": "BURNS MORE",
+  "thumbnailFile": "Final/Episode 37/Ep37_Thumb_A.png",
+  "srtEnFile": "Final/Episode 37/Ep37_Master_16x9.en.srt",
+  "description": "Make an engine, lightbulb, or AI chip 10x more efficient and total energy consumption should fall — yet across 250 years of industrial history, cutting fuel per unit has repeatedly made total demand surge instead. In 1865, economist William Stanley Jevons noticed Britain burning more coal precisely because James Watt's separate condenser had cut coal per horsepower by roughly 75%, pulling steam power out of mine pitheads and into textile mills, ironworks, and railways as England and Wales coal energy climbed 12x between the 1750s and 1850s. Using verified primary data from Wrigley (Royal Society, 2013), William Nordhaus (NBER, 1997), Fouquet & Pearson (Our World in Data), Sorrell (2009), Gillingham et al. (2013/2016), US EIA refrigerator standards, the IEA Energy and AI report (April 2025), Stanford HAI, and Epoch AI, we break down the exact elasticity threshold (|Ed| > 1 vs |Ed| < 1) that explains why 75%-leaner US fridges actually cut fridge electricity use while 280x-cheaper AI inference is driving global data center power toward ~945 TWh by 2030.\n\nDisclaimer: Educational economic and empirical primary-source analysis only — never financial, policy, or investment advice.\n\nChapters:\n0:00 The Efficiency Trap\n1:15 1865: Watt's Engine & The Coal Surge\n2:30 700 Years of Lighting: 25,000x More Light\n3:52 The Elasticity Line & The Fridge Test\n5:15 AI Compute & The 945 TWh Surge\n6:20 The Three Triggers & Hard Physical Walls\n7:36 Efficiency Is a Disguised Price Cut\n\nPrimary Sources:\n- William Stanley Jevons (1865/66), *The Coal Question* (OLL): https://oll.libertyfund.org/titles/jevons-the-coal-question\n- E. A. Wrigley (2013), *Phil. Trans. R. Soc. A*: https://royalsocietypublishing.org/rsta/article/371/1986/20110568/59463/Energy-and-the-English-Industrial-RevolutionEnergy\n- William D. Nordhaus (1997), *Do Real-Output and Real-Wage Measures Capture Reality? The History of Lighting* (NBER): https://www.nber.org/system/files/chapters/c6064/c6064.pdf\n- Our World in Data, *Light at Night* (Fouquet & Pearson): https://ourworldindata.org/light-at-night\n- Steve Sorrell et al. (2009), *Energy Policy* (Rebound Effects): https://downloads.regulations.gov/NHTSA-2021-0053-1643/attachment_123.pdf\n- Kenneth Gillingham, David Rapson & Gernot Wagner (2016), *REEP*: https://resources.environment.yale.edu/gillingham/GillinghamRapsonWagner_Rebound.pdf\n- US EIA, *Today in Energy* (Refrigerator Efficiency): https://www.eia.gov/todayinenergy/detail.php?id=3030\n- IEA, *Energy and AI* (Apr 2025): https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai\n- Stanford HAI, *2025 AI Index Report*: https://hai.stanford.edu/ai-index/2025-ai-index-report\n- Epoch AI, *LLM Inference Price Trends* (2025): https://epoch.ai/data-insights/llm-inference-price-trends",
+  "pinnedComment": "Which market do you think hits Jevons backfire hardest next — AI reasoning agents, autonomous vehicles, or something nobody is watching yet?",
+  "tags": [
+    "Not Boring Economics",
+    "Jevons Paradox",
+    "Economic Thought Experiments",
+    "Price Elasticity",
+    "Rebound Effect",
+    "James Watt",
+    "Industrial Revolution",
+    "AI Energy Demand",
+    "Data Center Power",
+    "IEA Energy and AI",
+    "Microeconomics",
+    "Induced Demand",
+    "Efficiency Paradox",
+    "William Stanley Jevons",
+    "William Nordhaus"
+  ],
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep37Short1Vertical",
+      "role": "standalone_short",
+      "title": "Why Cutting Engine Coal 75% Made Britain Burn 12x More",
+      "description": "In 1776, James Watt's separate condenser cut coal per horsepower by roughly 75% — yet England and Wales coal energy surged 12x over the next century. Why? Making power cheaper acts like a hidden price cut that breaks technology out of narrow niches into entire economies. Educational economic analysis only."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep37Short2Vertical",
+      "role": "standalone_short",
+      "title": "Why 280x Cheaper AI Still Doubles Data Center Power",
+      "description": "When US refrigerators cut power draw 75%, fridge electricity use fell because cold food storage was already satiated. AI inference prices plunged >280x, yet global data center power is projected by the IEA to more than double toward ~945 TWh by 2030 as video models and coding agents burn 100x+ more energy than text. Educational economic analysis only."
+    }
+  ],
+  "openingArchetype": "PriceTagParadoxSplit",
+  "thumbnailArchetype": "TactilePhysicalMetaphor",
+  "bgPalette": "WARM_CREAM",
+  "layoutGeometry": "Macro Edge-to-Edge",
+  "bgmActs": [
+    "bgm_nbe_market_a.mp3"
+  ],
+  "durationSec": 526.21,
+  "gateReviews": {
+    "gateA": {
+      "rounds": 2,
+      "verdict": "PASS",
+      "score": 94,
+      "winner": "OptA R2 (WARM_CREAM / Macro Edge-to-Edge / Bottom Horizontal Solid Anchor / BURNS MORE)",
+      "minDeltaE": 47.27
+    },
+    "gateS": {
+      "rounds": 2,
+      "verdict": "PASS",
+      "score": 95,
+      "puckTargetedResynths": 3,
+      "wpmRange16x9": "191.5-191.8",
+      "wpmRangeShorts": "179.2-179.4"
+    },
+    "gateB": {
+      "rounds": 2,
+      "verdict": "PASS",
+      "score": 96,
+      "rndVerdict": "PROMOTE",
+      "promotedComponent": "ReboundElasticityBoard.tsx"
+    }
+  },
+  "cloudRunId": "52986927268",
+  "outputs": {
+    "master16x9": {
+      "file": "Ep37_Master_16x9.mp4",
+      "durationSec": 526.21,
+      "sizeMiB": 527.83,
+      "lufs": -14.2,
+      "truePeak": -1.3,
+      "bgmActCount": 1,
+      "sha256": "a483059fec35853f97887830c747b03297a2dc7c4393f71b8d227aed1835f475"
+    },
+    "verticals": [
+      {
+        "file": "Ep37_Short1_9x16.mp4",
+        "durationSec": 35.61,
+        "sizeMiB": 23.44,
+        "lufs": -14.0,
+        "truePeak": -1.7,
+        "sha256": "74952de0dae6c74cc9c70bd88de4fa22a35a93e3dfd19ba34b762caa0f3dde8f"
+      },
+      {
+        "file": "Ep37_Short2_9x16.mp4",
+        "durationSec": 34.31,
+        "sizeMiB": 25.95,
+        "lufs": -14.2,
+        "truePeak": -1.6,
+        "sha256": "a5d24cd71646b925a4deaca2ae15beb51ba62ed13d3c75b3e8de2694cd818c57"
+      }
+    ]
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v5.4",
+    "startedUtc": "2026-12-31T13:18:39Z",
+    "dispatchedUtc": "2026-12-31T15:03:15Z",
+    "completedUtc": "2026-12-31T15:17:50Z",
+    "totalCycleMinutes": 119.2,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 119.2,
+    "preProdMinutes": 104.6,
+    "cloudRenderMinutes": 13.0,
+    "proofQaMinutes": 1.2,
+    "deltaVsPrevMinutes": 12.2,
+    "tempoMedianPct": null,
+    "lufs": -14.2,
+    "truePeak": -1.3,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 1.6,
+      "sec_research": 9.5,
+      "script_vo": 27.2,
+      "tsx": 16.3,
+      "stills_qa": 49.9,
+      "qa_handoff": 1.2,
+      "cloudRender": 13.0
+    },
+    "topBottleneck": "stills_qa (49.9m incl. pre-Gate-B 3D/ligature/curve self-QA + Gate B R1 87->R2 96/100 fixing Short 9:16 unscaled 760px ReboundElasticityBoard & B-roll reuse warnings + pre-dispatch promote + compaction) and script_vo (27.2m incl. Gate S R1 73->R2 95/100 + 3 ear-caught Puck diction re-synths on ch03/ch04/ch05).",
+    "upgradeApplied": "Promoted ReboundElasticityBoard.tsx (Gate B R2 96/100 PROMOTE, strict 3-color Ink/Cream/Red NbeSurfaceContext 16:9 + native unscaled 760px compact='vertical' portrait mode, roughjs Naive-vs-Actual backfire curve with solid backing pills & red hachure Rebound Surplus + 3-regime |Ed| ledger) pre-dispatch to src/components/nbe/ (+ brass_gauge_cutout.png & led_bulb_cutout.png hoisted to public/media/nbe/); shipped Bright Studio 3D JevonsEngineDiorama.tsx (luma 212.27, 16:9 Ch05 & 9:16 Short 2); cleared Gate A R2 94/100, Gate S R2 95/100 (0.3 WPM Puck spread), Gate B R2 96/100, and 14/14 green cloud render in 13.0m (master-teasers 43s new record)."
+  }
+}

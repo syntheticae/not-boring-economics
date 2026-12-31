@@ -4805,7 +4805,128 @@
         "archiveSha256": "2b230f9e4aefc4dcf687046fe2fe248002bbf63d22ec94f785a8be992ec758b0",
         "archivedUtc": "2026-12-31T12:46:46Z"
       }
+    },
+    {
+      "id": "ep37",
+      "status": "completed",
+      "title": "Why 10x Efficiency Raises Total Demand",
+      "evidenceTrack": "Track 3",
+      "primaryFiling": "Track 3: Jevons (1865) The Coal Question; Wrigley (2013); Nordhaus (1997); Fouquet & Pearson/OWID; Sorrell (2009); Gillingham et al. (2013/2016); US EIA; IEA Energy and AI (2025); Stanford HAI (2025); Epoch AI (2025)",
+      "pillar": "Economic Thought Experiments",
+      "ticker": null,
+      "thumbnailFile": "Ep37_Thumb_A.png",
+      "openingArchetype": "PriceTagParadoxSplit",
+      "thumbnailArchetype": "TactilePhysicalMetaphor",
+      "bgPalette": "WARM_CREAM",
+      "layoutGeometry": "Macro Edge-to-Edge",
+      "bgmActs": [
+        "bgm_nbe_market_a.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52986927268",
+      "distinctiveEntities": [
+        "William Stanley Jevons",
+        "James Watt",
+        "Thomas Newcomen",
+        "William Nordhaus",
+        "Roger Fouquet",
+        "Arthur Rosenfeld",
+        "Kenneth Gillingham",
+        "International Energy Agency",
+        "Stanford HAI",
+        "Epoch AI"
+      ],
+      "durationSec16x9": 526.21,
+      "verticalPack": {
+        "files": [
+          "Ep37_Short1_9x16.mp4",
+          "Ep37_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          35.61,
+          34.31
+        ],
+        "metrics": {
+          "lufs": [
+            -14.0,
+            -14.2
+          ],
+          "truePeak": [
+            -1.7,
+            -1.6
+          ],
+          "brollCoverageAvg": 38.6
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "rounds": 2,
+          "verdict": "PASS",
+          "score": 94,
+          "winner": "OptA R2 (WARM_CREAM / Macro Edge-to-Edge / Bottom Horizontal Solid Anchor / BURNS MORE)",
+          "minDeltaE": 47.27
+        },
+        "gateS": {
+          "rounds": 2,
+          "verdict": "PASS",
+          "score": 95,
+          "puckTargetedResynths": 3,
+          "wpmRange16x9": "191.5-191.8",
+          "wpmRangeShorts": "179.2-179.4"
+        },
+        "gateB": {
+          "rounds": 2,
+          "verdict": "PASS",
+          "score": 96,
+          "rndVerdict": "PROMOTE",
+          "promotedComponent": "ReboundElasticityBoard.tsx"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.2,
+        "truePeak16x9": -1.3,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 27.0,
+        "dioramaLumaMin": 212.27
+      },
+      "innovationBet": {
+        "componentName": "ReboundElasticityBoard",
+        "verdict": "PROMOTE",
+        "score": 96,
+        "promotedPath": "src/components/nbe/ReboundElasticityBoard.tsx"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.4",
+        "startedUtc": "2026-12-31T13:18:39Z",
+        "dispatchedUtc": "2026-12-31T15:03:15Z",
+        "completedUtc": "2026-12-31T15:17:50Z",
+        "totalCycleMinutes": 119.2,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 119.2,
+        "preProdMinutes": 104.6,
+        "cloudRenderMinutes": 13.0,
+        "proofQaMinutes": 1.2,
+        "deltaVsPrevMinutes": 12.2,
+        "tempoMedianPct": null,
+        "lufs": -14.2,
+        "truePeak": -1.3,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 1.6,
+          "sec_research": 9.5,
+          "script_vo": 27.2,
+          "tsx": 16.3,
+          "stills_qa": 49.9,
+          "qa_handoff": 1.2,
+          "cloudRender": 13.0
+        },
+        "topBottleneck": "stills_qa (49.9m incl. pre-Gate-B 3D/ligature/curve self-QA + Gate B R1 87->R2 96/100 fixing Short 9:16 unscaled 760px ReboundElasticityBoard & B-roll reuse warnings + pre-dispatch promote + compaction) and script_vo (27.2m incl. Gate S R1 73->R2 95/100 + 3 ear-caught Puck diction re-synths on ch03/ch04/ch05).",
+        "upgradeApplied": "Promoted ReboundElasticityBoard.tsx (Gate B R2 96/100 PROMOTE, strict 3-color Ink/Cream/Red NbeSurfaceContext 16:9 + native unscaled 760px compact='vertical' portrait mode, roughjs Naive-vs-Actual backfire curve with solid backing pills & red hachure Rebound Surplus + 3-regime |Ed| ledger) pre-dispatch to src/components/nbe/ (+ brass_gauge_cutout.png & led_bulb_cutout.png hoisted to public/media/nbe/); shipped Bright Studio 3D JevonsEngineDiorama.tsx (luma 212.27, 16:9 Ch05 & 9:16 Short 2); cleared Gate A R2 94/100, Gate S R2 95/100 (0.3 WPM Puck spread), Gate B R2 96/100, and 14/14 green cloud render in 13.0m (master-teasers 43s new record)."
+      }
     }
   ],
-  "updatedUtc": "2026-12-31T12:46:06Z"
+  "updatedUtc": "2026-12-31T15:17:50Z"
 }
