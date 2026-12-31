@@ -1,0 +1,86 @@
+{
+  "episode": "ep34",
+  "title": "The Math That Killed the $12 Buffet",
+  "thumbnail": "media/ep34/Ep34_Thumb_A.png",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "Souplantation": "Soo-plan-tay-shun",
+    "Cicis": "See-sees",
+    "Rothschild": "Roths-child",
+    "Stiglitz": "Stig-litz",
+    "SEC": "S E C",
+    "MGM": "M G M",
+    "$11.99": "eleven ninety nine",
+    "$18.82": "eighteen dollars and eighty two cents",
+    "$6.76": "six dollars and seventy six cents",
+    "$6.23": "six dollars and twenty three cents",
+    "$3.99": "three ninety nine",
+    "$87.99": "eighty seven ninety nine"
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "compId": "Ep34Ch01TwelveDollarBuffetHook",
+      "title": "Why Raising the $12 Buffet Ticket Still Broke the Chains",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:buffet_price_shock]] You pay $20 today for a buffet that cost $12 a decade ago, so why did America's biggest chains still go bankrupt? Wait a second. That old price wasn't nostalgia. Golden Corral ran national TV ads promising unlimited dinner for $11.99, while rival chains served plates for even less. [[BEAT:modern_check_reality]] Walk through those same doors today, though, and the bill looks unrecognizable. Dinner climbs past $16 before you even add a separate fountain drink, easily clearing $20 before tax or tip. Federal dining inflation alone scales that classic meal to $18.82. Yet even with those steep hikes, dining rooms kept emptying out. [[BEAT:hidden_paradox]] Most diners blame a rough stretch for groceries. That guess misses the real trap. A normal grill can pass higher meat costs straight onto your steak order without changing who walks inside. Buffets can't. Instead, the moment an unlimited kitchen raises its flat door price to cover inflation, its own pricing math turns hostile. Let's open the ledger."
+      ]
+    },
+    {
+      "id": "ch02",
+      "compId": "Ep34Ch02CrossSubsidyAndGyms",
+      "title": "Why Flat-Fee Pricing Works for Gyms and Breaks Buffets",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:gym_benchmark]] Unlimited businesses survive on cross-subsidies. Light users have to fund heavy users. You already see that engine thriving inside your local gym. An American Economic Review study tracked 7,752 health-club members who paid over $70 a month yet showed up barely once a week. They spent over $17 a visit when a casual day pass cost far less. [[BEAT:zero_marginal_cost]] Better yet, gyms win twice. Light members keep paying while skipping workouts, so revenue stays steady. Meanwhile, your extra jog on a treadmill costs the gym owner almost nothing. Flat-fee pricing prints reliable cash whenever marginal usage stays dirt cheap. [[BEAT:buffet_inversion]] Buffets flip both halves of that formula upside down. Every extra trip you make to the carving station drains real wholesale meat out of the kitchen's pocket. Worse still, paying upfront changes how you eat. Controlled unlimited sushi experiments showed diners who paid before sitting down ate roughly 25 pieces, compared with 21 when paying afterward. Once your cash leaves your hand, you hunt for your money's worth."
+      ]
+    },
+    {
+      "id": "ch03",
+      "compId": "Ep34Ch03AdverseSelectionSpiral",
+      "title": "Inside the Adverse-Selection Buffet Death Spiral",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:light_vs_heavy_pool]] Economists Michael Rothschild and Joseph Stiglitz proved why flat pricing unravels back in 1976, and buffets live inside their equation every night. Picture a dining room built around an affordable flat ticket. When you grab a light salad, a roll, and a modest piece of chicken, you cost the kitchen very little. That surplus silently pays for the hungry guest piling up shrimp and roast beef across multiple plates. [[BEAT:price_hike_exit]] Now watch what happens when food costs jump and management hikes the door price. Who walks away first? Not the heavy eater. They're still beating the house at $19, so they keep coming back hungry. Instead, light eaters glance at the new menu board, realize they'd pay less at a regular grill, and quit first. [[BEAT:death_spiral_loop]] That exit poisons the whole dining room. Losing modest diners leaves a heavier, hungrier pool behind, which pushes the kitchen's average food cost per guest straight up. Management raises the ticket again to plug the leak. Even more light eaters walk out. Every rescue hike deepens the adverse-selection spiral until the middle-class crowd disappears."
+      ]
+    },
+    {
+      "id": "ch04",
+      "compId": "Ep34Ch04BeefEggsWageSqueeze",
+      "title": "Beef, Eggs, and Wages: The Triple Cost Shock",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:beef_egg_surge]] That fragile cross-subsidy hit a brick wall in the post-pandemic years. Federal Bureau of Labor Statistics data shows average ground beef jumped 77% to $6.76 a pound as America's cattle herd fell to multi-decade lows. Grade A eggs weren't gentle either, spiking all the way to $6.23 a dozen before easing back down. Every hot protein pan across the steam table grew painfully expensive. [[BEAT:wage_and_margin]] Kitchen payroll climbed right alongside beef, yet restaurant profit cushions barely exist. Federal records show median cook pay jumped 33.8% over recent years, squeezing labor budgets across the board. That hurts because typical full-service dining earns only a 2.8% margin, leaving 42% of full-service restaurants unprofitable. [[BEAT:sec_buffet_cushion]] Buffets walked into that cost storm with even thinner armor. Historic SEC filings from America's once-largest buffet operator revealed structural food costs hitting 35% of sales, running hotter than standard table service. A regular chef can shave an ounce off a steak when beef spikes. At an unlimited steam table, though, you hold the tongs, so the kitchen eats the loss."
+      ]
+    },
+    {
+      "id": "ch05",
+      "compId": "Ep34Ch05SteamTableWasteTrap",
+      "title": "The Steam-Table Abundance Penalty and Floor Engineering",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:cook_to_order_gap]] A regular kitchen only sears a steak after you order it. Buffets don't get that luxury. Every steam pan has to look abundant from opening bell until closing time, even when half the tables sit empty. [[BEAT:diorama_steam_table]] Researchers in Finland audited 51 buffets and measured that abundance penalty directly. They found 17.5% of all prepared food ended up wasted, with 11.3% dumped straight from the serving line before any diner touched it. That's wholesale cash heading straight for the bin. So operators engineer every inch of the floor to slow you down. You walk past cheap salad greens, rolls, and mashed potatoes first, while pricey roast beef waits at the back behind a live carver slicing thin cuts. [[BEAT:plate_shrink_study]] Even the dish in your hand works as a brake. A Norwegian field test across 52 hotel buffets shrank dinner plates by just 3 centimeters. Food waste plunged 19.5% right away. Smaller dishes look full sooner, yet kitchens still bleed whenever traffic slows."
+      ]
+    },
+    {
+      "id": "ch06",
+      "compId": "Ep34Ch06GreatBuffetExtinction",
+      "title": "How America's Biggest Buffet Chains Collapsed",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:ovation_bankruptcies]] When adverse selection, rising food costs, and steam-table waste collided with pandemic shutdowns, household chains fell hard. Buffets Incorporated, the parent behind Old Country Buffet, HomeTown Buffet, and Ryan's, once ran roughly 675 massive dining halls nationwide. Those cavernous rooms demanded steep rent and nonstop staffing even on slow weekdays. After repeated bankruptcy filings, none of those dining halls remain open in America today. [[BEAT:souplantation_golden]] Salad-bar favorite Souplantation and Sweet Tomatoes couldn't hold on either. Its parent shut all 97 stores during the pandemic shutdown and entered liquidation, yet new owners have revived only 2 locations since. Even surviving leader Golden Corral shrank 30.4% from its peak alongside fresh store closures, while Cicis Pizza lost more than half its footprint. [[BEAT:vegas_strip_collapse]] Nowhere is the collapse clearer than the Las Vegas Strip. Casino buffets started decades ago with a $1 Chuck Wagon built to keep you near the casino floor when gambling drove most resort income. Once hotel rooms and shows overtook gambling, roughly 35 historic Strip buffets shrank to just 7 after MGM Grand closed its buffet. Cheap abundance simply stopped paying the rent."
+      ]
+    },
+    {
+      "id": "ch07",
+      "compId": "Ep34Ch07HowSurvivorsRewriteMath",
+      "title": "How Surviving Buffets Rewrite the Flat-Fee Equation",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:soda_cross_subsidy]] So how do the last surviving buffets keep their doors open? They tore up the old $12 contract completely. First, they unbundled drinks. A fountain soda sold separately for up to $3.99 costs mere cents in wholesale syrup, handing operators nearly a 90% gross margin that subsidizes your meal. You think you're buying a cheap dinner, yet the cup beside your plate carries the profit. [[BEAT:luxury_time_limits]] Second, surviving Las Vegas casinos stopped treating food as a cheap loss leader after Caesars reportedly lost $3 million a year on buffets before the shutdown. Instead, top Strip buffets now charge up to $87.99 for dinner and enforce strict 90-minute clocks. Higher prices screen for luxury spenders rather than bargain hunters. [[BEAT:tableside_future]] Third, modern unlimited winners like Korean barbecue and hot pot ditched the open steam table altogether. You order small plates to your table, servers pace the meat, and uneaten food triggers a leftover fee. That wipes out serving-line waste without ruining the fun. The $12 buffet didn't die because you stopped loving bargains. It died because inflation broke a flat-fee model that collapses the moment light eaters walk out."
+      ]
+    }
+  ]
+}

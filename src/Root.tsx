@@ -417,6 +417,18 @@ import { EP33_CHAPTER_COMP_IDS, getEp33Chapter } from "./episodes/ep33/chapters/
 import { Ep33Short1Vertical } from "./episodes/ep33/verticals/Ep33Short1Vertical";
 import { Ep33Short2Vertical } from "./episodes/ep33/verticals/Ep33Short2Vertical";
 import { EP33_VERTICAL_COMP_IDS, getEp33Vertical } from "./episodes/ep33/verticals/verticalHelpers";
+import { Ep34ThumbA } from "./episodes/ep34/Ep34Thumbnails";
+import { Ep34Ch01TwelveDollarBuffetHook } from "./episodes/ep34/chapters/Ep34Ch01TwelveDollarBuffetHook";
+import { Ep34Ch02CrossSubsidyAndGyms } from "./episodes/ep34/chapters/Ep34Ch02CrossSubsidyAndGyms";
+import { Ep34Ch03AdverseSelectionSpiral } from "./episodes/ep34/chapters/Ep34Ch03AdverseSelectionSpiral";
+import { Ep34Ch04BeefEggsWageSqueeze } from "./episodes/ep34/chapters/Ep34Ch04BeefEggsWageSqueeze";
+import { Ep34Ch05SteamTableWasteTrap } from "./episodes/ep34/chapters/Ep34Ch05SteamTableWasteTrap";
+import { Ep34Ch06GreatBuffetExtinction } from "./episodes/ep34/chapters/Ep34Ch06GreatBuffetExtinction";
+import { Ep34Ch07HowSurvivorsRewriteMath } from "./episodes/ep34/chapters/Ep34Ch07HowSurvivorsRewriteMath";
+import { EP34_CHAPTER_COMP_IDS, getEp34Chapter } from "./episodes/ep34/chapters/chapterHelpers";
+import { Ep34Short1Vertical } from "./episodes/ep34/verticals/Ep34Short1Vertical";
+import { Ep34Short2Vertical } from "./episodes/ep34/verticals/Ep34Short2Vertical";
+import { EP34_VERTICAL_COMP_IDS, getEp34Vertical } from "./episodes/ep34/verticals/verticalHelpers";
 
 const EP01_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
   { id: "ch01", comp: Ep01Ch01ColdOpen },
@@ -924,6 +936,21 @@ const EP33_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
 const EP33_VERTICALS: Array<{ id: string; comp: React.FC }> = [
   { id: "short1", comp: Ep33Short1Vertical },
   { id: "short2", comp: Ep33Short2Vertical },
+];
+
+const EP34_FULL_CHAPTERS: Array<{ id: string; comp: React.FC }> = [
+  { id: "ch01", comp: Ep34Ch01TwelveDollarBuffetHook },
+  { id: "ch02", comp: Ep34Ch02CrossSubsidyAndGyms },
+  { id: "ch03", comp: Ep34Ch03AdverseSelectionSpiral },
+  { id: "ch04", comp: Ep34Ch04BeefEggsWageSqueeze },
+  { id: "ch05", comp: Ep34Ch05SteamTableWasteTrap },
+  { id: "ch06", comp: Ep34Ch06GreatBuffetExtinction },
+  { id: "ch07", comp: Ep34Ch07HowSurvivorsRewriteMath },
+];
+
+const EP34_VERTICALS: Array<{ id: string; comp: React.FC }> = [
+  { id: "short1", comp: Ep34Short1Vertical },
+  { id: "short2", comp: Ep34Short2Vertical },
 ];
 
 export const RemotionRoot: React.FC = () => {
@@ -2239,6 +2266,46 @@ export const RemotionRoot: React.FC = () => {
         <Composition
           id="Ep33ThumbA"
           component={Ep33ThumbA}
+          durationInFrames={1}
+          fps={30}
+          width={1280}
+          height={720}
+        />
+      </Folder>
+      <Folder name="NotBoringEconomics-EP34">
+        {EP34_VERTICALS.map(({ id, comp }) => {
+          const v = getEp34Vertical(id);
+          const compId = v.compId || EP34_VERTICAL_COMP_IDS[id];
+          return (
+            <Composition
+              key={compId}
+              id={compId}
+              component={comp}
+              durationInFrames={v.durationFrames}
+              fps={30}
+              width={1080}
+              height={1920}
+            />
+          );
+        })}
+        {EP34_FULL_CHAPTERS.map(({ id, comp }) => {
+          const ch = getEp34Chapter(id);
+          const compId = ch.compId || EP34_CHAPTER_COMP_IDS[id];
+          return (
+            <Composition
+              key={compId}
+              id={compId}
+              component={comp}
+              durationInFrames={ch.durationFrames}
+              fps={30}
+              width={1920}
+              height={1080}
+            />
+          );
+        })}
+        <Composition
+          id="Ep34ThumbA"
+          component={Ep34ThumbA}
           durationInFrames={1}
           fps={30}
           width={1280}

@@ -1,0 +1,26 @@
+{
+  "episode": "ep34",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "$3.99": "three ninety nine"
+  },
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep34Short1Vertical",
+      "kind": "standalone_short",
+      "title": "Why Raising Buffet Prices Breaks the Kitchen's Math",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "text": "[[BEAT:hook]] Hiking your $12 buffet bill to $19 actually wrecks the kitchen's math, yet restaurants still raise prices. [[BEAT:subsidy_math]] Unlimited dining only survives on cross-subsidies. When you pay a flat door price, the kitchen bets most guests won't overdo it. Light eaters who grab a quick salad and a warm roll directly fund hungry diners stacking heavy plates of roast beef and shrimp. [[PAUSE:0.52]] [[BEAT:spiral_twist]] Yet after ground beef jumped 77%, kitchens couldn't hold the old price. So management raised the door ticket. Who quit first? Not the heavy eaters, because they're still beating the house. Instead, modest diners walked out first. Losing light eaters pushed average plate costs higher, while even surviving leader Golden Corral shrank 30.4% from its peak. [[PAUSE:0.50]] [[BEAT:loop_turn]] Every price hike chases off the light eaters funding your plate and leaves hungrier diners behind, so"
+    },
+    {
+      "id": "short2",
+      "compId": "Ep34Short2Vertical",
+      "kind": "standalone_short",
+      "title": "Why Buffets Shrink Your Plate and Charge $3.99 for Soda",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "text": "[[BEAT:hook]] Buffets shrink your plate by 3 centimeters and charge $3.99 for soda, yet almost nobody catches the math. [[BEAT:waste_trap]] Unlike regular kitchens that cook after you order, a buffet must look full all night. A Finnish audit of buffet kitchens found 17.5% of all prepared food ends up wasted, mostly dumped straight from the serving line. [[PAUSE:0.52]] [[BEAT:floor_tricks]] To survive, operators engineer every step you take. Cheap salad and potatoes sit up front while pricey beef hides behind a slow carver. Shrinking plates cut food waste by 19.5% in a Norwegian hotel field test. Meanwhile, your separate fountain drink carries nearly a 90% gross margin that pays for the meat on your plate. [[PAUSE:0.50]] [[BEAT:loop_turn]] Without hidden brakes on your appetite and high-margin drinks, unlimited food bleeds cash fast, which is why"
+    }
+  ]
+}

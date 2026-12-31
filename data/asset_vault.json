@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-30T07:29:50Z",
+  "updatedUtc": "2026-12-31T02:42:04Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -608,6 +608,16 @@
       "verdict": "PROMOTE (Gate B 96/100)",
       "tags": [
         "ep33",
+        "roughjs",
+        "compact_9x16"
+      ]
+    },
+    {
+      "path": "src/components/nbe/FlatFeeAdverseSelectionBoard.tsx",
+      "episode": "ep34",
+      "verdict": "PROMOTE (Gate B 94/100)",
+      "tags": [
+        "ep34",
         "roughjs",
         "compact_9x16"
       ]
@@ -1746,6 +1756,33 @@
         "ep33"
       ],
       "source": "ep33_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/buffet_plate_cutout.png",
+      "tags": [
+        "buffet",
+        "plate",
+        "ep34"
+      ],
+      "source": "ep34_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/serving_tongs_cutout.png",
+      "tags": [
+        "serving",
+        "tongs",
+        "ep34"
+      ],
+      "source": "ep34_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/chafing_dish_cutout.png",
+      "tags": [
+        "chafing",
+        "dish",
+        "ep34"
+      ],
+      "source": "ep34_magenta_keyed"
     }
   ],
   "archivedBrollVaults": [

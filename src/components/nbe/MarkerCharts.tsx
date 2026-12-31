@@ -685,33 +685,57 @@ export const MarkerSplitBar: React.FC<MarkerSplitBarProps> = ({
       />
       <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>
         <g style={{ clipPath: `inset(0 ${(1 - rev) * 100}% 0 0)` }}>
-          {built.map((b, i) => (
-            <g key={i}>
-              {b.paths.map((pt, j) => (
-                <path key={j} d={pt.d} fill="none" stroke={pt.stroke} strokeWidth={pt.strokeWidth} strokeLinecap="round" strokeLinejoin="round" />
-              ))}
-              {b.w > 110 && (
-                <text
-                  x={b.cx + b.w / 2}
-                  y={barY + barH / 2 + 10}
-                  textAnchor="middle"
-                  fontFamily={NBE_FONTS.mono}
-                  fontSize={b.seg.isRed ? 30 : 24}
-                  fontWeight={700}
-                  fill={b.seg.isRed ? theme.accentText : theme.text}
-                  stroke={theme.splitHaloBg}
-                  strokeWidth={14}
-                  strokeLinejoin="round"
-                  style={{ paintOrder: "stroke" }}
-                >
-                  {b.seg.displayValue}
+          {built.map((b, i) => {
+            const pillFontSize = b.seg.isRed ? 28 : 24;
+            const pillW = Math.min(b.w - 16, Math.max(92, b.seg.displayValue.length * (pillFontSize * 0.64) + 28));
+            const pillH = pillFontSize + 18;
+            const pillX = b.cx + b.w / 2 - pillW / 2;
+            const pillY = barY + barH / 2 - pillH / 2;
+            const pillBg = b.seg.isRed
+              ? activeSurface === "crimson"
+                ? "#111316"
+                : NBE_COLORS.red
+              : activeSurface === "ink"
+                ? "#181B22"
+                : "#FFFFFF";
+            const pillFg = b.seg.isRed ? "#FFFFFF" : theme.text;
+            const pillStroke = b.seg.isRed ? "#FFFFFF" : theme.neutralStroke;
+            return (
+              <g key={i}>
+                {b.paths.map((pt, j) => (
+                  <path key={j} d={pt.d} fill="none" stroke={pt.stroke} strokeWidth={pt.strokeWidth} strokeLinecap="round" strokeLinejoin="round" />
+                ))}
+                {b.w > 104 && (
+                  <g>
+                    <rect
+                      x={pillX}
+                      y={pillY}
+                      width={pillW}
+                      height={pillH}
+                      rx={6}
+                      fill={pillBg}
+                      stroke={pillStroke}
+                      strokeWidth={2}
+                    />
+                    <text
+                      x={b.cx + b.w / 2}
+                      y={barY + barH / 2 + pillFontSize * 0.35}
+                      textAnchor="middle"
+                      fontFamily={NBE_FONTS.mono}
+                      fontSize={pillFontSize}
+                      fontWeight={800}
+                      fill={pillFg}
+                    >
+                      {b.seg.displayValue}
+                    </text>
+                  </g>
+                )}
+                <text x={b.cx + b.w / 2} y={barY + barH + 38} textAnchor="middle" fontFamily={NBE_FONTS.body} fontSize={20} fontWeight={b.seg.isRed ? 700 : 500} fill={b.seg.isRed ? theme.accentText : theme.subText}>
+                  {b.seg.label}
                 </text>
-              )}
-              <text x={b.cx + b.w / 2} y={barY + barH + 38} textAnchor="middle" fontFamily={NBE_FONTS.body} fontSize={20} fontWeight={b.seg.isRed ? 700 : 500} fill={b.seg.isRed ? theme.accentText : theme.subText}>
-                {b.seg.label}
-              </text>
-            </g>
-          ))}
+              </g>
+            );
+          })}
         </g>
       </svg>
     </div>

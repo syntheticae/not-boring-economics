@@ -74,7 +74,7 @@ export const StagedMarkerLineChart: React.FC<StagedMarkerLineChartProps> = ({
     return Math.max(1, ...vals) * 1.18;
   }, [series, maxValue]);
 
-  const toX = (i: number, n: number) => cLeft + 46 + (i / Math.max(1, n - 1)) * (cW - 92);
+  const toX = (i: number, n: number) => cLeft + 58 + (i / Math.max(1, n - 1)) * (cW - 104);
   const toY = (v: number) => baseY - (Math.max(0, v) / computedMax) * cH;
 
   const axes = useMemo(() => {
@@ -122,7 +122,7 @@ export const StagedMarkerLineChart: React.FC<StagedMarkerLineChartProps> = ({
             fontWeight={800}
             lineHeight={1.04}
             color={pal.text}
-            italicColor={surface === "crimson" ? "#FFFFFF" : NBE_COLORS.red}
+            italicColor={surface === "crimson" ? "#FFFFFF" : surface === "ink" ? "#FF7A73" : NBE_COLORS.red}
             animate={animateHeader}
           />
           {subtitle && (
@@ -140,7 +140,7 @@ export const StagedMarkerLineChart: React.FC<StagedMarkerLineChartProps> = ({
         </div>
         <div style={{ display: "flex", gap: 18, flexWrap: "wrap", justifyContent: "flex-end" }}>
           {series.map((s) => {
-            const col = s.isRed ? (surface === "crimson" ? "#FFFFFF" : NBE_COLORS.red) : pal.text;
+            const col = s.isRed ? (surface === "crimson" ? "#FFFFFF" : surface === "ink" ? "#FF7A73" : NBE_COLORS.red) : pal.text;
             return (
               <div key={s.name} style={{ display: "flex", alignItems: "center", gap: 8 }}>
                 <span style={{ width: 18, height: 4, backgroundColor: col }} />
@@ -195,7 +195,7 @@ export const StagedMarkerLineChart: React.FC<StagedMarkerLineChartProps> = ({
         })}
 
         {series.map((s, sIdx) => {
-          const col = s.isRed ? (surface === "crimson" ? "#FFFFFF" : surface === "ink" ? "#FF625B" : NBE_COLORS.red) : pal.text;
+          const col = s.isRed ? (surface === "crimson" ? "#FFFFFF" : surface === "ink" ? "#FF7A73" : NBE_COLORS.red) : pal.text;
           const lineD = s.points
             .map((pt, i) => `${i === 0 ? "M" : "L"} ${toX(i, s.points.length).toFixed(1)} ${toY(pt.value).toFixed(1)}`)
             .join(" ");

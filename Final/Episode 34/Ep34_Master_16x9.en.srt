@@ -1,0 +1,637 @@
+1
+00:00:00,000 --> 00:00:03,820
+You pay $20 today for a buffet
+that cost $12 a decade ago,
+
+2
+00:00:04,100 --> 00:00:06,840
+so why did America's biggest
+chains still go bankrupt?
+
+3
+00:00:07,420 --> 00:00:08,060
+Wait a second.
+
+4
+00:00:08,080 --> 00:00:09,320
+That old price wasn't nostalgia.
+
+5
+00:00:09,840 --> 00:00:14,080
+Golden Corral ran national TV ads
+promising unlimited dinner for $11.99,
+
+6
+00:00:14,100 --> 00:00:15,660
+while rival chains served
+plates for even less.
+
+7
+00:00:16,300 --> 00:00:19,300
+Walk through those same doors today,
+though, and the bill looks unrecognizable.
+
+8
+00:00:19,520 --> 00:00:22,700
+Dinner climbs past $16 before you
+even add a separate fountain drink,
+
+9
+00:00:22,720 --> 00:00:25,060
+easily clearing $20 before tax or tip.
+
+10
+00:00:25,080 --> 00:00:29,260
+Federal dining inflation alone
+scales that classic meal to $18.82.
+
+11
+00:00:29,280 --> 00:00:31,220
+Yet even with those steep hikes,
+
+12
+00:00:31,680 --> 00:00:32,980
+dining rooms kept emptying out.
+
+13
+00:00:33,240 --> 00:00:34,900
+Most diners blame a rough
+stretch for groceries.
+
+14
+00:00:35,520 --> 00:00:36,940
+That guess misses the real trap.
+
+15
+00:00:37,340 --> 00:00:40,100
+A normal grill can pass higher meat costs
+straight onto your steak order without
+
+16
+00:00:40,120 --> 00:00:41,300
+changing who walks inside.
+
+17
+00:00:41,880 --> 00:00:42,880
+Buffets can't.
+
+18
+00:00:43,040 --> 00:00:46,220
+Instead, the moment an unlimited kitchen
+raises its flat door price to cover
+
+19
+00:00:46,240 --> 00:00:48,360
+inflation, its own pricing
+math turns hostile.
+
+20
+00:00:48,920 --> 00:00:49,920
+Let's open the ledger.
+
+21
+00:00:51,033 --> 00:00:53,753
+Unlimited businesses
+survive on cross-subsidies.
+
+22
+00:00:53,773 --> 00:00:55,233
+Light users have to fund heavy users.
+
+23
+00:00:55,753 --> 00:00:58,093
+You already see that engine
+thriving inside your local gym.
+
+24
+00:00:58,453 --> 00:01:03,413
+An American Economic Review study tracked
+7,752 health-club members who paid over
+
+25
+00:01:03,433 --> 00:01:06,253
+$70 a month yet showed
+up barely once a week.
+
+26
+00:01:06,613 --> 00:01:10,313
+They spent over $17 a visit when
+a casual day pass cost far less.
+
+27
+00:01:10,753 --> 00:01:12,053
+Better yet, gyms win twice.
+
+28
+00:01:12,733 --> 00:01:14,433
+Light members keep paying
+while skipping workouts,
+
+29
+00:01:14,853 --> 00:01:15,853
+so revenue stays steady.
+
+30
+00:01:16,133 --> 00:01:19,213
+Meanwhile, your extra jog on a treadmill
+costs the gym owner almost nothing.
+
+31
+00:01:19,233 --> 00:01:23,413
+Flat-fee pricing prints reliable cash
+whenever marginal usage stays dirt cheap.
+
+32
+00:01:23,433 --> 00:01:26,153
+Buffets flip both halves of
+that formula upside down.
+
+33
+00:01:26,513 --> 00:01:29,773
+Every extra trip you make to the carving
+station drains real wholesale meat out of
+
+34
+00:01:29,793 --> 00:01:30,413
+the kitchen's pocket.
+
+35
+00:01:30,433 --> 00:01:32,733
+Worse still, paying upfront
+changes how you eat.
+
+36
+00:01:33,373 --> 00:01:36,433
+Controlled unlimited sushi experiments
+showed diners who paid before sitting down
+
+37
+00:01:36,453 --> 00:01:40,153
+ate roughly 25 pieces, compared
+with 21 when paying afterward.
+
+38
+00:01:40,593 --> 00:01:42,753
+Once your cash leaves your hand,
+you hunt for your money's worth.
+
+39
+00:01:44,233 --> 00:01:48,373
+Economists Michael Rothschild and Joseph
+Stiglitz proved why flat pricing unravels
+
+40
+00:01:48,393 --> 00:01:49,393
+back in 1976,
+
+41
+00:01:50,113 --> 00:01:52,493
+and buffets live inside
+their equation every night.
+
+42
+00:01:52,753 --> 00:01:55,253
+Picture a dining room built
+around an affordable flat ticket.
+
+43
+00:01:55,553 --> 00:01:58,413
+When you grab a light salad, a
+roll, and a modest piece of chicken,
+
+44
+00:01:58,793 --> 00:02:00,213
+you cost the kitchen very little.
+
+45
+00:02:00,573 --> 00:02:04,553
+That surplus silently pays for the hungry
+guest piling up shrimp and roast beef
+
+46
+00:02:04,573 --> 00:02:05,653
+across multiple plates.
+
+47
+00:02:06,173 --> 00:02:09,793
+Now watch what happens when food costs
+jump and management hikes the door price.
+
+48
+00:02:10,213 --> 00:02:11,213
+Who walks away first?
+
+49
+00:02:11,513 --> 00:02:12,153
+Not the heavy eater.
+
+50
+00:02:12,173 --> 00:02:13,933
+They're still beating the house at $19,
+
+51
+00:02:14,453 --> 00:02:15,653
+so they keep coming back hungry.
+
+52
+00:02:16,293 --> 00:02:18,273
+Instead, light eaters glance
+at the new menu board,
+
+53
+00:02:18,453 --> 00:02:21,173
+realize they'd pay less at a
+regular grill, and quit first.
+
+54
+00:02:21,633 --> 00:02:23,633
+That exit poisons the whole dining room.
+
+55
+00:02:23,893 --> 00:02:27,133
+Losing modest diners leaves a
+heavier, hungrier pool behind,
+
+56
+00:02:27,393 --> 00:02:30,813
+which pushes the kitchen's average
+food cost per guest straight up.
+
+57
+00:02:31,173 --> 00:02:33,133
+Management raises the ticket
+again to plug the leak.
+
+58
+00:02:33,493 --> 00:02:34,893
+Even more light eaters walk out.
+
+59
+00:02:35,193 --> 00:02:38,973
+Every rescue hike deepens the
+adverse-selection spiral until the middle-class crowd
+
+60
+00:02:38,993 --> 00:02:39,993
+disappears.
+
+61
+00:02:41,166 --> 00:02:44,246
+That fragile cross-subsidy hit a
+brick wall in the post-pandemic years.
+
+62
+00:02:44,566 --> 00:02:47,846
+Federal Bureau of Labor Statistics data
+shows average ground beef jumped 77%
+
+63
+00:02:48,606 --> 00:02:52,666
+to $6.76 a pound as America's cattle
+herd fell to multi-decade lows.
+
+64
+00:02:53,126 --> 00:02:57,066
+Grade A eggs weren't gentle either,
+spiking all the way to $6.23 a dozen before
+
+65
+00:02:57,086 --> 00:02:58,086
+easing back down.
+
+66
+00:02:58,146 --> 00:03:01,026
+Every hot protein pan across the
+steam table grew painfully expensive.
+
+67
+00:03:01,486 --> 00:03:04,866
+Kitchen payroll climbed right alongside
+beef, yet restaurant profit cushions barely
+
+68
+00:03:04,886 --> 00:03:05,826
+exist.
+
+69
+00:03:05,846 --> 00:03:09,626
+Federal records show median cook
+pay jumped 33.8% over recent years,
+
+70
+00:03:09,646 --> 00:03:11,446
+squeezing labor budgets across the board.
+
+71
+00:03:11,786 --> 00:03:15,106
+That hurts because typical full-service
+dining earns only a 2.8% margin,
+
+72
+00:03:15,406 --> 00:03:17,966
+leaving 42% of full-service
+restaurants unprofitable.
+
+73
+00:03:18,406 --> 00:03:20,706
+Buffets walked into that cost
+storm with even thinner armor.
+
+74
+00:03:21,026 --> 00:03:24,766
+Historic SEC filings from America's
+once-largest buffet operator revealed structural
+
+75
+00:03:24,786 --> 00:03:26,046
+food costs hitting 35%
+
+76
+00:03:26,566 --> 00:03:28,526
+of sales, running hotter
+than standard table service.
+
+77
+00:03:28,906 --> 00:03:31,026
+A regular chef can shave an ounce
+off a steak when beef spikes.
+
+78
+00:03:31,486 --> 00:03:33,806
+At an unlimited steam table,
+though, you hold the tongs,
+
+79
+00:03:33,906 --> 00:03:34,926
+so the kitchen eats the loss.
+
+80
+00:03:36,466 --> 00:03:39,266
+A regular kitchen only sears
+a steak after you order it.
+
+81
+00:03:39,486 --> 00:03:40,666
+Buffets don't get that luxury.
+
+82
+00:03:41,026 --> 00:03:44,246
+Every steam pan has to look abundant
+from opening bell until closing time,
+
+83
+00:03:44,486 --> 00:03:46,146
+even when half the tables sit empty.
+
+84
+00:03:46,446 --> 00:03:49,966
+Researchers in Finland audited 51 buffets
+and measured that abundance penalty
+
+85
+00:03:49,986 --> 00:03:50,986
+directly.
+
+86
+00:03:51,006 --> 00:03:54,106
+They found 17.5% of all
+prepared food ended up wasted,
+
+87
+00:03:54,426 --> 00:03:58,786
+with 11.3% dumped straight from the
+serving line before any diner touched it.
+
+88
+00:03:59,026 --> 00:04:01,066
+That's wholesale cash
+heading straight for the bin.
+
+89
+00:04:01,386 --> 00:04:04,286
+So operators engineer every inch
+of the floor to slow you down.
+
+90
+00:04:04,306 --> 00:04:07,726
+You walk past cheap salad greens,
+rolls, and mashed potatoes first,
+
+91
+00:04:07,966 --> 00:04:11,986
+while pricey roast beef waits at the back
+behind a live carver slicing thin cuts.
+
+92
+00:04:12,486 --> 00:04:14,286
+Even the dish in your
+hand works as a brake.
+
+93
+00:04:14,306 --> 00:04:18,366
+A Norwegian field test across 52 hotel
+buffets shrank dinner plates by just 3
+
+94
+00:04:18,386 --> 00:04:19,366
+centimeters.
+
+95
+00:04:19,386 --> 00:04:22,046
+Food waste plunged 19.5% right away.
+
+96
+00:04:22,506 --> 00:04:26,186
+Smaller dishes look full sooner, yet
+kitchens still bleed whenever traffic slows.
+
+97
+00:04:27,799 --> 00:04:31,379
+When adverse selection, rising food
+costs, and steam-table waste collided with
+
+98
+00:04:31,399 --> 00:04:33,999
+pandemic shutdowns,
+household chains fell hard.
+
+99
+00:04:34,019 --> 00:04:36,919
+Buffets Incorporated, the parent
+behind Old Country Buffet,
+
+100
+00:04:36,939 --> 00:04:41,759
+HomeTown Buffet, and Ryan's, once ran
+roughly 675 massive dining halls nationwide.
+
+101
+00:04:42,659 --> 00:04:45,779
+Those cavernous rooms demanded steep
+rent and nonstop staffing even on slow
+
+102
+00:04:45,799 --> 00:04:46,479
+weekdays.
+
+103
+00:04:46,499 --> 00:04:49,679
+After repeated bankruptcy filings, none of
+those dining halls remain open in America
+
+104
+00:04:49,699 --> 00:04:50,039
+today.
+
+105
+00:04:50,059 --> 00:04:53,219
+Salad-bar favorite Souplantation and
+Sweet Tomatoes couldn't hold on either.
+
+106
+00:04:53,479 --> 00:04:57,159
+Its parent shut all 97 stores during the
+pandemic shutdown and entered liquidation,
+
+107
+00:04:57,179 --> 00:04:59,659
+yet new owners have revived
+only 2 locations since.
+
+108
+00:05:00,159 --> 00:05:04,439
+Even surviving leader Golden Corral shrank
+30.4% from its peak alongside fresh store
+
+109
+00:05:04,459 --> 00:05:07,119
+closures, while Cicis Pizza lost
+more than half its footprint.
+
+110
+00:05:07,139 --> 00:05:09,559
+Nowhere is the collapse clearer
+than the Las Vegas Strip.
+
+111
+00:05:09,899 --> 00:05:13,259
+Casino buffets started decades ago with a
+$1 Chuck Wagon built to keep you near the
+
+112
+00:05:13,279 --> 00:05:15,399
+casino floor when gambling
+drove most resort income.
+
+113
+00:05:15,839 --> 00:05:17,539
+Once hotel rooms and
+shows overtook gambling,
+
+114
+00:05:17,999 --> 00:05:22,059
+roughly 35 historic Strip buffets shrank
+to just 7 after MGM Grand closed its
+
+115
+00:05:22,079 --> 00:05:22,719
+buffet.
+
+116
+00:05:22,739 --> 00:05:24,419
+Cheap abundance simply
+stopped paying the rent.
+
+117
+00:05:25,999 --> 00:05:28,499
+So how do the last surviving
+buffets keep their doors open?
+
+118
+00:05:28,839 --> 00:05:30,899
+They tore up the old
+$12 contract completely.
+
+119
+00:05:31,339 --> 00:05:32,539
+First, they unbundled drinks.
+
+120
+00:05:33,119 --> 00:05:37,499
+A fountain soda sold separately for up to
+$3.99 costs mere cents in wholesale syrup,
+
+121
+00:05:37,519 --> 00:05:41,379
+handing operators nearly a 90% gross
+margin that subsidizes your meal.
+
+122
+00:05:41,839 --> 00:05:44,459
+You think you're buying a cheap dinner,
+yet the cup beside your plate carries the
+
+123
+00:05:44,479 --> 00:05:45,179
+profit.
+
+124
+00:05:45,199 --> 00:05:48,979
+Second, surviving Las Vegas casinos
+stopped treating food as a cheap loss leader
+
+125
+00:05:49,219 --> 00:05:53,059
+after Caesars reportedly lost $3 million
+a year on buffets before the shutdown.
+
+126
+00:05:53,719 --> 00:05:58,219
+Instead, top Strip buffets now charge up
+to $87.99 for dinner and enforce strict
+
+127
+00:05:58,239 --> 00:05:59,239
+90-minute clocks.
+
+128
+00:05:59,579 --> 00:06:02,679
+Higher prices screen for luxury
+spenders rather than bargain hunters.
+
+129
+00:06:03,179 --> 00:06:07,099
+Third, modern unlimited winners like
+Korean barbecue and hot pot ditched the open
+
+130
+00:06:07,119 --> 00:06:08,199
+steam table altogether.
+
+131
+00:06:08,779 --> 00:06:11,039
+You order small plates to your
+table, servers pace the meat,
+
+132
+00:06:11,419 --> 00:06:13,159
+and uneaten food triggers a leftover fee.
+
+133
+00:06:13,639 --> 00:06:15,899
+That wipes out serving-line
+waste without ruining the fun.
+
+134
+00:06:16,319 --> 00:06:19,019
+The $12 buffet didn't die because
+you stopped loving bargains.
+
+135
+00:06:19,319 --> 00:06:23,239
+It died because inflation broke a flat-fee
+model that collapses the moment light
+
+136
+00:06:23,259 --> 00:06:24,259
+eaters walk out.
