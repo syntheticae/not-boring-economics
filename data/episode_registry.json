@@ -4668,7 +4668,126 @@
         "archiveSha256": "dfa03f3bd6bc17d69bed1190c6206daca65975570694922b12118026793936a7",
         "archivedUtc": "2026-12-31T06:28:08Z"
       }
+    },
+    {
+      "id": "ep36",
+      "status": "completed",
+      "title": "How Newton Lost £20,000 in a 1720 Bubble",
+      "evidenceTrack": "Track 2",
+      "primaryFiling": "Bank of England South Sea Transfer Ledgers (Archive DS/UK/633) + Odlyzko (2019, Royal Society Notes & Records) + Temin & Voth (2004, AER)",
+      "pillar": "Wild Money & History",
+      "ticker": null,
+      "thumbnailFile": "Ep36_Thumb_A.png",
+      "openingArchetype": "Form10KLineAuditSlam",
+      "thumbnailArchetype": "MonumentalScaleDepth",
+      "bgPalette": "SKY_TEAL",
+      "layoutGeometry": "Z-Depth Breakthrough",
+      "bgmActs": [
+        "bgm_nbe_market_b.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52964612230",
+      "distinctiveEntities": [
+        "Isaac Newton",
+        "South Sea Company",
+        "Royal Mint",
+        "Bank of England",
+        "Sword Blade Bank",
+        "Hoare's Bank",
+        "Thomas Guy",
+        "Andrew Odlyzko"
+      ],
+      "durationSec16x9": 526.71,
+      "verticalPack": {
+        "files": [
+          "Ep36_Short1_9x16.mp4",
+          "Ep36_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          49.01,
+          50.31
+        ],
+        "metrics": {
+          "lufs": [
+            -14.2,
+            -14.1
+          ],
+          "truePeak": [
+            -1.6,
+            -1.7
+          ],
+          "brollCoverageAvg": 48.3
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "rounds": 1,
+          "verdict": "PASS",
+          "score": 91,
+          "winner": "OptA (SKY_TEAL / Z-Depth Breakthrough / Top Massive Solid Banner / FOMO RECEIPT)",
+          "minDeltaE": 47.56
+        },
+        "gateS": {
+          "rounds": 2,
+          "verdict": "PASS",
+          "score": 94,
+          "puckTargetedResynths": 0,
+          "wpmRange16x9": "191.6-191.8",
+          "wpmRangeShorts": "179.6-179.7"
+        },
+        "gateB": {
+          "rounds": 2,
+          "verdict": "PASS",
+          "score": 95,
+          "rndVerdict": "PROMOTE",
+          "promotedComponent": "BubbleReEntryTrapBoard.tsx"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.2,
+        "truePeak16x9": -1.4,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 30.0,
+        "dioramaLumaMin": 235.8
+      },
+      "innovationBet": {
+        "componentName": "BubbleReEntryTrapBoard",
+        "verdict": "PROMOTE",
+        "score": 95,
+        "promotedPath": "src/components/nbe/BubbleReEntryTrapBoard.tsx"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.4",
+        "startedUtc": "2026-12-31T10:59:08Z",
+        "dispatchedUtc": "2026-12-31T12:28:05Z",
+        "completedUtc": "2026-12-31T12:46:06Z",
+        "totalCycleMinutes": 107.0,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 107.0,
+        "preProdMinutes": 89.0,
+        "cloudRenderMinutes": 13.8,
+        "proofQaMinutes": 3.1,
+        "deltaVsPrevMinutes": -15.8,
+        "tempoMedianPct": null,
+        "lufs": -14.2,
+        "truePeak": -1.4,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 2.8,
+          "sec_research": 7.6,
+          "script_vo": 28.4,
+          "tsx": 15.7,
+          "stills_qa": 34.5,
+          "qa_handoff": 3.1,
+          "cloudRender": 13.8
+        },
+        "topBottleneck": "stills_qa (34.5m incl. consolidating 4 within-chapter duplicate B-roll errors in Ch01-Ch04 + Gate B R1 84->R2 95/100 PROMOTE fixing off-palette green & curve tag clearance on BubbleReEntryTrapBoard) and script_vo (28.4m incl. Gate S R1 76->R2 94/100 + 9/9 zero-resynth 4-wide Puck VO).",
+        "upgradeApplied": "Promoted BubbleReEntryTrapBoard.tsx (Gate B R2 95/100 PROMOTE, strict 3-color Cream/Ink/Red NbeSurfaceContext 16:9 + compact='vertical' >=14px mobile typography, zero-collision roughjs bubble curve) pre-dispatch to src/components/nbe/ (+ 3 cutouts hoisted to public/media/nbe/); achieved 9/9 zero-resynth 4-wide Puck VO (0.2 WPM spread, 8m46.6s mid-roll master); caught and replaced 2 non-English-text B-roll clips on native 1:1 1080p crops prior to TSX."
+      }
     }
   ],
-  "updatedUtc": "2026-12-31T06:27:19Z"
+  "updatedUtc": "2026-12-31T12:46:06Z"
 }

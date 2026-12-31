@@ -1,0 +1,135 @@
+{
+  "episode": "ep36",
+  "title": "How Newton Lost £20,000 in a 1720 Bubble",
+  "pillar": "Wild Money & History",
+  "evidenceTrack": "Track 2",
+  "ticker": null,
+  "thumbnailText": "FOMO RECEIPT",
+  "thumbnailFile": "Final/Episode 36/Ep36_Thumb_A.png",
+  "srtEnFile": "Final/Episode 36/Ep36_Master_16x9.en.srt",
+  "description": "Isaac Newton didn't get wiped out in the 1720 South Sea Bubble because a physics professor couldn't read a market. As Master of Britain's Royal Mint earning ~£2,000 a year, Newton traded London shares since 1712, exited the bubble early between April and May 1720 near £350 for over £20,000 in profit, and parked £26,000 safely in Bank of England annuities — before watching stock double again to £700 in three weeks, selling his safe bonds in a single day on June 14, and buying back in right before an 88% crash. Inside Bank of England transfer ledgers audited by Andrew Odlyzko (Royal Society Notes & Records, 2019) and Temin & Voth (American Economic Review, 2004): how Parliament's unfixed £31.5 million war-debt swap created a reflexive £63 million surplus-stock rocket, how 10%–20% subscriptions and >£11 million in self-collateralized loans pulled in 578 MPs, why the June 11 Bubble Act was lobbied BY South Sea insiders and backfired via August 18 scire facias writs into Sword Blade Bank's September 24 collapse, why doing nothing would have gained +36% to +50%, how Hoare's Bank (+103%) and Thomas Guy (+£175K -> Guy's Hospital) beat 1720, and why Newton still died with a £30,333 estate in 1727.\n\nDisclaimer: Educational economic and archival primary-source analysis only — never financial, tax, or investment advice.\n\nChapters:\n0:00 The Genius Who Beat the Crash First\n1:15 The War-Debt Deal & Newton's Smart Exit\n2:30 The Reflexive Surplus-Stock Machine\n3:47 The June Re-Entry & The Backfired Law\n5:03 The Credit Crunch & Ledger Autopsy\n6:14 Who Actually Beat the 1720 Bubble?\n7:29 Why Leverage Beats Genius Every Century\n\nPrimary Sources:\n- Odlyzko (2019), *Notes & Records*: https://royalsocietypublishing.org/rsnr/article/73/1/29/48674/Newton-s-financial-misadventures-in-the-South-Sea\n- Oxford *Newton & Mint*: https://newtonandthemint.history.ox.ac.uk/global-financial-world/newton-and-the-south-sea-bubble\n- Temin & Voth (2004), *AER*: https://www.aeaweb.org/articles?id=10.1257/0002828043052268\n- Frehen et al. (2013 *JFE*, NBER 15332): https://www.nber.org/papers/w15332\n- Dale, Johnson & Tang (2005), *EHR*: https://people.bu.edu/chamley/HSFref/Daleetal%28SoSebubble%29.pdf\n- Harris (1994), *JEH*: https://www.cambridge.org/core/journals/journal-of-economic-history/article/bubble-act-its-passage-and-its-effects-on-business-organization/F483F91364A09C37166DC2BD63497223\n- Royal Mint (Newton): https://www.royalmint.com/stories/commemorate/sir-isaac-newton-and-the-royal-mint/\n- Bank of England Archive (`DS/UK/633`): https://www.bankofengland.co.uk/CalmView/Record.aspx?id=DS/UK/633&pos=7&src=CalmView.Persons\n- MeasuringWorth (1720-2020 £): https://www.measuringworth.com/calculators/ukcompare/result.php?year_source=1720&amount=2000&year_result=2020",
+  "tags": [
+    "Not Boring Economics",
+    "Isaac Newton",
+    "South Sea Bubble",
+    "1720 Stock Bubble",
+    "Financial History",
+    "Wild Money & History",
+    "Behavioral Economics",
+    "FOMO",
+    "Bank of England",
+    "Royal Mint",
+    "Bubble Act 1720",
+    "Hoare's Bank",
+    "Thomas Guy",
+    "Leverage",
+    "Market Crashes"
+  ],
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep36Short1Vertical",
+      "role": "standalone_short",
+      "title": "How Isaac Newton Beat the 1720 Bubble First — Then Lost £20,000",
+      "description": "Everyone tells you Isaac Newton lost £20,000 buying a bubble blindly — yet Bank of England transfer ledgers audited for the Royal Society prove Britain's Royal Mint master exited early near £350 for >£20,000 profit before June FOMO pulled him back in at £700 right before an 88% crash. Educational economic history analysis only."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep36Short2Vertical",
+      "role": "standalone_short",
+      "title": "How the 1720 Bubble Act Backfired and Crashed South Sea Stock 88%",
+      "description": "How did a 1720 British company with tiny shipping profits turn a £31.5 million war-debt swap into an 8× share surge and an 88% crash? Unfixed swap math, >£11 million in self-backed share loans, 578 lawmakers piled in, and a Bubble Act lobbied by South Sea insiders that backfired into margin calls across London. Educational economic history analysis only."
+    }
+  ],
+  "openingArchetype": "Form10KLineAuditSlam",
+  "thumbnailArchetype": "MonumentalScaleDepth",
+  "bgPalette": "SKY_TEAL",
+  "layoutGeometry": "Z-Depth Breakthrough",
+  "bgmActs": [
+    "bgm_nbe_market_b.mp3"
+  ],
+  "durationSec": 526.71,
+  "gateReviews": {
+    "gateA": {
+      "rounds": 1,
+      "verdict": "PASS",
+      "score": 91,
+      "winner": "OptA (SKY_TEAL / Z-Depth Breakthrough / Top Massive Solid Banner / FOMO RECEIPT)",
+      "minDeltaE": 47.56
+    },
+    "gateS": {
+      "rounds": 2,
+      "verdict": "PASS",
+      "score": 94,
+      "puckTargetedResynths": 0,
+      "wpmRange16x9": "191.6-191.8",
+      "wpmRangeShorts": "179.6-179.7"
+    },
+    "gateB": {
+      "rounds": 2,
+      "verdict": "PASS",
+      "score": 95,
+      "rndVerdict": "PROMOTE",
+      "promotedComponent": "BubbleReEntryTrapBoard.tsx"
+    }
+  },
+  "cloudRunId": "52964612230",
+  "outputs": {
+    "master16x9": {
+      "file": "Ep36_Master_16x9.mp4",
+      "durationSec": 526.71,
+      "sizeMiB": 497.13,
+      "lufs": -14.2,
+      "truePeak": -1.4,
+      "bgmActCount": 1,
+      "sha256": "691dc03a6cc63bdfb6095b658fb492cbecc9d20f9f5dc060ee4991b9823ccd92"
+    },
+    "verticals": [
+      {
+        "file": "Ep36_Short1_9x16.mp4",
+        "durationSec": 49.01,
+        "sizeMiB": 35.63,
+        "lufs": -14.2,
+        "truePeak": -1.6,
+        "sha256": "4af6dc5b6c184f8bbc6323a44fdcd63321db1156c821c1afeddcf2b9134b536d"
+      },
+      {
+        "file": "Ep36_Short2_9x16.mp4",
+        "durationSec": 50.31,
+        "sizeMiB": 31.48,
+        "lufs": -14.1,
+        "truePeak": -1.7,
+        "sha256": "cb6d65a524b9803b7430575452a2701935e72c684d38e0168a199706b2cdd799"
+      }
+    ]
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v5.4",
+    "startedUtc": "2026-12-31T10:59:08Z",
+    "dispatchedUtc": "2026-12-31T12:28:05Z",
+    "completedUtc": "2026-12-31T12:46:06Z",
+    "totalCycleMinutes": 107.0,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 107.0,
+    "preProdMinutes": 89.0,
+    "cloudRenderMinutes": 13.8,
+    "proofQaMinutes": 3.1,
+    "deltaVsPrevMinutes": -15.8,
+    "tempoMedianPct": null,
+    "lufs": -14.2,
+    "truePeak": -1.4,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 2.8,
+      "sec_research": 7.6,
+      "script_vo": 28.4,
+      "tsx": 15.7,
+      "stills_qa": 34.5,
+      "qa_handoff": 3.1,
+      "cloudRender": 13.8
+    },
+    "topBottleneck": "stills_qa (34.5m incl. consolidating 4 within-chapter duplicate B-roll errors in Ch01-Ch04 + Gate B R1 84->R2 95/100 PROMOTE fixing off-palette green & curve tag clearance on BubbleReEntryTrapBoard) and script_vo (28.4m incl. Gate S R1 76->R2 94/100 + 9/9 zero-resynth 4-wide Puck VO).",
+    "upgradeApplied": "Promoted BubbleReEntryTrapBoard.tsx (Gate B R2 95/100 PROMOTE, strict 3-color Cream/Ink/Red NbeSurfaceContext 16:9 + compact='vertical' >=14px mobile typography, zero-collision roughjs bubble curve) pre-dispatch to src/components/nbe/ (+ 3 cutouts hoisted to public/media/nbe/); achieved 9/9 zero-resynth 4-wide Puck VO (0.2 WPM spread, 8m46.6s mid-roll master); caught and replaced 2 non-English-text B-roll clips on native 1:1 1080p crops prior to TSX."
+  }
+}
