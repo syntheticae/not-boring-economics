@@ -1,0 +1,134 @@
+{
+  "episode": "ep35",
+  "title": "How a $10 Gym Built $1.3B Off No-Shows",
+  "pillar": "Company Forensics",
+  "evidenceTrack": "Track 1",
+  "ticker": "PLNT",
+  "thumbnailText": "ZERO VISITS",
+  "thumbnailFile": "Final/Episode 35/Ep35_Thumb_A.png",
+  "srtEnFile": "Final/Episode 35/Ep35_Master_16x9.en.srt",
+  "description": "Planet Fitness built a $1.32 billion annual GAAP revenue engine ($5.3 billion in system-wide member billings) off a $10 legacy monthly price tag — now $15 for new Classic signups, with 66.5% of members upgrading to the $24.99 PF Black Card ($19.51 average monthly dues plus a $49 annual fee). Inside the audited FY2025 Form 10-K and Q3 2026 Form 10-Q: how 20.8 million members across 2,896 clubs shrink to 2.78 square feet of carpet per person, why DellaVigna & Malmendier's American Economic Review study explains paying not to go, how 87% direct ACH bank drafts eliminate expired-card churn, why franchising 89.9% of clubs delivers a 71.9% segment EBITDA margin (88.4% ex-NAF), how mandatory 5-to-9-year captive equipment refreshes generate $310.1 million in revenue (87.8% of FY25 equipment growth from re-equips), how $2.51 billion in securitized senior notes contrast with Life Time's -$21.0 million free cash flow, and what really happened after the Eighth Circuit vacated the FTC Click-to-Cancel rule on July 8, 2025.\n\nDisclaimer: Educational economic and SEC primary-source analysis only — never financial, tax, or investment advice.\n\nChapters:\n0:00 How Forgotten Gym Drafts Built a $1.32B Machine\n1:18 2.78 Square Feet: The Geometry of an Oversold Floor\n2:37 Why You Overpay for the Gym — And Why That's Only Half the Story\n3:56 Direct Bank Drafts and the 71.9% Franchise Tollbooth\n5:11 The Mandatory Treadmill Replacement Cycle\n6:20 Low-Use Scale vs. Luxury Gyms and $2.5B in Securitized Debt\n7:39 The Click to Cancel Stress Test and the Flat-Fee Divide\n\nPrimary Sources:\n- PLNT FY25 10-K: https://www.sec.gov/Archives/edgar/data/1637207/000163720726000011/0001637207-26-000011-index.html\n- PLNT Q3 26 10-Q: https://www.sec.gov/Archives/edgar/data/1637207/000163720726000051/0001637207-26-000051-index.html\n- PLNT FY23 10-K: https://www.sec.gov/Archives/edgar/data/1637207/000163720724000020/0001637207-24-000020-index.html\n- LTH FY25 10-K: https://www.sec.gov/Archives/edgar/data/1869198/000186919826000010/0001869198-26-000010-index.html\n- XPOF FY25 10-K: https://www.sec.gov/Archives/edgar/data/1802156/000180215626000016/0001802156-26-000016-index.html\n- DellaVigna & Malmendier (2006): https://www.aeaweb.org/articles?id=10.1257/aer.96.3.694\n- 8th Cir. *Custom Comm. v. FTC*: https://ecf.ca8.uscourts.gov/opndir/25/07/243137P.pdf\n- FTC Negative Option Rule: https://www.ftc.gov/legal-library/browse/rules/negative-option-rule\n- NPR *Planet Money* #590 (2014): https://www.wosu.org/2015-12-16/episode-590-the-planet-money-workout",
+  "tags": [
+    "Not Boring Economics",
+    "Planet Fitness",
+    "PLNT",
+    "Gym Business Model",
+    "Company Forensics",
+    "SEC 10-K",
+    "Franchise Economics",
+    "Subscription Economics",
+    "Positive Selection",
+    "Behavioral Economics",
+    "Life Time Fitness",
+    "Securitized Debt",
+    "ACH Direct Debit",
+    "Click to Cancel"
+  ],
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep35Short1Vertical",
+      "role": "standalone_short",
+      "title": "Why Your Planet Fitness Averages 7,182 Members and Empty Treadmills",
+      "description": "Why your local Planet Fitness averages 7,182 paying members per 20,000 sq ft club (2.78 sq ft each — smaller than a bath mat) yet you rarely wait for a treadmill: DellaVigna & Malmendier (AER) attendance bias meets 87% direct ACH checking drafts. Educational SEC Form 10-K economics analysis only."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep35Short2Vertical",
+      "role": "standalone_short",
+      "title": "The Real 71.9% Franchise Engine Inside Planet Fitness",
+      "description": "Why Planet Fitness's franchise segment clears a 71.9% EBITDA margin (88.4% ex-NAF) without running 89.9% of its clubs: automatic POS royalties up to 7% plus $310.1M in mandatory 5-to-9-year captive equipment sales (87.8% of FY25 equipment growth from re-equips). Educational SEC Form 10-K economics analysis only."
+    }
+  ],
+  "openingArchetype": "LiveWarehouseReceiptHook",
+  "thumbnailArchetype": "MixedMediaPhotoCollage",
+  "bgPalette": "SIGNAL_RED",
+  "layoutGeometry": "Asymmetric Split",
+  "bgmActs": [
+    "bgm_nbe_forensic_a.mp3"
+  ],
+  "durationSec": 535.61,
+  "gateReviews": {
+    "gateA": {
+      "rounds": 1,
+      "verdict": "PASS",
+      "score": 90,
+      "winner": "OptA (SIGNAL_RED / Asymmetric Split / Side Asymmetric Print Stack / ZERO VISITS)",
+      "minDeltaE": 68.22
+    },
+    "gateS": {
+      "rounds": 2,
+      "verdict": "PASS",
+      "score": 95,
+      "puckTargetedResynths": 4,
+      "wpmRange16x9": "191.6-191.7",
+      "wpmRangeShorts": "179.5-179.6"
+    },
+    "gateB": {
+      "rounds": 2,
+      "verdict": "PASS",
+      "score": 95,
+      "rndVerdict": "PROMOTE",
+      "promotedComponent": "OversoldCapacityGridBoard.tsx"
+    }
+  },
+  "cloudRunId": "52913900847",
+  "outputs": {
+    "master16x9": {
+      "file": "Ep35_Master_16x9.mp4",
+      "durationSec": 535.61,
+      "sizeMiB": 543.32,
+      "lufs": -14.5,
+      "truePeak": -3.7,
+      "bgmActCount": 1,
+      "sha256": "d5a958f659154b4261840f727c97359b18c87eb6605767c460428dff8e5f77f4"
+    },
+    "verticals": [
+      {
+        "file": "Ep35_Short1_9x16.mp4",
+        "durationSec": 52.31,
+        "sizeMiB": 39.92,
+        "lufs": -14.6,
+        "truePeak": -4.3,
+        "sha256": "d9eb1a0a8f5c2e7dc09cdfaba770c0a77ebf939e3edf12df89641be0e588af3f"
+      },
+      {
+        "file": "Ep35_Short2_9x16.mp4",
+        "durationSec": 51.01,
+        "sizeMiB": 31.69,
+        "lufs": -14.5,
+        "truePeak": -4.4,
+        "sha256": "8b2b61c372a6a4aa26ce4bdd0372b377bf76e56560f0dd72f500ebf96702378d"
+      }
+    ]
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v5.4",
+    "startedUtc": "2026-12-31T04:24:32Z",
+    "dispatchedUtc": "2026-12-31T06:12:15Z",
+    "completedUtc": "2026-12-31T06:27:19Z",
+    "totalCycleMinutes": 122.8,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 122.8,
+    "preProdMinutes": 107.7,
+    "cloudRenderMinutes": 13.6,
+    "proofQaMinutes": 1.6,
+    "deltaVsPrevMinutes": 22.1,
+    "tempoMedianPct": null,
+    "lufs": -14.5,
+    "truePeak": -3.7,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 1.9,
+      "sec_research": 11.6,
+      "script_vo": 33.6,
+      "tsx": 17.2,
+      "stills_qa": 43.4,
+      "qa_handoff": 1.6,
+      "cloudRender": 13.6
+    },
+    "topBottleneck": "stills_qa (43.4m incl. Gate B R1 82->R2 95/100 across 4 blockers + 6 polish items & delta re-render) and script_vo (33.6m incl. Gate S R1 77->R2 95/100 + 4 ear-caught Puck re-synths for subtle articulation slurs).",
+    "upgradeApplied": "Promoted OversoldCapacityGridBoard.tsx (Gate B R2 95/100 PROMOTE) pre-dispatch to src/components/nbe/ (+ 3 cutouts hoisted to public/media/nbe/); added compact='vertical' portrait mode to FlatFeeAdverseSelectionBoard.tsx; globally fixed StagedMarkerLineChart.tsx series-2 near-axis label flip (py > baseY - 36 -> above circle) preventing X-axis collisions across all future episodes; first 16:9 master clearing the EP35+ mid-roll budget law (1,677w / 8m55.6s)."
+  }
+}

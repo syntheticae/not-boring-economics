@@ -4524,7 +4524,133 @@
         "archiveSha256": "cb44563f0b3153f00c54743d2790d69aa4ba2c4896bc40c98f7370c7d8671975",
         "archivedUtc": "2026-12-31T03:36:25Z"
       }
+    },
+    {
+      "id": "ep35",
+      "status": "completed",
+      "title": "How a $10 Gym Built $1.3B Off No-Shows",
+      "evidenceTrack": "Track 1",
+      "primaryFiling": "PLNT FY2025 Form 10-K (filed 2026-02-25, acc 0001637207-26-000011) + Q3 2026 Form 10-Q (filed 2026-11-05, acc 0001637207-26-000051); Peers: LTH FY25 10-K & XPOF FY25 10-K",
+      "pillar": "Company Forensics",
+      "ticker": "PLNT",
+      "thumbnailFile": "Ep35_Thumb_A.png",
+      "openingArchetype": "LiveWarehouseReceiptHook",
+      "thumbnailArchetype": "MixedMediaPhotoCollage",
+      "bgPalette": "SIGNAL_RED",
+      "layoutGeometry": "Asymmetric Split",
+      "bgmActs": [
+        "bgm_nbe_forensic_a.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52913900847",
+      "distinctiveEntities": [
+        "Planet Fitness",
+        "PLNT",
+        "Life Time",
+        "LTH",
+        "Xponential Fitness",
+        "XPOF",
+        "DellaVigna & Malmendier (2006)",
+        "American Economic Review",
+        "Eighth Circuit Custom Comm. v. FTC",
+        "NPR Planet Money #590",
+        "PF Black Card",
+        "Lunk Alarm",
+        "ACH Direct Debit",
+        "Securitized Senior Notes"
+      ],
+      "durationSec16x9": 535.61,
+      "verticalPack": {
+        "files": [
+          "Ep35_Short1_9x16.mp4",
+          "Ep35_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          52.31,
+          51.01
+        ],
+        "metrics": {
+          "lufs": [
+            -14.6,
+            -14.5
+          ],
+          "truePeak": [
+            -4.3,
+            -4.4
+          ],
+          "brollCoverageAvg": 48.03
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "rounds": 1,
+          "verdict": "PASS",
+          "score": 90,
+          "winner": "OptA (SIGNAL_RED / Asymmetric Split / Side Asymmetric Print Stack / ZERO VISITS)",
+          "minDeltaE": 68.22
+        },
+        "gateS": {
+          "rounds": 2,
+          "verdict": "PASS",
+          "score": 95,
+          "puckTargetedResynths": 4,
+          "wpmRange16x9": "191.6-191.7",
+          "wpmRangeShorts": "179.5-179.6"
+        },
+        "gateB": {
+          "rounds": 2,
+          "verdict": "PASS",
+          "score": 95,
+          "rndVerdict": "PROMOTE",
+          "promotedComponent": "OversoldCapacityGridBoard.tsx"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.5,
+        "truePeak16x9": -3.7,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 29.34,
+        "dioramaLumaMin": 234.2
+      },
+      "innovationBet": {
+        "component": "OversoldCapacityGridBoard.tsx",
+        "verdict": "PROMOTE",
+        "gateBScore": 95,
+        "promotedPath": "src/components/nbe/OversoldCapacityGridBoard.tsx",
+        "reusableFit": "Reusable NbeSurfaceContext-aware 16:9 + stacked compact='vertical' 9:16 subscription-overselling & utilization-breakage board (10x10 capacity matrix + oversell conduit + margin-inversion bars; gyms, airlines, SaaS seats, cloud capacity, telecom)."
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.4",
+        "startedUtc": "2026-12-31T04:24:32Z",
+        "dispatchedUtc": "2026-12-31T06:12:15Z",
+        "completedUtc": "2026-12-31T06:27:19Z",
+        "totalCycleMinutes": 122.8,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 122.8,
+        "preProdMinutes": 107.7,
+        "cloudRenderMinutes": 13.6,
+        "proofQaMinutes": 1.6,
+        "deltaVsPrevMinutes": 22.1,
+        "tempoMedianPct": null,
+        "lufs": -14.5,
+        "truePeak": -3.7,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 1.9,
+          "sec_research": 11.6,
+          "script_vo": 33.6,
+          "tsx": 17.2,
+          "stills_qa": 43.4,
+          "qa_handoff": 1.6,
+          "cloudRender": 13.6
+        },
+        "topBottleneck": "stills_qa (43.4m incl. Gate B R1 82->R2 95/100 across 4 blockers + 6 polish items & delta re-render) and script_vo (33.6m incl. Gate S R1 77->R2 95/100 + 4 ear-caught Puck re-synths for subtle articulation slurs).",
+        "upgradeApplied": "Promoted OversoldCapacityGridBoard.tsx (Gate B R2 95/100 PROMOTE) pre-dispatch to src/components/nbe/ (+ 3 cutouts hoisted to public/media/nbe/); added compact='vertical' portrait mode to FlatFeeAdverseSelectionBoard.tsx; globally fixed StagedMarkerLineChart.tsx series-2 near-axis label flip (py > baseY - 36 -> above circle) preventing X-axis collisions across all future episodes; first 16:9 master clearing the EP35+ mid-roll budget law (1,677w / 8m55.6s)."
+      }
     }
   ],
-  "updatedUtc": "2026-12-31T02:59:45Z"
+  "updatedUtc": "2026-12-31T06:27:19Z"
 }
