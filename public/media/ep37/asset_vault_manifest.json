@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep37",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep37",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep37",
+  "assetName": "ep37_assets_vault.tar.gz",
+  "archiveBytes": 18985405,
+  "archiveSha256": "faf60f7b812c4b9f87960f9695ebe5d04842f3f0ed79bcc9db6061b7c18d4f5a",
+  "rawTotalBytes": 20812164,
+  "fileCount": 12,
+  "archivedUtc": "2026-12-31T15:18:36Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep37 --scope all",
+  "files": [
+    {
+      "path": "public/audio/ep37/full/ep37_ch01_vo.mp3",
+      "bytes": 2357037,
+      "sha256": "0ed06f5668e3d5a9b23fbd26c7c99902b350f4ee5c034203e8ea8928dc30f999"
+    },
+    {
+      "path": "public/audio/ep37/full/ep37_ch02_vo.mp3",
+      "bytes": 2374701,
+      "sha256": "45926315b56d9d1b5619317067ca3ea7ec2fca0971ad455f5762cbebd898604e"
+    },
+    {
+      "path": "public/audio/ep37/full/ep37_ch03_vo.mp3",
+      "bytes": 2585901,
+      "sha256": "1181a22a0fcd9d2840d69be8165a601b1d8a513e019186f2b01042de8bd7c625"
+    },
+    {
+      "path": "public/audio/ep37/full/ep37_ch04_vo.mp3",
+      "bytes": 2626605,
+      "sha256": "804fb0d008a49caaa08b64ef365a8cb45f023b74a6485d4d499000efb697be1a"
+    },
+    {
+      "path": "public/audio/ep37/full/ep37_ch05_vo.mp3",
+      "bytes": 2046765,
+      "sha256": "f446cd1bc63afca29e07b9d58c18e52374cd405f37f234e51048303a529336f5"
+    },
+    {
+      "path": "public/audio/ep37/full/ep37_ch06_vo.mp3",
+      "bytes": 2375469,
+      "sha256": "7e9e186a9f71b96d0493689fd41250c670f51fe982d9960e4faa22d8c94e2edb"
+    },
+    {
+      "path": "public/audio/ep37/full/ep37_ch07_vo.mp3",
+      "bytes": 2146605,
+      "sha256": "14b099b1c0a279488f147fda2ab497b9a3c062d309b622b04c17a93a1d79ad2e"
+    },
+    {
+      "path": "public/audio/ep37/vertical/ep37_short1_vo.mp3",
+      "bytes": 1115181,
+      "sha256": "ee9a9a09ed41b412fb864acc3e12e1a5cb5882f7332681326feec13ace356f13"
+    },
+    {
+      "path": "public/audio/ep37/vertical/ep37_short2_vo.mp3",
+      "bytes": 1073709,
+      "sha256": "d47b12fdc76dadd41d9c55ea9b1375af1de7449f2951f6ca3066fd6b2d6f1ed4"
+    },
+    {
+      "path": "public/media/ep37/Ep37_Thumb_A.png",
+      "bytes": 1111208,
+      "sha256": "a4b9c9cf6b46d4a3eaf7972e6fd05b539d28770932fa6089c2ac939186e1f299"
+    },
+    {
+      "path": "public/media/ep37/brass_gauge_cutout.png",
+      "bytes": 734078,
+      "sha256": "f9ba3b83ed863cb5b043444fa9d3e85f2848f24aeccc7d4b447d52b3eac7d44e"
+    },
+    {
+      "path": "public/media/ep37/led_bulb_cutout.png",
+      "bytes": 264905,
+      "sha256": "97cfdd1a936536f3309b688551a89fa60b255788f373fb1c4a243812fd80e84e"
+    }
+  ]
+}

@@ -4925,6 +4925,24 @@
         },
         "topBottleneck": "stills_qa (49.9m incl. pre-Gate-B 3D/ligature/curve self-QA + Gate B R1 87->R2 96/100 fixing Short 9:16 unscaled 760px ReboundElasticityBoard & B-roll reuse warnings + pre-dispatch promote + compaction) and script_vo (27.2m incl. Gate S R1 73->R2 95/100 + 3 ear-caught Puck diction re-synths on ch03/ch04/ch05).",
         "upgradeApplied": "Promoted ReboundElasticityBoard.tsx (Gate B R2 96/100 PROMOTE, strict 3-color Ink/Cream/Red NbeSurfaceContext 16:9 + native unscaled 760px compact='vertical' portrait mode, roughjs Naive-vs-Actual backfire curve with solid backing pills & red hachure Rebound Surplus + 3-regime |Ed| ledger) pre-dispatch to src/components/nbe/ (+ brass_gauge_cutout.png & led_bulb_cutout.png hoisted to public/media/nbe/); shipped Bright Studio 3D JevonsEngineDiorama.tsx (luma 212.27, 16:9 Ch05 & 9:16 Short 2); cleared Gate A R2 94/100, Gate S R2 95/100 (0.3 WPM Puck spread), Gate B R2 96/100, and 14/14 green cloud render in 13.0m (master-teasers 43s new record)."
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 33.22,
+        "archiveMb": 33.2,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep37",
+        "archiveSha256": "d1e6f8152f9dde4f6634497672c98c1f900392d65a04c5487cc74e795360601a",
+        "archivedUtc": "2026-12-31T15:18:20Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 19.85,
+        "archiveMb": 18.11,
+        "fileCount": 12,
+        "releaseTag": "asset-vault-ep37",
+        "archiveSha256": "faf60f7b812c4b9f87960f9695ebe5d04842f3f0ed79bcc9db6061b7c18d4f5a",
+        "archivedUtc": "2026-12-31T15:18:36Z"
       }
     }
   ],
