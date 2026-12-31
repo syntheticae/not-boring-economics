@@ -1,0 +1,1348 @@
+{
+  "episode": "ep38",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep38Short1Vertical",
+      "title": "Why 1 Ferrari Beats 67 Toyotas in Pure Profit",
+      "voSrc": "audio/ep38/vertical/ep38_short1_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "voDurationSec": 38.623,
+      "wpm": 170.7,
+      "durationFrames": 1182,
+      "durationSec": 39.4,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.28,
+      "maxBeatSec": 21.0,
+      "pauseWindowsSec": [
+        [
+          11.24,
+          11.76
+        ],
+        [
+          32.44,
+          32.94
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 119,
+          "durationFrames": 119,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 119
+            }
+          ]
+        },
+        {
+          "id": "b02_volume_vs_margin",
+          "role": "volume_vs_margin",
+          "startFrame": 119,
+          "endFrame": 358,
+          "durationFrames": 239,
+          "subBeats": [
+            {
+              "id": "b02_volume_vs_margin_s01",
+              "startFrame": 0,
+              "durationFrames": 84
+            },
+            {
+              "id": "b02_volume_vs_margin_s02",
+              "startFrame": 84,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_volume_vs_margin_s03",
+              "startFrame": 159,
+              "durationFrames": 80
+            }
+          ]
+        },
+        {
+          "id": "b03_receipt_comparison",
+          "role": "receipt_comparison",
+          "startFrame": 358,
+          "endFrame": 988,
+          "durationFrames": 630,
+          "subBeats": [
+            {
+              "id": "b03_receipt_comparison_s01",
+              "startFrame": 0,
+              "durationFrames": 88
+            },
+            {
+              "id": "b03_receipt_comparison_s02",
+              "startFrame": 88,
+              "durationFrames": 92
+            },
+            {
+              "id": "b03_receipt_comparison_s03",
+              "startFrame": 180,
+              "durationFrames": 90
+            },
+            {
+              "id": "b03_receipt_comparison_s04",
+              "startFrame": 270,
+              "durationFrames": 93
+            },
+            {
+              "id": "b03_receipt_comparison_s05",
+              "startFrame": 363,
+              "durationFrames": 100
+            },
+            {
+              "id": "b03_receipt_comparison_s06",
+              "startFrame": 463,
+              "durationFrames": 77
+            },
+            {
+              "id": "b03_receipt_comparison_s07",
+              "startFrame": 540,
+              "durationFrames": 90
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_turn",
+          "role": "loop_turn",
+          "startFrame": 988,
+          "endFrame": 1182,
+          "durationFrames": 194,
+          "subBeats": [
+            {
+              "id": "b04_loop_turn_s01",
+              "startFrame": 0,
+              "durationFrames": 98
+            },
+            {
+              "id": "b04_loop_turn_s02",
+              "startFrame": 98,
+              "durationFrames": 96
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Could",
+          "startSec": 0.0,
+          "endSec": 0.08
+        },
+        {
+          "word": "you",
+          "startSec": 0.08,
+          "endSec": 0.2
+        },
+        {
+          "word": "sell",
+          "startSec": 0.2,
+          "endSec": 0.36
+        },
+        {
+          "word": "67",
+          "startSec": 0.36,
+          "endSec": 0.82
+        },
+        {
+          "word": "Toyotas",
+          "startSec": 0.82,
+          "endSec": 1.64
+        },
+        {
+          "word": "and",
+          "startSec": 1.64,
+          "endSec": 1.76
+        },
+        {
+          "word": "still",
+          "startSec": 1.76,
+          "endSec": 2.02
+        },
+        {
+          "word": "lose",
+          "startSec": 2.02,
+          "endSec": 2.42
+        },
+        {
+          "word": "to",
+          "startSec": 2.42,
+          "endSec": 2.86
+        },
+        {
+          "word": "one",
+          "startSec": 2.86,
+          "endSec": 3.14
+        },
+        {
+          "word": "Ferrari?",
+          "startSec": 3.14,
+          "endSec": 3.42
+        },
+        {
+          "word": "Toyota",
+          "startSec": 3.98,
+          "endSec": 4.12
+        },
+        {
+          "word": "ships",
+          "startSec": 4.12,
+          "endSec": 4.42
+        },
+        {
+          "word": "over",
+          "startSec": 4.42,
+          "endSec": 4.62
+        },
+        {
+          "word": "700x",
+          "startSec": 4.62,
+          "endSec": 5.82
+        },
+        {
+          "word": "more",
+          "startSec": 5.82,
+          "endSec": 5.98
+        },
+        {
+          "word": "vehicles",
+          "startSec": 5.98,
+          "endSec": 6.18
+        },
+        {
+          "word": "every",
+          "startSec": 6.18,
+          "endSec": 6.52
+        },
+        {
+          "word": "year,",
+          "startSec": 6.52,
+          "endSec": 6.78
+        },
+        {
+          "word": "filling",
+          "startSec": 6.9,
+          "endSec": 7.1
+        },
+        {
+          "word": "highways",
+          "startSec": 7.1,
+          "endSec": 7.3
+        },
+        {
+          "word": "across",
+          "startSec": 7.3,
+          "endSec": 7.74
+        },
+        {
+          "word": "the",
+          "startSec": 7.74,
+          "endSec": 8.14
+        },
+        {
+          "word": "globe.",
+          "startSec": 8.14,
+          "endSec": 8.3
+        },
+        {
+          "word": "Most",
+          "startSec": 8.94,
+          "endSec": 8.98
+        },
+        {
+          "word": "carmakers",
+          "startSec": 8.98,
+          "endSec": 9.3
+        },
+        {
+          "word": "pray",
+          "startSec": 9.3,
+          "endSec": 9.82
+        },
+        {
+          "word": "for",
+          "startSec": 9.82,
+          "endSec": 10.16
+        },
+        {
+          "word": "that",
+          "startSec": 10.16,
+          "endSec": 10.26
+        },
+        {
+          "word": "kind",
+          "startSec": 10.26,
+          "endSec": 10.42
+        },
+        {
+          "word": "of",
+          "startSec": 10.42,
+          "endSec": 10.54
+        },
+        {
+          "word": "factory",
+          "startSec": 10.54,
+          "endSec": 10.7
+        },
+        {
+          "word": "scale.",
+          "startSec": 10.7,
+          "endSec": 11.08
+        },
+        {
+          "word": "Open",
+          "startSec": 11.92,
+          "endSec": 12.1
+        },
+        {
+          "word": "audited",
+          "startSec": 12.1,
+          "endSec": 12.5
+        },
+        {
+          "word": "SEC",
+          "startSec": 12.5,
+          "endSec": 12.78
+        },
+        {
+          "word": "filings,",
+          "startSec": 12.78,
+          "endSec": 13.26
+        },
+        {
+          "word": "and",
+          "startSec": 13.26,
+          "endSec": 13.5
+        },
+        {
+          "word": "the",
+          "startSec": 13.5,
+          "endSec": 13.56
+        },
+        {
+          "word": "math",
+          "startSec": 13.56,
+          "endSec": 13.7
+        },
+        {
+          "word": "flips",
+          "startSec": 13.7,
+          "endSec": 13.94
+        },
+        {
+          "word": "upside",
+          "startSec": 13.94,
+          "endSec": 14.3
+        },
+        {
+          "word": "down.",
+          "startSec": 14.3,
+          "endSec": 14.88
+        },
+        {
+          "word": "Ferrari",
+          "startSec": 15.22,
+          "endSec": 15.3
+        },
+        {
+          "word": "earns",
+          "startSec": 15.3,
+          "endSec": 15.66
+        },
+        {
+          "word": "roughly",
+          "startSec": 15.66,
+          "endSec": 16.14
+        },
+        {
+          "word": "$175,000",
+          "startSec": 16.14,
+          "endSec": 17.86
+        },
+        {
+          "word": "in",
+          "startSec": 17.86,
+          "endSec": 18.24
+        },
+        {
+          "word": "operating",
+          "startSec": 18.24,
+          "endSec": 18.56
+        },
+        {
+          "word": "profit",
+          "startSec": 18.56,
+          "endSec": 18.84
+        },
+        {
+          "word": "on",
+          "startSec": 18.84,
+          "endSec": 19.18
+        },
+        {
+          "word": "every",
+          "startSec": 19.18,
+          "endSec": 19.54
+        },
+        {
+          "word": "car",
+          "startSec": 19.54,
+          "endSec": 19.86
+        },
+        {
+          "word": "it",
+          "startSec": 19.86,
+          "endSec": 19.98
+        },
+        {
+          "word": "ships.",
+          "startSec": 19.98,
+          "endSec": 20.16
+        },
+        {
+          "word": "Toyota",
+          "startSec": 20.8,
+          "endSec": 20.84
+        },
+        {
+          "word": "clears",
+          "startSec": 20.8,
+          "endSec": 21.08
+        },
+        {
+          "word": "$2,599",
+          "startSec": 21.08,
+          "endSec": 22.38
+        },
+        {
+          "word": "per",
+          "startSec": 22.38,
+          "endSec": 23.16
+        },
+        {
+          "word": "consolidated",
+          "startSec": 23.16,
+          "endSec": 23.48
+        },
+        {
+          "word": "vehicle,",
+          "startSec": 23.48,
+          "endSec": 24.04
+        },
+        {
+          "word": "so",
+          "startSec": 24.4,
+          "endSec": 24.46
+        },
+        {
+          "word": "an",
+          "startSec": 24.46,
+          "endSec": 24.54
+        },
+        {
+          "word": "entire",
+          "startSec": 24.54,
+          "endSec": 24.74
+        },
+        {
+          "word": "showroom",
+          "startSec": 24.74,
+          "endSec": 25.36
+        },
+        {
+          "word": "of",
+          "startSec": 25.36,
+          "endSec": 25.46
+        },
+        {
+          "word": "Toyotas",
+          "startSec": 25.46,
+          "endSec": 25.88
+        },
+        {
+          "word": "barely",
+          "startSec": 25.88,
+          "endSec": 26.16
+        },
+        {
+          "word": "equals",
+          "startSec": 26.16,
+          "endSec": 26.64
+        },
+        {
+          "word": "a",
+          "startSec": 26.64,
+          "endSec": 26.84
+        },
+        {
+          "word": "single",
+          "startSec": 26.84,
+          "endSec": 27.08
+        },
+        {
+          "word": "Ferrari.",
+          "startSec": 27.08,
+          "endSec": 27.36
+        },
+        {
+          "word": "Against",
+          "startSec": 27.94,
+          "endSec": 27.98
+        },
+        {
+          "word": "Ford's",
+          "startSec": 27.96,
+          "endSec": 28.24
+        },
+        {
+          "word": "adjusted",
+          "startSec": 28.24,
+          "endSec": 28.48
+        },
+        {
+          "word": "profit,",
+          "startSec": 28.48,
+          "endSec": 28.8
+        },
+        {
+          "word": "the",
+          "startSec": 28.8,
+          "endSec": 29.06
+        },
+        {
+          "word": "gap",
+          "startSec": 29.06,
+          "endSec": 29.2
+        },
+        {
+          "word": "tops",
+          "startSec": 29.2,
+          "endSec": 29.4
+        },
+        {
+          "word": "113",
+          "startSec": 29.4,
+          "endSec": 29.92
+        },
+        {
+          "word": "cars,",
+          "startSec": 29.92,
+          "endSec": 30.7
+        },
+        {
+          "word": "while",
+          "startSec": 31.0,
+          "endSec": 31.14
+        },
+        {
+          "word": "Ford",
+          "startSec": 31.14,
+          "endSec": 31.3
+        },
+        {
+          "word": "lost",
+          "startSec": 31.3,
+          "endSec": 31.5
+        },
+        {
+          "word": "money",
+          "startSec": 31.5,
+          "endSec": 31.82
+        },
+        {
+          "word": "per",
+          "startSec": 31.82,
+          "endSec": 31.98
+        },
+        {
+          "word": "car",
+          "startSec": 31.98,
+          "endSec": 32.16
+        },
+        {
+          "word": "on",
+          "startSec": 32.16,
+          "endSec": 32.3
+        },
+        {
+          "word": "GAAP.",
+          "startSec": 32.3,
+          "endSec": 32.44
+        },
+        {
+          "word": "Capping",
+          "startSec": 32.94,
+          "endSec": 33.64
+        },
+        {
+          "word": "volume",
+          "startSec": 33.64,
+          "endSec": 33.76
+        },
+        {
+          "word": "creates",
+          "startSec": 33.76,
+          "endSec": 34.2
+        },
+        {
+          "word": "pricing",
+          "startSec": 34.2,
+          "endSec": 34.48
+        },
+        {
+          "word": "power",
+          "startSec": 34.48,
+          "endSec": 34.84
+        },
+        {
+          "word": "mass",
+          "startSec": 35.02,
+          "endSec": 35.14
+        },
+        {
+          "word": "factories",
+          "startSec": 35.14,
+          "endSec": 35.54
+        },
+        {
+          "word": "can't",
+          "startSec": 35.54,
+          "endSec": 36.04
+        },
+        {
+          "word": "match,",
+          "startSec": 36.04,
+          "endSec": 36.2
+        },
+        {
+          "word": "and",
+          "startSec": 36.64,
+          "endSec": 36.68
+        },
+        {
+          "word": "the",
+          "startSec": 36.66,
+          "endSec": 36.72
+        },
+        {
+          "word": "full",
+          "startSec": 36.72,
+          "endSec": 36.84
+        },
+        {
+          "word": "scarcity",
+          "startSec": 36.84,
+          "endSec": 37.04
+        },
+        {
+          "word": "breakdown",
+          "startSec": 37.04,
+          "endSec": 37.42
+        },
+        {
+          "word": "is",
+          "startSec": 37.42,
+          "endSec": 37.7
+        },
+        {
+          "word": "linked",
+          "startSec": 37.7,
+          "endSec": 37.84
+        },
+        {
+          "word": "right",
+          "startSec": 37.84,
+          "endSec": 38.08
+        },
+        {
+          "word": "below.",
+          "startSec": 38.08,
+          "endSec": 38.28
+        }
+      ]
+    },
+    {
+      "id": "short2",
+      "compId": "Ep38Short2Vertical",
+      "title": "Why Past Owners Take 84% of New Ferraris",
+      "voSrc": "audio/ep38/vertical/ep38_short2_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "voDurationSec": 39.722,
+      "wpm": 167.4,
+      "durationFrames": 1215,
+      "durationSec": 40.5,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.3,
+      "maxBeatSec": 20.73,
+      "pauseWindowsSec": [
+        [
+          13.29,
+          13.81
+        ],
+        [
+          33.93,
+          34.43
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 108,
+          "durationFrames": 108,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 108
+            }
+          ]
+        },
+        {
+          "id": "b02_shipped_less_made_more",
+          "role": "shipped_less_made_more",
+          "startFrame": 108,
+          "endFrame": 421,
+          "durationFrames": 313,
+          "subBeats": [
+            {
+              "id": "b02_shipped_less_made_more_s01",
+              "startFrame": 0,
+              "durationFrames": 78
+            },
+            {
+              "id": "b02_shipped_less_made_more_s02",
+              "startFrame": 78,
+              "durationFrames": 78
+            },
+            {
+              "id": "b02_shipped_less_made_more_s03",
+              "startFrame": 156,
+              "durationFrames": 79
+            },
+            {
+              "id": "b02_shipped_less_made_more_s04",
+              "startFrame": 235,
+              "durationFrames": 78
+            }
+          ]
+        },
+        {
+          "id": "b03_allocation_ladder",
+          "role": "allocation_ladder",
+          "startFrame": 421,
+          "endFrame": 1043,
+          "durationFrames": 622,
+          "subBeats": [
+            {
+              "id": "b03_allocation_ladder_s01",
+              "startFrame": 0,
+              "durationFrames": 114
+            },
+            {
+              "id": "b03_allocation_ladder_s02",
+              "startFrame": 114,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_allocation_ladder_s03",
+              "startFrame": 189,
+              "durationFrames": 77
+            },
+            {
+              "id": "b03_allocation_ladder_s04",
+              "startFrame": 266,
+              "durationFrames": 122
+            },
+            {
+              "id": "b03_allocation_ladder_s05",
+              "startFrame": 388,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_allocation_ladder_s06",
+              "startFrame": 463,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_allocation_ladder_s07",
+              "startFrame": 538,
+              "durationFrames": 84
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_turn",
+          "role": "loop_turn",
+          "startFrame": 1043,
+          "endFrame": 1215,
+          "durationFrames": 172,
+          "subBeats": [
+            {
+              "id": "b04_loop_turn_s01",
+              "startFrame": 0,
+              "durationFrames": 86
+            },
+            {
+              "id": "b04_loop_turn_s02",
+              "startFrame": 86,
+              "durationFrames": 86
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "How",
+          "startSec": 0.0,
+          "endSec": 0.18
+        },
+        {
+          "word": "do",
+          "startSec": 0.18,
+          "endSec": 0.24
+        },
+        {
+          "word": "you",
+          "startSec": 0.24,
+          "endSec": 0.32
+        },
+        {
+          "word": "lose",
+          "startSec": 0.32,
+          "endSec": 0.48
+        },
+        {
+          "word": "84%",
+          "startSec": 0.48,
+          "endSec": 0.92
+        },
+        {
+          "word": "of",
+          "startSec": 1.5,
+          "endSec": 1.68
+        },
+        {
+          "word": "new",
+          "startSec": 1.68,
+          "endSec": 1.86
+        },
+        {
+          "word": "Ferraris",
+          "startSec": 1.86,
+          "endSec": 2.24
+        },
+        {
+          "word": "to",
+          "startSec": 2.24,
+          "endSec": 2.56
+        },
+        {
+          "word": "past",
+          "startSec": 2.56,
+          "endSec": 2.82
+        },
+        {
+          "word": "owners?",
+          "startSec": 2.82,
+          "endSec": 3.08
+        },
+        {
+          "word": "In",
+          "startSec": 3.6,
+          "endSec": 3.64
+        },
+        {
+          "word": "its",
+          "startSec": 3.64,
+          "endSec": 3.74
+        },
+        {
+          "word": "latest",
+          "startSec": 3.74,
+          "endSec": 4.04
+        },
+        {
+          "word": "full-year",
+          "startSec": 4.04,
+          "endSec": 4.56
+        },
+        {
+          "word": "filing,",
+          "startSec": 4.56,
+          "endSec": 4.82
+        },
+        {
+          "word": "Ferrari",
+          "startSec": 5.1,
+          "endSec": 5.16
+        },
+        {
+          "word": "shipped",
+          "startSec": 5.16,
+          "endSec": 5.52
+        },
+        {
+          "word": "112",
+          "startSec": 5.52,
+          "endSec": 5.86
+        },
+        {
+          "word": "fewer",
+          "startSec": 5.86,
+          "endSec": 6.6
+        },
+        {
+          "word": "vehicles",
+          "startSec": 6.6,
+          "endSec": 7.02
+        },
+        {
+          "word": "out",
+          "startSec": 7.02,
+          "endSec": 7.26
+        },
+        {
+          "word": "of",
+          "startSec": 7.26,
+          "endSec": 7.36
+        },
+        {
+          "word": "Maranello,",
+          "startSec": 7.36,
+          "endSec": 7.94
+        },
+        {
+          "word": "yet",
+          "startSec": 7.94,
+          "endSec": 8.06
+        },
+        {
+          "word": "operating",
+          "startSec": 8.06,
+          "endSec": 8.48
+        },
+        {
+          "word": "margins",
+          "startSec": 8.48,
+          "endSec": 8.76
+        },
+        {
+          "word": "climbed",
+          "startSec": 8.76,
+          "endSec": 9.28
+        },
+        {
+          "word": "toward",
+          "startSec": 9.28,
+          "endSec": 9.78
+        },
+        {
+          "word": "30%.",
+          "startSec": 9.78,
+          "endSec": 10.86
+        },
+        {
+          "word": "Most",
+          "startSec": 10.86,
+          "endSec": 11.28
+        },
+        {
+          "word": "automakers",
+          "startSec": 11.28,
+          "endSec": 11.48
+        },
+        {
+          "word": "panic",
+          "startSec": 11.48,
+          "endSec": 12.02
+        },
+        {
+          "word": "when",
+          "startSec": 12.02,
+          "endSec": 12.26
+        },
+        {
+          "word": "factory",
+          "startSec": 12.26,
+          "endSec": 12.52
+        },
+        {
+          "word": "volume",
+          "startSec": 12.52,
+          "endSec": 12.78
+        },
+        {
+          "word": "dips.",
+          "startSec": 12.78,
+          "endSec": 13.06
+        },
+        {
+          "word": "Ferrari",
+          "startSec": 14.04,
+          "endSec": 14.24
+        },
+        {
+          "word": "does",
+          "startSec": 14.24,
+          "endSec": 14.54
+        },
+        {
+          "word": "the",
+          "startSec": 14.54,
+          "endSec": 14.68
+        },
+        {
+          "word": "opposite",
+          "startSec": 14.68,
+          "endSec": 14.96
+        },
+        {
+          "word": "because",
+          "startSec": 14.96,
+          "endSec": 15.38
+        },
+        {
+          "word": "buyer",
+          "startSec": 15.38,
+          "endSec": 15.62
+        },
+        {
+          "word": "demand",
+          "startSec": 15.62,
+          "endSec": 16.04
+        },
+        {
+          "word": "fills",
+          "startSec": 16.04,
+          "endSec": 16.4
+        },
+        {
+          "word": "its",
+          "startSec": 16.4,
+          "endSec": 16.62
+        },
+        {
+          "word": "order",
+          "startSec": 16.62,
+          "endSec": 16.78
+        },
+        {
+          "word": "book",
+          "startSec": 16.78,
+          "endSec": 17.02
+        },
+        {
+          "word": "years",
+          "startSec": 17.02,
+          "endSec": 17.4
+        },
+        {
+          "word": "ahead.",
+          "startSec": 17.4,
+          "endSec": 17.82
+        },
+        {
+          "word": "Audited",
+          "startSec": 18.32,
+          "endSec": 18.46
+        },
+        {
+          "word": "SEC",
+          "startSec": 18.46,
+          "endSec": 18.76
+        },
+        {
+          "word": "filings",
+          "startSec": 18.76,
+          "endSec": 19.2
+        },
+        {
+          "word": "reveal",
+          "startSec": 19.2,
+          "endSec": 19.5
+        },
+        {
+          "word": "why:",
+          "startSec": 19.5,
+          "endSec": 19.86
+        },
+        {
+          "word": "existing",
+          "startSec": 20.2,
+          "endSec": 20.46
+        },
+        {
+          "word": "Ferrari",
+          "startSec": 20.46,
+          "endSec": 20.74
+        },
+        {
+          "word": "owners",
+          "startSec": 20.74,
+          "endSec": 21.16
+        },
+        {
+          "word": "claim",
+          "startSec": 21.16,
+          "endSec": 21.42
+        },
+        {
+          "word": "that",
+          "startSec": 21.42,
+          "endSec": 21.68
+        },
+        {
+          "word": "entire",
+          "startSec": 21.68,
+          "endSec": 22.1
+        },
+        {
+          "word": "repeat",
+          "startSec": 22.1,
+          "endSec": 22.48
+        },
+        {
+          "word": "share,",
+          "startSec": 22.48,
+          "endSec": 22.9
+        },
+        {
+          "word": "and",
+          "startSec": 23.32,
+          "endSec": 23.36
+        },
+        {
+          "word": "56%",
+          "startSec": 23.36,
+          "endSec": 23.62
+        },
+        {
+          "word": "land",
+          "startSec": 24.14,
+          "endSec": 24.36
+        },
+        {
+          "word": "with",
+          "startSec": 24.36,
+          "endSec": 24.56
+        },
+        {
+          "word": "collectors",
+          "startSec": 24.56,
+          "endSec": 24.8
+        },
+        {
+          "word": "who",
+          "startSec": 24.8,
+          "endSec": 25.22
+        },
+        {
+          "word": "already",
+          "startSec": 25.22,
+          "endSec": 25.56
+        },
+        {
+          "word": "own",
+          "startSec": 25.56,
+          "endSec": 25.94
+        },
+        {
+          "word": "multiple",
+          "startSec": 25.94,
+          "endSec": 26.28
+        },
+        {
+          "word": "Ferraris.",
+          "startSec": 26.28,
+          "endSec": 26.96
+        },
+        {
+          "word": "Management",
+          "startSec": 26.96,
+          "endSec": 27.54
+        },
+        {
+          "word": "even",
+          "startSec": 27.54,
+          "endSec": 27.84
+        },
+        {
+          "word": "capped",
+          "startSec": 27.84,
+          "endSec": 28.18
+        },
+        {
+          "word": "its",
+          "startSec": 28.18,
+          "endSec": 28.48
+        },
+        {
+          "word": "hit",
+          "startSec": 28.48,
+          "endSec": 28.72
+        },
+        {
+          "word": "four-door",
+          "startSec": 28.72,
+          "endSec": 29.084
+        },
+        {
+          "word": "Purosangue",
+          "startSec": 29.084,
+          "endSec": 29.72
+        },
+        {
+          "word": "below",
+          "startSec": 29.72,
+          "endSec": 30.12
+        },
+        {
+          "word": "20%",
+          "startSec": 30.12,
+          "endSec": 30.54
+        },
+        {
+          "word": "of",
+          "startSec": 30.9,
+          "endSec": 31.0
+        },
+        {
+          "word": "shipments",
+          "startSec": 31.0,
+          "endSec": 31.16
+        },
+        {
+          "word": "so",
+          "startSec": 31.62,
+          "endSec": 31.66
+        },
+        {
+          "word": "easy",
+          "startSec": 31.62,
+          "endSec": 31.94
+        },
+        {
+          "word": "volume",
+          "startSec": 31.94,
+          "endSec": 32.18
+        },
+        {
+          "word": "never",
+          "startSec": 32.8,
+          "endSec": 32.86
+        },
+        {
+          "word": "wrecks",
+          "startSec": 32.86,
+          "endSec": 33.14
+        },
+        {
+          "word": "resale",
+          "startSec": 33.14,
+          "endSec": 33.46
+        },
+        {
+          "word": "values.",
+          "startSec": 33.46,
+          "endSec": 33.6
+        },
+        {
+          "word": "Saying",
+          "startSec": 34.76,
+          "endSec": 34.8
+        },
+        {
+          "word": "no",
+          "startSec": 34.76,
+          "endSec": 34.96
+        },
+        {
+          "word": "defends",
+          "startSec": 35.1,
+          "endSec": 35.3
+        },
+        {
+          "word": "luxury",
+          "startSec": 35.3,
+          "endSec": 35.68
+        },
+        {
+          "word": "margins",
+          "startSec": 35.68,
+          "endSec": 36.02
+        },
+        {
+          "word": "mass",
+          "startSec": 36.4,
+          "endSec": 36.48
+        },
+        {
+          "word": "automakers",
+          "startSec": 36.48,
+          "endSec": 36.76
+        },
+        {
+          "word": "lose,",
+          "startSec": 36.76,
+          "endSec": 37.18
+        },
+        {
+          "word": "and",
+          "startSec": 37.68,
+          "endSec": 37.72
+        },
+        {
+          "word": "the",
+          "startSec": 37.7,
+          "endSec": 37.8
+        },
+        {
+          "word": "full",
+          "startSec": 37.8,
+          "endSec": 38.0
+        },
+        {
+          "word": "Ferrari",
+          "startSec": 38.0,
+          "endSec": 38.22
+        },
+        {
+          "word": "audit",
+          "startSec": 38.22,
+          "endSec": 38.54
+        },
+        {
+          "word": "is",
+          "startSec": 38.54,
+          "endSec": 38.78
+        },
+        {
+          "word": "linked",
+          "startSec": 38.78,
+          "endSec": 38.94
+        },
+        {
+          "word": "right",
+          "startSec": 38.94,
+          "endSec": 39.28
+        },
+        {
+          "word": "below.",
+          "startSec": 39.28,
+          "endSec": 39.44
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-31T14:56:24Z",
+  "updatedUtc": "2026-12-31T23:54:55Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -658,6 +658,28 @@
         "roughjs",
         "compact_9x16"
       ]
+    },
+    {
+      "path": "src/components/nbe/UnitMarginLadderBoard.tsx",
+      "episode": "ep38",
+      "verdict": "PROMOTE (Gate B 95/100)",
+      "tags": [
+        "ep38",
+        "roughjs",
+        "compact_9x16"
+      ]
+    },
+    {
+      "path": "src/components/nbe/MaranelloScarcityVaultDiorama.tsx",
+      "episode": "ep38",
+      "verdict": "Bright Studio 3D v5.4 (luma 217.57)",
+      "tags": [
+        "3d",
+        "ep38",
+        "coins_only_gold",
+        "shadow_catcher",
+        "editorial_layer"
+      ]
     }
   ],
   "dioramas3D": [
@@ -822,6 +844,12 @@
       "file": "src/components/nbe/HubSpokeRunwayDiorama.tsx",
       "meanLumaVerified": 210.0,
       "notes": "Bright Studio 3D v5.4 (EP30) with DioramaEditorialLayer."
+    },
+    {
+      "name": "MaranelloScarcityVaultDiorama",
+      "file": "src/components/nbe/MaranelloScarcityVaultDiorama.tsx",
+      "meanLumaVerified": 217.57,
+      "notes": "Bright Studio 3D v5.4 (EP38) Maranello Quota Gate, sculptural Rosso Corsa supercar, 3D metallic gold profit coin arc, and €1.54B Cash Fortress vault with DioramaEditorialLayer."
     }
   ],
   "audioGrooves": [
@@ -1892,6 +1920,24 @@
         "ep37"
       ],
       "source": "ep37_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/red_supercar_cutout.png",
+      "tags": [
+        "red",
+        "supercar",
+        "ep38"
+      ],
+      "source": "ep38_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/tailor_swatch_cutout.png",
+      "tags": [
+        "tailor",
+        "swatch",
+        "ep38"
+      ],
+      "source": "ep38_magenta_keyed"
     }
   ],
   "archivedBrollVaults": [

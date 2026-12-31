@@ -1,0 +1,893 @@
+1
+00:00:00,000 --> 00:00:04,640
+What makes Ferrari refuse your cash
+while building 112 fewer cars at 30%
+
+2
+00:00:05,100 --> 00:00:05,900
+margins?
+
+3
+00:00:05,920 --> 00:00:08,020
+Every normal automaker
+lives by factory volume.
+
+4
+00:00:08,380 --> 00:00:11,260
+If a wealthy buyer walks onto a
+dealership lot ready to wire money today,
+
+5
+00:00:11,760 --> 00:00:13,580
+you open the doors and
+fire up another shift.
+
+6
+00:00:14,060 --> 00:00:15,460
+Ferrari did the exact opposite.
+
+7
+00:00:15,920 --> 00:00:18,700
+According to the audited
+Form 20-F filed with the SEC,
+
+8
+00:00:18,720 --> 00:00:23,040
+Ferrari trimmed its annual shipments
+down to 13,640 vehicles in 2025.
+
+9
+00:00:23,820 --> 00:00:26,300
+Fewer cars rolled through the gates
+of Maranello than the year before.
+
+10
+00:00:26,720 --> 00:00:30,060
+Revenue still jumped 7%, and
+operating profit rose even faster.
+
+11
+00:00:30,080 --> 00:00:33,120
+Full-year operating margins reached 29.5%,
+
+12
+00:00:33,140 --> 00:00:35,920
+and by the fall of 2026
+they crossed 30.2%.
+
+13
+00:00:35,940 --> 00:00:38,760
+Even when shipments slipped again,
+earnings kept climbing higher.
+
+14
+00:00:39,340 --> 00:00:40,760
+Almost no carmaker pulls that off.
+
+15
+00:00:41,040 --> 00:00:43,440
+Most auto giants treat an empty
+assembly slot like an emergency,
+
+16
+00:00:43,460 --> 00:00:46,700
+because sprawling stamping plants
+burn cash the moment lines slow down.
+
+17
+00:00:46,960 --> 00:00:50,080
+Ferrari turns a deliberate ceiling
+into its sharpest pricing weapon.
+
+18
+00:00:50,400 --> 00:00:52,460
+Enzo Ferrari laid down the
+founding law decades ago,
+
+19
+00:00:52,480 --> 00:00:55,100
+and executives still quote it
+inside official SEC filings:
+
+20
+00:00:55,480 --> 00:00:57,980
+always sell one car less
+than the market demands.
+
+21
+00:00:58,480 --> 00:01:01,640
+Even so, refusing willing buyers looks
+reckless when your waiting list stretches out
+
+22
+00:01:01,660 --> 00:01:02,440
+for years.
+
+23
+00:01:02,460 --> 00:01:04,740
+So why does turning away your
+deposit beat mass production?
+
+24
+00:01:05,160 --> 00:01:08,100
+Put a single Ferrari receipt beside the
+auto giants filling your daily commute,
+
+25
+00:01:08,120 --> 00:01:09,420
+and the math flips overnight.
+
+26
+00:01:11,033 --> 00:01:14,573
+Look at the highway outside your window,
+and you'll spot endless rows of Toyotas and
+
+27
+00:01:14,593 --> 00:01:16,993
+Fords long before you glimpse
+a scarlet Italian badge.
+
+28
+00:01:17,353 --> 00:01:18,833
+Mass automakers dominate the road.
+
+29
+00:01:19,333 --> 00:01:23,073
+Toyota shipped about 9.6 million
+consolidated vehicles in its latest audited fiscal
+
+30
+00:01:23,093 --> 00:01:23,673
+year.
+
+31
+00:01:23,693 --> 00:01:26,053
+That's more than 700x
+higher volume than Ferrari.
+
+32
+00:01:26,413 --> 00:01:28,753
+Ford wholesaled around 4.4
+million trucks and cars,
+
+33
+00:01:28,813 --> 00:01:31,233
+completely dwarfing Maranello's
+boutique factory output.
+
+34
+00:01:31,593 --> 00:01:34,333
+Now switch from factory volume
+to operating profit per vehicle.
+
+35
+00:01:34,693 --> 00:01:37,533
+When you divide operating profit
+across Ferrari's tiny shipment count,
+
+36
+00:01:37,553 --> 00:01:41,173
+each car earned near
+$175,000 in operating profit.
+
+37
+00:01:41,493 --> 00:01:43,953
+That's pure operating profit,
+before interest or taxes.
+
+38
+00:01:44,373 --> 00:01:48,053
+Toyota's consolidated filings
+work out to $2,599 per car,
+
+39
+00:01:48,233 --> 00:01:50,213
+and even less once you strip
+away its lending business.
+
+40
+00:01:50,553 --> 00:01:52,233
+Run that division, and
+the gap hits like a brick.
+
+41
+00:01:52,613 --> 00:01:56,733
+Toyota has to build, ship, and sell 67
+vehicles just to match the operating profit
+
+42
+00:01:56,753 --> 00:01:57,753
+of one Ferrari.
+
+43
+00:01:57,933 --> 00:02:01,153
+Ford's gap looks even wider, but the real
+shock sits deeper in its annual filing.
+
+44
+00:02:01,573 --> 00:02:05,353
+On adjusted operating profit,
+Ford cleared $1,543 per vehicle,
+
+45
+00:02:05,373 --> 00:02:08,153
+so it took 113 Fords to
+equal a single Ferrari.
+
+46
+00:02:08,553 --> 00:02:13,053
+On standard GAAP accounting, Ford
+actually lost $2,086 per car after heavy
+
+47
+00:02:13,073 --> 00:02:14,393
+electric-vehicle write-downs.
+
+48
+00:02:14,413 --> 00:02:17,393
+Volume doesn't guarantee pricing power,
+and crowded dealer lots force constant
+
+49
+00:02:17,413 --> 00:02:18,333
+rebates.
+
+50
+00:02:18,353 --> 00:02:21,513
+You can run colossal global assembly
+plants around the clock and still fight for
+
+51
+00:02:21,533 --> 00:02:23,153
+thin profits on every hood you stamp.
+
+52
+00:02:23,433 --> 00:02:27,153
+Yet if holding back supply unlocks 30%
+margins, why didn't rival sports-car brands
+
+53
+00:02:27,173 --> 00:02:28,193
+simply copy this blueprint?
+
+54
+00:02:28,733 --> 00:02:31,753
+Hold that question, because the real
+engine hides inside a decade of Ferrari's own
+
+55
+00:02:31,773 --> 00:02:32,773
+filings.
+
+56
+00:02:33,666 --> 00:02:35,906
+Open the SEC filings from
+Ferrari back to 2013,
+
+57
+00:02:36,286 --> 00:02:39,086
+and you'll watch a company ignore every
+textbook rule of automotive scale.
+
+58
+00:02:39,486 --> 00:02:43,746
+Back then, Maranello shipped 7,000 cars
+with an operating margin below 16%.
+
+59
+00:02:43,766 --> 00:02:46,366
+Over the next dozen years, annual
+shipments didn't even double.
+
+60
+00:02:46,926 --> 00:02:48,626
+Management refused to
+chase a mass-market boom.
+
+61
+00:02:49,006 --> 00:02:52,806
+During that exact stretch, total revenue
+more than tripled while operating profit
+
+62
+00:02:52,826 --> 00:02:54,306
+jumped almost six times over.
+
+63
+00:02:54,326 --> 00:02:58,446
+In Ferrari's home currency, profit per
+vehicle climbed from €52,000 to almost
+
+64
+00:02:58,466 --> 00:03:00,146
+€155,000.
+
+65
+00:03:00,726 --> 00:03:01,666
+Volume did little of the work.
+
+66
+00:03:01,686 --> 00:03:04,606
+Instead, Ferrari leaned on two high-margin
+levers that grow earnings without
+
+67
+00:03:04,626 --> 00:03:06,446
+building massive new assembly plants.
+
+68
+00:03:06,466 --> 00:03:07,466
+First comes product mix.
+
+69
+00:03:07,786 --> 00:03:11,026
+Standard models introduce buyers to the
+badge, but rare Icona and Supercar editions
+
+70
+00:03:11,046 --> 00:03:12,746
+sit at the summit of the pricing pyramid.
+
+71
+00:03:13,106 --> 00:03:16,366
+Management keeps Special Series runs
+tight and reserves flagship icons for tiny
+
+72
+00:03:16,386 --> 00:03:19,726
+production batches, like the new
+F80 capped at just 799 units.
+
+73
+00:03:20,026 --> 00:03:22,846
+Tight supply lets Maranello price
+its flagship tier like fine art.
+
+74
+00:03:23,186 --> 00:03:26,026
+Second comes personalization, where
+your final invoice truly climbs.
+
+75
+00:03:26,566 --> 00:03:28,846
+Every Ferrari leaves the factory
+uniquely configured for its buyer.
+
+76
+00:03:28,866 --> 00:03:32,586
+Bespoke paint, carbon weave, and
+saddle-leather stitching now generate roughly 20%
+
+77
+00:03:33,026 --> 00:03:37,186
+of vehicle revenue, lifting average car
+and parts revenue to $497,000 before
+
+78
+00:03:37,206 --> 00:03:38,746
+sponsorships or financing even count.
+
+79
+00:03:39,226 --> 00:03:41,126
+Custom stitching costs
+pennies beside stamping steel,
+
+80
+00:03:41,546 --> 00:03:43,346
+so every extra option
+drops straight into profit.
+
+81
+00:03:43,966 --> 00:03:46,306
+Even so, pricing power
+vanishes if buyers walk away,
+
+82
+00:03:46,666 --> 00:03:49,406
+so Ferrari guards its showroom doors
+with a ruthless sorting ladder.
+
+83
+00:03:50,933 --> 00:03:53,173
+Walk into a Ferrari dealership
+with a clean bank wire,
+
+84
+00:03:53,193 --> 00:03:56,713
+and you'll soon discover your money only
+buys a seat at the back of the queue.
+
+85
+00:03:57,033 --> 00:03:58,133
+Cash alone isn't enough.
+
+86
+00:03:58,493 --> 00:04:01,093
+Ferrari's order book
+now runs deep into 2028,
+
+87
+00:04:01,353 --> 00:04:04,353
+which gives its factories
+years of locked-in visibility.
+
+88
+00:04:04,373 --> 00:04:07,933
+When buyers outnumber build slots every
+season, dealers never discount sticker
+
+89
+00:04:07,953 --> 00:04:08,773
+prices.
+
+90
+00:04:08,793 --> 00:04:10,273
+Instead, they sort clients by loyalty.
+
+91
+00:04:10,813 --> 00:04:14,093
+Audited Form 20-F filings track that
+loyalty filter in black and white.
+
+92
+00:04:14,373 --> 00:04:16,233
+A few years ago, existing
+owners bought 74%
+
+93
+00:04:16,693 --> 00:04:17,613
+of all new cars shipped.
+
+94
+00:04:17,633 --> 00:04:21,873
+In the latest audited filing, that
+repeat share climbed to roughly 84%.
+
+95
+00:04:21,893 --> 00:04:23,253
+Even more telling, 56%
+
+96
+00:04:23,873 --> 00:04:27,173
+of new deliveries went straight to
+collectors who already own multiple Ferraris in
+
+97
+00:04:27,193 --> 00:04:28,053
+their garages.
+
+98
+00:04:28,073 --> 00:04:30,713
+Think about what that allocation ladder
+does to your own behavior as a buyer.
+
+99
+00:04:31,153 --> 00:04:32,753
+Every order becomes a loyalty test.
+
+100
+00:04:33,053 --> 00:04:35,913
+If you ever hope to receive an
+invitation for a rare flagship edition,
+
+101
+00:04:36,293 --> 00:04:39,573
+you first buy regular range cars,
+pile on profitable custom options,
+
+102
+00:04:40,093 --> 00:04:41,333
+and hold those cars in good standing.
+
+103
+00:04:41,633 --> 00:04:44,133
+Internet rumors obsess over
+secret celebrity blacklists,
+
+104
+00:04:44,293 --> 00:04:46,953
+yet the audited SEC filings
+are far more practical.
+
+105
+00:04:46,973 --> 00:04:51,073
+Risk disclosures warn explicitly that
+oversupply or quirky specs can erode
+
+106
+00:04:51,093 --> 00:04:52,273
+collectible resale values.
+
+107
+00:04:52,573 --> 00:04:56,073
+Defending resale values is also why
+Ferrari deliberately throttled its hottest
+
+108
+00:04:56,093 --> 00:04:57,093
+four-door launch.
+
+109
+00:04:57,213 --> 00:05:00,553
+Executives refuse to label
+the Purosangue an SUV,
+
+110
+00:05:00,573 --> 00:05:03,213
+and they locked its lifecycle
+volume below 20% of total shipments.
+
+111
+00:05:03,793 --> 00:05:06,133
+An uncapped family crossover could
+have doubled sales overnight,
+
+112
+00:05:06,653 --> 00:05:07,973
+yet it would have broken
+the waitlist spell.
+
+113
+00:05:08,293 --> 00:05:12,393
+Meanwhile, one big mystery remains: how
+does a tiny factory finance billion-euro
+
+114
+00:05:12,413 --> 00:05:15,173
+engineering and Formula One
+without drowning in debt?
+
+115
+00:05:16,666 --> 00:05:20,526
+Step inside Maranello's financial engine,
+and you'll see how scarcity pays for its
+
+116
+00:05:20,546 --> 00:05:21,546
+own fortress.
+
+117
+00:05:21,626 --> 00:05:23,606
+At the gross level,
+Ferrari kept nearly 52%
+
+118
+00:05:24,246 --> 00:05:26,106
+of revenue after direct
+manufacturing costs.
+
+119
+00:05:26,486 --> 00:05:29,786
+Mass automakers struggle to reach half
+that cushion even during boom years.
+
+120
+00:05:30,226 --> 00:05:31,986
+That factory cushion
+changes the entire math.
+
+121
+00:05:32,366 --> 00:05:36,186
+Because it runs so wide, Ferrari can
+pour €1 billion a year into research and
+
+122
+00:05:36,206 --> 00:05:39,106
+development while still banking
+almost 30% operating margins.
+
+123
+00:05:39,606 --> 00:05:42,066
+Next, check the advertising bill
+you'd expect for a global icon.
+
+124
+00:05:42,086 --> 00:05:46,146
+Rival carmakers spend massive budgets on
+television commercials and showroom rebates
+
+125
+00:05:46,166 --> 00:05:47,726
+just to clear crowded dealer lots.
+
+126
+00:05:48,006 --> 00:05:50,346
+Ferrari flips marketing into
+a profit center instead.
+
+127
+00:05:50,706 --> 00:05:54,666
+Sponsorship, commercial rights, and
+brand licensing brought in €820 million,
+
+128
+00:05:54,966 --> 00:05:56,806
+surging 22% in a single year.
+
+129
+00:05:57,106 --> 00:06:00,626
+Formula One puts the famous badge in front
+of over 400 million fans while corporate
+
+130
+00:06:00,646 --> 00:06:02,706
+partners gladly help pick up the tab.
+
+131
+00:06:02,726 --> 00:06:05,006
+Follow the cash down to the balance
+sheet, and the moat looks even tighter.
+
+132
+00:06:05,426 --> 00:06:08,106
+Even after funding heavy factory
+equipment and new hybrid platforms,
+
+133
+00:06:08,466 --> 00:06:12,166
+Ferrari still produced €1.54 billion
+in industrial free cash flow.
+
+134
+00:06:12,446 --> 00:06:14,766
+Net industrial debt fell
+to just €32 million,
+
+135
+00:06:15,046 --> 00:06:16,586
+tiny beside its global revenue scale.
+
+136
+00:06:16,926 --> 00:06:20,586
+Every line worker and engineer supports
+a lean, ultra-profitable luxury workshop.
+
+137
+00:06:20,846 --> 00:06:22,586
+Scarcity doesn't starve
+the factory at all.
+
+138
+00:06:22,986 --> 00:06:26,406
+Instead, it keeps the carmaking business
+nearly debt-free while mass rivals borrow
+
+139
+00:06:26,426 --> 00:06:27,426
+heavily just to retool.
+
+140
+00:06:28,899 --> 00:06:30,719
+Now return to the rival
+puzzle we parked earlier:
+
+141
+00:06:31,079 --> 00:06:33,299
+why couldn't Porsche copy
+Ferrari's margin engine?
+
+142
+00:06:33,579 --> 00:06:34,819
+Because Porsche chose volume.
+
+143
+00:06:35,239 --> 00:06:36,239
+In its latest annual report,
+
+144
+00:06:36,619 --> 00:06:39,239
+Porsche delivered 279,449 vehicles,
+
+145
+00:06:39,699 --> 00:06:41,459
+more than 20x higher volume than Ferrari.
+
+146
+00:06:41,939 --> 00:06:43,839
+When luxury crossovers
+and Chinese buyers boomed,
+
+147
+00:06:44,319 --> 00:06:46,039
+rapid factory scale
+looked like easy growth.
+
+148
+00:06:46,439 --> 00:06:48,119
+Then China's showroom
+demand cooled sharply,
+
+149
+00:06:48,599 --> 00:06:50,059
+and electric rollouts stumbled hard.
+
+150
+00:06:50,519 --> 00:06:52,939
+Porsche's numbers show the brutal
+cost of chasing mass luxury.
+
+151
+00:06:53,599 --> 00:06:57,659
+Operating margins collapsed from
+14.1% all the way down to just 1.1%.
+
+152
+00:06:57,679 --> 00:07:01,419
+Operating profit per
+car plunged to €1,478.
+
+153
+00:07:01,699 --> 00:07:05,259
+Margins snapped because giant plants carry
+relentless fixed bills the moment volume
+
+154
+00:07:05,279 --> 00:07:05,819
+dips.
+
+155
+00:07:05,839 --> 00:07:07,999
+Once you tool sprawling
+factories for massive scale,
+
+156
+00:07:08,319 --> 00:07:09,999
+you can't easily shrink
+back into scarcity.
+
+157
+00:07:10,499 --> 00:07:11,919
+Ferrari dodged that trap by design.
+
+158
+00:07:12,279 --> 00:07:15,599
+Management kept Mainland China, Hong Kong,
+and Taiwan to just 6.9% of shipments,
+
+159
+00:07:15,879 --> 00:07:17,419
+or 941 cars all year.
+
+160
+00:07:17,699 --> 00:07:19,699
+Ferrari also cut its future
+electric lineup goal in half,
+
+161
+00:07:20,059 --> 00:07:23,239
+down to 20%, so combustion and hybrid
+engines stay at the core of its catalog.
+
+162
+00:07:23,719 --> 00:07:27,299
+That restraint puts Ferrari closer to
+Hermès, which posted 41% operating margins,
+
+163
+00:07:27,319 --> 00:07:28,979
+than to Detroit or Stuttgart.
+
+164
+00:07:29,239 --> 00:07:31,939
+Yet you shouldn't mistake strict
+discipline for invincibility.
+
+165
+00:07:32,179 --> 00:07:34,239
+Global tariffs, a deep
+slump in collector wealth,
+
+166
+00:07:34,519 --> 00:07:37,659
+or a rocky electric launch could
+squeeze even a long waitlist.
+
+167
+00:07:37,679 --> 00:07:39,599
+If Ferrari ever loosens
+its cap for quick revenue,
+
+168
+00:07:40,039 --> 00:07:42,799
+Porsche's ledger proves how fast
+prestige margins snap back to earth.
+
+169
+00:07:44,332 --> 00:07:47,712
+Put the whole ledger together, and Ferrari
+turns textbook auto economics upside
+
+170
+00:07:47,732 --> 00:07:48,412
+down.
+
+171
+00:07:48,432 --> 00:07:52,292
+Mass automakers treat scale as oxygen,
+because razor-thin margins force them to push
+
+172
+00:07:52,312 --> 00:07:54,212
+millions of cars just to
+pay for their factories.
+
+173
+00:07:54,712 --> 00:07:57,972
+When buyers hesitate, dealers slash
+sticker prices and wreck used values.
+
+174
+00:07:58,312 --> 00:07:59,912
+Ferrari runs the opposite flywheel.
+
+175
+00:08:00,152 --> 00:08:02,572
+By holding output near 13,640 cars,
+
+176
+00:08:02,592 --> 00:08:06,832
+Maranello defends secondary prices, and
+every delivery stays a guarded collectible.
+
+177
+00:08:07,072 --> 00:08:11,052
+When resale values hold firm, you feel far
+less sting paying top luxury prices for
+
+178
+00:08:11,072 --> 00:08:13,112
+bespoke paint and hand-stitched interiors.
+
+179
+00:08:13,132 --> 00:08:16,692
+Scarcity fuels pricing power, so
+pricing power pays for Formula One,
+
+180
+00:08:16,952 --> 00:08:19,492
+custom workshops, and a fortress
+industrial balance sheet.
+
+181
+00:08:19,772 --> 00:08:23,032
+Saying no to 112 extra deliveries
+didn't cost Ferrari money.
+
+182
+00:08:23,292 --> 00:08:28,172
+Saying no defended the 30% margin engine
+that lets one Ferrari out-earn 67 Toyotas.
+
+183
+00:08:28,432 --> 00:08:31,772
+Ferrari isn't the only company turning
+deliberate refusal into a luxury profit
+
+184
+00:08:31,792 --> 00:08:32,492
+machine.
+
+185
+00:08:32,512 --> 00:08:34,592
+Walk into a flagship Parisian
+boutique with cash ready,
+
+186
+00:08:34,612 --> 00:08:36,992
+and clerks still tell you
+the handbag is display only.
+
+187
+00:08:37,472 --> 00:08:39,092
+That's the exact same
+gatekeeping math at work.
+
+188
+00:08:39,332 --> 00:08:42,492
+To see how another luxury house uses
+hidden spending ladders to push margins past
+
+189
+00:08:42,512 --> 00:08:45,212
+40%, click the breakdown waiting
+on your screen right now.

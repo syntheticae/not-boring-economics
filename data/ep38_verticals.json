@@ -1,0 +1,33 @@
+{
+  "episode": "ep38",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "700x": "seven hundred times",
+    "20-F": "twenty F",
+    "SEC": "S E C",
+    "GAAP": "gap",
+    "SUV": "S U V",
+    "Purosangue": "Poor-oh-sahn-gway",
+    "$175,000": "one hundred seventy five thousand dollars",
+    "$2,599": "two thousand five hundred ninety nine dollars"
+  },
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep38Short1Vertical",
+      "kind": "standalone_short",
+      "title": "Why 1 Ferrari Beats 67 Toyotas in Pure Profit",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "text": "[[BEAT:hook]] Could you sell 67 Toyotas and still lose to one Ferrari? [[BEAT:volume_vs_margin]] Toyota ships over 700x more vehicles every year, filling highways across the globe. Most carmakers pray for that kind of factory scale. [[PAUSE:0.52]] [[BEAT:receipt_comparison]] Open audited SEC filings, and the math flips upside down. Ferrari earns roughly $175,000 in operating profit on every car it ships. Toyota clears $2,599 per consolidated vehicle, so an entire showroom of Toyotas barely equals a single Ferrari. Against Ford's adjusted profit, the gap tops 113 cars, while Ford lost money per car on GAAP. [[PAUSE:0.50]] [[BEAT:loop_turn]] Capping volume creates pricing power mass factories can't match, and the full scarcity breakdown is linked right below."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep38Short2Vertical",
+      "kind": "standalone_short",
+      "title": "Why Past Owners Take 84% of New Ferraris",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "text": "[[BEAT:hook]] How do you lose 84% of new Ferraris to past owners? [[BEAT:shipped_less_made_more]] In its latest full-year filing, Ferrari shipped 112 fewer vehicles out of Maranello, yet operating margins climbed toward 30%. Most automakers panic when factory volume dips. [[PAUSE:0.52]] [[BEAT:allocation_ladder]] Ferrari does the opposite because buyer demand fills its order book years ahead. Audited SEC filings reveal why: existing Ferrari owners claim that entire repeat share, and 56% land with collectors who already own multiple Ferraris. Management even capped its hit four-door Purosangue below 20% of shipments so easy volume never wrecks resale values. [[PAUSE:0.50]] [[BEAT:loop_turn]] Saying no defends luxury margins mass automakers lose, and the full Ferrari audit is linked right below."
+    }
+  ]
+}

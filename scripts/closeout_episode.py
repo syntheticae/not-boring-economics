@@ -226,7 +226,19 @@ def cmd_promote(args: argparse.Namespace) -> dict[str, Any]:
             })
     cutout_paths = {str(c.get("path") or "") for c in (vault.get("cutouts") or []) if isinstance(c, dict)}
     for raw_c in [x.strip() for x in (args.cutouts or "").split(",") if x.strip()]:
-        c_rel = raw_c if raw_c.startswith("public/") else f"public/media/nbe/{Path(raw_c).name}"
+        c_name = Path(raw_c).name
+        c_rel = raw_c if raw_c.startswith("public/") else f"public/media/nbe/{c_name}"
+        dst_cutout = ROOT_DIR / c_rel
+        if not dst_cutout.exists() and not args.dry_run:
+            candidates = [
+                ROOT_DIR / raw_c,
+                ROOT_DIR / "public" / "media" / ep_low / c_name,
+            ]
+            for cand in candidates:
+                if cand.exists() and cand.resolve() != dst_cutout.resolve():
+                    dst_cutout.parent.mkdir(parents=True, exist_ok=True)
+                    shutil.copy2(cand, dst_cutout)
+                    break
         if c_rel not in cutout_paths:
             stem_tags = [p for p in Path(c_rel).stem.replace("_cutout", "").split("_") if p] + [ep_low]
             vault.setdefault("cutouts", []).append({"path": c_rel, "tags": stem_tags, "source": f"{ep_low}_magenta_keyed"})
