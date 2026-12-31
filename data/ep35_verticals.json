@@ -1,0 +1,29 @@
+{
+  "episode": "ep35",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "SEC": "S E C",
+    "ACH": "A C H",
+    "EBITDA": "ee-bit-dah",
+    "$310.1 million": "three hundred ten point one million dollars"
+  },
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep35Short1Vertical",
+      "kind": "standalone_short",
+      "title": "Why Your Planet Fitness Averages 7,182 Members and Empty Treadmills",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "text": "[[BEAT:hook]] Your local Planet Fitness charges an average of 7,182 paying members for one suburban floor, yet you still never wait for a treadmill. [[BEAT:bath_mat_math]] Open the audited annual SEC filing and check the geometry yourself. Across thousands of clubs, a standard floor spans 20,000 square feet. If every member walked inside tonight, you'd get just 2.78 square feet of carpet. That's smaller than a bath mat. [[PAUSE:0.52]] [[BEAT:paying_not_to_go]] Luxury gyms need daily regulars buying classes and smoothies to cover rent. Planet Fitness flips that math into positive selection. An American Economic Review study found monthly gym payers expect frequent visits, show up less than half as often, and wait months to cancel after they quit going. Meanwhile, 87% of Planet Fitness dues draft straight from your checking account via ACH so expired cards never break the streak. [[PAUSE:0.50]] [[BEAT:loop_turn]] Every member who stays home keeps machine wear near zero while funding empty rooms, which is why"
+    },
+    {
+      "id": "short2",
+      "compId": "Ep35Short2Vertical",
+      "kind": "standalone_short",
+      "title": "The Real 71.9% Franchise Engine Inside Planet Fitness",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "text": "[[BEAT:hook]] You think your $15 monthly fee pays Planet Fitness, yet its franchise segment clears a 71.9% EBITDA margin without running nearly 90% of its clubs. [[BEAT:franchise_tollbooth]] Most people picture corporate paying suburban rent and front-desk payroll. Check the audited annual SEC filing instead. Outside franchisees own nearly nine out of every ten clubs. Headquarters simply collects up to a 7% royalty deducted automatically by the billing processor before franchise owners even see their cash. [[PAUSE:0.52]] [[BEAT:mandatory_reequip]] Better yet, corporate turned unused treadmills into a second profit engine. Franchise contracts force club owners to buy official branded machines straight from Planet Fitness and replace that gear on a strict multi-year schedule. That captive equipment segment brought in $310.1 million in fiscal sales, with existing club refreshes driving nearly all of its yearly growth. [[PAUSE:0.50]] [[BEAT:loop_turn]] Corporate runs an asset-light tollbooth on top of franchise leases and mandatory hardware cycles, creating a split where"
+    }
+  ]
+}

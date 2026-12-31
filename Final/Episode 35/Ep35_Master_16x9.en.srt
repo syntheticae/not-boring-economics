@@ -1,0 +1,904 @@
+1
+00:00:00,000 --> 00:00:04,100
+Your bank account keeps losing $15 a
+month to Planet Fitness even when you stay
+
+2
+00:00:04,120 --> 00:00:08,560
+home, yet how did empty treadmills
+build a $1.32 billion machine?
+
+3
+00:00:08,880 --> 00:00:10,320
+Check your statement around mid-month.
+
+4
+00:00:10,340 --> 00:00:14,000
+That small debit clears whether you ran
+uphill every morning or stayed parked on
+
+5
+00:00:14,020 --> 00:00:14,780
+your couch.
+
+6
+00:00:14,800 --> 00:00:18,700
+For decades, Planet Fitness held its
+famous entry Classic card at $10 a month.
+
+7
+00:00:19,180 --> 00:00:22,760
+In June 2024, headquarters finally
+lifted that base price for new signups,
+
+8
+00:00:22,980 --> 00:00:25,460
+but legacy customers stayed
+grandfathered at the old rate.
+
+9
+00:00:25,760 --> 00:00:29,500
+So that bargain reputation stayed sticky
+across suburban strip malls from coast to
+
+10
+00:00:29,520 --> 00:00:30,020
+coast.
+
+11
+00:00:30,040 --> 00:00:33,640
+Every January, fresh beginners walk past
+those bright purple doors thinking they
+
+12
+00:00:33,660 --> 00:00:34,720
+found the cheapest deal in town.
+
+13
+00:00:34,980 --> 00:00:39,640
+Zoom out to the audited SEC Form 10-K, and
+those tiny monthly drafts compound into
+
+14
+00:00:39,660 --> 00:00:40,660
+startling scale.
+
+15
+00:00:40,820 --> 00:00:45,460
+Across thousands of locations, roughly
+20.8 million members paid $5.3 billion
+
+16
+00:00:45,480 --> 00:00:48,540
+in system-wide billings in
+the latest full fiscal year.
+
+17
+00:00:49,060 --> 00:00:51,160
+Most of those member dues
+stayed with local club owners,
+
+18
+00:00:51,580 --> 00:00:54,600
+yet headquarters still booked
+$1.32 billion in revenue.
+
+19
+00:00:55,100 --> 00:00:58,640
+Traditional fitness chains beg you to
+visit daily so you'll spend extra on
+
+20
+00:00:58,660 --> 00:01:00,640
+smoothies, spin classes,
+and personal training.
+
+21
+00:01:01,360 --> 00:01:03,060
+Planet Fitness flipped
+that rule upside down.
+
+22
+00:01:03,260 --> 00:01:06,340
+You might assume the whole business boils
+down to catching forgetful people who hate
+
+23
+00:01:06,360 --> 00:01:07,360
+canceling a cheap bill.
+
+24
+00:01:07,900 --> 00:01:10,440
+Yet that easy internet joke
+misses half the balance sheet.
+
+25
+00:01:10,700 --> 00:01:14,280
+Underneath those rows of quiet purple
+treadmills sits a corporate structure built
+
+26
+00:01:14,300 --> 00:01:16,420
+much more like a toll road
+than a neighborhood gym.
+
+27
+00:01:17,933 --> 00:01:20,973
+Start with simple floor geometry
+straight from the Form 10-K.
+
+28
+00:01:20,993 --> 00:01:22,793
+Divide the system's members
+across its club footprint,
+
+29
+00:01:23,193 --> 00:01:28,333
+and an average Planet Fitness carries
+roughly 7,182 paying people on its roster.
+
+30
+00:01:28,773 --> 00:01:30,193
+Now picture the building holding them.
+
+31
+00:01:30,493 --> 00:01:34,013
+A standard suburban location occupies
+about 20,000 square feet inside a shopping
+
+32
+00:01:34,033 --> 00:01:34,993
+plaza.
+
+33
+00:01:35,013 --> 00:01:36,013
+Do that division yourself.
+
+34
+00:01:36,353 --> 00:01:38,453
+If every paying member walked
+through the front door tonight,
+
+35
+00:01:38,473 --> 00:01:41,073
+you'd get just 2.78 square feet of carpet.
+
+36
+00:01:41,433 --> 00:01:43,193
+That's smaller than a standard bath mat.
+
+37
+00:01:43,473 --> 00:01:45,173
+You wouldn't even have
+room to unroll a yoga mat,
+
+38
+00:01:45,413 --> 00:01:46,993
+yet you almost never wait for a treadmill.
+
+39
+00:01:47,013 --> 00:01:51,093
+Walk inside on a random weekday evening
+and dozens of cardio screens sit completely
+
+40
+00:01:51,113 --> 00:01:51,733
+dark.
+
+41
+00:01:51,753 --> 00:01:55,913
+Back in 2014, NPR's Planet Money visited
+a club juggling roughly 6,500 members
+
+42
+00:01:55,933 --> 00:01:58,813
+inside a floor sized for
+around 300 people at once.
+
+43
+00:01:59,393 --> 00:02:01,493
+That's journalism rather
+than an SEC filing line,
+
+44
+00:02:01,693 --> 00:02:04,033
+yet it captures the exact
+same physical ceiling.
+
+45
+00:02:04,453 --> 00:02:06,273
+Heavy daily lifters
+shatter that balance fast.
+
+46
+00:02:07,133 --> 00:02:09,813
+Historically, Planet Fitness stripped out
+Olympic barbells and heavy free weights,
+
+47
+00:02:09,833 --> 00:02:12,433
+famously mounting a wall siren
+to discourage loud lifting.
+
+48
+00:02:12,953 --> 00:02:16,193
+That choice flips classic flat-fee
+economics completely upside down.
+
+49
+00:02:16,413 --> 00:02:18,613
+An unlimited buffet suffers
+from adverse selection,
+
+50
+00:02:19,073 --> 00:02:22,093
+because heavy eaters pile expensive beef
+onto their plates and bleed the kitchen
+
+51
+00:02:22,113 --> 00:02:22,953
+dry.
+
+52
+00:02:22,973 --> 00:02:25,113
+Planet Fitness engineers
+positive selection instead.
+
+53
+00:02:25,553 --> 00:02:28,033
+Casual members who rarely show
+up keep paying steady dues,
+
+54
+00:02:28,453 --> 00:02:31,753
+while your occasional jog costs the owner
+almost nothing in electricity or wear.
+
+55
+00:02:32,053 --> 00:02:33,373
+Empty machines aren't an accident.
+
+56
+00:02:33,773 --> 00:02:35,233
+They keep the whole club profitable.
+
+57
+00:02:36,766 --> 00:02:40,286
+Why do millions of sensible adults
+keep funding gyms they barely touch?
+
+58
+00:02:40,306 --> 00:02:44,806
+Economists Stefano DellaVigna and Ulrike
+Malmendier measured that exact gap in a
+
+59
+00:02:44,826 --> 00:02:45,826
+landmark 2006
+
+60
+00:02:45,966 --> 00:02:47,246
+American Economic Review study.
+
+61
+00:02:47,626 --> 00:02:52,306
+They tracked 7,752 health-club members
+across several years of swipe logs and
+
+62
+00:02:52,326 --> 00:02:53,226
+billing records.
+
+63
+00:02:53,246 --> 00:02:56,326
+When surveyed upfront, people signing
+monthly contracts predicted they'd work out
+
+64
+00:02:56,346 --> 00:02:57,826
+nearly ten times a month.
+
+65
+00:02:58,206 --> 00:02:59,586
+Reality hit much harder.
+
+66
+00:03:00,086 --> 00:03:02,706
+Those monthly members showed up less
+than half as often as they predicted,
+
+67
+00:03:03,126 --> 00:03:06,766
+paying over $17 per workout when
+a casual pass cost far less.
+
+68
+00:03:07,186 --> 00:03:10,146
+Roughly 80% would have saved real
+money simply paying per trip.
+
+69
+00:03:10,466 --> 00:03:13,366
+Worse still for your wallet, inertia
+takes over once your workouts stop.
+
+70
+00:03:13,706 --> 00:03:17,206
+Inactive members waited an average of
+2.3 months after their final visit before
+
+71
+00:03:17,226 --> 00:03:17,846
+canceling.
+
+72
+00:03:17,866 --> 00:03:20,226
+You don't sign up for who you
+are on a tired Tuesday night.
+
+73
+00:03:20,486 --> 00:03:23,586
+You sign up for the disciplined athlete
+you hope to become next Monday morning.
+
+74
+00:03:23,926 --> 00:03:26,046
+Then canceling feels like
+admitting personal defeat,
+
+75
+00:03:26,486 --> 00:03:29,966
+so you let the charge slide another
+billing cycle while promising yourself next week
+
+76
+00:03:29,986 --> 00:03:30,446
+will be different.
+
+77
+00:03:30,466 --> 00:03:34,266
+Most people stop right there and assume
+Planet Fitness survives purely on forgotten
+
+78
+00:03:34,286 --> 00:03:35,286
+bargain plans.
+
+79
+00:03:35,346 --> 00:03:39,166
+Open the audited annual Form 10-K,
+however, and that tidy story falls apart fast.
+
+80
+00:03:39,526 --> 00:03:41,886
+Most customers aren't even
+paying the entry Classic tier.
+
+81
+00:03:42,286 --> 00:03:46,346
+Instead, 66.5% of members
+upgrade to the $24.99 Black Card,
+
+82
+00:03:46,606 --> 00:03:50,826
+lifting average monthly dues to $19.51
+before the annual fee even hits.
+
+83
+00:03:51,246 --> 00:03:53,926
+Even more important, corporate barely
+wants your credit card on file.
+
+84
+00:03:55,599 --> 00:03:57,739
+Look closely at how Planet
+Fitness pulls your money.
+
+85
+00:03:58,039 --> 00:04:00,619
+Roughly 87% of system-wide
+payments, and 92%
+
+86
+00:04:01,319 --> 00:04:03,139
+at corporate clubs, bypass
+credit cards entirely.
+
+87
+00:04:04,019 --> 00:04:07,619
+Instead, dues draft straight from your
+checking account via ACH around mid-month.
+
+88
+00:04:07,639 --> 00:04:10,579
+Your debit card expires every few
+years, so streaming subscriptions break
+
+89
+00:04:10,599 --> 00:04:12,639
+automatically whenever fresh
+plastic arrives in the mail.
+
+90
+00:04:12,959 --> 00:04:14,259
+Your bank routing number stays put.
+
+91
+00:04:14,619 --> 00:04:16,099
+The Form 10-K states the benefit bluntly.
+
+92
+00:04:16,619 --> 00:04:18,559
+Checking accounts expire
+far less often than cards,
+
+93
+00:04:18,979 --> 00:04:21,039
+and direct bank drafts reduce
+subjective payment disputes.
+
+94
+00:04:21,619 --> 00:04:24,739
+That silent plumbing keeps recurring cash
+flowing with far less involuntary churn
+
+95
+00:04:24,759 --> 00:04:25,759
+than card-based apps.
+
+96
+00:04:26,039 --> 00:04:27,739
+Yet direct bank billing
+is only the foundation.
+
+97
+00:04:28,319 --> 00:04:30,599
+Most viewers picture Planet Fitness
+corporate paying suburban rent,
+
+98
+00:04:30,819 --> 00:04:33,299
+utility bills, and front-desk
+payroll across its entire network.
+
+99
+00:04:33,739 --> 00:04:34,479
+It doesn't.
+
+100
+00:04:34,499 --> 00:04:38,739
+Of its 2,896 clubs at year-end, outside
+franchisees owned and funded 2,604
+
+101
+00:04:38,759 --> 00:04:39,759
+locations.
+
+102
+00:04:39,959 --> 00:04:43,279
+That means 89.9% of the footprint runs
+on somebody else's lease obligations,
+
+103
+00:04:43,299 --> 00:04:44,999
+construction debt, and local labor.
+
+104
+00:04:45,319 --> 00:04:48,499
+Corporate sits cleanly above those
+franchisees like a highway tollbooth.
+
+105
+00:04:48,519 --> 00:04:48,999
+New U.S.
+
+106
+00:04:49,019 --> 00:04:52,459
+franchise contracts hand headquarters a 7%
+royalty straight off gross monthly dues.
+
+107
+00:04:52,479 --> 00:04:54,739
+Headquarters doesn't even wait
+for owners to wire a check,
+
+108
+00:04:54,759 --> 00:04:57,659
+because the billing processor deducts
+corporate's cut automatically before
+
+109
+00:04:57,679 --> 00:04:58,839
+franchisees see their net deposit.
+
+110
+00:04:59,299 --> 00:05:03,279
+In the latest audited year, that Franchise
+segment cleared a 71.9% segment EBITDA
+
+111
+00:05:03,299 --> 00:05:06,959
+margin, jumping to 88.4% once you
+exclude pass-through national ad funds.
+
+112
+00:05:07,519 --> 00:05:09,159
+Headquarters collects the
+toll without mopping a floor.
+
+113
+00:05:10,666 --> 00:05:13,746
+You might assume empty gym floors hurt
+headquarters in one obvious corner:
+
+114
+00:05:14,086 --> 00:05:14,946
+hardware sales.
+
+115
+00:05:14,966 --> 00:05:17,346
+Treadmills that sit unused don't
+burn through motors quickly.
+
+116
+00:05:17,846 --> 00:05:20,246
+So if franchisees keep old
+cardio decks running for decades,
+
+117
+00:05:20,706 --> 00:05:22,146
+equipment orders should dry up.
+
+118
+00:05:22,346 --> 00:05:25,686
+Yet Planet Fitness sealed that loophole
+right inside the franchise contract itself.
+
+119
+00:05:26,106 --> 00:05:28,706
+Under binding franchise terms
+disclosed in the Form 10-K,
+
+120
+00:05:28,726 --> 00:05:32,026
+franchisees must buy official branded
+machines straight through Planet Fitness.
+
+121
+00:05:32,526 --> 00:05:34,326
+That isn't merely an
+opening-day expense, however.
+
+122
+00:05:34,706 --> 00:05:38,326
+Contracts require club owners to replace
+cardio and strength gear roughly every five
+
+123
+00:05:38,346 --> 00:05:42,166
+to nine years based on club volume,
+followed by a full remodel in year twelve.
+
+124
+00:05:42,186 --> 00:05:45,026
+Even when your local gym sits
+half empty on a quiet weeknight,
+
+125
+00:05:45,046 --> 00:05:46,746
+the replacement calendar
+never stops ticking.
+
+126
+00:05:47,126 --> 00:05:49,906
+That mandate turns heavy steel
+into dependable recurring revenue.
+
+127
+00:05:50,146 --> 00:05:54,806
+In the latest audited year, the Equipment
+segment brought in $310.1 million in sales
+
+128
+00:05:54,826 --> 00:05:57,006
+at a 31.2% gross margin.
+
+129
+00:05:57,306 --> 00:06:00,406
+Most hardware makers dread downturns
+because buyers nurse old machines along.
+
+130
+00:06:00,846 --> 00:06:03,126
+Planet Fitness doesn't have to
+guess when customers will reorder.
+
+131
+00:06:03,586 --> 00:06:05,906
+Look beneath the headline total,
+and the leverage gets even sharper.
+
+132
+00:06:06,386 --> 00:06:11,426
+Mandatory refreshes at existing clubs
+drove $47.4 million of the segment's $54
+
+133
+00:06:11,446 --> 00:06:12,526
+million revenue jump.
+
+134
+00:06:13,026 --> 00:06:16,546
+Nearly nine out of every ten dollars of
+new hardware growth came from current owners
+
+135
+00:06:16,566 --> 00:06:18,526
+replacing machines right
+on corporate's schedule.
+
+136
+00:06:20,133 --> 00:06:22,093
+To appreciate how efficient
+this machine really is,
+
+137
+00:06:22,253 --> 00:06:25,073
+place Planet Fitness beside a
+luxury gym built for daily regulars.
+
+138
+00:06:25,373 --> 00:06:26,522
+Pull the Life Time Form 10-K.
+
+139
+00:06:26,542 --> 00:06:30,573
+Life Time runs sprawling athletic resorts
+averaging over 95,000 square feet each.
+
+140
+00:06:30,953 --> 00:06:33,533
+Unlike Planet Fitness, its members
+actually live inside the building.
+
+141
+00:06:33,973 --> 00:06:37,493
+The average membership pays
+$3,531 a year for resort pools,
+
+142
+00:06:37,773 --> 00:06:38,773
+cafes, and courts.
+
+143
+00:06:38,853 --> 00:06:42,013
+On top-line sales, Life Time looks massive
+and brings in more than double the annual
+
+144
+00:06:42,033 --> 00:06:43,033
+revenue of Planet Fitness.
+
+145
+00:06:43,433 --> 00:06:48,233
+Yet pampering active members demanded
+huge club payrolls and $891.5 million in
+
+146
+00:06:48,253 --> 00:06:49,053
+annual capital spending.
+
+147
+00:06:49,073 --> 00:06:53,893
+So Life Time settled for a 16.1% operating
+margin and posted negative $21 million in
+
+148
+00:06:53,913 --> 00:06:54,713
+free cash flow.
+
+149
+00:06:54,733 --> 00:06:58,153
+Luxury amenities win rave reviews,
+yet heavy real estate eats cash alive.
+
+150
+00:06:58,693 --> 00:07:00,253
+Planet Fitness ran a
+completely different race.
+
+151
+00:07:00,593 --> 00:07:03,993
+With a fraction of the corporate
+headcount, it delivered a 29.8% operating margin
+
+152
+00:07:04,013 --> 00:07:07,393
+and banked $254.8 million
+in positive free cash flow.
+
+153
+00:07:07,773 --> 00:07:11,773
+Meanwhile, boutique franchisor Xponential
+Fitness lagged far behind at a 6.3% margin
+
+154
+00:07:11,793 --> 00:07:12,793
+and a net loss.
+
+155
+00:07:12,933 --> 00:07:16,373
+High attendance builds prestige, but
+low-use franchise scale mints cash.
+
+156
+00:07:16,763 --> 00:07:19,473
+Because those ACH royalties arrive
+like utility bills every month,
+
+157
+00:07:19,613 --> 00:07:21,493
+Planet Fitness takes its
+balance sheet even further.
+
+158
+00:07:21,933 --> 00:07:26,193
+Note ten of the Form 10-K discloses $2.51
+billion in securitized debt collateralized
+
+159
+00:07:26,213 --> 00:07:28,473
+directly by its franchise
+agreements and royalty cash flows.
+
+160
+00:07:28,793 --> 00:07:31,553
+Management borrowed against future member
+drafts to fund aggressive stock buybacks,
+
+161
+00:07:31,773 --> 00:07:34,952
+pushing book equity down
+to negative $482.8 million.
+
+162
+00:07:34,972 --> 00:07:37,693
+Bond markets treat your sleepy gym
+debit like an electric utility.
+
+163
+00:07:39,333 --> 00:07:43,053
+For years, critics argued one legal shift
+would finally break this entire model:
+
+164
+00:07:43,273 --> 00:07:44,853
+making cancellations effortless.
+
+165
+00:07:45,293 --> 00:07:48,873
+Back in October 2024, the Federal Trade
+Commission finalized its federal click to
+
+166
+00:07:48,893 --> 00:07:49,833
+cancel rule.
+
+167
+00:07:49,853 --> 00:07:53,073
+Plenty of analysts braced for a mass
+wave of sleeping members hitting exit
+
+168
+00:07:53,093 --> 00:07:54,013
+overnight.
+
+169
+00:07:54,033 --> 00:07:56,653
+Instead, two surprising
+twists landed back to back.
+
+170
+00:07:57,013 --> 00:07:58,013
+First, in July 2025,
+
+171
+00:07:58,553 --> 00:08:02,233
+a federal appeals court vacated that
+FTC rule in full on procedural grounds.
+
+172
+00:08:02,713 --> 00:08:05,333
+So today, no federal click to
+cancel mandate stands in effect,
+
+173
+00:08:05,573 --> 00:08:07,893
+even though states like California
+enforce strict local laws.
+
+174
+00:08:08,503 --> 00:08:11,633
+Regulatory headlines grabbed attention,
+yet the real test still came from the
+
+175
+00:08:11,653 --> 00:08:12,633
+company itself.
+
+176
+00:08:12,653 --> 00:08:15,893
+Second, Planet Fitness had already rolled
+out nationwide online cancellation that
+
+177
+00:08:15,913 --> 00:08:16,773
+May anyway.
+
+178
+00:08:16,793 --> 00:08:17,793
+Did the member base collapse?
+
+179
+00:08:18,293 --> 00:08:18,733
+Not even close.
+
+180
+00:08:18,753 --> 00:08:21,333
+Same-club sales growth
+cooled as price hikes lapped,
+
+181
+00:08:21,353 --> 00:08:25,893
+yet total memberships still climbed from
+20.8 million at year-end to 21.5 million by
+
+182
+00:08:25,913 --> 00:08:26,913
+September 2026.
+
+183
+00:08:27,433 --> 00:08:29,413
+Even with a cancel button sitting
+right inside your browser,
+
+184
+00:08:29,913 --> 00:08:32,093
+optimism and habit hold surprisingly firm.
+
+185
+00:08:32,493 --> 00:08:35,673
+Inside its own Form 10-K, management
+notes it doesn't even rely on membership
+
+186
+00:08:35,693 --> 00:08:37,153
+attrition as an operating metric.
+
+187
+00:08:37,443 --> 00:08:40,833
+Yet Planet Fitness isn't the only suburban
+brand betting its survival on flat-fee
+
+188
+00:08:40,853 --> 00:08:41,713
+psychology.
+
+189
+00:08:41,733 --> 00:08:43,653
+One storefront down in
+that exact same strip mall,
+
+190
+00:08:43,753 --> 00:08:47,393
+America's unlimited buffets tried
+promising endless access for one low price too.
+
+191
+00:08:47,733 --> 00:08:51,593
+Yet the exact flip side of this equation
+pushed major buffet chains straight into
+
+192
+00:08:51,613 --> 00:08:52,613
+bankruptcy.

@@ -1,0 +1,1808 @@
+{
+  "episode": "ep35",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep35Short1Vertical",
+      "title": "Why Your Planet Fitness Averages 7,182 Members and Empty Treadmills",
+      "voSrc": "audio/ep35/vertical/ep35_short1_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "voDurationSec": 51.468,
+      "wpm": 179.6,
+      "durationFrames": 1567,
+      "durationSec": 52.233,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.32,
+      "maxBeatSec": 23.0,
+      "pauseWindowsSec": [
+        [
+          22.86,
+          23.38
+        ],
+        [
+          45.8,
+          46.3
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 270,
+          "durationFrames": 270,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 90
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 90,
+              "durationFrames": 97
+            },
+            {
+              "id": "b01_hook_s03",
+              "startFrame": 187,
+              "durationFrames": 83
+            }
+          ]
+        },
+        {
+          "id": "b02_bath_mat_math",
+          "role": "bath_mat_math",
+          "startFrame": 270,
+          "endFrame": 707,
+          "durationFrames": 437,
+          "subBeats": [
+            {
+              "id": "b02_bath_mat_math_s01",
+              "startFrame": 0,
+              "durationFrames": 89
+            },
+            {
+              "id": "b02_bath_mat_math_s02",
+              "startFrame": 89,
+              "durationFrames": 86
+            },
+            {
+              "id": "b02_bath_mat_math_s03",
+              "startFrame": 175,
+              "durationFrames": 96
+            },
+            {
+              "id": "b02_bath_mat_math_s04",
+              "startFrame": 271,
+              "durationFrames": 88
+            },
+            {
+              "id": "b02_bath_mat_math_s05",
+              "startFrame": 359,
+              "durationFrames": 78
+            }
+          ]
+        },
+        {
+          "id": "b03_paying_not_to_go",
+          "role": "paying_not_to_go",
+          "startFrame": 707,
+          "endFrame": 1397,
+          "durationFrames": 690,
+          "subBeats": [
+            {
+              "id": "b03_paying_not_to_go_s01",
+              "startFrame": 0,
+              "durationFrames": 109
+            },
+            {
+              "id": "b03_paying_not_to_go_s02",
+              "startFrame": 109,
+              "durationFrames": 80
+            },
+            {
+              "id": "b03_paying_not_to_go_s03",
+              "startFrame": 189,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_paying_not_to_go_s04",
+              "startFrame": 264,
+              "durationFrames": 110
+            },
+            {
+              "id": "b03_paying_not_to_go_s05",
+              "startFrame": 374,
+              "durationFrames": 76
+            },
+            {
+              "id": "b03_paying_not_to_go_s06",
+              "startFrame": 450,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_paying_not_to_go_s07",
+              "startFrame": 525,
+              "durationFrames": 79
+            },
+            {
+              "id": "b03_paying_not_to_go_s08",
+              "startFrame": 604,
+              "durationFrames": 86
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_turn",
+          "role": "loop_turn",
+          "startFrame": 1397,
+          "endFrame": 1567,
+          "durationFrames": 170,
+          "subBeats": [
+            {
+              "id": "b04_loop_turn_s01",
+              "startFrame": 0,
+              "durationFrames": 85
+            },
+            {
+              "id": "b04_loop_turn_s02",
+              "startFrame": 85,
+              "durationFrames": 85
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Your",
+          "startSec": 0.0,
+          "endSec": 0.08
+        },
+        {
+          "word": "local",
+          "startSec": 0.08,
+          "endSec": 0.32
+        },
+        {
+          "word": "Planet",
+          "startSec": 0.32,
+          "endSec": 0.62
+        },
+        {
+          "word": "Fitness",
+          "startSec": 0.62,
+          "endSec": 0.88
+        },
+        {
+          "word": "charges",
+          "startSec": 0.88,
+          "endSec": 1.32
+        },
+        {
+          "word": "an",
+          "startSec": 1.32,
+          "endSec": 1.56
+        },
+        {
+          "word": "average",
+          "startSec": 1.56,
+          "endSec": 1.78
+        },
+        {
+          "word": "of",
+          "startSec": 1.78,
+          "endSec": 2.0
+        },
+        {
+          "word": "7,182",
+          "startSec": 2.0,
+          "endSec": 3.36
+        },
+        {
+          "word": "paying",
+          "startSec": 3.36,
+          "endSec": 4.34
+        },
+        {
+          "word": "members",
+          "startSec": 4.34,
+          "endSec": 4.76
+        },
+        {
+          "word": "for",
+          "startSec": 4.76,
+          "endSec": 5.1
+        },
+        {
+          "word": "one",
+          "startSec": 5.1,
+          "endSec": 5.42
+        },
+        {
+          "word": "suburban",
+          "startSec": 5.42,
+          "endSec": 5.8
+        },
+        {
+          "word": "floor,",
+          "startSec": 5.8,
+          "endSec": 6.22
+        },
+        {
+          "word": "yet",
+          "startSec": 6.54,
+          "endSec": 6.7
+        },
+        {
+          "word": "you",
+          "startSec": 6.7,
+          "endSec": 6.94
+        },
+        {
+          "word": "still",
+          "startSec": 6.94,
+          "endSec": 7.22
+        },
+        {
+          "word": "never",
+          "startSec": 7.22,
+          "endSec": 7.48
+        },
+        {
+          "word": "wait",
+          "startSec": 7.48,
+          "endSec": 7.8
+        },
+        {
+          "word": "for",
+          "startSec": 7.8,
+          "endSec": 8.08
+        },
+        {
+          "word": "a",
+          "startSec": 8.08,
+          "endSec": 8.18
+        },
+        {
+          "word": "treadmill.",
+          "startSec": 8.18,
+          "endSec": 8.38
+        },
+        {
+          "word": "Open",
+          "startSec": 9.0,
+          "endSec": 9.04
+        },
+        {
+          "word": "the",
+          "startSec": 9.0,
+          "endSec": 9.14
+        },
+        {
+          "word": "audited",
+          "startSec": 9.14,
+          "endSec": 9.5
+        },
+        {
+          "word": "annual",
+          "startSec": 9.5,
+          "endSec": 9.84
+        },
+        {
+          "word": "SEC",
+          "startSec": 9.84,
+          "endSec": 10.16
+        },
+        {
+          "word": "filing",
+          "startSec": 10.16,
+          "endSec": 10.62
+        },
+        {
+          "word": "and",
+          "startSec": 10.62,
+          "endSec": 10.86
+        },
+        {
+          "word": "check",
+          "startSec": 10.86,
+          "endSec": 11.02
+        },
+        {
+          "word": "the",
+          "startSec": 11.02,
+          "endSec": 11.18
+        },
+        {
+          "word": "geometry",
+          "startSec": 11.18,
+          "endSec": 11.5
+        },
+        {
+          "word": "yourself.",
+          "startSec": 11.5,
+          "endSec": 11.96
+        },
+        {
+          "word": "Across",
+          "startSec": 12.38,
+          "endSec": 12.48
+        },
+        {
+          "word": "thousands",
+          "startSec": 12.48,
+          "endSec": 13.1
+        },
+        {
+          "word": "of",
+          "startSec": 13.1,
+          "endSec": 13.32
+        },
+        {
+          "word": "clubs,",
+          "startSec": 13.32,
+          "endSec": 13.56
+        },
+        {
+          "word": "a",
+          "startSec": 13.8,
+          "endSec": 13.84
+        },
+        {
+          "word": "standard",
+          "startSec": 13.82,
+          "endSec": 14.08
+        },
+        {
+          "word": "floor",
+          "startSec": 14.08,
+          "endSec": 14.36
+        },
+        {
+          "word": "spans",
+          "startSec": 14.36,
+          "endSec": 14.6
+        },
+        {
+          "word": "20,000",
+          "startSec": 14.6,
+          "endSec": 15.6
+        },
+        {
+          "word": "square",
+          "startSec": 15.6,
+          "endSec": 15.78
+        },
+        {
+          "word": "feet.",
+          "startSec": 15.78,
+          "endSec": 16.06
+        },
+        {
+          "word": "If",
+          "startSec": 16.38,
+          "endSec": 16.52
+        },
+        {
+          "word": "every",
+          "startSec": 16.52,
+          "endSec": 16.76
+        },
+        {
+          "word": "member",
+          "startSec": 16.76,
+          "endSec": 17.16
+        },
+        {
+          "word": "walked",
+          "startSec": 17.16,
+          "endSec": 17.44
+        },
+        {
+          "word": "inside",
+          "startSec": 17.44,
+          "endSec": 17.8
+        },
+        {
+          "word": "tonight,",
+          "startSec": 17.8,
+          "endSec": 18.02
+        },
+        {
+          "word": "you'd",
+          "startSec": 18.44,
+          "endSec": 18.6
+        },
+        {
+          "word": "get",
+          "startSec": 18.6,
+          "endSec": 18.72
+        },
+        {
+          "word": "just",
+          "startSec": 18.72,
+          "endSec": 18.98
+        },
+        {
+          "word": "2.78",
+          "startSec": 18.98,
+          "endSec": 19.86
+        },
+        {
+          "word": "square",
+          "startSec": 19.86,
+          "endSec": 20.24
+        },
+        {
+          "word": "feet",
+          "startSec": 20.24,
+          "endSec": 20.64
+        },
+        {
+          "word": "of",
+          "startSec": 20.64,
+          "endSec": 20.78
+        },
+        {
+          "word": "carpet.",
+          "startSec": 20.78,
+          "endSec": 20.96
+        },
+        {
+          "word": "That's",
+          "startSec": 21.42,
+          "endSec": 21.56
+        },
+        {
+          "word": "smaller",
+          "startSec": 21.56,
+          "endSec": 21.76
+        },
+        {
+          "word": "than",
+          "startSec": 21.76,
+          "endSec": 22.02
+        },
+        {
+          "word": "a",
+          "startSec": 22.02,
+          "endSec": 22.1
+        },
+        {
+          "word": "bath",
+          "startSec": 22.1,
+          "endSec": 22.4
+        },
+        {
+          "word": "mat.",
+          "startSec": 22.4,
+          "endSec": 22.66
+        },
+        {
+          "word": "Luxury",
+          "startSec": 23.58,
+          "endSec": 23.84
+        },
+        {
+          "word": "gyms",
+          "startSec": 23.84,
+          "endSec": 24.0
+        },
+        {
+          "word": "need",
+          "startSec": 24.0,
+          "endSec": 24.36
+        },
+        {
+          "word": "daily",
+          "startSec": 24.36,
+          "endSec": 24.64
+        },
+        {
+          "word": "regulars",
+          "startSec": 24.64,
+          "endSec": 25.1
+        },
+        {
+          "word": "buying",
+          "startSec": 25.1,
+          "endSec": 25.44
+        },
+        {
+          "word": "classes",
+          "startSec": 25.44,
+          "endSec": 25.76
+        },
+        {
+          "word": "and",
+          "startSec": 25.76,
+          "endSec": 26.22
+        },
+        {
+          "word": "smoothies",
+          "startSec": 26.22,
+          "endSec": 26.64
+        },
+        {
+          "word": "to",
+          "startSec": 26.64,
+          "endSec": 26.82
+        },
+        {
+          "word": "cover",
+          "startSec": 26.82,
+          "endSec": 26.96
+        },
+        {
+          "word": "rent.",
+          "startSec": 26.96,
+          "endSec": 27.2
+        },
+        {
+          "word": "Planet",
+          "startSec": 27.78,
+          "endSec": 27.82
+        },
+        {
+          "word": "Fitness",
+          "startSec": 27.78,
+          "endSec": 28.0
+        },
+        {
+          "word": "flips",
+          "startSec": 28.0,
+          "endSec": 28.46
+        },
+        {
+          "word": "that",
+          "startSec": 28.46,
+          "endSec": 28.74
+        },
+        {
+          "word": "math",
+          "startSec": 28.74,
+          "endSec": 28.92
+        },
+        {
+          "word": "into",
+          "startSec": 28.92,
+          "endSec": 29.22
+        },
+        {
+          "word": "positive",
+          "startSec": 29.22,
+          "endSec": 29.58
+        },
+        {
+          "word": "selection.",
+          "startSec": 29.58,
+          "endSec": 29.88
+        },
+        {
+          "word": "An",
+          "startSec": 29.88,
+          "endSec": 30.44
+        },
+        {
+          "word": "American",
+          "startSec": 30.44,
+          "endSec": 30.64
+        },
+        {
+          "word": "Economic",
+          "startSec": 30.64,
+          "endSec": 31.12
+        },
+        {
+          "word": "Review",
+          "startSec": 31.12,
+          "endSec": 31.38
+        },
+        {
+          "word": "study",
+          "startSec": 31.38,
+          "endSec": 31.68
+        },
+        {
+          "word": "found",
+          "startSec": 31.68,
+          "endSec": 31.98
+        },
+        {
+          "word": "monthly",
+          "startSec": 31.98,
+          "endSec": 32.42
+        },
+        {
+          "word": "gym",
+          "startSec": 32.42,
+          "endSec": 32.7
+        },
+        {
+          "word": "payers",
+          "startSec": 32.7,
+          "endSec": 33.06
+        },
+        {
+          "word": "expect",
+          "startSec": 33.06,
+          "endSec": 33.26
+        },
+        {
+          "word": "frequent",
+          "startSec": 33.26,
+          "endSec": 33.78
+        },
+        {
+          "word": "visits,",
+          "startSec": 33.78,
+          "endSec": 34.1
+        },
+        {
+          "word": "show",
+          "startSec": 34.5,
+          "endSec": 34.72
+        },
+        {
+          "word": "up",
+          "startSec": 34.72,
+          "endSec": 34.86
+        },
+        {
+          "word": "less",
+          "startSec": 34.86,
+          "endSec": 35.16
+        },
+        {
+          "word": "than",
+          "startSec": 35.16,
+          "endSec": 35.36
+        },
+        {
+          "word": "half",
+          "startSec": 35.36,
+          "endSec": 35.64
+        },
+        {
+          "word": "as",
+          "startSec": 35.64,
+          "endSec": 35.84
+        },
+        {
+          "word": "often,",
+          "startSec": 35.84,
+          "endSec": 36.02
+        },
+        {
+          "word": "and",
+          "startSec": 36.52,
+          "endSec": 36.58
+        },
+        {
+          "word": "wait",
+          "startSec": 36.58,
+          "endSec": 36.74
+        },
+        {
+          "word": "months",
+          "startSec": 36.74,
+          "endSec": 36.94
+        },
+        {
+          "word": "to",
+          "startSec": 36.94,
+          "endSec": 37.22
+        },
+        {
+          "word": "cancel",
+          "startSec": 37.22,
+          "endSec": 37.48
+        },
+        {
+          "word": "after",
+          "startSec": 37.48,
+          "endSec": 37.84
+        },
+        {
+          "word": "they",
+          "startSec": 37.84,
+          "endSec": 38.14
+        },
+        {
+          "word": "quit",
+          "startSec": 38.14,
+          "endSec": 38.28
+        },
+        {
+          "word": "going.",
+          "startSec": 38.28,
+          "endSec": 38.56
+        },
+        {
+          "word": "Meanwhile,",
+          "startSec": 39.06,
+          "endSec": 39.1
+        },
+        {
+          "word": "87%",
+          "startSec": 39.36,
+          "endSec": 39.66
+        },
+        {
+          "word": "of",
+          "startSec": 40.28,
+          "endSec": 40.4
+        },
+        {
+          "word": "Planet",
+          "startSec": 40.4,
+          "endSec": 40.6
+        },
+        {
+          "word": "Fitness",
+          "startSec": 40.6,
+          "endSec": 40.96
+        },
+        {
+          "word": "dues",
+          "startSec": 40.96,
+          "endSec": 41.14
+        },
+        {
+          "word": "draft",
+          "startSec": 41.14,
+          "endSec": 41.44
+        },
+        {
+          "word": "straight",
+          "startSec": 41.44,
+          "endSec": 41.84
+        },
+        {
+          "word": "from",
+          "startSec": 41.84,
+          "endSec": 42.04
+        },
+        {
+          "word": "your",
+          "startSec": 42.04,
+          "endSec": 42.14
+        },
+        {
+          "word": "checking",
+          "startSec": 42.14,
+          "endSec": 42.32
+        },
+        {
+          "word": "account",
+          "startSec": 42.32,
+          "endSec": 42.74
+        },
+        {
+          "word": "via",
+          "startSec": 42.74,
+          "endSec": 42.88
+        },
+        {
+          "word": "ACH",
+          "startSec": 42.88,
+          "endSec": 43.72
+        },
+        {
+          "word": "so",
+          "startSec": 43.72,
+          "endSec": 43.96
+        },
+        {
+          "word": "expired",
+          "startSec": 43.96,
+          "endSec": 44.14
+        },
+        {
+          "word": "cards",
+          "startSec": 44.14,
+          "endSec": 44.46
+        },
+        {
+          "word": "never",
+          "startSec": 44.46,
+          "endSec": 45.0
+        },
+        {
+          "word": "break",
+          "startSec": 45.0,
+          "endSec": 45.28
+        },
+        {
+          "word": "the",
+          "startSec": 45.28,
+          "endSec": 45.4
+        },
+        {
+          "word": "streak.",
+          "startSec": 45.4,
+          "endSec": 45.54
+        },
+        {
+          "word": "Every",
+          "startSec": 46.56,
+          "endSec": 46.64
+        },
+        {
+          "word": "member",
+          "startSec": 46.64,
+          "endSec": 46.88
+        },
+        {
+          "word": "who",
+          "startSec": 46.88,
+          "endSec": 47.04
+        },
+        {
+          "word": "stays",
+          "startSec": 47.04,
+          "endSec": 47.2
+        },
+        {
+          "word": "home",
+          "startSec": 47.2,
+          "endSec": 47.44
+        },
+        {
+          "word": "keeps",
+          "startSec": 47.44,
+          "endSec": 47.7
+        },
+        {
+          "word": "machine",
+          "startSec": 47.7,
+          "endSec": 48.02
+        },
+        {
+          "word": "wear",
+          "startSec": 48.02,
+          "endSec": 48.3
+        },
+        {
+          "word": "near",
+          "startSec": 48.3,
+          "endSec": 48.56
+        },
+        {
+          "word": "zero",
+          "startSec": 48.56,
+          "endSec": 49.02
+        },
+        {
+          "word": "while",
+          "startSec": 49.02,
+          "endSec": 49.44
+        },
+        {
+          "word": "funding",
+          "startSec": 49.44,
+          "endSec": 49.8
+        },
+        {
+          "word": "empty",
+          "startSec": 49.8,
+          "endSec": 50.08
+        },
+        {
+          "word": "rooms,",
+          "startSec": 50.08,
+          "endSec": 50.42
+        },
+        {
+          "word": "which",
+          "startSec": 50.9,
+          "endSec": 50.94
+        },
+        {
+          "word": "is",
+          "startSec": 50.94,
+          "endSec": 51.04
+        },
+        {
+          "word": "why",
+          "startSec": 51.04,
+          "endSec": 51.16
+        }
+      ]
+    },
+    {
+      "id": "short2",
+      "compId": "Ep35Short2Vertical",
+      "title": "The Real 71.9% Franchise Engine Inside Planet Fitness",
+      "voSrc": "audio/ep35/vertical/ep35_short2_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "voDurationSec": 50.164,
+      "wpm": 179.5,
+      "durationFrames": 1528,
+      "durationSec": 50.933,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.32,
+      "maxBeatSec": 18.53,
+      "pauseWindowsSec": [
+        [
+          25.27,
+          25.79
+        ],
+        [
+          43.83,
+          44.33
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 283,
+          "durationFrames": 283,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 94
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 94,
+              "durationFrames": 95
+            },
+            {
+              "id": "b01_hook_s03",
+              "startFrame": 189,
+              "durationFrames": 94
+            }
+          ]
+        },
+        {
+          "id": "b02_franchise_tollbooth",
+          "role": "franchise_tollbooth",
+          "startFrame": 283,
+          "endFrame": 781,
+          "durationFrames": 498,
+          "subBeats": [
+            {
+              "id": "b02_franchise_tollbooth_s01",
+              "startFrame": 0,
+              "durationFrames": 80
+            },
+            {
+              "id": "b02_franchise_tollbooth_s02",
+              "startFrame": 80,
+              "durationFrames": 76
+            },
+            {
+              "id": "b02_franchise_tollbooth_s03",
+              "startFrame": 156,
+              "durationFrames": 96
+            },
+            {
+              "id": "b02_franchise_tollbooth_s04",
+              "startFrame": 252,
+              "durationFrames": 80
+            },
+            {
+              "id": "b02_franchise_tollbooth_s05",
+              "startFrame": 332,
+              "durationFrames": 83
+            },
+            {
+              "id": "b02_franchise_tollbooth_s06",
+              "startFrame": 415,
+              "durationFrames": 83
+            }
+          ]
+        },
+        {
+          "id": "b03_mandatory_reequip",
+          "role": "mandatory_reequip",
+          "startFrame": 781,
+          "endFrame": 1337,
+          "durationFrames": 556,
+          "subBeats": [
+            {
+              "id": "b03_mandatory_reequip_s01",
+              "startFrame": 0,
+              "durationFrames": 87
+            },
+            {
+              "id": "b03_mandatory_reequip_s02",
+              "startFrame": 87,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_mandatory_reequip_s03",
+              "startFrame": 162,
+              "durationFrames": 76
+            },
+            {
+              "id": "b03_mandatory_reequip_s04",
+              "startFrame": 238,
+              "durationFrames": 80
+            },
+            {
+              "id": "b03_mandatory_reequip_s05",
+              "startFrame": 318,
+              "durationFrames": 79
+            },
+            {
+              "id": "b03_mandatory_reequip_s06",
+              "startFrame": 397,
+              "durationFrames": 80
+            },
+            {
+              "id": "b03_mandatory_reequip_s07",
+              "startFrame": 477,
+              "durationFrames": 79
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_turn",
+          "role": "loop_turn",
+          "startFrame": 1337,
+          "endFrame": 1528,
+          "durationFrames": 191,
+          "subBeats": [
+            {
+              "id": "b04_loop_turn_s01",
+              "startFrame": 0,
+              "durationFrames": 96
+            },
+            {
+              "id": "b04_loop_turn_s02",
+              "startFrame": 96,
+              "durationFrames": 95
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "You",
+          "startSec": 0.0,
+          "endSec": 0.08
+        },
+        {
+          "word": "think",
+          "startSec": 0.08,
+          "endSec": 0.26
+        },
+        {
+          "word": "your",
+          "startSec": 0.26,
+          "endSec": 0.42
+        },
+        {
+          "word": "$15",
+          "startSec": 0.42,
+          "endSec": 0.82
+        },
+        {
+          "word": "monthly",
+          "startSec": 0.82,
+          "endSec": 1.18
+        },
+        {
+          "word": "fee",
+          "startSec": 1.18,
+          "endSec": 1.5
+        },
+        {
+          "word": "pays",
+          "startSec": 1.5,
+          "endSec": 1.96
+        },
+        {
+          "word": "Planet",
+          "startSec": 1.96,
+          "endSec": 2.24
+        },
+        {
+          "word": "Fitness,",
+          "startSec": 2.24,
+          "endSec": 2.44
+        },
+        {
+          "word": "yet",
+          "startSec": 2.88,
+          "endSec": 3.0
+        },
+        {
+          "word": "its",
+          "startSec": 3.0,
+          "endSec": 3.14
+        },
+        {
+          "word": "franchise",
+          "startSec": 3.14,
+          "endSec": 3.36
+        },
+        {
+          "word": "segment",
+          "startSec": 3.36,
+          "endSec": 3.82
+        },
+        {
+          "word": "clears",
+          "startSec": 3.82,
+          "endSec": 4.08
+        },
+        {
+          "word": "a",
+          "startSec": 4.08,
+          "endSec": 4.32
+        },
+        {
+          "word": "71.9%",
+          "startSec": 4.32,
+          "endSec": 4.887
+        },
+        {
+          "word": "EBITDA",
+          "startSec": 4.887,
+          "endSec": 6.4
+        },
+        {
+          "word": "margin",
+          "startSec": 6.4,
+          "endSec": 6.68
+        },
+        {
+          "word": "without",
+          "startSec": 6.68,
+          "endSec": 7.14
+        },
+        {
+          "word": "running",
+          "startSec": 7.14,
+          "endSec": 7.56
+        },
+        {
+          "word": "nearly",
+          "startSec": 7.56,
+          "endSec": 7.74
+        },
+        {
+          "word": "90%",
+          "startSec": 7.74,
+          "endSec": 8.2
+        },
+        {
+          "word": "of",
+          "startSec": 8.5,
+          "endSec": 8.64
+        },
+        {
+          "word": "its",
+          "startSec": 8.64,
+          "endSec": 8.72
+        },
+        {
+          "word": "clubs.",
+          "startSec": 8.72,
+          "endSec": 8.9
+        },
+        {
+          "word": "Most",
+          "startSec": 9.44,
+          "endSec": 9.52
+        },
+        {
+          "word": "people",
+          "startSec": 9.52,
+          "endSec": 9.64
+        },
+        {
+          "word": "picture",
+          "startSec": 9.64,
+          "endSec": 9.96
+        },
+        {
+          "word": "corporate",
+          "startSec": 9.96,
+          "endSec": 10.22
+        },
+        {
+          "word": "paying",
+          "startSec": 10.22,
+          "endSec": 10.54
+        },
+        {
+          "word": "suburban",
+          "startSec": 10.54,
+          "endSec": 10.76
+        },
+        {
+          "word": "rent",
+          "startSec": 10.76,
+          "endSec": 11.24
+        },
+        {
+          "word": "and",
+          "startSec": 11.24,
+          "endSec": 11.52
+        },
+        {
+          "word": "front-desk",
+          "startSec": 11.52,
+          "endSec": 11.88
+        },
+        {
+          "word": "payroll.",
+          "startSec": 11.88,
+          "endSec": 12.1
+        },
+        {
+          "word": "Check",
+          "startSec": 12.64,
+          "endSec": 12.68
+        },
+        {
+          "word": "the",
+          "startSec": 12.68,
+          "endSec": 12.84
+        },
+        {
+          "word": "audited",
+          "startSec": 12.84,
+          "endSec": 13.28
+        },
+        {
+          "word": "annual",
+          "startSec": 13.28,
+          "endSec": 13.6
+        },
+        {
+          "word": "SEC",
+          "startSec": 13.6,
+          "endSec": 13.92
+        },
+        {
+          "word": "filing",
+          "startSec": 13.92,
+          "endSec": 14.3
+        },
+        {
+          "word": "instead.",
+          "startSec": 14.3,
+          "endSec": 14.64
+        },
+        {
+          "word": "Outside",
+          "startSec": 15.06,
+          "endSec": 15.28
+        },
+        {
+          "word": "franchisees",
+          "startSec": 15.28,
+          "endSec": 16.0
+        },
+        {
+          "word": "own",
+          "startSec": 16.0,
+          "endSec": 16.3
+        },
+        {
+          "word": "nearly",
+          "startSec": 16.3,
+          "endSec": 16.46
+        },
+        {
+          "word": "nine",
+          "startSec": 16.46,
+          "endSec": 16.88
+        },
+        {
+          "word": "out",
+          "startSec": 16.88,
+          "endSec": 17.12
+        },
+        {
+          "word": "of",
+          "startSec": 17.12,
+          "endSec": 17.22
+        },
+        {
+          "word": "every",
+          "startSec": 17.22,
+          "endSec": 17.36
+        },
+        {
+          "word": "ten",
+          "startSec": 17.36,
+          "endSec": 17.56
+        },
+        {
+          "word": "clubs.",
+          "startSec": 17.56,
+          "endSec": 17.84
+        },
+        {
+          "word": "Headquarters",
+          "startSec": 18.36,
+          "endSec": 18.44
+        },
+        {
+          "word": "simply",
+          "startSec": 18.44,
+          "endSec": 18.86
+        },
+        {
+          "word": "collects",
+          "startSec": 18.86,
+          "endSec": 19.2
+        },
+        {
+          "word": "up",
+          "startSec": 19.2,
+          "endSec": 19.46
+        },
+        {
+          "word": "to",
+          "startSec": 19.46,
+          "endSec": 19.56
+        },
+        {
+          "word": "a",
+          "startSec": 19.56,
+          "endSec": 19.68
+        },
+        {
+          "word": "7%",
+          "startSec": 19.68,
+          "endSec": 19.94
+        },
+        {
+          "word": "royalty",
+          "startSec": 20.24,
+          "endSec": 20.56
+        },
+        {
+          "word": "deducted",
+          "startSec": 21.0,
+          "endSec": 21.04
+        },
+        {
+          "word": "automatically",
+          "startSec": 21.04,
+          "endSec": 21.74
+        },
+        {
+          "word": "by",
+          "startSec": 21.74,
+          "endSec": 22.18
+        },
+        {
+          "word": "the",
+          "startSec": 22.18,
+          "endSec": 22.26
+        },
+        {
+          "word": "billing",
+          "startSec": 22.26,
+          "endSec": 22.42
+        },
+        {
+          "word": "processor",
+          "startSec": 22.42,
+          "endSec": 22.76
+        },
+        {
+          "word": "before",
+          "startSec": 22.76,
+          "endSec": 23.38
+        },
+        {
+          "word": "franchise",
+          "startSec": 23.38,
+          "endSec": 23.72
+        },
+        {
+          "word": "owners",
+          "startSec": 23.72,
+          "endSec": 24.06
+        },
+        {
+          "word": "even",
+          "startSec": 24.06,
+          "endSec": 24.32
+        },
+        {
+          "word": "see",
+          "startSec": 24.32,
+          "endSec": 24.62
+        },
+        {
+          "word": "their",
+          "startSec": 24.62,
+          "endSec": 24.78
+        },
+        {
+          "word": "cash.",
+          "startSec": 24.78,
+          "endSec": 25.04
+        },
+        {
+          "word": "Better",
+          "startSec": 26.02,
+          "endSec": 26.1
+        },
+        {
+          "word": "yet,",
+          "startSec": 26.1,
+          "endSec": 26.32
+        },
+        {
+          "word": "corporate",
+          "startSec": 26.48,
+          "endSec": 26.66
+        },
+        {
+          "word": "turned",
+          "startSec": 26.66,
+          "endSec": 26.94
+        },
+        {
+          "word": "unused",
+          "startSec": 26.94,
+          "endSec": 27.24
+        },
+        {
+          "word": "treadmills",
+          "startSec": 27.24,
+          "endSec": 27.68
+        },
+        {
+          "word": "into",
+          "startSec": 27.68,
+          "endSec": 27.84
+        },
+        {
+          "word": "a",
+          "startSec": 27.84,
+          "endSec": 28.02
+        },
+        {
+          "word": "second",
+          "startSec": 28.02,
+          "endSec": 28.34
+        },
+        {
+          "word": "profit",
+          "startSec": 28.34,
+          "endSec": 28.62
+        },
+        {
+          "word": "engine.",
+          "startSec": 28.62,
+          "endSec": 28.94
+        },
+        {
+          "word": "Franchise",
+          "startSec": 28.94,
+          "endSec": 29.52
+        },
+        {
+          "word": "contracts",
+          "startSec": 29.52,
+          "endSec": 29.78
+        },
+        {
+          "word": "force",
+          "startSec": 29.78,
+          "endSec": 30.28
+        },
+        {
+          "word": "club",
+          "startSec": 30.28,
+          "endSec": 30.62
+        },
+        {
+          "word": "owners",
+          "startSec": 30.62,
+          "endSec": 30.86
+        },
+        {
+          "word": "to",
+          "startSec": 30.86,
+          "endSec": 31.04
+        },
+        {
+          "word": "buy",
+          "startSec": 31.04,
+          "endSec": 31.14
+        },
+        {
+          "word": "official",
+          "startSec": 31.14,
+          "endSec": 31.42
+        },
+        {
+          "word": "branded",
+          "startSec": 31.42,
+          "endSec": 31.92
+        },
+        {
+          "word": "machines",
+          "startSec": 31.92,
+          "endSec": 32.34
+        },
+        {
+          "word": "straight",
+          "startSec": 32.34,
+          "endSec": 32.9
+        },
+        {
+          "word": "from",
+          "startSec": 32.9,
+          "endSec": 33.16
+        },
+        {
+          "word": "Planet",
+          "startSec": 33.16,
+          "endSec": 33.38
+        },
+        {
+          "word": "Fitness",
+          "startSec": 33.38,
+          "endSec": 33.58
+        },
+        {
+          "word": "and",
+          "startSec": 33.58,
+          "endSec": 34.08
+        },
+        {
+          "word": "replace",
+          "startSec": 34.08,
+          "endSec": 34.3
+        },
+        {
+          "word": "that",
+          "startSec": 34.3,
+          "endSec": 34.5
+        },
+        {
+          "word": "gear",
+          "startSec": 34.5,
+          "endSec": 34.64
+        },
+        {
+          "word": "on",
+          "startSec": 34.64,
+          "endSec": 34.8
+        },
+        {
+          "word": "a",
+          "startSec": 34.8,
+          "endSec": 34.86
+        },
+        {
+          "word": "strict",
+          "startSec": 34.86,
+          "endSec": 35.06
+        },
+        {
+          "word": "multi-year",
+          "startSec": 35.06,
+          "endSec": 35.5
+        },
+        {
+          "word": "schedule.",
+          "startSec": 35.5,
+          "endSec": 35.68
+        },
+        {
+          "word": "That",
+          "startSec": 36.26,
+          "endSec": 36.3
+        },
+        {
+          "word": "captive",
+          "startSec": 36.26,
+          "endSec": 36.66
+        },
+        {
+          "word": "equipment",
+          "startSec": 36.66,
+          "endSec": 37.08
+        },
+        {
+          "word": "segment",
+          "startSec": 37.08,
+          "endSec": 37.42
+        },
+        {
+          "word": "brought",
+          "startSec": 37.42,
+          "endSec": 37.86
+        },
+        {
+          "word": "in",
+          "startSec": 37.86,
+          "endSec": 38.04
+        },
+        {
+          "word": "$310.1",
+          "startSec": 38.04,
+          "endSec": 38.571
+        },
+        {
+          "word": "million",
+          "startSec": 38.571,
+          "endSec": 39.5
+        },
+        {
+          "word": "in",
+          "startSec": 39.34,
+          "endSec": 39.88
+        },
+        {
+          "word": "fiscal",
+          "startSec": 39.88,
+          "endSec": 40.02
+        },
+        {
+          "word": "sales,",
+          "startSec": 40.02,
+          "endSec": 40.48
+        },
+        {
+          "word": "with",
+          "startSec": 40.48,
+          "endSec": 40.88
+        },
+        {
+          "word": "existing",
+          "startSec": 40.88,
+          "endSec": 41.1
+        },
+        {
+          "word": "club",
+          "startSec": 41.1,
+          "endSec": 41.52
+        },
+        {
+          "word": "refreshes",
+          "startSec": 41.52,
+          "endSec": 41.98
+        },
+        {
+          "word": "driving",
+          "startSec": 41.98,
+          "endSec": 42.14
+        },
+        {
+          "word": "nearly",
+          "startSec": 42.14,
+          "endSec": 42.42
+        },
+        {
+          "word": "all",
+          "startSec": 42.42,
+          "endSec": 42.84
+        },
+        {
+          "word": "of",
+          "startSec": 42.84,
+          "endSec": 43.04
+        },
+        {
+          "word": "its",
+          "startSec": 43.04,
+          "endSec": 43.14
+        },
+        {
+          "word": "yearly",
+          "startSec": 43.14,
+          "endSec": 43.26
+        },
+        {
+          "word": "growth.",
+          "startSec": 43.26,
+          "endSec": 43.6
+        },
+        {
+          "word": "Corporate",
+          "startSec": 44.56,
+          "endSec": 44.6
+        },
+        {
+          "word": "runs",
+          "startSec": 44.56,
+          "endSec": 44.84
+        },
+        {
+          "word": "an",
+          "startSec": 44.84,
+          "endSec": 45.02
+        },
+        {
+          "word": "asset-light",
+          "startSec": 45.02,
+          "endSec": 45.557
+        },
+        {
+          "word": "tollbooth",
+          "startSec": 45.557,
+          "endSec": 46.04
+        },
+        {
+          "word": "on",
+          "startSec": 46.04,
+          "endSec": 46.28
+        },
+        {
+          "word": "top",
+          "startSec": 46.28,
+          "endSec": 46.44
+        },
+        {
+          "word": "of",
+          "startSec": 46.44,
+          "endSec": 46.54
+        },
+        {
+          "word": "franchise",
+          "startSec": 46.54,
+          "endSec": 46.72
+        },
+        {
+          "word": "leases",
+          "startSec": 46.72,
+          "endSec": 47.16
+        },
+        {
+          "word": "and",
+          "startSec": 47.16,
+          "endSec": 47.66
+        },
+        {
+          "word": "mandatory",
+          "startSec": 47.66,
+          "endSec": 47.94
+        },
+        {
+          "word": "hardware",
+          "startSec": 47.94,
+          "endSec": 48.3
+        },
+        {
+          "word": "cycles,",
+          "startSec": 48.3,
+          "endSec": 48.7
+        },
+        {
+          "word": "creating",
+          "startSec": 48.98,
+          "endSec": 49.2
+        },
+        {
+          "word": "a",
+          "startSec": 49.2,
+          "endSec": 49.34
+        },
+        {
+          "word": "split",
+          "startSec": 49.34,
+          "endSec": 49.6
+        },
+        {
+          "word": "where",
+          "startSec": 49.6,
+          "endSec": 49.88
+        }
+      ]
+    }
+  ]
+}

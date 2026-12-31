@@ -221,9 +221,9 @@ export const StagedMarkerLineChart: React.FC<StagedMarkerLineChartProps> = ({
               {s.points.map((pt, i) => {
                 const gate = i / Math.max(1, s.points.length - 1);
                 const ptOp = interpolate(p, [Math.max(0, gate - 0.08), gate + 0.05], [0, 1], CLAMP);
-                const labelDy = sIdx % 2 === 0 ? -18 : 28;
                 const px = toX(i, s.points.length);
                 const py = toY(pt.value);
+                const labelDy = sIdx % 2 === 0 ? -18 : py > baseY - 36 ? -22 : 28;
                 return (
                   <g key={`pt-${sIdx}-${i}`} opacity={ptOp}>
                     <line x1={px} y1={py + 9} x2={px} y2={baseY} stroke={col} strokeWidth={1.2} strokeDasharray="4 5" opacity={0.45} />

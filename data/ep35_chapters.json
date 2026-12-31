@@ -1,0 +1,94 @@
+{
+  "episode": "ep35",
+  "title": "How a $10 Gym Built $1.3B Off No-Shows",
+  "thumbnail": "media/ep35/Ep35_Thumb_A.png",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "SEC": "S E C",
+    "ACH": "A C H",
+    "FTC": "F T C",
+    "NPR": "N P R",
+    "10-K": "ten K",
+    "EBITDA": "ee-bit-dah",
+    "DellaVigna": "Della-Veen-yah",
+    "Ulrike": "Ool-ree-kuh",
+    "Malmendier": "Mal-men-deer",
+    "Xponential": "Ex-po-nen-shul",
+    "$1.32 billion": "one point three two billion dollars",
+    "$5.3 billion": "five point three billion dollars",
+    "$24.99": "twenty four ninety nine",
+    "$19.51": "nineteen dollars and fifty one cents",
+    "$310.1 million": "three hundred ten point one million dollars",
+    "$47.4 million": "forty seven point four million dollars",
+    "$891.5 million": "eight hundred ninety one point five million dollars",
+    "$254.8 million": "two hundred fifty four point eight million dollars",
+    "$2.51 billion": "two point five one billion dollars",
+    "$482.8 million": "four hundred eighty two point eight million dollars"
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "compId": "Ep35Ch01EmptyTreadmillHook",
+      "title": "How Forgotten Gym Drafts Built a $1.32B Machine",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "parts": [
+        "[[BEAT:bank_draft_hook]] Your bank account keeps losing $15 a month to Planet Fitness even when you stay home, yet how did empty treadmills build a $1.32 billion machine? Check your statement around mid-month. That small debit clears whether you ran uphill every morning or stayed parked on your couch. For decades, Planet Fitness held its famous entry Classic card at $10 a month. [[BEAT:legacy_price_shift]] In June 2024, headquarters finally lifted that base price for new signups, but legacy customers stayed grandfathered at the old rate. So that bargain reputation stayed sticky across suburban strip malls from coast to coast. Every January, fresh beginners walk past those bright purple doors thinking they found the cheapest deal in town. [[BEAT:five_billion_scale]] Zoom out to the audited SEC Form 10-K, and those tiny monthly drafts compound into startling scale. Across thousands of locations, roughly 20.8 million members paid $5.3 billion in system-wide billings in the latest full fiscal year. Most of those member dues stayed with local club owners, yet headquarters still booked $1.32 billion in revenue. [[BEAT:open_mystery]] Traditional fitness chains beg you to visit daily so you'll spend extra on smoothies, spin classes, and personal training. Planet Fitness flipped that rule upside down. You might assume the whole business boils down to catching forgetful people who hate canceling a cheap bill. Yet that easy internet joke misses half the balance sheet. Underneath those rows of quiet purple treadmills sits a corporate structure built much more like a toll road than a neighborhood gym."
+      ]
+    },
+    {
+      "id": "ch02",
+      "compId": "Ep35Ch02OversoldFloorMath",
+      "title": "2.78 Square Feet: The Geometry of an Oversold Floor",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "parts": [
+        "[[BEAT:bath_mat_density]] Start with simple floor geometry straight from the Form 10-K. Divide the system's members across its club footprint, and an average Planet Fitness carries roughly 7,182 paying people on its roster. Now picture the building holding them. A standard suburban location occupies about 20,000 square feet inside a shopping plaza. [[BEAT:carpet_math]] Do that division yourself. If every paying member walked through the front door tonight, you'd get just 2.78 square feet of carpet. That's smaller than a standard bath mat. You wouldn't even have room to unroll a yoga mat, yet you almost never wait for a treadmill. Walk inside on a random weekday evening and dozens of cardio screens sit completely dark. [[BEAT:npr_vs_crowding]] Back in 2014, NPR's Planet Money visited a club juggling roughly 6,500 members inside a floor sized for around 300 people at once. That's journalism rather than an SEC filing line, yet it captures the exact same physical ceiling. Heavy daily lifters shatter that balance fast. Historically, Planet Fitness stripped out Olympic barbells and heavy free weights, famously mounting a wall siren to discourage loud lifting. [[BEAT:positive_selection_flip]] That choice flips classic flat-fee economics completely upside down. An unlimited buffet suffers from adverse selection, because heavy eaters pile expensive beef onto their plates and bleed the kitchen dry. Planet Fitness engineers positive selection instead. Casual members who rarely show up keep paying steady dues, while your occasional jog costs the owner almost nothing in electricity or wear. Empty machines aren't an accident. They keep the whole club profitable."
+      ]
+    },
+    {
+      "id": "ch03",
+      "compId": "Ep35Ch03PayingNotToGo",
+      "title": "Why You Overpay for the Gym — And Why That's Only Half the Story",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "parts": [
+        "[[BEAT:aer_gym_study]] Why do millions of sensible adults keep funding gyms they barely touch? Economists Stefano DellaVigna and Ulrike Malmendier measured that exact gap in a landmark 2006 American Economic Review study. They tracked 7,752 health-club members across several years of swipe logs and billing records. When surveyed upfront, people signing monthly contracts predicted they'd work out nearly ten times a month. [[BEAT:overpay_and_delay]] Reality hit much harder. Those monthly members showed up less than half as often as they predicted, paying over $17 per workout when a casual pass cost far less. Roughly 80% would have saved real money simply paying per trip. Worse still for your wallet, inertia takes over once your workouts stop. Inactive members waited an average of 2.3 months after their final visit before canceling. [[BEAT:optimism_trap]] You don't sign up for who you are on a tired Tuesday night. You sign up for the disciplined athlete you hope to become next Monday morning. Then canceling feels like admitting personal defeat, so you let the charge slide another billing cycle while promising yourself next week will be different. [[BEAT:false_assumption_reversal]] Most people stop right there and assume Planet Fitness survives purely on forgotten bargain plans. Open the audited annual Form 10-K, however, and that tidy story falls apart fast. Most customers aren't even paying the entry Classic tier. Instead, 66.5% of members upgrade to the $24.99 Black Card, lifting average monthly dues to $19.51 before the annual fee even hits. Even more important, corporate barely wants your credit card on file."
+      ]
+    },
+    {
+      "id": "ch04",
+      "compId": "Ep35Ch04AchAndFranchiseToll",
+      "title": "Direct Bank Drafts and the 71.9% Franchise Tollbooth",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "parts": [
+        "[[BEAT:ach_direct_debit]] Look closely at how Planet Fitness pulls your money. Roughly 87% of system-wide payments, and 92% at corporate clubs, bypass credit cards entirely. Instead, dues draft straight from your checking account via ACH around mid-month. Your debit card expires every few years, so streaming subscriptions break automatically whenever fresh plastic arrives in the mail. [[BEAT:routing_number_moat]] Your bank routing number stays put. The Form 10-K states the benefit bluntly. Checking accounts expire far less often than cards, and direct bank drafts reduce subjective payment disputes. That silent plumbing keeps recurring cash flowing with far less involuntary churn than card-based apps. [[BEAT:asset_light_franchise]] Yet direct bank billing is only the foundation. Most viewers picture Planet Fitness corporate paying suburban rent, utility bills, and front-desk payroll across its entire network. It doesn't. Of its 2,896 clubs at year-end, outside franchisees owned and funded 2,604 locations. That means 89.9% of the footprint runs on somebody else's lease obligations, construction debt, and local labor. [[BEAT:seventy_two_percent_toll]] Corporate sits cleanly above those franchisees like a highway tollbooth. New U.S. franchise contracts hand headquarters a 7% royalty straight off gross monthly dues. Headquarters doesn't even wait for owners to wire a check, because the billing processor deducts corporate's cut automatically before franchisees see their net deposit. In the latest audited year, that Franchise segment cleared a 71.9% segment EBITDA margin, jumping to 88.4% once you exclude pass-through national ad funds. Headquarters collects the toll without mopping a floor."
+      ]
+    },
+    {
+      "id": "ch05",
+      "compId": "Ep35Ch05EquipmentRefreshMachine",
+      "title": "The Mandatory Treadmill Replacement Cycle",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "parts": [
+        "[[BEAT:captive_gear_hook]] You might assume empty gym floors hurt headquarters in one obvious corner: hardware sales. Treadmills that sit unused don't burn through motors quickly. So if franchisees keep old cardio decks running for decades, equipment orders should dry up. Yet Planet Fitness sealed that loophole right inside the franchise contract itself. [[BEAT:diorama_equipment_cycle]] Under binding franchise terms disclosed in the Form 10-K, franchisees must buy official branded machines straight through Planet Fitness. That isn't merely an opening-day expense, however. Contracts require club owners to replace cardio and strength gear roughly every five to nine years based on club volume, followed by a full remodel in year twelve. Even when your local gym sits half empty on a quiet weeknight, the replacement calendar never stops ticking. [[BEAT:equipment_margin_proof]] That mandate turns heavy steel into dependable recurring revenue. In the latest audited year, the Equipment segment brought in $310.1 million in sales at a 31.2% gross margin. Most hardware makers dread downturns because buyers nurse old machines along. Planet Fitness doesn't have to guess when customers will reorder. [[BEAT:reequip_engine]] Look beneath the headline total, and the leverage gets even sharper. Mandatory refreshes at existing clubs drove $47.4 million of the segment's $54 million revenue jump. Nearly nine out of every ten dollars of new hardware growth came from current owners replacing machines right on corporate's schedule."
+      ]
+    },
+    {
+      "id": "ch06",
+      "compId": "Ep35Ch06LuxuryVsSecuritizedDebt",
+      "title": "Low-Use Scale vs. Luxury Gyms and $2.5B in Securitized Debt",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "parts": [
+        "[[BEAT:lifetime_peer_contrast]] To appreciate how efficient this machine really is, place Planet Fitness beside a luxury gym built for daily regulars. Pull the Life Time Form 10-K. Life Time runs sprawling athletic resorts averaging over 95,000 square feet each. Unlike Planet Fitness, its members actually live inside the building. The average membership pays $3,531 a year for resort pools, cafes, and courts. [[BEAT:capex_vs_fcf_gap]] On top-line sales, Life Time looks massive and brings in more than double the annual revenue of Planet Fitness. Yet pampering active members demanded huge club payrolls and $891.5 million in annual capital spending. So Life Time settled for a 16.1% operating margin and posted negative $21 million in free cash flow. Luxury amenities win rave reviews, yet heavy real estate eats cash alive. [[BEAT:plnt_margin_win]] Planet Fitness ran a completely different race. With a fraction of the corporate headcount, it delivered a 29.8% operating margin and banked $254.8 million in positive free cash flow. Meanwhile, boutique franchisor Xponential Fitness lagged far behind at a 6.3% margin and a net loss. High attendance builds prestige, but low-use franchise scale mints cash. [[BEAT:securitized_debt_engine]] Because those ACH royalties arrive like utility bills every month, Planet Fitness takes its balance sheet even further. Note ten of the Form 10-K discloses $2.51 billion in securitized debt collateralized directly by its franchise agreements and royalty cash flows. Management borrowed against future member drafts to fund aggressive stock buybacks, pushing book equity down to negative $482.8 million. Bond markets treat your sleepy gym debit like an electric utility."
+      ]
+    },
+    {
+      "id": "ch07",
+      "compId": "Ep35Ch07ClickToCancelAndHorizon",
+      "title": "The Click to Cancel Stress Test and the Flat-Fee Divide",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "parts": [
+        "[[BEAT:click_to_cancel_twist]] For years, critics argued one legal shift would finally break this entire model: making cancellations effortless. Back in October 2024, the Federal Trade Commission finalized its federal click to cancel rule. Plenty of analysts braced for a mass wave of sleeping members hitting exit overnight. Instead, two surprising twists landed back to back. [[BEAT:vacated_rule_turn]] First, in July 2025, a federal appeals court vacated that FTC rule in full on procedural grounds. So today, no federal click to cancel mandate stands in effect, even though states like California enforce strict local laws. Regulatory headlines grabbed attention, yet the real test still came from the company itself. [[BEAT:online_cancel_resilience]] Second, Planet Fitness had already rolled out nationwide online cancellation that May anyway. Did the member base collapse? Not even close. Same-club sales growth cooled as price hikes lapped, yet total memberships still climbed from 20.8 million at year-end to 21.5 million by September 2026. [[BEAT:forward_curiosity_bridge]] Even with a cancel button sitting right inside your browser, optimism and habit hold surprisingly firm. Inside its own Form 10-K, management notes it doesn't even rely on membership attrition as an operating metric. Yet Planet Fitness isn't the only suburban brand betting its survival on flat-fee psychology. One storefront down in that exact same strip mall, America's unlimited buffets tried promising endless access for one low price too. Yet the exact flip side of this equation pushed major buffet chains straight into bankruptcy."
+      ]
+    }
+  ]
+}

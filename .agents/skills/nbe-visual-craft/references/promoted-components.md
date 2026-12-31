@@ -1,4 +1,4 @@
-# Not Boring Economics — Promoted Component Catalog (`src/components/nbe/`, EP05–EP34)
+# Not Boring Economics — Promoted Component Catalog (`src/components/nbe/`, EP05–EP35)
 
 Every component below graduated via Gate B `PROMOTE`, obeys zero-2D-gold and zero-cyanotype-blue guardrails, and supports both 16:9 and `compact` 9:16 `SAFE_9X16` layouts. Reuse from this catalog (and `data/asset_vault.json`) before building new boards.
 
@@ -34,4 +34,5 @@ Every component below graduated via Gate B `PROMOTE`, obeys zero-2D-gold and zer
 | `CaptiveSupplyChainBoard.tsx` | EP32 (`97/100`) | Vertical captive-supply-chain monetization, franchise commissary revenue vs. operating-income inversion, and voluntary 50/50 profit-sharing rebate lock-in (franchises, bottlers, B2B) |
 | `AsymmetricLemonCollapseBoard.tsx` | EP33 (`96/100`) | Information-asymmetry and adverse-selection episodes (used cars, health insurance death spirals, credit rationing, warranties, hiring credentials) |
 | `FlatFeeAdverseSelectionBoard.tsx` | EP34 (`94/100`) | General flat-fee cross-subsidy, adverse-selection exit spiral, and marginal consumption ledger (buffets, MoviePass, unlimited gyms, ClassPass, airline passes) |
+| `OversoldCapacityGridBoard.tsx` | EP35 (`95/100`) | Reusable NbeSurfaceContext-aware 16:9 + stacked compact='vertical' 9:16 subscription-overselling & utilization-breakage board (10x10 capacity matrix + oversell conduit + margin-inversion bars; gyms, airlines, SaaS seats, cloud capacity, telecom). |
 | `DioramaEditorialLayer.tsx` | v5.2 (Core Kit) | Reusable 3D overlay stage: subtle ledger grid, timed `Caveat` spidol arrows, `roughjs` markers, 3D cutout stickers, floating mini-chart, slamming stamp |

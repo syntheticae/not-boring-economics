@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-31T02:42:04Z",
+  "updatedUtc": "2026-12-31T06:07:00Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -620,6 +620,19 @@
         "ep34",
         "roughjs",
         "compact_9x16"
+      ]
+    },
+    {
+      "path": "src/components/nbe/OversoldCapacityGridBoard.tsx",
+      "episode": "ep35",
+      "verdict": "PROMOTE (Gate B 95/100)",
+      "tags": [
+        "ep35",
+        "roughjs",
+        "compact_9x16",
+        "oversell_grid",
+        "utilization_breakage",
+        "subscription_economics"
       ]
     }
   ],
@@ -1783,6 +1796,33 @@
         "ep34"
       ],
       "source": "ep34_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/gym_dumbbell_cutout.png",
+      "tags": [
+        "gym",
+        "dumbbell",
+        "ep35"
+      ],
+      "source": "ep35_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/gym_treadmill_cutout.png",
+      "tags": [
+        "gym",
+        "treadmill",
+        "ep35"
+      ],
+      "source": "ep35_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/gym_padlock_cutout.png",
+      "tags": [
+        "gym",
+        "padlock",
+        "ep35"
+      ],
+      "source": "ep35_magenta_keyed"
     }
   ],
   "archivedBrollVaults": [

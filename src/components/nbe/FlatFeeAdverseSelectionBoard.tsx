@@ -51,7 +51,7 @@ export interface FlatFeeAdverseSelectionBoardProps {
   startFrame?: number;
   stampFrame?: number;
   width?: number;
-  compact?: boolean;
+  compact?: boolean | "vertical";
 }
 
 const DEFAULT_STAGES: SpiralStageRow[] = [
@@ -146,6 +146,9 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
   const surface = useNbeSurface();
   const isDark = surface === "ink";
   const isCrimson = surface === "crimson";
+  const isVertical = compact === "vertical";
+  const isCompact = Boolean(compact);
+  const useSmallType = isCompact && !isVertical;
 
   const ink = isDark || isCrimson ? "#FAFAF7" : NBE_COLORS.ink;
   const muted = isDark ? "#D5D2CA" : isCrimson ? "#F8DCD9" : NBE_COLORS.muted;
@@ -158,9 +161,9 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
   const trackBg = isDark ? "rgba(250,250,247,0.10)" : isCrimson ? "rgba(255,255,255,0.18)" : "rgba(17,17,17,0.08)";
   const neutralFill = isDark ? "rgba(250,250,247,0.72)" : isCrimson ? "rgba(255,255,255,0.82)" : "#1E2128";
 
-  const activeStages = stages ?? (compact ? COMPACT_STAGES : DEFAULT_STAGES);
-  const activeMetrics = metrics ?? (compact ? COMPACT_METRICS : DEFAULT_METRICS);
-  const boardWidth = width ?? (compact ? 920 : 1560);
+  const activeStages = stages ?? (isCompact ? COMPACT_STAGES : DEFAULT_STAGES);
+  const activeMetrics = metrics ?? (isCompact ? COMPACT_METRICS : DEFAULT_METRICS);
+  const boardWidth = width ?? (isVertical ? 960 : isCompact ? 920 : 1560);
 
   const localF = Math.max(0, frame - startFrame);
   const boardEnter = spring({ frame: localF, fps, config: { damping: 18, stiffness: 150 } });
@@ -179,8 +182,8 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
   });
 
   const roughBarPaths = useMemo(() => {
-    const barW = compact ? 310 : 480;
-    const barH = compact ? 18 : 22;
+    const barW = isVertical ? 760 : isCompact ? 310 : 480;
+    const barH = isVertical ? 22 : isCompact ? 18 : 22;
     const lightFillW = Math.max(24, Math.round((lightBarPct / 100) * barW));
     const heavyFillW = Math.max(24, Math.round((heavyBarPct / 100) * barW));
     return {
@@ -211,8 +214,8 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
         })
       ),
       stageBars: activeStages.map((st, idx) => {
-        const sW = compact ? 280 : 470;
-        const sH = compact ? 16 : 20;
+        const sW = isVertical ? 640 : isCompact ? 280 : 470;
+        const sH = isVertical ? 20 : isCompact ? 16 : 20;
         const fillW = Math.max(22, Math.round((st.lightSharePct / 100) * sW));
         const col = st.isHeroRed ? redSolid : neutralFill;
         return {
@@ -256,7 +259,7 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
         )
       ),
     };
-  }, [compact, lightBarPct, heavyBarPct, activeStages, neutralFill, redSolid]);
+  }, [isVertical, isCompact, lightBarPct, heavyBarPct, activeStages, neutralFill, redSolid]);
 
   return (
     <div
@@ -266,7 +269,7 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
         border: `3px solid ${borderCol}`,
         borderTop: `8px solid ${redSolid}`,
         boxShadow: isDark ? "0 18px 42px rgba(0,0,0,0.42)" : "10px 10px 0px rgba(17,17,17,0.14)",
-        padding: compact ? "18px 20px 16px" : "24px 30px 20px",
+        padding: isVertical ? "20px 24px 18px" : isCompact ? "18px 20px 16px" : "24px 30px 20px",
         boxSizing: "border-box",
         opacity: interpolate(boardEnter, [0, 1], [0.85, 1]),
         transform: `translateY(${interpolate(boardEnter, [0, 1], [10, 0])}px)`,
@@ -281,14 +284,14 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
           justifyContent: "space-between",
           alignItems: "center",
           gap: 12,
-          paddingBottom: compact ? 8 : 10,
+          paddingBottom: isCompact ? 8 : 10,
           borderBottom: `1.5px dashed ${subtleLine}`,
         }}
       >
         <div
           style={{
             fontFamily: NBE_FONTS.mono,
-            fontSize: compact ? 12 : 14,
+            fontSize: isVertical ? 14 : isCompact ? 12 : 14,
             fontWeight: 700,
             letterSpacing: 1.1,
             color: muted,
@@ -302,10 +305,10 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
             backgroundColor: redSolid,
             color: "#FFFFFF",
             fontFamily: NBE_FONTS.mono,
-            fontSize: compact ? 12 : 13,
+            fontSize: isVertical ? 14 : isCompact ? 12 : 13,
             fontWeight: 800,
             letterSpacing: 1.1,
-            padding: compact ? "4px 10px" : "5px 12px",
+            padding: isCompact ? "4px 10px" : "5px 12px",
             textTransform: "uppercase",
             whiteSpace: "nowrap",
           }}
@@ -315,12 +318,12 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
       </div>
 
       {/* Headline */}
-      <div style={{ marginTop: compact ? 8 : 10, marginBottom: compact ? 12 : 16 }}>
+      <div style={{ marginTop: isCompact ? 8 : 10, marginBottom: isVertical ? 14 : isCompact ? 12 : 16 }}>
         <EditorialHeadlineReveal
           text={headline}
           startFrame={startFrame}
           durationFrames={12}
-          fontSize={compact ? 32 : 42}
+          fontSize={isVertical ? 40 : isCompact ? 32 : 42}
           fontWeight={800}
           lineHeight={1.06}
           color={ink}
@@ -332,8 +335,8 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
       <div
         style={{
           display: "grid",
-          gridTemplateColumns: compact ? "1fr 1fr" : "1.02fr 154px 1.12fr",
-          gap: compact ? 14 : 18,
+          gridTemplateColumns: isVertical ? "1fr" : isCompact ? "1fr 1fr" : "1.02fr 154px 1.12fr",
+          gap: isVertical ? 16 : isCompact ? 14 : 18,
           alignItems: "stretch",
         }}
       >
@@ -342,11 +345,11 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
           style={{
             backgroundColor: innerBg,
             border: `2px solid ${borderCol}`,
-            padding: compact ? "12px 14px" : "16px 18px",
+            padding: useSmallType ? "12px 14px" : "16px 18px",
             display: "flex",
             flexDirection: "column",
             justifyContent: "space-between",
-            gap: compact ? 10 : 12,
+            gap: useSmallType ? 10 : 12,
             position: "relative",
           }}
         >
@@ -354,7 +357,7 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
             <span
               style={{
                 fontFamily: NBE_FONTS.mono,
-                fontSize: compact ? 12 : 14,
+                fontSize: useSmallType ? 12 : 14,
                 fontWeight: 800,
                 letterSpacing: 1.0,
                 color: ink,
@@ -365,7 +368,7 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
             <span
               style={{
                 fontFamily: NBE_FONTS.mono,
-                fontSize: compact ? 11 : 12,
+                fontSize: useSmallType ? 11 : 12,
                 fontWeight: 700,
                 color: muted,
                 border: `1.5px solid ${subtleLine}`,
@@ -377,15 +380,15 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
           </div>
 
           {/* Light Eater Box */}
-          <div style={{ border: `1.5px solid ${subtleLine}`, padding: compact ? "8px 10px" : "10px 14px", backgroundColor: cardBg }}>
+          <div style={{ border: `1.5px solid ${subtleLine}`, padding: useSmallType ? "8px 10px" : "10px 14px", backgroundColor: cardBg }}>
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 4 }}>
-              <span style={{ fontFamily: NBE_FONTS.condensed, fontSize: compact ? 17 : 21, fontWeight: 800, color: ink }}>
+              <span style={{ fontFamily: NBE_FONTS.condensed, fontSize: useSmallType ? 17 : 21, fontWeight: 800, color: ink }}>
                 {lightTitle}
               </span>
               <span
                 style={{
                   fontFamily: NBE_FONTS.mono,
-                  fontSize: compact ? 11 : 12,
+                  fontSize: useSmallType ? 11 : 12,
                   fontWeight: 800,
                   color: ink,
                   backgroundColor: trackBg,
@@ -395,7 +398,7 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
                 {lightTag}
               </span>
             </div>
-            <div style={{ fontFamily: NBE_FONTS.body, fontSize: compact ? 13 : 15, color: muted, marginBottom: 8, lineHeight: 1.28 }}>
+            <div style={{ fontFamily: NBE_FONTS.body, fontSize: useSmallType ? 13 : 15, color: muted, marginBottom: 8, lineHeight: 1.28 }}>
               {lightDetail}
             </div>
             <div style={{ backgroundColor: trackBg, height: roughBarPaths.barH, width: "100%", overflow: "hidden" }}>
@@ -408,15 +411,15 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
           </div>
 
           {/* Heavy Eater Box */}
-          <div style={{ border: `2px solid ${redSolid}`, padding: compact ? "8px 10px" : "10px 14px", backgroundColor: cardBg }}>
+          <div style={{ border: `2px solid ${redSolid}`, padding: useSmallType ? "8px 10px" : "10px 14px", backgroundColor: cardBg }}>
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 4 }}>
-              <span style={{ fontFamily: NBE_FONTS.condensed, fontSize: compact ? 17 : 21, fontWeight: 800, color: redAccent }}>
+              <span style={{ fontFamily: NBE_FONTS.condensed, fontSize: useSmallType ? 17 : 21, fontWeight: 800, color: redAccent }}>
                 {heavyTitle}
               </span>
               <span
                 style={{
                   fontFamily: NBE_FONTS.mono,
-                  fontSize: compact ? 11 : 12,
+                  fontSize: useSmallType ? 11 : 12,
                   fontWeight: 800,
                   color: "#FFFFFF",
                   backgroundColor: redSolid,
@@ -426,7 +429,7 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
                 {heavyTag}
               </span>
             </div>
-            <div style={{ fontFamily: NBE_FONTS.body, fontSize: compact ? 13 : 15, color: muted, marginBottom: 8, lineHeight: 1.28 }}>
+            <div style={{ fontFamily: NBE_FONTS.body, fontSize: useSmallType ? 13 : 15, color: muted, marginBottom: 8, lineHeight: 1.28 }}>
               {heavyDetail}
             </div>
             <div style={{ backgroundColor: trackBg, height: roughBarPaths.barH, width: "100%", overflow: "hidden" }}>
@@ -449,10 +452,10 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
               gap: 8,
             }}
           >
-            <span style={{ fontFamily: NBE_FONTS.mono, fontSize: compact ? 11 : 12, fontWeight: 700, color: muted }}>
+            <span style={{ fontFamily: NBE_FONTS.mono, fontSize: useSmallType ? 11 : 12, fontWeight: 700, color: muted }}>
               {ruleLabel}
             </span>
-            <span style={{ fontFamily: NBE_FONTS.mono, fontSize: compact ? 12 : 14, fontWeight: 800, color: ink }}>
+            <span style={{ fontFamily: NBE_FONTS.mono, fontSize: useSmallType ? 12 : 14, fontWeight: 800, color: ink }}>
               {ruleValue}
             </span>
           </div>
@@ -534,11 +537,11 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
           style={{
             backgroundColor: innerBg,
             border: `2px solid ${borderCol}`,
-            padding: compact ? "12px 14px" : "16px 18px",
+            padding: useSmallType ? "12px 14px" : "16px 18px",
             display: "flex",
             flexDirection: "column",
             justifyContent: "space-between",
-            gap: compact ? 8 : 11,
+            gap: useSmallType ? 8 : 11,
             position: "relative",
           }}
         >
@@ -546,7 +549,7 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
             <span
               style={{
                 fontFamily: NBE_FONTS.mono,
-                fontSize: compact ? 12 : 14,
+                fontSize: useSmallType ? 12 : 14,
                 fontWeight: 800,
                 letterSpacing: 1.0,
                 color: ink,
@@ -557,7 +560,7 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
             <span
               style={{
                 fontFamily: NBE_FONTS.mono,
-                fontSize: compact ? 11 : 12,
+                fontSize: useSmallType ? 11 : 12,
                 fontWeight: 700,
                 color: redAccent,
                 border: `1.5px solid ${redSolid}`,
@@ -568,7 +571,7 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
             </span>
           </div>
 
-          <div style={{ display: "flex", flexDirection: "column", gap: compact ? 8 : 10 }}>
+          <div style={{ display: "flex", flexDirection: "column", gap: useSmallType ? 8 : 10 }}>
             {activeStages.map((st, idx) => {
               const barData = roughBarPaths.stageBars[idx];
               const rowOp = interpolate(localF, [idx * 4 - 2, idx * 4 + 8], [0.25, 1], {
@@ -581,7 +584,7 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
                   style={{
                     border: st.isHeroRed ? `2px solid ${redSolid}` : `1.5px solid ${subtleLine}`,
                     backgroundColor: cardBg,
-                    padding: compact ? "8px 10px" : "10px 14px",
+                    padding: useSmallType ? "8px 10px" : "10px 14px",
                     opacity: rowOp,
                   }}
                 >
@@ -589,7 +592,7 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
                     <span
                       style={{
                         fontFamily: NBE_FONTS.mono,
-                        fontSize: compact ? 13 : 15,
+                        fontSize: useSmallType ? 13 : 15,
                         fontWeight: 800,
                         color: st.isHeroRed ? redAccent : ink,
                       }}
@@ -599,7 +602,7 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
                     <span
                       style={{
                         fontFamily: NBE_FONTS.mono,
-                        fontSize: compact ? 11 : 12,
+                        fontSize: useSmallType ? 11 : 12,
                         fontWeight: 800,
                         backgroundColor: st.isHeroRed ? redSolid : trackBg,
                         color: st.isHeroRed ? "#FFFFFF" : ink,
@@ -627,10 +630,10 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
                     <span
                       style={{
                         fontFamily: NBE_FONTS.mono,
-                        fontSize: compact ? 12 : 14,
+                        fontSize: useSmallType ? 12 : 14,
                         fontWeight: 800,
                         color: st.isHeroRed ? redAccent : muted,
-                        minWidth: compact ? 74 : 96,
+                        minWidth: useSmallType ? 74 : 96,
                         textAlign: "right",
                       }}
                     >
@@ -662,7 +665,7 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
               style={{
                 border: `3px solid ${redSolid}`,
                 backgroundColor: isDark ? "rgba(215,38,30,0.16)" : "rgba(215,38,30,0.08)",
-                padding: compact ? "4px 10px" : "5px 14px",
+                padding: useSmallType ? "4px 10px" : "5px 14px",
                 display: "inline-flex",
                 alignItems: "center",
                 gap: 10,
@@ -671,7 +674,7 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
               <span
                 style={{
                   fontFamily: NBE_FONTS.condensed,
-                  fontSize: compact ? 15 : 18,
+                  fontSize: useSmallType ? 15 : 18,
                   fontWeight: 900,
                   letterSpacing: 1.2,
                   color: redAccent,
@@ -682,7 +685,7 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
               <span
                 style={{
                   fontFamily: NBE_FONTS.mono,
-                  fontSize: compact ? 10 : 12,
+                  fontSize: useSmallType ? 10 : 12,
                   fontWeight: 800,
                   color: ink,
                 }}
@@ -697,10 +700,10 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
       {/* Bottom 3-Col Forensic Settlement Tape */}
       <div
         style={{
-          marginTop: compact ? 12 : 16,
+          marginTop: useSmallType ? 12 : 16,
           display: "grid",
           gridTemplateColumns: "repeat(3, 1fr)",
-          gap: compact ? 10 : 14,
+          gap: useSmallType ? 10 : 14,
         }}
       >
         {activeMetrics.map((m) => (
@@ -709,19 +712,19 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
             style={{
               backgroundColor: innerBg,
               border: m.isRed ? `2px solid ${redSolid}` : `1.5px solid ${subtleLine}`,
-              padding: compact ? "8px 10px" : "10px 14px",
+              padding: useSmallType ? "8px 10px" : "10px 14px",
               display: "flex",
               flexDirection: "column",
               gap: 2,
             }}
           >
-            <span style={{ fontFamily: NBE_FONTS.mono, fontSize: compact ? 11 : 12, fontWeight: 700, color: muted }}>
+            <span style={{ fontFamily: NBE_FONTS.mono, fontSize: useSmallType ? 11 : 12, fontWeight: 700, color: muted }}>
               {m.label}
             </span>
             <span
               style={{
                 fontFamily: NBE_FONTS.condensed,
-                fontSize: compact ? 24 : 30,
+                fontSize: useSmallType ? 24 : 30,
                 fontWeight: 900,
                 lineHeight: 1.05,
                 color: m.isRed ? redAccent : ink,
@@ -741,7 +744,7 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
       {/* Bottom Source Rule */}
       <div
         style={{
-          marginTop: compact ? 10 : 12,
+          marginTop: useSmallType ? 10 : 12,
           paddingTop: 8,
           borderTop: `1.5px dashed ${subtleLine}`,
           display: "flex",
@@ -750,13 +753,13 @@ export const FlatFeeAdverseSelectionBoard: React.FC<FlatFeeAdverseSelectionBoard
           gap: 12,
         }}
       >
-        <span style={{ fontFamily: NBE_FONTS.body, fontSize: compact ? 12 : 14, color: muted }}>
+        <span style={{ fontFamily: NBE_FONTS.body, fontSize: useSmallType ? 12 : 14, color: muted }}>
           {footerLeft}
         </span>
         <span
           style={{
             fontFamily: NBE_FONTS.mono,
-            fontSize: compact ? 11 : 12,
+            fontSize: useSmallType ? 11 : 12,
             fontWeight: 800,
             color: redAccent,
             whiteSpace: "nowrap",
