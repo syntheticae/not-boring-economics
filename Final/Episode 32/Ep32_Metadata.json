@@ -1,0 +1,128 @@
+{
+  "episode": "ep32",
+  "title": "Domino's Makes 60% of Revenue From Dough",
+  "pillar": "Company Forensics",
+  "evidenceTrack": "Track 1",
+  "ticker": "DPZ",
+  "thumbnailText": "NOT PIZZA",
+  "thumbnailFile": "Final/Episode 32/Ep32_Thumb_A.png",
+  "srtEnFile": "Final/Episode 32/Ep32_Master_16x9.en.srt",
+  "description": "When you pay for a Domino's pizza, corporate barely runs ovens — yet over 60% of its revenue ($2.99B of $4.94B in FY2025) comes from shipping raw dough, mozzarella cheese, toppings, sauce, and cardboard boxes to its own franchisees across 30 North American supply centers.\n\nEven stranger: unlike Papa John's, Domino's doesn't legally force U.S. store owners to buy corporate food, yet over 99.5% buy voluntarily — and that massive wholesale freight engine only produces 27% of segment income.\n\nWe audit Domino's (DPZ), Papa John's (PZZA), and Yum! Brands / Pizza Hut (YUM) FY2025 SEC Form 10-K filings to uncover the 50/50 profit-sharing rebate ($193M in FY25), the CME cheese-pricing shield, and why deliberately running low-margin trucks guards fast food's cleanest royalty engine.\n\nChapters:\n00:00 Why Domino's Bills 60% of Revenue Before Baking a Pie\n01:06 How a 1968 Fire Built a 30-Center Dough Network\n02:14 The Profit Inversion: 60% of Revenue, 27% of Income\n03:13 Why 99.5% of Franchisees Buy Corporate Dough Voluntarily\n04:17 Inside the Dough Loop: Trucks, Rebates, and Pure Royalties\n05:11 Domino's vs. Papa John's vs. Pizza Hut: Three Supply Bets\n06:16 The Freight Blueprint Hidden Inside a Cardboard Box\n\nPrimary Audited Sources:\n- Domino's Pizza, Inc. (DPZ) FY2025 Form 10-K (SEC EDGAR, Accession 0001193125-26-062321): https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/0001193125-26-062321-index.html\n- Domino's Pizza, Inc. (DPZ) FY2025 Form 8-K (Accession 0001193125-26-062313): https://www.sec.gov/Archives/edgar/data/1286681/000119312526062313/0001193125-26-062313-index.html\n- Papa John's International, Inc. (PZZA) FY2025 Form 10-K (Accession 0001628280-26-011965): https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/0001628280-26-011965-index.html\n- Yum! Brands, Inc. (YUM) FY2025 Form 10-K (Accession 0001041061-26-000084): https://www.sec.gov/Archives/edgar/data/1041061/000104106126000084/0001041061-26-000084-index.html\n- Domino's Investor Relations (unaudited est. U.S. store EBITDA): https://ir.dominos.com\n- Domino's Corporate History (1960 origin): https://biz.dominos.com/web/public/about-dominos\n- RSCS (Yum! Brands purchasing co-op): https://www.rscs.com\n\nDisclaimer: For educational and corporate-accounting documentary purposes only. Not financial or investment advice.",
+  "tags": [
+    "Not Boring Economics",
+    "Domino's business model",
+    "Domino's supply chain",
+    "Domino's raw dough revenue",
+    "DPZ Form 10-K",
+    "fast food franchising economics",
+    "Domino's vs Pizza Hut vs Papa John's",
+    "franchise royalty margin",
+    "company forensics",
+    "supply chain economics",
+    "how Domino's makes money"
+  ],
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep32Short1Vertical",
+      "role": "standalone_short",
+      "title": "Domino's Makes 60% of Revenue on Dough — Yet Profits Elsewhere",
+      "description": "Domino's pulls over 60% of its revenue ($2.99B in FY25) shipping raw dough, cheese, and boxes to franchisees — yet that entire logistics grid generates only 27% of segment income, while $0-COGS franchise royalties drive nearly 72% of ex-ad gross profit. Source: DPZ FY2025 SEC Form 10-K. #economics #business #dominos #franchising #shorts"
+    },
+    {
+      "id": "short2",
+      "compId": "Ep32Short2Vertical",
+      "role": "standalone_short",
+      "title": "Why 99.5% of Domino's Owners Buy Corporate Dough Voluntarily",
+      "description": "Unlike Papa John's, Domino's doesn't legally force U.S. franchisees to buy corporate dough — yet over 99.5% of North American stores still wire headquarters $2.99B a year. The secret is a 50% pre-tax profit-sharing rebate ($193M in FY25, ~$25.5K per franchised store). Source: DPZ & PZZA FY2025 SEC Form 10-K. #economics #business #dominos #supplychain #shorts"
+    }
+  ],
+  "openingArchetype": "PriceTagParadoxSplit",
+  "thumbnailArchetype": "SurrealMaterialTransform",
+  "bgPalette": "EMERALD",
+  "layoutGeometry": "Macro Edge-to-Edge",
+  "bgmActs": [
+    "bgm_nbe_forensic_a.mp3"
+  ],
+  "durationSec": 439.01,
+  "gateReviews": {
+    "gateA": {
+      "rounds": 1,
+      "score": 91,
+      "winner": "OptB (EMERALD / Macro Edge-to-Edge / Side Asymmetric Print Stack / NOT PIZZA)",
+      "verdict": "PASS"
+    },
+    "gateS": {
+      "rounds": 2,
+      "score": 95,
+      "verdict": "PASS",
+      "puckCalls": 10,
+      "wpmSpread": 0.2
+    },
+    "gateB": {
+      "rounds": 2,
+      "score": 97,
+      "verdict": "PASS",
+      "rndVerdict": "PROMOTE (CaptiveSupplyChainBoard) / EPISODE_ONLY (DoughCommissaryDiorama)"
+    }
+  },
+  "cloudRunId": "52688381996",
+  "outputs": {
+    "master16x9": {
+      "file": "Ep32_Master_16x9.mp4",
+      "durationSec": 439.01,
+      "sizeMiB": 438.38,
+      "lufs": -14.5,
+      "truePeak": -4.0,
+      "bgmActCount": 1,
+      "sha256": "dec4b15af74db71f701c57a998be107909ea04b41c65bf34a39a7631d6d4d509"
+    },
+    "verticals": [
+      {
+        "file": "Ep32_Short1_9x16.mp4",
+        "durationSec": 48.61,
+        "sizeMiB": 33.33,
+        "lufs": -14.5,
+        "truePeak": -4.3,
+        "sha256": "1b7911a0fb03c6eca834afce354b7b3d00558e2396679ef1918c6a3ed2b6afd3"
+      },
+      {
+        "file": "Ep32_Short2_9x16.mp4",
+        "durationSec": 47.01,
+        "sizeMiB": 37.81,
+        "lufs": -14.5,
+        "truePeak": -4.4,
+        "sha256": "56412b3f6b21c50d8cc45f5694f3b22f92e8ec8c001d47c6fb03e2d9aa581a03"
+      }
+    ]
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v5.4",
+    "startedUtc": "2026-12-30T04:16:36Z",
+    "dispatchedUtc": "2026-12-30T05:39:08Z",
+    "completedUtc": "2026-12-30T05:56:39Z",
+    "totalCycleMinutes": 100.0,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 100.0,
+    "preProdMinutes": 82.5,
+    "cloudRenderMinutes": 10.6,
+    "proofQaMinutes": 3.1,
+    "deltaVsPrevMinutes": 5.9,
+    "tempoMedianPct": null,
+    "lufs": -14.5,
+    "truePeak": -4.0,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 0.9,
+      "sec_research": 12.8,
+      "script_vo": 15.9,
+      "tsx": 11.1,
+      "stills_qa": 41.9,
+      "qa_handoff": 3.1,
+      "cloudRender": 10.6
+    },
+    "topBottleneck": "stills_qa (41.9m incl. 15m Windows npx tsc hang before switching to direct node tsc 1m09s + Gate B R1 73->R2 97/100 batch fix) & script_vo (15.9m incl. Gate S R1->R2 95/100 + 4-wide Puck TTS 3m17s + 1 targeted ch04 re-synth).",
+    "upgradeApplied": "Promoted CaptiveSupplyChainBoard (Gate B R2 97/100 TIED ALL-TIME RECORD) pre-dispatch to src/components/nbe/ (+ pizza_box_cutout.png & dough_ball_cutout.png hoisted to public/media/nbe/), updated HeroMetricCard default startFrame=-12 globally in EpisodeEditorialKit.tsx, locked Ch05 DoughCommissaryDiorama strictly to 1 continuous B2 beat (453f, luma 233.18-235.83), and cleared Gate A R1 (91/100) + Gate S R2 (95/100) + Gate B R2 (97/100)."
+  }
+}

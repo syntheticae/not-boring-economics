@@ -1,0 +1,26 @@
+{
+  "episode": "ep30",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "Skiplagged": "Skip lagged"
+  },
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep30Short1Vertical",
+      "kind": "standalone_short",
+      "title": "Why a Longer Flight Costs Over $200 Less Than Direct",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "text": "[[BEAT:hook]] Why would an airline charge you over $400 to land in Charlotte, yet only $150 to keep flying past it? [[BEAT:fortress_monopoly]] Sounds completely backward because the longer trip burns extra jet fuel and uses another plane. Airlines don't price your boarding pass by distance. Instead, they price competition between cities. At Charlotte, American Airlines controls nearly 89% of airport traffic with its regional partners, so nonstop flyers have almost no rival choices. [[PAUSE:0.52]] [[BEAT:contested_spoke]] Book past Charlotte to New York, though, and suddenly Delta and United compete hard for your business. American has to slash that connecting ticket just to fill seats that would otherwise earn nothing at takeoff. A landmark federal audit found travelers at dominated hubs paid 41% more on average. [[PAUSE:0.50]] [[BEAT:loop_turn]] You aren't seeing a computer glitch at all. You're watching monopoly leverage beat fuel math, which makes flyers ask,"
+    },
+    {
+      "id": "short2",
+      "compId": "Ep30Short2Vertical",
+      "kind": "standalone_short",
+      "title": "Why Airlines Won $9.4M Fighting Hidden-City Tickets",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "text": "[[BEAT:hook]] You already paid for your seat, so why can American Airlines ban you and win $9.4 million against Skiplagged? [[BEAT:hidden_city_crackdown]] Getting off a plane during a layover isn't a crime under federal law. A major economic study even found nearly 24% of legacy airline itineraries offered cheaper hidden-city fares. Still, carriers ban that practice inside private ticket contracts because it smashes straight through their hub pricing fences. [[PAUSE:0.52]] [[BEAT:texas_copyright_verdict]] When American sued Skiplagged in Texas federal court, the judge dismissed the contract claims and jurors awarded $0 on trademark claims. Still, the judge found copyright infringement over American's website materials, triggering a massive jury award upheld in 2025 and now under appeal. [[PAUSE:0.50]] [[BEAT:loop_turn]] Federal auditors warned scrapping those rules would push connecting fares higher, yet at the boarding gate it still feels completely backward because"
+    }
+  ]
+}

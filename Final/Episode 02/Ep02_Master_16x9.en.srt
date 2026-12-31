@@ -1,0 +1,1075 @@
+1
+00:00:00,000 --> 00:00:03,300
+Right now, inside every major
+AI data center on Earth,
+
+2
+00:00:03,660 --> 00:00:07,920
+a single company keeps sixty point four
+cents of operating profit out of every
+
+3
+00:00:07,940 --> 00:00:08,940
+dollar it sells.
+
+4
+00:00:09,400 --> 00:00:12,428
+Slam open NVIDIA's audited fiscal
+twenty twenty six Form 10 K.
+
+5
+00:00:12,448 --> 00:00:15,980
+Two hundred and fifteen point
+nine billion dollars in revenue.
+
+6
+00:00:16,000 --> 00:00:19,480
+One hundred and thirty point four
+billion dollars in operating profit.
+
+7
+00:00:19,940 --> 00:00:22,640
+Pause and compare that with Alphabet,
+the giant running Google Search,
+
+8
+00:00:22,940 --> 00:00:23,940
+YouTube, and Android.
+
+9
+00:00:24,020 --> 00:00:27,660
+Alphabet sold four hundred and two point
+eight billion dollars worth of ads and
+
+10
+00:00:27,680 --> 00:00:30,740
+cloud to earn one hundred and twenty
+nine billion in operating profit.
+
+11
+00:00:31,060 --> 00:00:34,880
+NVIDIA just beat Google's operating
+profit on barely half the revenue.
+
+12
+00:00:35,420 --> 00:00:37,100
+Here is the part almost nobody reads.
+
+13
+00:00:37,760 --> 00:00:40,940
+Flip past the headline margins to
+Page 70 and the cash flow statement.
+
+14
+00:00:40,960 --> 00:00:45,206
+Twenty two point two five billion dollars
+parked in private AI equity stakes.
+
+15
+00:00:45,226 --> 00:00:48,620
+Twenty seven billion pledged to rent
+cloud servers back from its own customers.
+
+16
+00:00:48,640 --> 00:00:51,160
+Eleven point four billion in
+pending investment commitments.
+
+17
+00:00:51,180 --> 00:00:53,800
+Three point five billion in
+datacenter lease guarantees.
+
+18
+00:00:54,240 --> 00:00:54,720
+Add it up.
+
+19
+00:00:54,740 --> 00:00:58,920
+Sixty four point one five billion dollars
+circulating right back into the ecosystem
+
+20
+00:00:58,940 --> 00:01:00,080
+buying its chips.
+
+21
+00:01:00,540 --> 00:01:01,660
+Welcome to the forensic audit.
+
+22
+00:01:03,267 --> 00:01:06,947
+For twenty years, if you heard the name
+NVIDIA, you pictured teenagers snapping
+
+23
+00:01:06,967 --> 00:01:10,927
+plastic graphics cards into glowing
+desktop towers to push higher frame rates in
+
+24
+00:01:10,947 --> 00:01:11,787
+video games.
+
+25
+00:01:11,807 --> 00:01:13,107
+That business is still huge.
+
+26
+00:01:13,647 --> 00:01:17,827
+In fiscal twenty twenty six, Gaming
+brought in sixteen point zero billion dollars.
+
+27
+00:01:17,847 --> 00:01:20,067
+Professional Visualization
+added three point two billion.
+
+28
+00:01:20,087 --> 00:01:22,207
+Automotive added two point three billion.
+
+29
+00:01:22,807 --> 00:01:24,747
+OEM chips brought in six
+hundred and nineteen million.
+
+30
+00:01:25,347 --> 00:01:30,247
+Yet today, gaming is basically a rounding
+error beside the real monster on line one
+
+31
+00:01:30,267 --> 00:01:31,007
+of the segment table.
+
+32
+00:01:31,027 --> 00:01:35,967
+Data Center revenue exploded to one
+hundred and ninety three point seven billion
+
+33
+00:01:35,987 --> 00:01:36,767
+dollars.
+
+34
+00:01:36,787 --> 00:01:39,947
+That is eighty nine point seven
+percent of NVIDIA's entire business.
+
+35
+00:01:40,527 --> 00:01:43,087
+Look inside that number and
+it splits into two engines.
+
+36
+00:01:43,107 --> 00:01:46,607
+One hundred and sixty two point four
+billion from Compute accelerators,
+
+37
+00:01:46,627 --> 00:01:50,307
+and thirty one point four billion from
+Networking gear that bolts thousands of chips
+
+38
+00:01:50,327 --> 00:01:52,007
+together so they think like one machine.
+
+39
+00:01:52,367 --> 00:01:55,487
+Two years earlier, Data Center was
+forty seven point five billion.
+
+40
+00:01:55,847 --> 00:01:57,707
+In twenty four months, it quadrupled.
+
+41
+00:01:58,087 --> 00:02:01,747
+Why do cloud titans keep paying that bill
+instead of swapping to cheaper silicon?
+
+42
+00:02:02,367 --> 00:02:03,367
+Software lock in.
+
+43
+00:02:03,627 --> 00:02:05,447
+Years of AI models, research libraries,
+
+44
+00:02:05,927 --> 00:02:10,027
+and engineering teams run natively on
+CUDA and high speed NVLink interconnects.
+
+45
+00:02:10,327 --> 00:02:12,767
+Switching hardware does not
+just mean buying another chip.
+
+46
+00:02:13,247 --> 00:02:16,307
+It means rewriting the factory floor
+while your competitors sprint ahead.
+
+47
+00:02:16,687 --> 00:02:18,647
+Now divide the filing by headcount.
+
+48
+00:02:18,667 --> 00:02:22,047
+NVIDIA employs roughly forty two thousand
+people across thirty eight countries,
+
+49
+00:02:22,347 --> 00:02:24,367
+including thirty one thousand in R&D.
+
+50
+00:02:24,387 --> 00:02:28,187
+That equals five point one four million
+dollars in revenue and two point eight six
+
+51
+00:02:28,207 --> 00:02:30,507
+million dollars in net
+profit per employee.
+
+52
+00:02:32,100 --> 00:02:35,360
+Normally, earning one hundred and thirty
+billion dollars selling physical hardware
+
+53
+00:02:35,380 --> 00:02:38,700
+requires owning the most
+expensive factories on the planet.
+
+54
+00:02:39,120 --> 00:02:40,120
+Endless clean rooms.
+
+55
+00:02:40,140 --> 00:02:43,480
+Billions in steel, water plants, and
+ultraviolet lithography machines.
+
+56
+00:02:43,960 --> 00:02:46,580
+Look at Intel's fiscal
+twenty twenty five Form 10 K.
+
+57
+00:02:46,600 --> 00:02:50,200
+Intel spent fourteen point six five
+billion dollars in capital expenditures trying
+
+58
+00:02:50,220 --> 00:02:53,940
+to build and upgrade fabrication plants,
+twenty seven point seven percent of its
+
+59
+00:02:53,960 --> 00:02:58,420
+entire revenue, while carrying forty four
+point one billion in long term debt and
+
+60
+00:02:58,440 --> 00:03:00,820
+posting a negative two point
+two billion operating loss.
+
+61
+00:03:00,840 --> 00:03:04,500
+Now check NVIDIA's cash flow
+statement for the exact same metric.
+
+62
+00:03:04,940 --> 00:03:08,835
+Purchases of property, equipment, and
+intangible assets totaled just six point zero
+
+63
+00:03:08,855 --> 00:03:10,460
+four billion dollars.
+
+64
+00:03:10,480 --> 00:03:12,000
+Only two point eight percent of revenue.
+
+65
+00:03:12,360 --> 00:03:15,320
+Net property and equipment sitting on the
+balance sheet is ten point three eight
+
+66
+00:03:15,340 --> 00:03:16,820
+billion dollars.
+
+67
+00:03:16,840 --> 00:03:19,220
+NVIDIA designs the blueprints,
+writes the software stack,
+
+68
+00:03:19,520 --> 00:03:22,060
+and outsources actual
+wafer fabrication to TSMC.
+
+69
+00:03:22,620 --> 00:03:25,980
+Watch what happens to gross margins across
+the semiconductor aisle when you strip
+
+70
+00:03:26,000 --> 00:03:28,380
+out owning fabs and own
+the ecosystem instead.
+
+71
+00:03:28,860 --> 00:03:32,360
+On audited Form 10 K filings, Intel sits
+at thirty four point eight percent gross
+
+72
+00:03:32,380 --> 00:03:32,960
+margin.
+
+73
+00:03:32,980 --> 00:03:36,667
+AMD climbs to forty nine point five
+percent, though AMD burned twenty three point
+
+74
+00:03:36,687 --> 00:03:40,300
+four percent of revenue on R&D and landed
+at a ten point seven percent operating
+
+75
+00:03:40,320 --> 00:03:40,900
+margin.
+
+76
+00:03:40,920 --> 00:03:43,140
+Broadcom, another networking
+and custom chip powerhouse,
+
+77
+00:03:43,160 --> 00:03:47,340
+hits sixty eight point five percent gross
+margin and fifty one point four percent
+
+78
+00:03:47,360 --> 00:03:48,020
+operating margin.
+
+79
+00:03:48,040 --> 00:03:48,440
+And NVIDIA?
+
+80
+00:03:48,460 --> 00:03:51,000
+Seventy one point one
+percent gross margin,
+
+81
+00:03:51,020 --> 00:03:54,760
+sixty point four percent operating margin,
+and only eight point six percent of
+
+82
+00:03:54,780 --> 00:03:56,300
+revenue needed for R&D.
+
+83
+00:03:56,320 --> 00:03:57,920
+Zero foundry smokestacks.
+
+84
+00:03:57,940 --> 00:04:00,380
+Almost pure intellectual
+property bottled into silicon.
+
+85
+00:04:02,000 --> 00:04:04,060
+Time to put every audited
+line under the red pen.
+
+86
+00:04:04,340 --> 00:04:08,456
+Every single figure on screen comes
+directly from NVIDIA Corporation's fiscal twenty
+
+87
+00:04:08,476 --> 00:04:11,546
+twenty six Form 10 K, for the
+year ended January twenty fifth,
+
+88
+00:04:11,566 --> 00:04:14,700
+twenty twenty six, filed February
+twenty fifth, twenty twenty six.
+
+89
+00:04:14,720 --> 00:04:18,860
+Line one, total revenue hit two hundred
+and fifteen point nine four billion dollars,
+
+90
+00:04:19,040 --> 00:04:22,740
+surging sixty five point five percent from
+one hundred and thirty point five billion
+
+91
+00:04:22,760 --> 00:04:26,740
+the year before, and more than triple
+fiscal twenty twenty four's sixty point nine
+
+92
+00:04:26,760 --> 00:04:27,360
+billion.
+
+93
+00:04:27,380 --> 00:04:30,480
+Subtract cost of revenue at sixty
+two point four eight billion dollars,
+
+94
+00:04:30,500 --> 00:04:33,200
+paying for wafer fabrication,
+packaging, memory,
+
+95
+00:04:33,460 --> 00:04:35,440
+testing, shipping, and
+inventory write downs.
+
+96
+00:04:35,840 --> 00:04:39,320
+What remains is one hundred and fifty
+three point four six billion dollars in gross
+
+97
+00:04:39,340 --> 00:04:40,240
+profit.
+
+98
+00:04:40,260 --> 00:04:41,680
+Next come operating expenses.
+
+99
+00:04:42,100 --> 00:04:45,160
+Research and development reached
+eighteen point five billion dollars.
+
+100
+00:04:45,380 --> 00:04:47,280
+Sounds massive until you
+divide it by revenue.
+
+101
+00:04:47,680 --> 00:04:49,226
+Literally eight point six percent.
+
+102
+00:04:49,246 --> 00:04:51,660
+Add roughly four point six
+billion in sales, general,
+
+103
+00:04:51,680 --> 00:04:55,420
+and administrative costs, and almost
+nothing leaks between the gross line and the
+
+104
+00:04:55,440 --> 00:04:56,320
+operating line.
+
+105
+00:04:56,340 --> 00:04:59,800
+Operating income lands at one hundred and
+thirty point three nine billion dollars,
+
+106
+00:04:59,820 --> 00:05:02,040
+a sixty point four
+percent operating margin.
+
+107
+00:05:02,480 --> 00:05:06,336
+After taxes and other income, net income
+finishes at one hundred and twenty point
+
+108
+00:05:06,356 --> 00:05:07,680
+zero seven billion dollars.
+
+109
+00:05:07,700 --> 00:05:12,080
+Fifty five point six cents of net
+profit on every single dollar collected.
+
+110
+00:05:12,540 --> 00:05:14,460
+Even more wild, watch the cash pile.
+
+111
+00:05:14,800 --> 00:05:18,100
+Operating cash flow hit one hundred and
+two point seven two billion dollars.
+
+112
+00:05:18,380 --> 00:05:21,920
+NVIDIA repurchased forty point zero nine
+billion dollars of its own stock and still
+
+113
+00:05:21,940 --> 00:05:25,060
+ended the year holding sixty two point
+five six billion dollars in cash,
+
+114
+00:05:25,480 --> 00:05:29,340
+cash equivalents, and marketable
+securities against just eight point five billion in
+
+115
+00:05:29,360 --> 00:05:30,200
+total debt.
+
+116
+00:05:30,220 --> 00:05:32,040
+On paper, that balance
+sheet looks invincible.
+
+117
+00:05:32,640 --> 00:05:33,860
+Now flip to Page 70.
+
+118
+00:05:35,367 --> 00:05:39,227
+What does a fabless chip designer do when
+its customers are borrowing billions just
+
+119
+00:05:39,247 --> 00:05:43,487
+to build power plants, concrete shells,
+and server racks big enough to hold its
+
+120
+00:05:43,507 --> 00:05:44,207
+chips?
+
+121
+00:05:44,227 --> 00:05:47,407
+Financial analysts and commentators
+sometimes nickname what happened next the Bank
+
+122
+00:05:47,427 --> 00:05:48,347
+of NVIDIA.
+
+123
+00:05:48,367 --> 00:05:51,147
+To be completely precise, that
+label is market commentary,
+
+124
+00:05:51,407 --> 00:05:53,027
+not an official accounting
+line in the filing.
+
+125
+00:05:53,527 --> 00:05:58,227
+What IS printed right inside the audited
+Form 10 K is a stunning sixty four point
+
+126
+00:05:58,247 --> 00:06:00,927
+one five billion dollar
+web of equity stakes,
+
+127
+00:06:01,227 --> 00:06:02,227
+commitments, and guarantees.
+
+128
+00:06:02,927 --> 00:06:03,727
+Start on the balance sheet.
+
+129
+00:06:03,747 --> 00:06:07,467
+Non marketable equity securities, meaning
+investments in private companies without
+
+130
+00:06:07,487 --> 00:06:11,487
+public stock prices, exploded
+six point six X in a single year.
+
+131
+00:06:11,767 --> 00:06:15,047
+From three point three nine billion
+dollars to twenty two point two five billion
+
+132
+00:06:15,067 --> 00:06:15,827
+dollars.
+
+133
+00:06:15,847 --> 00:06:19,247
+Check the cash flow statement and cash
+purchases of those private stakes jumped
+
+134
+00:06:19,267 --> 00:06:23,607
+eleven point eight X, from one point
+four nine billion to seventeen point five
+
+135
+00:06:23,627 --> 00:06:25,867
+billion dollars in fiscal
+twenty twenty six alone.
+
+136
+00:06:26,367 --> 00:06:29,887
+On top of that, NVIDIA wired another
+thirteen billion dollars in cash for an
+
+137
+00:06:29,907 --> 00:06:32,107
+intellectual property license
+arrangement with Groq,
+
+138
+00:06:32,127 --> 00:06:35,567
+Inc., and sits on eleven point four
+billion dollars in pending investment
+
+139
+00:06:35,587 --> 00:06:39,087
+commitments expected substantially
+through fiscal twenty twenty seven.
+
+140
+00:06:39,107 --> 00:06:40,887
+Now read Page 70 line by line.
+
+141
+00:06:41,147 --> 00:06:44,537
+Multi year cloud service agreements
+hit twenty seven billion dollars.
+
+142
+00:06:44,557 --> 00:06:46,775
+Seven billion due in
+fiscal twenty twenty seven,
+
+143
+00:06:46,795 --> 00:06:50,087
+six billion in twenty twenty eight, five
+billion each in twenty twenty nine and
+
+144
+00:06:50,107 --> 00:06:52,367
+twenty thirty, then two
+billion annually after that.
+
+145
+00:06:52,667 --> 00:06:55,787
+The filing notes NVIDIA uses these
+cloud contracts to support R&D,
+
+146
+00:06:55,807 --> 00:06:56,807
+yet economically,
+
+147
+00:06:57,067 --> 00:07:00,267
+it is locking in long term revenue
+commitments to rent compute back from cloud
+
+148
+00:07:00,287 --> 00:07:01,587
+customers building on its chips.
+
+149
+00:07:02,127 --> 00:07:05,467
+Right beside that, Risk Factors disclose
+three point five billion dollars in land,
+
+150
+00:07:05,627 --> 00:07:08,507
+power, and shell guarantees for
+early stage datacenter partners.
+
+151
+00:07:09,067 --> 00:07:12,747
+If a partner defaults and escrow runs dry,
+NVIDIA may elect to assume those leases
+
+152
+00:07:12,767 --> 00:07:13,687
+itself.
+
+153
+00:07:13,707 --> 00:07:14,707
+Zoom out and trace the loop.
+
+154
+00:07:15,007 --> 00:07:17,967
+Cash leaves NVIDIA into private
+AI equity, Groq licensing,
+
+155
+00:07:18,507 --> 00:07:19,687
+cloud contracts, and lease guarantees.
+
+156
+00:07:20,387 --> 00:07:23,667
+That capital helps build data centers
+and buy racks packed with NVIDIA GPUs.
+
+157
+00:07:24,507 --> 00:07:26,947
+Revenue flows right back onto
+line one at sixty percent margins.
+
+158
+00:07:28,700 --> 00:07:32,360
+Every giant profit engine develops
+pressure points when growth rockets past two
+
+159
+00:07:32,380 --> 00:07:34,040
+hundred billion dollars.
+
+160
+00:07:34,060 --> 00:07:35,880
+Pull the red pen down to
+the concentration footnotes.
+
+161
+00:07:36,220 --> 00:07:40,106
+In fiscal twenty twenty six, literally
+one direct customer generated twenty two
+
+162
+00:07:40,126 --> 00:07:42,400
+percent of NVIDIA's entire revenue.
+
+163
+00:07:42,660 --> 00:07:44,800
+A second direct customer
+generated fourteen percent.
+
+164
+00:07:44,820 --> 00:07:48,120
+Just two buyers accounted for
+thirty six percent of total sales,
+
+165
+00:07:48,540 --> 00:07:52,020
+up sharply from twelve, eleven, and eleven
+percent across three customers a year
+
+166
+00:07:52,040 --> 00:07:52,780
+earlier.
+
+167
+00:07:52,800 --> 00:07:55,120
+Slide over to Accounts Receivable
+and the wedge gets even sharper.
+
+168
+00:07:55,140 --> 00:07:58,924
+Total receivables climbed sixty six point
+eight percent to thirty eight point four
+
+169
+00:07:58,944 --> 00:08:00,160
+seven billion dollars.
+
+170
+00:08:00,180 --> 00:08:02,058
+Three direct customers
+represented twenty five percent,
+
+171
+00:08:02,078 --> 00:08:04,700
+eighteen percent, and thirteen
+percent of that unpaid balance.
+
+172
+00:08:04,720 --> 00:08:08,560
+Fifty six percent of everything NVIDIA is
+waiting to collect sits with three buyers.
+
+173
+00:08:09,160 --> 00:08:12,560
+The filing also estimates one AI research
+and deployment company contributed a
+
+174
+00:08:12,580 --> 00:08:16,200
+meaningful amount of revenue indirectly
+by renting cloud capacity from NVIDIA's
+
+175
+00:08:16,220 --> 00:08:17,040
+customers.
+
+176
+00:08:17,060 --> 00:08:19,920
+Meanwhile, inventory more than
+doubled inside twelve months.
+
+177
+00:08:19,940 --> 00:08:23,500
+From ten point zero eight billion
+dollars to twenty one point four billion,
+
+178
+00:08:23,760 --> 00:08:26,680
+split between raw materials, work
+in process, and finished goods.
+
+179
+00:08:27,160 --> 00:08:30,820
+Alongside that build, NVIDIA charged four
+billion dollars in inventory provisions
+
+180
+00:08:30,840 --> 00:08:34,340
+directly into cost of revenue, more than
+double the one point six billion recorded a
+
+181
+00:08:34,360 --> 00:08:35,360
+year prior.
+
+182
+00:08:35,380 --> 00:08:37,720
+Here is the biggest number
+hiding in the entire audit.
+
+183
+00:08:38,040 --> 00:08:41,940
+Independent auditors flagged inventory
+valuation as a Critical Audit Matter because
+
+184
+00:08:41,960 --> 00:08:45,720
+sitting off balance sheet are ninety five
+point two billion dollars in inventory
+
+185
+00:08:45,740 --> 00:08:48,120
+purchase and long term
+supply capacity commitments.
+
+186
+00:08:48,140 --> 00:08:51,120
+Almost all payable through
+fiscal twenty twenty seven.
+
+187
+00:08:51,140 --> 00:08:52,440
+Contrast the two sides of the contract.
+
+188
+00:08:52,800 --> 00:08:56,520
+Upstream, NVIDIA locks itself into ninety
+five point two billion dollars of wafer,
+
+189
+00:08:56,780 --> 00:08:58,700
+memory, and packaging orders months ahead.
+
+190
+00:08:59,180 --> 00:09:02,260
+Downstream, the filing states plainly
+that customers can generally cancel,
+
+191
+00:09:02,520 --> 00:09:05,780
+change, or delay purchase orders
+with little notice and zero penalty.
+
+192
+00:09:06,240 --> 00:09:08,800
+When demand outruns supply,
+that leverage looks unstoppable.
+
+193
+00:09:09,360 --> 00:09:13,120
+If orders ever pause for even two
+quarters, that ninety five billion conveyor belt
+
+194
+00:09:13,140 --> 00:09:14,920
+keeps rolling straight
+onto the balance sheet.
+
+195
+00:09:16,467 --> 00:09:17,847
+Quick reminder before we stamp the ledger.
+
+196
+00:09:18,087 --> 00:09:20,607
+Nothing in this video is
+financial advice, a stock pick,
+
+197
+00:09:20,807 --> 00:09:21,667
+or a price target.
+
+198
+00:09:21,687 --> 00:09:26,347
+Strictly a forensic audit of three
+structural risks disclosed inside NVIDIA's own
+
+199
+00:09:26,367 --> 00:09:28,347
+fiscal twenty twenty six Form 10 K.
+
+200
+00:09:28,367 --> 00:09:30,107
+Risk one is custom silicon pressure.
+
+201
+00:09:30,547 --> 00:09:34,327
+The largest cloud buyers generating thirty
+six percent of direct revenue are also
+
+202
+00:09:34,347 --> 00:09:38,327
+designing their own in house AI
+accelerators to trim that seventy one percent
+
+203
+00:09:38,347 --> 00:09:39,347
+hardware tax.
+
+204
+00:09:39,427 --> 00:09:43,667
+Every workload shifted off GPU racks tests
+how thick the software moat really holds.
+
+205
+00:09:43,687 --> 00:09:46,347
+Risk two is ecosystem credit reflexivity.
+
+206
+00:09:46,787 --> 00:09:50,047
+When NVIDIA holds twenty two point
+two five billion in private AI stakes,
+
+207
+00:09:50,287 --> 00:09:51,927
+commits eleven point four billion more,
+
+208
+00:09:52,407 --> 00:09:55,027
+backs three point five
+billion in datacenter leases,
+
+209
+00:09:55,047 --> 00:09:57,327
+and signs twenty seven
+billion in cloud contracts,
+
+210
+00:09:57,707 --> 00:10:01,367
+a financing freeze among debt heavy
+Neocloud builders could hit both line one
+
+211
+00:10:01,387 --> 00:10:04,287
+revenue and balance sheet valuations
+in the exact same quarter.
+
+212
+00:10:05,047 --> 00:10:07,147
+Risk three is geography and supply shock.
+
+213
+00:10:07,447 --> 00:10:10,987
+Non US direct customer headquarters
+revenue already dropped from forty one percent
+
+214
+00:10:11,007 --> 00:10:13,347
+down to thirty one
+percent in a single year,
+
+215
+00:10:13,627 --> 00:10:16,307
+reflecting tighter export rules and
+domestic hyperscaler concentration.
+
+216
+00:10:16,967 --> 00:10:20,767
+Combine policy risk with a ninety five
+point two billion dollar supply commitment
+
+217
+00:10:20,787 --> 00:10:22,767
+and margin volatility can swing fast.
+
+218
+00:10:23,247 --> 00:10:24,247
+Now stamp the final verdict.
+
+219
+00:10:24,687 --> 00:10:27,327
+NVIDIA is not merely a
+chipmaker selling faster boxes.
+
+220
+00:10:27,827 --> 00:10:31,647
+It is an intellectual property tollbooth
+operating at sixty point four percent
+
+221
+00:10:31,667 --> 00:10:35,547
+operating margins with zero foundries,
+reinforced by a sixty four billion dollar
+
+222
+00:10:35,567 --> 00:10:40,187
+ecosystem loop and a ninety five billion
+dollar bet that the AI buildout never hits
+
+223
+00:10:40,207 --> 00:10:40,927
+the brakes.
+
+224
+00:10:40,947 --> 00:10:44,147
+And once you start reading past line
+one, you spot disguised financial engines
+
+225
+00:10:44,167 --> 00:10:45,107
+everywhere.
+
+226
+00:10:45,127 --> 00:10:48,607
+Next audit, we pull the Form 10 K on major
+airlines to uncover why flying passengers
+
+227
+00:10:48,627 --> 00:10:52,987
+barely breaks even while selling credit
+card miles became their real profit machine.
+
+228
+00:10:53,007 --> 00:10:54,007
+This is Not Boring Economics.
+
+229
+00:10:54,487 --> 00:10:55,487
+File closed.

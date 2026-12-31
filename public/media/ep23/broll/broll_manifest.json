@@ -1,0 +1,28 @@
+{
+  "episode": "ep23",
+  "totalMB": 4.65,
+  "maxMB": 45.0,
+  "verifySheet": "out/ep23_broll_verify.jpg",
+  "clips": [
+    {
+      "file": "public/media/ep23/broll/broll_01.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "durationSec": 6.0,
+      "startSec": 0.0,
+      "grade": "nbe-daylight-lift",
+      "autoCrop": null,
+      "meanLuma": 138.78,
+      "sizeBytes": 4872126,
+      "crf": 23,
+      "autoLifted": true,
+      "staticPath": "media/ep23/broll/broll_01.mp4",
+      "id": "pixabay_168811",
+      "source": "unknown",
+      "license": "Free Commercial",
+      "sourceUrl": "",
+      "query": "city intersection aerial traffic"
+    }
+  ]
+}

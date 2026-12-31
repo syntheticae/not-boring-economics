@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep12",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep12",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep12",
+  "assetName": "ep12_broll_vault.tar.gz",
+  "archiveBytes": 36767373,
+  "archiveSha256": "8d7abbf0f61ccec44dfb89b9fb179d3c3f1b37c6d5bc7a963d6c38f3ba829734",
+  "rawTotalBytes": 36777147,
+  "clipCount": 12,
+  "archivedUtc": "2026-12-25T12:06:43Z",
+  "restoreCommand": "py scripts/archive_episode_media.py restore --episode ep12",
+  "files": [
+    {
+      "name": "broll_01_cash_fan.mp4",
+      "bytes": 3300440,
+      "sha256": "a81c4dc1cf8c5253aa894b52fd008ad6c1ffcecf7ea1388957e68dd5aa2f0afb"
+    },
+    {
+      "name": "broll_02_dollar_calc.mp4",
+      "bytes": 3010791,
+      "sha256": "03f98083bf8598e4bc8be391f39cfd4ef6c2f976ef514dd7972bc27cb4f18e3a"
+    },
+    {
+      "name": "broll_03_gavel_desk.mp4",
+      "bytes": 1725711,
+      "sha256": "04ceaa5780350e9a5d71a1ff11f22a13e7dcfe73dbe67dc4188e35004876b9ee"
+    },
+    {
+      "name": "broll_04_gavel_contract.mp4",
+      "bytes": 1594889,
+      "sha256": "19900aea50b3f7cb0aec3d2cf3b3d68009973fda2c9dcc3fe2a77ef0490e1dbd"
+    },
+    {
+      "name": "broll_05_classroom.mp4",
+      "bytes": 3621375,
+      "sha256": "5460b9eb32a8f372aab6cecb644fe25bd42a4afd5a68ce58554e2d4a6ae31735"
+    },
+    {
+      "name": "broll_06_edinburgh_campus.mp4",
+      "bytes": 5145900,
+      "sha256": "6373c3ff457b4360ed6118969ce0e28f6bbf5c1d5b50eff776d0697514eb8aee"
+    },
+    {
+      "name": "broll_07_cell_tower.mp4",
+      "bytes": 2310244,
+      "sha256": "a49d4b64ce7a7d0a0753c3d93b8b845dbab4f56fa246365f90f7f80ea262526c"
+    },
+    {
+      "name": "broll_08_boardroom.mp4",
+      "bytes": 3015850,
+      "sha256": "c5cd7c4e2fdb192af20a11ace7504f9da9a77fb1ce06735db7032645b43a6f3b"
+    },
+    {
+      "name": "broll_09_exec_meeting.mp4",
+      "bytes": 2294028,
+      "sha256": "5ecbec932080ca7dbe025dc6938214f33ca4fffd68f09411090e3a2c87930b03"
+    },
+    {
+      "name": "broll_10_analyst_desk.mp4",
+      "bytes": 939647,
+      "sha256": "bf0e50bc9ba114c444f57fa9c2c48c48b9495f67cbefcbb1811b69aabd1ab1d6"
+    },
+    {
+      "name": "broll_11_phone_bid.mp4",
+      "bytes": 3949980,
+      "sha256": "7c3ecfe358f4682be66aae94753503dbca8c369498b1cab045b0828871f4bd0b"
+    },
+    {
+      "name": "broll_12_skyline.mp4",
+      "bytes": 5868292,
+      "sha256": "7752a2cc7db3ebf0afb2c919c30a7fa5eb84c04dc9618238349057fd6a8c141f"
+    }
+  ]
+}

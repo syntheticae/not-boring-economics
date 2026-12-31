@@ -1,0 +1,23 @@
+{
+  "episode": "ep14",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep14Short1Vertical",
+      "kind": "standalone_short",
+      "title": "Where Your $30 Uber Ride Actually Goes",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "text": "[[BEAT:hook]] Your thirty-dollar Uber ride costs double what you remember, while your driver swears their cut keeps shrinking. Both of you think the app pocketed half. Open Uber's twenty twenty-five Form ten-K and trace every cent. [[BEAT:split]] Across one hundred ninety-three point five billion dollars of platform bookings, seventy-three point one percent passes straight to drivers and merchants. On a proportional thirty-dollar receipt, that's twenty-one dollars and ninety-three cents. Uber records eight dollars and seven cents as revenue, but four dollars and eighty-six cents vanishes into Cost of Revenue, led by commercial auto insurance! [[BEAT:vault]] After overhead, Uber's real operating profit is eighty-six cents. The twist? Uber built its own captive insurance vault holding thirteen point seven billion dollars in reserves by third-quarter twenty twenty-six, earning hundreds of millions in bond interest while claims wait years to settle!"
+    },
+    {
+      "id": "short2",
+      "compId": "Ep14Short2Vertical",
+      "kind": "standalone_short",
+      "title": "Why Uber's Profit Dropped 92% While Cash Surged",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "text": "[[BEAT:hook]] In third-quarter twenty twenty-six, Uber's headline net profit crashed ninety-two percent, dropping from six point six billion dollars down to five hundred twelve million. Yet in that exact same quarter, Uber's real operating profit jumped thirty percent! How can both numbers be true? [[BEAT:tax_mirage]] Open Uber's twenty twenty-five Form ten-K. Uber earned five point five seven billion dollars in operating profit, yet reported ten point zero five billion dollars in net profit because it booked a negative four point three five billion dollar tax bill! Unlocking a five billion dollar Netherlands deferred-tax shield from old startup losses inflated reported profit while cash taxes were just three hundred forty-five million. [[BEAT:cash_truth]] Once that one-time tax boost lapped in twenty twenty-six, paper net income plunged ninety-two percent even as Uber generated seven point six billion dollars in nine-month free cash flow!"
+    }
+  ]
+}

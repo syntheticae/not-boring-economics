@@ -1,0 +1,1293 @@
+1
+00:00:00,000 --> 00:00:04,940
+This single warehouse receipt
+explains a $275 billion empire.
+
+2
+00:00:05,380 --> 00:00:07,580
+Line 1 is a hot dog and soda for $1.50,
+
+3
+00:00:07,760 --> 00:00:09,100
+same price since 1985.
+
+4
+00:00:09,780 --> 00:00:11,840
+Line 2 is a whole rotisserie
+chicken for $4.99,
+
+5
+00:00:12,360 --> 00:00:13,360
+barely breaking even.
+
+6
+00:00:13,580 --> 00:00:16,120
+And if you stop reading there, you
+completely fall for the illusion,
+
+7
+00:00:16,860 --> 00:00:21,540
+because Line 3 is the real money machine,
+$65 a year just to walk through the front
+
+8
+00:00:21,560 --> 00:00:22,260
+door.
+
+9
+00:00:22,280 --> 00:00:25,360
+Here is the Wild Math straight
+from Costco's 2025 Form 10K.
+
+10
+00:00:25,660 --> 00:00:28,200
+They sold $270 billion
+of bulk merchandise.
+
+11
+00:00:28,220 --> 00:00:30,840
+After buying the goods and
+paying every warehouse worker,
+
+12
+00:00:31,080 --> 00:00:33,820
+retail operations kept just $5.06 billion.
+
+13
+00:00:34,600 --> 00:00:37,260
+That is less than two
+cents on every dollar sold.
+
+14
+00:00:37,760 --> 00:00:39,980
+Now look at that tiny
+plastic membership card.
+
+15
+00:00:40,400 --> 00:00:44,960
+It pulled in $5.32 billion in
+fees with almost zero extra cost.
+
+16
+00:00:45,460 --> 00:00:46,220
+Wait a second.
+
+17
+00:00:46,240 --> 00:00:49,700
+Over half of Costco's entire operating
+profit came from a card you bought before
+
+18
+00:00:49,720 --> 00:00:51,520
+putting one item in your cart.
+
+19
+00:00:51,880 --> 00:00:53,340
+This is Not Boring Economics.
+
+20
+00:00:53,980 --> 00:00:54,980
+Let's audit the receipt.
+
+21
+00:00:58,000 --> 00:00:59,480
+Look inside a normal American supermarket
+
+22
+00:01:00,120 --> 00:01:03,420
+and you are staring at roughly thirty
+thousand to forty thousand different products.
+
+23
+00:01:03,440 --> 00:01:04,600
+Twelve kinds of ketchup.
+
+24
+00:01:04,620 --> 00:01:05,940
+Eighteen shapes of pasta.
+
+25
+00:01:06,380 --> 00:01:10,480
+Endless shelving paying rent just to hold
+slow moving bottles that expire before
+
+26
+00:01:10,500 --> 00:01:11,500
+anyone notices.
+
+27
+00:01:11,520 --> 00:01:15,160
+Now walk into one of Costco's nine hundred
+and fourteen warehouses spanning fourteen
+
+28
+00:01:15,180 --> 00:01:19,020
+countries and territories, including over
+six hundred across the United States and
+
+29
+00:01:19,040 --> 00:01:20,160
+over one hundred in Canada.
+
+30
+00:01:20,480 --> 00:01:23,800
+That giant concrete box carries less
+than four thousand active products.
+
+31
+00:01:24,220 --> 00:01:27,975
+That exact rule is printed right inside
+Costco's fiscal twenty twenty five Form 10
+
+32
+00:01:27,995 --> 00:01:28,580
+K.
+
+33
+00:01:28,600 --> 00:01:32,000
+Why would a retailer doing roughly two
+hundred and ninety five million dollars per
+
+34
+00:01:32,020 --> 00:01:35,160
+warehouse purposely reject ninety
+percent of what a grocery store sells?
+
+35
+00:01:35,660 --> 00:01:37,340
+Because volume loves focus.
+
+36
+00:01:37,760 --> 00:01:41,600
+Cut your catalog by ten X and you push
+roughly ten times more demand through every
+
+37
+00:01:41,620 --> 00:01:42,440
+single SKU.
+
+38
+00:01:42,460 --> 00:01:45,720
+Instead of ordering twenty pallets of
+olive oil you can buy an entire seasonal
+
+39
+00:01:45,740 --> 00:01:46,620
+harvest.
+
+40
+00:01:46,640 --> 00:01:48,740
+Suppliers do not negotiate
+with Costco on price.
+
+41
+00:01:49,100 --> 00:01:51,780
+They compete just to keep one
+precious slot on the concrete floor.
+
+42
+00:01:52,120 --> 00:01:54,300
+Even the building itself
+strips out every wasted penny.
+
+43
+00:01:54,320 --> 00:01:55,940
+Unpolished concrete slabs.
+
+44
+00:01:55,960 --> 00:01:57,200
+Exposed steel rafters.
+
+45
+00:01:57,620 --> 00:02:00,940
+Forklifts rolling goods straight from
+shipping trucks onto display pallets with no
+
+46
+00:02:00,960 --> 00:02:03,460
+stockroom double handling
+and zero fancy store music.
+
+47
+00:02:04,100 --> 00:02:07,040
+And here is where Costco breaks
+the golden rule of retail.
+
+48
+00:02:07,440 --> 00:02:10,860
+Most chains price items at whatever
+shoppers will stomach and pocket the upside.
+
+49
+00:02:11,360 --> 00:02:15,200
+Costco reportedly enforces an internal
+ceiling described repeatedly in executive
+
+50
+00:02:15,220 --> 00:02:17,400
+interviews by co founder Jim Sinegal.
+
+51
+00:02:17,420 --> 00:02:21,280
+Roughly fourteen percent maximum markup
+on national brands and fifteen percent on
+
+52
+00:02:21,300 --> 00:02:21,820
+Kirkland Signature.
+
+53
+00:02:21,840 --> 00:02:25,640
+To be strictly accurate that exact
+numeric cap is corporate philosophy from
+
+54
+00:02:25,660 --> 00:02:28,380
+interviews rather than a
+printed clause inside the 10 K.
+
+55
+00:02:28,400 --> 00:02:30,080
+Even so the discipline is unmistakable.
+
+56
+00:02:30,480 --> 00:02:33,860
+When a vendor lowers its wholesale cost
+Costco passes the drop straight to the
+
+57
+00:02:33,880 --> 00:02:35,580
+shopper rather than
+keeping a fatter spread.
+
+58
+00:02:35,980 --> 00:02:39,100
+Check the audited filings across
+American retail to feel the shockwave.
+
+59
+00:02:39,420 --> 00:02:43,140
+In fiscal twenty twenty five Kroger posted
+a twenty two point nine percent gross
+
+60
+00:02:43,160 --> 00:02:44,040
+margin.
+
+61
+00:02:44,060 --> 00:02:45,600
+Walmart hit twenty four
+point nine percent.
+
+62
+00:02:45,620 --> 00:02:47,400
+Target reached twenty
+seven point nine percent.
+
+63
+00:02:47,420 --> 00:02:47,920
+And Costco?
+
+64
+00:02:47,940 --> 00:02:49,620
+Eleven point one percent.
+
+65
+00:02:49,640 --> 00:02:52,200
+Less than half the margin of
+every major American rival.
+
+66
+00:02:52,560 --> 00:02:54,940
+On a traditional spreadsheet
+that looks like retail suicide.
+
+67
+00:02:55,500 --> 00:02:58,860
+In reality it is the sharpest competitive
+moat in the building because nobody
+
+68
+00:02:58,880 --> 00:03:02,780
+operating expensive cluttered aisles can
+survive fighting down at Costco's price
+
+69
+00:03:02,800 --> 00:03:03,800
+floor.
+
+70
+00:03:04,733 --> 00:03:07,693
+Now let us talk about the most famous
+price tag in American business.
+
+71
+00:03:08,133 --> 00:03:12,373
+A quarter pound beef hot dog and a twenty
+ounce soda for one dollar and fifty cents.
+
+72
+00:03:12,393 --> 00:03:15,233
+Completely unchanged since
+nineteen eighty five.
+
+73
+00:03:15,253 --> 00:03:18,633
+That means someone born the year Back to
+the Future hit theaters is now forty years
+
+74
+00:03:18,653 --> 00:03:21,593
+old and paying the exact same
+buck fifty at the food court.
+
+75
+00:03:21,893 --> 00:03:25,473
+Adjust that price for four decades of
+consumer inflation and that lunch combo should
+
+76
+00:03:25,493 --> 00:03:27,753
+cost well over four dollars
+and fifty cents today.
+
+77
+00:03:28,013 --> 00:03:31,794
+Every standard finance textbook screams
+at management to raise the price to two
+
+78
+00:03:31,814 --> 00:03:35,433
+dollars or two fifty and capture
+millions in effortless food court margin.
+
+79
+00:03:35,733 --> 00:03:38,873
+Former CEO Craig Jelinek explained in a
+twenty eighteen interview that when he
+
+80
+00:03:38,893 --> 00:03:42,193
+brought up raising the hot dog price co
+founder Jim Sinegal shut him down on the
+
+81
+00:03:42,213 --> 00:03:43,513
+spot and told him to figure it out.
+
+82
+00:03:43,833 --> 00:03:46,973
+So Costco refused to raise the sticker
+and attacked the supply chain instead.
+
+83
+00:03:47,273 --> 00:03:50,353
+Starting in two thousand and nine they
+built their own Kirkland Signature hot dog
+
+84
+00:03:50,373 --> 00:03:51,833
+manufacturing plants in house.
+
+85
+00:03:52,213 --> 00:03:55,373
+By producing the links themselves they
+stripped out third party vendor profit and
+
+86
+00:03:55,393 --> 00:03:58,993
+kept total control over every fraction of
+a cent in processing and packaging costs.
+
+87
+00:03:59,733 --> 00:04:03,706
+Then they took vertical integration to a
+completely different scale for the four
+
+88
+00:04:03,726 --> 00:04:05,693
+dollar ninety nine cent
+rotisserie chicken.
+
+89
+00:04:05,713 --> 00:04:09,373
+When outside poultry prices climbed Costco
+committed roughly four hundred and fifty
+
+90
+00:04:09,393 --> 00:04:14,513
+million dollars to launch a giant
+dedicated complex in Fremont Nebraska through
+
+91
+00:04:14,533 --> 00:04:15,533
+Lincoln Premium Poultry.
+
+92
+00:04:15,873 --> 00:04:19,733
+Today that operation processes roughly
+two million chickens every single week,
+
+93
+00:04:20,113 --> 00:04:22,453
+around one hundred million birds a year,
+anchoring more than one hundred and fifty
+
+94
+00:04:22,473 --> 00:04:25,113
+million rotisserie
+chickens sold worldwide.
+
+95
+00:04:25,133 --> 00:04:29,493
+Pause and do the forensic math on why
+they went to war over pennies on poultry.
+
+96
+00:04:29,913 --> 00:04:31,693
+Costco is not trying to
+get rich on your lunch.
+
+97
+00:04:32,033 --> 00:04:34,013
+It is defending a psychological contract.
+
+98
+00:04:34,413 --> 00:04:38,213
+Raise the hot dog fifty cents and sure you
+might recover a few tens of millions in
+
+99
+00:04:38,233 --> 00:04:39,173
+food court spread.
+
+100
+00:04:39,193 --> 00:04:43,013
+Break the trust of loyal members who feel
+Costco stopped fighting inflation for them
+
+101
+00:04:43,273 --> 00:04:46,713
+and you suddenly threaten over five
+billion dollars in recurring membership fees.
+
+102
+00:04:47,233 --> 00:04:50,093
+Oh and notice where those
+rotisserie chickens actually live?
+
+103
+00:04:50,713 --> 00:04:51,353
+Never by the front door.
+
+104
+00:04:51,373 --> 00:04:55,253
+They sit dead center at the back wall
+forcing you past giant televisions,
+
+105
+00:04:55,593 --> 00:04:56,593
+bulk snack towers,
+
+106
+00:04:56,813 --> 00:05:00,393
+seasonal pallets, and constantly shifting
+treasure hunt displays with zero aisle
+
+107
+00:05:00,413 --> 00:05:01,113
+signs.
+
+108
+00:05:01,133 --> 00:05:02,333
+You walk in for a five dollar chicken.
+
+109
+00:05:02,673 --> 00:05:04,593
+You walk out pushing a
+two hundred dollar cart.
+
+110
+00:05:06,333 --> 00:05:09,493
+Time to stop telling stories and
+open the actual audited receipts.
+
+111
+00:05:10,093 --> 00:05:13,873
+Every single figure on screen comes
+directly from Costco Wholesale Corporation's
+
+112
+00:05:13,893 --> 00:05:17,252
+fiscal twenty twenty five Form 10 K for
+the year ended August thirty first twenty
+
+113
+00:05:17,272 --> 00:05:17,953
+twenty five.
+
+114
+00:05:17,973 --> 00:05:21,113
+Let us trace every dollar from the
+very top line down to net profit.
+
+115
+00:05:21,613 --> 00:05:25,513
+Line one total revenue hit two hundred and
+seventy five point two billion dollars.
+
+116
+00:05:25,533 --> 00:05:27,773
+That splits cleanly into two
+completely different engines.
+
+117
+00:05:28,313 --> 00:05:31,653
+Net merchandise sales reached two hundred
+and sixty nine point nine billion dollars,
+
+118
+00:05:31,673 --> 00:05:34,753
+up eight point one percent from two
+hundred and forty nine point six billion the
+
+119
+00:05:34,773 --> 00:05:35,073
+year prior.
+
+120
+00:05:35,093 --> 00:05:39,253
+Right underneath sits membership fees
+at five point three two billion dollars.
+
+121
+00:05:39,273 --> 00:05:40,273
+Notice the proportion.
+
+122
+00:05:40,293 --> 00:05:43,893
+Membership fees represent literally one
+point nine three percent of total revenue.
+
+123
+00:05:44,513 --> 00:05:45,653
+Now subtract merchandise costs.
+
+124
+00:05:45,673 --> 00:05:49,553
+Two hundred and thirty nine point nine
+billion dollars leaves immediately to pay
+
+125
+00:05:49,573 --> 00:05:51,313
+farmers factories and freight carriers.
+
+126
+00:05:51,773 --> 00:05:55,293
+What remains is thirty point zero three
+billion dollars in merchandise gross profit,
+
+127
+00:05:55,433 --> 00:05:56,793
+or eleven point one two percent.
+
+128
+00:05:56,813 --> 00:05:59,573
+Next subtract selling general
+and administrative expenses.
+
+129
+00:06:00,013 --> 00:06:02,193
+Payroll for hundreds of
+thousands of warehouse employees,
+
+130
+00:06:02,453 --> 00:06:03,453
+healthcare, insurance,
+
+131
+00:06:03,933 --> 00:06:07,033
+utilities, and upkeep consume twenty
+four point nine seven billion dollars.
+
+132
+00:06:07,053 --> 00:06:10,733
+Add everything together and reported
+operating income equals ten point three eight
+
+133
+00:06:10,753 --> 00:06:11,833
+billion dollars.
+
+134
+00:06:11,853 --> 00:06:15,553
+Now pull out the red pen and do the
+experiment Wall Street analysts run every single
+
+135
+00:06:15,573 --> 00:06:16,193
+quarter.
+
+136
+00:06:16,213 --> 00:06:17,873
+Cross off the membership card completely.
+
+137
+00:06:18,433 --> 00:06:21,913
+What did the global retail machine earn
+purely from moving mountains of groceries
+
+138
+00:06:22,573 --> 00:06:23,573
+furniture electronics
+
+139
+00:06:23,813 --> 00:06:24,593
+and tires?
+
+140
+00:06:24,613 --> 00:06:27,233
+Just five point zero six billion dollars.
+
+141
+00:06:27,253 --> 00:06:30,193
+That is one point eight seven
+percent operating margin,
+
+142
+00:06:30,433 --> 00:06:33,553
+less than two cents kept out of every
+single dollar scanned at checkout.
+
+143
+00:06:33,573 --> 00:06:36,673
+Here is the number that flips your
+entire view of the company upside down.
+
+144
+00:06:36,933 --> 00:06:40,473
+Less than two percent of revenue delivered
+fifty one point three percent of total
+
+145
+00:06:40,493 --> 00:06:41,493
+operating income.
+
+146
+00:06:41,813 --> 00:06:44,899
+And if you compare those five point three
+two billion in fees against eight point
+
+147
+00:06:44,919 --> 00:06:46,813
+one billion in net income
+attributable to Costco,
+
+148
+00:06:47,293 --> 00:06:50,913
+membership fees equal sixty five point
+seven percent of bottom line profit.
+
+149
+00:06:51,333 --> 00:06:54,433
+Historically in leaner retail years that
+share climbed above seventy percent.
+
+150
+00:06:54,453 --> 00:06:58,073
+Best of all it behaves like software
+revenue without a software sales force.
+
+151
+00:06:58,093 --> 00:07:01,013
+Eighty one million paid households
+representing over one hundred and forty five
+
+152
+00:07:01,033 --> 00:07:05,893
+million cardholders renewed at ninety
+two point three percent across the United
+
+153
+00:07:05,913 --> 00:07:06,913
+States and Canada
+
+154
+00:07:07,133 --> 00:07:08,533
+and eighty nine point
+eight percent worldwide.
+
+155
+00:07:08,913 --> 00:07:10,133
+Retail fills the parking lot.
+
+156
+00:07:10,493 --> 00:07:12,573
+Subscriptions pay the
+dividend and build the empire.
+
+157
+00:07:14,300 --> 00:07:17,456
+If membership fees are the real engine
+then what happened on September first twenty
+
+158
+00:07:17,476 --> 00:07:20,600
+twenty four was pouring high octane
+fuel straight into the vault.
+
+159
+00:07:20,960 --> 00:07:24,600
+For the first time in seven years Costco
+raised its United States and Canada annual
+
+160
+00:07:24,620 --> 00:07:25,240
+fee.
+
+161
+00:07:25,260 --> 00:07:28,100
+Standard Gold Star climbed from
+sixty to sixty five dollars.
+
+162
+00:07:28,120 --> 00:07:31,170
+The upgraded Executive tier stepped up
+from one hundred and twenty to one hundred
+
+163
+00:07:31,190 --> 00:07:32,040
+and thirty dollars.
+
+164
+00:07:32,060 --> 00:07:34,680
+Five or ten dollars a year sounds
+harmless at the checkout counter.
+
+165
+00:07:35,080 --> 00:07:37,240
+Almost nobody cancels over
+forty two cents a month.
+
+166
+00:07:37,460 --> 00:07:41,900
+Now multiply that quiet nudge across tens
+of millions of renewing households with
+
+167
+00:07:41,920 --> 00:07:44,680
+essentially zero extra
+freight labor or shelf space.
+
+168
+00:07:45,060 --> 00:07:48,360
+Fiscal twenty twenty five membership fee
+revenue jumped ten point three percent year
+
+169
+00:07:48,380 --> 00:07:52,160
+over year, surging from four point eight
+three billion to five point three two
+
+170
+00:07:52,180 --> 00:07:53,080
+billion dollars.
+
+171
+00:07:53,100 --> 00:07:56,080
+Almost every extra penny drops
+directly toward operating income.
+
+172
+00:07:56,420 --> 00:07:57,720
+Do the quick consumer math too.
+
+173
+00:07:58,020 --> 00:08:02,080
+That extra sixty five dollars to upgrade
+from Gold Star to Executive pays for itself
+
+174
+00:08:02,100 --> 00:08:05,287
+through the two percent annual reward
+once a household spends three thousand two
+
+175
+00:08:05,307 --> 00:08:08,760
+hundred and fifty dollars a year, roughly
+two hundred and seventy one dollars a
+
+176
+00:08:08,780 --> 00:08:09,260
+month.
+
+177
+00:08:09,280 --> 00:08:13,400
+And that brings us to the single most
+lethal statistic buried inside Costco's fiscal
+
+178
+00:08:13,420 --> 00:08:15,100
+twenty twenty five Form 10 K.
+
+179
+00:08:15,120 --> 00:08:16,640
+Count the Executive tier.
+
+180
+00:08:16,660 --> 00:08:20,020
+Thirty eight point seven million paid
+households carry that upgraded card,
+
+181
+00:08:20,040 --> 00:08:22,700
+up from thirty five point four
+million just one year earlier.
+
+182
+00:08:23,100 --> 00:08:25,780
+That is still less than half of
+Costco's paid membership base.
+
+183
+00:08:26,140 --> 00:08:27,020
+Wait for this number.
+
+184
+00:08:27,040 --> 00:08:31,100
+Those Executive members drive seventy
+three point six percent of all worldwide net
+
+185
+00:08:31,120 --> 00:08:32,000
+sales.
+
+186
+00:08:32,020 --> 00:08:32,640
+Why?
+
+187
+00:08:32,660 --> 00:08:33,660
+Pure behavioral economics.
+
+188
+00:08:34,240 --> 00:08:37,400
+Once a family prepays one hundred and
+thirty dollars and watches a two percent
+
+189
+00:08:37,420 --> 00:08:41,300
+reward check accumulate every weekend
+they stop casually drifting over to rival
+
+190
+00:08:41,320 --> 00:08:42,240
+supermarkets.
+
+191
+00:08:42,260 --> 00:08:45,440
+Every dollar spent at a competitor feels
+like leaving cashback on the table.
+
+192
+00:08:45,460 --> 00:08:50,180
+Sunk cost turns ordinary grocery runs
+into a self reinforcing loyalty flywheel.
+
+193
+00:08:50,400 --> 00:08:54,180
+Waiting down every single aisle to amplify
+that lock in is Kirkland Signature.
+
+194
+00:08:54,580 --> 00:08:58,000
+Inside the 10 K Costco states clearly that
+Kirkland products typically save members
+
+195
+00:08:58,020 --> 00:09:00,260
+fifteen to twenty percent
+compared with national brands
+
+196
+00:09:00,720 --> 00:09:03,340
+while delivering higher profit
+margins to Costco itself.
+
+197
+00:09:03,800 --> 00:09:04,800
+No national TV commercials.
+
+198
+00:09:05,160 --> 00:09:06,080
+No celebrity endorsements.
+
+199
+00:09:06,100 --> 00:09:09,840
+Just concentrated pallet volume
+disguised behind one house label.
+
+200
+00:09:10,260 --> 00:09:13,620
+The more you trust Kirkland the harder it
+becomes to ever walk away from that card.
+
+201
+00:09:15,300 --> 00:09:17,840
+Up to this point we have only
+audited the income statement.
+
+202
+00:09:18,320 --> 00:09:22,600
+Flip over to Costco's fiscal twenty twenty
+five balance sheet and an even sneakier
+
+203
+00:09:22,620 --> 00:09:24,840
+financial superpower jumps
+straight off the ledger.
+
+204
+00:09:25,380 --> 00:09:28,040
+Most traditional retailers
+constantly bleed working capital.
+
+205
+00:09:28,420 --> 00:09:31,080
+They borrow money to stock slow
+shelves, pay suppliers early,
+
+206
+00:09:31,380 --> 00:09:34,700
+then sit around praying shoppers show up
+before the bank interest eats their profit.
+
+207
+00:09:35,040 --> 00:09:37,380
+Costco runs that entire clock backward.
+
+208
+00:09:37,700 --> 00:09:39,880
+Look closely at the fiscal
+year end inventory line.
+
+209
+00:09:40,280 --> 00:09:43,460
+Against nearly two hundred and forty
+billion dollars in annual merchandise costs
+
+210
+00:09:43,480 --> 00:09:47,920
+Costco held just eighteen point one two
+billion dollars of merchandise inside its
+
+211
+00:09:47,940 --> 00:09:48,700
+warehouses.
+
+212
+00:09:48,720 --> 00:09:52,294
+Divide those numbers and you discover
+inventory turns over roughly thirteen point
+
+213
+00:09:52,314 --> 00:09:53,820
+two times every single year.
+
+214
+00:09:54,100 --> 00:09:57,500
+That means on average a pallet lands on
+the concrete floor and clears the checkout
+
+215
+00:09:57,520 --> 00:09:59,580
+register in just twenty
+seven point six days.
+
+216
+00:09:59,980 --> 00:10:03,740
+Nearly all shoppers pay immediately with
+debit cash or cards that settle in days,
+
+217
+00:10:04,180 --> 00:10:05,160
+not months.
+
+218
+00:10:05,180 --> 00:10:08,040
+Now stare directly beside
+that row at Accounts Payable.
+
+219
+00:10:08,560 --> 00:10:12,140
+At fiscal year end Costco still owed
+its suppliers nineteen point seven eight
+
+220
+00:10:12,160 --> 00:10:13,420
+billion dollars.
+
+221
+00:10:13,440 --> 00:10:17,240
+Measure that against merchandise costs and
+Costco averages roughly thirty point one
+
+222
+00:10:17,260 --> 00:10:18,260
+days to pay vendors.
+
+223
+00:10:18,440 --> 00:10:20,080
+Do the subtraction right on the napkin.
+
+224
+00:10:20,100 --> 00:10:24,000
+Twenty seven point six days to turn goods
+into cash versus thirty point one days
+
+225
+00:10:24,020 --> 00:10:25,020
+before paying the invoice.
+
+226
+00:10:25,500 --> 00:10:29,260
+Costco collects your money roughly two
+and a half days before it even owes the
+
+227
+00:10:29,280 --> 00:10:30,280
+vendor a dime.
+
+228
+00:10:30,640 --> 00:10:34,880
+That negative cash gap generates one
+point six seven billion dollars in pure
+
+229
+00:10:34,900 --> 00:10:36,240
+supplier funded float.
+
+230
+00:10:36,260 --> 00:10:39,280
+Now stack Deferred Membership
+Fees directly on top.
+
+231
+00:10:39,300 --> 00:10:43,360
+Because eighty one million households
+prepay their annual ticket upfront Costco
+
+232
+00:10:43,380 --> 00:10:47,280
+holds another two point eight five billion
+dollars in unearned cash sitting on the
+
+233
+00:10:47,300 --> 00:10:49,560
+balance sheet waiting to be
+recognized month by month.
+
+234
+00:10:50,100 --> 00:10:51,100
+Combine those two levers together.
+
+235
+00:10:51,440 --> 00:10:56,060
+Costco operates on roughly four point five
+billion dollars of interest free working
+
+236
+00:10:56,080 --> 00:10:57,080
+capital float.
+
+237
+00:10:57,120 --> 00:10:58,880
+Think about how absurd that advantage is.
+
+238
+00:10:59,200 --> 00:11:00,740
+Long before breaking ground
+on the next warehouse
+
+239
+00:11:01,260 --> 00:11:04,740
+members and suppliers essentially front
+the cash to build the roof over their heads.
+
+240
+00:11:06,533 --> 00:11:10,513
+Every genius business model looks
+bulletproof on a clean spreadsheet until you
+
+241
+00:11:10,533 --> 00:11:12,613
+stress test where it can actually crack.
+
+242
+00:11:13,053 --> 00:11:15,013
+Quick disclaimer before we
+pull the red pen back out.
+
+243
+00:11:15,373 --> 00:11:17,513
+Nothing here is financial
+advice or a stock pitch,
+
+244
+00:11:17,533 --> 00:11:21,753
+strictly a forensic audit of the three
+structural risks staring right out of
+
+245
+00:11:21,773 --> 00:11:22,773
+Costco's filings.
+
+246
+00:11:22,993 --> 00:11:24,293
+Risk one is e commerce physics.
+
+247
+00:11:24,993 --> 00:11:27,893
+Costco's warehouse model works because
+customers act as their own free delivery
+
+248
+00:11:27,913 --> 00:11:31,453
+drivers lifting forty pound bags
+of pet food into their own trunks.
+
+249
+00:11:31,973 --> 00:11:35,353
+Shipping bulky heavy paper towels and
+cases of sparkling water to individual
+
+250
+00:11:35,373 --> 00:11:38,593
+suburban doorsteps burns
+freight cash brutally fast.
+
+251
+00:11:39,113 --> 00:11:42,733
+When your retail operating cushion sits at
+one point eight seven percent every last
+
+252
+00:11:42,753 --> 00:11:43,993
+mile misstep hits hard.
+
+253
+00:11:44,393 --> 00:11:45,893
+Risk two is operating cost creep.
+
+254
+00:11:46,233 --> 00:11:49,433
+Costco's S G and A line already consumes
+twenty four point nine seven billion
+
+255
+00:11:49,453 --> 00:11:50,453
+dollars every year.
+
+256
+00:11:50,873 --> 00:11:54,213
+Because generous hourly wages and employee
+healthcare power the floor persistent
+
+257
+00:11:54,233 --> 00:11:58,713
+wage inflation gradually narrows that
+razor thin retail margin unless traffic and
+
+258
+00:11:58,733 --> 00:12:00,513
+sales per warehouse keep marching upward.
+
+259
+00:12:00,973 --> 00:12:03,553
+Risk three is the crown
+jewel itself renewal rates.
+
+260
+00:12:03,573 --> 00:12:06,153
+Ninety two point three percent
+retention is extraordinary.
+
+261
+00:12:06,713 --> 00:12:11,073
+Yet because membership fees carry almost
+no variable cost even a single one percent
+
+262
+00:12:11,093 --> 00:12:15,293
+slip in renewals slices directly into
+pure operating profit with zero offsetting
+
+263
+00:12:15,313 --> 00:12:16,173
+cost savings.
+
+264
+00:12:16,193 --> 00:12:19,993
+That is the exact reason Costco guards
+the dollar fifty hot dog like a fortified
+
+265
+00:12:20,013 --> 00:12:21,013
+wall.
+
+266
+00:12:21,093 --> 00:12:23,793
+Now zoom all the way out
+and stamp the final ledger.
+
+267
+00:12:24,233 --> 00:12:27,633
+Costco is not a grocery store that happens
+to offer a loyalty club on the side.
+
+268
+00:12:27,913 --> 00:12:32,093
+Costco is a five point three two billion
+dollar subscription buying club brilliantly
+
+269
+00:12:32,113 --> 00:12:36,213
+disguised as a bulk grocery warehouse,
+engineered on four thousand SKUs,
+
+270
+00:12:36,393 --> 00:12:39,673
+self funding negative working
+capital, and fierce member trust.
+
+271
+00:12:40,213 --> 00:12:43,413
+And once you train your eyes to spot
+disguised business models you start catching
+
+272
+00:12:43,433 --> 00:12:44,253
+them everywhere.
+
+273
+00:12:44,273 --> 00:12:48,373
+In our next audit we pull the Form 10 K
+on major airlines to prove why flying your
+
+274
+00:12:48,393 --> 00:12:52,093
+seat across the ocean barely pays the
+bills and how selling credit card miles
+
+275
+00:12:52,113 --> 00:12:54,513
+quietly became their real
+money printing machine.
+
+276
+00:12:54,933 --> 00:12:56,213
+This is Not Boring Economics.
+
+277
+00:12:56,933 --> 00:12:57,933
+File closed.

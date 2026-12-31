@@ -1,0 +1,132 @@
+{
+  "episode": "ep33",
+  "title": "Drive a New Car 10 Feet and Lose $5,100",
+  "pillar": "Economic Thought Experiments",
+  "evidenceTrack": "Track 3",
+  "ticker": null,
+  "thumbnailText": "LEMON TAX",
+  "thumbnailFile": "Final/Episode 33/Ep33_Thumb_A.png",
+  "srtEnFile": "Final/Episode 33/Ep33_Master_16x9.en.srt",
+  "description": "Drive a brand-new $51,091 car 10 feet past the dealership gate and roughly $5,100 (~10%) vanishes before any mechanical wear — while the classic ~20% drop takes a full year. Inside George Akerlof's three-times-rejected 1970 Nobel Prize paper 'The Market for Lemons,' empirical U.S. & Swiss auto-market audits, and how Certified Pre-Owned warranties, CARFAX, and Lemon Laws keep uncertain markets from collapsing to zero.\n\nDisclaimer: Educational economic and primary-source analysis only — never financial, tax, or car-buying advice.\n\nChapters:\n0:00 Why a 10-Foot Drive Erases $5,100 Before Any Wear\n1:03 The 13-Page Used-Car Paper Rejected Three Times\n2:05 Inside Akerlof's Adverse Selection Spiral\n3:04 Where the $5,100 Curb Drop Meets 5-Year Reality\n4:00 The Surprise Audit: Where Lemons Actually Hide\n4:55 How Warranties, CARFAX, and Lemon Laws Save the Lot\n6:00 Why the Lemon Trap Runs Far Beyond Used Cars\n\nPrimary Sources:\n- Akerlof (1970, QJE): https://doi.org/10.2307/1879431\n- Akerlof Nobel Essay (2001): https://www.nobelprize.org/prizes/economic-sciences/2001/akerlof/article/\n- Cox Auto/KBB Nov 2026 ATP: https://www.coxautoinc.com/market-insights/november-2026-kelley-blue-book-average-transaction-price/\n- iSeeCars 2026 Study: https://www.iseecars.com/cars-that-hold-their-value-study\n- CARFAX Depreciation: https://www.carfax.com/buying/car-depreciation\n- KBB Depreciation: https://www.kbb.com/car-advice/car-depreciation/\n- AAA Driving Costs (2026): https://newsroom.aaa.com/tag/your-driving-costs/\n- Lewis (2011, AER): https://www.aeaweb.org/articles?id=10.1257/aer.101.4.1535\n- Cutler & Reber (1998, QJE): https://doi.org/10.1162/003355398555649\n- FTC Magnuson-Moss: https://www.ftc.gov/tips-advice/business-center/guidance/businesspersons-guide-federal-warranty-law",
+  "tags": [
+    "Not Boring Economics",
+    "Market for Lemons",
+    "George Akerlof",
+    "New Car Depreciation",
+    "Asymmetric Information",
+    "Adverse Selection",
+    "Used Car Economics",
+    "Nobel Prize Economics",
+    "Certified Pre-Owned",
+    "CARFAX",
+    "Lemon Law",
+    "Microeconomics"
+  ],
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep33Short1Vertical",
+      "role": "standalone_short",
+      "title": "Why Driving a New Car 10 Feet Costs You $5,100",
+      "description": "Why a brand-new car loses ~$5,100 (~10%) the moment it crosses a dealership curb — debunking the 20% instant myth and unpacking George Akerlof's Nobel Prize adverse-selection trap. Educational economics analysis only."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep33Short2Vertical",
+      "role": "standalone_short",
+      "title": "The Rejected Used-Car Paper That Won the Nobel Prize",
+      "description": "Rejected three times by top economics journals as 'trivial' or 'wrong,' George Akerlof's 13-page 1970 paper on bad used cars won the 2001 Nobel Prize and explains warranties, CPO inspections, and history reports. Educational economics analysis only."
+    }
+  ],
+  "openingArchetype": "CounterintuitiveNumberReveal",
+  "thumbnailArchetype": "SurrealMaterialTransform",
+  "bgPalette": "WARM_CREAM",
+  "layoutGeometry": "Z-Depth Breakthrough",
+  "bgmActs": [
+    "bgm_nbe_market_b.mp3"
+  ],
+  "durationSec": 421.01,
+  "gateReviews": {
+    "gateA": {
+      "rounds": 1,
+      "verdict": "PASS",
+      "score": 92,
+      "winner": "OptA (WARM_CREAM / Z-Depth Breakthrough / Top Massive Solid Banner / LEMON TAX)",
+      "minDeltaE": 71.56
+    },
+    "gateS": {
+      "rounds": 2,
+      "verdict": "PASS",
+      "score": 95,
+      "puckZeroResynth": true,
+      "wpmRange16x9": "191.3-193.0",
+      "wpmRangeShorts": "179.3-179.6"
+    },
+    "gateB": {
+      "rounds": 2,
+      "verdict": "PASS",
+      "score": 96,
+      "rndVerdict": "PROMOTE",
+      "promotedComponent": "AsymmetricLemonCollapseBoard.tsx"
+    }
+  },
+  "cloudRunId": "52703996952",
+  "outputs": {
+    "master16x9": {
+      "file": "Ep33_Master_16x9.mp4",
+      "durationSec": 421.01,
+      "sizeMiB": 420.39,
+      "lufs": -14.7,
+      "truePeak": -4.0,
+      "bgmActCount": 1,
+      "sha256": "1ad0ab1808c64dc2c4cce2692b63c577ce59e64da91f796e1ccbeb3ad5a7aaa2"
+    },
+    "verticals": [
+      {
+        "file": "Ep33_Short1_9x16.mp4",
+        "durationSec": 43.91,
+        "sizeMiB": 30.54,
+        "lufs": -14.4,
+        "truePeak": -4.3,
+        "sha256": "3da4a6306067cb6e67cff38837cedb41345b94031ee1be8f9f4eff7d8093fb84"
+      },
+      {
+        "file": "Ep33_Short2_9x16.mp4",
+        "durationSec": 47.71,
+        "sizeMiB": 32.61,
+        "lufs": -14.5,
+        "truePeak": -4.0,
+        "sha256": "74e33bac63db141efd17576537fa5f77afcc8854a60116582e11f3dddb6da4c2"
+      }
+    ]
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v5.4",
+    "startedUtc": "2026-12-30T06:01:49Z",
+    "dispatchedUtc": "2026-12-30T07:33:39Z",
+    "completedUtc": "2026-12-30T07:49:38Z",
+    "totalCycleMinutes": 107.8,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 107.8,
+    "preProdMinutes": 91.8,
+    "cloudRenderMinutes": 10.5,
+    "proofQaMinutes": 3.7,
+    "deltaVsPrevMinutes": 7.8,
+    "tempoMedianPct": null,
+    "lufs": -14.7,
+    "truePeak": -4.0,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 1.7,
+      "sec_research": 13.4,
+      "script_vo": 27.7,
+      "tsx": 16.6,
+      "stills_qa": 32.4,
+      "qa_handoff": 3.7,
+      "cloudRender": 10.5
+    },
+    "topBottleneck": "stills_qa (32.4m incl. ch05 diorama alignment + Gate B R1 88->R2 96/100) & script_vo (27.7m incl. Pixabay 429 cooldown + vault raw hydration + 9/9 zero-resynth 4-wide Puck VO).",
+    "upgradeApplied": "Eliminated Windows npx tsc 15m hang via direct node --max-old-space-size=8192 tsc (~1m); promoted AsymmetricLemonCollapseBoard.tsx (Gate B R2 96/100 PROMOTE) pre-dispatch to src/components/nbe/ (+ 3 cutouts hoisted to public/media/nbe/); hydrated cached vault raw B-roll on Pixabay 429 to ship 16 screened daylight clips (22.62 MB) with 0 foreign signs; cleared Gate A R1 (92/100), Gate S R2 (95/100, 9/9 zero-resynth Puck), Gate B R2 (96/100)."
+  }
+}

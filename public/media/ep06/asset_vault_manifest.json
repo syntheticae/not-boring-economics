@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep06",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep06",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep06",
+  "assetName": "ep06_assets_vault.tar.gz",
+  "archiveBytes": 22777086,
+  "archiveSha256": "ed31d45095370585577b0643770f5e4a40b30de488576209f529e05bdc1adf31",
+  "rawTotalBytes": 25009517,
+  "fileCount": 14,
+  "archivedUtc": "2026-12-31T03:35:18Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep06 --scope all",
+  "files": [
+    {
+      "path": "public/audio/ep06/full/ep06_ch01_vo.mp3",
+      "bytes": 2491437,
+      "sha256": "dca6db2e446824593ca602880922ae359d094fe2800a89b0dbd6048550cfbb85"
+    },
+    {
+      "path": "public/audio/ep06/full/ep06_ch02_vo.mp3",
+      "bytes": 2673453,
+      "sha256": "750f2a4ec1c6ec45da25b2143f88ecbb1856a2251d963753ff1ca9598a7bf3b2"
+    },
+    {
+      "path": "public/audio/ep06/full/ep06_ch03_vo.mp3",
+      "bytes": 3350061,
+      "sha256": "955af46e374ffd2c801edf1425c3794205a2ec81294dc1528b5cc741c9324af9"
+    },
+    {
+      "path": "public/audio/ep06/full/ep06_ch04_vo.mp3",
+      "bytes": 3585069,
+      "sha256": "f59a7aa5cf974851e68d269996da0571cda56653044707e23ade9fcb1a80fcd3"
+    },
+    {
+      "path": "public/audio/ep06/full/ep06_ch05_vo.mp3",
+      "bytes": 2837037,
+      "sha256": "494ae482273a27f054ab53f398e28e35a7e2131f7faae5880481c96484510320"
+    },
+    {
+      "path": "public/audio/ep06/full/ep06_ch06_vo.mp3",
+      "bytes": 2785581,
+      "sha256": "14f4b9d1e85c81e67c77271cdccb623ae8f6614ae65bee660a89d8756dee15e1"
+    },
+    {
+      "path": "public/audio/ep06/full/ep06_ch07_vo.mp3",
+      "bytes": 1983021,
+      "sha256": "827809a68af94dee3c9e2019d74882a09641ff8a75331e37dfd72e6d005a0326"
+    },
+    {
+      "path": "public/audio/ep06/vertical/ep06_short1_vo.mp3",
+      "bytes": 1045293,
+      "sha256": "3790a930a2713942e28afdb6aa8f6434906d6b941a7874eca8edc600ea754572"
+    },
+    {
+      "path": "public/audio/ep06/vertical/ep06_short2_vo.mp3",
+      "bytes": 1013805,
+      "sha256": "3ca2e5593ded165dc96260e807c0eb347cbfae9644feba92a8c9476f3a50e442"
+    },
+    {
+      "path": "public/audio/ep06/vertical/ep06_teaser1_vo.mp3",
+      "bytes": 1001517,
+      "sha256": "9d61136de2217e3efa56457f56b6e6730ab255cb0b271ad32e0d50d1836e2723"
+    },
+    {
+      "path": "public/media/ep06/barber_shears_cutout.png",
+      "bytes": 204818,
+      "sha256": "fc743bb77d06396663228fbd31fde3b58785676e74b23d1b4c51b1a59dde5cd8"
+    },
+    {
+      "path": "public/media/ep06/ep06_thumb_a.png",
+      "bytes": 1102361,
+      "sha256": "f38376354d1c627c93eef851a59ff3ec0d1cc0e5398825d0caaa2f62c29718a2"
+    },
+    {
+      "path": "public/media/ep06/flatscreen_tv_cutout.png",
+      "bytes": 391508,
+      "sha256": "e456d631757c198fcf7e1fbcbdf9d573a8d29e26aa93a9b10adb1f7e09b2e022"
+    },
+    {
+      "path": "public/media/ep06/vintage_tv_cutout.png",
+      "bytes": 544556,
+      "sha256": "4142e3321b9c0f9e8b7738428eaf22f20cf3a99c43da73cf6919c12d5b680253"
+    }
+  ]
+}

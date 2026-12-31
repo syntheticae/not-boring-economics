@@ -1,0 +1,28 @@
+{
+  "episode": "ep06",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "verticals": [
+    {
+      "id": "teaser1",
+      "compId": "Ep06Teaser1Vertical",
+      "title": "Why TVs Fell 99% While Haircuts Jumped 345%",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "text": "[[BEAT:hook_gap]] Compare a flat-screen TV price tag to your barbershop receipt and you'll spot the weirdest gap in economics. [[BEAT:bls_drop]] Pull official Bureau of Labor Statistics CPI data from nineteen eighty through twenty twenty-six. Quality-adjusted television prices plunged ninety-nine point one percent — one thousand dollars of nineteen eighty TV quality now costs nine dollars and thirty-one cents. Meanwhile, personal care and haircut services jumped three hundred forty-five percent. [[BEAT:ratio_slam]] That is a four hundred seventy-eight-fold split inside the exact same dollar! Not greedy barbers — it's Baumol's Cost Disease, where factory automation pulls wages higher across human jobs that can't be sped up. [[BEAT:cta]] Tap Related Video for the full forty-six-year breakdown."
+    },
+    {
+      "id": "short1",
+      "compId": "Ep06Short1Vertical",
+      "title": "Why a 1980 TV Cost $1,917 in Today's Money",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "text": "[[BEAT:hook_sears]] Think televisions were always cheap? Open the nineteen eighty Sears catalog and brace yourself. [[BEAT:catalog_math]] The cheapest twenty-five-inch color TV — with no remote control included — carried a sticker price of four hundred sixty-nine dollars and ninety-five cents. Adjust that for overall CPI inflation and it equals one thousand nine hundred seventeen dollars today. Want the deluxe wood-cabinet console? Nearly three thousand nine hundred dollars in today's money! [[BEAT:rebate_twist]] Today a sharper forty-three-inch smart screen sells for under two hundred bucks — while your haircut still takes thirty human minutes and costs forty-five dollars. Factories scaled screens; steel scissors couldn't scale. [[BEAT:close_note]] Follow for more everyday economics explained clearly."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep06Short2Vertical",
+      "title": "The Mozart Paradox Behind Your Haircut Bill",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_float.mp3",
+      "text": "[[BEAT:hook_mozart]] A Mozart string quartet explains why your haircut outpaced overall inflation in seventy-seven out of the last one hundred eighteen months. [[BEAT:quartet_rule]] In nineteen sixty-six, Princeton economists Baumol and Bowen pointed out a simple trap: playing Mozart takes four musicians thirty minutes — in seventeen eighty-seven and in twenty twenty-six. You can't automate the viola player or play twice as fast. [[BEAT:wage_pull]] When tech and factories pay higher wages thanks to soaring productivity, barbershops, hospitals, and colleges still have to raise pay just to keep workers — pushing prices up year after year. [[BEAT:ai_kicker]] Educational analysis, not financial advice. The faster AI moves, the pricier scarce human minutes get."
+    }
+  ]
+}

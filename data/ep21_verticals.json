@@ -1,0 +1,23 @@
+{
+  "episode": "ep21",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep21Short1Vertical",
+      "kind": "standalone_short",
+      "title": "How 1 Stranger Unlocked 30 Kidneys With $0",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "text": "[[BEAT:hook]] You risk 5 years in prison for buying a kidney, yet almost nobody knows how one stranger legally triggered 30 transplants. [[BEAT:barter_trap]] Imagine wanting to give your sister a kidney, only for blood types to block the gift. Federal law bans paying a stranger to swap. Standard exchanges demand multiple operating rooms at the very same minute so nobody backs out. [[PAUSE:0.52]] [[BEAT:domino_chain_reveal]] Then Nobel economist Alvin Roth and surgeon Michael Rees broke the circle wide open! When an altruistic stranger donates first with no partner attached, each family receives a kidney BEFORE passing one forward to the next stranger. That turns a risky deadlock into a domino chain across hospitals and states, with one famous chain stretching coast to coast. [[PAUSE:0.50]] [[BEAT:loop_payoff]] Today, that zero-cash software has unlocked over 10,000 transplants inside a country where"
+    },
+    {
+      "id": "short2",
+      "compId": "Ep21Short2Vertical",
+      "kind": "standalone_short",
+      "title": "The $0 Voucher That Skips a 4-Year Kidney Line",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "text": "[[BEAT:hook]] You risk losing your grandpa as a donor over 15 years — until you see how UCLA lets him trade a kidney forward today. [[BEAT:time_mismatch]] Imagine needing a transplant around college while your grandpa is healthy right now. By the time you need help, he'll be too old to donate, and you can't stash a living organ in a bank vault! [[PAUSE:0.55]] [[BEAT:voucher_engine]] So UCLA and the National Kidney Registry built the Family Voucher. Your grandpa steps up and donates his kidney today to launch a stranger swap chain. His gift saves someone right now, while you get a priority claim ticket saved for the future. In a UCLA study, 250 voucher donors triggered 573 transplants nationwide, and every redeemed voucher matched within about five months! [[PAUSE:0.50]] [[BEAT:loop_payoff]] Market design finally beat the biological clock to fix a brutal trap where"
+    }
+  ]
+}

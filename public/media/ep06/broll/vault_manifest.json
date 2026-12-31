@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep06",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep06",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep06",
+  "assetName": "ep06_broll_vault.tar.gz",
+  "archiveBytes": 26774419,
+  "archiveSha256": "3027247af72b918001781293c75e1ea444532670b702f8b6973e2eaa8bcbada8",
+  "rawTotalBytes": 26797741,
+  "clipCount": 12,
+  "archivedUtc": "2026-12-23T06:44:09Z",
+  "restoreCommand": "py scripts/archive_episode_media.py restore --episode ep06",
+  "files": [
+    {
+      "name": "broll_01_tv_livingroom.mp4",
+      "bytes": 783197,
+      "sha256": "c13bd7830e723a7ff4a9340d002442bfcfa8e390c678118fe6ba70a37ffc7f78"
+    },
+    {
+      "name": "broll_02_barber_cut.mp4",
+      "bytes": 2688588,
+      "sha256": "32e0f0a68c3d8af02d7a98610b3ebda6be1ec8abac9a71a992f51cbb2fb83ef6"
+    },
+    {
+      "name": "broll_03_barber_scissors.mp4",
+      "bytes": 2437494,
+      "sha256": "1e383353b90293a9a8d9af29c5ad95819a9d331a98dbb79b33828a69fece0c9c"
+    },
+    {
+      "name": "broll_04_vintage_clippers.mp4",
+      "bytes": 1828053,
+      "sha256": "f22f276246cab9f661f4fe284aedf7db2db576e857459ba60470937ea30d6915"
+    },
+    {
+      "name": "broll_05_salon_styling.mp4",
+      "bytes": 2081985,
+      "sha256": "b398d93c98e211bb74d06f2eb767119d88a67a5afcc59dca2393d7c72f07ae46"
+    },
+    {
+      "name": "broll_06_violin_quartet.mp4",
+      "bytes": 2459110,
+      "sha256": "c80694d00613a0d1581cb624f4db315caf6dddd1b4d519fc3dbdd08a61f457c4"
+    },
+    {
+      "name": "broll_07_factory_robot.mp4",
+      "bytes": 1202873,
+      "sha256": "a09440cd944a774e1f89d7a3c48416e4f5d5efe908aebacfb521fb0bd61341f9"
+    },
+    {
+      "name": "broll_08_factory_line.mp4",
+      "bytes": 1649463,
+      "sha256": "4c754aa40168e29d5173a42e1f3bf7702f76d9d76fe0a23cdab7585938fc50db"
+    },
+    {
+      "name": "broll_09_circuit_pcb.mp4",
+      "bytes": 3091711,
+      "sha256": "8a2fdaaec5f0ffeb44aede1b1946d7ee93625262ac6f7d7464cb88d892958812"
+    },
+    {
+      "name": "broll_10_university_campus.mp4",
+      "bytes": 2911237,
+      "sha256": "918c577b3a6f7f326a43ce615d22d0692f0011476ed271ac6dbc8875fa821f3d"
+    },
+    {
+      "name": "broll_11_cash_dollars.mp4",
+      "bytes": 2478720,
+      "sha256": "c6a2ee2ce388c6bda84faf08d582734a6e1d3afec3f3a637eb696077035084ff"
+    },
+    {
+      "name": "broll_12_barber_trim.mp4",
+      "bytes": 3185310,
+      "sha256": "85ecc9ceed36537957e16670b7aad139bb228bdaca887324ff3e37b2d03ce2c9"
+    }
+  ]
+}

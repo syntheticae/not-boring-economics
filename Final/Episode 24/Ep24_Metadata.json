@@ -1,0 +1,124 @@
+{
+  "episode": "ep24",
+  "title": "The 1955 Onion Corner Congress Banned",
+  "pillar": "Wild Money & History",
+  "evidenceTrack": "Track 2",
+  "ticker": null,
+  "thumbnailText": "98% OWNED",
+  "thumbnailFile": "Final/Episode 24/Ep24_Thumb_A.png",
+  "srtEnFile": "Final/Episode 24/Ep24_Master_16x9.en.srt",
+  "description": "Wall Street lets you legally trade futures on crude oil, live cattle, gold, wheat, and even tomorrow's weather \u2014 yet buried inside Title 7 of the U.S. Code (7 U.S.C. \u00a7 13-1) sits a federal ban carrying up to $5,000 in misdemeanor fines if you trade futures on yellow onions. We audit the actual 1955\u20131960 federal USDA Commodity Exchange Authority record (Docket 72, 19 Agric. Dec. 603), the U.S. Supreme Court opinion in Kelly v. Kosuga (358 U.S. 516), and 50 years of empirical farm-price studies: busting the viral myth that Vincent Kosuga and Sam Siegel bought every onion in America (they locked 98% of Chicago's ~1,000 deliverable cold-storage carloads vs ~32,000 nationwide), tracing their grower squeeze (~287 carloads sold to 13 farmers including Jack Kelly's 50), their secret 1,161-carload (>44% open interest) March short flip, Sam Siegel's Iowa reconditioning rail loop (~60 cars shipped out, ~25 cleaned cars rolled back), and the March 15, 1956 intraday crash to $0.10 per 50-pound sack \u2014 half the ~$0.20 empty burlap bag (-$0.10 implied food value). We then weigh both sides of the empirical volatility debate \u2014 Stanford economists Holbrook Working (1960) and Roger Gray (1963) vs USDA economist Aaron C. Johnson's 1973 counter-study (Tech. Bull. 1470) and the +400% / -96% 2006\u20132008 spot onion rollercoaster \u2014 and trace two stunning unintended legacies: how losing 20% of its volume forced the Chicago Mercantile Exchange to invent pork bellies, live cattle, and Milton Friedman-backed currency futures (now 3B+ contracts/year at CME Group), and how Hollywood lobbying tucked movie box office receipts straight into the Onion Futures Act 48 hours after CFTC approval via Dodd-Frank \u00a7 721(e)(10).\n\nDisclaimer: Educational economic history and primary statutory/regulatory analysis only \u2014 never financial, commodities-trading, or investment advice. Audited USDA CEA findings and U.S. Supreme Court holdings are explicitly distinguished from biographical/press profit estimates.\n\nChapters:\n0:00 The 10-Cent Sack of Onions\n1:23 How Two Men Trapped One City's Vaults\n2:54 The Double-Cross and the Iowa Illusion\n4:22 Congress Bans Onions While Kosuga Wins in Court\n5:53 Inside the Delivery Bottleneck Machine\n7:20 Did the Ban Actually Calm Onion Prices?\n8:48 How Rotten Onions Built Modern Wall Street\n\nPrimary Track 2 Statutory, Court, USDA & Academic Sources:\n- 7 U.S.C. \u00a7 13-1 (Onion Futures Act, Pub. L. 85-839, Aug 28, 1958 & Dodd-Frank \u00a7 721(e)(10), Pub. L. 111-203, July 21, 2010 \u2014 Cornell LII): https://www.law.cornell.edu/uscode/text/7/13-1\n- 7 U.S.C. \u00a7 13-1 (U.S. House Office of the Law Revision Counsel): https://uscode.house.gov/us/usc/t7/s13-1/\n- Kelly v. Kosuga, 358 U.S. 516 (Feb 24, 1959 \u2014 Library of Congress U.S. Reports): https://tile.loc.gov/storage-services/service/ll/usrep/usrep358/usrep358516/usrep358516.pdf\n- Holbrook Working (1960), \"Price Effects of Futures Trading,\" Stanford Food Research Institute Studies, Vol. 1, No. 1: https://ageconsearch.umn.edu/record/136163/files/fris-1960-01-01-462.pdf\n- Aaron C. Johnson Jr. (1973), \"Effects of Futures Trading on Price Performance in the Cash Onion Market, 1930\u20131968,\" USDA ERS Tech. Bull. 1470: https://ageconsearch.umn.edu/record/160046\n- Justin Fox (2008), \"What Do Onion Prices Tell Us About Oil Prices?\" (TIME): https://time.com/archive/7111937/what_do_onions_tell_us_about_o/\n- Daniel Griswold (2008), \"On Onions, Oil, and 'Speculators'\" (Cato Institute, citing USDA AMS & Fortune): https://www.cato.org/blog/onions-oil-speculators\n- EDHEC Climate Institute / Roger Gray (1963) & Empirical Futures Volatility Overview: https://climateinstitute.edhec.edu/role-academics-and-empirical-studies",
+  "tags": [
+    "1955 onion corner",
+    "Onion Futures Act 1958",
+    "Vincent Kosuga Sam Siegel",
+    "why onion futures are illegal",
+    "7 USC 13-1",
+    "Kelly v Kosuga Supreme Court",
+    "Chicago Mercantile Exchange history",
+    "movie box office futures ban Dodd-Frank",
+    "commodities market manipulation",
+    "Not Boring Economics"
+  ],
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep24Short1Vertical",
+      "role": "standalone_short",
+      "title": "Why 50 Pounds of Onions Sold for 10 Cents",
+      "description": "In March 1956, 50 pounds of yellow onions on the Chicago Mercantile Exchange plunged 91% to 10 cents \u2014 half the 20-cent cost of an empty burlap sack. Open the USDA record instead of viral myths: Vincent Kosuga and Sam Siegel didn't buy every onion in America; they locked up 98% of Chicago's deliverable cold storage, sold hundreds of carloads to growers, secretly flipped massively short, and flooded Chicago railyards right before expiration \u2014 triggering the 1958 Onion Futures Act. Educational economic history only \u2014 never financial advice."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep24Short2Vertical",
+      "role": "standalone_short",
+      "title": "Why Movie Futures Are Banned With Onions",
+      "description": "On American exchanges you can legally trade crude oil, cattle, gold, wheat, and even the weather \u2014 yet federal law (7 U.S.C. \u00a7 13-1) still bans exactly two futures markets: yellow onions (1958) and Hollywood movie box office receipts (2010). Just 48 hours after federal regulators approved Cantor Exchange's box office futures in June 2010, studio lobbying got House lawmakers to tuck movie receipts straight into the Onion Futures Act via Dodd-Frank. Educational economic and statutory analysis only \u2014 never financial advice."
+    }
+  ],
+  "openingArchetype": "PhysicalObjectTearDown",
+  "thumbnailArchetype": "MonumentalScaleDepth",
+  "bgmActs": [
+    "bgm_nbe_market_b.mp3"
+  ],
+  "durationSec": 618.31,
+  "gateReviews": {
+    "gateS": {
+      "verdict": "PASS",
+      "rounds": 5,
+      "finalScore": 88
+    },
+    "gateA": {
+      "verdict": "PASS",
+      "rounds": 1,
+      "finalScore": 88
+    },
+    "gateB": {
+      "verdict": "PASS",
+      "rounds": 2,
+      "r1Score": 82,
+      "finalScore": 95,
+      "rndVerdict": "PROMOTE",
+      "r2Model": "flash"
+    }
+  },
+  "cloudRunId": "52419489518",
+  "outputs": {
+    "master16x9": {
+      "file": "Ep24_Master_16x9.mp4",
+      "durationSec": 618.31,
+      "sizeMiB": 678.69,
+      "lufs": -14.6,
+      "truePeak": -3.9,
+      "bgmActCount": 1,
+      "sha256": "0ce52b3553e52f1f154e831ef5c0a9d8f12a32c551adb2b1041f1722be7bea6d"
+    },
+    "verticals": [
+      {
+        "file": "Ep24_Short1_9x16.mp4",
+        "durationSec": 46.01,
+        "sizeMiB": 34.68,
+        "lufs": -14.5,
+        "truePeak": -4.2,
+        "sha256": "be895e5a67ca87955737ad511a43ac26d5754b9240760973a651f149cb483d07"
+      },
+      {
+        "file": "Ep24_Short2_9x16.mp4",
+        "durationSec": 48.31,
+        "sizeMiB": 35.22,
+        "lufs": -14.5,
+        "truePeak": -4.2,
+        "sha256": "ecd23dba32060a5b78433cce8f22a7f92ed41420c3436887816b3351441e1134"
+      }
+    ]
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v5.3",
+    "startedUtc": "2026-12-28T22:42:51Z",
+    "dispatchedUtc": "2026-12-29T00:45:28Z",
+    "completedUtc": "2026-12-29T01:09:50Z",
+    "totalCycleMinutes": 147.0,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 147.0,
+    "preProdMinutes": 122.6,
+    "cloudRenderMinutes": 14.5,
+    "proofQaMinutes": 8.3,
+    "deltaVsPrevMinutes": -34.1,
+    "tempoMedianPct": null,
+    "lufs": -14.6,
+    "truePeak": -3.9,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.1,
+      "topic_scout": 1.1,
+      "sec_research": 10.5,
+      "script_vo": 64.9,
+      "tsx": 12.7,
+      "stills_qa": 33.4,
+      "qa_handoff": 8.3,
+      "cloudRender": 14.5
+    },
+    "topBottleneck": "script_vo (64.9m incl. 5-round Gate S to 88/100 + 1 ch05 single-trader->individual trader re-synth + full 16-clip B-roll zoom screen/swap) & stills_qa (33.4m, cut -52.6% vs EP23 70.5m across Gate B R1 82->R2 95/100) \u2014 cloud_render 14.5m (871s, 14/14 green first try: bundle 59s, Short2 3m10s, Short1 4m01s, Ch05 3D 5m18s, master-teasers 1m26s, master-16x9 5m40s, cleanup 8s)",
+    "upgradeApplied": "Shipped v5.3 Track 2 Wild Money & History flagship: rotated single-track master BGM to bgm_nbe_market_b.mp3 Take the Ride (bgmActCount=1, 0 audio rescues), ultra-tight 0.2 WPM Puck VO lock (191.7-191.9 WPM across 7 chapters), zero adjacent-chapter B-roll repeats (max <=3 chapters across 16 clean clips, banned pixabay_197209 Spanish & pixabay_20910 German), promoted DeliveryBottleneckTrapBoard (Gate B R2 95/100 PROMOTE) & OnionVaultDiorama (luma 216.71-218.75) to src/components/nbe/, brightened dark-ink EditorialBarChart red label contrast (#FF524A), cut stills_qa -52.6% & tsx -46.2% vs EP23"
+  }
+}

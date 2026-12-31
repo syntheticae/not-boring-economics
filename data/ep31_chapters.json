@@ -1,0 +1,75 @@
+{
+  "episode": "ep31",
+  "title": "Bars Charge 400% Markups — Most Go Broke",
+  "thumbnail": "media/ep31/Ep31_Thumb_A.png",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "$0.96": "ninety-six cents"
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "compId": "Ep31Ch01MarkupParadoxHook",
+      "title": "Why 400% Drink Markups Hide Razor-Thin Margins",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:cocktail_tab_shock]] Why does your neighborhood bar charge a 400% markup on a $16 cocktail and still struggle to pay its bills? Think about that pour. The spirit, ice, and citrus in your glass cost the bar around $3.20 wholesale. Sounds like free money. That huge gap between bottle cost and menu price looks like an unbeatable business model on every bar tab. [[BEAT:survival_reality]] You've probably heard the viral myth that 90% of bars fail in year one. Federal labor records disprove that horror story. Most new spots survive their opening year just fine, but the long-term math is still brutal. Federal records across restaurants, hotels, and bars show over 57% shut their doors within a decade. [[BEAT:industry_scale_paradox]] Independent researchers tracking local food and bar venues also measured ownership turnover reaching nearly 60% inside a few years. That includes sales and retirements alongside closures, so it isn't all bankruptcy, though the churn never stops. America supports over 40,000 drinking places employing more than 400,000 workers across packed weekend counters. [[BEAT:gross_vs_net_hook]] So where does the cash go? If liquid costs so little, why aren't bar owners getting rich? Because steep drink markups disguise an unforgiving fixed-cost machine that runs nonstop. By the time rent, payroll, shrinkage, and permits take their bite, a surviving bar often pockets less than a dollar per cocktail. Let's tear open the tab."
+      ]
+    },
+    {
+      "id": "ch02",
+      "compId": "Ep31Ch02PourCostIllusion",
+      "title": "The Pour-Cost Illusion and Hidden Shrinkage Bleed",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:markup_vs_margin]] First, let's separate the math that fools almost every outsider. When a bar sells a $16 cocktail using $3.20 of ingredients, you're looking at a massive markup over wholesale. In accounting terms, that leaves an 80% gross margin before any other operating bill lands on the desk. Draft beer looks just as lucrative on paper. [[BEAT:gross_illusion]] That wide spread seduces aspiring owners every year. You sit on a barstool, scribble napkin math, and figure the register prints cash. That's the trap. You see the glowing bottles, the packed patio, and the steep price tag, but you miss the operating costs that have surged 36% across American hospitality since before the pandemic. [[BEAT:invisible_shrinkage]] Worse yet, that clean liquid margin starts leaking before the ice even melts. Inventory audits by Sculpture Hospitality reveal that uncontrolled bars lose up to 25% of every bottle they purchase. Heavy free-pouring drives the biggest share of that bleed, while comped drinks for friends and staff theft account for most of the rest. And 85% of bar owners have no idea how much liquor disappears behind the counter. [[BEAT:effective_cogs_floor]] Watch what happens to that cocktail once leakage hits the ledger. Instead of holding a tidy target pour cost, real ingredient costs climb to 24%, or $3.84 per glass. The bleed stays hidden. And remember, the bar still hasn't paid a bartender, unlocked the front door, or swiped your credit card yet."
+      ]
+    },
+    {
+      "id": "ch03",
+      "compId": "Ep31Ch03PrimeCostSqueeze",
+      "title": "How Prime Cost, Rent, and Swipe Fees Crush a $16 Drink",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:labor_squeeze]] Now bring in the people who actually run the room. Bartenders, barbacks, hosts, security, and payroll taxes eat the biggest slice of a bar's revenue, so staffing discipline makes or breaks the venue. National Restaurant Association tracking shows hospitality hourly wages climbed 41% since before the pandemic. On a typical urban bar ledger, total labor takes roughly 33% of sales. [[BEAT:prime_cost_wall]] Combine poured liquor, shrinkage, and payroll together, and you hit the number operators fear most: prime cost. On our benchmark cocktail, liquid and labor alone swallow 57% of the tab, or $9.12 right off the top. That math is brutal. Cross into the industry danger zone, and every other line item in the building starts to starve. [[BEAT:rent_and_swipe_bite]] Your landlord steps up next, yet the landlord never shares slow nights with you. Prime nightlife corridors demand steep leases, property taxes, and maintenance fees that easily claim 12% of revenue. Then payment networks take their cut. Card swipe fees eat around 3% of drink sales, partly because processors take their cut on the drink, the sales tax, and even the tip you leave your bartender. [[BEAT:less_than_a_dollar]] Utilities, commercial ice machines, music licenses, insurance, and build-out debt eat through whatever remains. So when the register closes on a healthy surviving bar, our benchmark cocktail leaves just $0.96 in pre-tax profit. That's a 6% net margin. One rough month flips thin profit straight into red ink."
+      ]
+    },
+    {
+      "id": "ch04",
+      "compId": "Ep31Ch04EmptyTuesdayBurn",
+      "title": "The 168-Hour Lease vs. the 10-Hour Cash Window",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:fixed_clock_ticking]] Even a 6% margin sounds survivable until you look at the clock. A bar signs a commercial lease that bills every minute of the week, all 168 hours of it. Coolers hum overnight, insurance runs nonstop, and loan payments never pause. Yet crowds never arrive evenly. Most bars earn their survival during roughly 10 peak hours. [[BEAT:saturday_spike]] Register data from the bar-tech platform Union exposes how lopsided nightlife really is. Saturday night alone generates more than 25% of weekly sales at high-volume bars, with cocktail orders peaking after midnight. Across the broader industry, Friday and Saturday regularly deliver roughly 50% of all weekly revenue. You can't shrink your dining room on Tuesday and expand it on Friday. [[BEAT:tuesday_burn_math]] Picture a solid neighborhood bar averaging $20,000 a week in sales. Fixed rent, utilities, insurance, and debt burn heavy daily overhead before a customer even orders water. Monday through Wednesday bring barely a trickle of traffic, so the venue loses around $548 each day. By Wednesday night, the owner sits $1,644 in the hole. [[BEAT:operating_leverage_cliff]] Economists call this trap high operating leverage. Because fixed costs barely budge when rooms sit empty, a bar needs packed weekends just to climb back to zero. There's zero cushion. If a blizzard, street construction, or a quiet holiday wipes out Saturday, those lost hours vanish forever. You can't bottle an empty barstool and sell it tomorrow."
+      ]
+    },
+    {
+      "id": "ch05",
+      "compId": "Ep31Ch05BarFloorDiorama",
+      "title": "Inside the Bar Floor: Friday Peak vs. Tuesday Burn",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:tuesday_empty_box]] Step inside the bar's actual floor plan and watch operating leverage unfold in real time. Every day the lights flip on, roughly $971 in fixed rent, coolers, insurance, and debt drops straight onto the counter. On an empty Tuesday, staff still prep ice and polish glassware while tabs barely trickle in. [[BEAT:bar_floor_diorama_3d]] Now watch both halves of the week collide on this floor. Friday and Saturday carry the whole operation, ringing $5,000 a night and clearing roughly $1,254 in daily profit after peak labor. Those packed stools aren't pure gravy. Most of that weekend cash immediately rushes backward to plug early-week losses, so the entire week yields just $1,200 in net profit. [[BEAT:seat_utilization_cap]] Even worse, your revenue hits a hard physical ceiling on peak nights. Fire codes cap your headcount, and bartenders can only shake so many drinks an hour. Your upside hits a wall. You face open-ended losses on dead Tuesdays, yet strict physical limits on packed Saturdays. [[BEAT:weather_shock_wipeout]] That lopsided math breaks operators who look profitable on paper. Let one weekend storm wipe out a busy Saturday night, and fixed overhead can erase an entire month of thin net margins. Steep markups can't rescue a room that sits empty most of the week."
+      ]
+    },
+    {
+      "id": "ch06",
+      "compId": "Ep31Ch06QuotaAndLiabilityTrap",
+      "title": "How $600,000 Permits and Insurance Shock Close Bars",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:boston_cambridge_gap]] Even before you pour your first drink, state laws can bury a bar in fixed debt. In Massachusetts, a 1933 quota law capped liquor licenses across hundreds of towns, so permits turned into scarce private assets. A state auditor report found Boston full-liquor license resales hit $600,000. Cross the bridge into local-control Cambridge, and a comparable municipal permit costs just $2,500. [[BEAT:nj_quota_wall]] Artificial scarcity chokes new openings. Auditors estimated quota caps cost Massachusetts hundreds of restaurants before lawmakers finally created fresh, mostly non-transferable Boston licenses. New Jersey runs an even tighter bottleneck under a postwar population cap, so resale licenses average near $350,000. Permits in desirable suburbs like Cherry Hill have climbed to $1.6 million before a bar even buys glassware. [[BEAT:sc_dram_shop_spike]] Then liability insurance delivers another sudden blow. South Carolina mandated $1 million in liquor liability coverage under strict rules that could stick a bar with an entire payout, and insurers fled the state. Craft and Draft in Columbia watched annual premiums explode from $7,000 to over $70,000 with zero claims on record. Another taproom across the river in West Columbia took the same hit, while other South Carolina bars like The Dapper Dog shut down permanently. [[BEAT:reform_too_late]] South Carolina eventually passed reforms cutting minimum policies down to $300,000 for venues closing by midnight with server training and digital ID scans. Relief helps future owners, but every forced closure proves how thin the cushion really is. No cocktail markup can outrun a sudden insurance bill like that."
+      ]
+    },
+    {
+      "id": "ch07",
+      "compId": "Ep31Ch07WhoActuallySurvives",
+      "title": "Who Survives the Bar Trap and What It Teaches Every Business",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:survivor_playbook]] So how do the 42.9% of hospitality venues still standing after a decade beat the odds? They don't survive by pushing cocktails to absurd prices. Instead, winners attack the fixed-cost trap directly. First, they weigh bottles and measure pours strictly, slashing inventory shrinkage down toward 2% to 4%. That basic discipline recovers real cash without raising menu prices a penny. [[BEAT:monetize_dead_hours]] Next, surviving owners refuse to let expensive square footage sit half-empty five days a week. You see cocktail lounges running espresso counters at sunrise, hosting trivia on Tuesdays, or booking corporate buyouts midweek. That changes the math. Any dollar earned during dead hours goes straight toward rent that's already billed, while owning the real estate outright eliminates landlord hikes altogether. [[BEAT:universal_unit_rule]] Once you spot this pattern behind the bar, you see it across the entire economy. Airlines, boutique gyms, movie theaters, and hotels all sell perishable time inside an expensive fixed-cost box. An 80% gross margin looks bulletproof, yet empty off-peak seats crush it down to a 6% net sliver. Price tags tell you what you pay, not what the owner keeps. [[BEAT:closing_takeaway]] Next time you order a $16 cocktail and wince at the markup, glance around the room. Count the empty chairs, the humming coolers, the bartenders on the clock, and the prime corner lease outside. You aren't really buying a splash of whiskey. You're paying rent on a room that only fills up two nights a week."
+      ]
+    }
+  ]
+}

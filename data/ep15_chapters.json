@@ -1,0 +1,72 @@
+{
+  "episode": "ep15",
+  "title": "Why 59¢ Ramen Became Money Inside Prison",
+  "thumbnail": "media/ep15/ep15_thumb_a.png",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "chapters": [
+    {
+      "id": "ch01",
+      "compId": "Ep15Ch01ColdOpen",
+      "title": "The 59-Cent Packet That Beat Tobacco",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "parts": [
+        "[[BEAT:sweatshirt_paradox]] Why would you lose an eleven-dollar winter sweatshirt for two cheap packs of dry ramen when cigarettes never got banned? Tear open a crinkly foil packet on any grocery aisle outside. It's the cheapest meal in America, built for broke college nights. You don't lock it in a safe. You don't pay your laundry bill with it. Yet walk past a U.S. state prison commissary window, and this exact square of dry wheat noodles transforms into hard currency. [[BEAT:smoking_ban_myth]] Most people assume they already know why. Movies taught us cigarettes ruled prison trade for a century, so when states restricted smoking, inmates grabbed the next cheap item on the shelf. It sounds neat, and it's wrong. Sociologist Michael Gibson-Light spent eighteen months inside a major Sunbelt men's state prison conducting eighty-two interviews with prisoners and staff. At that facility, tobacco wasn't banned at all. Inmates still bought cigarettes legally at the commissary every week, and smoking rates stayed steady. Even so, cigarettes lost their crown as money. [[BEAT:soup_standard_reveal]] Instant ramen, called a soup on the yard, took over as the unit of account for clothes, haircuts, vegetables, and weekly chores. As one inmate told Gibson-Light, you can tell how rich a man is by counting the soups stacked in his locker. Twenty soups meant serious wealth. Let's audit official state and federal commissary price sheets, prison wage schedules, and eighty years of captive monetary history to see why soup beat tobacco. As always, this is forensic economics, never financial advice."
+      ]
+    },
+    {
+      "id": "ch02",
+      "compId": "Ep15Ch02The1945CigaretteStandard",
+      "title": "How Cigarettes Ruled Captive Money (1945–2004)",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "parts": [
+        "[[BEAT:radford_pow_camp]] To understand why a currency dies, look at why cigarettes won the job first. In nineteen forty-two, German troops captured a young British officer named Richard Radford and sent him to a prisoner-of-war camp holding roughly two thousand men. Cash was useless there, yet Red Cross parcels arrived with tinned beef, jam, chocolate, and twenty-five to fifty cigarettes per man each week. Within weeks, barter vanished. In his famous nineteen forty-five Economica paper, Radford recorded how cigarettes rose from an ordinary snack into full textbook money. [[BEAT:cigarette_price_board]] Even non-smokers refused barter and sold everything strictly for cigarettes. The camp's public Exchange and Mart shop posted fixed cigarette prices with zero haggling allowed. A cup of tea cost two cigarettes. A chocolate ration cost fifteen. A bread loaf cost forty, and a cotton shirt averaged eighty cigarettes. Tobacco worked because it nailed every classic monetary test from economist Carl Menger. Factory cigarettes were portable, durable, identical in size, and divisible down to single sticks for small change. [[BEAT:gresham_and_macks]] Better yet, Radford watched Gresham's Law unfold in real time. Clever inmates rolled loose tobacco out of factory sticks between their fingers, spending thin degraded cigarettes while hoarding dense ones. When Allied air raids delayed Red Cross trucks, smokers literally burned up the money supply, triggering camp-wide deflation! Still, tobacco ruled American prisons from the Civil War until July two thousand four, when the Federal Bureau of Prisons banned smoking nationwide. Federal inmates briefly pivoted to stamps and one-dollar-forty foil pouches of mackerel fillets called macks. Yet in state prisons where tobacco stayed legal, a deeper fiscal shock killed cigarette money."
+      ]
+    },
+    {
+      "id": "ch03",
+      "compId": "Ep15Ch03TheTrayCutAndNineXBoard",
+      "title": "The $1.25 Tray Cut & The 9.2× Soup Multiplier",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_float.mp3",
+      "parts": [
+        "[[BEAT:tray_budget_cut]] Currencies don't flip after a hundred years without a massive shock to human survival. At the Sunbelt state prison Gibson-Light audited, that shock hit the cafeteria line. As prison populations swelled and state budgets tightened after two thousand, corrections departments outsourced dining halls to private contractors. A food-service supervisor inside the facility gave Gibson-Light the exact per-meal figure. Under state management, the kitchen spent two dollars per inmate tray. Under the private contract, spending dropped to one dollar and twenty-five cents per tray, a thirty-seven point five percent cut! Hot weekday lunches turned into cold sack lunches, dinner portions shrank, and weekend lunch disappeared completely. [[BEAT:barter_rate_board]] When inmates leave the dining hall hungry, you can't eat a cigarette or a postage stamp. Instant ramen packs three hundred eighty warm, salty calories into a sealed block that lasts over a year without a fridge. Check Table Two of Gibson-Light's published study to see the two-price paradox this created. At the prison commissary window, one packet of Maruchan ramen carried a sticker price of fifty-nine cents. Yet out on the yard, two soups costing one dollar and eighteen cents bought a brand-new thermal sweatshirt priced at ten dollars and eighty-one cents! That's a nine point two times purchasing-power jump. [[BEAT:yard_service_economy]] The same exchange board priced the entire informal economy. One fifty-nine-cent soup bought five tailor-made cigarettes worth two dollars at the canteen, a three point four times premium. Two soups bought five stamped envelopes worth two dollars and ninety-five cents. One soup paid for smuggling fresh onions or peppers from the kitchen, or hired another inmate to clean your bunk and wash your laundry all week. Hunger turned a fifty-nine-cent noodle block into high-powered base money."
+      ]
+    },
+    {
+      "id": "ch04",
+      "compId": "Ep15Ch04TheFourHourNoodle",
+      "title": "14 Cents an Hour: Why One Soup Takes 4 Hours of Work",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "parts": [
+        "[[BEAT:captive_wage_math]] To a shopper outside, fifty-nine cents sounds trivial. Convert that price into prison labor hours, and the math flips upside down. According to the ACLU and the Prison Policy Initiative, over one point two million people sit in U.S. state and federal prisons, and roughly sixty-five percent hold institutional jobs. They mop corridors, cook meals, wash laundry, and maintain grounds. Across America, regular non-industry prison jobs pay an average of fourteen to sixty-three cents an hour. The ACLU's national survey put the lower average even tighter, at thirteen to fifty-two cents an hour. [[BEAT:seven_zero_wage_states]] Now divide a single fifty-nine-cent ramen packet by a fourteen-cent hourly wage. Buying one block of dry noodles takes four point two hours of institutional work! Buying a twenty-soup locker stash takes eighty-four hours, more than two full forty-hour workweeks! And in seven states, including Texas, Florida, Arkansas, Georgia, and Alabama, most regular prison jobs pay zero dollars and zero cents an hour. No amount of mopping floors in a zero-wage unit buys a single soup at the window. [[BEAT:family_remittance_gap]] That gap forces outside families to fund the internal money supply. When attorney Stephen Raher at the Prison Policy Initiative audited full annual commissary ledgers across Illinois, Massachusetts, and Washington, incarcerated people spent an average of nine hundred forty-seven dollars a year at the canteen. Meanwhile, typical prison wages brought in just one hundred eighty to six hundred sixty dollars a year. Over seventy percent of every commissary dollar went straight to food and drinks, paid largely by relatives wiring money from home."
+      ]
+    },
+    {
+      "id": "ch05",
+      "compId": "Ep15Ch05TheClosedLoopMint3D",
+      "title": "Inside the Monopoly Commissary Mint",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "parts": [
+        "[[BEAT:monopoly_mint_diorama]] Put this captive monetary system in three dimensions and compare it to a normal economy. Outside, a central bank issues dollars while competing supermarkets fight to sell you cheap groceries. Inside prison, inmates don't control the money supply. One monopoly commissary window issues every single ramen brick, and strict bag limits cap purchases at twenty to twenty-four soups per visit. [[BEAT:seigniorage_siphon_diorama]] Now follow the cash flowing behind that window. Families wire outside dollars into trust accounts, inmates convert those dollars into marked-up ramen currency, and states collect commission cuts up to thirty-five point six percent on every sale!"
+      ]
+    },
+    {
+      "id": "ch06",
+      "compId": "Ep15Ch06The46StateMarkupAudit",
+      "title": "The 46-State Audit: 35¢ at Target vs. $1.06 Inside",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "parts": [
+        "[[BEAT:appeal_state_spread]] In April twenty twenty-four, investigative reporters at The Appeal published a nine-month audit of official commissary price lists across forty-six states. If prison canteens worked like normal retail stores, an identical three-ounce pack of Maruchan ramen would cost roughly the same nationwide. Outside at Target, a single pack sold for about thirty-five cents. Inside Federal Bureau of Prisons camps, TRUFACS lists priced ramen between thirty and fifty cents, and Texas listed low-sodium ramen at thirty-five cents. Yet Missouri charged fifty-seven cents, and Florida prisons charged one dollar and six cents, more than triple Target's price! [[BEAT:commission_seigniorage]] Even inside Arkansas, the exact same chicken ramen cost twenty-nine cents at one prison and forty-nine cents down the road. Why do monopoly prices swing by more than three hundred percent? Follow the vendor contracts. Private commissary giants bid for exclusive state monopolies by promising state corrections agencies a percentage kickback, legally called a site commission. Under Florida's five-year, one-hundred-seventy-five-million-dollar contract with Keefe Group, the state takes a thirty-five point six percent commission on marked-up canteen items! Kentucky takes sixteen percent from Union Supply, while Tennessee vendors charge families six dollars per online deposit. [[BEAT:incentive_collision]] Economists call profit from issuing currency seigniorage. Here, the state and its vendor effectively charge a markup on the yard's base money. Watchdogs and The Appeal also pointed out a striking corporate overlap: TKC Holdings, backed by private equity firm H.I.G. Capital, owns both commissary giant Keefe Group and prison dining contractor Trinity Services Group. There's no audited proof that any vendor degrades cafeteria meals on purpose to boost noodle sales. You don't even need a conspiracy, though, because when lean dining budgets and high-margin canteen monopolies sit side by side, every hungry evening pushes commissary demand higher."
+      ]
+    },
+    {
+      "id": "ch07",
+      "compId": "Ep15Ch07WhatSoupTeachesAboutMoney",
+      "title": "What a 59¢ Noodle Brick Proves About Real Money",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_float.mp3",
+      "parts": [
+        "[[BEAT:commodity_vs_fiat]] Strip away the crinkly orange wrapper, and prison ramen delivers a masterclass on what money actually is. Modern dollars work by government decree and public trust. If the financial system froze tomorrow, you couldn't boil a twenty-dollar bill for dinner. Ramen isn't fiat currency. It's pure commodity money with an edible survival floor. If every informal trade on the yard stopped tonight, a twenty-soup stash in your locker still feeds you seven thousand six hundred calories. [[BEAT:credit_and_deflation_risk]] That intrinsic floor also creates commodity money's biggest flaw. Just like Radford's smokers burned the cigarette supply in nineteen forty-four, hungry inmates eat the ramen money supply every single night! To keep liquidity flowing between commissary days, informal inmate stores lend soups on two-for-one credit, meaning borrow one soup today, repay two on canteen day. That's a one hundred percent weekly interest rate, proving credit markets and loan sharks emerge automatically even when dollars are banned. Meanwhile, a few states finally started capping canteen markups, with Michigan trimming food markups to fourteen percent and California capping markups at thirty-five percent through twenty twenty-eight. [[BEAT:closing_takeaway]] Whenever a society's currency changes, pay attention, because money always mirrors what people fear losing most. When basic meals were secure, prisoners traded tobacco to buy a moment of escape. When meal trays shrank to a dollar twenty-five, a fifty-nine-cent block of noodles dethroned a hundred-year cigarette standard overnight. Next episode, we hit the street corner outside to solve why CVS opens directly across from Walgreens and rivals cluster right next door. Subscribe if you like your economics with receipts."
+      ]
+    }
+  ]
+}

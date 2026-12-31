@@ -1,0 +1,31 @@
+{
+  "episode": "ep13",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "verticals": [
+    {
+      "id": "teaser1",
+      "compId": "Ep13Teaser1Vertical",
+      "kind": "funnel_teaser",
+      "title": "Brazil Beat 2,477% Inflation With Zero Bills",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "text": "[[BEAT:hook]] In nineteen ninety-three, Brazil's inflation hit two thousand four hundred seventy-seven percent. Store clerks chased shoppers down aisles with sticker guns changing milk prices twice before lunch. Six emergency price freezes had already crashed and burned. [[BEAT:mechanism]] So four economists invented a virtual currency with zero paper bills and zero coins, called the U-R-V. For four months, stores posted two tags: dying Cruzeiros spinning from six hundred forty-seven to two thousand seven hundred fifty, right beside a calm U-R-V tag that never budged. [[BEAT:cliff]] On July first, nineteen ninety-four, that virtual ruler became real cash. Monthly inflation plunged from forty-seven percent down to under two percent in sixty days! [[BEAT:cta]] Full forensic breakdown of Brazil's ghost currency, link pinned below."
+    },
+    {
+      "id": "short1",
+      "compId": "Ep13Short1Vertical",
+      "kind": "standalone_short",
+      "title": "Why Brazil Froze 80% of Bank Accounts Overnight",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "text": "[[BEAT:hook]] Imagine waking up on a Friday morning and discovering the government just locked eighty percent of your bank savings for eighteen months! That actually happened in Brazil on March sixteenth, nineteen ninety. [[BEAT:shock]] Monthly inflation had just hit an all-time record of eighty-two point four percent. President Fernando Collor froze roughly three-quarters of Brazil's entire money supply overnight, capping bank withdrawals at fifty thousand Cruzados Novos. Families couldn't pay rent. Factories couldn't make payroll. [[BEAT:aftermath]] According to Central Bank records, Brazil's economy plunged four point three five percent that year, its deepest modern recession, and hyperinflation roared straight back to two thousand four hundred seventy-seven percent by nineteen ninety-three! That disaster taught Brazil a priceless lesson: you can't beat inflation by confiscating trust."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep13Short2Vertical",
+      "kind": "standalone_short",
+      "title": "How 4 Months of Fake Money Killed Hyperinflation",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_float.mp3",
+      "text": "[[BEAT:hook]] How do you stop four thousand nine hundred percent inflation without freezing a single price? In nineteen ninety-four, Brazil split money's two jobs apart! [[BEAT:urv_split]] Normally, your currency is both the ruler on price tags and the paper cash in your wallet. For one hundred twenty-two days, Brazil created a virtual ruler called the U-R-V with zero bills and zero coins. Shoppers still paid in dying Cruzeiros that jumped three hundred twenty-five percent in four months, yet every price tag stayed frozen in U-R-Vs! [[BEAT:swap]] Meanwhile, mints in Brazil, Germany, England, and France secretly printed nine hundred forty million fresh banknotes. On July first, one U-R-V became one Brazilian Real, cutting monthly inflation ninety-six percent in sixty days!"
+    }
+  ]
+}

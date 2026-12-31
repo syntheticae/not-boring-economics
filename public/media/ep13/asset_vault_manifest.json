@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep13",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep13",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep13",
+  "assetName": "ep13_assets_vault.tar.gz",
+  "archiveBytes": 21857421,
+  "archiveSha256": "40acd8358f4bbf6c9c5fb6b2cef1301ebf4b96ec70e40d14a71ca267eec00c27",
+  "rawTotalBytes": 23953907,
+  "fileCount": 13,
+  "archivedUtc": "2026-12-31T03:35:57Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep13 --scope all",
+  "files": [
+    {
+      "path": "public/audio/ep13/full/ep13_ch01_vo.mp3",
+      "bytes": 2423085,
+      "sha256": "544b76222fa9f32068d7809f3d1d03bdf6f9a0e389bf6473942b82ec99d8cea2"
+    },
+    {
+      "path": "public/audio/ep13/full/ep13_ch02_vo.mp3",
+      "bytes": 2901549,
+      "sha256": "184ecb70e51627893cc8f81ae8948eace520fbf4a615f5944aec6be95d2087b1"
+    },
+    {
+      "path": "public/audio/ep13/full/ep13_ch03_vo.mp3",
+      "bytes": 2731821,
+      "sha256": "715ba8bb0ff4827027bac99014ec1f48d000a9ecc726bd530a301fc645abc246"
+    },
+    {
+      "path": "public/audio/ep13/full/ep13_ch04_vo.mp3",
+      "bytes": 2883117,
+      "sha256": "0a9638cb546491cccd85a6870cc3c81f8d508103a33a3bd6829e7ce5e0a93852"
+    },
+    {
+      "path": "public/audio/ep13/full/ep13_ch05_vo.mp3",
+      "bytes": 1480749,
+      "sha256": "e099dde28166610fdc6169750709f14e163a6d977a41881b185fdf4527f4ff6c"
+    },
+    {
+      "path": "public/audio/ep13/full/ep13_ch06_vo.mp3",
+      "bytes": 3120429,
+      "sha256": "d636f3176ee2195328e21c468013754525daf0f1dd9008e5b4192dc6b07952b5"
+    },
+    {
+      "path": "public/audio/ep13/full/ep13_ch07_vo.mp3",
+      "bytes": 2822445,
+      "sha256": "f6d39aabb9da7005c0b69837d8823e1462efe6ba0e1cd9d157adda42b9c8b20b"
+    },
+    {
+      "path": "public/audio/ep13/vertical/ep13_short1_vo.mp3",
+      "bytes": 1184301,
+      "sha256": "fe13c3fff03c2fe4e9bd750dc278109644a91f3b3b1f4e505f28fa776c6e8512"
+    },
+    {
+      "path": "public/audio/ep13/vertical/ep13_short2_vo.mp3",
+      "bytes": 1118253,
+      "sha256": "9192930ec559504b097fcab4469c67f09ac5c287a567805ccb8d9081b8e69c7d"
+    },
+    {
+      "path": "public/audio/ep13/vertical/ep13_teaser1_vo.mp3",
+      "bytes": 1148205,
+      "sha256": "ab937187c51f3d92b924239990a3fa55a6c324cb0dcec5a972d10bf14091805a"
+    },
+    {
+      "path": "public/media/ep13/Ep13_Thumb_A.png",
+      "bytes": 1056123,
+      "sha256": "8d0d1e440881704375183a9a3767b04a9d6445ce1f1c8734667f82d9b6014497"
+    },
+    {
+      "path": "public/media/ep13/empty_cash_till_cutout.png",
+      "bytes": 587449,
+      "sha256": "d31ef89fdffff371356f13803185a633d73ccf72f4f7ace02a85125ce91e70ed"
+    },
+    {
+      "path": "public/media/ep13/price_gun_cutout.png",
+      "bytes": 496381,
+      "sha256": "a001d770fa838ca3c29185cbbcbc42de753bfde03b2c1b272982b4acae44fe34"
+    }
+  ]
+}

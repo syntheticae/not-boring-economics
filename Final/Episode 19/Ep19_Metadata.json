@@ -1,0 +1,117 @@
+{
+  "episode": "ep19",
+  "title": "The Government Fell in 1991. The Money Didn't.",
+  "pillar": "Wild Money & History",
+  "evidenceTrack": "Track 2",
+  "ticker": null,
+  "thumbnailText": "98% FAKE",
+  "thumbnailFile": "Final/Episode 19/Ep19_Thumb_A.png",
+  "srtEnFile": "Final/Episode 19/Ep19_Master_16x9.en.srt",
+  "description": "What happens to paper money the day its government and central bank vanish? Every monetary textbook says unbacked paper should collapse to zero before lunch. Yet when Somalia's national government collapsed in January 1991 and the Central Bank of Somalia stayed shut for 18 years, the pre-collapse 1,000-shilling banknote kept buying bread, tea, and bus rides for 35 straight years. Even wilder: by 2017, the IMF and U.S. State Department estimated that over 98% of circulating Somali shillings were privately printed counterfeits—including a 165-billion-shilling order from Canada's British American Banknote Company in Ottawa in 1996 and ~481 billion unofficial notes imported through 2006. So why didn't Somalia explode into Zimbabwe-style hyperinflation? Because shoppers flatly rejected every denomination above 1,000 shillings (Jamil Mubarak, 2002). Unable to add extra zeros, rival counterfeiters drove the bill's market value down from ~$0.30 in 1991 straight onto its ~$0.03 physical printing, cotton-paper, and air-freight cost floor by 2008 (William Luther, 2015)—turning unbacked fiat paper into accidental commodity money where counterfeiting profit hit $0.00. To escape hauling 3,000-note bricks for a $100 rent invoice, Somalis paired ~$1.7B/yr diaspora hawala remittances with private telecom USD wallets (Zaad, Sahal, EVC Plus), reaching 73% of adults vs. just 15% owning traditional bank accounts and processing 155 million mobile transfers worth $2.7B/month (World Bank, 2018)—until April–May 2026, when 35 years of physical wear finally ended paper cash across Mogadishu.\n\nDisclaimer: Historical and economic forensics only—never financial, investment, currency, or legal advice.\n\nChapters:\n0:00 The 1991 Collapse & The Orphan Banknote\n1:03 Why Unbacked Paper Refused to Hit Zero\n2:54 Counterfeiters vs. The Three-Cent Floor\n4:38 Bricks of Cash to Dollar Phones\n6:30 Inside the 3D Print Floor & Mobile Ledger\n7:03 The 2026 Cash Revolt & Central Bank Trap\n8:45 The 35-Year Verdict: What Actually Backs Money?\n\nPrimary Track 2 Monetary & Empirical Sources:\n- William J. Luther & Lawrence H. White (2016), \"Positively Valued Fiat Money after the Sovereign Disappears: The Case of Somalia\", Review of Behavioral Economics 3(3-4): 311-334: https://www.mercatus.org/research/working-papers/positively-valued-fiat-money-after-sovereign-disappears-case-somalia\n- William J. Luther (2015), \"The Monetary Mechanism of Stateless Somalia\", Public Choice 165(1-2): 45-58: https://www.researchgate.net/publication/255726223_The_Monetary_Mechanism_of_Stateless_Somalia\n- Jamil A. Mubarak (2002), \"A Case of Private Supply of Money in Stateless Somalia\", Journal of African Economies 11(3): 309-325: https://ideas.repec.org/a/oup/jafrec/v11y2002i3p309-325.html\n- World Bank (Sept 2018), Somalia Economic Update, Edition 3 — Rapid Growth in Mobile Money: Stability or Vulnerability?: https://documents1.worldbank.org/curated/en/975231536256355812/pdf/REPLACEMENT-PUBLIC-Somalia-Economic-Update-3-FINAL.pdf\n- U.S. Department of State (2026), Investment Climate Statements: Somalia (>98% counterfeit notes): https://www.state.gov/reports/2026-investment-climate-statements/somalia\n- Connecting Africa (Mar 2021), Central Bank of Somalia issues first mobile money license (Hormuud EVC Plus): https://www.connectingafrica.com/mobile-money/central-bank-of-somalia-issues-first-mobile-money-license\n- The Guardian (May 11, 2026), Mohamed Gabobe, \"'It's like we went bankrupt overnight': poorest Somalis suffer as piles of worthless shillings mount up\": https://www.theguardian.com/world/2026/may/11/poorest-somalis-hit-hardest-currency-shillings-mobile-money\n- Chonka, Sahgal & Wasuge (2025), \"Mobile money, (dis)empowerment and state reconstruction in Somalia's conflicted digital economy\", International Affairs 101(1): 117-136: https://academic.oup.com/ia/article/101/1/117/7942194",
+  "tags": [
+    "Somalia stateless currency",
+    "Somali shilling counterfeit",
+    "what backs fiat money",
+    "chartalism vs market money",
+    "seigniorage commodity floor",
+    "Somalia mobile money EVC Plus",
+    "cashless economy Africa",
+    "monetary economics explained",
+    "Not Boring Economics",
+    "wild money history"
+  ],
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep19Short1Vertical",
+      "role": "standalone_short",
+      "title": "How Counterfeiters Saved a Country's Currency",
+      "description": "When Somalia's government collapsed in 1991, private groups imported ~481 billion counterfeit 1,000-shilling notes—yet instead of Zimbabwe-style hyperinflation, shoppers rejected any bill larger than 1,000 shillings. Once market value slid from $0.30 down to the $0.03 paper-and-ink print floor, forging stopped paying and stabilized the currency for 35 years. Historical economics only, never financial advice."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep19Short2Vertical",
+      "role": "standalone_short",
+      "title": "Why 73% of Somalia Pays With $20 Keypad Phones",
+      "description": "Only 15% of Somali adults own a bank account, yet 73% use mobile money on basic keypad phones—processing 155 million transfers worth $2.7B every month (World Bank). When 3-cent paper shillings meant hauling 3,000-note bricks for $100 rent, private telecom dollar wallets like Zaad and EVC Plus replaced the mint. Historical economics only, never financial advice."
+    }
+  ],
+  "openingArchetype": "PhysicalObjectTearDown",
+  "thumbnailArchetype": "MixedMediaPhotoCollage",
+  "durationSec": 607.01,
+  "gateReviews": {
+    "gateA": {
+      "verdict": "PASS",
+      "rounds": 2,
+      "r1Score": 73,
+      "finalScore": 91
+    },
+    "gateB": {
+      "verdict": "PASS",
+      "rounds": 2,
+      "r1Score": 81,
+      "finalScore": 95,
+      "rndVerdict": "PROMOTE",
+      "r2Model": "flash"
+    }
+  },
+  "cloudRunId": "52109827402",
+  "outputs": {
+    "master16x9": {
+      "file": "Ep19_Master_16x9.mp4",
+      "durationSec": 607.01,
+      "sizeMiB": 588.62,
+      "lufs": -14.6,
+      "truePeak": -3.4,
+      "sha256": "cd7aaa6b82fac37c0284fe88b56efdeee5a93bf6aeb13710f6834cff96934eb9"
+    },
+    "verticals": [
+      {
+        "file": "Ep19_Short1_9x16.mp4",
+        "durationSec": 40.41,
+        "sizeMiB": 28.02,
+        "lufs": -14.4,
+        "truePeak": -4.0,
+        "sha256": "321b08f8e9f42ac80d97c2224280601c6a05909e2d91852ac945d42b0a246d32"
+      },
+      {
+        "file": "Ep19_Short2_9x16.mp4",
+        "durationSec": 44.01,
+        "sizeMiB": 32.45,
+        "lufs": -14.8,
+        "truePeak": -4.2,
+        "sha256": "621975fc92126a3b3fc2fba55ff4b6aab3262ba4bedb8893fdf68b35b13e6ee3"
+      }
+    ]
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v4.2",
+    "startedUtc": "2026-12-27T10:43:26Z",
+    "dispatchedUtc": "2026-12-27T12:34:46Z",
+    "completedUtc": "2026-12-27T12:58:18Z",
+    "totalCycleMinutes": 134.9,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 134.9,
+    "preProdMinutes": 111.3,
+    "cloudRenderMinutes": 15.2,
+    "proofQaMinutes": 3.4,
+    "deltaVsPrevMinutes": -52.0,
+    "tempoMedianPct": null,
+    "lufs": -14.6,
+    "truePeak": -3.4,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.4,
+      "topic_scout": 3.1,
+      "sec_research": 21.4,
+      "script_vo": 32.3,
+      "broll": 2.5,
+      "tsx": 11.8,
+      "stills_qa": 39.7,
+      "qa_handoff": 3.4,
+      "cloudRender": 15.2
+    },
+    "topBottleneck": "stills_qa (39.7m across pre-critic self-QA + Gate B R1->R2 + compaction; 41 stills in 53s) & script_vo (32.3m across 9 Puck TTS calls + full audio QA) — preProd cut -54.0m vs EP18; cloud_render 15.2m (912s, 14/14 green w/ NEW ALL-TIME RECORD master-teasers 50s!)",
+    "upgradeApplied": "Debuted NBE v5.0 flagship (3-surface GraphPaperDesk, 8-track CC0 nbe_studio BGM @ 0.28 + pauseBloomWindows, transient B-roll overlays, ForensicMapCanvas, StagedMarkerLineChart, SplitFlapCounterNBE); fixed render-episode.yml sparse-checkout to include public/audio/nbe_studio + added 7th v5 contract test; promoted SeigniorageFloorLedger (Gate B R2 95/100, PROMOTE) & StatelessMintDiorama (luma 234.32-238.51); raised SplitFlapCounterNBE tileH 1.44->1.68 & BrollOverlayKitNBE 9:16 botY +245; fixed .gitignore studio-brain symlink rule"
+  }
+}

@@ -1,0 +1,995 @@
+1
+00:00:00,000 --> 00:00:02,680
+Why can you go to prison for
+5 years for buying a kidney,
+
+2
+00:00:02,700 --> 00:00:05,940
+while 90,000 people risk
+dying on a waitlist?
+
+3
+00:00:05,960 --> 00:00:08,220
+In almost any normal
+shortage — concert tickets,
+
+4
+00:00:08,240 --> 00:00:12,240
+microchips, apartments — prices climb
+until more supply shows up and the market
+
+5
+00:00:12,260 --> 00:00:13,060
+clears.
+
+6
+00:00:13,080 --> 00:00:14,460
+Kidneys don't work that way.
+
+7
+00:00:14,860 --> 00:00:16,300
+Say your sister needs a transplant today.
+
+8
+00:00:16,800 --> 00:00:19,600
+You're healthy, you've got a spare kidney,
+and you walk into the clinic ready to
+
+9
+00:00:19,620 --> 00:00:20,620
+give it to her for free.
+
+10
+00:00:21,020 --> 00:00:23,160
+Then a routine lab test
+delivers crushing news.
+
+11
+00:00:23,620 --> 00:00:25,480
+Your blood type or tissue
+antibodies don't match.
+
+12
+00:00:26,000 --> 00:00:27,000
+You didn't ask for a penny.
+
+13
+00:00:27,140 --> 00:00:30,980
+You showed up ready to save your sister's
+life, yet biology slammed the door shut.
+
+14
+00:00:31,260 --> 00:00:34,320
+Both of you are sitting in the same
+room, and zero trade can happen.
+
+15
+00:00:34,620 --> 00:00:36,280
+Neither side can bridge
+the biological gap alone.
+
+16
+00:00:36,860 --> 00:00:39,600
+Under federal law, you can't pay
+a compatible stranger to step in.
+
+17
+00:00:39,980 --> 00:00:42,220
+The legal price is frozen
+at zero dollars forever.
+
+18
+00:00:42,900 --> 00:00:46,960
+So how did a small team of game theorists
+and economists unlock over 10,000 kidney
+
+19
+00:00:46,980 --> 00:00:49,140
+transplants without a single
+dollar changing hands?
+
+20
+00:00:49,560 --> 00:00:52,800
+From federal law to Nobel-winning
+algorithms and Medicare's own ledgers,
+
+21
+00:00:53,100 --> 00:00:56,760
+here's how economists built a lifesaving
+market where cash is strictly illegal.
+
+22
+00:00:58,400 --> 00:00:59,560
+Rewind to 1984.
+
+23
+00:01:00,400 --> 00:01:02,520
+Congress passed the National
+Organ Transplant Act,
+
+24
+00:01:02,780 --> 00:01:03,780
+known as NOTA.
+
+25
+00:01:03,860 --> 00:01:08,180
+Its core rule bans transferring any
+human organ for valuable consideration —
+
+26
+00:01:08,200 --> 00:01:10,340
+legal shorthand for cash
+or anything of value.
+
+27
+00:01:10,580 --> 00:01:13,480
+Break that rule and you
+face up to a $50,000 fine,
+
+28
+00:01:13,700 --> 00:01:15,580
+five years in federal prison, or both.
+
+29
+00:01:16,220 --> 00:01:20,100
+Almost every nation on earth enforces a
+similar ban that keeps cash permanently out
+
+30
+00:01:20,120 --> 00:01:21,060
+of the clinic.
+
+31
+00:01:21,080 --> 00:01:23,440
+Most textbook economists used
+to complain about that law.
+
+32
+00:01:23,620 --> 00:01:26,820
+They argued a cash price would attract
+more donors and wipe out the shortage
+
+33
+00:01:26,840 --> 00:01:27,220
+overnight.
+
+34
+00:01:27,240 --> 00:01:30,020
+Stanford economist Alvin Roth
+looked at the world differently.
+
+35
+00:01:30,460 --> 00:01:33,780
+In his famous 2007 paper, Repugnance
+as a Constraint on Markets,
+
+36
+00:01:34,240 --> 00:01:36,820
+he treated public disgust
+as a real economic boundary,
+
+37
+00:01:37,100 --> 00:01:38,600
+just like gravity or a budget limit.
+
+38
+00:01:38,900 --> 00:01:42,880
+If voters view buying organs as
+unacceptable, wishing for a cash market won't save
+
+39
+00:01:42,900 --> 00:01:44,340
+anyone on dialysis today.
+
+40
+00:01:44,740 --> 00:01:47,400
+You have to design around the
+constraint instead of arguing with it.
+
+41
+00:01:47,620 --> 00:01:50,440
+Look at the massive backlog left
+behind by that zero-dollar ceiling.
+
+42
+00:01:50,860 --> 00:01:53,600
+Around 90,000 Americans sit
+on the kidney waiting list,
+
+43
+00:01:53,780 --> 00:01:55,780
+facing a median wait of nearly four years.
+
+44
+00:01:55,800 --> 00:01:57,660
+Yet fewer than a quarter of U.S.
+
+45
+00:01:57,680 --> 00:01:59,320
+kidney transplants come
+from living donors,
+
+46
+00:01:59,780 --> 00:02:03,360
+even though living-donor kidneys last
+nearly twice as long as deceased-donor organs.
+
+47
+00:02:03,760 --> 00:02:07,400
+Thousands of patients stay tied to
+dialysis chairs while healthy loved ones stand
+
+48
+00:02:07,420 --> 00:02:08,420
+ready to help.
+
+49
+00:02:08,500 --> 00:02:12,940
+So why did thousands of willing living
+donors still get sent home empty-handed?
+
+50
+00:02:12,960 --> 00:02:14,680
+Economics has a classic
+name for this trap.
+
+51
+00:02:14,980 --> 00:02:19,560
+Back in 1875, economist William Stanley
+Jevons called it the double coincidence of
+
+52
+00:02:19,580 --> 00:02:20,340
+wants.
+
+53
+00:02:20,360 --> 00:02:24,080
+Without money as a middleman, barter only
+works when you hold what I need and I hold
+
+54
+00:02:24,100 --> 00:02:25,400
+what you need at the same moment.
+
+55
+00:02:25,780 --> 00:02:28,120
+Imagine you're Type A trying
+to help a Type B relative,
+
+56
+00:02:28,620 --> 00:02:31,440
+while a stranger across town is Type
+B trying to help a Type A parent.
+
+57
+00:02:31,860 --> 00:02:33,160
+Separately, you're both stuck.
+
+58
+00:02:33,580 --> 00:02:36,460
+Pair both families together, and
+two transplants unlock at once.
+
+59
+00:02:38,067 --> 00:02:41,967
+Surgeons tried simple two-family swaps
+long before economists showed up —
+
+60
+00:02:41,987 --> 00:02:45,327
+first in South Korea in 1991,
+and in the United States by 2000.
+
+61
+00:02:45,967 --> 00:02:47,507
+Yet barely any swaps happened.
+
+62
+00:02:47,787 --> 00:02:51,247
+Years later, the entire country still
+logged fewer than a hundred paired kidney
+
+63
+00:02:51,267 --> 00:02:52,267
+transplants a year.
+
+64
+00:02:52,767 --> 00:02:55,747
+Individual hospitals simply couldn't spot
+enough compatible pairs inside their own
+
+65
+00:02:55,767 --> 00:02:56,607
+walls.
+
+66
+00:02:56,627 --> 00:02:57,807
+Why did scaling stay so hard?
+
+67
+00:02:58,207 --> 00:02:59,587
+Try solving the matching puzzle by hand.
+
+68
+00:02:59,967 --> 00:03:03,647
+As the 2012 Nobel Prize committee noted,
+once you put just ten incompatible couples
+
+69
+00:03:03,667 --> 00:03:07,707
+in one room, there are more than 3.6
+million ways to pair donors with recipients.
+
+70
+00:03:08,247 --> 00:03:09,247
+Factor in blood types,
+
+71
+00:03:09,507 --> 00:03:13,007
+tissue antibodies, and hospital schedules,
+and a whiteboard collapses instantly.
+
+72
+00:03:13,607 --> 00:03:17,627
+In 2004, Alvin Roth teamed up with
+economists Tayfun Sonmez and Utku Unver.
+
+73
+00:03:17,927 --> 00:03:21,047
+They borrowed an algorithm called Top
+Trading Cycles from cooperative game theory
+
+74
+00:03:21,067 --> 00:03:22,387
+and rebuilt it for hospitals.
+
+75
+00:03:22,947 --> 00:03:25,787
+They quickly proved why two-way
+swaps hit a steep math wall.
+
+76
+00:03:26,147 --> 00:03:29,107
+Type O donors match their own
+relatives and rarely need a swap,
+
+77
+00:03:29,407 --> 00:03:32,747
+so incompatible pools clog up with Type
+O patients waiting for rare matches.
+
+78
+00:03:33,267 --> 00:03:36,407
+Expand the software to three-way loops,
+and the number of possible matches jumps
+
+79
+00:03:36,427 --> 00:03:37,307
+sharply.
+
+80
+00:03:37,327 --> 00:03:39,807
+Still, one massive trust
+problem froze the system.
+
+81
+00:03:40,147 --> 00:03:42,287
+Suppose Pair A's donor
+gives a kidney on Monday,
+
+82
+00:03:42,607 --> 00:03:44,587
+and Pair B's donor gets
+cold feet on Tuesday.
+
+83
+00:03:45,067 --> 00:03:47,387
+You can't drag a reluctant donor
+into court to collect a kidney.
+
+84
+00:03:47,707 --> 00:03:50,707
+So hospitals had to run every
+surgery at the very same minute.
+
+85
+00:03:50,987 --> 00:03:53,267
+A two-way swap demanded four
+operating rooms at once,
+
+86
+00:03:53,507 --> 00:03:55,067
+and a three-way swap demanded six!
+
+87
+00:03:55,587 --> 00:03:59,047
+Worse, hospital lawyers worried swapping
+organs might count as illegal valuable
+
+88
+00:03:59,067 --> 00:04:00,607
+consideration under federal law.
+
+89
+00:04:00,627 --> 00:04:04,727
+Congress finally cleared that legal cloud
+in December 2007 with the Charlie Norwood
+
+90
+00:04:04,747 --> 00:04:05,907
+Living Organ Donation Act.
+
+91
+00:04:06,267 --> 00:04:07,867
+Swapping kidneys was officially legal.
+
+92
+00:04:08,387 --> 00:04:10,787
+Now the software needed a way
+past the operating-room ceiling.
+
+93
+00:04:12,367 --> 00:04:15,167
+How do you scale past six
+simultaneous operating rooms?
+
+94
+00:04:15,527 --> 00:04:17,807
+You break the closed circle wide open.
+
+95
+00:04:18,027 --> 00:04:21,747
+Transplant surgeon Michael Rees joined
+Alvin Roth and colleagues in a landmark 2009
+
+96
+00:04:21,767 --> 00:04:24,827
+New England Journal of Medicine
+paper to test a radical twist:
+
+97
+00:04:25,327 --> 00:04:27,487
+an open-ended altruistic domino chain.
+
+98
+00:04:27,847 --> 00:04:31,087
+Everything starts with one generous
+stranger who walks into a clinic wanting to
+
+99
+00:04:31,107 --> 00:04:32,467
+donate with no partner attached.
+
+100
+00:04:33,027 --> 00:04:35,087
+Watch how that single spark
+flips the game theory.
+
+101
+00:04:35,467 --> 00:04:38,587
+Because the stranger gives first, Pair
+A's patient receives a compatible kidney
+
+102
+00:04:38,607 --> 00:04:41,247
+BEFORE Pair A's partner
+ever has to donate!
+
+103
+00:04:41,267 --> 00:04:45,227
+That partner becomes a bridge donor who
+can wait weeks or even months until the
+
+104
+00:04:45,247 --> 00:04:47,807
+algorithm finds the next ideal
+match across the country.
+
+105
+00:04:48,167 --> 00:04:50,867
+White transport coolers fly between
+cities on commercial couriers,
+
+106
+00:04:50,947 --> 00:04:53,247
+so donors don't even have to
+leave their home hospitals.
+
+107
+00:04:53,767 --> 00:04:57,287
+Even if a bridge donor ever drops out
+later, nobody gives up a kidney and gets left
+
+108
+00:04:57,307 --> 00:04:58,327
+empty-handed.
+
+109
+00:04:58,347 --> 00:05:01,887
+You've already unlocked real transplants,
+and the chain simply stops there instead
+
+110
+00:05:01,907 --> 00:05:03,427
+of stranding a family who gave first.
+
+111
+00:05:03,867 --> 00:05:07,547
+That first paper tracked one stranger
+sparking ten transplants across multiple
+
+112
+00:05:07,567 --> 00:05:08,527
+states.
+
+113
+00:05:08,547 --> 00:05:09,547
+Then the dominoes went national.
+
+114
+00:05:09,567 --> 00:05:12,387
+In 2012, the National
+Kidney Registry's Chain 124
+
+115
+00:05:12,847 --> 00:05:15,727
+linked strangers coast to
+coast for 30 transplants,
+
+116
+00:05:15,747 --> 00:05:17,747
+and an even bigger chain soon topped it.
+
+117
+00:05:18,027 --> 00:05:20,767
+One anonymous decision rippled
+through transplant centers nationwide.
+
+118
+00:05:21,627 --> 00:05:24,607
+Once domino chains caught on, the
+national clearinghouse took off.
+
+119
+00:05:25,067 --> 00:05:29,007
+Annual paired transplants jumped from
+under a hundred nationwide to over 1,700 a
+
+120
+00:05:29,027 --> 00:05:30,767
+year at the National
+Kidney Registry alone.
+
+121
+00:05:31,107 --> 00:05:33,847
+Today, that registry drives
+over a quarter of all U.S.
+
+122
+00:05:33,867 --> 00:05:36,627
+living kidney donations and
+has passed 10,000 transplants.
+
+123
+00:05:36,647 --> 00:05:39,327
+Even compatible couples now
+volunteer to join the pool,
+
+124
+00:05:39,347 --> 00:05:42,947
+because swapping earns their loved one
+a closer match while adding rare Type O
+
+125
+00:05:42,967 --> 00:05:44,007
+matches for everyone else.
+
+126
+00:05:45,667 --> 00:05:49,527
+Step onto our studio desk to see why
+market rules matter more than good intentions.
+
+127
+00:05:50,047 --> 00:05:53,787
+On the left, you can watch incompatible
+families sit isolated behind a rigid
+
+128
+00:05:53,807 --> 00:05:54,987
+zero-dollar wall.
+
+129
+00:05:55,347 --> 00:05:59,167
+Even when both households want to help,
+mismatched blood-type blocks lock every
+
+130
+00:05:59,187 --> 00:06:00,227
+direct path shut.
+
+131
+00:06:00,567 --> 00:06:03,447
+Every house holds a healthy donor who
+gets turned away at the clinic gate.
+
+132
+00:06:03,807 --> 00:06:05,867
+Without a central clearinghouse
+to link strangers together,
+
+133
+00:06:06,127 --> 00:06:10,127
+your loved one can't rescue you, and both
+families stay stranded on the waiting list
+
+134
+00:06:10,147 --> 00:06:11,007
+for years.
+
+135
+00:06:11,027 --> 00:06:13,887
+Now drop a single altruistic
+domino onto the desk on the right.
+
+136
+00:06:13,907 --> 00:06:17,607
+Instead of praying that four or six
+operating rooms align on the same morning,
+
+137
+00:06:17,967 --> 00:06:22,347
+one open gift tips the first tile, which
+tips the next hospital hub days later
+
+138
+00:06:22,367 --> 00:06:23,367
+across state lines.
+
+139
+00:06:23,687 --> 00:06:27,367
+Each white courier cooler links one
+clinic to the next at a strict zero-dollar
+
+140
+00:06:27,387 --> 00:06:28,067
+price.
+
+141
+00:06:28,087 --> 00:06:29,087
+The biology never changed.
+
+142
+00:06:29,367 --> 00:06:31,007
+Only the matching architecture changed.
+
+143
+00:06:32,534 --> 00:06:34,114
+Just when kidney chains
+looked unstoppable,
+
+144
+00:06:34,594 --> 00:06:37,754
+economists caught a sneaky incentive
+trap inside the hospitals themselves.
+
+145
+00:06:38,594 --> 00:06:42,614
+In 2014, Itai Ashlagi and Alvin Roth
+published a game-theory audit of multi-hospital
+
+146
+00:06:42,634 --> 00:06:43,614
+clearinghouses.
+
+147
+00:06:43,634 --> 00:06:45,514
+Picture yourself running
+a major transplant center.
+
+148
+00:06:45,734 --> 00:06:49,094
+When two easy pairs walk through your
+lobby, it's faster and simpler to swap them
+
+149
+00:06:49,114 --> 00:06:51,214
+in-house, guarantee two quick
+wins for your own patients,
+
+150
+00:06:51,234 --> 00:06:54,294
+and send only your hardest Type
+O cases into the national pool.
+
+151
+00:06:54,654 --> 00:06:56,754
+Multiply that selfish choice
+across hundreds of clinics,
+
+152
+00:06:56,774 --> 00:06:58,694
+and the national registry starves!
+
+153
+00:06:58,714 --> 00:07:01,774
+Hard-to-match patients sit trapped because
+hospitals hoard their easiest pairs.
+
+154
+00:07:01,794 --> 00:07:05,034
+A marketplace works like a public good:
+if everyone withholds easy trades,
+
+155
+00:07:05,314 --> 00:07:06,354
+the whole pool dries up.
+
+156
+00:07:06,654 --> 00:07:09,194
+So market designers borrowed a trick
+straight from airline loyalty programs.
+
+157
+00:07:09,634 --> 00:07:11,854
+Registries introduced
+bonus-point priority credits.
+
+158
+00:07:12,314 --> 00:07:15,214
+When your hospital contributes an easy
+pair or an altruistic donor into the shared
+
+159
+00:07:15,234 --> 00:07:17,714
+pool, your toughest waiting patients
+jump to the front of the line.
+
+160
+00:07:18,014 --> 00:07:19,374
+Cooperation suddenly beats hoarding.
+
+161
+00:07:19,734 --> 00:07:21,614
+Unlocking those stalled swaps
+doesn't just save lives.
+
+162
+00:07:22,034 --> 00:07:24,454
+It hits a massive federal bill
+almost nobody talks about.
+
+163
+00:07:24,654 --> 00:07:27,654
+Medicare covers most Americans with
+permanent kidney failure regardless of age,
+
+164
+00:07:28,034 --> 00:07:31,013
+and its annual tab hit
+a record $57.1 billion —
+
+165
+00:07:31,033 --> 00:07:32,854
+five percent of the
+entire Medicare budget.
+
+166
+00:07:33,154 --> 00:07:37,014
+Keeping one patient on clinic
+dialysis runs over $111,000 a year.
+
+167
+00:07:37,214 --> 00:07:38,914
+Move that person to a
+functioning transplant instead,
+
+168
+00:07:39,334 --> 00:07:42,414
+and taxpayers save nearly $70,000
+every year in ongoing care!
+
+169
+00:07:42,674 --> 00:07:44,934
+Yet even after fixing blood
+types, operating rooms,
+
+170
+00:07:45,134 --> 00:07:47,614
+and hospital hoarding, one
+last barrier stayed locked:
+
+171
+00:07:47,994 --> 00:07:48,734
+time.
+
+172
+00:07:48,754 --> 00:07:51,574
+UCLA surgeon Jeffrey Veale and the
+National Kidney Registry launched the Family
+
+173
+00:07:51,594 --> 00:07:53,334
+Voucher program to
+bridge generational gaps.
+
+174
+00:07:53,814 --> 00:07:56,354
+Say you're a healthy grandfather whose
+young grandson won't need a kidney for
+
+175
+00:07:56,374 --> 00:07:57,214
+fifteen years.
+
+176
+00:07:57,234 --> 00:07:58,634
+By then, you'll be too old to donate.
+
+177
+00:07:58,654 --> 00:08:02,054
+Under the voucher system, you donate
+today to launch a stranger chain,
+
+178
+00:08:02,474 --> 00:08:04,834
+and your grandson receives a
+priority claim ticket for the future.
+
+179
+00:08:05,174 --> 00:08:10,274
+In a seven-year UCLA audit, 250 voucher
+donations triggered 573 transplants
+
+180
+00:08:10,294 --> 00:08:12,394
+and shaved months off registry wait times.
+
+181
+00:08:12,934 --> 00:08:14,614
+Every redeemed voucher matched
+within about five months.
+
+182
+00:08:16,234 --> 00:08:20,694
+In 2012, Alvin Roth and Lloyd Shapley
+shared the Nobel Prize in Economics for stable
+
+183
+00:08:20,714 --> 00:08:22,194
+allocations and market design.
+
+184
+00:08:22,514 --> 00:08:24,934
+Their insight flipped how modern
+economists think about scarcity.
+
+185
+00:08:25,414 --> 00:08:27,874
+Cash prices aren't the only
+way to coordinate human needs.
+
+186
+00:08:28,294 --> 00:08:30,374
+Whenever money is banned,
+unfair, or broken,
+
+187
+00:08:30,834 --> 00:08:34,494
+you can still engineer a big, trustworthy
+clearinghouse that pairs voluntary donors
+
+188
+00:08:34,514 --> 00:08:35,834
+without bottlenecks.
+
+189
+00:08:36,034 --> 00:08:38,014
+You see this same playbook
+far outside hospitals.
+
+190
+00:08:38,454 --> 00:08:39,454
+Take Feeding America,
+
+191
+00:08:39,574 --> 00:08:41,134
+the nation's largest
+network of food banks.
+
+192
+00:08:41,414 --> 00:08:45,154
+For years, headquarters pushed random
+surplus truckloads down a strict waiting list.
+
+193
+00:08:45,174 --> 00:08:48,534
+A food bank begging for fresh protein
+might get stuck with pallets of soda,
+
+194
+00:08:48,954 --> 00:08:50,894
+or refuse the truck and
+lose its place in line.
+
+195
+00:08:51,174 --> 00:08:54,474
+In 2005, economists helped Feeding
+America build the Choice System.
+
+196
+00:08:54,814 --> 00:08:58,674
+Instead of real dollars, local food banks
+received fake currency called shares to
+
+197
+00:08:58,694 --> 00:09:02,094
+bid in daily online auctions for the
+groceries their neighborhoods actually needed.
+
+198
+00:09:02,474 --> 00:09:04,694
+Economist Canice Prendergast
+tracked what happened next.
+
+199
+00:09:05,014 --> 00:09:07,714
+Food supply jumped by over 50
+million pounds in year one,
+
+200
+00:09:08,094 --> 00:09:10,414
+then grew past 100 million
+extra pounds over time,
+
+201
+00:09:10,694 --> 00:09:12,534
+without charging hungry
+families a single cent!
+
+202
+00:09:12,554 --> 00:09:15,974
+That same matching math now assigns public
+high school seats across New York and
+
+203
+00:09:15,994 --> 00:09:18,134
+Boston, pairs new doctors
+with teaching hospitals,
+
+204
+00:09:18,534 --> 00:09:21,674
+and coordinates organ exchanges from
+the Netherlands to Canada and Australia.
+
+205
+00:09:22,174 --> 00:09:25,114
+When people can't use cash to coordinate,
+smart market rules turn deadlocked
+
+206
+00:09:25,134 --> 00:09:27,474
+goodwill into real
+abundance week after week.
+
+207
+00:09:27,814 --> 00:09:30,874
+Next time someone tells you economics is
+just Wall Street tickers and dollar signs,
+
+208
+00:09:31,134 --> 00:09:34,654
+remember those white courier coolers
+linking Type A and Type B families across state
+
+209
+00:09:34,674 --> 00:09:35,274
+lines.
+
+210
+00:09:35,294 --> 00:09:38,494
+Sometimes the most powerful market you'll
+ever build carries a price tag of zero
+
+211
+00:09:38,514 --> 00:09:39,514
+dollars.

@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep29",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep29",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep29",
+  "assetName": "ep29_broll_vault.tar.gz",
+  "archiveBytes": 24031937,
+  "archiveSha256": "209a3f8f25bd3f0d3ec2b4d2b36e412684aef45daf1a05f673d39791d2b88435",
+  "rawTotalBytes": 24050207,
+  "clipCount": 16,
+  "archivedUtc": "2026-12-30T00:06:11Z",
+  "restoreCommand": "py scripts/archive_episode_media.py restore --episode ep29",
+  "files": [
+    {
+      "name": "broll_01_cash_fan.mp4",
+      "bytes": 1649026,
+      "sha256": "4ac7d13fc6b95a59d03bdfcd9ccd11b96f22ffa6f41a4792a809787e33509902"
+    },
+    {
+      "name": "broll_02_dollar_count.mp4",
+      "bytes": 1806764,
+      "sha256": "218ffe057aefcdd48b327638ff2a80ad23837214c66e9b8adb65904ddf9f846b"
+    },
+    {
+      "name": "broll_03_white_shirt_cash.mp4",
+      "bytes": 1049975,
+      "sha256": "c4a14de508ee25a3a50da6e182c04ab1b40ecc0a66cbd34f67eafe6e79f1f5de"
+    },
+    {
+      "name": "broll_04_barista_counter.mp4",
+      "bytes": 1073056,
+      "sha256": "29477f6c38ee798cc3c7261a7beb18c19ac42dc5ae3fc55b99864e4972cce071"
+    },
+    {
+      "name": "broll_05_pourover_cafe.mp4",
+      "bytes": 509343,
+      "sha256": "2743940300d30b2b0ea5a0e54784e899efce9e16e93f3dae9e1894a3a519f84c"
+    },
+    {
+      "name": "broll_06_coffee_cup_table.mp4",
+      "bytes": 138784,
+      "sha256": "1b54406a37fcbf7e106191419a2c3d528117001b83219829d0f5123747ffd6b6"
+    },
+    {
+      "name": "broll_07_highway_aerial.mp4",
+      "bytes": 3540221,
+      "sha256": "9c5a09f14fafadaed98e379297b9fea91b040c35dc9ef9dfc7f42a93589bbc9d"
+    },
+    {
+      "name": "broll_08_bridge_crossing.mp4",
+      "bytes": 2369314,
+      "sha256": "f4229f7145d53df69c9d478ec11bde74e07cca091602df6b183f0579710bc495"
+    },
+    {
+      "name": "broll_09_suspension_bridge.mp4",
+      "bytes": 787424,
+      "sha256": "daeaa319a0ce816ea16b13f3ef52f0f4756a76567b5b6d2b40d03710c70ecf7c"
+    },
+    {
+      "name": "broll_10_hundred_bills_pile.mp4",
+      "bytes": 1372059,
+      "sha256": "9e645a40ad42d6905a447b7dc91d16bb6ce75bb7c7100ebdd67f0edc07e469f3"
+    },
+    {
+      "name": "broll_11_laptop_phone_desk.mp4",
+      "bytes": 839806,
+      "sha256": "7178c673247171b799a55a6e06e64eec10d1de7c938fc87c0f84055f1f4161e9"
+    },
+    {
+      "name": "broll_12_mall_atrium_day.mp4",
+      "bytes": 3055169,
+      "sha256": "b3c425a36ec4512f5ceb053135e8d4b10d9f82f166aaaeaae616bdb2cc324dcf"
+    },
+    {
+      "name": "broll_13_keys_contract_desk.mp4",
+      "bytes": 873267,
+      "sha256": "579601911f531077a8c58b6b08a699375658c7635963982dc6aa7ec79022322b"
+    },
+    {
+      "name": "broll_14_skyscrapers_day.mp4",
+      "bytes": 1507926,
+      "sha256": "8c0ef3c4706a26b0fe97f09a87863e98a6d5f62d3c1f5f66b0845ecc4e92277a"
+    },
+    {
+      "name": "broll_15_office_atrium_walk.mp4",
+      "bytes": 1823599,
+      "sha256": "2b61404ddcae9417a69f4c823a7d00d19fd078f2d42f6e82db2a3f4fbd2470bb"
+    },
+    {
+      "name": "broll_16_overhead_shoppers.mp4",
+      "bytes": 1654474,
+      "sha256": "976d4a8041cbcc1fc37b9af77fdc8c1b8e79568177ce598963dbd32bc483b1a8"
+    }
+  ]
+}

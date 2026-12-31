@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep16",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep16",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep16",
+  "assetName": "ep16_broll_vault.tar.gz",
+  "archiveBytes": 34921663,
+  "archiveSha256": "dbb718298bc3f0e6be72959d3f53a11ad552f3b20e7d0aea3f2411c5647d29f9",
+  "rawTotalBytes": 34936839,
+  "clipCount": 18,
+  "archivedUtc": "2026-12-26T05:56:44Z",
+  "restoreCommand": "py scripts/archive_episode_media.py restore --episode ep16",
+  "files": [
+    {
+      "name": "broll_01_boulevard_aerial.mp4",
+      "bytes": 3084091,
+      "sha256": "c93a79eb5e3a5d65b08dad478bdb144aadcec254d57b42df6d31f5cdf38184a3"
+    },
+    {
+      "name": "broll_02_intersection_top.mp4",
+      "bytes": 2845461,
+      "sha256": "2e7279b15afcf94b9a4df72268029ce59bd6eeb45d6ca10dc3d330c88897e21e"
+    },
+    {
+      "name": "broll_03_suburban_roofs.mp4",
+      "bytes": 1859095,
+      "sha256": "4c9d04700cec384ade1ba86ac5a27bd8c80d5bef504fa7c1f698822865180695"
+    },
+    {
+      "name": "broll_04_beach_coastline.mp4",
+      "bytes": 4733604,
+      "sha256": "5b9e212b62a106642357febc7f95084c2dab8ff7a5a6540ac98e7d37df759e0a"
+    },
+    {
+      "name": "broll_05_beach_swimmers.mp4",
+      "bytes": 4408212,
+      "sha256": "aaf0c6fa8c5ddd6bdaf89d954be64969ca778f78a0c2bc1cdeec651eca725bb0"
+    },
+    {
+      "name": "broll_06_architect_sketch.mp4",
+      "bytes": 795544,
+      "sha256": "7a8f82c088ab07f42877a497f4b6f51fcb8fdbc48c1b51a81808a2de144c9bfa"
+    },
+    {
+      "name": "broll_07_highway_drive.mp4",
+      "bytes": 3061532,
+      "sha256": "00bc765effb5cabb27c9e8bda70833352a6da687642300914aca84ebb6adfa2d"
+    },
+    {
+      "name": "broll_08_burger_grill.mp4",
+      "bytes": 1168485,
+      "sha256": "33ea8b9e794e2b0b1697772833497b10e61eb8df454faa09e2ae1b0d4b1fcf33"
+    },
+    {
+      "name": "broll_09_fries_basket.mp4",
+      "bytes": 765883,
+      "sha256": "37d267aa0e318942d519ea61da91c1b062998c4cffe76c0fdb9c9c7791f380a9"
+    },
+    {
+      "name": "broll_10_takeaway_bags.mp4",
+      "bytes": 676033,
+      "sha256": "639f60aca03a272f2c8995b1f2c2259993ac850224fbb3f49596492d87169916"
+    },
+    {
+      "name": "broll_11_auto_dealership.mp4",
+      "bytes": 1219972,
+      "sha256": "fab20d21e52434a66673a124ad428209d18314d85910b9c96c3edd962b525c82"
+    },
+    {
+      "name": "broll_12_diamond_ring.mp4",
+      "bytes": 1286520,
+      "sha256": "4ef79a20f89f0ce0a8e9318eb4254f2293d2d00a5eb4e17b9e3dd92467412675"
+    },
+    {
+      "name": "broll_13_mall_atrium.mp4",
+      "bytes": 2476213,
+      "sha256": "23c6b11a71560a441cdec10b18ef4312a4ac18d35666c88c9691ed2981179e45"
+    },
+    {
+      "name": "broll_14_retail_walkway.mp4",
+      "bytes": 1825783,
+      "sha256": "e2854145b01f5979eafcf8cc6b16e219465a097b5f3c6c0c9c2df68fbabd6493"
+    },
+    {
+      "name": "broll_15_lease_contract.mp4",
+      "bytes": 729571,
+      "sha256": "8ccd8770746b4c64db23e808c57d33ea38fa5632751b8bb90b054cd206d37ed4"
+    },
+    {
+      "name": "broll_16_supermarket_aisle.mp4",
+      "bytes": 1265205,
+      "sha256": "444dc973080298715f1d40fa439336fdb0b2c2f67275886a39118010aa3239ba"
+    },
+    {
+      "name": "broll_17_jet_wing_climb.mp4",
+      "bytes": 1296220,
+      "sha256": "d685da0f818e3b44cd0de4fc1e1fdf515a7663effe59b7b0778d36bd1a3995b0"
+    },
+    {
+      "name": "broll_18_downtown_skyline.mp4",
+      "bytes": 1439415,
+      "sha256": "a25222382c113768cb3f3b4949c2626c34f1a2ca9ed77347d88ce8e08b904d34"
+    }
+  ]
+}

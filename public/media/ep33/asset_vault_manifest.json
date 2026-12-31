@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep33",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep33",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep33",
+  "assetName": "ep33_assets_vault.tar.gz",
+  "archiveBytes": 17090300,
+  "archiveSha256": "8eb5b5d38af7ef4121a225ad6c2b2657a203f3a278cac394764881de9ec87ae1",
+  "rawTotalBytes": 18666342,
+  "fileCount": 13,
+  "archivedUtc": "2026-12-31T03:36:21Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep33 --scope all",
+  "files": [
+    {
+      "path": "public/audio/ep33/full/ep33_ch01_vo.mp3",
+      "bytes": 1974572,
+      "sha256": "7b04f8f8e2f46d118a0958f08d6238208f94a2af84cbe888a3a746c1dd5c578d"
+    },
+    {
+      "path": "public/audio/ep33/full/ep33_ch02_vo.mp3",
+      "bytes": 1955372,
+      "sha256": "9744f87bb82a98447a50868fb486917ea7266b2e01c2091d4b953e574ca75149"
+    },
+    {
+      "path": "public/audio/ep33/full/ep33_ch03_vo.mp3",
+      "bytes": 1832492,
+      "sha256": "803dddd38125012d04950927220a5aa3efb4adcb6cb47176445f5d413e8a9338"
+    },
+    {
+      "path": "public/audio/ep33/full/ep33_ch04_vo.mp3",
+      "bytes": 1766444,
+      "sha256": "49e1fd18698bb9da3cce2152a84efe88abf047ed0d043df875635b4923904360"
+    },
+    {
+      "path": "public/audio/ep33/full/ep33_ch05_vo.mp3",
+      "bytes": 1738796,
+      "sha256": "46d27dd57f3c6f4b5ecf9145005ee063946a2cc7c77cb50f6aaab6f680410ebc"
+    },
+    {
+      "path": "public/audio/ep33/full/ep33_ch06_vo.mp3",
+      "bytes": 2025260,
+      "sha256": "0042e65a62bad716aa39b6c1a682b0f59ed8fe8d93a51cb3608769c4812706a7"
+    },
+    {
+      "path": "public/audio/ep33/full/ep33_ch07_vo.mp3",
+      "bytes": 1855532,
+      "sha256": "74991df740db80f9aaad0770872a5686c2f76274fb10df3cef117fe4125b90f4"
+    },
+    {
+      "path": "public/audio/ep33/vertical/ep33_short1_vo.mp3",
+      "bytes": 1381676,
+      "sha256": "19cba7da27ccd3d2e5f9161309d6af82587fb27193d18b8397ec24f59ce93d45"
+    },
+    {
+      "path": "public/audio/ep33/vertical/ep33_short2_vo.mp3",
+      "bytes": 1502252,
+      "sha256": "f4a4332f3abe89d5131eb9c1a0239d4046a1755057c5a568b7d16b845729626a"
+    },
+    {
+      "path": "public/media/ep33/Ep33_Thumb_A.png",
+      "bytes": 1033848,
+      "sha256": "f40d87ff817c818abe90968c13a516660318aef0947ec66b14d7030feb429ba7"
+    },
+    {
+      "path": "public/media/ep33/car_key_fob_cutout.png",
+      "bytes": 473157,
+      "sha256": "03ff0d2a09e7a0a33c4f908afdeaf4e19f0fac8517272914c07aceaf11e18d30"
+    },
+    {
+      "path": "public/media/ep33/fresh_lemon_cutout.png",
+      "bytes": 535284,
+      "sha256": "9d9c19ea763b50f102adb78fc108f1f203d3d8f9d41bdd26556ad053dc1ead12"
+    },
+    {
+      "path": "public/media/ep33/red_sedan_cutout.png",
+      "bytes": 591657,
+      "sha256": "8952a713cd62ad1a811d6c8d766edf838d68d507a1cce1553dca2e755b0fe2c6"
+    }
+  ]
+}

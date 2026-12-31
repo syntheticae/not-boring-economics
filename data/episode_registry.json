@@ -1,0 +1,4530 @@
+{
+  "schemaVersion": 1,
+  "channel": "Not Boring Economics",
+  "handle": "@NotBoringEconomics",
+  "openingArchetypes": [
+    "LiveWarehouseReceiptHook",
+    "Form10KLineAuditSlam",
+    "PriceTagParadoxSplit",
+    "CounterintuitiveNumberReveal",
+    "PhysicalObjectTearDown"
+  ],
+  "thumbnailArchetypes": [
+    "MixedMediaPhotoCollage",
+    "SurrealMaterialTransform",
+    "RippedPaperMacroReveal",
+    "TactilePhysicalMetaphor",
+    "MonumentalScaleDepth",
+    "EditorialFlatLayForensics"
+  ],
+  "episodes": [
+    {
+      "id": "ep01",
+      "status": "completed",
+      "title": "Costco Barely Makes Money on Groceries. Here's How It Wins.",
+      "primaryFiling": "COST FY2025 Form 10-K",
+      "pillar": "Business Model",
+      "thumbnailFile": "Ep01_Thumb_A_v5.png",
+      "openingArchetype": "LiveWarehouseReceiptHook",
+      "thumbnailArchetype": "RisographSingleGroundBait",
+      "distinctiveEntities": [
+        "costco",
+        "kirkland",
+        "hot dog",
+        "rotisserie",
+        "lincoln premium poultry"
+      ],
+      "durationSec16x9": 781.1,
+      "verticalPack": {
+        "files": [
+          "Ep01_Teaser1_9x16.mp4",
+          "Ep01_Short1_9x16.mp4",
+          "Ep01_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          42.1,
+          55.95,
+          51.0
+        ],
+        "totalCycleMinutes": 45.2,
+        "preProdMinutes": 15.5,
+        "cloudRenderMinutes": 15.5,
+        "proofQaMinutes": 14.2,
+        "topBottleneck": "Short1 AAC true-peak overshoot (-0.4 dBTP) rework",
+        "metrics": {
+          "lufs": [
+            -14.7,
+            -14.6,
+            -14.8
+          ],
+          "truePeak": [
+            -2.6,
+            -3.6,
+            -2.1
+          ],
+          "tempoMedianAvg": 3.9,
+          "brollCoverageAvg": 45.2
+        }
+      },
+      "productionTiming": {
+        "startedUtc": "2026-12-22T06:00:00Z",
+        "completedUtc": "2026-12-22T12:30:00Z",
+        "totalCycleMinutes": 154.0,
+        "preProdMinutes": 85.8,
+        "cloudRenderMinutes": 47.5,
+        "proofQaMinutes": 20.7,
+        "combinedCycleMinutes": 199.2,
+        "topBottleneck": "master-16x9 FFmpeg faster (24.9m) + 12-stream pull (11.7m)",
+        "deltaVsPrevMinutes": null
+      },
+      "metrics": {
+        "lufs16x9": -14.6,
+        "truePeak16x9": -1.3,
+        "tempoMedian16x9": 1.3,
+        "tempoMedianVerticalAvg": 3.9,
+        "brollCoverage16x9": 38.6,
+        "cuts16x9": 132
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 71.46,
+        "archiveMb": 71.45,
+        "clipCount": 18,
+        "releaseTag": "asset-vault-ep01",
+        "archiveSha256": "4d75a3a1a1e3b0a26668be494c92d572a0266999351fd1a34b09f353ffc54b26",
+        "archivedUtc": "2026-12-22T14:31:38Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 34.21,
+        "archiveMb": 31.41,
+        "fileCount": 18,
+        "releaseTag": "asset-vault-ep01",
+        "archiveSha256": "3c6d0a099ffb3395c00ab729870e3f3e20662b049e0dcf6473e66ea5a43024a8",
+        "archivedUtc": "2026-12-31T03:35:14Z"
+      }
+    },
+    {
+      "id": "ep02",
+      "status": "completed",
+      "title": "NVIDIA Prints $130B Profit — Then Pays Its Own Customers",
+      "primaryFiling": "NVDA FY2026 Form 10-K (0001045810-26-000021)",
+      "pillar": "Business Model / Forensic Accounting",
+      "thumbnailFile": "Ep02_Thumb_A_v5.png",
+      "openingArchetype": "Form10KLineAuditSlam",
+      "thumbnailArchetype": "MixedMediaPhotoCollage",
+      "distinctiveEntities": [
+        "nvidia",
+        "nvda",
+        "cuda",
+        "blackwell",
+        "tsmc",
+        "groq",
+        "neocloud"
+      ],
+      "durationSec16x9": 658.5,
+      "verticalPack": {
+        "files": [
+          "Ep02_Teaser1_9x16.mp4",
+          "Ep02_Short1_9x16.mp4",
+          "Ep02_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          36.3,
+          41.5,
+          42.2
+        ],
+        "topBottleneck": "master-16x9 FFmpeg veryfast (20.9m); master-teasers finished in 2.5m",
+        "metrics": {
+          "lufs": [
+            -14.9,
+            -15.0,
+            -14.9
+          ],
+          "truePeak": [
+            -3.7,
+            -3.7,
+            -3.2
+          ],
+          "brollCoverageAvg": 45.8
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.9,
+        "truePeak16x9": -2.6,
+        "brollCoverage16x9": 42.8,
+        "dioramaLumaMin": 228.88
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v3.0",
+        "startedUtc": "2026-12-22T16:00:02Z",
+        "dispatchedUtc": "2026-12-22T17:13:43Z",
+        "completedUtc": "2026-12-22T18:06:20Z",
+        "totalCycleMinutes": 126.3,
+        "preProdMinutes": 73.7,
+        "cloudRenderMinutes": 40.2,
+        "proofQaMinutes": 9.4,
+        "deltaVsPrevMinutes": -72.9,
+        "tempoMedianPct": null,
+        "lufs": -14.9,
+        "truePeak": -2.6,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 0.4,
+          "sec_research": 0.8,
+          "script_vo": 17.5,
+          "tsx": 23.0,
+          "stills_qa": 32.0,
+          "qa_handoff": 9.4,
+          "cloudRender": 40.2
+        },
+        "topBottleneck": "master-16x9 FFmpeg veryfast (20.9m) + SRT Gemini 3 thinking fix",
+        "upgradeApplied": "Add python-dotenv to bootstrap_remote_env.sh, test superfast preset on master-16x9, +0.5dB gain trim to -14.3 LUFS, bare integer brollDurationFrames"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 30.76,
+        "archiveMb": 30.75,
+        "clipCount": 12,
+        "releaseTag": "asset-vault-ep02",
+        "archiveSha256": "f9fda47bfc3f51d62293543ff475776c676a28090dc4e137fbd53c8b57b8be70",
+        "archivedUtc": "2026-12-23T02:41:52Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 25.92,
+        "archiveMb": 23.64,
+        "fileCount": 13,
+        "releaseTag": "asset-vault-ep02",
+        "archiveSha256": "1f1d186ad1d46a69c2673fbbec2542143f34617aff8d1b8663f9a61ed0f940de",
+        "archivedUtc": "2026-12-31T03:35:24Z"
+      }
+    },
+    {
+      "id": "ep03",
+      "status": "completed",
+      "title": "Why Airlines Don't Care About Your $299 Ticket Anymore",
+      "primaryFiling": "DAL FY2025 Form 10-K (0000027904-26-000013) & Q3 2026 10-Q + AXP/AAL/UAL/LUV FY25 10-Ks",
+      "pillar": "Business Model / Forensic Accounting",
+      "thumbnailFile": "Ep03_Thumb_A_v5.png",
+      "openingArchetype": "PriceTagParadoxSplit",
+      "thumbnailArchetype": "SurrealMaterialTransform",
+      "distinctiveEntities": [
+        "delta",
+        "dal",
+        "skymiles",
+        "amex",
+        "axp",
+        "american airlines",
+        "aal",
+        "aadvantage",
+        "united",
+        "ual",
+        "mileageplus",
+        "citibank",
+        "southwest",
+        "luv"
+      ],
+      "durationSec16x9": 631.8,
+      "verticalPack": {
+        "files": [
+          "Ep03_Teaser1_9x16.mp4",
+          "Ep03_Short1_9x16.mp4",
+          "Ep03_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          29.4,
+          35.9,
+          32.4
+        ],
+        "topBottleneck": "master-teasers finished in 2m26s; Remote skips local tempo.py",
+        "metrics": {
+          "lufs": [
+            -14.5,
+            -14.7,
+            -14.6
+          ],
+          "truePeak": [
+            -2.6,
+            -3.3,
+            -3.3
+          ],
+          "brollCoverageAvg": 46.25
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.6,
+        "truePeak16x9": -2.7,
+        "brollCoverage16x9": 49.9,
+        "dioramaLumaMin": 233.35
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v3.0",
+        "startedUtc": "2026-12-22T18:25:47Z",
+        "dispatchedUtc": "2026-12-22T19:30:44Z",
+        "completedUtc": "2026-12-22T20:15:37Z",
+        "totalCycleMinutes": 109.8,
+        "preProdMinutes": 65.0,
+        "cloudRenderMinutes": 31.9,
+        "proofQaMinutes": 11.3,
+        "deltaVsPrevMinutes": -16.5,
+        "tempoMedianPct": null,
+        "lufs": -14.6,
+        "truePeak": -2.7,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 0.0,
+          "sec_research": 1.8,
+          "script_vo": 24.4,
+          "tsx": 10.5,
+          "stills_qa": 28.2,
+          "qa_handoff": 11.3,
+          "cloudRender": 31.9
+        },
+        "topBottleneck": "stills_qa (28.2m) + script_vo (24.4m) + master-16x9 FFmpeg veryfast (14.1m)",
+        "upgradeApplied": "Enforce chronological MarkerChart axis order in lint, test superfast on master-16x9, ban pixabay_269529 (Portuguese POS text), add GH Actions B-roll vault workflow"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 32.04,
+        "archiveMb": 32.02,
+        "clipCount": 12,
+        "releaseTag": "asset-vault-ep03",
+        "archiveSha256": "c731229a4e859b951de766e686b0d0322e4ce2b865968893227a52c6e2c8489a",
+        "archivedUtc": "2026-12-23T02:42:16Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 22.93,
+        "archiveMb": 20.79,
+        "fileCount": 13,
+        "releaseTag": "asset-vault-ep03",
+        "archiveSha256": "8111b5a25f71df5e9aa5712ce6a9b95d957e67f36ca0e34296bb38dc59579564",
+        "archivedUtc": "2026-12-31T03:35:25Z"
+      }
+    },
+    {
+      "id": "ep04",
+      "status": "completed",
+      "title": "Amazon Spent $103B on Free Shipping — and Made $80B",
+      "primaryFiling": "AMZN FY2025 Form 10-K (0001018724-26-000004) & Q3 2026 10-Q (0001018724-26-000040) + WMT/GOOGL/META FY25/26 10-Ks",
+      "pillar": "Business Model / Forensic Accounting",
+      "thumbnailFile": "Ep04_Thumb_A_v5.png",
+      "openingArchetype": "CounterintuitiveNumberReveal",
+      "thumbnailArchetype": "RippedPaperMacroReveal",
+      "distinctiveEntities": [
+        "amazon",
+        "amzn",
+        "prime",
+        "aws",
+        "fba",
+        "walmart",
+        "wmt",
+        "youtube",
+        "googl",
+        "meta",
+        "anthropic"
+      ],
+      "durationSec16x9": 608.4,
+      "verticalPack": {
+        "files": [
+          "Ep04_Teaser1_9x16.mp4",
+          "Ep04_Short1_9x16.mp4",
+          "Ep04_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          26.9,
+          33.2,
+          33.4
+        ],
+        "topBottleneck": "master-teasers completed in 10m30s; Remote skips local tempo.py",
+        "metrics": {
+          "lufs": [
+            -14.4,
+            -14.5,
+            -14.3
+          ],
+          "truePeak": [
+            -3.3,
+            -3.7,
+            -3.6
+          ],
+          "brollCoverageAvg": 49.55
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.5,
+        "truePeak16x9": -2.7,
+        "brollCoverage16x9": 46.99,
+        "dioramaLumaMin": 225.85
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v3.0",
+        "startedUtc": "2026-12-22T20:55:18Z",
+        "dispatchedUtc": "2026-12-22T22:14:47Z",
+        "completedUtc": "2026-12-22T22:48:37Z",
+        "totalCycleMinutes": 113.3,
+        "preProdMinutes": 79.5,
+        "cloudRenderMinutes": 27.4,
+        "proofQaMinutes": 4.3,
+        "deltaVsPrevMinutes": 3.5,
+        "tempoMedianPct": null,
+        "lufs": -14.5,
+        "truePeak": -2.7,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 0.6,
+          "sec_research": 0.7,
+          "script_vo": 25.9,
+          "tsx": 20.8,
+          "stills_qa": 31.6,
+          "qa_handoff": 4.3,
+          "cloudRender": 27.4
+        },
+        "topBottleneck": "stills_qa (31.6m) + script_vo (25.9m) + tsx (20.8m); master-16x9 fell to 9m44s!",
+        "upgradeApplied": "Strip #FFD43B default in VerticalEditorialKit.tsx, lint 2D gold tokens in pre_flight_lint.py, add GH Actions archive-broll-vault.yml, fix srt_exporter.py short-cue merge"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 26.07,
+        "archiveMb": 26.06,
+        "clipCount": 12,
+        "releaseTag": "asset-vault-ep04",
+        "archiveSha256": "b1d500107a7bffbf371094faae6fc663b9ad07ab285647c11d67a8d4e232f41c",
+        "archivedUtc": "2026-12-23T02:42:38Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 23.3,
+        "archiveMb": 21.3,
+        "fileCount": 13,
+        "releaseTag": "asset-vault-ep04",
+        "archiveSha256": "5cdc5a6daefb38c4bb9cee195ff3c2f54f687ca5868c7b54ccbb38b3003a839d",
+        "archivedUtc": "2026-12-31T03:35:14Z"
+      }
+    },
+    {
+      "id": "ep05",
+      "status": "completed",
+      "title": "Why Your $90 Concert Ticket Becomes $135",
+      "primaryFiling": "LYV FY2025 Form 10-K (0001335258-26-000009) & Q3 2026 10-Q (0001335258-26-000053) + STUB/SEAT/MSGE/SPHR FY25/26 10-Ks",
+      "pillar": "Business Model / Forensic Accounting",
+      "thumbnailFile": "Ep05_Thumb_A_v5.png",
+      "openingArchetype": "PhysicalObjectTearDown",
+      "thumbnailArchetype": "TactilePhysicalMetaphor",
+      "cloudRunId": "51222025588",
+      "distinctiveEntities": [
+        "live nation",
+        "lyv",
+        "ticketmaster",
+        "concert",
+        "stubhub",
+        "stub",
+        "vivid seats",
+        "seat",
+        "msge",
+        "sphere",
+        "sphr",
+        "doj",
+        "ftc"
+      ],
+      "durationSec16x9": 645.0,
+      "verticalPack": {
+        "files": [
+          "Ep05_Teaser1_9x16.mp4",
+          "Ep05_Short1_9x16.mp4",
+          "Ep05_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          29.5,
+          31.5,
+          33.3
+        ],
+        "topBottleneck": "master-teasers completed in 1m30s; Remote skips local tempo.py",
+        "metrics": {
+          "lufs": [
+            -14.6,
+            -14.2,
+            -14.4
+          ],
+          "truePeak": [
+            -3.8,
+            -3.4,
+            -3.2
+          ],
+          "brollCoverageAvg": 45.67,
+          "tempoMedianAvg": 3.8,
+          "tempoMedians": [
+            4.5,
+            4.4,
+            2.5
+          ]
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 64,
+          "finalScore": 76
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 4,
+          "r1Score": 71,
+          "r2Score": 67,
+          "r3Score": 76,
+          "finalScore": 92,
+          "rndVerdict": "PROMOTE"
+        },
+        "innovationBet": {
+          "name": "PerforatedStubTeardown",
+          "verdict": "PROMOTE",
+          "promotedPath": "src/components/nbe/PerforatedStubTeardown.tsx"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.6,
+        "truePeak16x9": -3.0,
+        "brollCoverage16x9": 47.43,
+        "dioramaLumaMin": 229.69,
+        "tempoMedian16x9": 3.5,
+        "tempoMedianVerticalAvg": 3.8
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v3.0",
+        "startedUtc": "2026-12-23T00:18:25Z",
+        "dispatchedUtc": "2026-12-23T01:49:10Z",
+        "completedUtc": "2026-12-23T02:26:54Z",
+        "totalCycleMinutes": 128.5,
+        "preProdMinutes": 90.8,
+        "cloudRenderMinutes": 33.5,
+        "proofQaMinutes": 3.2,
+        "deltaVsPrevMinutes": 15.2,
+        "tempoMedianPct": 3.5,
+        "lufs": -14.6,
+        "truePeak": -3.0,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.5,
+          "topic_scout": 0.3,
+          "sec_research": 8.9,
+          "script_vo": 2.2,
+          "broll": 17.4,
+          "tsx": 3.7,
+          "stills_qa": 57.6,
+          "qa_handoff": 3.2,
+          "cloudRender": 33.5
+        },
+        "topBottleneck": "stills_qa (57.6m across 4 Blind Critic rounds incl. Hangul/Turkish keyboard replacement) + cloudRender (33.5m)",
+        "upgradeApplied": "Full-res screen laptop/keyboard B-roll for Hangul/Turkish keycaps in Step 1D before TSX; add +0.25-0.35 EV lift to concert/indoor B-roll; parameterize PerforatedStubTeardown serial/copy; add GH Actions archive-broll-vault.yml"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 35.42,
+        "archiveMb": 35.4,
+        "clipCount": 12,
+        "releaseTag": "asset-vault-ep05",
+        "archiveSha256": "e14c24b169e321c522162fa9cdeebbcf20a84c0916dcfc17fcaf2be0b5e1db04",
+        "archivedUtc": "2026-12-23T02:42:56Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 24.45,
+        "archiveMb": 22.3,
+        "fileCount": 14,
+        "releaseTag": "asset-vault-ep05",
+        "archiveSha256": "7b92259fb5d2219cae0073721cc5ec0d1f41165cd0feff9f0f6ba202e6530921",
+        "archivedUtc": "2026-12-31T03:35:18Z"
+      }
+    },
+    {
+      "id": "ep06",
+      "status": "completed",
+      "title": "Why Your TV Got Cheaper but Your Haircut Didn't",
+      "evidenceTrack": "Track 2",
+      "primaryFiling": "BLS CPI-U 1980-2026 (CUUR0000SERA01 TV rebased May 12 2026, CUUR0000SEGC Personal Care, CUUR0000SEGC01 Haircuts, CUUR0000SA0 All Items) + 1980 Sears Catalog + BLS OEWS May 2025 + Baumol (1966/1967/2012) + Nordhaus (2002)",
+      "pillar": "Everyday Paradox",
+      "thumbnailFile": "Ep06_Thumb_A_v5.png",
+      "openingArchetype": "LiveWarehouseReceiptHook",
+      "thumbnailArchetype": "MonumentalScaleDepth",
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "51262901822",
+      "distinctiveEntities": [
+        "baumol",
+        "cost disease",
+        "haircut",
+        "television",
+        "tv",
+        "bls cpi",
+        "personal care",
+        "sears catalog",
+        "mozart",
+        "string quartet",
+        "nordhaus",
+        "tuition",
+        "medical care"
+      ],
+      "durationSec16x9": 626.01,
+      "verticalPack": {
+        "files": [
+          "Ep06_Teaser1_9x16.mp4",
+          "Ep06_Short1_9x16.mp4",
+          "Ep06_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          32.31,
+          33.71,
+          32.71
+        ],
+        "topBottleneck": "master-teasers completed in 2m04s; Remote skips local tempo.py",
+        "metrics": {
+          "lufs": [
+            -14.8,
+            -14.7,
+            -14.7
+          ],
+          "truePeak": [
+            -4.4,
+            -4.3,
+            -4.0
+          ],
+          "brollCoverageAvg": 33.5
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 3,
+          "r1Score": 42,
+          "r2Score": 38,
+          "finalScore": 78
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 6,
+          "r1Score": 74,
+          "r2Score": 74,
+          "r3Score": 80,
+          "r4Score": 84,
+          "r5Score": 81,
+          "finalScore": 91,
+          "rndVerdict": "PROMOTE"
+        },
+        "innovationBet": {
+          "name": "PriceTagFlipCompare",
+          "verdict": "PROMOTE",
+          "promotedPath": "src/components/nbe/PriceTagFlipCompare.tsx"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -15.0,
+        "truePeak16x9": -3.7,
+        "brollCoverage16x9": 31.7,
+        "dioramaLumaMin": 232.06
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v3.0",
+        "startedUtc": "2026-12-23T03:14:23Z",
+        "dispatchedUtc": "2026-12-23T05:32:50Z",
+        "completedUtc": "2026-12-23T06:41:58Z",
+        "totalCycleMinutes": 207.6,
+        "preProdMinutes": 138.4,
+        "cloudRenderMinutes": 29.9,
+        "proofQaMinutes": 2.4,
+        "deltaVsPrevMinutes": 79.1,
+        "tempoMedianPct": null,
+        "lufs": -15.0,
+        "truePeak": -3.7,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 0.8,
+          "sec_research": 1.4,
+          "script_vo": 16.1,
+          "broll": 0.0,
+          "tsx": 6.8,
+          "stills_qa": 113.3,
+          "qa_handoff": 2.4,
+          "cloudRender": 29.9
+        },
+        "topBottleneck": "stills_qa (113.3m across 6 Gate B rounds from 14 unanchored HeroMetricCard beats + stale broll_verify.jpg) + 2x cloud_render (66.8m wall-clock; run 51257260056 caught +0.5 dBFS post-AAC peak before dual-stage limiter fix)",
+        "upgradeApplied": "Add automated bare-HeroMetricCard + 3D-coin-clearance + fresh broll_verify.jpg checks to pre_flight_lint.py before Gate B R1; keep dual-stage latency=1 alimiter + -c:v copy rescue (maybe nudge target_i -13.5->-13.0 for -14.5 LUFS); tighten left HeroMetricCard width/padding + use NON-MFG shorthand + Personal Care proxy label"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 25.56,
+        "archiveMb": 25.53,
+        "clipCount": 12,
+        "releaseTag": "asset-vault-ep06",
+        "archiveSha256": "3027247af72b918001781293c75e1ea444532670b702f8b6973e2eaa8bcbada8",
+        "archivedUtc": "2026-12-23T06:44:09Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 23.85,
+        "archiveMb": 21.72,
+        "fileCount": 14,
+        "releaseTag": "asset-vault-ep06",
+        "archiveSha256": "ed31d45095370585577b0643770f5e4a40b30de488576209f529e05bdc1adf31",
+        "archivedUtc": "2026-12-31T03:35:18Z"
+      }
+    },
+    {
+      "id": "ep07",
+      "status": "completed",
+      "title": "Ireland Closed Its Banks for 6 Months. Pubs Took Over.",
+      "evidenceTrack": "Track 2",
+      "primaryFiling": "Central Bank of Ireland (1971) Survey of Economic Effects of Bank Dispute 1970 + Fogarty (1971) Report of Banks Inquiry + Antoin E. Murphy (1978, Manchester School 46(1):41-50) + Norman & Zimmerman (2016, BoE Archive) + Malte Krueger (2018) + CORE Econ Unit 10 + World Bank/OECD 1968-1971 GDP",
+      "pillar": "Wild Money & History",
+      "thumbnailFile": "Ep07_Thumb_A.png",
+      "openingArchetype": "Form10KLineAuditSlam",
+      "thumbnailArchetype": "EditorialFlatLayForensics",
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "51329642857",
+      "distinctiveEntities": [
+        "ireland",
+        "1970 bank strike",
+        "associated banks",
+        "pubs",
+        "publicans",
+        "john dempsey",
+        "balbriggan",
+        "dunnes stores",
+        "antoin murphy",
+        "central bank of ireland",
+        "fogarty inquiry",
+        "endorsed cheques",
+        "irish pound"
+      ],
+      "durationSec16x9": 570.41,
+      "verticalPack": {
+        "files": [
+          "Ep07_Teaser1_9x16.mp4",
+          "Ep07_Short1_9x16.mp4",
+          "Ep07_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          30.71,
+          33.81,
+          32.21
+        ],
+        "topBottleneck": "master-teasers completed in 2m29s; Remote skips local tempo.py",
+        "metrics": {
+          "lufs": [
+            -14.6,
+            -14.4,
+            -14.8
+          ],
+          "truePeak": [
+            -4.3,
+            -4.2,
+            -4.2
+          ],
+          "brollCoverageAvg": 44.4
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "verdict": "USER_OVERRIDE_R4",
+          "rounds": 5,
+          "r1Score": 54,
+          "r2Score": 54,
+          "r3Score": 64,
+          "r4Score": 54,
+          "r5Score": 48,
+          "finalScore": 54,
+          "note": "Oscillating subjective Gate A vetoes led to user selecting R4 and mandating permanent Autonomous Round-3 Tiebreaker across AGENTS.md, nbe-studio-roles, and cycle.md."
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 3,
+          "r1Score": 54,
+          "r2Score": 74,
+          "finalScore": 89,
+          "rndVerdict": "PROMOTE"
+        },
+        "innovationBet": {
+          "name": "EndorsedChequeChain",
+          "verdict": "PROMOTE",
+          "promotedPath": "src/components/nbe/EndorsedChequeChain.tsx"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.7,
+        "truePeak16x9": -2.2,
+        "brollCoverage16x9": 36.3,
+        "dioramaLumaMin": 232.73
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v3.0",
+        "startedUtc": "2026-12-23T08:11:09Z",
+        "dispatchedUtc": "2026-12-23T12:14:43Z",
+        "completedUtc": "2026-12-23T12:46:29Z",
+        "totalCycleMinutes": 275.3,
+        "preProdMinutes": 243.6,
+        "cloudRenderMinutes": 28.1,
+        "proofQaMinutes": 2.9,
+        "deltaVsPrevMinutes": 67.7,
+        "tempoMedianPct": null,
+        "lufs": -14.7,
+        "truePeak": -2.2,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.3,
+          "topic_scout": 0.3,
+          "sec_research": 4.8,
+          "script_vo": 8.3,
+          "broll": 27.8,
+          "tsx": 7.7,
+          "stills_qa": 194.4,
+          "qa_handoff": 2.9,
+          "cloudRender": 28.1
+        },
+        "topBottleneck": "stills_qa (194.4m wall-clock incl. ~120m remote session pause + Gate A R1-R5 oscillation before Autonomous Round-3 Tiebreaker; active R1-R3 Gate B rebuilds ~45m) + cloud_render (28.1m, master-16x9 12m04s)",
+        "upgradeApplied": "Codified permanent Autonomous Round-3 Gate A/B Tiebreaker (zero AFK deadlock); graduated EndorsedChequeChain to shared nbe/; hardened SplitFootageDesk (zero 2D gold) & ThermalReceipt (zero Costco defaults); extended pre_flight_lint 2D-gold scan to shared src/components/nbe/; EP08: fix RedPen preserveAspectRatio dash truncation on wide spans + ComparisonScaleBoard leftPrefix default"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 35.66,
+        "archiveMb": 35.65,
+        "clipCount": 12,
+        "releaseTag": "asset-vault-ep07",
+        "archiveSha256": "ef8c65c54e0f7cabf5f270c788be6865c1d2427588e3a621d0d0669a8d064469",
+        "archivedUtc": "2026-12-23T12:49:38Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 22.53,
+        "archiveMb": 20.65,
+        "fileCount": 14,
+        "releaseTag": "asset-vault-ep07",
+        "archiveSha256": "52aae3b89c4240633da3ed68ddaeea4496e0623795eb6d5672afa1a31e0aa986",
+        "archivedUtc": "2026-12-31T03:35:37Z"
+      }
+    },
+    {
+      "id": "ep08",
+      "status": "completed",
+      "title": "Google Made $201B — Then Borrowed $85B",
+      "evidenceTrack": "Track 1",
+      "primaryFiling": "Alphabet Inc. Q3 2026 Form 10-Q (0001652044-26-000084, filed Oct 29 2026) + Q1/Q2 2026 Form 10-Qs + FY2025 Form 10-K + 2026 SEC Peer Filings (AAPL FY26 10-K, MSFT FY26 10-K, META Q3 2026 10-Q, AMZN Q3 2026 10-Q)",
+      "pillar": "Company Forensics",
+      "thumbnailFile": "Ep08_Thumb_A.png",
+      "openingArchetype": "PriceTagParadoxSplit",
+      "thumbnailArchetype": "MixedMediaPhotoCollage",
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "51483187245",
+      "distinctiveEntities": [
+        "alphabet",
+        "googl",
+        "google",
+        "waymo",
+        "spacex",
+        "wiz",
+        "gfiber",
+        "crux ai",
+        "berkshire hathaway",
+        "century bonds",
+        "google cloud",
+        "ai capex",
+        "apple",
+        "microsoft",
+        "meta",
+        "amazon"
+      ],
+      "durationSec16x9": 692.51,
+      "verticalPack": {
+        "files": [
+          "Ep08_Teaser1_9x16.mp4",
+          "Ep08_Short1_9x16.mp4",
+          "Ep08_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          32.81,
+          34.91,
+          32.0
+        ],
+        "topBottleneck": "master-teasers completed in 2m04s (superfast); Remote skips local tempo.py",
+        "metrics": {
+          "lufs": [
+            -14.2,
+            -14.7,
+            -14.2
+          ],
+          "truePeak": [
+            -3.8,
+            -4.1,
+            -4.4
+          ],
+          "brollCoverageAvg": 38.0
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 3,
+          "r1Score": 62,
+          "r2Score": 74,
+          "finalScore": 89
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 73,
+          "finalScore": 94,
+          "rndVerdict": "PROMOTE",
+          "r2Model": "flash"
+        },
+        "innovationBet": {
+          "name": "PaperVsCashReconciler",
+          "verdict": "PROMOTE",
+          "promotedPath": "src/components/nbe/PaperVsCashReconciler.tsx"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.7,
+        "truePeak16x9": -3.1,
+        "brollCoverage16x9": 35.9,
+        "dioramaLumaMin": 232.97
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v4.2",
+        "startedUtc": "2026-12-24T00:08:29Z",
+        "dispatchedUtc": "2026-12-24T01:25:18Z",
+        "completedUtc": "2026-12-24T02:04:17Z",
+        "totalCycleMinutes": 115.8,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 115.8,
+        "preProdMinutes": 76.8,
+        "cloudRenderMinutes": 25.9,
+        "proofQaMinutes": 5.7,
+        "deltaVsPrevMinutes": -159.5,
+        "tempoMedianPct": null,
+        "lufs": -14.7,
+        "truePeak": -3.1,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 1.3,
+          "topic_scout": 3.3,
+          "sec_research": 13.9,
+          "script_vo": 11.6,
+          "broll": 7.2,
+          "tsx": 6.8,
+          "stills_qa": 32.7,
+          "qa_handoff": 5.7,
+          "cloudRender": 25.9
+        },
+        "topBottleneck": "stills_qa (32.7m across Gate B R1+R2; persistent-browser 50 stills in 72.3s + flash delta R2 46s) + cloud_render (33.3m window incl. 6m failed --concurrency=3 run 51482219993; clean run 51483187245 was 25.9m w/ superfast 10m55s)",
+        "upgradeApplied": "Clamped render-episode.yml concurrency to min(3, nproc) for 2-vCPU runners; hoisted shared cutouts to public/media/nbe/; promoted PaperVsCashReconciler to src/components/nbe/; verified v4.2 persistent-browser stills (50 stills in 72.3s), flash delta Gate B R2 (46s), & superfast master-16x9 (10m55s); next: default broll_fetcher trim to 6.5s/CRF 23 & avoid cross-chapter B-roll clip repeats"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 36.93,
+        "archiveMb": 36.92,
+        "clipCount": 12,
+        "releaseTag": "asset-vault-ep08",
+        "archiveSha256": "4eae351b7528a9af5ab6de9617b0fa1f502dea34bcbac32c0f4898bd770596ef",
+        "archivedUtc": "2026-12-24T02:06:10Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 26.25,
+        "archiveMb": 24.04,
+        "fileCount": 13,
+        "releaseTag": "asset-vault-ep08",
+        "archiveSha256": "08da3c133924a3dfd0b269566245742d15b6129a026ebb1d8ff0b976a3f75b2b",
+        "archivedUtc": "2026-12-31T03:35:34Z"
+      }
+    },
+    {
+      "id": "ep09",
+      "status": "completed",
+      "title": "Adam Smith Becomes Amazon's CEO. Does He Break It Up?",
+      "primaryFiling": "Adam Smith Wealth of Nations (1776, Book I Ch. I/XI, Book IV Ch. VIII, Book V Ch. I-II) + AMZN FY2025 Form 10-K (0001018724-26-000004) & Q3 2026 Form 10-Q (0001018724-26-000040)",
+      "pillar": "Economic Thought Experiments",
+      "evidenceTrack": "Track 3",
+      "thumbnailFile": "Ep09_Thumb_A.png",
+      "openingArchetype": "CounterintuitiveNumberReveal",
+      "thumbnailArchetype": "SurrealMaterialTransform",
+      "cloudRunId": "51502041276",
+      "distinctiveEntities": [
+        "adam smith",
+        "wealth of nations",
+        "amazon",
+        "amzn",
+        "aws",
+        "east india company",
+        "pin factory",
+        "invisible hand",
+        "trader and sovereign",
+        "third-party sellers",
+        "marketplace pulse",
+        "ftc",
+        "antitrust",
+        "pitney bowes"
+      ],
+      "durationSec16x9": 610.61,
+      "verticalPack": {
+        "files": [
+          "Ep09_Teaser1_9x16.mp4",
+          "Ep09_Short1_9x16.mp4",
+          "Ep09_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          33.21,
+          33.91,
+          35.91
+        ],
+        "topBottleneck": "master-teasers completed in 2m17s (superfast); Remote skips local tempo.py",
+        "metrics": {
+          "lufs": [
+            -14.4,
+            -14.4,
+            -14.9
+          ],
+          "truePeak": [
+            -4.4,
+            -4.2,
+            -4.4
+          ],
+          "brollCoverageAvg": 44.8
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 76,
+          "finalScore": 94
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 72,
+          "finalScore": 94,
+          "rndVerdict": "PROMOTE",
+          "r2Model": "flash"
+        },
+        "innovationBet": {
+          "name": "DoctrineAuditDossier",
+          "verdict": "PROMOTE",
+          "promotedPath": "src/components/nbe/DoctrineAuditDossier.tsx"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.7,
+        "truePeak16x9": -3.9,
+        "brollCoverage16x9": 42.1,
+        "dioramaLumaMin": 227.35
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v4.2",
+        "startedUtc": "2026-12-24T02:38:51Z",
+        "dispatchedUtc": "2026-12-24T03:37:45Z",
+        "completedUtc": "2026-12-24T04:12:57Z",
+        "totalCycleMinutes": 94.1,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 94.1,
+        "preProdMinutes": 58.9,
+        "cloudRenderMinutes": 30.8,
+        "proofQaMinutes": 4.5,
+        "deltaVsPrevMinutes": -21.7,
+        "tempoMedianPct": null,
+        "lufs": -14.7,
+        "truePeak": -3.9,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 1.6,
+          "sec_research": 7.8,
+          "script_vo": 17.2,
+          "broll": 0.0,
+          "tsx": 6.4,
+          "stills_qa": 25.9,
+          "qa_handoff": 4.5,
+          "cloudRender": 30.8
+        },
+        "topBottleneck": "cloud_render (30.8m; Ch05 3D 15m50s + Ch07 14m53s + master-16x9 12m45s superfast) + stills_qa (25.9m across Gate B R1+R2; persistent-browser 49 stills 68.3s + 37-still delta 60s + flash R2 51s)",
+        "upgradeApplied": "Promoted DoctrineAuditDossier to src/components/nbe/ (Gate B R2 94/100 PROMOTE); hardened VerticalCaptionBand safe-zone clamping & long hyphenated number normalization; fixed ComparisonScaleBoard pre-slam low-contrast opacity; defaulted broll_fetcher trim to 6.5s/CRF 23; banned pixabay_113407 (Slavic book spines); next: retire z-depth-sandwich beside EvidenceHighlightCard & pre-screen dark macro server clips to meanLuma >= 120"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 39.26,
+        "archiveMb": 39.25,
+        "clipCount": 12,
+        "releaseTag": "asset-vault-ep09",
+        "archiveSha256": "2ac26bc7501328972c6a6606087d9fd97400295f93fb81490b63b433fe0cf344",
+        "archivedUtc": "2026-12-24T04:15:34Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 23.67,
+        "archiveMb": 21.62,
+        "fileCount": 13,
+        "releaseTag": "asset-vault-ep09",
+        "archiveSha256": "023a943c3f59e15f18e33f175245110607cdccc44481061cdaa586a2bf68aa02",
+        "archivedUtc": "2026-12-31T03:35:39Z"
+      }
+    },
+    {
+      "id": "ep10",
+      "status": "completed",
+      "title": "Your Money Expires in 30 Days. What Do You Do?",
+      "evidenceTrack": "Track 3",
+      "primaryFiling": "Silvio Gesell The Natural Economic Order (1916) + Keynes General Theory Ch. 23 (1936) + Unterguggenberger Institute / IJCCR Worgl Archive (1932-1933) + Fed. Reserve Bank of Cleveland (2008) + Deutsche Bundesbank (2014) / Rosl (2006) Chiemgauer Study + ECB (-0.50%) & SNB (-0.75%) Policy Decisions + Liu et al. (UChicago BFI / AEJ: Macroeconomics 2023) Hangzhou Coupons (>1M users) + NBER Working Paper w32376 + Coibion et al. (2020) CARES Act",
+      "pillar": "Economic Thought Experiments",
+      "thumbnailFile": "Ep10_Thumb_A.png",
+      "openingArchetype": "PhysicalObjectTearDown",
+      "thumbnailArchetype": "TactilePhysicalMetaphor",
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "51531691768",
+      "distinctiveEntities": [
+        "worgl",
+        "demurrage",
+        "expiring money",
+        "silvio gesell",
+        "freigeld",
+        "michael unterguggenberger",
+        "stamp scrip",
+        "irving fisher",
+        "chiemgauer",
+        "deutsche bundesbank",
+        "negative interest rates",
+        "ecb",
+        "swiss national bank",
+        "hangzhou digital coupons",
+        "cares act"
+      ],
+      "durationSec16x9": 582.61,
+      "verticalPack": {
+        "files": [
+          "Ep10_Teaser1_9x16.mp4",
+          "Ep10_Short1_9x16.mp4",
+          "Ep10_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          29.91,
+          35.71,
+          33.01
+        ],
+        "topBottleneck": "master-teasers completed in 1m51s (all-time record); Remote skips local tempo.py",
+        "metrics": {
+          "lufs": [
+            -14.4,
+            -14.7,
+            -14.7
+          ],
+          "truePeak": [
+            -4.2,
+            -4.3,
+            -4.2
+          ],
+          "brollCoverageAvg": 43.8
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 1,
+          "r1Score": 93,
+          "finalScore": 93
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 80,
+          "finalScore": 96,
+          "rndVerdict": "PROMOTE"
+        },
+        "innovationBet": {
+          "name": "StampScripDecayCard",
+          "verdict": "PROMOTE",
+          "promotedPath": "src/components/nbe/StampScripDecayCard.tsx"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.7,
+        "truePeak16x9": -3.7,
+        "brollCoverage16x9": 40.4,
+        "dioramaLumaMin": 211.19
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v4.2",
+        "startedUtc": "2026-12-24T05:49:05Z",
+        "dispatchedUtc": "2026-12-24T07:00:15Z",
+        "completedUtc": "2026-12-24T07:28:34Z",
+        "totalCycleMinutes": 99.5,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 99.5,
+        "preProdMinutes": 71.2,
+        "cloudRenderMinutes": 23.3,
+        "proofQaMinutes": 5.0,
+        "deltaVsPrevMinutes": 5.4,
+        "tempoMedianPct": null,
+        "lufs": -14.7,
+        "truePeak": -3.7,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 3.6,
+          "sec_research": 4.9,
+          "script_vo": 11.6,
+          "broll": 0.7,
+          "tsx": 8.2,
+          "stills_qa": 42.2,
+          "qa_handoff": 5.0,
+          "cloudRender": 23.3
+        },
+        "topBottleneck": "stills_qa (42.2m incl. VM restart during initial stills batch + Gate B R1+R2 + Hallstatt B-roll swap) + cloud_render (23.3m ALL-TIME RECORD: Ch05 3D 12m57s, master-16x9 8m10s, master-teasers 1m51s)",
+        "upgradeApplied": "Promoted StampScripDecayCard to src/components/nbe/ (Gate B R2 96/100 ALL-TIME RECORD, PROMOTE); parameterized DoctrineAuditDossier treatiseBadge/filingBadge + lifted verdict stamp; replaced hollow ComparisonScaleBoard boxes with solid Ink/Red tiles & clamped rightCutoutSrc height; snapped VerticalFullBleedBroll frame-0 opacity; banned pixabay_181518 (Hallstatt Hotel Gruner Baum); achieved 23.3m cloud render record via compact 63s Ch05 3D"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 38.45,
+        "archiveMb": 38.44,
+        "clipCount": 12,
+        "releaseTag": "asset-vault-ep10",
+        "archiveSha256": "407b32e0c8e59a5be089688e7d0b388e386b74104ac23d38060519c3ebba9536",
+        "archivedUtc": "2026-12-24T07:30:54Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 22.59,
+        "archiveMb": 20.63,
+        "fileCount": 13,
+        "releaseTag": "asset-vault-ep10",
+        "archiveSha256": "41f163dab645cb47704508141cd8dfc3da9a7b9c61a1cff8f2a5711fa048753d",
+        "archivedUtc": "2026-12-31T03:35:41Z"
+      }
+    },
+    {
+      "id": "ep11",
+      "status": "completed",
+      "title": "Marriott Runs 10,000 Hotels. It Owns Under 1%.",
+      "primaryFiling": "MAR FY2025 Form 10-K (0001048286-26-000007) & Q3 2026 10-Q (0001048286-26-000043) + HLT/H/HST FY25 10-Ks",
+      "pillar": "Company Forensics",
+      "evidenceTrack": "Track 1",
+      "thumbnailFile": "Ep11_Thumb_A.png",
+      "openingArchetype": "LiveWarehouseReceiptHook",
+      "thumbnailArchetype": "MonumentalScaleDepth",
+      "distinctiveEntities": [
+        "marriott",
+        "mar",
+        "bonvoy",
+        "hilton",
+        "hlt",
+        "hilton honors",
+        "hyatt",
+        "host hotels",
+        "hst",
+        "project chariot",
+        "stephen bollenbach",
+        "citizenm",
+        "courtyard",
+        "ritz-carlton",
+        "franchise"
+      ],
+      "durationSec16x9": 658.11,
+      "verticalPack": {
+        "files": [
+          "Ep11_Teaser1_9x16.mp4",
+          "Ep11_Short1_9x16.mp4",
+          "Ep11_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          30.61,
+          32.81,
+          36.21
+        ],
+        "metrics": {
+          "lufs": [
+            -14.7,
+            -14.9,
+            -14.2
+          ],
+          "truePeak": [
+            -4.2,
+            -4.4,
+            -3.7
+          ],
+          "brollCoverageAvg": 43.0
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.6,
+        "truePeak16x9": -4.0,
+        "brollCoverage16x9": 37.3,
+        "dioramaLumaMin": 199.13
+      },
+      "innovationBet": {
+        "name": "FranchiseFeeSplitCard",
+        "gateBScore": 93,
+        "betScore": 23,
+        "verdict": "PROMOTE",
+        "promotedPath": "src/components/nbe/FranchiseFeeSplitCard.tsx"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v4.2",
+        "startedUtc": "2026-12-25T03:21:19Z",
+        "dispatchedUtc": "2026-12-25T05:05:10Z",
+        "completedUtc": "2026-12-25T05:27:34Z",
+        "totalCycleMinutes": 126.2,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 126.2,
+        "preProdMinutes": 103.8,
+        "cloudRenderMinutes": 15.9,
+        "proofQaMinutes": 6.1,
+        "deltaVsPrevMinutes": 26.7,
+        "tempoMedianPct": null,
+        "lufs": -14.6,
+        "truePeak": -4.0,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 10.6,
+          "sec_research": 5.3,
+          "script_vo": 20.9,
+          "broll": 0.0,
+          "tsx": 11.8,
+          "stills_qa": 55.1,
+          "qa_handoff": 6.1,
+          "cloudRender": 15.9
+        },
+        "topBottleneck": "stills_qa (55.1m across Gate B R1+R2 incl. Cyrillic/Georgian B-roll purge) + script_vo (20.9m incl. Gate A R1-R3 thumbnail rebuilds) — ALL-TIME RECORD cloud_render 15.9m (Ch05 3D 7m21s, master-16x9 7m16s, master-teasers 1m25s)",
+        "upgradeApplied": "Promoted FranchiseFeeSplitCard to src/components/nbe/ (Gate B R2 93/100, PROMOTE 23/25); lifted PaperVsCashReconciler stamp above card border; enforced HotelFranchiseDiorama >=100px 16:9 top safe margin + silver EMV card detail; banned pixabay_42701 (Cyrillic blueprints) & pixabay_239967 (Georgian Batumi hotel sign); shattered cloud render record at 15m53s (-31.8% vs EP10)"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 30.97,
+        "archiveMb": 30.96,
+        "clipCount": 10,
+        "releaseTag": "asset-vault-ep11",
+        "archiveSha256": "edd6464f1c0289a3ceda2f4f41962100bf094d8fcf46c25f511be48cbc0537a3",
+        "archivedUtc": "2026-12-25T05:30:28Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 25.27,
+        "archiveMb": 23.09,
+        "fileCount": 13,
+        "releaseTag": "asset-vault-ep11",
+        "archiveSha256": "ca6f0bfce5b175a53a4fb4c8841e7a5fd60d385b29ca87c794d8e7a8942570e9",
+        "archivedUtc": "2026-12-31T03:35:38Z"
+      }
+    },
+    {
+      "id": "ep12",
+      "status": "completed",
+      "title": "Why Smart People Pay $3 for a $1 Bill",
+      "primaryFiling": "Shubik (1971) JCR 15(1):109-111; Teger (1980); O'Neill (1986) JCR 30(1):33-50; Murnighan (2002) JME 26(1):56-69; Augenblick (2016) ReStud 83(1):58-86; Morone et al. (2019); UK NAO (2001) & Binmore-Klemperer (2002); CESifo WP 584 (Germany €50.8B); U.S. FCC Auction 107 ($81.17B)",
+      "pillar": "Everyday Paradox",
+      "evidenceTrack": "Track 3",
+      "thumbnailFile": "Ep12_Thumb_A.png",
+      "openingArchetype": "PriceTagParadoxSplit",
+      "thumbnailArchetype": "EditorialFlatLayForensics",
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "51779498788",
+      "distinctiveEntities": [
+        "dollar auction",
+        "martin shubik",
+        "all-pay auction",
+        "sunk cost fallacy",
+        "allan teger",
+        "keith murnighan",
+        "barry o'neill",
+        "backward induction",
+        "ned augenblick",
+        "swoopo",
+        "penny auction",
+        "uk 3g spectrum",
+        "germany umts",
+        "fcc auction 107",
+        "verizon c-band"
+      ],
+      "durationSec16x9": 568.61,
+      "verticalPack": {
+        "files": [
+          "Ep12_Teaser1_9x16.mp4",
+          "Ep12_Short1_9x16.mp4",
+          "Ep12_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          35.11,
+          38.11,
+          38.01
+        ],
+        "metrics": {
+          "lufs": [
+            -14.7,
+            -14.8,
+            -14.7
+          ],
+          "truePeak": [
+            -4.1,
+            -4.3,
+            -4.2
+          ],
+          "brollCoverageAvg": 40.6
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 76,
+          "finalScore": 94
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 78,
+          "finalScore": 95,
+          "rndVerdict": "PROMOTE"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.6,
+        "truePeak16x9": -2.4,
+        "brollCoverage16x9": 39.5,
+        "dioramaLumaMin": 217.97
+      },
+      "innovationBet": {
+        "name": "EscalationBidLadder",
+        "gateBScore": 95,
+        "betScore": 23,
+        "verdict": "PROMOTE",
+        "promotedPath": "src/components/nbe/EscalationBidLadder.tsx"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v4.2",
+        "startedUtc": "2026-12-25T06:16:34Z",
+        "dispatchedUtc": "2026-12-25T11:41:44Z",
+        "completedUtc": "2026-12-25T12:04:02Z",
+        "totalCycleMinutes": 347.5,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 347.5,
+        "preProdMinutes": 325.2,
+        "cloudRenderMinutes": 11.9,
+        "proofQaMinutes": 9.4,
+        "deltaVsPrevMinutes": 221.3,
+        "tempoMedianPct": null,
+        "lufs": -14.6,
+        "truePeak": -2.4,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 15.7,
+          "sec_research": 30.7,
+          "script_vo": 204.5,
+          "tsx": 8.8,
+          "stills_qa": 65.5,
+          "qa_handoff": 9.4,
+          "cloudRender": 11.9
+        },
+        "topBottleneck": "script_vo wall-clock (204.5m incl. ~150m remote session pause/compaction gap; active pre-prod ~145m incl. Gate A R1-R2 + Gate B R1-R2 65.5m) — ALL-TIME STUDIO RECORD cloud_render 11.95m / 717s (Ch05 3D 4m59s, master-16x9 4m18s, master-teasers 1m26s)!",
+        "upgradeApplied": "Promoted EscalationBidLadder to src/components/nbe/ (Gate B R2 95/100, PROMOTE 23/25); pioneered seamless shadowMaterial floor on DollarAuctionDiorama (zero 9:16 horizon cutoff seam, luma 217.97-224.88) + un-tinted #FFFFFF CanvasTexture paddle material + Studio Gold coins + compact 9:16 floating data pills; hardened SplitFootageDesk top=108px safe margin & graph-grid split desk; added steep-drop auto-nudge to MarkerLineChart; shattered ALL-TIME cloud render record at 11m57s (-24.8% vs EP11)!"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 35.07,
+        "archiveMb": 35.06,
+        "clipCount": 12,
+        "releaseTag": "asset-vault-ep12",
+        "archiveSha256": "8d7abbf0f61ccec44dfb89b9fb179d3c3f1b37c6d5bc7a963d6c38f3ba829734",
+        "archivedUtc": "2026-12-25T12:06:43Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 22.81,
+        "archiveMb": 20.91,
+        "fileCount": 13,
+        "releaseTag": "asset-vault-ep12",
+        "archiveSha256": "58854a24927d4c977a658d2c7f7364b7b672a4f89e98ad090f7471d51238e3a5",
+        "archivedUtc": "2026-12-31T03:35:41Z"
+      }
+    },
+    {
+      "id": "ep13",
+      "status": "completed",
+      "title": "Brazil Beat 2,477% Inflation With Money You Couldn't Hold",
+      "primaryFiling": "Banco Central do Brasil (BCB) Real Plan Archive & Monetary Standards Synthesis (1942-1994); IBGE/BCB SGS Series 433 Monthly & Annual IPCA (1990-1995); BCB Working Paper #163 (Collor Plan I); Law 8,880/1994 (URV); Provisional Measure 542/1994 (Real); Edmar Bacha (2025, IEPE/CdG); Gustavo Franco (Princeton Essays in International Finance #217)",
+      "pillar": "Wild Money & History",
+      "evidenceTrack": "Track 2",
+      "thumbnailFile": "Ep13_Thumb_A.png",
+      "openingArchetype": "CounterintuitiveNumberReveal",
+      "thumbnailArchetype": "MixedMediaPhotoCollage",
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "51802610784",
+      "distinctiveEntities": [
+        "brazil",
+        "plano real",
+        "urv",
+        "unidade real de valor",
+        "real",
+        "cruzeiro real",
+        "hyperinflation",
+        "collor plan",
+        "banco central do brasil",
+        "ibge",
+        "ipca",
+        "edmar bacha",
+        "gustavo franco",
+        "pedro malan",
+        "andre lara resende",
+        "persio arida",
+        "inertial inflation",
+        "virtual currency"
+      ],
+      "durationSec16x9": 584.11,
+      "verticalPack": {
+        "files": [
+          "Ep13_Teaser1_9x16.mp4",
+          "Ep13_Short1_9x16.mp4",
+          "Ep13_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          36.91,
+          38.01,
+          36.01
+        ],
+        "metrics": {
+          "lufs": [
+            -14.6,
+            -14.8,
+            -14.4
+          ],
+          "truePeak": [
+            -4.3,
+            -4.2,
+            -4.3
+          ],
+          "brollCoverageAvg": 37.7
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 3,
+          "r1Score": 54,
+          "r2Score": 58,
+          "finalScore": 90
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 76,
+          "finalScore": 95,
+          "rndVerdict": "PROMOTE",
+          "model": "flash"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.9,
+        "truePeak16x9": -1.9,
+        "brollCoverage16x9": 32.0,
+        "dioramaLumaMin": 231.4
+      },
+      "innovationBet": {
+        "name": "DualPriceStickerTicker",
+        "gateBScore": 95,
+        "betScore": 24,
+        "verdict": "PROMOTE",
+        "promotedPath": "src/components/nbe/DualPriceStickerTicker.tsx"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v4.2",
+        "startedUtc": "2026-12-25T12:39:43Z",
+        "dispatchedUtc": "2026-12-25T14:51:52Z",
+        "completedUtc": "2026-12-25T15:14:16Z",
+        "totalCycleMinutes": 154.6,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 154.6,
+        "preProdMinutes": 132.2,
+        "cloudRenderMinutes": 12.3,
+        "proofQaMinutes": 9.4,
+        "deltaVsPrevMinutes": -192.9,
+        "tempoMedianPct": null,
+        "lufs": -14.9,
+        "truePeak": -1.9,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.5,
+          "topic_scout": 5.0,
+          "sec_research": 42.2,
+          "tsx": 12.2,
+          "stills_qa": 72.2,
+          "qa_handoff": 9.4,
+          "cloudRender": 12.3
+        },
+        "topBottleneck": "stills_qa (72.2m incl. ~22m stuck inherit Gate B R1 -2010 server stall + Gate B R1->R2 B-roll/circle fixes) & sec_research/script_vo (42.2m incl. Gate A R1-R3 + Ch04 Cruzeiro re-synth) — cloud_render 12.3m (738s) w/ NEW RECORDS: Ch05 3D 4m36s, master-16x9 3m40s, master-teasers 1m20s!",
+        "upgradeApplied": "Promoted DualPriceStickerTicker to src/components/nbe/ (Gate B R2 95/100, PROMOTE 24/25); built bright studio PlanoRealDiorama (luma 231.4-235.18, seamless shadowMaterial); widened VerticalFullBleedBroll left safe inset (+44px); banned pixabay_91679 (Euro coins) & pixabay_68062 (mirrored clock); set new cloud mastering records (master-16x9 3m40s, master-teasers 1m20s, Ch05 3D 4m36s)"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 37.86,
+        "archiveMb": 37.85,
+        "clipCount": 12,
+        "releaseTag": "asset-vault-ep13",
+        "archiveSha256": "565bfe53b3b0ef24284974bafdcf87c101fbe5359e41837e420413b242e5a413",
+        "archivedUtc": "2026-12-25T15:20:27Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 22.84,
+        "archiveMb": 20.84,
+        "fileCount": 13,
+        "releaseTag": "asset-vault-ep13",
+        "archiveSha256": "40acd8358f4bbf6c9c5fb6b2cef1301ebf4b96ec70e40d14a71ca267eec00c27",
+        "archivedUtc": "2026-12-31T03:35:57Z"
+      }
+    },
+    {
+      "id": "ep14",
+      "status": "completed",
+      "title": "Where Your $30 Uber Fare Actually Goes",
+      "evidenceTrack": "Track 1",
+      "primaryFiling": "Uber Technologies, Inc. FY2025 Form 10-K (0001543151-26-000015, filed Feb 13 2026) + Q3 2026 Form 10-Q (0001543151-26-000041, filed Nov 4 2026) + Lyft FY2025 Form 10-K (0001628280-26-006960) + DoorDash FY2025 Form 10-K (0001792789-26-000035)",
+      "pillar": "Company Forensics",
+      "thumbnailFile": "Ep14_Thumb_A.png",
+      "openingArchetype": "Form10KLineAuditSlam",
+      "thumbnailArchetype": "SurrealMaterialTransform",
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "51867428141",
+      "distinctiveEntities": [
+        "uber",
+        "uber technologies",
+        "uber eats",
+        "uber one",
+        "lyft",
+        "doordash",
+        "waymo",
+        "aurora",
+        "waabi",
+        "captive insurance",
+        "insurance reserves",
+        "gross bookings",
+        "robotaxi"
+      ],
+      "durationSec16x9": 585.61,
+      "verticalPack": {
+        "files": [
+          "Ep14_Short1_9x16.mp4",
+          "Ep14_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          42.01,
+          37.91
+        ],
+        "metrics": {
+          "lufs": [
+            -14.6,
+            -14.7
+          ],
+          "truePeak": [
+            -4.0,
+            -4.4
+          ],
+          "brollCoverageAvg": 40.3
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 64,
+          "finalScore": 91
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 78,
+          "finalScore": 95,
+          "rndVerdict": "PROMOTE",
+          "r2Model": "flash"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.7,
+        "truePeak16x9": -3.3,
+        "brollCoverage16x9": 29.6,
+        "dioramaLumaMin": 235.84
+      },
+      "innovationBet": {
+        "name": "MarketplaceFloatSiphonCard",
+        "gateBScore": 95,
+        "betScore": 24,
+        "verdict": "PROMOTE",
+        "promotedPath": "src/components/nbe/MarketplaceFloatSiphonCard.tsx"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v4.2",
+        "startedUtc": "2026-12-25T22:11:33Z",
+        "dispatchedUtc": "2026-12-25T23:56:53Z",
+        "completedUtc": "2026-12-26T00:15:35Z",
+        "totalCycleMinutes": 124.0,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 124.0,
+        "preProdMinutes": 105.3,
+        "cloudRenderMinutes": 14.0,
+        "proofQaMinutes": 4.5,
+        "deltaVsPrevMinutes": -30.6,
+        "tempoMedianPct": null,
+        "lufs": -14.7,
+        "truePeak": -3.3,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 8.1,
+          "sec_research": 10.2,
+          "script_vo": 4.8,
+          "broll": 13.9,
+          "tsx": 11.7,
+          "stills_qa": 56.6,
+          "qa_handoff": 4.5,
+          "cloudRender": 14.0
+        },
+        "topBottleneck": "stills_qa (56.6m across Gate B R1+R2 incl. 18-clip CRF-26 B-roll re-trim & context compaction) — cloud_render 14.0m (842s) w/ NEW ALL-TIME RECORDS: Ch05 3D 4m15s & master-teasers 1m06s!",
+        "upgradeApplied": "Retired Teaser1 on EP14+ (2 Standalone Shorts, 9 Puck TTS calls, 14/14 cloud jobs green); promoted MarketplaceFloatSiphonCard to src/components/nbe/ (Gate B R2 95/100, PROMOTE 24/25); fixed VerticalCaptionBand overflow shadow clip permanently; built UberFloatDiorama (luma 235.84-236.21); banned pixabay_349089 (Spanish Binance UI) & pixabay_132849 (Euro plates)"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 36.35,
+        "archiveMb": 36.34,
+        "clipCount": 18,
+        "releaseTag": "asset-vault-ep14",
+        "archiveSha256": "a2e6e4de1cab401defbb0629094d8a414e64ccd56958cc37b94f54c07b568a9b",
+        "archivedUtc": "2026-12-26T00:17:11Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 22.33,
+        "archiveMb": 20.41,
+        "fileCount": 13,
+        "releaseTag": "asset-vault-ep14",
+        "archiveSha256": "bb2cc35daaef81366fd4989f6b4b26e96e8b676e8b5e9ee507fa31e0fe8e5163",
+        "archivedUtc": "2026-12-31T03:35:43Z"
+      }
+    },
+    {
+      "id": "ep15",
+      "status": "completed",
+      "title": "Why 59¢ Ramen Became Money Inside Prison",
+      "evidenceTrack": "Track 2",
+      "primaryFiling": "Michael Gibson-Light (2018) Qualitative Sociology 41(2):199-220 (18-month Sunbelt state prison audit & Table 2) + R. A. Radford (1945) Economica 12(48):189-201 + Federal BOP 2004 Smoking Ban & TRUFACS Commissary Lists + The Appeal 46-State Prison Commissary Database (April 2024, Florida $1.06 soup & 35.6% Keefe $175M site commission) + Prison Policy Initiative (Raher 2018, $947/yr canteen spend) + ACLU & UChicago Captive Labor Report (2022, $0.14-$0.63/hr wages & 7 zero-wage states)",
+      "pillar": "Wild Money & History",
+      "thumbnailFile": "Ep15_Thumb_A.png",
+      "openingArchetype": "PhysicalObjectTearDown",
+      "thumbnailArchetype": "RippedPaperMacroReveal",
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "51880805453",
+      "distinctiveEntities": [
+        "ramen",
+        "instant ramen",
+        "prison commissary",
+        "gibson-light",
+        "radford",
+        "cigarette standard",
+        "pow camp",
+        "mackerel",
+        "keefe group",
+        "tkc holdings",
+        "trinity services",
+        "site commissions",
+        "prison wages",
+        "commodity money",
+        "seigniorage"
+      ],
+      "durationSec16x9": 535.01,
+      "verticalPack": {
+        "files": [
+          "Ep15_Short1_9x16.mp4",
+          "Ep15_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          40.51,
+          40.71
+        ],
+        "metrics": {
+          "lufs": [
+            -14.3,
+            -14.3
+          ],
+          "truePeak": [
+            -4.3,
+            -4.4
+          ],
+          "brollCoverageAvg": 39.5
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 1,
+          "r1Score": 92,
+          "finalScore": 92
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 76,
+          "finalScore": 95,
+          "rndVerdict": "PROMOTE",
+          "r2Model": "flash"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.7,
+        "truePeak16x9": -3.9,
+        "brollCoverage16x9": 31.86,
+        "dioramaLumaMin": 235.5
+      },
+      "innovationBet": {
+        "name": "CommodityBarterRateBoard",
+        "gateBScore": 95,
+        "verdict": "PROMOTE",
+        "promotedPath": "src/components/nbe/CommodityBarterRateBoard.tsx"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v4.2",
+        "startedUtc": "2026-12-26T00:35:03Z",
+        "dispatchedUtc": "2026-12-26T01:58:48Z",
+        "completedUtc": "2026-12-26T02:18:12Z",
+        "totalCycleMinutes": 103.2,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 103.2,
+        "preProdMinutes": 83.8,
+        "cloudRenderMinutes": 12.7,
+        "proofQaMinutes": 5.3,
+        "deltaVsPrevMinutes": -20.8,
+        "tempoMedianPct": null,
+        "lufs": -14.7,
+        "truePeak": -3.9,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 2.9,
+          "sec_research": 4.3,
+          "script_vo": 12.8,
+          "broll": 4.8,
+          "tsx": 13.7,
+          "stills_qa": 45.1,
+          "qa_handoff": 5.3,
+          "cloudRender": 12.7
+        },
+        "topBottleneck": "stills_qa (45.1m across Gate B R1+R2 converting SplitFootageDesk split->fullbleed & yellow->red EvidenceHighlightCard wash) — cloud_render 12.7m (763s, 14/14 green first try: bundle 44s, Ch05 3D 4m52s, master-16x9 4m32s, master-teasers 1m33s)!",
+        "upgradeApplied": "Promoted CommodityBarterRateBoard to src/components/nbe/ (Gate B R2 95/100, PROMOTE); built bright studio PrisonCommissaryDiorama (luma 235.50-236.49, elevated pedestal above GoldCoinStream); standardized SplitFootageDesk mode=fullbleed + EvidenceHighlightCard highlightColor=red; cleared Gate A in 1 round (92/100); banned pixabay_117216, pixabay_21117 & pixabay_142755"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 27.1,
+        "archiveMb": 27.09,
+        "clipCount": 18,
+        "releaseTag": "asset-vault-ep15",
+        "archiveSha256": "5a58198a32fa18f5a7d44bfea3f2f79ce43b9a6abc477009152ccf802151e282",
+        "archivedUtc": "2026-12-26T02:20:36Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 22.3,
+        "archiveMb": 20.55,
+        "fileCount": 15,
+        "releaseTag": "asset-vault-ep15",
+        "archiveSha256": "e1dc4e19ad4e00bc6ae79be8e29a616bfceb4e9531e7c4c1385090b3c9b5da79",
+        "archivedUtc": "2026-12-31T03:36:00Z"
+      }
+    },
+    {
+      "id": "ep16",
+      "status": "completed",
+      "title": "Why Do Rivals Open Right Next Door?",
+      "evidenceTrack": "Track 2",
+      "primaryFiling": "Harold Hotelling (March 1929) The Economic Journal 39(153):41-57 + d'Aspremont, Gabszewicz & Thisse (Sept 1979) Econometrica 47(5):1145-1150 + Netz & Taylor (Feb 2002) Review of Economics and Statistics 84(1):162-175 + Toivanen & Waterson (Autumn 2005) RAND Journal of Economics 36(3):680-699 + Konishi (Sept 2005) Journal of Urban Economics 58(3):488-512 + Borenstein & Netz (July 1999) IJIO 17(5):611-640 + CVS Health FY2025 Form 10-K ($15.38B lease liabilities, $2.40B/yr cost) + Walgreens Boots Alliance FY2024 Form 10-K & Q3 FY25 Form 10-Q ($23.30B/$21.66B lease liabilities, $3.47B/yr cost)",
+      "pillar": "Everyday Paradox",
+      "thumbnailFile": "Ep16_Thumb_A.png",
+      "openingArchetype": "LiveWarehouseReceiptHook",
+      "thumbnailArchetype": "TactilePhysicalMetaphor",
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "51904349806",
+      "distinctiveEntities": [
+        "hotelling",
+        "hotelling's law",
+        "spatial competition",
+        "cvs",
+        "walgreens",
+        "rite aid",
+        "burger king",
+        "mcdonald's",
+        "diamond district",
+        "auto row",
+        "d'aspremont",
+        "toivanen waterson",
+        "konishi",
+        "netz taylor",
+        "borenstein netz",
+        "triple-net lease"
+      ],
+      "durationSec16x9": 607.51,
+      "verticalPack": {
+        "files": [
+          "Ep16_Short1_9x16.mp4",
+          "Ep16_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          41.01,
+          40.71
+        ],
+        "metrics": {
+          "lufs": [
+            -14.5,
+            -14.5
+          ],
+          "truePeak": [
+            -4.4,
+            -4.3
+          ],
+          "brollCoverageAvg": 39.85
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 1,
+          "r1Score": 86,
+          "finalScore": 86
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 84,
+          "finalScore": 96,
+          "rndVerdict": "PROMOTE",
+          "r2Model": "flash"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.8,
+        "truePeak16x9": -3.7,
+        "brollCoverage16x9": 31.95,
+        "dioramaLumaMin": 231.39
+      },
+      "innovationBet": {
+        "name": "HotellingLineArena",
+        "gateBScore": 96,
+        "verdict": "PROMOTE",
+        "promotedPath": "src/components/nbe/HotellingLineArena.tsx"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v4.2",
+        "startedUtc": "2026-12-26T04:38:05Z",
+        "dispatchedUtc": "2026-12-26T05:41:12Z",
+        "completedUtc": "2026-12-26T06:29:39Z",
+        "totalCycleMinutes": 111.6,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 111.6,
+        "preProdMinutes": 63.1,
+        "cloudRenderMinutes": 13.9,
+        "proofQaMinutes": 33.7,
+        "deltaVsPrevMinutes": 8.4,
+        "tempoMedianPct": null,
+        "lufs": -14.8,
+        "truePeak": -3.7,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 1.9,
+          "sec_research": 6.8,
+          "script_vo": 9.4,
+          "broll": 15.2,
+          "tsx": 5.3,
+          "stills_qa": 24.6,
+          "qa_handoff": 33.7,
+          "cloudRender": 13.9
+        },
+        "topBottleneck": "qa_handoff 826MB home download + stills_qa (24.6m across Gate B R1->R2) & broll (15.2m) — preProd 63.2m & cloud_render 13.95m (837s, 14/14 green first try: bundle 45s, master-teasers 1m13s)!",
+        "upgradeApplied": "Mode Lokal Hybrid takeover after Remote limit; promoted HotellingLineArena (Gate B R2 96/100, PROMOTE) + HotellingCornerDiorama (luma 231.39-234.56) to src/components/nbe/; cleared Gate A in 1 round (86/100); added chunk-resume & Azure SAS token refresh to pull_cloud_artifacts.py; enforced highlightColor=yellow ban in pre_flight_lint.py & Windows npx resolution in render_episode_stills.py"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 33.32,
+        "archiveMb": 33.3,
+        "clipCount": 18,
+        "releaseTag": "asset-vault-ep16",
+        "archiveSha256": "dbb718298bc3f0e6be72959d3f53a11ad552f3b20e7d0aea3f2411c5647d29f9",
+        "archivedUtc": "2026-12-26T05:56:44Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 23.92,
+        "archiveMb": 21.93,
+        "fileCount": 13,
+        "releaseTag": "asset-vault-ep16",
+        "archiveSha256": "7976ee234401d641c39edbb932128360d41c339ce6b01bb5b6dc595e6d7ed58e",
+        "archivedUtc": "2026-12-31T03:35:59Z"
+      }
+    },
+    {
+      "id": "ep17",
+      "status": "completed",
+      "title": "Why Tip Screens Are Sold at a $220M Loss",
+      "evidenceTrack": "Track 1",
+      "primaryFiling": "Toast, Inc. (NYSE: TOST) FY2025 Form 10-K (CIK 0001650164, Accession 0001650164-26-000057) + Q3 2026 Form 10-Q (0001650164-26-000216) + Block, Inc. (XYZ) FY2025 Form 10-K (0001628280-26-012254) + Shift4 Payments (FOUR) FY2025 Form 10-K (0001794669-26-000010) + Fiserv, Inc. (FISV) FY2025 Form 10-K (0000798354-26-000009) + Haggag & Paci (2014) AEJ: Applied Economics 6(3):1-19 + Pew Research Center (Nov 2023)",
+      "pillar": "Company Forensics",
+      "thumbnailFile": "Ep17_Thumb_A.png",
+      "openingArchetype": "PriceTagParadoxSplit",
+      "thumbnailArchetype": "EditorialFlatLayForensics",
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "51934920969",
+      "distinctiveEntities": [
+        "toast",
+        "tost",
+        "toast capital",
+        "tip screen",
+        "tipflation",
+        "gross payment volume",
+        "square",
+        "block inc",
+        "shift4",
+        "skytab",
+        "fiserv",
+        "clover",
+        "haggag paci",
+        "default tips",
+        "king camp gillette"
+      ],
+      "durationSec16x9": 566.51,
+      "verticalPack": {
+        "files": [
+          "Ep17_Short1_9x16.mp4",
+          "Ep17_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          45.81,
+          43.81
+        ],
+        "metrics": {
+          "lufs": [
+            -14.7,
+            -14.9
+          ],
+          "truePeak": [
+            -4.3,
+            -4.1
+          ],
+          "brollCoverageAvg": 40.5
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 64,
+          "finalScore": 94
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 1,
+          "r1Score": 97,
+          "finalScore": 97,
+          "rndVerdict": "PROMOTE"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -17.3,
+        "truePeak16x9": -5.2,
+        "brollCoverage16x9": 30.21,
+        "dioramaLumaMin": 231.78
+      },
+      "innovationBet": {
+        "name": "RazorBladeLockInBoard",
+        "gateBScore": 97,
+        "verdict": "PROMOTE",
+        "promotedPath": "src/components/nbe/RazorBladeLockInBoard.tsx"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 28.67,
+        "archiveMb": 28.66,
+        "clipCount": 18,
+        "releaseTag": "asset-vault-ep17",
+        "archiveSha256": "fcaf72ed1735e7c3a1593d50d74212cddbdf563c3146abdb9c931f3aa381e69d",
+        "archivedUtc": "2026-12-26T11:00:16Z"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v4.2",
+        "startedUtc": "2026-12-26T08:32:32Z",
+        "dispatchedUtc": "2026-12-26T10:30:14Z",
+        "completedUtc": "2026-12-26T10:54:35Z",
+        "totalCycleMinutes": 142.1,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 142.1,
+        "preProdMinutes": 117.7,
+        "cloudRenderMinutes": 14.7,
+        "proofQaMinutes": 9.7,
+        "deltaVsPrevMinutes": 30.5,
+        "tempoMedianPct": null,
+        "lufs": -17.3,
+        "truePeak": -5.2,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 9.9,
+          "sec_research": 14.4,
+          "script_vo": 24.2,
+          "broll": 17.7,
+          "tsx": 17.6,
+          "stills_qa": 33.8,
+          "qa_handoff": 9.7,
+          "cloudRender": 14.7
+        },
+        "topBottleneck": "stills_qa (33.8m incl. pre-Gate-B polygon cutout recolor & PriceTagFlipCompare inputRange guard -> paid off w/ ALL-TIME RECORD Gate B R1 PASS 97/100 in 1 round!) + script_vo (24.2m across 9 Puck TTS calls + full audio QA) — cloud_render 14.7m (14/14 green first try, NEW ALL-TIME 3D RECORD Ch05 3m58s!)",
+        "upgradeApplied": "Promoted RazorBladeLockInBoard to src/components/nbe/ (ALL-TIME RECORD Gate B R1 97/100 PASS, PROMOTE in 1 round!) + ToastCounterDiorama (luma 231.78-234.99, ALL-TIME 3D CLOUD RECORD 3m58s); hardened PriceTagFlipCompare negative-startFrame stringDraw guard; full-res screened 18 daylight B-roll clips (28.67 MB) catching & banning pixabay_33256 (CLASSICO/GALLO bottle) + 5 Asian street-signage IDs pre-TSX"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 22.1,
+        "archiveMb": 20.21,
+        "fileCount": 13,
+        "releaseTag": "asset-vault-ep17",
+        "archiveSha256": "b0a1183f39f90fae0a7b767beef234181d15c01810e71b98e53f25956d461302",
+        "archivedUtc": "2026-12-31T03:35:47Z"
+      }
+    },
+    {
+      "id": "ep18",
+      "status": "completed",
+      "title": "In a $0 World, Who Gets the Beach House?",
+      "evidenceTrack": "Track 3",
+      "primaryFiling": "Fred Hirsch (1976) Social Limits to Growth (Harvard Univ. Press) + Yoram Barzel (1974) JLE 17(1):73-95 + Bostadsförmedlingen i Stockholm AB Annual Queue Report (Jan 19, 2026: 894,592 queued, 21.0-yr Innerstaden wait) + U.S. Census Bureau (134M households) & NOAA Shoreline Mileage (~900 sandy residential miles / ~45,000 lots) + Alvin E. Roth (2015) & BLM Paria Canyon The Wave Lottery (64/day vs 168,317 entries) + R.A. Radford (1945) Economica 12(48):189-201 + János Kornai (1980) & Mikhail Voslensky (1984) + Henry George (1879) + William Vickrey (1961) Journal of Finance 16(1):8-37 + Posner & Weyl (2018) + Singapore HDB/SLA (~90% state land, 88.9% homeownership) + Alaska Permanent Fund FY2026 Annual Report ($91.9B fund, $1,200 PFD)",
+      "pillar": "Economic Thought Experiments",
+      "thumbnailFile": "Ep18_Thumb_A.png",
+      "openingArchetype": "CounterintuitiveNumberReveal",
+      "thumbnailArchetype": "MonumentalScaleDepth",
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "51958011691",
+      "distinctiveEntities": [
+        "positional goods",
+        "fred hirsch",
+        "social limits to growth",
+        "universal high income",
+        "post-scarcity",
+        "malibu beach house",
+        "yoram barzel",
+        "rationing by waiting",
+        "stockholm housing queue",
+        "bostadsformedlingen",
+        "nomenklatura",
+        "soviet dacha",
+        "henry george",
+        "william vickrey",
+        "second-price auction",
+        "alaska permanent fund",
+        "land value capture"
+      ],
+      "durationSec16x9": 600.41,
+      "verticalPack": {
+        "files": [
+          "Ep18_Short1_9x16.mp4",
+          "Ep18_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          43.41,
+          45.61
+        ],
+        "metrics": {
+          "lufs": [
+            -14.6,
+            -14.7
+          ],
+          "truePeak": [
+            -4.4,
+            -4.1
+          ],
+          "brollCoverageAvg": 39.8
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "verdict": "PASS_TIEBREAKER",
+          "rounds": 3,
+          "r1Score": 62,
+          "r2Score": 74,
+          "finalScore": 78
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 82,
+          "finalScore": 95,
+          "rndVerdict": "PROMOTE",
+          "r2Model": "flash"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.8,
+        "truePeak16x9": -3.5,
+        "brollCoverage16x9": 33.7,
+        "dioramaLumaMin": 233.52
+      },
+      "innovationBet": {
+        "name": "PositionalScarcityBoard",
+        "gateBScore": 95,
+        "verdict": "PROMOTE",
+        "promotedPath": "src/components/nbe/PositionalScarcityBoard.tsx"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 38.87,
+        "archiveMb": 38.86,
+        "clipCount": 18,
+        "releaseTag": "asset-vault-ep18",
+        "archiveSha256": "781006d4d1e29f43b5b6f4c43aee60f70a31cd88795d8aae5206d0aed609c9de",
+        "archivedUtc": "2026-12-26T14:24:11Z"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v4.2",
+        "startedUtc": "2026-12-26T11:15:25Z",
+        "dispatchedUtc": "2026-12-26T14:00:36Z",
+        "completedUtc": "2026-12-26T14:22:21Z",
+        "totalCycleMinutes": 186.9,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 186.9,
+        "preProdMinutes": 165.2,
+        "cloudRenderMinutes": 15.2,
+        "proofQaMinutes": 5.0,
+        "deltaVsPrevMinutes": 44.8,
+        "tempoMedianPct": null,
+        "lufs": -14.8,
+        "truePeak": -3.5,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 5.6,
+          "sec_research": 31.7,
+          "script_vo": 11.6,
+          "broll": 23.1,
+          "tsx": 26.8,
+          "stills_qa": 66.3,
+          "qa_handoff": 5.0,
+          "cloudRender": 15.2
+        },
+        "topBottleneck": "stills_qa (66.3m across pre-critic self-QA + Gate B R1->R2 + context compaction; persistent-browser 44 stills in ALL-TIME RECORD 46.7s & 21-still flash delta 14.2s) + sec_research/Gate A R1-R3 (31.7m) — cloud_render 15.2m (14/14 green first try: NEW RECORDS bundle 38s, Short1 2m41s, master-teasers 1m01s, cleanup 8s!)",
+        "upgradeApplied": "Promoted PositionalScarcityBoard (Gate B R2 95/100, PROMOTE) & PositionalCoastDiorama (luma 233.52-236.74) to src/components/nbe/; calibrated 16:9 transition SFX <= 0.22 landing Master 16:9 right on -14.8 LUFS / -3.5 dBTP (fixing EP17 -17.3 LUFS); increased PnLStatement row padding 13->18px & eliminated yellow row wash; extended broll_fetcher CRF auto-step to 29 for high-entropy surf footage; set new all-time stills batch (44 stills in 46.7s, 21-still delta 14.2s) & cloud mastering records (bundle 38s, Short1 2m41s, master-teasers 1m01s)"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 23.5,
+        "archiveMb": 21.5,
+        "fileCount": 13,
+        "releaseTag": "asset-vault-ep18",
+        "archiveSha256": "9b873dddc764c5a7fce2f52c780c68dfb4e542c234030adef5ff1bed07b26600",
+        "archivedUtc": "2026-12-31T03:35:51Z"
+      }
+    },
+    {
+      "id": "ep19",
+      "status": "completed",
+      "title": "The Government Fell in 1991. The Money Didn't.",
+      "evidenceTrack": "Track 2",
+      "primaryFiling": "William J. Luther & Lawrence H. White (2016) Review of Behavioral Economics 3(3-4):311-334 + William J. Luther (2015) Public Choice 165(1-2):45-58 + Jamil A. Mubarak (2002) Journal of African Economies 11(3):309-325 + Peter Symes (2006) Banknotes of Somalia (165B SOS Ottawa 1996, ~481B SOS total clones) + IMF Article IV & U.S. State Dept. Investment Climate Statements (>98% counterfeit notes) + World Bank Somalia Economic Update Ed. 3 (Sept 2018: 73% mobile money vs 15% bank accounts, 155M tx/mo, $2.7B/mo, ~$1.7B/yr diaspora hawala) + Central Bank of Somalia Mobile Money License (Mar 2021) + The Guardian (May 11, 2026: Mogadishu paper shilling refusal) + Chonka, Sahgal & Wasuge (2025) International Affairs 101(1):117-136",
+      "pillar": "Wild Money & History",
+      "thumbnailFile": "Ep19_Thumb_A.png",
+      "openingArchetype": "PhysicalObjectTearDown",
+      "thumbnailArchetype": "MixedMediaPhotoCollage",
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52109827402",
+      "distinctiveEntities": [
+        "somali shilling",
+        "stateless currency",
+        "1991 somalia collapse",
+        "counterfeit commodity floor",
+        "seigniorage",
+        "william luther",
+        "lawrence white",
+        "jamil mubarak",
+        "network inertia",
+        "chartalism",
+        "evc plus",
+        "zaad",
+        "hormuud",
+        "hawala remittances",
+        "keypad mobile money",
+        "2026 paper cash refusal"
+      ],
+      "durationSec16x9": 607.01,
+      "verticalPack": {
+        "files": [
+          "Ep19_Short1_9x16.mp4",
+          "Ep19_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          40.41,
+          44.01
+        ],
+        "metrics": {
+          "lufs": [
+            -14.4,
+            -14.8
+          ],
+          "truePeak": [
+            -4.0,
+            -4.2
+          ],
+          "brollCoverageAvg": 37.4
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 73,
+          "finalScore": 91
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 81,
+          "finalScore": 95,
+          "rndVerdict": "PROMOTE",
+          "r2Model": "flash"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.6,
+        "truePeak16x9": -3.4,
+        "brollCoverage16x9": 32.7,
+        "dioramaLumaMin": 234.32
+      },
+      "innovationBet": {
+        "name": "SeigniorageFloorLedger",
+        "gateBScore": 95,
+        "verdict": "PROMOTE",
+        "promotedPath": "src/components/nbe/SeigniorageFloorLedger.tsx"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 33.89,
+        "archiveMb": 33.88,
+        "clipCount": 18,
+        "releaseTag": "asset-vault-ep19",
+        "archiveSha256": "8ef858053cf81815141567def8d680aa9cca92927951297cc2ce20f584d8c284",
+        "archivedUtc": "2026-12-27T13:03:32Z"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v4.2",
+        "startedUtc": "2026-12-27T10:43:26Z",
+        "dispatchedUtc": "2026-12-27T12:34:46Z",
+        "completedUtc": "2026-12-27T12:58:18Z",
+        "totalCycleMinutes": 134.9,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 134.9,
+        "preProdMinutes": 111.3,
+        "cloudRenderMinutes": 15.2,
+        "proofQaMinutes": 3.4,
+        "deltaVsPrevMinutes": -52.0,
+        "tempoMedianPct": null,
+        "lufs": -14.6,
+        "truePeak": -3.4,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.4,
+          "topic_scout": 3.1,
+          "sec_research": 21.4,
+          "script_vo": 32.3,
+          "broll": 2.5,
+          "tsx": 11.8,
+          "stills_qa": 39.7,
+          "qa_handoff": 3.4,
+          "cloudRender": 15.2
+        },
+        "topBottleneck": "stills_qa (39.7m across pre-critic self-QA + Gate B R1->R2 + compaction; 41 stills in 53s) & script_vo (32.3m across 9 Puck TTS calls + full audio QA) — preProd cut -54.0m vs EP18; cloud_render 15.2m (912s, 14/14 green w/ NEW ALL-TIME RECORD master-teasers 50s!)",
+        "upgradeApplied": "Debuted NBE v5.0 flagship (3-surface GraphPaperDesk, 8-track CC0 nbe_studio BGM @ 0.28 + pauseBloomWindows, transient B-roll overlays, ForensicMapCanvas, StagedMarkerLineChart, SplitFlapCounterNBE); fixed render-episode.yml sparse-checkout to include public/audio/nbe_studio + added 7th v5 contract test; promoted SeigniorageFloorLedger (Gate B R2 95/100, PROMOTE) & StatelessMintDiorama (luma 234.32-238.51); raised SplitFlapCounterNBE tileH 1.44->1.68 & BrollOverlayKitNBE 9:16 botY +245; fixed .gitignore studio-brain symlink rule"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 24.29,
+        "archiveMb": 22.29,
+        "fileCount": 13,
+        "releaseTag": "asset-vault-ep19",
+        "archiveSha256": "4332a4785bbcdde7c7e868952ff6c13fb4d4fae144b55a50368c6b01fb23e014",
+        "archivedUtc": "2026-12-31T03:35:55Z"
+      }
+    },
+    {
+      "id": "ep20",
+      "status": "completed",
+      "title": "How $2.6M in Fake Fees Froze Wells Fargo",
+      "evidenceTrack": "Track 1",
+      "primaryFiling": "Wells Fargo & Company (NYSE: WFC) FY2025 Form 10-K (CIK 0000072971, Accession 0000072971-26-000133) + Q3 2026 Form 10-Q (0000072971-26-000327) + FY2017 Form 10-K (0000072971-18-000272) + JPMorgan Chase FY2025 Form 10-K (0001628280-26-008131) & Q3 2026 10-Q + Bank of America FY2025 Form 10-K (0000070858-26-000157) & Q3 2026 10-Q + Citigroup FY2025 Form 10-K (0000831001-26-000011) + Federal Reserve Feb 2, 2018 Asset Cap Consent Order & June 3, 2025 Removal (FRASER) + CFPB (Sept 2016) / DOJ & SEC (Feb 2020) $3B Settlement + Stanford Closer Look Series (Brian Tayan, 2019) + Tianyue Ruan & Siddharth Vij (Oct 2024, Size-Based Regulation and Bank Fragility) + Fortune (Oct 9, 2025, CEO Charlie Scharf Management Estimate)",
+      "pillar": "Company Forensics",
+      "ticker": "WFC",
+      "thumbnailFile": "Ep20_Thumb_A.png",
+      "openingArchetype": "LiveWarehouseReceiptHook",
+      "thumbnailArchetype": "SurrealMaterialTransform",
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52145617831",
+      "distinctiveEntities": [
+        "wells fargo",
+        "wfc",
+        "asset cap",
+        "1.95 trillion asset cap",
+        "eight is great",
+        "fake accounts scandal",
+        "goodhart's law",
+        "federal reserve consent order",
+        "charlie scharf",
+        "john stumpf",
+        "jpmorgan chase",
+        "bank of america",
+        "citigroup",
+        "ruan and vij",
+        "2023 regional banking crisis",
+        "uninsured deposits"
+      ],
+      "durationSec16x9": 617.51,
+      "verticalPack": {
+        "files": [
+          "Ep20_Short1_9x16.mp4",
+          "Ep20_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          43.81,
+          43.11
+        ],
+        "metrics": {
+          "lufs": [
+            -14.5,
+            -14.4
+          ],
+          "truePeak": [
+            -4.3,
+            -4.2
+          ],
+          "brollCoverageAvg": 39.5
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 1,
+          "r1Score": 91,
+          "finalScore": 91
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 78,
+          "finalScore": 95,
+          "rndVerdict": "PROMOTE",
+          "r2Model": "flash"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.5,
+        "truePeak16x9": -3.8,
+        "brollCoverage16x9": 38.8,
+        "dioramaLumaMin": 231.18
+      },
+      "innovationBet": {
+        "name": "AssetCapCeilingBoard",
+        "gateBScore": 95,
+        "verdict": "PROMOTE",
+        "promotedPath": "src/components/nbe/AssetCapCeilingBoard.tsx"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 37.27,
+        "archiveMb": 37.25,
+        "clipCount": 18,
+        "releaseTag": "asset-vault-ep20",
+        "archiveSha256": "231e09c44a6b480897c872b495853f0a6948fb979546c1ed97ffd72425e90f7d",
+        "archivedUtc": "2026-12-27T17:58:55Z"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v4.2",
+        "startedUtc": "2026-12-27T16:08:57Z",
+        "dispatchedUtc": "2026-12-27T17:32:17Z",
+        "completedUtc": "2026-12-27T17:56:39Z",
+        "totalCycleMinutes": 107.7,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 107.7,
+        "preProdMinutes": 83.3,
+        "cloudRenderMinutes": 14.8,
+        "proofQaMinutes": 8.3,
+        "deltaVsPrevMinutes": -27.2,
+        "tempoMedianPct": null,
+        "lufs": -14.5,
+        "truePeak": -3.8,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 2.2,
+          "sec_research": 11.2,
+          "script_vo": 16.9,
+          "broll": 0.7,
+          "tsx": 13.5,
+          "stills_qa": 38.9,
+          "qa_handoff": 8.3,
+          "cloudRender": 14.8
+        },
+        "topBottleneck": "stills_qa (38.9m across Gate B R1->R2 + batched 10-fix pass; NEW STILLS RECORD 41 stills in 35.5s & 4-still micro-delta 13.3s) & script_vo (16.9m across 9 Puck TTS calls + audio QA) — preProd cut -28.0m vs EP19; cloud_render 14.8m (885s, 14/14 green first try w/ NEW ALL-TIME RECORDS Ch05 3D 3m31s & Short2 2m24s!)",
+        "upgradeApplied": "Promoted AssetCapCeilingBoard (Gate B R2 95/100, PROMOTE) & BankCapVaultDiorama (luma 231.18-231.81, ALL-TIME 3D CLOUD RECORD 3m31s) to src/components/nbe/; added noteColor/arrowColor props to CutoutStage.tsx (EP19 lesson #1); upgraded ForensicMapCanvas.tsx w/ SAFE_9X16 pin clamping, vertical progress-bar clearance scrim, white ink arc labels & labelDy; cleared Gate A in 1 round (91/100); hoisted 3 bank cutouts to public/media/nbe/; set new stills (41 in 35.5s) & Short2 (2m24s) records"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 24.13,
+        "archiveMb": 22.13,
+        "fileCount": 13,
+        "releaseTag": "asset-vault-ep20",
+        "archiveSha256": "f65688cc45525596fbf820f5355f4b916808af9fea77466d38c66d52e254d9d2",
+        "archivedUtc": "2026-12-31T03:35:59Z"
+      }
+    },
+    {
+      "id": "ep21",
+      "status": "completed",
+      "title": "You Can't Buy a Kidney — The $0 Fix",
+      "evidenceTrack": "Track 2",
+      "primaryFiling": "National Organ Transplant Act of 1984 (42 U.S.C. § 274e) & Charlie Norwood Living Organ Donation Act of 2007 (Pub. L. 110-144, CRS RL33902) + OPTN/HRSA 2024 Annual Kidney Transplant Data Report (~90,000 waitlist, 6,418 living donors) + Royal Swedish Academy of Sciences 2012 Nobel Prize Scientific Background (Roth & Shapley) + Roth (2007 JEP, Repugnance) & Roth, Sönmez & Ünver (2004 QJE / 2007 AER) + Rees, Roth et al. (2009 NEJM 360:1096-1101, NEAD chains) + National Kidney Registry Chain 124 (30 transplants, 17 hospitals, 11 states) & Multicenter KPD Review (PMC12646967: 1,744 NKR transplants in 2024, 10,000+ cumulative) + Ashlagi & Roth (2014 Theoretical Economics, Hospital Free Riding) + NIH/NIDDK USRDS 2026 Annual Data Report Ch. 9 ($57.1B ESKD Medicare spending, $111,070 vs $41,586 PPPY = $69,484/yr savings) + Veale & Gritsch UCLA/NKR Family Voucher 7-Year Audit (250 donations -> 573 transplants, 36-155 day match) + Prendergast (2017 JEP, Feeding America Choice System +100M lbs)",
+      "pillar": "Economic Thought Experiments",
+      "ticker": null,
+      "thumbnailFile": "Ep21_Thumb_A.png",
+      "openingArchetype": "Form10KLineAuditSlam",
+      "thumbnailArchetype": "StudioObsidianSwapMetaphor",
+      "bgmActs": [
+        "bgm_nbe_forensic_a.mp3",
+        "bgm_nbe_market_a.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52203751806",
+      "distinctiveEntities": [
+        "alvin roth",
+        "lloyd shapley",
+        "tayfun sonmez",
+        "utku unver",
+        "michael rees",
+        "jeffrey veale",
+        "kidney exchange",
+        "kidney paired donation",
+        "repugnant markets",
+        "nota 1984",
+        "charlie norwood act",
+        "top trading cycles",
+        "nead chain",
+        "chain 124",
+        "national kidney registry",
+        "family voucher",
+        "usrds medicare dialysis",
+        "feeding america choice system",
+        "market design"
+      ],
+      "durationSec16x9": 582.61,
+      "verticalPack": {
+        "files": [
+          "Ep21_Short1_9x16.mp4",
+          "Ep21_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          45.51,
+          46.01
+        ],
+        "metrics": {
+          "lufs": [
+            -14.4,
+            -14.4
+          ],
+          "truePeak": [
+            -4.3,
+            -2.7
+          ],
+          "brollCoverageAvg": 42.8
+        }
+      },
+      "gateReviews": {
+        "gateS": {
+          "verdict": "PASS",
+          "rounds": 4,
+          "finalScore": 91
+        },
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 3,
+          "tiebreaker": true,
+          "finalScore": 72,
+          "postFixHardBlockers": 0
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 75,
+          "finalScore": 96,
+          "rndVerdict": "PROMOTE",
+          "r2Model": "flash"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.6,
+        "truePeak16x9": -3.9,
+        "brollCoverage16x9": 36.5,
+        "dioramaLumaMin": 212.56
+      },
+      "innovationBet": {
+        "name": "MatchingChainBoard",
+        "gateBScore": 96,
+        "verdict": "PROMOTE",
+        "promotedPath": "src/components/nbe/MatchingChainBoard.tsx"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.2",
+        "startedUtc": "2026-12-27T23:22:31Z",
+        "dispatchedUtc": "2026-12-28T04:40:37Z",
+        "completedUtc": "2026-12-28T04:56:15Z",
+        "totalCycleMinutes": 161.3,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 161.3,
+        "preProdMinutes": 136.8,
+        "cloudRenderMinutes": 14.7,
+        "proofQaMinutes": 10.0,
+        "deltaVsPrevMinutes": 53.6,
+        "tempoMedianPct": 2.8,
+        "lufs": -14.6,
+        "truePeak": -3.9,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 1.9,
+          "topic_scout": 2.7,
+          "sec_research": 21.5,
+          "script_vo": 62.2,
+          "broll": 0.0,
+          "tsx": 14.9,
+          "stills_qa": 33.6,
+          "qa_handoff": 10.0,
+          "cloudRender": 14.1
+        },
+        "topBottleneck": "script_vo (62.2m incl. 4-round Gate S blind script polish + 9 Puck TTS + 16-clip B-roll re-trim) & stills_qa (33.6m across Gate B R1->R2 7-fix pass) — cloud_render 14.1m (844s, NEW ALL-TIME CLOUD RECORD, 14/14 green first try: bundle 43s, master-teasers 1m05s, master-16x9 4m38s, cleanup 7s!)",
+        "upgradeApplied": "Upgraded to NBE v5.2 flagship & re-rendered (run 52225889495): permanently deleted & banned dramatic tension BGM (bgm_nbe_tension_a/b.mp3 -> 6 clean editorial tracks), built master-level continuous 2-act BGM engine in master_v5_singlepass.py (Act 1 Ch01-Ch04 forensic_a -> 3.0s qsin equal-power crossfade at 05:45 -> Act 2 Ch05-Ch07 market_a, 14s groove loop continuation, 0 chapter-seam cuts), promoted DioramaEditorialLayer.tsx & upgraded SwapChainDiorama.tsx (rebound physics, 3-stage camera, timed Caveat spidol notes/arrows, roughjs markers, hoisted 3D cutout stickers, floating mini-charts, slamming stamps), fixed Ch03 S3[1]+S3[2] 7.6s dead zone & Ch07 UK map pin collision, tightened mobile title to 35 chars"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 37.71,
+        "archiveMb": 37.7,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep21",
+        "archiveSha256": "086c146db545ada69c07a18bdf920b3a0c5de450b713ae1f7d6664efb4c0ab00",
+        "archivedUtc": "2026-12-28T02:07:22Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 22.5,
+        "archiveMb": 20.53,
+        "fileCount": 13,
+        "releaseTag": "asset-vault-ep21",
+        "archiveSha256": "7efa0ce33cb999fccaaa8da831e071e9c449ad76e6799f4ca4989405a5105fb2",
+        "archivedUtc": "2026-12-31T03:36:01Z"
+      }
+    },
+    {
+      "id": "ep22",
+      "status": "completed",
+      "title": "Why Rolex Won't Sell You a $10K Watch",
+      "evidenceTrack": "Track 2",
+      "primaryFiling": "Federation of the Swiss Watch Industry (FH / FHS) 2025 Export Statistics (CHF 25.6B, 14.6M units, -51% vs 2011) + Fondation Hans Wilsdorf Governance & History (Est. 1945, 100% owner since 1960) + Autorité de la concurrence Decision 23-D-13 (€91.6M online distribution fine, Dec 2023) + Watches of Switzerland Group PLC FY26 Results (£1.83B revenue, 35.6% gross margin, ~8.5% operating profit) + Cavalleri v. Hermès International (N.D. Cal. Sept 17 2025 dismissal, appeal pending in 9th Cir.) + Rolex Newsroom Bucherer Acquisition (100+ doors), Rolex Certified Pre-Owned (RCPO), & Bulle Campus (CHF 1B+, 288,000 m², 2,000+ staff, 2029) + Morgan Stanley & LuxeConsult Ninth Annual Swiss Watch Report (Feb 2026: est. CHF 11.0B wholesale, 1.15M units, 76% private profit pool) + WatchCharts / Morgan Stanley RCPO & Secondary Spreads (~$500M -> $1B pace, +22.6%-30.2% trust markup) + Gary S. Becker (1991 JPE 99(5):1109-1116) & Okhunjanov, McCluskey & Mittelhammer (2024 AEA)",
+      "pillar": "Everyday Paradox",
+      "ticker": null,
+      "thumbnailFile": "Ep22_Thumb_A.png",
+      "openingArchetype": "PriceTagParadoxSplit",
+      "thumbnailArchetype": "TactilePhysicalMetaphor",
+      "bgmActs": [
+        "bgm_nbe_market_a.mp3",
+        "bgm_nbe_market_b.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52284979229",
+      "distinctiveEntities": [
+        "rolex",
+        "fondation hans wilsdorf",
+        "watches of switzerland",
+        "bucherer",
+        "tourneau",
+        "bulle manufacture",
+        "rolex certified pre-owned",
+        "rcpo",
+        "gary becker",
+        "social proof pricing",
+        "exhibition only",
+        "authorized dealer bundling",
+        "cavalleri v hermes",
+        "autorite de la concurrence",
+        "swiss watch exports",
+        "morgan stanley luxeconsult",
+        "veblen scarcity"
+      ],
+      "durationSec16x9": 588.81,
+      "verticalPack": {
+        "files": [
+          "Ep22_Short1_9x16.mp4",
+          "Ep22_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          46.91,
+          41.81
+        ],
+        "metrics": {
+          "lufs": [
+            -14.8,
+            -14.4
+          ],
+          "truePeak": [
+            -4.2,
+            -4.3
+          ],
+          "brollCoverageAvg": 49.5
+        }
+      },
+      "gateReviews": {
+        "gateS": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "finalScore": 88
+        },
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 3,
+          "tiebreaker": true,
+          "finalScore": 73,
+          "postFixHardBlockers": 0
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 74,
+          "finalScore": 95,
+          "rndVerdict": "PROMOTE",
+          "r2Model": "flash"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.6,
+        "truePeak16x9": -4.0,
+        "brollCoverage16x9": 39.1,
+        "dioramaLumaMin": 212.92
+      },
+      "innovationBet": {
+        "name": "WaitlistAllocationLedger",
+        "gateBScore": 95,
+        "verdict": "PROMOTE",
+        "promotedPath": "src/components/nbe/WaitlistAllocationLedger.tsx"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.2.1",
+        "startedUtc": "2026-12-28T09:00:18Z",
+        "dispatchedUtc": "2026-12-28T11:25:08Z",
+        "completedUtc": "2026-12-28T11:48:38Z",
+        "totalCycleMinutes": 168.3,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 168.3,
+        "preProdMinutes": 144.8,
+        "cloudRenderMinutes": 14.4,
+        "proofQaMinutes": 9.1,
+        "deltaVsPrevMinutes": 7.0,
+        "tempoMedianPct": null,
+        "lufs": -14.6,
+        "truePeak": -4.0,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.4,
+          "topic_scout": 0.5,
+          "sec_research": 20.9,
+          "script_vo": 41.1,
+          "tsx": 18.2,
+          "stills_qa": 65.7,
+          "qa_handoff": 9.0,
+          "cloudRender": 14.4
+        },
+        "topBottleneck": "stills_qa (65.7m across Gate B R1->R2 8-fix batch + Cyrillic watch clip swap pixabay_122809->43295) & script_vo (41.1m incl. 2-round Gate S 88/100 + 10 Puck TTS calls w/ Ch06 pronunciation fix) — cloud_render 14.4m (862s, 14/14 green first try: bundle 54s, Short2 3m07s, Short1 3m11s, Ch05 3D 7m48s, master-teasers 1m21s, master-16x9 4m31s, cleanup 12s)",
+        "upgradeApplied": "Debuted NBE v5.2.1 curated 3-track rotated continuous master BGM (Act 1 Ch01-Ch04 market_a Funkeriffic -> 3.0s qsin crossfade -> Act 2 Ch05-Ch07 market_b Take the Ride; Shorts embedded forensic_a & market_b; 0 chapter-seam cuts); promoted WaitlistAllocationLedger (Gate B R2 95/100, PROMOTE) & BoutiqueVaultDiorama (luma 212.92-224.20, rebound cash physics + DioramaEditorialLayer) to src/components/nbe/; parameterized PnLStatement (unitNote, valueColLabel, pctColLabel); banned pixabay_122809 (Cyrillic watch dial) & hoisted 3 watch/seal cutouts to public/media/nbe/"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 37.89,
+        "archiveMb": 37.88,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep22",
+        "archiveSha256": "2c3224ddac49995749c2cec14b7e8253150b82900a5474745bcf5af768cc0e8a",
+        "archivedUtc": "2026-12-28T11:53:17Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 23.38,
+        "archiveMb": 21.39,
+        "fileCount": 13,
+        "releaseTag": "asset-vault-ep22",
+        "archiveSha256": "775c7c81fa2f0073c8692d706837f83d0e02f109b3d7c3f57cf8441908c290f1",
+        "archivedUtc": "2026-12-31T03:36:03Z"
+      }
+    },
+    {
+      "id": "ep23",
+      "status": "completed",
+      "title": "How McDonald's Makes $10.4B on Rent",
+      "evidenceTrack": "Track 1",
+      "primaryFiling": "McDonald's Corp (MCD) FY2025 Form 10-K (0000063908-26-000035, filed Feb 24 2026) + Q3 2026 Form 10-Q (0000063908-26-000083) + Historical FY2015/FY2018/FY2020/FY2021 Form 10-Ks + Nov 10 2015 Form 8-K Ex. 99.1 REIT Rejection Release + FY2025 SEC Form 10-K Peer Audits (CMG 0001058090-26-000009, YUM 0001041061-26-000084, QSR 0001618756-26-000017, DPZ 0001193125-26-062321, WEN 0000030697-26-000009) + UNH Paul College Rosenberg Franchise Center (1956 Franchise Realty Corp)",
+      "pillar": "Company Forensics",
+      "ticker": "MCD",
+      "thumbnailFile": "Ep23_Thumb_A.png",
+      "openingArchetype": "CounterintuitiveNumberReveal",
+      "thumbnailArchetype": "RippedPaperMacroReveal",
+      "bgmActs": [
+        "bgm_nbe_forensic_a.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52344323491",
+      "distinctiveEntities": [
+        "mcdonald's",
+        "mcd",
+        "franchise realty corporation",
+        "harry sonneborn",
+        "ray kroc",
+        "percentage rent",
+        "master tenant sublease",
+        "reit spin-off rejection",
+        "refranchising",
+        "chipotle",
+        "cmg",
+        "yum brands",
+        "restaurant brands international",
+        "domino's pizza",
+        "wendy's",
+        "historical cost accounting"
+      ],
+      "durationSec16x9": 613.11,
+      "verticalPack": {
+        "files": [
+          "Ep23_Short1_9x16.mp4",
+          "Ep23_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          44.61,
+          46.71
+        ],
+        "metrics": {
+          "lufs": [
+            -14.5,
+            -14.3
+          ],
+          "truePeak": [
+            -4.3,
+            -4.1
+          ],
+          "brollCoverageAvg": 54.2
+        }
+      },
+      "gateReviews": {
+        "gateS": {
+          "verdict": "PASS",
+          "rounds": 4,
+          "finalScore": 89
+        },
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "finalScore": 88
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 75,
+          "finalScore": 96,
+          "rndVerdict": "PROMOTE",
+          "r2Model": "flash"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.5,
+        "truePeak16x9": -4.2,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 48.1,
+        "dioramaLumaMin": 219.6
+      },
+      "innovationBet": {
+        "name": "PropertyLeaseStackBoard",
+        "gateBScore": 96,
+        "verdict": "PROMOTE",
+        "promotedPath": "src/components/nbe/PropertyLeaseStackBoard.tsx"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.3",
+        "startedUtc": "2026-12-28T14:28:22Z",
+        "dispatchedUtc": "2026-12-28T17:09:33Z",
+        "completedUtc": "2026-12-28T17:29:26Z",
+        "totalCycleMinutes": 181.1,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 181.1,
+        "preProdMinutes": 161.2,
+        "cloudRenderMinutes": 15.8,
+        "proofQaMinutes": 3.3,
+        "deltaVsPrevMinutes": 12.8,
+        "tempoMedianPct": null,
+        "lufs": -14.5,
+        "truePeak": -4.2,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.2,
+          "topic_scout": 0.6,
+          "sec_research": 18.7,
+          "script_vo": 47.4,
+          "tsx": 23.6,
+          "stills_qa": 70.5,
+          "qa_handoff": 3.3,
+          "cloudRender": 15.8
+        },
+        "topBottleneck": "stills_qa (70.5m across Gate B R1->R2 10-fix batch + German aerial swap pixabay_223171->168811) & script_vo (47.4m incl. 4-round Gate S 89/100 + 9/9 zero-resynth Puck TTS calls) — cloud_render 15.8m (945s, 14/14 green first try: bundle 52s, Short2 3m27s, Short1 3m44s, Ch05 3D 7m26s, Ch07 7m55s, master-teasers 1m17s, master-16x9 6m15s, cleanup 11s)",
+        "upgradeApplied": "Debuted NBE v5.3 flagship: strictly 1 continuous single-track rotated master BGM (bgm_nbe_forensic_a.mp3 Gotta Keep On Movin, bgmActCount=1, 0 switches, 0 audio rescues), two-sided post-trim adaptive Puck VO tempo lock (186.4-191.9 WPM, 5.5 WPM spread <=12; Shorts 179.4-179.5 WPM; 9/9 zero-resynth calls), EditorialBarChart + EditorialTextReveal masked serif headlines; promoted PropertyLeaseStackBoard (Gate B R2 96/100 TIED ALL-TIME RECORD, PROMOTE 15/15) & CornerLandlordDiorama (luma 219.60-233.88) to src/components/nbe/; permanently fixed render_episode_stills.py auto-_diorama_3d sampling (EP22 Lesson #2), StagedMarkerLineChart dynamic pill width, & ForensicMapCanvas labelDx; banned pixabay_223171 & hoisted 3 QSR/deed cutouts to public/media/nbe/"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 38.13,
+        "archiveMb": 38.11,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep23",
+        "archiveSha256": "b72388c3b6f8aa062f3633fb1ba4984be281f64d2769c30df1899c84bc09856f",
+        "archivedUtc": "2026-12-28T17:32:36Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 22.61,
+        "archiveMb": 20.57,
+        "fileCount": 10,
+        "releaseTag": "asset-vault-ep23",
+        "archiveSha256": "57746adbdf192769951a07c8e52c069619567d455a2e11bea1fc12500855b842",
+        "archivedUtc": "2026-12-31T03:36:03Z"
+      }
+    },
+    {
+      "id": "ep24",
+      "status": "completed",
+      "title": "The 1955 Onion Corner Congress Banned",
+      "evidenceTrack": "Track 2",
+      "primaryFiling": "7 U.S.C. § 13-1 (Onion Futures Act Pub. L. 85-839, Aug 28 1958 & Dodd-Frank § 721(e)(10) Pub. L. 111-203, July 21 2010) + USDA CEA Docket 72 (19 Agric. Dec. 603, 1960) + Kelly v. Kosuga 358 U.S. 516 (1959) + CME v. Tieken 178 F. Supp. 779 (1959) + Working (1960) Stanford FRI + Gray (1963) + Aaron Johnson (1973) USDA ERS Tech. Bull. 1470 + 2006-2008 USDA AMS Spot Records",
+      "pillar": "Wild Money & History",
+      "ticker": null,
+      "thumbnailFile": "Ep24_Thumb_A.png",
+      "openingArchetype": "PhysicalObjectTearDown",
+      "thumbnailArchetype": "MonumentalScaleDepth",
+      "bgmActs": [
+        "bgm_nbe_market_b.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52419489518",
+      "distinctiveEntities": [
+        "vincent kosuga",
+        "sam siegel",
+        "onion futures act",
+        "7 u.s.c. 13-1",
+        "chicago mercantile exchange",
+        "cme group",
+        "kelly v. kosuga",
+        "jack kelly",
+        "gerald ford",
+        "everette harris",
+        "leo melamed",
+        "milton friedman",
+        "holbrook working",
+        "roger gray",
+        "aaron johnson",
+        "bob debruyn",
+        "cantor exchange",
+        "dodd-frank box office futures"
+      ],
+      "durationSec16x9": 618.31,
+      "verticalPack": {
+        "files": [
+          "Ep24_Short1_9x16.mp4",
+          "Ep24_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          46.01,
+          48.31
+        ],
+        "metrics": {
+          "lufs": [
+            -14.5,
+            -14.5
+          ],
+          "truePeak": [
+            -4.2,
+            -4.2
+          ],
+          "brollCoverageAvg": 54.2
+        }
+      },
+      "gateReviews": {
+        "gateS": {
+          "verdict": "PASS",
+          "rounds": 5,
+          "finalScore": 88
+        },
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 1,
+          "finalScore": 88
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 82,
+          "finalScore": 95,
+          "rndVerdict": "PROMOTE",
+          "r2Model": "flash"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.6,
+        "truePeak16x9": -3.9,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 31.0,
+        "dioramaLumaMin": 216.71
+      },
+      "innovationBet": {
+        "name": "DeliveryBottleneckTrapBoard",
+        "gateBScore": 95,
+        "verdict": "PROMOTE",
+        "promotedPath": "src/components/nbe/DeliveryBottleneckTrapBoard.tsx"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.3",
+        "startedUtc": "2026-12-28T22:42:51Z",
+        "dispatchedUtc": "2026-12-29T00:45:28Z",
+        "completedUtc": "2026-12-29T01:09:50Z",
+        "totalCycleMinutes": 147.0,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 147.0,
+        "preProdMinutes": 122.6,
+        "cloudRenderMinutes": 14.5,
+        "proofQaMinutes": 8.3,
+        "deltaVsPrevMinutes": -34.1,
+        "tempoMedianPct": null,
+        "lufs": -14.6,
+        "truePeak": -3.9,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.1,
+          "topic_scout": 1.1,
+          "sec_research": 10.5,
+          "script_vo": 64.9,
+          "tsx": 12.7,
+          "stills_qa": 33.4,
+          "qa_handoff": 8.3,
+          "cloudRender": 14.5
+        },
+        "topBottleneck": "script_vo (64.9m incl. 5-round Gate S to 88/100 + 1 ch05 single-trader->individual trader re-synth + full 16-clip B-roll zoom screen/swap) & stills_qa (33.4m, cut -52.6% vs EP23 70.5m across Gate B R1 82->R2 95/100) — cloud_render 14.5m (871s, 14/14 green first try: bundle 59s, Short2 3m10s, Short1 4m01s, Ch05 3D 5m18s, master-teasers 1m26s, master-16x9 5m40s, cleanup 8s)",
+        "upgradeApplied": "Shipped v5.3 Track 2 Wild Money & History flagship: rotated single-track master BGM to bgm_nbe_market_b.mp3 Take the Ride (bgmActCount=1, 0 audio rescues), ultra-tight 0.2 WPM Puck VO lock (191.7-191.9 WPM across 7 chapters), zero adjacent-chapter B-roll repeats (max <=3 chapters across 16 clean clips, banned pixabay_197209 Spanish & pixabay_20910 German), promoted DeliveryBottleneckTrapBoard (Gate B R2 95/100 PROMOTE) & OnionVaultDiorama (luma 216.71-218.75) to src/components/nbe/, brightened dark-ink EditorialBarChart red label contrast (#FF524A), cut stills_qa -52.6% & tsx -46.2% vs EP23"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 36.45,
+        "archiveMb": 36.43,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep24",
+        "archiveSha256": "96fb58a84bc4b5a45afc579e0db124b4eb92a9066d55fb7876cfe1f31de0858e",
+        "archivedUtc": "2026-12-29T01:16:28Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 22.44,
+        "archiveMb": 20.34,
+        "fileCount": 10,
+        "releaseTag": "asset-vault-ep24",
+        "archiveSha256": "81ad4b76982988b1e584dc110e7ff1e1900674735b2f8f00fe000b6baeff0bee",
+        "archivedUtc": "2026-12-31T03:36:09Z"
+      }
+    },
+    {
+      "id": "ep25",
+      "status": "completed",
+      "title": "Why \".ai\" Pays 47% of an Island's Budget",
+      "evidenceTrack": "Track 2",
+      "primaryFiling": "IMF Country Focus (May 15 2024, Flavien Moreau) + Eastern Caribbean Central Bank (ECCB) Anguilla Economic & Financial Review (June 2026) & Anguilla 2027 Budget Summary (Nov 2026) + Government of Anguilla 2026 Recurrent & Capital Estimates + IANA Root Zone Database (.ai delegation 1995) + Government of Anguilla MTEFP 2018-2020 (Hurricane Irma baseline) + UK Foreign Office Parliamentary Answer (.io $0 royalties) + GoDaddy/Tuvalu .tv & Arnes .si registry records",
+      "pillar": "Wild Money & History",
+      "ticker": null,
+      "thumbnailFile": "Ep25_Thumb_A.png",
+      "openingArchetype": "LiveWarehouseReceiptHook",
+      "thumbnailArchetype": "EditorialFlatLayForensics",
+      "bgmActs": [
+        "bgm_nbe_market_a.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52446066058",
+      "distinctiveEntities": [
+        "anguilla",
+        ".ai domain",
+        "vince cate",
+        "jon postel",
+        "iana",
+        "identity digital",
+        "eastern caribbean central bank",
+        "eccb",
+        "clayton j. lloyd international airport",
+        "tuvalu",
+        ".tv domain",
+        "chagos archipelago",
+        ".io domain",
+        "slovenia",
+        ".si domain",
+        "icann",
+        "sovereign wealth fund",
+        "cora richardson hodge",
+        "hurricane irma"
+      ],
+      "durationSec16x9": 610.01,
+      "verticalPack": {
+        "files": [
+          "Ep25_Short1_9x16.mp4",
+          "Ep25_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          48.81,
+          49.31
+        ],
+        "metrics": {
+          "lufs": [
+            -14.6,
+            -14.8
+          ],
+          "truePeak": [
+            -3.1,
+            -4.4
+          ],
+          "brollCoverageAvg": 51.0
+        }
+      },
+      "gateReviews": {
+        "gateS": {
+          "verdict": "PASS",
+          "rounds": 3,
+          "finalScore": 88
+        },
+        "gateA": {
+          "verdict": "PASS",
+          "rounds": 3,
+          "finalScore": 87
+        },
+        "gateB": {
+          "verdict": "PASS",
+          "rounds": 2,
+          "r1Score": 72,
+          "finalScore": 94,
+          "rndVerdict": "PROMOTE",
+          "r2Model": "flash"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.5,
+        "truePeak16x9": -3.1,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 28.8,
+        "dioramaLumaMin": 216.72
+      },
+      "innovationBet": {
+        "name": "DigitalTollRegistryBoard",
+        "gateBScore": 94,
+        "verdict": "PROMOTE",
+        "promotedPath": "src/components/nbe/DigitalTollRegistryBoard.tsx"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.3",
+        "startedUtc": "2026-12-29T01:24:43Z",
+        "dispatchedUtc": "2026-12-29T04:05:58Z",
+        "completedUtc": "2026-12-29T04:35:44Z",
+        "totalCycleMinutes": 191.0,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 191.0,
+        "preProdMinutes": 161.2,
+        "cloudRenderMinutes": 14.5,
+        "proofQaMinutes": 14.4,
+        "deltaVsPrevMinutes": 44.0,
+        "tempoMedianPct": null,
+        "lufs": -14.5,
+        "truePeak": -3.1,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 1.9,
+          "sec_research": 38.9,
+          "script_vo": 39.7,
+          "tsx": 20.3,
+          "stills_qa": 60.4,
+          "qa_handoff": 14.4,
+          "cloudRender": 14.5
+        },
+        "topBottleneck": "stills_qa (60.4m across Gate B R1 72->R2 94/100 13-fix batch + cream-only MarkerChart surface audit) & script_vo/sec_research (78.6m incl. Gate A R1-R3 87/100 + Gate S R1-R3 88/100 + 3 verb+.ai TTS pronunciation re-synths) — cloud_render tied 14.5m (871s, 14/14 green first try: bundle 48s, Short2 3m25s, Short1 4m12s, Ch05 3D 4m42s, master-teasers 52s, master-16x9 4m56s, cleanup 7s)",
+        "upgradeApplied": "Shipped v5.3 Track 2 Wild Money & History flagship: rotated single-track master BGM to bgm_nbe_market_a.mp3 Funkeriffic (bgmActCount=1, 0 audio rescues), ultra-tight 0.2 WPM Puck VO lock (191.6-191.8 WPM across 7 chapters), zero adjacent-chapter B-roll repeats (16 clean daylight clips, 38.33 MB), promoted DigitalTollRegistryBoard (Gate B R2 94/100 PROMOTE) & IslandDomainDiorama (luma 216.72-228.11, 0.35-metalness gleaming gold coins, 4m42s 3D cloud render) to src/components/nbe/, upgraded dark-ink red contrast in shared StagedMarkerLineChart (#FF625B/#E5E2DA) & DioramaEditorialLayer (#FF756E), cataloged 3 cutouts (ai_keycap, coral_island, tollgate_booth)"
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 38.33,
+        "archiveMb": 38.32,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep25",
+        "archiveSha256": "fd334b13b792a9abd5814ca8a0c127091b810c52059f3153590f0b19e1c3e994",
+        "archivedUtc": "2026-12-29T04:38:12Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 22.85,
+        "archiveMb": 20.71,
+        "fileCount": 10,
+        "releaseTag": "asset-vault-ep25",
+        "archiveSha256": "e5012b206575bfc3426bad4c84e056d198c5150d49e210bb2d01fe1e404840a1",
+        "archivedUtc": "2026-12-31T03:36:16Z"
+      }
+    },
+    {
+      "id": "ep26",
+      "status": "completed",
+      "title": "Starbucks Holds $1.7B at 0% Interest",
+      "evidenceTrack": "Track 1",
+      "primaryFiling": "Starbucks Corp. FY2026 Form 10-K (FY ended 2026-09-27, filed 2026-11-12, Acc. 0000829224-26-000162) + MCD/CMG FY2025 10-K + FDIC Q3 2026 BankFind API",
+      "pillar": "Company Forensics",
+      "ticker": "SBUX",
+      "thumbnailFile": "Ep26_Thumb_A.png",
+      "openingArchetype": "Form10KLineAuditSlam",
+      "thumbnailArchetype": "TactilePhysicalMetaphor",
+      "bgPalette": "EMERALD",
+      "layoutGeometry": "Diagonal Close-Up",
+      "bgmActs": [
+        "bgm_nbe_forensic_a.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52482374380",
+      "distinctiveEntities": [
+        "Starbucks Corporation (SBUX)",
+        "Stored Value Card Liability ($1,678.7M Note 11 / $1,758.4M BS)",
+        "Breakage Revenue ($222.2M FY26 / $652.2M 3-yr)",
+        "FDIC Q3 2026 BankFind Ledger (3,579 of 4,190 U.S. banks <= $1.68B)",
+        "Washington State Escheatment Exemption (RCW 63.30.010 / ch. 19.240)",
+        "Chipotle Mexican Grill (CMG) & McDonald's Corp. (MCD)",
+        "CFPB Nonbank Payment Apps Spotlight"
+      ],
+      "durationSec16x9": 557.51,
+      "verticalPack": {
+        "files": [
+          "Ep26_Short1_9x16.mp4",
+          "Ep26_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          48.31,
+          45.31
+        ],
+        "metrics": {
+          "lufs": [
+            -14.5,
+            -14.4
+          ],
+          "truePeak": [
+            -4.0,
+            -4.5
+          ],
+          "brollCoverageAvg": 48.8
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "round": 1,
+          "verdict": "PASS",
+          "winner": "B",
+          "score": 91,
+          "hardBlockers": 0,
+          "bgPalette": "EMERALD",
+          "layoutGeometry": "Diagonal Close-Up",
+          "headlineStyle": "Side Asymmetric Print Stack",
+          "deltaE": 34.26
+        },
+        "gateS": {
+          "round": 2,
+          "verdict": "PASS",
+          "score": 93,
+          "autoFails": 0
+        },
+        "gateB": {
+          "round": 1,
+          "verdict": "PASS",
+          "score": 93,
+          "autoFails": 0,
+          "rndVerdict": "PROMOTE",
+          "promotedBoard": "src/components/nbe/FloatYieldLedgerBoard.tsx"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.5,
+        "truePeak16x9": -3.0,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 29.1,
+        "dioramaLumaMin": 212.81
+      },
+      "innovationBet": {
+        "component": "FloatYieldLedgerBoard.tsx",
+        "promotedPath": "src/components/nbe/FloatYieldLedgerBoard.tsx",
+        "diorama": "StoredValueVaultDiorama.tsx",
+        "dioramaStatus": "EPISODE_ONLY",
+        "verdict": "PROMOTE",
+        "score": 93
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.4",
+        "startedUtc": "2026-12-29T05:49:37Z",
+        "dispatchedUtc": "2026-12-29T08:31:56Z",
+        "completedUtc": "2026-12-29T08:54:32Z",
+        "totalCycleMinutes": 184.9,
+        "pausedMinutes": 77.5,
+        "activeCycleMinutes": 107.4,
+        "preProdMinutes": 162.3,
+        "cloudRenderMinutes": 13.4,
+        "proofQaMinutes": 8.0,
+        "deltaVsPrevMinutes": -83.6,
+        "tempoMedianPct": null,
+        "lufs": -14.5,
+        "truePeak": -3.0,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 1.2,
+          "sec_research": 13.0,
+          "script_vo": 24.0,
+          "tsx": 16.9,
+          "stills_qa": 29.7,
+          "qa_handoff": 3.2,
+          "cloudRender": 13.4
+        },
+        "topBottleneck": "stills_qa (29.7m active incl. 11 bare HeroMetricCard pre-still lint anchors + ch01_03/ch06_02 delta rebuild + pre-dispatch promote; excl. 77.5m host sandbox midnight-PT quota reset pause) & script_vo (24.0m incl. Gate S R1->R2 93/100 + 4-wide Puck synth 3.1m)",
+        "upgradeApplied": "First full v5.4 parallel DAG validation: Gate A R1 PASS (91/100, orthogonal A/B EMERALD/Diagonal Close-Up), Gate S R2 PASS (93/100, 9/9 zero-resynth 4-wide Puck @ 0.1 WPM spread), FIRST-EVER Gate B R1 PASS (93/100, PROMOTE FloatYieldLedgerBoard pre-dispatch, StoredValueVaultDiorama 212.81-225.97 luma), single-track master BGM rotated to bgm_nbe_forensic_a.mp3 (bgmActCount=1), and pre-TSX 1080p B-roll crop screening (16 clips, 25 MB, 0 foreign signs)."
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 24.68,
+        "archiveMb": 24.66,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep26",
+        "archiveSha256": "2765673e79c990724160ed0af3bae2b3a51a644d9d9e7e8b36a8de77ae30379d",
+        "archivedUtc": "2026-12-29T08:51:08Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 20.6,
+        "archiveMb": 18.71,
+        "fileCount": 11,
+        "releaseTag": "asset-vault-ep26",
+        "archiveSha256": "e60ec02addade1f0798dc2899bcb69a979116c985d51a48e902973f050059841",
+        "archivedUtc": "2026-12-31T03:36:07Z"
+      }
+    },
+    {
+      "id": "ep27",
+      "status": "completed",
+      "title": "Maine's $743M Unwritten Lobster Cartel",
+      "evidenceTrack": "Track 2",
+      "primaryFiling": "Maine DMR Historical Lobster Landings (1880-2025*), Maine Title 12 §§6431/6434/6436/6446-47, Elinor Ostrom (1990/2009 Nobel Lecture), James M. Acheson (1975/1988/1993), NOAA Fisheries (2024)",
+      "pillar": "Wild Money & History",
+      "ticker": null,
+      "thumbnailFile": "Ep27_Thumb_A.png",
+      "openingArchetype": "PriceTagParadoxSplit",
+      "thumbnailArchetype": "TactilePhysicalMetaphor",
+      "bgPalette": "SIGNAL_RED",
+      "layoutGeometry": "Z-Depth Breakthrough",
+      "bgmActs": [
+        "bgm_nbe_market_b.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52512097519",
+      "distinctiveEntities": [
+        "Maine Lobster Harbor Gangs",
+        "Elinor Ostrom",
+        "James M. Acheson",
+        "Monhegan Island",
+        "Matinicus Island",
+        "Maine Dept. of Marine Resources",
+        "U.S. Atlantic Cod",
+        "Garrett Hardin"
+      ],
+      "durationSec16x9": 510.91,
+      "verticalPack": {
+        "files": [
+          "Ep27_Short1_9x16.mp4",
+          "Ep27_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          46.31,
+          45.61
+        ],
+        "metrics": {
+          "lufs": [
+            -14.5,
+            -14.8
+          ],
+          "truePeak": [
+            -4.0,
+            -3.0
+          ],
+          "brollCoverageAvg": 47.4
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "round": 2,
+          "verdict": "PASS",
+          "winner": "R2",
+          "score": 93,
+          "hardBlockers": 0,
+          "bgPalette": "SIGNAL_RED",
+          "layoutGeometry": "Z-Depth Breakthrough",
+          "headlineStyle": "Top Massive Solid Banner",
+          "deltaE": 79.27
+        },
+        "gateS": {
+          "round": 2,
+          "verdict": "PASS",
+          "score": 94,
+          "autoFails": 0
+        },
+        "gateB": {
+          "round": 2,
+          "verdict": "PASS",
+          "score": 96,
+          "autoFails": 0,
+          "rndVerdict": "PROMOTE",
+          "promotedBoard": "src/components/nbe/CommonsTerritoryBoard.tsx"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.7,
+        "truePeak16x9": -4.2,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 29.7,
+        "dioramaLumaMin": 213.57
+      },
+      "innovationBet": {
+        "name": "CommonsTerritoryBoard",
+        "file": "src/components/nbe/CommonsTerritoryBoard.tsx",
+        "verdict": "PROMOTE",
+        "gateBScore": 96,
+        "scope": "Reusable 16:9 + compact 9:16 self-governing commons & territorial enforcement board (roughjs parcel map + 3-rung graduated sanction ladder + 3-metric settlement tape, NbeSurfaceContext cream/ink/crimson aware)."
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.4",
+        "startedUtc": "2026-12-29T09:23:23Z",
+        "dispatchedUtc": "2026-12-29T11:35:48Z",
+        "completedUtc": "2026-12-29T12:00:37Z",
+        "totalCycleMinutes": 157.2,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 157.2,
+        "preProdMinutes": 132.4,
+        "cloudRenderMinutes": 14.5,
+        "proofQaMinutes": 6.0,
+        "deltaVsPrevMinutes": 49.8,
+        "tempoMedianPct": null,
+        "lufs": -14.7,
+        "truePeak": -4.2,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 1.6,
+          "sec_research": 15.7,
+          "script_vo": 36.7,
+          "tsx": 19.8,
+          "stills_qa": 58.6,
+          "qa_handoff": 6.0,
+          "cloudRender": 14.5
+        },
+        "topBottleneck": "stills_qa (58.6m across Gate B R1->R2 3D arrow & z-depth-sandwich fixes + 2 fast delta rebuilds) and script_vo (36.7m incl. 4K Pixabay cropdetect timeout before switching to fast single-pass CRF 27 trim)",
+        "upgradeApplied": "Validated v5.4 parallel DAG on Track 2 Wild Money & History: Gate A R2 93/100 (SIGNAL_RED minDeltaE=79.27), Gate S R2 94/100 (9/9 zero-resynth Puck VO w/ 0.1 WPM spread & Monhegan/Matinicus/Acheson/Ostrom overrides), Gate B R2 96/100 TIED ALL-TIME RECORD, pre-dispatch PROMOTE of CommonsTerritoryBoard.tsx -> src/components/nbe/ + 3 cutouts hoisted to public/media/nbe/."
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 37.31,
+        "archiveMb": 37.29,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep27",
+        "archiveSha256": "0e46093ac535878bfba535c30233c8333b1e98dc8175f7f862fc72f01645a71f",
+        "archivedUtc": "2026-12-29T12:01:44Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 21.18,
+        "archiveMb": 19.41,
+        "fileCount": 13,
+        "releaseTag": "asset-vault-ep27",
+        "archiveSha256": "d3342cf01c2750e8978afa015c661bd360079ed4840f48cc42b4346a253c4010",
+        "archivedUtc": "2026-12-31T03:36:21Z"
+      }
+    },
+    {
+      "id": "ep28",
+      "status": "completed",
+      "title": "Why 2x Higher Loss Killed Self-Checkout",
+      "evidenceTrack": "Track 2",
+      "primaryFiling": "ECR Retail Loss (Prof. Adrian Beck 2018/2022 & June 2026) + BLS Cashiers OOH (May 2025) + FMI Food Retailing Speaks (2023-2025) + NRF NRSS (2023)",
+      "pillar": "Everyday Paradox",
+      "ticker": null,
+      "thumbnailFile": "Ep28_Thumb_A.png",
+      "openingArchetype": "CounterintuitiveNumberReveal",
+      "thumbnailArchetype": "EditorialFlatLayForensics",
+      "bgPalette": "BRUSHED_METAL",
+      "layoutGeometry": "Macro Edge-to-Edge",
+      "bgmActs": [
+        "bgm_nbe_market_a.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52531241597",
+      "distinctiveEntities": [
+        "Self-Checkout",
+        "ECR Retail Loss",
+        "Adrian Beck",
+        "University of Leicester",
+        "Dollar General",
+        "Target",
+        "Five Below",
+        "Booths",
+        "Walmart",
+        "Costco",
+        "Everseen",
+        "Diebold Nixdorf",
+        "FMI",
+        "BLS",
+        "NRF"
+      ],
+      "durationSec16x9": 454.41,
+      "verticalPack": {
+        "files": [
+          "Ep28_Short1_9x16.mp4",
+          "Ep28_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          45.31,
+          47.01
+        ],
+        "metrics": {
+          "lufs": [
+            -14.4,
+            -14.6
+          ],
+          "truePeak": [
+            -3.1,
+            -4.3
+          ],
+          "brollCoverageAvg": 46.8
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "round": 2,
+          "verdict": "PASS",
+          "score": 92,
+          "winner": "optB_R2",
+          "bgPalette": "BRUSHED_METAL",
+          "layoutGeometry": "Macro Edge-to-Edge",
+          "minDeltaE": 37.12,
+          "hardBlockers": []
+        },
+        "gateS": {
+          "round": 2,
+          "verdict": "PASS",
+          "score": 96,
+          "autoFails": [],
+          "ttsCalls": 9,
+          "resynths": 0
+        },
+        "gateB": {
+          "round": 2,
+          "verdict": "PASS",
+          "score": 95,
+          "autoFails": [],
+          "rndVerdict": "PROMOTE",
+          "promotedBoard": "CheckoutLeakageLedgerBoard.tsx",
+          "promotedDiorama": "SelfCheckoutKioskDiorama.tsx",
+          "dioramaLuma": [
+            224.29,
+            233.28
+          ]
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.6,
+        "truePeak16x9": -4.1,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 32.3,
+        "dioramaLumaMin": 224.29
+      },
+      "innovationBet": {
+        "name": "CheckoutLeakageLedgerBoard",
+        "path": "src/components/nbe/CheckoutLeakageLedgerBoard.tsx",
+        "diorama": "src/components/nbe/SelfCheckoutKioskDiorama.tsx",
+        "verdict": "PROMOTE",
+        "score": 95
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.4",
+        "startedUtc": "2026-12-29T12:24:10Z",
+        "dispatchedUtc": "2026-12-29T13:31:08Z",
+        "completedUtc": "2026-12-29T13:48:29Z",
+        "totalCycleMinutes": 84.3,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 84.3,
+        "preProdMinutes": 67.0,
+        "cloudRenderMinutes": 12.0,
+        "proofQaMinutes": 4.4,
+        "deltaVsPrevMinutes": -72.9,
+        "tempoMedianPct": null,
+        "lufs": -14.6,
+        "truePeak": -4.1,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 2.4,
+          "sec_research": 10.3,
+          "script_vo": 17.3,
+          "tsx": 13.0,
+          "stills_qa": 24.0,
+          "qa_handoff": 4.4,
+          "cloudRender": 12.0
+        },
+        "topBottleneck": "stills_qa (24.0m across pre-Gate-B asset/margin checks + Gate B R1 82->R2 95/100 3-blocker dark-ink contrast & flow-band pass) and script_vo (17.3m incl. Gate S R1->R2 96/100 + 2m58s 4-wide Puck TTS) — slashing preProd to 67.0m (-65.4m vs EP27 132.4m!)",
+        "upgradeApplied": "Slashed pre-prod -49% vs EP27 (132.4m->67.0m) via v5.4 parallel DAG, crf=27 autoCropdetect=False B-roll trims (31.03 MB), 9/9 zero-resynth 4-wide Puck VO (2m58s), Gate A R2 92/100 (BRUSHED_METAL), Gate S R2 96/100, Gate B R2 95/100; promoted CheckoutLeakageLedgerBoard + SelfCheckoutKioskDiorama pre-dispatch; globally upgraded dark-ink accentText (#FF7A73) & MarkerFlowDiagram solid #B81D16 isRed nodes."
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 31.03,
+        "archiveMb": 31.01,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep28",
+        "archiveSha256": "957cda514eafa7d562893cff47e191a5db830d92c0408c03743cf7e66c31c4c2",
+        "archivedUtc": "2026-12-29T13:49:48Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 18.27,
+        "archiveMb": 16.69,
+        "fileCount": 12,
+        "releaseTag": "asset-vault-ep28",
+        "archiveSha256": "be2cf3785e2139a0578e8e95a2e1ca2b22b04f230a107635083b3ce6711507ea",
+        "archivedUtc": "2026-12-31T03:36:10Z"
+      }
+    },
+    {
+      "id": "ep29",
+      "status": "completed",
+      "title": "Visa Prints 61% Margins Lending $0",
+      "evidenceTrack": "Track 1",
+      "primaryFiling": "Visa Inc. (V) FY2026 Form 10-K (ended 2026-09-30, Accession 0001403161-26-000134) + MA/AXP/JPM FY2025 Form 10-Ks + Federal Reserve Reg II + U.S. GAO-25-107298 + KC Fed + U.S. DOJ",
+      "pillar": "Company Forensics",
+      "ticker": "V",
+      "thumbnailFile": "Ep29_Thumb_A.png",
+      "openingArchetype": "PhysicalObjectTearDown",
+      "thumbnailArchetype": "TactilePhysicalMetaphor",
+      "bgPalette": "WARM_CREAM",
+      "layoutGeometry": "Diagonal Close-Up",
+      "bgmActs": [
+        "bgm_nbe_forensic_a.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52640127439",
+      "distinctiveEntities": [
+        "Visa Inc.",
+        "VisaNet",
+        "BankAmericard",
+        "Dee Hock",
+        "National BankAmericard Inc.",
+        "Mastercard",
+        "American Express",
+        "JPMorgan Chase",
+        "Federal Reserve",
+        "Durbin Amendment",
+        "Regulation II",
+        "U.S. GAO",
+        "U.S. Department of Justice",
+        "MDL 1720",
+        "Retrospective Responsibility Plan"
+      ],
+      "durationSec16x9": 490.81,
+      "verticalPack": {
+        "files": [
+          "Ep29_Short1_9x16.mp4",
+          "Ep29_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          44.01,
+          47.61
+        ],
+        "metrics": {
+          "lufs": [
+            -14.6,
+            -14.7
+          ],
+          "truePeak": [
+            -4.4,
+            -4.4
+          ],
+          "brollCoverageAvg": 50.6
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "round": 1,
+          "verdict": "PASS",
+          "score": 92,
+          "winner": "optA",
+          "bgPalette": "WARM_CREAM",
+          "layoutGeometry": "Diagonal Close-Up",
+          "minDeltaE": 21.63,
+          "hardBlockers": []
+        },
+        "gateS": {
+          "round": 2,
+          "verdict": "PASS",
+          "score": 95,
+          "autoFails": [],
+          "ttsCalls": 10,
+          "resynths": 1
+        },
+        "gateB": {
+          "round": 3,
+          "verdict": "PASS",
+          "score": 92,
+          "autoFails": [],
+          "rndVerdict": "PROMOTE",
+          "promotedBoard": "PaymentRailFeeSplitBoard.tsx",
+          "promotedDiorama": "PaymentTollBridgeDiorama.tsx",
+          "dioramaLuma": [
+            216.68,
+            222.86
+          ]
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.6,
+        "truePeak16x9": -4.1,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 29.7,
+        "dioramaLumaMin": 216.68
+      },
+      "innovationBet": {
+        "name": "PaymentRailFeeSplitBoard",
+        "path": "src/components/nbe/PaymentRailFeeSplitBoard.tsx",
+        "diorama": "src/components/nbe/PaymentTollBridgeDiorama.tsx",
+        "verdict": "PROMOTE",
+        "score": 92
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.4",
+        "startedUtc": "2026-12-29T22:46:09Z",
+        "dispatchedUtc": "2026-12-29T23:49:25Z",
+        "completedUtc": "2026-12-30T00:05:03Z",
+        "totalCycleMinutes": 78.9,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 78.9,
+        "preProdMinutes": 63.3,
+        "cloudRenderMinutes": 13.3,
+        "proofQaMinutes": 1.8,
+        "deltaVsPrevMinutes": -5.4,
+        "tempoMedianPct": null,
+        "lufs": -14.6,
+        "truePeak": -4.1,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 1.8,
+          "sec_research": 13.5,
+          "script_vo": 17.6,
+          "tsx": 11.0,
+          "stills_qa": 19.3,
+          "qa_handoff": 1.8,
+          "cloudRender": 13.3
+        },
+        "topBottleneck": "stills_qa (19.3m across pre-Gate-B board contrast fix + Gate B R1 84->R2 88->R3 92/100 + pre-dispatch promote) and script_vo (17.6m incl. Gate S R1->R2 95/100 + 2m55s 4-wide Puck TTS + 1 targeted short2 re-synth) — setting a NEW ALL-TIME preProd RECORD of 63.2m (-3.8m vs EP28 67.0m!)",
+        "upgradeApplied": "NEW ALL-TIME pre-prod record (63.2m vs EP28 67.0m) via v5.4 parallel DAG: live FY2026 Visa 10-K SEC audit via edgartools (61.2% GAAP vs 65.1% ex-litigation reconciliation + Class B Retrospective Responsibility Plan shield), Gate A R1 PASS 92/100 (WARM_CREAM / Diagonal Close-Up 'TOLL BOOTH'), Gate S R2 PASS 95/100, 10-call 4-wide Puck VO (2m55s, 0.2 WPM spread), 16 daylight B-roll clips (22.94 MB, 0 repeats, 0 foreign signs), 3 disjoint TSX workers in 11.0m (0 tsc errors first try), and pre-dispatch PROMOTE of PaymentRailFeeSplitBoard.tsx + PaymentTollBridgeDiorama.tsx (216.68-222.86 luma) + 2 cutouts to public/media/nbe/."
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 22.94,
+        "archiveMb": 22.92,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep29",
+        "archiveSha256": "209a3f8f25bd3f0d3ec2b4d2b36e412684aef45daf1a05f673d39791d2b88435",
+        "archivedUtc": "2026-12-30T00:06:11Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 19.18,
+        "archiveMb": 17.45,
+        "fileCount": 12,
+        "releaseTag": "asset-vault-ep29",
+        "archiveSha256": "f4ada6f492d0622769e04029f0fd0c77ca8e177396bbb4f651950fcdacdffb27",
+        "archivedUtc": "2026-12-31T03:36:13Z"
+      }
+    },
+    {
+      "id": "ep30",
+      "status": "completed",
+      "title": "Why Flying Farther Costs $200 Less",
+      "evidenceTrack": "Track 3",
+      "primaryFiling": "U.S. DOT BTS T-100 Airport Shares (2024-25) + U.S. GAO-01-831 & GAO-01-518T + Borenstein (1989) + Brueckner & Spiller (1994) + Smith et al. (1992) + Gaggero & Luttmann (2023) + Wang & Ye (2016) + N.D. Ill. 1:14-cv-09214 + N.D. Tex. 4:23-cv-00860-P + CBS News (Jul 2023)",
+      "pillar": "Economic Thought Experiments",
+      "ticker": null,
+      "thumbnailFile": "Ep30_Thumb_A.png",
+      "openingArchetype": "LiveWarehouseReceiptHook",
+      "thumbnailArchetype": "TactilePhysicalMetaphor",
+      "bgPalette": "OBSIDIAN",
+      "layoutGeometry": "Z-Depth Breakthrough",
+      "bgmActs": [
+        "bgm_nbe_market_b.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52655503002",
+      "distinctiveEntities": [
+        "American Airlines",
+        "Charlotte Douglas (CLT)",
+        "Skiplagged",
+        "Aktarer Zaman",
+        "United Airlines",
+        "Lufthansa",
+        "Civil Aeronautics Board",
+        "Airline Deregulation Act of 1978",
+        "Arthur Pigou",
+        "Severin Borenstein",
+        "Jan Brueckner",
+        "Pablo Spiller",
+        "Kenneth Littlewood",
+        "Peter Belobaba",
+        "Robert Crandall",
+        "DINAMO",
+        "People Express",
+        "U.S. GAO"
+      ],
+      "durationSec16x9": 476.31,
+      "verticalPack": {
+        "files": [
+          "Ep30_Short1_9x16.mp4",
+          "Ep30_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          48.31,
+          45.61
+        ],
+        "metrics": {
+          "lufs": [
+            -14.5,
+            -14.7
+          ],
+          "truePeak": [
+            -2.0,
+            -4.1
+          ],
+          "brollCoverageAvg": 40.3
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "round": 1,
+          "verdict": "PASS",
+          "score": 91,
+          "winner": "optA",
+          "bgPalette": "OBSIDIAN",
+          "layoutGeometry": "Z-Depth Breakthrough",
+          "minDeltaE": 61.29,
+          "hardBlockers": []
+        },
+        "gateS": {
+          "round": 2,
+          "verdict": "PASS",
+          "score": 96,
+          "autoFails": [],
+          "ttsCalls": 12,
+          "resynths": 3
+        },
+        "gateB": {
+          "round": 2,
+          "verdict": "PASS",
+          "score": 94,
+          "autoFails": [],
+          "rndVerdict": "PROMOTE",
+          "promotedBoard": "HubFareArbitrageBoard.tsx",
+          "promotedDiorama": "HubSpokeRunwayDiorama.tsx",
+          "dioramaLuma": [
+            226.29,
+            229.91
+          ]
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.6,
+        "truePeak16x9": -4.0,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 28.8,
+        "dioramaLumaMin": 226.29
+      },
+      "innovationBet": {
+        "name": "HubFareArbitrageBoard",
+        "path": "src/components/nbe/HubFareArbitrageBoard.tsx",
+        "diorama": "src/components/nbe/HubSpokeRunwayDiorama.tsx",
+        "verdict": "PROMOTE",
+        "score": 94
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.4",
+        "startedUtc": "2026-12-30T00:37:16Z",
+        "dispatchedUtc": "2026-12-30T01:33:29Z",
+        "completedUtc": "2026-12-30T01:49:41Z",
+        "totalCycleMinutes": 72.4,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 72.4,
+        "preProdMinutes": 56.2,
+        "cloudRenderMinutes": 11.9,
+        "proofQaMinutes": 1.9,
+        "deltaVsPrevMinutes": -6.5,
+        "tempoMedianPct": null,
+        "lufs": -14.6,
+        "truePeak": -4.0,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 1.2,
+          "sec_research": 10.3,
+          "script_vo": 14.9,
+          "tsx": 12.0,
+          "stills_qa": 17.9,
+          "qa_handoff": 1.9,
+          "cloudRender": 11.9
+        },
+        "topBottleneck": "stills_qa (17.9m across 3 pre-Gate-B layout polishes + Gate B R1 88->R2 94/100 1-blocker opacity fix + pre-dispatch promote) and script_vo (14.9m incl. Gate S R1->R2 96/100 + 2m40s 4-wide Puck TTS + 2 targeted diction re-synths) — setting a NEW ALL-TIME preProd RECORD of 56.3m (-6.9m vs EP29 63.2m!)",
+        "upgradeApplied": "NEW ALL-TIME pre-prod record (56.3m vs EP29 63.2m) via v5.4 parallel DAG: Track 3 primary-source airline economics dossier (7.58 KB, 10 official/academic/court URLs), Gate A R1 PASS 91/100 (OBSIDIAN / Z-Depth Breakthrough 'HIDDEN CITY', minDeltaE=61.29), Gate S R2 PASS 96/100 (0 errors/0 warnings), 4-wide Puck VO (2m40s, 0.3 WPM spread 191.5-191.8 WPM, 175 EN-only SRT cues), 16 daylight B-roll clips trimmed inside W1 (20.98 MB, 0 repeats, 0 foreign signs), 3 disjoint TSX workers in 12.0m (0 tsc / 0 lint errors first try), Gate B R2 PASS 94/100, and pre-dispatch PROMOTE of HubFareArbitrageBoard.tsx + HubSpokeRunwayDiorama.tsx (226.29-229.91 luma) + 2 cutouts to public/media/nbe/."
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 20.98,
+        "archiveMb": 20.96,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep30",
+        "archiveSha256": "4272313e626b6d6adc3658cb7a2a92927de2ff17e9afa3e943f3299f069d11f7",
+        "archivedUtc": "2026-12-30T01:50:53Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 18.87,
+        "archiveMb": 17.19,
+        "fileCount": 12,
+        "releaseTag": "asset-vault-ep30",
+        "archiveSha256": "f1c9c84314bdf1f3839bc8bb7c7245756e25176346685eeb3adceeb2bebd9770",
+        "archivedUtc": "2026-12-31T03:36:31Z"
+      }
+    },
+    {
+      "id": "ep31",
+      "status": "completed",
+      "title": "Bars Charge 400% Markups — Most Go Broke",
+      "evidenceTrack": "Track 2",
+      "primaryFiling": "BLS BED NAICS 72 Table 7 (Mar 2026) + BLS OEWS NAICS 722400 + NRA Profitability (Jul 2026) + MA State Auditor License to Pour (Oct 2026) + SC Act 42 (H.3430)",
+      "pillar": "Everyday Paradox",
+      "ticker": null,
+      "thumbnailFile": "Ep31_Thumb_A.png",
+      "openingArchetype": "Form10KLineAuditSlam",
+      "thumbnailArchetype": "TactilePhysicalMetaphor",
+      "bgPalette": "SIGNAL_RED",
+      "layoutGeometry": "Asymmetric Split",
+      "bgmActs": [
+        "bgm_nbe_market_a.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52674652102",
+      "distinctiveEntities": [
+        "Bureau of Labor Statistics (NAICS 72 / 7224)",
+        "National Restaurant Association",
+        "Sculpture Hospitality",
+        "Union Hospitality OnPrem Insights",
+        "Massachusetts State Auditor Diana DiZoglio",
+        "Boston vs. Cambridge Liquor License Quota",
+        "New Jersey Class C Quota (Cherry Hill)",
+        "Craft and Draft / WECO Bottle & Biergarten / The Dapper Dog (SC Act 42)"
+      ],
+      "durationSec16x9": 509.61,
+      "verticalPack": {
+        "files": [
+          "Ep31_Short1_9x16.mp4",
+          "Ep31_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          45.01,
+          52.41
+        ],
+        "metrics": {
+          "lufs": [
+            -14.7,
+            -14.6
+          ],
+          "truePeak": [
+            -4.3,
+            -4.3
+          ],
+          "brollCoverageAvg": 47.0
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "round": 1,
+          "verdict": "PASS",
+          "score": 91,
+          "winner": "A",
+          "bgPalette": "SIGNAL_RED",
+          "layoutGeometry": "Asymmetric Split",
+          "minDeltaE": 75.85
+        },
+        "gateS": {
+          "round": 2,
+          "verdict": "PASS",
+          "score": 95,
+          "autoFails": 0,
+          "lintErrors": 0,
+          "lintWarnings": 0
+        },
+        "gateB": {
+          "round": 2,
+          "verdict": "PASS",
+          "score": 94,
+          "autoFails": 0,
+          "rndVerdict": "PROMOTE"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.7,
+        "truePeak16x9": -3.6,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 30.1,
+        "dioramaLumaMin": 226.8
+      },
+      "innovationBet": {
+        "board": "PrimeCostSqueezeBoard.tsx",
+        "diorama": "BarFloorLeverageDiorama.tsx",
+        "rndVerdict": "PROMOTE",
+        "promotedPath": "src/components/nbe/PrimeCostSqueezeBoard.tsx",
+        "dioramaDisposition": "EPISODE_ONLY"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.4",
+        "startedUtc": "2026-12-30T02:40:01Z",
+        "dispatchedUtc": "2026-12-30T03:54:07Z",
+        "completedUtc": "2026-12-30T04:14:05Z",
+        "totalCycleMinutes": 94.1,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 94.1,
+        "preProdMinutes": 74.1,
+        "cloudRenderMinutes": 17.6,
+        "proofQaMinutes": 1.3,
+        "deltaVsPrevMinutes": 21.7,
+        "tempoMedianPct": null,
+        "lufs": -14.7,
+        "truePeak": -3.6,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 2.4,
+          "sec_research": 10.8,
+          "script_vo": 22.8,
+          "tsx": 12.4,
+          "stills_qa": 25.8,
+          "qa_handoff": 1.3,
+          "cloudRender": 17.6
+        },
+        "topBottleneck": "stills_qa (25.8m across pre-Gate-B ch03/ch04 checks + Gate B R1 81->R2 94/100 5-fix batch + pre-dispatch promote), script_vo (22.8m incl. Gate S R1->R2 95/100 + 3m06s 4-wide Puck TTS + 1 targeted ch07 odds re-synth), and Ch05 cloud 3D (11m09s due to mounting 3 separate 3D diorama sequences across B1/B2/B4).",
+        "upgradeApplied": "Shipped v5.4 Track 2 Everyday Paradox flagship: Gate A R1 PASS 91/100 (SIGNAL_RED / Asymmetric Split 'CASH DRAIN', minDeltaE=75.85), Gate S R2 PASS 95/100 (0.2 WPM Puck VO spread 191.6-191.8 WPM, 180 EN-only SRT cues), 16 daylight B-roll clips screened on 1080p crops (21.69 MB, 30.1% 16:9 / 47.0% Shorts), 3 disjoint TSX workers in 12.4m (0 lint / 0 tsc errors first try), Gate B R2 PASS 94/100, pre-dispatch PROMOTE of PrimeCostSqueezeBoard.tsx -> src/components/nbe/ (+ 2 bar cutouts hoisted to public/media/nbe/), and global EditorialBarChart cream neutral-bar charcoal contrast upgrade in MarkerCharts.tsx."
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 21.69,
+        "archiveMb": 21.67,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep31",
+        "archiveSha256": "fa17e2381007066d6358d9522e10b7261da49f522eb1a8a6bbe9c55c17302a3a",
+        "archivedUtc": "2026-12-30T04:15:20Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 20.0,
+        "archiveMb": 18.23,
+        "fileCount": 12,
+        "releaseTag": "asset-vault-ep31",
+        "archiveSha256": "07f74b9b5c0d3cba0246c74ab15ca7e953ac16387390c15531f60d4dc922e80c",
+        "archivedUtc": "2026-12-31T03:36:17Z"
+      }
+    },
+    {
+      "id": "ep32",
+      "status": "completed",
+      "title": "Domino's Makes 60% of Revenue From Dough",
+      "evidenceTrack": "Track 1",
+      "primaryFiling": "DPZ FY2025 Form 10-K (FY ended 2025-12-28, filed 2026-02-23, Accession 0001193125-26-062321) + PZZA FY25 10-K + YUM FY25 10-K",
+      "pillar": "Company Forensics",
+      "ticker": "DPZ",
+      "thumbnailFile": "Ep32_Thumb_A.png",
+      "openingArchetype": "PriceTagParadoxSplit",
+      "thumbnailArchetype": "SurrealMaterialTransform",
+      "bgPalette": "EMERALD",
+      "layoutGeometry": "Macro Edge-to-Edge",
+      "bgmActs": [
+        "bgm_nbe_forensic_a.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52688381996",
+      "distinctiveEntities": [
+        "Domino's Pizza",
+        "DPZ",
+        "Papa John's",
+        "PZZA",
+        "Pizza Hut",
+        "Yum! Brands",
+        "RSCS",
+        "McLane",
+        "CME"
+      ],
+      "durationSec16x9": 439.01,
+      "verticalPack": {
+        "files": [
+          "Ep32_Short1_9x16.mp4",
+          "Ep32_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          48.61,
+          47.01
+        ],
+        "metrics": {
+          "lufs": [
+            -14.5,
+            -14.5
+          ],
+          "truePeak": [
+            -4.3,
+            -4.4
+          ],
+          "brollCoverageAvg": 47.54
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "rounds": 1,
+          "score": 91,
+          "winner": "OptB (EMERALD / Macro Edge-to-Edge / Side Asymmetric Print Stack / NOT PIZZA)",
+          "verdict": "PASS"
+        },
+        "gateS": {
+          "rounds": 2,
+          "score": 95,
+          "verdict": "PASS",
+          "puckCalls": 10,
+          "wpmSpread": 0.2
+        },
+        "gateB": {
+          "rounds": 2,
+          "score": 97,
+          "verdict": "PASS",
+          "rndVerdict": "PROMOTE (CaptiveSupplyChainBoard) / EPISODE_ONLY (DoughCommissaryDiorama)"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.5,
+        "truePeak16x9": -4.0,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 30.28,
+        "dioramaLumaMin": 233.18
+      },
+      "innovationBet": {
+        "name": "CaptiveSupplyChainBoard",
+        "promotedPath": "src/components/nbe/CaptiveSupplyChainBoard.tsx",
+        "dioramaName": "DoughCommissaryDiorama",
+        "dioramaStatus": "EPISODE_ONLY",
+        "gateBScore": 97,
+        "verdict": "PROMOTE"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.4",
+        "startedUtc": "2026-12-30T04:16:36Z",
+        "dispatchedUtc": "2026-12-30T05:39:08Z",
+        "completedUtc": "2026-12-30T05:56:39Z",
+        "totalCycleMinutes": 100.0,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 100.0,
+        "preProdMinutes": 82.5,
+        "cloudRenderMinutes": 10.6,
+        "proofQaMinutes": 3.1,
+        "deltaVsPrevMinutes": 5.9,
+        "tempoMedianPct": null,
+        "lufs": -14.5,
+        "truePeak": -4.0,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 0.9,
+          "sec_research": 12.8,
+          "script_vo": 15.9,
+          "tsx": 11.1,
+          "stills_qa": 41.9,
+          "qa_handoff": 3.1,
+          "cloudRender": 10.6
+        },
+        "topBottleneck": "stills_qa (41.9m incl. 15m Windows npx tsc hang before switching to direct node tsc 1m09s + Gate B R1 73->R2 97/100 batch fix) & script_vo (15.9m incl. Gate S R1->R2 95/100 + 4-wide Puck TTS 3m17s + 1 targeted ch04 re-synth).",
+        "upgradeApplied": "Promoted CaptiveSupplyChainBoard (Gate B R2 97/100 TIED ALL-TIME RECORD) pre-dispatch to src/components/nbe/ (+ pizza_box_cutout.png & dough_ball_cutout.png hoisted to public/media/nbe/), updated HeroMetricCard default startFrame=-12 globally in EpisodeEditorialKit.tsx, locked Ch05 DoughCommissaryDiorama strictly to 1 continuous B2 beat (453f, luma 233.18-235.83), and cleared Gate A R1 (91/100) + Gate S R2 (95/100) + Gate B R2 (97/100)."
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 35.17,
+        "archiveMb": 35.16,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep32",
+        "archiveSha256": "9940bbac81ad589e34b66493807038c552420a6c59c8f3e822839bccff8bf7a9",
+        "archivedUtc": "2026-12-30T05:57:52Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 16.93,
+        "archiveMb": 15.35,
+        "fileCount": 11,
+        "releaseTag": "asset-vault-ep32",
+        "archiveSha256": "5ef78f7033011d689677e8907134dc9a66a753b0e883e70328cebd37ebae3b75",
+        "archivedUtc": "2026-12-31T03:36:20Z"
+      }
+    },
+    {
+      "id": "ep33",
+      "status": "completed",
+      "title": "Drive a New Car 10 Feet and Lose $5,100",
+      "evidenceTrack": "Track 3",
+      "primaryFiling": "George A. Akerlof (1970, QJE 84(3), pp. 488-500) + KBB/Cox Auto Nov 2026 ATP ($51,091) + iSeeCars 2026 (>950K vehicles) + Emons & Sheldon (2009) + Lewis (2011, AER)",
+      "pillar": "Economic Thought Experiments",
+      "ticker": null,
+      "thumbnailFile": "Ep33_Thumb_A.png",
+      "openingArchetype": "CounterintuitiveNumberReveal",
+      "thumbnailArchetype": "SurrealMaterialTransform",
+      "bgPalette": "WARM_CREAM",
+      "layoutGeometry": "Z-Depth Breakthrough",
+      "bgmActs": [
+        "bgm_nbe_market_b.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52703996952",
+      "distinctiveEntities": [
+        "George Akerlof (1970 QJE)",
+        "Michael Spence",
+        "Joseph Stiglitz",
+        "Kelley Blue Book ($51,091)",
+        "Edmunds",
+        "CARFAX",
+        "iSeeCars 2026 (>950K cars)",
+        "Eric Bond (1982 AER)",
+        "David Genesove (1993 JPE)",
+        "Emons & Sheldon (2009)",
+        "Gregory Lewis (2011 AER)",
+        "Magnuson-Moss Warranty Act (1975)",
+        "Connecticut Lemon Law (1982)",
+        "Cutler & Reber (1998 QJE)",
+        "Stiglitz & Weiss (1981 AER)"
+      ],
+      "durationSec16x9": 421.01,
+      "verticalPack": {
+        "files": [
+          "Ep33_Short1_9x16.mp4",
+          "Ep33_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          43.91,
+          47.71
+        ],
+        "metrics": {
+          "lufs": [
+            -14.4,
+            -14.5
+          ],
+          "truePeak": [
+            -4.3,
+            -4.0
+          ],
+          "brollCoverageAvg": 49.1
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "rounds": 1,
+          "verdict": "PASS",
+          "score": 92,
+          "winner": "OptA (WARM_CREAM / Z-Depth Breakthrough / Top Massive Solid Banner / LEMON TAX)",
+          "minDeltaE": 71.56
+        },
+        "gateS": {
+          "rounds": 2,
+          "verdict": "PASS",
+          "score": 95,
+          "puckZeroResynth": true,
+          "wpmRange16x9": "191.3-193.0",
+          "wpmRangeShorts": "179.3-179.6"
+        },
+        "gateB": {
+          "rounds": 2,
+          "verdict": "PASS",
+          "score": 96,
+          "rndVerdict": "PROMOTE",
+          "promotedComponent": "AsymmetricLemonCollapseBoard.tsx"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.7,
+        "truePeak16x9": -4.0,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 30.2,
+        "dioramaLumaMin": 231.28
+      },
+      "innovationBet": {
+        "component": "src/components/nbe/AsymmetricLemonCollapseBoard.tsx",
+        "verdict": "PROMOTE",
+        "score": 96,
+        "fit": "Information-asymmetry and adverse-selection episodes (used cars, health insurance death spirals, credit rationing, warranties, hiring credentials)"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.4",
+        "startedUtc": "2026-12-30T06:01:49Z",
+        "dispatchedUtc": "2026-12-30T07:33:39Z",
+        "completedUtc": "2026-12-30T07:49:38Z",
+        "totalCycleMinutes": 107.8,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 107.8,
+        "preProdMinutes": 91.8,
+        "cloudRenderMinutes": 10.5,
+        "proofQaMinutes": 3.7,
+        "deltaVsPrevMinutes": 7.8,
+        "tempoMedianPct": null,
+        "lufs": -14.7,
+        "truePeak": -4.0,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 1.7,
+          "sec_research": 13.4,
+          "script_vo": 27.7,
+          "tsx": 16.6,
+          "stills_qa": 32.4,
+          "qa_handoff": 3.7,
+          "cloudRender": 10.5
+        },
+        "topBottleneck": "stills_qa (32.4m incl. ch05 diorama alignment + Gate B R1 88->R2 96/100) & script_vo (27.7m incl. Pixabay 429 cooldown + vault raw hydration + 9/9 zero-resynth 4-wide Puck VO).",
+        "upgradeApplied": "Eliminated Windows npx tsc 15m hang via direct node --max-old-space-size=8192 tsc (~1m); promoted AsymmetricLemonCollapseBoard.tsx (Gate B R2 96/100 PROMOTE) pre-dispatch to src/components/nbe/ (+ 3 cutouts hoisted to public/media/nbe/); hydrated cached vault raw B-roll on Pixabay 429 to ship 16 screened daylight clips (22.62 MB) with 0 foreign signs; cleared Gate A R1 (92/100), Gate S R2 (95/100, 9/9 zero-resynth Puck), Gate B R2 (96/100)."
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 22.62,
+        "archiveMb": 22.6,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep33",
+        "archiveSha256": "904285958bd9e27dee6c7fc181be6ce1e8fc84745f1f0bf3d014d88675de897b",
+        "archivedUtc": "2026-12-30T07:50:32Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 17.8,
+        "archiveMb": 16.3,
+        "fileCount": 13,
+        "releaseTag": "asset-vault-ep33",
+        "archiveSha256": "8eb5b5d38af7ef4121a225ad6c2b2657a203f3a278cac394764881de9ec87ae1",
+        "archivedUtc": "2026-12-31T03:36:21Z"
+      }
+    },
+    {
+      "id": "ep34",
+      "status": "completed",
+      "title": "The Math That Killed the $12 Buffet",
+      "evidenceTrack": "Track 2",
+      "primaryFiling": "BLS CPI CUSR0000SEFV / FRED Ground Beef APU0000703112 / BLS NAICS 722 + NRA Jul 2026 + Buffets Inc. SEC Form S-4 & FY08 10-K + QSR/NRN/Casino.org + 6 Non-Retracted Economics Papers",
+      "pillar": "Everyday Paradox",
+      "ticker": null,
+      "thumbnailFile": "Ep34_Thumb_A.png",
+      "openingArchetype": "PhysicalObjectTearDown",
+      "thumbnailArchetype": "TactilePhysicalMetaphor",
+      "bgPalette": "OBSIDIAN",
+      "layoutGeometry": "Diagonal Close-Up",
+      "bgmActs": [
+        "bgm_nbe_market_a.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52888850428",
+      "distinctiveEntities": [
+        "Golden Corral",
+        "Old Country Buffet",
+        "Buffets Incorporated",
+        "Souplantation",
+        "Sweet Tomatoes",
+        "Cicis Pizza",
+        "MGM Grand",
+        "Caesars",
+        "Rothschild & Stiglitz"
+      ],
+      "durationSec16x9": 387.61,
+      "verticalPack": {
+        "files": [
+          "Ep34_Short1_9x16.mp4",
+          "Ep34_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          46.61,
+          44.31
+        ],
+        "metrics": {
+          "lufs": [
+            -14.6,
+            -14.5
+          ],
+          "truePeak": [
+            -4.4,
+            -4.3
+          ],
+          "brollCoverageAvg": 47.4
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "rounds": 1,
+          "verdict": "PASS",
+          "score": 92,
+          "winner": "OptA (OBSIDIAN / Diagonal Close-Up / Top Massive Solid Banner / PLATE LOSS)",
+          "minDeltaE": 24.32
+        },
+        "gateS": {
+          "rounds": 2,
+          "verdict": "PASS",
+          "score": 93,
+          "puckTargetedResynths": 1,
+          "wpmRange16x9": "189.7-191.7",
+          "wpmRangeShorts": "179.5-179.6"
+        },
+        "gateB": {
+          "rounds": 2,
+          "verdict": "PASS",
+          "score": 94,
+          "rndVerdict": "PROMOTE",
+          "promotedComponent": "FlatFeeAdverseSelectionBoard.tsx"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.5,
+        "truePeak16x9": -4.0,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 28.5,
+        "dioramaLumaMin": 233.74
+      },
+      "innovationBet": {
+        "boardComponent": "FlatFeeAdverseSelectionBoard.tsx",
+        "dioramaComponent": "BuffetSteamTableDiorama.tsx",
+        "rndVerdict": "PROMOTE",
+        "promotedTo": "src/components/nbe/FlatFeeAdverseSelectionBoard.tsx",
+        "gateBScore": 94
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.4",
+        "startedUtc": "2026-12-31T01:19:05Z",
+        "dispatchedUtc": "2026-12-31T02:46:49Z",
+        "completedUtc": "2026-12-31T02:59:45Z",
+        "totalCycleMinutes": 100.7,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 100.7,
+        "preProdMinutes": 87.7,
+        "cloudRenderMinutes": 11.1,
+        "proofQaMinutes": 1.4,
+        "deltaVsPrevMinutes": -7.1,
+        "tempoMedianPct": null,
+        "lufs": -14.5,
+        "truePeak": -4.0,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 1.5,
+          "sec_research": 8.7,
+          "script_vo": 31.0,
+          "tsx": 11.8,
+          "stills_qa": 34.8,
+          "qa_handoff": 1.4,
+          "cloudRender": 11.1
+        },
+        "topBottleneck": "stills_qa (34.8m incl. Ch05 3D window centering + Gate B R1 86->R2 94/100) & script_vo (31.0m incl. Gate S R1 75->R2 93/100 + 1 targeted ch01 25s Puck re-synth).",
+        "upgradeApplied": "Promoted FlatFeeAdverseSelectionBoard.tsx (Gate B R2 94/100 PROMOTE) pre-dispatch to src/components/nbe/ (+ 3 cutouts hoisted to public/media/nbe/); globally upgraded MarkerSplitBar solid value pills in MarkerCharts.tsx and StagedMarkerLineChart point-0 padding + #FF7A73 dark-ink contrast; shipped Gate A R1 (92/100), Gate S R2 (93/100), 16 screened daylight B-roll clips (24 MB, 0 foreign signs), and Bright Studio 3D BuffetSteamTableDiorama (luma 233.74-235.16)."
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 23.02,
+        "archiveMb": 23.0,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep34",
+        "archiveSha256": "5e63376a39e994b66b7576dc09cdef18977c067ee6fa9e89aa54834813260af6",
+        "archivedUtc": "2026-12-31T03:00:22Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 16.83,
+        "archiveMb": 15.43,
+        "fileCount": 13,
+        "releaseTag": "asset-vault-ep34",
+        "archiveSha256": "cb44563f0b3153f00c54743d2790d69aa4ba2c4896bc40c98f7370c7d8671975",
+        "archivedUtc": "2026-12-31T03:36:25Z"
+      }
+    }
+  ],
+  "updatedUtc": "2026-12-31T02:59:45Z"
+}

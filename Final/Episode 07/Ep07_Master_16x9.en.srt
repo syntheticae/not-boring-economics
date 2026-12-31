@@ -1,0 +1,987 @@
+1
+00:00:00,000 --> 00:00:03,620
+On May first, nineteen seventy, Ireland
+locked the front doors of its four biggest
+
+2
+00:00:03,640 --> 00:00:06,780
+clearing banks — and did not
+reopen them for two hundred days.
+
+3
+00:00:07,160 --> 00:00:08,460
+Pull the official ledger
+line from that spring.
+
+4
+00:00:08,880 --> 00:00:12,160
+Roughly eighty-five percent of the
+country's clearing money supply vanished behind
+
+5
+00:00:12,180 --> 00:00:13,660
+heavy brass padlocks overnight.
+
+6
+00:00:14,060 --> 00:00:15,780
+If that happened to your checking
+account tomorrow morning,
+
+7
+00:00:16,060 --> 00:00:18,560
+you'd expect empty supermarket
+shelves, frozen payrolls,
+
+8
+00:00:18,680 --> 00:00:19,680
+and an instant depression.
+
+9
+00:00:19,920 --> 00:00:23,700
+Instead, Ireland pulled off an experiment
+economists still study fifty-six years
+
+10
+00:00:23,720 --> 00:00:24,260
+later.
+
+11
+00:00:24,280 --> 00:00:26,220
+Ordinary citizens walked
+straight down to the corner pub,
+
+12
+00:00:26,620 --> 00:00:28,560
+slid handwritten personal
+cheques across mahogany counters,
+
+13
+00:00:28,580 --> 00:00:31,840
+and kept an entire modern nation
+running for six and a half months.
+
+14
+00:00:32,280 --> 00:00:35,620
+By the time the dust settled, an estimated
+five billion pounds in uncleared cheques
+
+15
+00:00:35,640 --> 00:00:38,560
+had stacked up — nearly three
+times Ireland's entire annual GDP.
+
+16
+00:00:39,060 --> 00:00:40,640
+Now here's the twist that
+broke textbook economics.
+
+17
+00:00:41,280 --> 00:00:42,340
+Real GDP didn't crash.
+
+18
+00:00:42,840 --> 00:00:45,900
+It kept growing — up two point six
+six percent in nineteen seventy.
+
+19
+00:00:45,920 --> 00:00:46,880
+No bank tellers.
+
+20
+00:00:46,900 --> 00:00:47,880
+No clearing computers.
+
+21
+00:00:47,900 --> 00:00:48,900
+No ATMs.
+
+22
+00:00:49,060 --> 00:00:51,920
+Just eleven thousand pubs, one bartender
+for every hundred ninety adults,
+
+23
+00:00:52,220 --> 00:00:54,120
+and the oldest financial engine on earth.
+
+24
+00:00:54,380 --> 00:00:55,380
+Shared trust.
+
+25
+00:00:56,433 --> 00:00:58,213
+First, why on earth were the banks closed?
+
+26
+00:00:58,713 --> 00:00:59,433
+Not a panic.
+
+27
+00:00:59,453 --> 00:01:00,513
+Not a solvency crash.
+
+28
+00:01:01,033 --> 00:01:04,693
+It was a bitter pay dispute between bank
+workers and the four dominant Associated
+
+29
+00:01:04,713 --> 00:01:07,093
+Banks — Bank of Ireland,
+Allied Irish Banks,
+
+30
+00:01:07,453 --> 00:01:08,613
+Northern Bank, and Ulster Bank.
+
+31
+00:01:08,953 --> 00:01:11,893
+Ireland actually lived through three major
+bank strikes between nineteen sixty-six
+
+32
+00:01:11,913 --> 00:01:14,633
+and nineteen seventy-six — nineteen
+sixty-six, nineteen seventy,
+
+33
+00:01:14,653 --> 00:01:18,773
+and nineteen seventy-six — adding up to
+nearly a full year without clearing banks.
+
+34
+00:01:18,793 --> 00:01:20,193
+Nineteen seventy was the monster:
+
+35
+00:01:20,793 --> 00:01:23,313
+doors shut May first,
+reopened November seventeenth,
+
+36
+00:01:23,333 --> 00:01:25,453
+and because short working
+hours began back in April,
+
+37
+00:01:25,473 --> 00:01:29,213
+clearing backlogs didn't fully normalize
+until early nineteen seventy-one.
+
+38
+00:01:29,233 --> 00:01:30,333
+Here's how deep the freeze went.
+
+39
+00:01:30,613 --> 00:01:34,793
+Those four Associated Banks held roughly
+sixty percent of all Irish bank deposits —
+
+40
+00:01:34,813 --> 00:01:37,773
+and powered roughly eighty-five percent
+of everyday cheque clearing and payments.
+
+41
+00:01:38,193 --> 00:01:41,953
+Once their iron gates slammed shut,
+physical banknotes plus the handful of tiny
+
+42
+00:01:41,973 --> 00:01:46,133
+non-Associated banks left open accounted
+for less than fifteen percent of Ireland's
+
+43
+00:01:46,153 --> 00:01:47,153
+normal money supply.
+
+44
+00:01:47,193 --> 00:01:50,573
+People saw the storm coming in April and
+ran to withdraw cash before the doors
+
+45
+00:01:50,593 --> 00:01:53,253
+locked, pushing currency
+above December holiday levels.
+
+46
+00:01:53,273 --> 00:01:57,326
+Then came the wild workaround documented
+by the Central Bank of Ireland in nineteen
+
+47
+00:01:57,346 --> 00:01:57,953
+seventy-one.
+
+48
+00:01:57,973 --> 00:02:01,273
+Deposits at open non-Associated
+banks surged seventy percent —
+
+49
+00:02:01,293 --> 00:02:02,853
+adding one hundred million pounds.
+
+50
+00:02:03,113 --> 00:02:05,933
+Post Office Savings Bank accounts
+climbed forty-three million pounds,
+
+51
+00:02:06,113 --> 00:02:08,073
+and building societies
+added sixteen million.
+
+52
+00:02:08,413 --> 00:02:10,793
+Irish currency in circulation
+jumped eighteen million pounds,
+
+53
+00:02:10,813 --> 00:02:11,593
+over twelve percent.
+
+54
+00:02:11,613 --> 00:02:14,313
+And British pounds — accepted
+one-for-one in Irish shops —
+
+55
+00:02:14,333 --> 00:02:18,353
+flooded in eightfold, rocketing from five
+million pounds to roughly forty million,
+
+56
+00:02:18,593 --> 00:02:20,833
+equal to a quarter of all
+Irish cash in circulation.
+
+57
+00:02:21,393 --> 00:02:24,473
+Households paid in cash climbed
+from half to roughly sixty percent.
+
+58
+00:02:24,493 --> 00:02:27,373
+Still, cash alone wasn't nearly
+enough to run an economy.
+
+59
+00:02:28,900 --> 00:02:32,260
+So where do you get working money when
+eighty-five percent of your payments network
+
+60
+00:02:32,280 --> 00:02:33,380
+is locked in vaults?
+
+61
+00:02:33,720 --> 00:02:37,620
+Ireland already had the world's densest
+alternative branch network hiding in plain
+
+62
+00:02:37,640 --> 00:02:38,360
+sight.
+
+63
+00:02:38,380 --> 00:02:40,900
+Roughly eleven thousand local pubs —
+
+64
+00:02:40,920 --> 00:02:42,540
+plus twelve thousand neighborhood shops.
+
+65
+00:02:43,120 --> 00:02:47,080
+Do the math for nineteen seventy: Ireland
+had one pub for every one hundred ninety
+
+66
+00:02:47,100 --> 00:02:48,100
+adults.
+
+67
+00:02:48,320 --> 00:02:50,120
+Way more pubs than bank
+branches ever existed.
+
+68
+00:02:50,960 --> 00:02:53,400
+Listen to John Dempsey, a publican
+in Balbriggan near Dublin,
+
+69
+00:02:53,640 --> 00:02:56,239
+recorded in the Bank of England
+archives from nineteen seventy:
+
+70
+00:02:56,259 --> 00:02:57,620
+I deal only with my regulars.
+
+71
+00:02:58,100 --> 00:02:59,100
+I refuse strangers.
+
+72
+00:02:59,340 --> 00:03:01,900
+I suppose I've been able to keep
+a few local factories going.
+
+73
+00:03:02,160 --> 00:03:04,620
+Read that sentence again
+— that's not bartending.
+
+74
+00:03:05,000 --> 00:03:06,280
+That's credit underwriting.
+
+75
+00:03:06,620 --> 00:03:10,500
+Every night behind a dark wood bar, a
+publican spent hours listening to who kept a
+
+76
+00:03:10,520 --> 00:03:13,480
+steady job, whose farm sold
+cattle, who owned a workshop,
+
+77
+00:03:13,800 --> 00:03:15,020
+and who never paid a tab.
+
+78
+00:03:15,500 --> 00:03:18,860
+Economists call that asymmetric
+information solved by social capital.
+
+79
+00:03:19,280 --> 00:03:21,520
+A distant banker in Dublin
+reads a three-page loan form.
+
+80
+00:03:21,540 --> 00:03:25,420
+Your bartender watches whether you buy a
+round on Friday and know your neighbors'
+
+81
+00:03:25,440 --> 00:03:26,200
+names.
+
+82
+00:03:26,220 --> 00:03:27,520
+Watch the clearing loop spin.
+
+83
+00:03:27,920 --> 00:03:31,540
+A cash-rich pub takes a handwritten cheque
+from a regular customer and hands back
+
+84
+00:03:31,560 --> 00:03:33,220
+banknotes for groceries or payroll.
+
+85
+00:03:33,800 --> 00:03:36,980
+Then the pub uses that cash — or
+endorses the very same cheque —
+
+86
+00:03:37,000 --> 00:03:39,540
+to settle its bill with a
+brewer or local wholesaler.
+
+87
+00:03:40,240 --> 00:03:42,820
+Meanwhile, chain stores like
+Dunnes kept cash recycling too.
+
+88
+00:03:43,180 --> 00:03:45,040
+Up three flights of stairs
+in Dunnes' accounts office,
+
+89
+00:03:45,220 --> 00:03:49,280
+a schoolteacher nervously traded a
+forty-five-pound monthly salary cheque straight
+
+90
+00:03:49,300 --> 00:03:50,040
+for banknotes.
+
+91
+00:03:50,060 --> 00:03:51,980
+The pub wasn't pouring pints anymore.
+
+92
+00:03:52,460 --> 00:03:53,920
+It was Ireland's central bank.
+
+93
+00:03:55,433 --> 00:03:59,033
+Now pause and watch the magic trick
+at the heart of the entire strike —
+
+94
+00:03:59,053 --> 00:04:01,873
+how a dead piece of paper
+came back to life as money.
+
+95
+00:04:02,193 --> 00:04:04,513
+Take an illustrative
+forty-five-pound personal cheque,
+
+96
+00:04:04,533 --> 00:04:06,773
+matching the exact scale of
+that Dublin teacher's paycheck.
+
+97
+00:04:07,213 --> 00:04:08,553
+Normally, you write a cheque on Monday,
+
+98
+00:04:09,033 --> 00:04:10,033
+a bank clears it on Wednesday,
+
+99
+00:04:10,433 --> 00:04:11,433
+and the money settles.
+
+100
+00:04:11,533 --> 00:04:13,953
+With every bank locked shut,
+there's no clearing date —
+
+101
+00:04:13,973 --> 00:04:16,573
+nobody knows if the strike
+ends in two weeks or two years.
+
+102
+00:04:16,953 --> 00:04:18,413
+So the cheque becomes a circulating
+
+103
+00:04:18,893 --> 00:04:19,633
+IOU.
+
+104
+00:04:19,653 --> 00:04:22,493
+First hop: the worker signs the front
+and hands it to the pub counter.
+
+105
+00:04:22,513 --> 00:04:26,053
+Second hop: the publican flips it
+over, signs his name on the back —
+
+106
+00:04:26,073 --> 00:04:29,613
+backing it with his own reputation — and
+passes it to a brewery driver or local
+
+107
+00:04:29,633 --> 00:04:30,433
+supplier.
+
+108
+00:04:30,453 --> 00:04:33,713
+Third hop: that supplier signs
+beneath him and pays a farmer.
+
+109
+00:04:34,073 --> 00:04:38,053
+Every signature stacks another layer of
+local trust on top of one slip of paper.
+
+110
+00:04:38,513 --> 00:04:41,253
+Slide across the evidence desk
+and watch how big that pile grew.
+
+111
+00:04:41,273 --> 00:04:45,413
+Mid-dispute, Bank of England archive staff
+estimated roughly ten million cheques
+
+112
+00:04:45,433 --> 00:04:49,253
+totaling over three billion pounds
+were floating around Ireland completely
+
+113
+00:04:49,273 --> 00:04:49,933
+uncleared.
+
+114
+00:04:49,953 --> 00:04:51,973
+By the time the strike
+finally ended in November,
+
+115
+00:04:52,413 --> 00:04:56,553
+economist Antoin Murphy's classic nineteen
+seventy-eight study counted a cumulative
+
+116
+00:04:56,573 --> 00:04:58,873
+backlog of roughly five billion pounds.
+
+117
+00:04:59,233 --> 00:05:01,553
+Put that beside Ireland's
+nineteen seventy GDP —
+
+118
+00:05:01,573 --> 00:05:02,873
+about four point four billion U.S.
+
+119
+00:05:02,893 --> 00:05:06,483
+dollars, or roughly one point eight three
+billion Irish pounds at the one-to-one
+
+120
+00:05:06,503 --> 00:05:07,493
+sterling peg.
+
+121
+00:05:07,513 --> 00:05:11,313
+That uncleared mountain was nearly three
+times the nation's entire annual output.
+
+122
+00:05:11,633 --> 00:05:12,453
+Think about that.
+
+123
+00:05:12,473 --> 00:05:15,613
+Every citizen wasn't just using
+money — they were issuing private,
+
+124
+00:05:15,633 --> 00:05:19,613
+handwritten, reputation-backed credit
+every time they pulled a fountain pen from
+
+125
+00:05:19,633 --> 00:05:20,633
+their pocket.
+
+126
+00:05:21,600 --> 00:05:25,060
+Place those two worlds side by side in
+miniature and the scale gets absurd.
+
+127
+00:05:25,680 --> 00:05:28,420
+On one side, Ireland's
+locked stone banking vaults —
+
+128
+00:05:28,440 --> 00:05:31,780
+holding paper ledgers, clearing
+stamps, and frozen deposit accounts.
+
+129
+00:05:32,160 --> 00:05:35,657
+On the other, a brightly lit web of eleven
+thousand neighborhood pubs and twelve
+
+130
+00:05:35,677 --> 00:05:39,000
+thousand shops actively recycling
+coins and handwritten IOUs.
+
+131
+00:05:39,280 --> 00:05:41,440
+While the formal vault sat
+silent for two hundred days,
+
+132
+00:05:41,820 --> 00:05:46,140
+the shadow ledger built up a pile of
+uncleared paper nearly three times taller than
+
+133
+00:05:46,160 --> 00:05:47,720
+the country's entire yearly GDP.
+
+134
+00:05:48,520 --> 00:05:51,675
+Now pull the macroeconomic scoreboard
+from nineteen sixty-eight to nineteen
+
+135
+00:05:51,695 --> 00:05:52,340
+seventy-one.
+
+136
+00:05:52,360 --> 00:05:56,548
+Real Irish GDP jumped eight point two
+four percent in sixty-eight and five point
+
+137
+00:05:56,568 --> 00:05:58,180
+eight six percent in sixty-nine.
+
+138
+00:05:58,200 --> 00:06:01,380
+In nineteen seventy — the bank-strike year
+everyone feared would flatten the island
+
+139
+00:06:01,400 --> 00:06:04,680
+— real growth slowed, yes, down
+to two point six six percent.
+
+140
+00:06:04,700 --> 00:06:06,240
+Notice the sign in front of that number.
+
+141
+00:06:06,520 --> 00:06:07,000
+Plus.
+
+142
+00:06:07,020 --> 00:06:08,020
+Positive growth.
+
+143
+00:06:08,040 --> 00:06:11,365
+By seventy-one, growth ticked right back
+up to three point four seven percent.
+
+144
+00:06:11,385 --> 00:06:14,940
+Antoin Murphy's nineteen seventy-eight
+study found no evidence that vanishing banks
+
+145
+00:06:14,960 --> 00:06:16,600
+wrecked Irish retail sales either.
+
+146
+00:06:17,140 --> 00:06:18,840
+Even the official
+investigators sounded stunned.
+
+147
+00:06:18,860 --> 00:06:22,760
+Read the Central Bank of Ireland's exact
+nineteen seventy-one conclusion word for
+
+148
+00:06:22,780 --> 00:06:26,480
+word: What emerges from the study is that
+the Irish economy continued to function
+
+149
+00:06:26,500 --> 00:06:30,300
+for a reasonably long period of time
+with its main clearing banks closed for
+
+150
+00:06:30,320 --> 00:06:31,100
+business.
+
+151
+00:06:31,120 --> 00:06:34,180
+And the Confederation of Irish Industry
+told the government inquiry it heard zero
+
+152
+00:06:34,200 --> 00:06:37,020
+cases of firms forced to halt
+production while the strike ran.
+
+153
+00:06:37,500 --> 00:06:38,500
+Case closed, right?
+
+154
+00:06:38,760 --> 00:06:39,760
+Pubs beat banks?
+
+155
+00:06:41,333 --> 00:06:42,333
+Wait — hold on.
+
+156
+00:06:42,353 --> 00:06:45,893
+This is where internet legends lie to
+you, because the real archives tell a much
+
+157
+00:06:45,913 --> 00:06:46,913
+sharper story.
+
+158
+00:06:47,273 --> 00:06:49,413
+Running an economy on
+pub counters wasn't free.
+
+159
+00:06:49,833 --> 00:06:52,073
+It was brutally expensive in hidden ways.
+
+160
+00:06:52,613 --> 00:06:53,613
+Start with productivity.
+
+161
+00:06:53,813 --> 00:06:55,913
+According to the Central
+Bank of Ireland's own survey,
+
+162
+00:06:55,933 --> 00:07:00,113
+sixty percent of firms had to divert their
+staff away from real work just to play
+
+163
+00:07:00,133 --> 00:07:02,873
+amateur banker — chasing
+cash, verifying regulars,
+
+164
+00:07:03,413 --> 00:07:05,013
+and tracking scribbled IOUs.
+
+165
+00:07:05,393 --> 00:07:08,793
+One Irish building contractor told
+investigators he spent every Wednesday through
+
+166
+00:07:08,813 --> 00:07:12,433
+Friday scraping together cash for
+wages and couldn't do any other work,
+
+167
+00:07:12,653 --> 00:07:14,153
+losing roughly twenty thousand pounds.
+
+168
+00:07:14,713 --> 00:07:15,713
+Capital froze next.
+
+169
+00:07:16,093 --> 00:07:19,513
+Roughly twenty percent of retail firms and
+under twenty percent of manufacturers —
+
+170
+00:07:19,533 --> 00:07:23,073
+mostly small shops under a hundred workers
+— cancelled or postponed investment
+
+171
+00:07:23,093 --> 00:07:24,093
+projects.
+
+172
+00:07:24,233 --> 00:07:27,713
+Under ten percent of manufacturers even
+trimmed imports over payment headaches.
+
+173
+00:07:28,033 --> 00:07:31,593
+Property deals stalled completely because
+land deeds were physically trapped inside
+
+174
+00:07:31,613 --> 00:07:33,233
+locked bank vaults.
+
+175
+00:07:33,253 --> 00:07:36,533
+And Ireland's stock market trading
+volume plunged roughly one-third.
+
+176
+00:07:36,553 --> 00:07:37,693
+Then came the trust bill.
+
+177
+00:07:37,913 --> 00:07:41,153
+When the vaults finally reopened and
+ten million cheques flooded in at once,
+
+178
+00:07:41,173 --> 00:07:43,653
+bounced paper and fraud
+came out of the shadows.
+
+179
+00:07:44,173 --> 00:07:47,653
+Police investigated roughly seven hundred
+fifty fraud cases linked to the informal
+
+180
+00:07:47,673 --> 00:07:51,733
+cheque network — mostly small sums, yet
+a sharp reminder that nobody could truly
+
+181
+00:07:51,753 --> 00:07:53,813
+check their bank balance for six months.
+
+182
+00:07:54,253 --> 00:07:58,113
+One sizable shipping company, Palgrave
+Murphy, even failed around that time —
+
+183
+00:07:58,133 --> 00:08:00,533
+though economists still debate how
+much blame belongs to the strike.
+
+184
+00:08:01,033 --> 00:08:02,713
+Want proof the publicans
+didn't find it glamorous?
+
+185
+00:08:03,113 --> 00:08:05,973
+When Ireland's banks struck again six
+years later in nineteen seventy-six,
+
+186
+00:08:05,993 --> 00:08:09,633
+one fed-up pub owner hung a blunt
+banner right across the bar:
+
+187
+00:08:09,933 --> 00:08:12,533
+When the banks start serving booze,
+we will start cashing cheques.
+
+188
+00:08:14,100 --> 00:08:17,500
+So why did Ireland pull off a
+miracle in nineteen seventy —
+
+189
+00:08:17,520 --> 00:08:20,860
+and why would that exact playbook
+explode in two days today?
+
+190
+00:08:20,880 --> 00:08:23,440
+Economist Malte Krueger and
+Bank of England historians
+
+191
+00:08:23,900 --> 00:08:27,280
+Ben Norman and Peter Zimmerman point
+straight to one crucial difference:
+
+192
+00:08:27,640 --> 00:08:29,060
+solvency versus liquidity.
+
+193
+00:08:29,560 --> 00:08:32,220
+In Ireland nineteen seventy,
+nobody feared the banks were broke.
+
+194
+00:08:32,680 --> 00:08:36,060
+Everyone knew the money was sitting safely
+behind brass locks until the wage strike
+
+195
+00:08:36,080 --> 00:08:36,860
+ended.
+
+196
+00:08:36,880 --> 00:08:40,400
+Compare that to Greece in twenty fifteen,
+when banks closed to stop a terrified run
+
+197
+00:08:40,420 --> 00:08:41,480
+on insolvent balances.
+
+198
+00:08:41,980 --> 00:08:44,940
+You don't accept a stranger's IOU if you
+think the bank behind it might vanish
+
+199
+00:08:44,960 --> 00:08:45,820
+forever.
+
+200
+00:08:45,840 --> 00:08:48,460
+Even more important, Krueger
+showed risk compounds with time.
+
+201
+00:08:48,820 --> 00:08:52,980
+Every extra month without final clearing
+swelled the mountain of unverified cheques.
+
+202
+00:08:53,000 --> 00:08:54,600
+If the strike had dragged
+on another six months,
+
+203
+00:08:54,940 --> 00:08:58,620
+trust would have snapped — just like it
+did for modern economies built on real-time
+
+204
+00:08:58,640 --> 00:09:02,300
+digital cards, global supply chains,
+and zero personal pub ledgers.
+
+205
+00:09:02,560 --> 00:09:05,960
+Strip away the romantic myth, and Ireland
+nineteen seventy reveals one timeless
+
+206
+00:09:05,980 --> 00:09:08,960
+rule: money isn't paper
+or gold or plastic.
+
+207
+00:09:09,580 --> 00:09:13,360
+Money is a ledger of shared trust — and
+banks simply scale that trust beyond the
+
+208
+00:09:13,380 --> 00:09:14,380
+people who know your name.
+
+209
+00:09:14,560 --> 00:09:17,620
+Note clearly that this is
+historical economic education only —
+
+210
+00:09:17,640 --> 00:09:19,320
+never financial, tax,
+or investment advice.
+
+211
+00:09:19,680 --> 00:09:23,380
+Next episode: we jump back to modern
+Wall Street for a fresh Form 10-K audit —
+
+212
+00:09:23,400 --> 00:09:26,760
+pulling the live filings behind one of
+today's biggest corporate cash paradoxes.

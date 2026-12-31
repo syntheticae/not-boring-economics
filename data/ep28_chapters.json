@@ -1,0 +1,85 @@
+{
+  "episode": "ep28",
+  "title": "Why 2x Higher Loss Killed Self-Checkout",
+  "thumbnail": "media/ep28/Ep28_Thumb_A.png",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "Leicester": "Lester",
+    "4011": "forty eleven",
+    "PLU": "P L U",
+    "Diebold": "Dee-bold",
+    "Nixdorf": "Nicks-dorf",
+    "Everseen": "Ever-seen",
+    "FMI": "F M I",
+    "NRF": "N R F",
+    "BLS": "B L S",
+    "ECR": "E C R",
+    "CapEx": "cap ex"
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "compId": "Ep28Ch01ShrinkParadoxHook",
+      "title": "The $0 Cashier That Doubled Store Losses",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:unpaid_clerk_hook]] You get paid $0 to scan your own groceries, yet self-checkout still drives up to 147% higher store losses. Walk into almost any big supermarket today, and you'll notice something strange. The gleaming kiosk banks that retail chains spent a decade installing are suddenly roped off, capped at small baskets, or ripped straight out of the floor. [[BEAT:retreat_headline]] Hold on. Why would billion-dollar chains turn down free customer labor? Dollar General pulled or converted self-checkout across 12,000 stores. Target slapped strict item limits across most of its stores, and upscale British grocer Booths yanked machines out of 26 of 28 supermarkets. Those aren't tiny experiments. [[BEAT:paper_promise]] On a corporate spreadsheet, self-checkout looked unbeatable. Swap four staffed checkout lanes for a compact pod of kiosks watched by one attendant, and your front-end wage bill plunges overnight. Shoppers scan their own milk, weigh their own fruit, and bag their own groceries without earning a dime. What could possibly go wrong? [[BEAT:thesis_question]] Quite a lot, as store auditors learned the hard way. Hand untrained, rushed shoppers the barcode scanner inside a razor-thin grocery business, and you open a massive inventory leak. Because food retail runs on pennies per dollar, that leak can wipe out every cent of payroll savings. So how did free customer labor become one of retail's costliest miscalculations?"
+      ]
+    },
+    {
+      "id": "ch02",
+      "compId": "Ep28Ch02PayrollSpreadsheetDream",
+      "title": "The $98,000 Payroll Pitch Behind Kiosks",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:cashier_wage_scale]] To understand why grocery chains went all in on kiosks, look at one of the largest controllable expenses on a store's ledger: front-end payroll. Latest Bureau of Labor Statistics figures show the median American cashier earns $15.81 an hour, or $32,880 a year. Spread that across more than three million cashier jobs nationwide, and labor jumps right off the boardroom slide. [[BEAT:pod_math_dream]] Here was the pitch hardware vendors sold to retail executives. A traditional cashier lane register costs roughly $1,500, yet it demands a paid human clerk on every shift. By contrast, a four-lane self-checkout pod costs around $125,000 installed. Steep hardware upfront, sure. Yet one store attendant can oversee four to six kiosks at once. [[BEAT:payback_illusion]] Run that napkin math on paper, and you'd probably sign the purchase order too. Replace four cashiers with one attendant on that pod, and cutting three full-time roles saves roughly $98,640 a year in base wages alone. Factor in payroll taxes and scheduling overhead, and those metal boxes promised full payback in barely over a year. [[BEAT:hidden_job_blindspot]] Past that break-even date, chains expected pure labor savings for years to come. That spreadsheet missed one huge reality. Executives treated human cashiers like slow barcode-scanning machines. In reality, trained clerks guard the store's inventory while moving your cart out the door."
+      ]
+    },
+    {
+      "id": "ch03",
+      "compId": "Ep28Ch03TheMarginTrap",
+      "title": "How Thin Grocery Margins Flip Into Net Loss",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:beck_shrink_audit]] University of Leicester criminologist Adrian Beck led landmark loss studies for the ECR Retail Loss group across major chains in the United States and Europe. His team audited billions in fixed self-checkout sales against traditional staffed stores. The gap shocked operators, because fixed self-checkout pushed losses 33% to 147% higher. [[BEAT:double_loss_gap]] Without strict weight scales, inventory losses ran well past double. Across heavy self-checkout grocery formats, total shrink climbed near 4% of sales. Compare that with the 1.6% American retail average logged by the National Retail Federation. That gap looks small on a slide, yet it wrecks a grocery store's income statement. [[BEAT:razor_thin_margin]] Supermarkets aren't software giants with lush margins. Food Industry Association data shows American grocers averaged roughly 2% in after-tax net profit margins over recent years. So out of every dollar you spend on food, the store keeps barely a couple pennies. There's zero cushion for missing merchandise. [[BEAT:breakeven_wipeout]] Look at what happens on a busy self-checkout pod moving $8 million a year in groceries. Those cashier wage savings look solid on paper. Yet losing just an extra 1.5% of inventory to unscanned food drains $120,000 a year. So the entire payroll win evaporates overnight, and the kiosk pod flips straight into the red."
+      ]
+    },
+    {
+      "id": "ch04",
+      "compId": "Ep28Ch04TheBananaTrickAndErrors",
+      "title": "Code 4011 and the Honest Mistake Problem",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:not_just_shoplifters]] When you hear about retail losses, you probably picture bold shoplifters sprinting past security. Store executives leaned hard on that narrative too. Yet a global University of Leicester survey across 93 retail chains in 25 countries exposed a far thornier truth. Retailers blamed less than half of self-checkout shrink, roughly 48%, on deliberate theft. [[BEAT:honest_mistake_friction]] Wait a second. So where does the other half vanish? Ordinary, honest shoppers like you. Think about what happens when you wheel a crowded cart up to a tiny kiosk after a long shift. You miss the barcode on a soda pack, or forget the case of water sitting under your cart. [[BEAT:banana_code_trick]] Then comes produce lookup friction. A June 2026 ECR study measured missed scans in up to 4.8% of transactions, alongside steady produce code mistakes. Everyone jokes about punching code 4011 for cheap bananas while weighing pricey meat or avocados. Sometimes that's intentional. Just as often, rushed shoppers tap the wrong apple variety on a finicky screen. [[BEAT:friction_tax]] Trained cashiers memorize produce codes and hear instantly when a barcode fails to beep. Exhausted customers don't. Every time the screen locks up and flashes red, one frazzled attendant sprints across six lanes at once. Instead of waiting, shoppers grow irritated, abandon full carts, or walk out with unpaid items."
+      ]
+    },
+    {
+      "id": "ch05",
+      "compId": "Ep28Ch05KioskLeakage3D",
+      "title": "Inside the Kiosk Bottleneck in 3D",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:kiosk_floor_diorama_3d]] Picture a live six-kiosk supermarket pod from above, and the economic bottleneck jumps right off the floor. Watch what happens when small baskets roll through first. You grab bread, milk, and eggs, tap your card, and walk out in under a minute. The weight scale matches every beep, so thin grocery profit flows cleanly into the register. [[BEAT:full_cart_breakdown]] Now push a towering forty-item family cart into that exact same steel stall. There's nowhere to stack unloaded groceries. The tiny bagging deck fills up halfway through and triggers constant alert lights. Every red flash pulls the lone attendant across the aisle and leaves the other five machines unwatched. [[BEAT:unscanned_coin_leak]] That split second of chaos is where supermarket profit bleeds away. Every missed barcode, stacked tray, or mistyped fruit code drains wholesale cash straight off the scale. Because the grocer already paid suppliers upfront, one unscanned twenty-dollar steak wipes out the net profit from nearly ten paid hundred-dollar carts. You cut hourly wages, yet opened a leak one attendant can't seal."
+      ]
+    },
+    {
+      "id": "ch06",
+      "compId": "Ep28Ch06TheGreatRetailRetreat",
+      "title": "Why Target, Dollar General, and Booths Pulled Back",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:retail_pullback_wave]] Once retail executives looked past headline crime stories and audited lane-level numbers, a wave of pullbacks hit fast. You saw reversals erupt across totally different retail tiers, from discount stores to upscale grocers. Each chain faced slightly different customers, yet every shift traced straight back to checkout economics. [[BEAT:target_ten_item_cap]] Start with Target. In March 2024, Target restricted express self-checkout to ten items or fewer across most of its roughly 2,000 stores. Their store pilot proved something simple. Keeping stuffed family carts off self-checkout made express kiosks twice as fast while routing full carts back to staffed lanes. [[BEAT:dg_five_below_retreat]] Discount retailers moved even more aggressively, because thin margins on small baskets couldn't absorb extra inventory loss. Dollar General confirmed removing or converting self-checkout across 12,000 stores, and kept machines only in select low-shrink sites. Meanwhile, Five Below shifted toward 75% associate-assisted checkout chainwide, and went even higher in high-loss neighborhoods. [[BEAT:booths_and_walmart]] Across the Atlantic, Booths pulled kiosks from 26 of 28 supermarkets because executives said robots couldn't deliver warm human service. Even Walmart selectively pulled machines in cities like Albuquerque, Cleveland, and Saint Louis, though it never quit kiosks nationwide. Costco took another route: it kept its lanes, but stationed staff to check photo membership cards."
+      ]
+    },
+    {
+      "id": "ch07",
+      "compId": "Ep28Ch07ExpressKiosksAndAIVision",
+      "title": "Not Dead: The New Basket-Size Divide",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:not_100_percent_dead]] So did self-checkout actually die? Not quite. Even after the wave of removals, ECR data from June 2026 showed self-checkout still processes about 54% of store transactions. The kiosk itself survived. What died was the boardroom fantasy that supermarkets could run entire front ends with zero human cashiers. [[BEAT:ai_camera_arms_race]] Instead, chains are spending heavily to close the monitoring gap. Retailers are bolting overhead computer-vision cameras from Everseen and Diebold Nixdorf above self-checkout scanners. Slide an unscanned item toward your bag, and the screen instantly replays a short clip of your hands. Independent ECR audits found those gentle on-screen nudges push over 80% of shoppers to scan the missed item themselves. [[BEAT:exit_gate_cost]] Plus, receipt-scanning exit gates trim walkaways by 28%. Yet every camera, cloud vision subscription, and repair visit eats further into the payroll savings that originally justified the pod. Cheap automation stopped looking cheap once stores had to buy robot eyes to police shoppers. [[BEAT:permanent_split_takeaway]] That leaves grocery retail settling into a permanent basket-size divide. Grab five lunch items, and a camera-watched express kiosk still beats waiting behind a full cart. Wheel a loaded weekly haul up front, though, and a paid human cashier remains the fastest, cheapest loss filter a supermarket can hire."
+      ]
+    }
+  ]
+}

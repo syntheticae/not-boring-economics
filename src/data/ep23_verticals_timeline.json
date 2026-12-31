@@ -1,0 +1,1613 @@
+{
+  "episode": "ep23",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep23Short1Vertical",
+      "title": "Why McDonald's Clears 84% Without Cooking",
+      "voSrc": "audio/ep23/vertical/ep23_short1_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "voDurationSec": 43.813,
+      "wpm": 179.5,
+      "durationFrames": 1337,
+      "durationSec": 44.567,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.32,
+      "maxBeatSec": 16.67,
+      "pauseWindowsSec": [
+        [
+          24.04,
+          24.56
+        ],
+        [
+          39.72,
+          40.22
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 244,
+          "durationFrames": 244,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 81
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 81,
+              "durationFrames": 82
+            },
+            {
+              "id": "b01_hook_s03",
+              "startFrame": 163,
+              "durationFrames": 81
+            }
+          ]
+        },
+        {
+          "id": "b02_burger_vs_landlord",
+          "role": "burger_vs_landlord",
+          "startFrame": 244,
+          "endFrame": 744,
+          "durationFrames": 500,
+          "subBeats": [
+            {
+              "id": "b02_burger_vs_landlord_s01",
+              "startFrame": 0,
+              "durationFrames": 83
+            },
+            {
+              "id": "b02_burger_vs_landlord_s02",
+              "startFrame": 83,
+              "durationFrames": 90
+            },
+            {
+              "id": "b02_burger_vs_landlord_s03",
+              "startFrame": 173,
+              "durationFrames": 77
+            },
+            {
+              "id": "b02_burger_vs_landlord_s04",
+              "startFrame": 250,
+              "durationFrames": 80
+            },
+            {
+              "id": "b02_burger_vs_landlord_s05",
+              "startFrame": 330,
+              "durationFrames": 87
+            },
+            {
+              "id": "b02_burger_vs_landlord_s06",
+              "startFrame": 417,
+              "durationFrames": 83
+            }
+          ]
+        },
+        {
+          "id": "b03_refranchise_pivot",
+          "role": "refranchise_pivot",
+          "startFrame": 744,
+          "endFrame": 1214,
+          "durationFrames": 470,
+          "subBeats": [
+            {
+              "id": "b03_refranchise_pivot_s01",
+              "startFrame": 0,
+              "durationFrames": 78
+            },
+            {
+              "id": "b03_refranchise_pivot_s02",
+              "startFrame": 78,
+              "durationFrames": 79
+            },
+            {
+              "id": "b03_refranchise_pivot_s03",
+              "startFrame": 157,
+              "durationFrames": 78
+            },
+            {
+              "id": "b03_refranchise_pivot_s04",
+              "startFrame": 235,
+              "durationFrames": 78
+            },
+            {
+              "id": "b03_refranchise_pivot_s05",
+              "startFrame": 313,
+              "durationFrames": 79
+            },
+            {
+              "id": "b03_refranchise_pivot_s06",
+              "startFrame": 392,
+              "durationFrames": 78
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_payoff",
+          "role": "loop_payoff",
+          "startFrame": 1214,
+          "endFrame": 1337,
+          "durationFrames": 123,
+          "subBeats": [
+            {
+              "id": "b04_loop_payoff_s01",
+              "startFrame": 0,
+              "durationFrames": 123
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Almost",
+          "startSec": 0.0,
+          "endSec": 0.26
+        },
+        {
+          "word": "nobody",
+          "startSec": 0.26,
+          "endSec": 0.74
+        },
+        {
+          "word": "realizes",
+          "startSec": 0.74,
+          "endSec": 1.56
+        },
+        {
+          "word": "the",
+          "startSec": 1.56,
+          "endSec": 1.78
+        },
+        {
+          "word": "rent",
+          "startSec": 1.78,
+          "endSec": 1.96
+        },
+        {
+          "word": "cut",
+          "startSec": 1.96,
+          "endSec": 2.2
+        },
+        {
+          "word": "off",
+          "startSec": 2.2,
+          "endSec": 2.4
+        },
+        {
+          "word": "your",
+          "startSec": 2.4,
+          "endSec": 2.5
+        },
+        {
+          "word": "lunch",
+          "startSec": 2.5,
+          "endSec": 2.74
+        },
+        {
+          "word": "hands",
+          "startSec": 2.74,
+          "endSec": 3.1
+        },
+        {
+          "word": "McDonald's",
+          "startSec": 3.1,
+          "endSec": 3.66
+        },
+        {
+          "word": "an",
+          "startSec": 3.66,
+          "endSec": 3.8
+        },
+        {
+          "word": "84%",
+          "startSec": 3.8,
+          "endSec": 4.24
+        },
+        {
+          "word": "margin",
+          "startSec": 4.86,
+          "endSec": 5.12
+        },
+        {
+          "word": "before",
+          "startSec": 5.12,
+          "endSec": 5.5
+        },
+        {
+          "word": "your",
+          "startSec": 5.5,
+          "endSec": 6.06
+        },
+        {
+          "word": "local",
+          "startSec": 6.06,
+          "endSec": 6.18
+        },
+        {
+          "word": "owner",
+          "startSec": 6.18,
+          "endSec": 6.44
+        },
+        {
+          "word": "pays",
+          "startSec": 6.44,
+          "endSec": 6.66
+        },
+        {
+          "word": "for",
+          "startSec": 6.66,
+          "endSec": 6.84
+        },
+        {
+          "word": "a",
+          "startSec": 6.84,
+          "endSec": 6.94
+        },
+        {
+          "word": "single",
+          "startSec": 6.94,
+          "endSec": 7.2
+        },
+        {
+          "word": "fry.",
+          "startSec": 7.2,
+          "endSec": 7.52
+        },
+        {
+          "word": "Open",
+          "startSec": 8.12,
+          "endSec": 8.36
+        },
+        {
+          "word": "McDonald's",
+          "startSec": 8.36,
+          "endSec": 8.84
+        },
+        {
+          "word": "latest",
+          "startSec": 8.84,
+          "endSec": 9.02
+        },
+        {
+          "word": "SEC",
+          "startSec": 9.02,
+          "endSec": 9.36
+        },
+        {
+          "word": "filing,",
+          "startSec": 9.36,
+          "endSec": 9.8
+        },
+        {
+          "word": "and",
+          "startSec": 9.8,
+          "endSec": 10.06
+        },
+        {
+          "word": "you'll",
+          "startSec": 10.06,
+          "endSec": 10.16
+        },
+        {
+          "word": "find",
+          "startSec": 10.16,
+          "endSec": 10.36
+        },
+        {
+          "word": "two",
+          "startSec": 10.36,
+          "endSec": 10.6
+        },
+        {
+          "word": "opposite",
+          "startSec": 10.6,
+          "endSec": 11.0
+        },
+        {
+          "word": "businesses",
+          "startSec": 11.0,
+          "endSec": 11.44
+        },
+        {
+          "word": "under",
+          "startSec": 11.44,
+          "endSec": 11.78
+        },
+        {
+          "word": "one",
+          "startSec": 11.78,
+          "endSec": 12.04
+        },
+        {
+          "word": "roof.",
+          "startSec": 12.04,
+          "endSec": 12.26
+        },
+        {
+          "word": "At",
+          "startSec": 12.74,
+          "endSec": 12.84
+        },
+        {
+          "word": "its",
+          "startSec": 12.84,
+          "endSec": 12.94
+        },
+        {
+          "word": "own",
+          "startSec": 12.94,
+          "endSec": 13.08
+        },
+        {
+          "word": "company-run",
+          "startSec": 13.08,
+          "endSec": 13.64
+        },
+        {
+          "word": "kitchens,",
+          "startSec": 13.64,
+          "endSec": 13.9
+        },
+        {
+          "word": "beef,",
+          "startSec": 13.9,
+          "endSec": 14.32
+        },
+        {
+          "word": "fries,",
+          "startSec": 14.32,
+          "endSec": 14.72
+        },
+        {
+          "word": "and",
+          "startSec": 14.72,
+          "endSec": 15.1
+        },
+        {
+          "word": "crew",
+          "startSec": 15.1,
+          "endSec": 15.3
+        },
+        {
+          "word": "payroll",
+          "startSec": 15.3,
+          "endSec": 15.64
+        },
+        {
+          "word": "eat",
+          "startSec": 15.82,
+          "endSec": 15.86
+        },
+        {
+          "word": "almost",
+          "startSec": 15.86,
+          "endSec": 16.18
+        },
+        {
+          "word": "every",
+          "startSec": 16.18,
+          "endSec": 16.5
+        },
+        {
+          "word": "dollar",
+          "startSec": 16.5,
+          "endSec": 17.02
+        },
+        {
+          "word": "and",
+          "startSec": 17.02,
+          "endSec": 17.22
+        },
+        {
+          "word": "leave",
+          "startSec": 17.22,
+          "endSec": 17.38
+        },
+        {
+          "word": "under",
+          "startSec": 17.38,
+          "endSec": 17.54
+        },
+        {
+          "word": "15%",
+          "startSec": 17.54,
+          "endSec": 17.88
+        },
+        {
+          "word": "in",
+          "startSec": 18.48,
+          "endSec": 18.7
+        },
+        {
+          "word": "store",
+          "startSec": 18.7,
+          "endSec": 18.88
+        },
+        {
+          "word": "margin.",
+          "startSec": 18.88,
+          "endSec": 19.12
+        },
+        {
+          "word": "That",
+          "startSec": 19.72,
+          "endSec": 19.9
+        },
+        {
+          "word": "sits",
+          "startSec": 19.9,
+          "endSec": 20.06
+        },
+        {
+          "word": "right",
+          "startSec": 20.06,
+          "endSec": 20.42
+        },
+        {
+          "word": "near",
+          "startSec": 20.42,
+          "endSec": 20.62
+        },
+        {
+          "word": "Chipotle's",
+          "startSec": 20.62,
+          "endSec": 21.12
+        },
+        {
+          "word": "16%",
+          "startSec": 21.12,
+          "endSec": 21.42
+        },
+        {
+          "word": "total",
+          "startSec": 21.9,
+          "endSec": 22.2
+        },
+        {
+          "word": "operating",
+          "startSec": 22.2,
+          "endSec": 22.54
+        },
+        {
+          "word": "margin",
+          "startSec": 22.54,
+          "endSec": 22.84
+        },
+        {
+          "word": "after",
+          "startSec": 22.84,
+          "endSec": 23.24
+        },
+        {
+          "word": "corporate",
+          "startSec": 23.24,
+          "endSec": 23.56
+        },
+        {
+          "word": "overhead.",
+          "startSec": 23.56,
+          "endSec": 23.8
+        },
+        {
+          "word": "So",
+          "startSec": 24.8,
+          "endSec": 24.86
+        },
+        {
+          "word": "headquarters",
+          "startSec": 24.86,
+          "endSec": 25.04
+        },
+        {
+          "word": "sold",
+          "startSec": 25.04,
+          "endSec": 25.48
+        },
+        {
+          "word": "off",
+          "startSec": 25.48,
+          "endSec": 25.64
+        },
+        {
+          "word": "over",
+          "startSec": 25.64,
+          "endSec": 25.86
+        },
+        {
+          "word": "4,000",
+          "startSec": 25.86,
+          "endSec": 26.62
+        },
+        {
+          "word": "kitchens",
+          "startSec": 26.62,
+          "endSec": 26.84
+        },
+        {
+          "word": "to",
+          "startSec": 26.84,
+          "endSec": 27.12
+        },
+        {
+          "word": "independent",
+          "startSec": 27.12,
+          "endSec": 27.24
+        },
+        {
+          "word": "franchisees",
+          "startSec": 27.24,
+          "endSec": 28.08
+        },
+        {
+          "word": "while",
+          "startSec": 28.08,
+          "endSec": 28.44
+        },
+        {
+          "word": "keeping",
+          "startSec": 28.44,
+          "endSec": 28.66
+        },
+        {
+          "word": "iron",
+          "startSec": 28.66,
+          "endSec": 29.12
+        },
+        {
+          "word": "control",
+          "startSec": 29.12,
+          "endSec": 29.58
+        },
+        {
+          "word": "over",
+          "startSec": 29.58,
+          "endSec": 29.88
+        },
+        {
+          "word": "the",
+          "startSec": 29.88,
+          "endSec": 30.02
+        },
+        {
+          "word": "real",
+          "startSec": 30.02,
+          "endSec": 30.16
+        },
+        {
+          "word": "estate",
+          "startSec": 30.16,
+          "endSec": 30.36
+        },
+        {
+          "word": "underneath.",
+          "startSec": 30.36,
+          "endSec": 30.64
+        },
+        {
+          "word": "Now",
+          "startSec": 31.5,
+          "endSec": 31.54
+        },
+        {
+          "word": "local",
+          "startSec": 31.5,
+          "endSec": 31.82
+        },
+        {
+          "word": "owners",
+          "startSec": 31.82,
+          "endSec": 32.12
+        },
+        {
+          "word": "absorb",
+          "startSec": 32.12,
+          "endSec": 32.34
+        },
+        {
+          "word": "food",
+          "startSec": 32.34,
+          "endSec": 32.74
+        },
+        {
+          "word": "inflation",
+          "startSec": 32.74,
+          "endSec": 32.94
+        },
+        {
+          "word": "and",
+          "startSec": 32.94,
+          "endSec": 33.46
+        },
+        {
+          "word": "staffing",
+          "startSec": 33.46,
+          "endSec": 33.76
+        },
+        {
+          "word": "bills",
+          "startSec": 33.76,
+          "endSec": 34.06
+        },
+        {
+          "word": "every",
+          "startSec": 34.06,
+          "endSec": 34.36
+        },
+        {
+          "word": "day.",
+          "startSec": 34.36,
+          "endSec": 34.72
+        },
+        {
+          "word": "Chicago",
+          "startSec": 34.98,
+          "endSec": 35.28
+        },
+        {
+          "word": "just",
+          "startSec": 35.28,
+          "endSec": 35.62
+        },
+        {
+          "word": "collects",
+          "startSec": 35.62,
+          "endSec": 35.84
+        },
+        {
+          "word": "rent",
+          "startSec": 35.84,
+          "endSec": 36.1
+        },
+        {
+          "word": "and",
+          "startSec": 36.1,
+          "endSec": 36.24
+        },
+        {
+          "word": "royalties",
+          "startSec": 36.24,
+          "endSec": 36.44
+        },
+        {
+          "word": "straight",
+          "startSec": 36.44,
+          "endSec": 36.86
+        },
+        {
+          "word": "off",
+          "startSec": 36.86,
+          "endSec": 37.1
+        },
+        {
+          "word": "gross",
+          "startSec": 37.1,
+          "endSec": 37.3
+        },
+        {
+          "word": "sales",
+          "startSec": 37.3,
+          "endSec": 37.64
+        },
+        {
+          "word": "at",
+          "startSec": 37.64,
+          "endSec": 37.98
+        },
+        {
+          "word": "that",
+          "startSec": 37.98,
+          "endSec": 38.1
+        },
+        {
+          "word": "massive",
+          "startSec": 38.1,
+          "endSec": 38.48
+        },
+        {
+          "word": "landlord",
+          "startSec": 38.48,
+          "endSec": 38.98
+        },
+        {
+          "word": "margin.",
+          "startSec": 38.98,
+          "endSec": 39.48
+        },
+        {
+          "word": "Burgers",
+          "startSec": 40.46,
+          "endSec": 40.8
+        },
+        {
+          "word": "pull",
+          "startSec": 40.8,
+          "endSec": 40.96
+        },
+        {
+          "word": "the",
+          "startSec": 40.96,
+          "endSec": 41.06
+        },
+        {
+          "word": "crowd",
+          "startSec": 41.06,
+          "endSec": 41.24
+        },
+        {
+          "word": "onto",
+          "startSec": 41.24,
+          "endSec": 41.52
+        },
+        {
+          "word": "the",
+          "startSec": 41.52,
+          "endSec": 41.66
+        },
+        {
+          "word": "lot,",
+          "startSec": 41.66,
+          "endSec": 41.86
+        },
+        {
+          "word": "while",
+          "startSec": 41.86,
+          "endSec": 42.24
+        },
+        {
+          "word": "rent",
+          "startSec": 42.24,
+          "endSec": 42.52
+        },
+        {
+          "word": "keeps",
+          "startSec": 42.52,
+          "endSec": 42.8
+        },
+        {
+          "word": "the",
+          "startSec": 42.8,
+          "endSec": 42.96
+        },
+        {
+          "word": "profit,",
+          "startSec": 42.96,
+          "endSec": 43.14
+        },
+        {
+          "word": "yet",
+          "startSec": 43.14,
+          "endSec": 43.3
+        }
+      ]
+    },
+    {
+      "id": "short2",
+      "compId": "Ep23Short2Vertical",
+      "title": "How McDonald's Takes Rent on Unowned Land",
+      "voSrc": "audio/ep23/vertical/ep23_short2_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "voDurationSec": 45.825,
+      "wpm": 179.4,
+      "durationFrames": 1398,
+      "durationSec": 46.6,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.3,
+      "maxBeatSec": 18.9,
+      "pauseWindowsSec": [
+        [
+          24.48,
+          25.0
+        ],
+        [
+          40.52,
+          41.02
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 191,
+          "durationFrames": 191,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 96
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 96,
+              "durationFrames": 95
+            }
+          ]
+        },
+        {
+          "id": "b02_myth_vs_filing",
+          "role": "myth_vs_filing",
+          "startFrame": 191,
+          "endFrame": 758,
+          "durationFrames": 567,
+          "subBeats": [
+            {
+              "id": "b02_myth_vs_filing_s01",
+              "startFrame": 0,
+              "durationFrames": 105
+            },
+            {
+              "id": "b02_myth_vs_filing_s02",
+              "startFrame": 105,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_myth_vs_filing_s03",
+              "startFrame": 180,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_myth_vs_filing_s04",
+              "startFrame": 255,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_myth_vs_filing_s05",
+              "startFrame": 330,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_myth_vs_filing_s06",
+              "startFrame": 405,
+              "durationFrames": 81
+            },
+            {
+              "id": "b02_myth_vs_filing_s07",
+              "startFrame": 486,
+              "durationFrames": 81
+            }
+          ]
+        },
+        {
+          "id": "b03_sales_ratchet",
+          "role": "sales_ratchet",
+          "startFrame": 758,
+          "endFrame": 1237,
+          "durationFrames": 479,
+          "subBeats": [
+            {
+              "id": "b03_sales_ratchet_s01",
+              "startFrame": 0,
+              "durationFrames": 99
+            },
+            {
+              "id": "b03_sales_ratchet_s02",
+              "startFrame": 99,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_sales_ratchet_s03",
+              "startFrame": 174,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_sales_ratchet_s04",
+              "startFrame": 249,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_sales_ratchet_s05",
+              "startFrame": 324,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_sales_ratchet_s06",
+              "startFrame": 399,
+              "durationFrames": 80
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_payoff",
+          "role": "loop_payoff",
+          "startFrame": 1237,
+          "endFrame": 1398,
+          "durationFrames": 161,
+          "subBeats": [
+            {
+              "id": "b04_loop_payoff_s01",
+              "startFrame": 0,
+              "durationFrames": 80
+            },
+            {
+              "id": "b04_loop_payoff_s02",
+              "startFrame": 80,
+              "durationFrames": 81
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Stop",
+          "startSec": 0.0,
+          "endSec": 0.2
+        },
+        {
+          "word": "telling",
+          "startSec": 0.2,
+          "endSec": 0.4
+        },
+        {
+          "word": "your",
+          "startSec": 0.4,
+          "endSec": 0.6
+        },
+        {
+          "word": "friends",
+          "startSec": 0.6,
+          "endSec": 0.82
+        },
+        {
+          "word": "McDonald's",
+          "startSec": 0.82,
+          "endSec": 1.46
+        },
+        {
+          "word": "owns",
+          "startSec": 1.46,
+          "endSec": 1.7
+        },
+        {
+          "word": "your",
+          "startSec": 1.7,
+          "endSec": 1.94
+        },
+        {
+          "word": "corner",
+          "startSec": 1.94,
+          "endSec": 2.14
+        },
+        {
+          "word": "lot",
+          "startSec": 2.14,
+          "endSec": 2.44
+        },
+        {
+          "word": "until",
+          "startSec": 2.44,
+          "endSec": 2.8
+        },
+        {
+          "word": "you",
+          "startSec": 2.8,
+          "endSec": 3.04
+        },
+        {
+          "word": "see",
+          "startSec": 3.04,
+          "endSec": 3.2
+        },
+        {
+          "word": "how",
+          "startSec": 3.2,
+          "endSec": 3.38
+        },
+        {
+          "word": "it",
+          "startSec": 3.38,
+          "endSec": 3.48
+        },
+        {
+          "word": "pulls",
+          "startSec": 3.48,
+          "endSec": 3.62
+        },
+        {
+          "word": "$10.4",
+          "startSec": 3.62,
+          "endSec": 4.58
+        },
+        {
+          "word": "billion",
+          "startSec": 4.58,
+          "endSec": 5.04
+        },
+        {
+          "word": "in",
+          "startSec": 5.04,
+          "endSec": 5.78
+        },
+        {
+          "word": "rent.",
+          "startSec": 5.78,
+          "endSec": 5.96
+        },
+        {
+          "word": "Most",
+          "startSec": 6.36,
+          "endSec": 6.5
+        },
+        {
+          "word": "viral",
+          "startSec": 6.5,
+          "endSec": 6.7
+        },
+        {
+          "word": "videos",
+          "startSec": 6.7,
+          "endSec": 7.08
+        },
+        {
+          "word": "claim",
+          "startSec": 7.08,
+          "endSec": 7.36
+        },
+        {
+          "word": "McDonald's",
+          "startSec": 7.36,
+          "endSec": 7.96
+        },
+        {
+          "word": "owns",
+          "startSec": 7.96,
+          "endSec": 8.2
+        },
+        {
+          "word": "all",
+          "startSec": 8.2,
+          "endSec": 8.52
+        },
+        {
+          "word": "its",
+          "startSec": 8.52,
+          "endSec": 8.74
+        },
+        {
+          "word": "restaurant",
+          "startSec": 8.74,
+          "endSec": 8.98
+        },
+        {
+          "word": "dirt",
+          "startSec": 8.98,
+          "endSec": 9.34
+        },
+        {
+          "word": "outright.",
+          "startSec": 9.34,
+          "endSec": 9.88
+        },
+        {
+          "word": "Open",
+          "startSec": 10.46,
+          "endSec": 10.5
+        },
+        {
+          "word": "its",
+          "startSec": 10.46,
+          "endSec": 10.62
+        },
+        {
+          "word": "actual",
+          "startSec": 10.62,
+          "endSec": 10.98
+        },
+        {
+          "word": "SEC",
+          "startSec": 10.98,
+          "endSec": 11.22
+        },
+        {
+          "word": "filing",
+          "startSec": 11.22,
+          "endSec": 11.9
+        },
+        {
+          "word": "instead,",
+          "startSec": 11.9,
+          "endSec": 12.18
+        },
+        {
+          "word": "and",
+          "startSec": 12.18,
+          "endSec": 12.58
+        },
+        {
+          "word": "you'll",
+          "startSec": 12.58,
+          "endSec": 12.8
+        },
+        {
+          "word": "spot",
+          "startSec": 12.8,
+          "endSec": 12.98
+        },
+        {
+          "word": "the",
+          "startSec": 12.98,
+          "endSec": 13.16
+        },
+        {
+          "word": "twist!",
+          "startSec": 13.16,
+          "endSec": 13.36
+        },
+        {
+          "word": "Even",
+          "startSec": 14.04,
+          "endSec": 14.08
+        },
+        {
+          "word": "across",
+          "startSec": 14.04,
+          "endSec": 14.32
+        },
+        {
+          "word": "its",
+          "startSec": 14.32,
+          "endSec": 14.56
+        },
+        {
+          "word": "core",
+          "startSec": 14.56,
+          "endSec": 14.88
+        },
+        {
+          "word": "consolidated",
+          "startSec": 14.88,
+          "endSec": 15.4
+        },
+        {
+          "word": "markets,",
+          "startSec": 15.4,
+          "endSec": 15.98
+        },
+        {
+          "word": "the",
+          "startSec": 16.26,
+          "endSec": 16.3
+        },
+        {
+          "word": "parent",
+          "startSec": 16.3,
+          "endSec": 16.5
+        },
+        {
+          "word": "company",
+          "startSec": 16.5,
+          "endSec": 16.72
+        },
+        {
+          "word": "owns",
+          "startSec": 16.72,
+          "endSec": 17.04
+        },
+        {
+          "word": "about",
+          "startSec": 17.04,
+          "endSec": 17.24
+        },
+        {
+          "word": "56%",
+          "startSec": 17.24,
+          "endSec": 17.56
+        },
+        {
+          "word": "of",
+          "startSec": 18.2,
+          "endSec": 18.32
+        },
+        {
+          "word": "the",
+          "startSec": 18.32,
+          "endSec": 18.38
+        },
+        {
+          "word": "land.",
+          "startSec": 18.38,
+          "endSec": 18.62
+        },
+        {
+          "word": "On",
+          "startSec": 18.92,
+          "endSec": 19.06
+        },
+        {
+          "word": "the",
+          "startSec": 19.06,
+          "endSec": 19.16
+        },
+        {
+          "word": "rest,",
+          "startSec": 19.16,
+          "endSec": 19.34
+        },
+        {
+          "word": "it",
+          "startSec": 19.48,
+          "endSec": 19.62
+        },
+        {
+          "word": "signs",
+          "startSec": 19.62,
+          "endSec": 19.84
+        },
+        {
+          "word": "long-term",
+          "startSec": 19.84,
+          "endSec": 20.296
+        },
+        {
+          "word": "master",
+          "startSec": 20.296,
+          "endSec": 20.638
+        },
+        {
+          "word": "leases",
+          "startSec": 20.638,
+          "endSec": 20.98
+        },
+        {
+          "word": "and",
+          "startSec": 20.98,
+          "endSec": 21.48
+        },
+        {
+          "word": "sublets",
+          "startSec": 21.48,
+          "endSec": 21.94
+        },
+        {
+          "word": "those",
+          "startSec": 21.94,
+          "endSec": 22.22
+        },
+        {
+          "word": "corners",
+          "startSec": 22.22,
+          "endSec": 22.46
+        },
+        {
+          "word": "to",
+          "startSec": 22.46,
+          "endSec": 22.68
+        },
+        {
+          "word": "franchisees",
+          "startSec": 22.68,
+          "endSec": 23.28
+        },
+        {
+          "word": "on",
+          "startSec": 23.28,
+          "endSec": 23.58
+        },
+        {
+          "word": "20-year",
+          "startSec": 23.58,
+          "endSec": 24.04
+        },
+        {
+          "word": "deals.",
+          "startSec": 24.04,
+          "endSec": 24.22
+        },
+        {
+          "word": "Here's",
+          "startSec": 25.26,
+          "endSec": 25.42
+        },
+        {
+          "word": "the",
+          "startSec": 25.42,
+          "endSec": 25.52
+        },
+        {
+          "word": "sharper",
+          "startSec": 25.52,
+          "endSec": 25.68
+        },
+        {
+          "word": "catch.",
+          "startSec": 25.68,
+          "endSec": 25.96
+        },
+        {
+          "word": "Under",
+          "startSec": 26.5,
+          "endSec": 26.58
+        },
+        {
+          "word": "a",
+          "startSec": 26.58,
+          "endSec": 26.7
+        },
+        {
+          "word": "third",
+          "startSec": 26.7,
+          "endSec": 26.98
+        },
+        {
+          "word": "of",
+          "startSec": 26.98,
+          "endSec": 27.16
+        },
+        {
+          "word": "its",
+          "startSec": 27.16,
+          "endSec": 27.28
+        },
+        {
+          "word": "rent",
+          "startSec": 27.28,
+          "endSec": 27.44
+        },
+        {
+          "word": "is",
+          "startSec": 27.44,
+          "endSec": 27.64
+        },
+        {
+          "word": "a",
+          "startSec": 27.64,
+          "endSec": 27.72
+        },
+        {
+          "word": "fixed",
+          "startSec": 27.72,
+          "endSec": 27.92
+        },
+        {
+          "word": "monthly",
+          "startSec": 27.92,
+          "endSec": 28.16
+        },
+        {
+          "word": "floor.",
+          "startSec": 28.16,
+          "endSec": 28.56
+        },
+        {
+          "word": "Roughly",
+          "startSec": 28.56,
+          "endSec": 29.2
+        },
+        {
+          "word": "70%",
+          "startSec": 29.2,
+          "endSec": 29.66
+        },
+        {
+          "word": "is",
+          "startSec": 30.1,
+          "endSec": 30.34
+        },
+        {
+          "word": "percentage",
+          "startSec": 30.34,
+          "endSec": 31.04
+        },
+        {
+          "word": "rent",
+          "startSec": 31.04,
+          "endSec": 31.64
+        },
+        {
+          "word": "wired",
+          "startSec": 32.08,
+          "endSec": 32.24
+        },
+        {
+          "word": "straight",
+          "startSec": 32.24,
+          "endSec": 32.72
+        },
+        {
+          "word": "into",
+          "startSec": 32.72,
+          "endSec": 33.02
+        },
+        {
+          "word": "gross",
+          "startSec": 33.02,
+          "endSec": 33.24
+        },
+        {
+          "word": "register",
+          "startSec": 33.24,
+          "endSec": 33.5
+        },
+        {
+          "word": "sales!",
+          "startSec": 33.5,
+          "endSec": 33.94
+        },
+        {
+          "word": "So",
+          "startSec": 34.48,
+          "endSec": 34.52
+        },
+        {
+          "word": "when",
+          "startSec": 34.48,
+          "endSec": 34.66
+        },
+        {
+          "word": "food",
+          "startSec": 34.66,
+          "endSec": 34.84
+        },
+        {
+          "word": "inflation",
+          "startSec": 34.84,
+          "endSec": 35.3
+        },
+        {
+          "word": "forces",
+          "startSec": 35.3,
+          "endSec": 35.68
+        },
+        {
+          "word": "your",
+          "startSec": 35.68,
+          "endSec": 36.02
+        },
+        {
+          "word": "local",
+          "startSec": 36.02,
+          "endSec": 36.16
+        },
+        {
+          "word": "owner",
+          "startSec": 36.16,
+          "endSec": 36.48
+        },
+        {
+          "word": "to",
+          "startSec": 36.48,
+          "endSec": 36.6
+        },
+        {
+          "word": "raise",
+          "startSec": 36.6,
+          "endSec": 36.8
+        },
+        {
+          "word": "combo",
+          "startSec": 36.8,
+          "endSec": 37.04
+        },
+        {
+          "word": "prices,",
+          "startSec": 37.04,
+          "endSec": 37.44
+        },
+        {
+          "word": "Chicago's",
+          "startSec": 37.96,
+          "endSec": 38.4
+        },
+        {
+          "word": "rent",
+          "startSec": 38.4,
+          "endSec": 38.56
+        },
+        {
+          "word": "check",
+          "startSec": 38.56,
+          "endSec": 38.76
+        },
+        {
+          "word": "climbs",
+          "startSec": 38.76,
+          "endSec": 39.02
+        },
+        {
+          "word": "straight",
+          "startSec": 39.02,
+          "endSec": 39.42
+        },
+        {
+          "word": "off",
+          "startSec": 39.42,
+          "endSec": 39.74
+        },
+        {
+          "word": "the",
+          "startSec": 39.74,
+          "endSec": 39.86
+        },
+        {
+          "word": "top",
+          "startSec": 39.86,
+          "endSec": 40.02
+        },
+        {
+          "word": "line.",
+          "startSec": 40.02,
+          "endSec": 40.3
+        },
+        {
+          "word": "Master",
+          "startSec": 41.24,
+          "endSec": 41.5
+        },
+        {
+          "word": "leases",
+          "startSec": 41.5,
+          "endSec": 41.66
+        },
+        {
+          "word": "and",
+          "startSec": 41.66,
+          "endSec": 41.96
+        },
+        {
+          "word": "percentage",
+          "startSec": 41.96,
+          "endSec": 42.26
+        },
+        {
+          "word": "rent",
+          "startSec": 42.26,
+          "endSec": 42.56
+        },
+        {
+          "word": "let",
+          "startSec": 42.56,
+          "endSec": 42.72
+        },
+        {
+          "word": "headquarters",
+          "startSec": 42.72,
+          "endSec": 42.96
+        },
+        {
+          "word": "collect",
+          "startSec": 42.96,
+          "endSec": 43.48
+        },
+        {
+          "word": "off",
+          "startSec": 43.48,
+          "endSec": 43.78
+        },
+        {
+          "word": "every",
+          "startSec": 43.78,
+          "endSec": 44.28
+        },
+        {
+          "word": "combo",
+          "startSec": 44.28,
+          "endSec": 44.6
+        },
+        {
+          "word": "you",
+          "startSec": 44.6,
+          "endSec": 44.84
+        },
+        {
+          "word": "buy,",
+          "startSec": 44.84,
+          "endSec": 45.06
+        },
+        {
+          "word": "so",
+          "startSec": 45.5,
+          "endSec": 45.56
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep07",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep07",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep07",
+  "assetName": "ep07_broll_vault.tar.gz",
+  "archiveBytes": 37383094,
+  "archiveSha256": "ef8c65c54e0f7cabf5f270c788be6865c1d2427588e3a621d0d0669a8d064469",
+  "rawTotalBytes": 37391829,
+  "clipCount": 12,
+  "archivedUtc": "2026-12-23T12:49:38Z",
+  "restoreCommand": "py scripts/archive_episode_media.py restore --episode ep07",
+  "files": [
+    {
+      "name": "broll_01_bank_columns.mp4",
+      "bytes": 3347519,
+      "sha256": "040953be1ab2483af90e14ba14f32fc534fb2a19ee585455d6da559819ebbd6e"
+    },
+    {
+      "name": "broll_02_town_square.mp4",
+      "bytes": 4719271,
+      "sha256": "c8971232c2ca3b84a3e0138c53d70322d17197bd178e466a057b6635547f636c"
+    },
+    {
+      "name": "broll_03_locked_door.mp4",
+      "bytes": 6379953,
+      "sha256": "0d6fe84d88ae496d80f77f7c75f4c9f22557d3da4dbe3b10864d1a0a175ab0a6"
+    },
+    {
+      "name": "broll_04_pour_beer.mp4",
+      "bytes": 4832903,
+      "sha256": "a58be237404418e8997221abc94e0bf03aa5cd0d9d74084f01245132740173ec"
+    },
+    {
+      "name": "broll_05_counter_service.mp4",
+      "bytes": 1435009,
+      "sha256": "6aa23061119091126e0728e03306cec4808f557f40bf8889bd02cfab8b262a2d"
+    },
+    {
+      "name": "broll_06_fountain_pen.mp4",
+      "bytes": 870364,
+      "sha256": "fc6400a6c19a6d9b951c9b4e58bda91700158fefc459043530ea041d7bd381a7"
+    },
+    {
+      "name": "broll_07_cash_hands.mp4",
+      "bytes": 1507039,
+      "sha256": "ad147611c814ba5cc6b994bc0b8fadf419dc99558267fec00d20e88d88d8ea69"
+    },
+    {
+      "name": "broll_08_banknotes_overhead.mp4",
+      "bytes": 2540185,
+      "sha256": "9b4452ac354c7e25ca61c04b7aad84f6af4e373bc3d78a42181f8d714658d60c"
+    },
+    {
+      "name": "broll_09_construction_worker.mp4",
+      "bytes": 3786468,
+      "sha256": "21b80b65a364cd684fcd93fc124a98c6fdffbde927a7cae1eb30907920a2a898"
+    },
+    {
+      "name": "broll_10_cargo_port.mp4",
+      "bytes": 4871705,
+      "sha256": "0e6ae0348e6d2f77180d25e27c24487cb0170fd5740ea91f13849f7373232c8c"
+    },
+    {
+      "name": "broll_11_signing_key.mp4",
+      "bytes": 1170448,
+      "sha256": "bc70a52c356d434bed6851681d61b00a7c2e9379f41ef9be66690591e0529293"
+    },
+    {
+      "name": "broll_12_office_digital.mp4",
+      "bytes": 1930965,
+      "sha256": "70f0c5d3da664b241fed02f1f59ffbf048e4fd62782f56f0c72cfd254c3e3bbc"
+    }
+  ]
+}

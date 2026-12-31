@@ -1,0 +1,72 @@
+{
+  "episode": "ep21",
+  "title": "You Can't Buy a Kidney \u2014 The $0 Fix",
+  "thumbnail": "media/ep21/Ep21_Thumb_A.png",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "chapters": [
+    {
+      "id": "ch01",
+      "compId": "Ep21Ch01ColdOpen",
+      "title": "The $0 Law That Froze a Market",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "parts": [
+        "[[BEAT:prison_waitlist_hook]] Why can you go to prison for 5 years for buying a kidney, while 90,000 people risk dying on a waitlist? In almost any normal shortage \u2014 concert tickets, microchips, apartments \u2014 prices climb until more supply shows up and the market clears. [[BEAT:biological_barter_wall]] Kidneys don't work that way. Say your sister needs a transplant today. You're healthy, you've got a spare kidney, and you walk into the clinic ready to give it to her for free. Then a routine lab test delivers crushing news. Your blood type or tissue antibodies don't match. You didn't ask for a penny. You showed up ready to save your sister's life, yet biology slammed the door shut. Both of you are sitting in the same room, and zero trade can happen. Neither side can bridge the biological gap alone. [[BEAT:zero_dollar_solution_roadmap]] Under federal law, you can't pay a compatible stranger to step in. The legal price is frozen at zero dollars forever. So how did a small team of game theorists and economists unlock over 10,000 kidney transplants without a single dollar changing hands? From federal law to Nobel-winning algorithms and Medicare's own ledgers, here's how economists built a lifesaving market where cash is strictly illegal."
+      ]
+    },
+    {
+      "id": "ch02",
+      "compId": "Ep21Ch02RepugnantMarket",
+      "title": "Repugnant Markets & The Barter Trap",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "parts": [
+        "[[BEAT:nota_1984_statute]] Rewind to 1984. Congress passed the National Organ Transplant Act, known as NOTA. Its core rule bans transferring any human organ for valuable consideration \u2014 legal shorthand for cash or anything of value. Break that rule and you face up to a $50,000 fine, five years in federal prison, or both. Almost every nation on earth enforces a similar ban that keeps cash permanently out of the clinic. [[BEAT:repugnance_constraint]] Most textbook economists used to complain about that law. They argued a cash price would attract more donors and wipe out the shortage overnight. Stanford economist Alvin Roth looked at the world differently. In his famous 2007 paper, Repugnance as a Constraint on Markets, he treated public disgust as a real economic boundary, just like gravity or a budget limit. If voters view buying organs as unacceptable, wishing for a cash market won't save anyone on dialysis today. You have to design around the constraint instead of arguing with it. [[BEAT:waitlist_shortage_receipt]] Look at the massive backlog left behind by that zero-dollar ceiling. Around 90,000 Americans sit on the kidney waiting list, facing a median wait of nearly four years. Yet fewer than a quarter of U.S. kidney transplants come from living donors, even though living-donor kidneys last nearly twice as long as deceased-donor organs. Thousands of patients stay tied to dialysis chairs while healthy loved ones stand ready to help. [[BEAT:jevons_barter_deadlock]] So why did thousands of willing living donors still get sent home empty-handed? Economics has a classic name for this trap. Back in 1875, economist William Stanley Jevons called it the double coincidence of wants. Without money as a middleman, barter only works when you hold what I need and I hold what you need at the same moment. Imagine you're Type A trying to help a Type B relative, while a stranger across town is Type B trying to help a Type A parent. Separately, you're both stuck. Pair both families together, and two transplants unlock at once."
+      ]
+    },
+    {
+      "id": "ch03",
+      "compId": "Ep21Ch03MatchingEngine",
+      "title": "The Nobel Algorithm & 3-Way Swaps",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "parts": [
+        "[[BEAT:early_swap_timeline]] Surgeons tried simple two-family swaps long before economists showed up \u2014 first in South Korea in 1991, and in the United States by 2000. Yet barely any swaps happened. Years later, the entire country still logged fewer than a hundred paired kidney transplants a year. Individual hospitals simply couldn't spot enough compatible pairs inside their own walls. [[BEAT:combinatorial_explosion]] Why did scaling stay so hard? Try solving the matching puzzle by hand. As the 2012 Nobel Prize committee noted, once you put just ten incompatible couples in one room, there are more than 3.6 million ways to pair donors with recipients. Factor in blood types, tissue antibodies, and hospital schedules, and a whiteboard collapses instantly. [[BEAT:matching_chain_board]] In 2004, Alvin Roth teamed up with economists Tayfun Sonmez and Utku Unver. They borrowed an algorithm called Top Trading Cycles from cooperative game theory and rebuilt it for hospitals. They quickly proved why two-way swaps hit a steep math wall. Type O donors match their own relatives and rarely need a swap, so incompatible pools clog up with Type O patients waiting for rare matches. Expand the software to three-way loops, and the number of possible matches jumps sharply. [[BEAT:norwood_act_unlock]] Still, one massive trust problem froze the system. Suppose Pair A's donor gives a kidney on Monday, and Pair B's donor gets cold feet on Tuesday. You can't drag a reluctant donor into court to collect a kidney. So hospitals had to run every surgery at the very same minute. A two-way swap demanded four operating rooms at once, and a three-way swap demanded six! Worse, hospital lawyers worried swapping organs might count as illegal valuable consideration under federal law. Congress finally cleared that legal cloud in December 2007 with the Charlie Norwood Living Organ Donation Act. Swapping kidneys was officially legal. Now the software needed a way past the operating-room ceiling."
+      ]
+    },
+    {
+      "id": "ch04",
+      "compId": "Ep21Ch04DominoChains",
+      "title": "How One Stranger Broke the Room Limit",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "parts": [
+        "[[BEAT:altruistic_spark_breakthrough]] How do you scale past six simultaneous operating rooms? You break the closed circle wide open. Transplant surgeon Michael Rees joined Alvin Roth and colleagues in a landmark 2009 New England Journal of Medicine paper to test a radical twist: an open-ended altruistic domino chain. Everything starts with one generous stranger who walks into a clinic wanting to donate with no partner attached. [[BEAT:bridge_donor_trust]] Watch how that single spark flips the game theory. Because the stranger gives first, Pair A's patient receives a compatible kidney BEFORE Pair A's partner ever has to donate! That partner becomes a bridge donor who can wait weeks or even months until the algorithm finds the next ideal match across the country. White transport coolers fly between cities on commercial couriers, so donors don't even have to leave their home hospitals. Even if a bridge donor ever drops out later, nobody gives up a kidney and gets left empty-handed. You've already unlocked real transplants, and the chain simply stops there instead of stranding a family who gave first. [[BEAT:chain_124_map]] That first paper tracked one stranger sparking ten transplants across multiple states. Then the dominoes went national. In 2012, the National Kidney Registry's Chain 124 linked strangers coast to coast for 30 transplants, and an even bigger chain soon topped it. One anonymous decision rippled through transplant centers nationwide. [[BEAT:nkr_scale_surge]] Once domino chains caught on, the national clearinghouse took off. Annual paired transplants jumped from under a hundred nationwide to over 1,700 a year at the National Kidney Registry alone. Today, that registry drives over a quarter of all U.S. living kidney donations and has passed 10,000 transplants. Even compatible couples now volunteer to join the pool, because swapping earns their loved one a closer match while adding rare Type O matches for everyone else."
+      ]
+    },
+    {
+      "id": "ch05",
+      "compId": "Ep21Ch05SwapChain3D",
+      "title": "Inside the 3D Matching Clearinghouse",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:deadlock_diorama_3d]] Step onto our studio desk to see why market rules matter more than good intentions. On the left, you can watch incompatible families sit isolated behind a rigid zero-dollar wall. Even when both households want to help, mismatched blood-type blocks lock every direct path shut. Every house holds a healthy donor who gets turned away at the clinic gate. Without a central clearinghouse to link strangers together, your loved one can't rescue you, and both families stay stranded on the waiting list for years. [[BEAT:domino_chain_diorama_3d]] Now drop a single altruistic domino onto the desk on the right. Instead of praying that four or six operating rooms align on the same morning, one open gift tips the first tile, which tips the next hospital hub days later across state lines. Each white courier cooler links one clinic to the next at a strict zero-dollar price. The biology never changed. Only the matching architecture changed."
+      ]
+    },
+    {
+      "id": "ch06",
+      "compId": "Ep21Ch06HiddenFrictions",
+      "title": "Hospital Hoarding & The $57B Receipt",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:hospital_hoarding_game]] Just when kidney chains looked unstoppable, economists caught a sneaky incentive trap inside the hospitals themselves. In 2014, Itai Ashlagi and Alvin Roth published a game-theory audit of multi-hospital clearinghouses. Picture yourself running a major transplant center. When two easy pairs walk through your lobby, it's faster and simpler to swap them in-house, guarantee two quick wins for your own patients, and send only your hardest Type O cases into the national pool. [[BEAT:bonus_point_fix]] Multiply that selfish choice across hundreds of clinics, and the national registry starves! Hard-to-match patients sit trapped because hospitals hoard their easiest pairs. A marketplace works like a public good: if everyone withholds easy trades, the whole pool dries up. So market designers borrowed a trick straight from airline loyalty programs. Registries introduced bonus-point priority credits. When your hospital contributes an easy pair or an altruistic donor into the shared pool, your toughest waiting patients jump to the front of the line. Cooperation suddenly beats hoarding. [[BEAT:medicare_57b_receipt]] Unlocking those stalled swaps doesn't just save lives. It hits a massive federal bill almost nobody talks about. Medicare covers most Americans with permanent kidney failure regardless of age, and its annual tab hit a record $57.1 billion \u2014 five percent of the entire Medicare budget. Keeping one patient on clinic dialysis runs over $111,000 a year. Move that person to a functioning transplant instead, and taxpayers save nearly $70,000 every year in ongoing care! [[BEAT:family_voucher_innovation]] Yet even after fixing blood types, operating rooms, and hospital hoarding, one last barrier stayed locked: time. UCLA surgeon Jeffrey Veale and the National Kidney Registry launched the Family Voucher program to bridge generational gaps. Say you're a healthy grandfather whose young grandson won't need a kidney for fifteen years. By then, you'll be too old to donate. Under the voucher system, you donate today to launch a stranger chain, and your grandson receives a priority claim ticket for the future. In a seven-year UCLA audit, 250 voucher donations triggered 573 transplants and shaved months off registry wait times. Every redeemed voucher matched within about five months."
+      ]
+    },
+    {
+      "id": "ch07",
+      "compId": "Ep21Ch07PriceFreeMarkets",
+      "title": "How Zero-Cash Math Runs the Real World",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:nobel_2012_verdict]] In 2012, Alvin Roth and Lloyd Shapley shared the Nobel Prize in Economics for stable allocations and market design. Their insight flipped how modern economists think about scarcity. Cash prices aren't the only way to coordinate human needs. Whenever money is banned, unfair, or broken, you can still engineer a big, trustworthy clearinghouse that pairs voluntary donors without bottlenecks. [[BEAT:feeding_america_shares]] You see this same playbook far outside hospitals. Take Feeding America, the nation's largest network of food banks. For years, headquarters pushed random surplus truckloads down a strict waiting list. A food bank begging for fresh protein might get stuck with pallets of soda, or refuse the truck and lose its place in line. In 2005, economists helped Feeding America build the Choice System. Instead of real dollars, local food banks received fake currency called shares to bid in daily online auctions for the groceries their neighborhoods actually needed. Economist Canice Prendergast tracked what happened next. Food supply jumped by over 50 million pounds in year one, then grew past 100 million extra pounds over time, without charging hungry families a single cent! [[BEAT:school_residency_spillover]] That same matching math now assigns public high school seats across New York and Boston, pairs new doctors with teaching hospitals, and coordinates organ exchanges from the Netherlands to Canada and Australia. When people can't use cash to coordinate, smart market rules turn deadlocked goodwill into real abundance week after week. Next time someone tells you economics is just Wall Street tickers and dollar signs, remember those white courier coolers linking Type A and Type B families across state lines. Sometimes the most powerful market you'll ever build carries a price tag of zero dollars."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1862 @@
+{
+  "episode": "ep07",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "verticals": [
+    {
+      "id": "teaser1",
+      "compId": "Ep07Teaser1Vertical",
+      "title": "Ireland Closed Its Banks for 6 Months. Pubs Took Over.",
+      "voSrc": "audio/ep07/vertical/ep07_teaser1_vo.mp3",
+      "bgmSrc": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "voDurationSec": 29.594,
+      "durationFrames": 918,
+      "durationSec": 30.6,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.2,
+      "maxBeatSec": 9.13,
+      "beats": [
+        {
+          "id": "b01_hook_close",
+          "role": "hook_close",
+          "startFrame": 0,
+          "endFrame": 264,
+          "durationFrames": 264,
+          "subBeats": [
+            {
+              "id": "b01_hook_close_s01",
+              "startFrame": 0,
+              "durationFrames": 88
+            },
+            {
+              "id": "b01_hook_close_s02",
+              "startFrame": 88,
+              "durationFrames": 88
+            },
+            {
+              "id": "b01_hook_close_s03",
+              "startFrame": 176,
+              "durationFrames": 88
+            }
+          ]
+        },
+        {
+          "id": "b02_pub_takeover",
+          "role": "pub_takeover",
+          "startFrame": 264,
+          "endFrame": 538,
+          "durationFrames": 274,
+          "subBeats": [
+            {
+              "id": "b02_pub_takeover_s01",
+              "startFrame": 0,
+              "durationFrames": 100
+            },
+            {
+              "id": "b02_pub_takeover_s02",
+              "startFrame": 100,
+              "durationFrames": 83
+            },
+            {
+              "id": "b02_pub_takeover_s03",
+              "startFrame": 183,
+              "durationFrames": 91
+            }
+          ]
+        },
+        {
+          "id": "b03_five_billion",
+          "role": "five_billion",
+          "startFrame": 538,
+          "endFrame": 798,
+          "durationFrames": 260,
+          "subBeats": [
+            {
+              "id": "b03_five_billion_s01",
+              "startFrame": 0,
+              "durationFrames": 100
+            },
+            {
+              "id": "b03_five_billion_s02",
+              "startFrame": 100,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_five_billion_s03",
+              "startFrame": 175,
+              "durationFrames": 85
+            }
+          ]
+        },
+        {
+          "id": "b04_cta",
+          "role": "cta",
+          "startFrame": 798,
+          "endFrame": 918,
+          "durationFrames": 120,
+          "subBeats": [
+            {
+              "id": "b04_cta_s01",
+              "startFrame": 0,
+              "durationFrames": 120
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "On",
+          "startSec": 0.0,
+          "endSec": 0.1
+        },
+        {
+          "word": "May",
+          "startSec": 0.1,
+          "endSec": 0.24
+        },
+        {
+          "word": "first,",
+          "startSec": 0.24,
+          "endSec": 0.641
+        },
+        {
+          "word": "nineteen",
+          "startSec": 0.641,
+          "endSec": 1.087
+        },
+        {
+          "word": "seventy,",
+          "startSec": 1.087,
+          "endSec": 1.6
+        },
+        {
+          "word": "Ireland",
+          "startSec": 1.6,
+          "endSec": 1.64
+        },
+        {
+          "word": "locked",
+          "startSec": 1.6,
+          "endSec": 1.96
+        },
+        {
+          "word": "its",
+          "startSec": 1.96,
+          "endSec": 2.18
+        },
+        {
+          "word": "four",
+          "startSec": 2.18,
+          "endSec": 2.46
+        },
+        {
+          "word": "biggest",
+          "startSec": 2.46,
+          "endSec": 2.82
+        },
+        {
+          "word": "clearing",
+          "startSec": 2.82,
+          "endSec": 3.04
+        },
+        {
+          "word": "banks",
+          "startSec": 3.04,
+          "endSec": 3.36
+        },
+        {
+          "word": "for",
+          "startSec": 3.36,
+          "endSec": 3.62
+        },
+        {
+          "word": "two",
+          "startSec": 3.62,
+          "endSec": 3.722
+        },
+        {
+          "word": "hundred",
+          "startSec": 3.722,
+          "endSec": 3.96
+        },
+        {
+          "word": "days",
+          "startSec": 3.96,
+          "endSec": 4.62
+        },
+        {
+          "word": "\u2014",
+          "startSec": 4.62,
+          "endSec": 4.98
+        },
+        {
+          "word": "freezing",
+          "startSec": 4.98,
+          "endSec": 5.14
+        },
+        {
+          "word": "roughly",
+          "startSec": 5.14,
+          "endSec": 5.42
+        },
+        {
+          "word": "eighty-five",
+          "startSec": 5.42,
+          "endSec": 5.961
+        },
+        {
+          "word": "percent",
+          "startSec": 5.961,
+          "endSec": 6.34
+        },
+        {
+          "word": "of",
+          "startSec": 6.34,
+          "endSec": 6.46
+        },
+        {
+          "word": "its",
+          "startSec": 6.46,
+          "endSec": 6.52
+        },
+        {
+          "word": "clearing",
+          "startSec": 6.52,
+          "endSec": 6.72
+        },
+        {
+          "word": "money",
+          "startSec": 6.72,
+          "endSec": 6.94
+        },
+        {
+          "word": "supply",
+          "startSec": 6.94,
+          "endSec": 7.12
+        },
+        {
+          "word": "behind",
+          "startSec": 7.12,
+          "endSec": 7.64
+        },
+        {
+          "word": "brass",
+          "startSec": 7.64,
+          "endSec": 7.9
+        },
+        {
+          "word": "padlocks.",
+          "startSec": 7.9,
+          "endSec": 8.42
+        },
+        {
+          "word": "So",
+          "startSec": 8.8,
+          "endSec": 8.88
+        },
+        {
+          "word": "eleven",
+          "startSec": 8.88,
+          "endSec": 9.231
+        },
+        {
+          "word": "thousand",
+          "startSec": 9.231,
+          "endSec": 9.7
+        },
+        {
+          "word": "neighborhood",
+          "startSec": 9.7,
+          "endSec": 9.94
+        },
+        {
+          "word": "pubs",
+          "startSec": 9.94,
+          "endSec": 10.3
+        },
+        {
+          "word": "and",
+          "startSec": 10.3,
+          "endSec": 10.54
+        },
+        {
+          "word": "twelve",
+          "startSec": 10.54,
+          "endSec": 10.849
+        },
+        {
+          "word": "thousand",
+          "startSec": 10.849,
+          "endSec": 11.26
+        },
+        {
+          "word": "shops",
+          "startSec": 11.26,
+          "endSec": 11.6
+        },
+        {
+          "word": "took",
+          "startSec": 11.6,
+          "endSec": 11.82
+        },
+        {
+          "word": "over.",
+          "startSec": 11.82,
+          "endSec": 12.12
+        },
+        {
+          "word": "Regulars",
+          "startSec": 12.12,
+          "endSec": 12.66
+        },
+        {
+          "word": "slid",
+          "startSec": 12.66,
+          "endSec": 12.88
+        },
+        {
+          "word": "handwritten",
+          "startSec": 12.88,
+          "endSec": 13.24
+        },
+        {
+          "word": "personal",
+          "startSec": 13.24,
+          "endSec": 13.56
+        },
+        {
+          "word": "cheques",
+          "startSec": 13.56,
+          "endSec": 13.92
+        },
+        {
+          "word": "across",
+          "startSec": 13.92,
+          "endSec": 14.24
+        },
+        {
+          "word": "mahogany",
+          "startSec": 14.24,
+          "endSec": 14.7
+        },
+        {
+          "word": "counters,",
+          "startSec": 14.7,
+          "endSec": 14.9
+        },
+        {
+          "word": "and",
+          "startSec": 14.9,
+          "endSec": 15.24
+        },
+        {
+          "word": "publicans",
+          "startSec": 15.24,
+          "endSec": 15.6
+        },
+        {
+          "word": "endorsed",
+          "startSec": 15.6,
+          "endSec": 15.8
+        },
+        {
+          "word": "them",
+          "startSec": 15.8,
+          "endSec": 16.1
+        },
+        {
+          "word": "straight",
+          "startSec": 16.1,
+          "endSec": 16.5
+        },
+        {
+          "word": "back",
+          "startSec": 16.5,
+          "endSec": 16.84
+        },
+        {
+          "word": "into",
+          "startSec": 16.84,
+          "endSec": 16.98
+        },
+        {
+          "word": "circulation.",
+          "startSec": 16.98,
+          "endSec": 17.26
+        },
+        {
+          "word": "By",
+          "startSec": 17.92,
+          "endSec": 18.04
+        },
+        {
+          "word": "November,",
+          "startSec": 18.04,
+          "endSec": 18.16
+        },
+        {
+          "word": "roughly",
+          "startSec": 18.52,
+          "endSec": 18.7
+        },
+        {
+          "word": "five",
+          "startSec": 18.7,
+          "endSec": 19.02
+        },
+        {
+          "word": "billion",
+          "startSec": 19.02,
+          "endSec": 19.36
+        },
+        {
+          "word": "pounds",
+          "startSec": 19.36,
+          "endSec": 19.76
+        },
+        {
+          "word": "in",
+          "startSec": 19.76,
+          "endSec": 19.84
+        },
+        {
+          "word": "uncleared",
+          "startSec": 19.84,
+          "endSec": 20.2
+        },
+        {
+          "word": "cheques",
+          "startSec": 20.2,
+          "endSec": 20.48
+        },
+        {
+          "word": "had",
+          "startSec": 20.48,
+          "endSec": 20.62
+        },
+        {
+          "word": "stacked",
+          "startSec": 20.62,
+          "endSec": 20.8
+        },
+        {
+          "word": "up",
+          "startSec": 20.8,
+          "endSec": 21.04
+        },
+        {
+          "word": "\u2014",
+          "startSec": 21.04,
+          "endSec": 21.28
+        },
+        {
+          "word": "nearly",
+          "startSec": 21.28,
+          "endSec": 21.34
+        },
+        {
+          "word": "three",
+          "startSec": 21.34,
+          "endSec": 21.6
+        },
+        {
+          "word": "times",
+          "startSec": 21.6,
+          "endSec": 21.9
+        },
+        {
+          "word": "Ireland's",
+          "startSec": 21.9,
+          "endSec": 22.38
+        },
+        {
+          "word": "entire",
+          "startSec": 22.38,
+          "endSec": 22.68
+        },
+        {
+          "word": "annual",
+          "startSec": 22.68,
+          "endSec": 23.26
+        },
+        {
+          "word": "GDP.",
+          "startSec": 23.26,
+          "endSec": 23.44
+        },
+        {
+          "word": "Yet",
+          "startSec": 23.94,
+          "endSec": 24.08
+        },
+        {
+          "word": "real",
+          "startSec": 24.08,
+          "endSec": 24.28
+        },
+        {
+          "word": "GDP",
+          "startSec": 24.28,
+          "endSec": 24.52
+        },
+        {
+          "word": "didn't",
+          "startSec": 24.52,
+          "endSec": 25.04
+        },
+        {
+          "word": "collapse.",
+          "startSec": 25.04,
+          "endSec": 25.32
+        },
+        {
+          "word": "It",
+          "startSec": 25.68,
+          "endSec": 25.72
+        },
+        {
+          "word": "grew",
+          "startSec": 25.68,
+          "endSec": 26.0
+        },
+        {
+          "word": "two",
+          "startSec": 26.0,
+          "endSec": 26.072
+        },
+        {
+          "word": "point",
+          "startSec": 26.072,
+          "endSec": 26.193
+        },
+        {
+          "word": "six",
+          "startSec": 26.193,
+          "endSec": 26.265
+        },
+        {
+          "word": "six",
+          "startSec": 26.265,
+          "endSec": 26.337
+        },
+        {
+          "word": "percent.",
+          "startSec": 26.337,
+          "endSec": 26.607
+        },
+        {
+          "word": "Tap",
+          "startSec": 26.607,
+          "endSec": 26.679
+        },
+        {
+          "word": "Related",
+          "startSec": 26.679,
+          "endSec": 26.848
+        },
+        {
+          "word": "Video",
+          "startSec": 26.848,
+          "endSec": 26.968
+        },
+        {
+          "word": "for",
+          "startSec": 26.968,
+          "endSec": 27.041
+        },
+        {
+          "word": "the",
+          "startSec": 27.041,
+          "endSec": 27.113
+        },
+        {
+          "word": "full",
+          "startSec": 27.113,
+          "endSec": 27.209
+        },
+        {
+          "word": "forensic",
+          "startSec": 27.209,
+          "endSec": 27.402
+        },
+        {
+          "word": "breakdown.",
+          "startSec": 27.402,
+          "endSec": 27.72
+        }
+      ],
+      "brollDurationSec": 13.8
+    },
+    {
+      "id": "short1",
+      "compId": "Ep07Short1Vertical",
+      "title": "1 Pub per 190 Adults: How Bartenders Beat Credit Scores",
+      "voSrc": "audio/ep07/vertical/ep07_short1_vo.mp3",
+      "bgmSrc": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "voDurationSec": 32.689,
+      "durationFrames": 1011,
+      "durationSec": 33.7,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.26,
+      "maxBeatSec": 11.97,
+      "beats": [
+        {
+          "id": "b01_hook_density",
+          "role": "hook_density",
+          "startFrame": 0,
+          "endFrame": 317,
+          "durationFrames": 317,
+          "subBeats": [
+            {
+              "id": "b01_hook_density_s01",
+              "startFrame": 0,
+              "durationFrames": 79
+            },
+            {
+              "id": "b01_hook_density_s02",
+              "startFrame": 79,
+              "durationFrames": 79
+            },
+            {
+              "id": "b01_hook_density_s03",
+              "startFrame": 158,
+              "durationFrames": 80
+            },
+            {
+              "id": "b01_hook_density_s04",
+              "startFrame": 238,
+              "durationFrames": 79
+            }
+          ]
+        },
+        {
+          "id": "b02_dempsey_rule",
+          "role": "dempsey_rule",
+          "startFrame": 317,
+          "endFrame": 554,
+          "durationFrames": 237,
+          "subBeats": [
+            {
+              "id": "b02_dempsey_rule_s01",
+              "startFrame": 0,
+              "durationFrames": 79
+            },
+            {
+              "id": "b02_dempsey_rule_s02",
+              "startFrame": 79,
+              "durationFrames": 79
+            },
+            {
+              "id": "b02_dempsey_rule_s03",
+              "startFrame": 158,
+              "durationFrames": 79
+            }
+          ]
+        },
+        {
+          "id": "b03_chain_flip",
+          "role": "chain_flip",
+          "startFrame": 554,
+          "endFrame": 913,
+          "durationFrames": 359,
+          "subBeats": [
+            {
+              "id": "b03_chain_flip_s01",
+              "startFrame": 0,
+              "durationFrames": 96
+            },
+            {
+              "id": "b03_chain_flip_s02",
+              "startFrame": 96,
+              "durationFrames": 105
+            },
+            {
+              "id": "b03_chain_flip_s03",
+              "startFrame": 201,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_chain_flip_s04",
+              "startFrame": 276,
+              "durationFrames": 83
+            }
+          ]
+        },
+        {
+          "id": "b04_close_note",
+          "role": "close_note",
+          "startFrame": 913,
+          "endFrame": 1011,
+          "durationFrames": 98,
+          "subBeats": [
+            {
+              "id": "b04_close_note_s01",
+              "startFrame": 0,
+              "durationFrames": 98
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "In",
+          "startSec": 0.0,
+          "endSec": 0.06
+        },
+        {
+          "word": "nineteen",
+          "startSec": 0.06,
+          "endSec": 0.413
+        },
+        {
+          "word": "seventy,",
+          "startSec": 0.413,
+          "endSec": 0.82
+        },
+        {
+          "word": "Ireland",
+          "startSec": 0.82,
+          "endSec": 0.96
+        },
+        {
+          "word": "had",
+          "startSec": 0.96,
+          "endSec": 1.28
+        },
+        {
+          "word": "one",
+          "startSec": 1.28,
+          "endSec": 1.56
+        },
+        {
+          "word": "pub",
+          "startSec": 1.56,
+          "endSec": 1.8
+        },
+        {
+          "word": "for",
+          "startSec": 1.8,
+          "endSec": 2.04
+        },
+        {
+          "word": "every",
+          "startSec": 2.04,
+          "endSec": 2.2
+        },
+        {
+          "word": "one",
+          "startSec": 2.2,
+          "endSec": 2.271
+        },
+        {
+          "word": "hundred",
+          "startSec": 2.271,
+          "endSec": 2.438
+        },
+        {
+          "word": "ninety",
+          "startSec": 2.438,
+          "endSec": 2.58
+        },
+        {
+          "word": "adults",
+          "startSec": 2.58,
+          "endSec": 3.5
+        },
+        {
+          "word": "\u2014",
+          "startSec": 3.5,
+          "endSec": 3.74
+        },
+        {
+          "word": "instantly",
+          "startSec": 3.74,
+          "endSec": 4.08
+        },
+        {
+          "word": "turning",
+          "startSec": 4.08,
+          "endSec": 4.4
+        },
+        {
+          "word": "eleven",
+          "startSec": 4.4,
+          "endSec": 4.794
+        },
+        {
+          "word": "thousand",
+          "startSec": 4.794,
+          "endSec": 5.32
+        },
+        {
+          "word": "local",
+          "startSec": 5.32,
+          "endSec": 5.64
+        },
+        {
+          "word": "bartenders",
+          "startSec": 5.64,
+          "endSec": 6.16
+        },
+        {
+          "word": "into",
+          "startSec": 6.16,
+          "endSec": 6.54
+        },
+        {
+          "word": "amateur",
+          "startSec": 6.54,
+          "endSec": 6.92
+        },
+        {
+          "word": "bankers",
+          "startSec": 6.92,
+          "endSec": 7.26
+        },
+        {
+          "word": "when",
+          "startSec": 7.26,
+          "endSec": 7.66
+        },
+        {
+          "word": "every",
+          "startSec": 7.66,
+          "endSec": 7.82
+        },
+        {
+          "word": "major",
+          "startSec": 7.82,
+          "endSec": 8.2
+        },
+        {
+          "word": "clearing",
+          "startSec": 8.2,
+          "endSec": 8.38
+        },
+        {
+          "word": "bank",
+          "startSec": 8.38,
+          "endSec": 8.68
+        },
+        {
+          "word": "went",
+          "startSec": 8.68,
+          "endSec": 8.84
+        },
+        {
+          "word": "on",
+          "startSec": 8.84,
+          "endSec": 8.94
+        },
+        {
+          "word": "strike",
+          "startSec": 8.94,
+          "endSec": 9.1
+        },
+        {
+          "word": "for",
+          "startSec": 9.1,
+          "endSec": 9.36
+        },
+        {
+          "word": "six",
+          "startSec": 9.36,
+          "endSec": 9.66
+        },
+        {
+          "word": "months.",
+          "startSec": 9.66,
+          "endSec": 10.1
+        },
+        {
+          "word": "One",
+          "startSec": 10.56,
+          "endSec": 10.66
+        },
+        {
+          "word": "Dublin-area",
+          "startSec": 10.66,
+          "endSec": 11.185
+        },
+        {
+          "word": "publican,",
+          "startSec": 11.185,
+          "endSec": 11.72
+        },
+        {
+          "word": "John",
+          "startSec": 11.72,
+          "endSec": 11.92
+        },
+        {
+          "word": "Dempsey,",
+          "startSec": 11.92,
+          "endSec": 12.24
+        },
+        {
+          "word": "explained",
+          "startSec": 12.24,
+          "endSec": 12.68
+        },
+        {
+          "word": "his",
+          "startSec": 12.68,
+          "endSec": 12.96
+        },
+        {
+          "word": "entire",
+          "startSec": 12.96,
+          "endSec": 13.22
+        },
+        {
+          "word": "credit-risk",
+          "startSec": 13.22,
+          "endSec": 13.94
+        },
+        {
+          "word": "model",
+          "startSec": 13.94,
+          "endSec": 14.16
+        },
+        {
+          "word": "in",
+          "startSec": 14.16,
+          "endSec": 14.34
+        },
+        {
+          "word": "one",
+          "startSec": 14.34,
+          "endSec": 14.54
+        },
+        {
+          "word": "unforgettable",
+          "startSec": 14.54,
+          "endSec": 14.98
+        },
+        {
+          "word": "line:",
+          "startSec": 14.98,
+          "endSec": 15.5
+        },
+        {
+          "word": "I",
+          "startSec": 15.5,
+          "endSec": 15.633
+        },
+        {
+          "word": "deal",
+          "startSec": 15.633,
+          "endSec": 15.9
+        },
+        {
+          "word": "only",
+          "startSec": 15.9,
+          "endSec": 16.26
+        },
+        {
+          "word": "with",
+          "startSec": 16.26,
+          "endSec": 16.44
+        },
+        {
+          "word": "my",
+          "startSec": 16.44,
+          "endSec": 16.56
+        },
+        {
+          "word": "regulars.",
+          "startSec": 16.56,
+          "endSec": 16.82
+        },
+        {
+          "word": "I",
+          "startSec": 17.2,
+          "endSec": 17.24
+        },
+        {
+          "word": "refuse",
+          "startSec": 17.24,
+          "endSec": 17.48
+        },
+        {
+          "word": "strangers.",
+          "startSec": 17.48,
+          "endSec": 17.88
+        },
+        {
+          "word": "A",
+          "startSec": 18.48,
+          "endSec": 18.52
+        },
+        {
+          "word": "worker",
+          "startSec": 18.5,
+          "endSec": 18.62
+        },
+        {
+          "word": "handed",
+          "startSec": 18.62,
+          "endSec": 18.92
+        },
+        {
+          "word": "over",
+          "startSec": 18.92,
+          "endSec": 19.16
+        },
+        {
+          "word": "a",
+          "startSec": 19.16,
+          "endSec": 19.28
+        },
+        {
+          "word": "handwritten",
+          "startSec": 19.28,
+          "endSec": 19.861
+        },
+        {
+          "word": "forty-five-pound",
+          "startSec": 19.861,
+          "endSec": 20.6
+        },
+        {
+          "word": "personal",
+          "startSec": 20.6,
+          "endSec": 21.04
+        },
+        {
+          "word": "cheque.",
+          "startSec": 21.04,
+          "endSec": 21.66
+        },
+        {
+          "word": "The",
+          "startSec": 21.66,
+          "endSec": 21.72
+        },
+        {
+          "word": "publican",
+          "startSec": 21.72,
+          "endSec": 22.08
+        },
+        {
+          "word": "flipped",
+          "startSec": 22.08,
+          "endSec": 22.32
+        },
+        {
+          "word": "it",
+          "startSec": 22.32,
+          "endSec": 22.54
+        },
+        {
+          "word": "over,",
+          "startSec": 22.54,
+          "endSec": 22.76
+        },
+        {
+          "word": "signed",
+          "startSec": 22.9,
+          "endSec": 23.1
+        },
+        {
+          "word": "the",
+          "startSec": 23.1,
+          "endSec": 23.3
+        },
+        {
+          "word": "back,",
+          "startSec": 23.3,
+          "endSec": 23.46
+        },
+        {
+          "word": "and",
+          "startSec": 23.72,
+          "endSec": 23.8
+        },
+        {
+          "word": "passed",
+          "startSec": 23.8,
+          "endSec": 23.98
+        },
+        {
+          "word": "it",
+          "startSec": 23.98,
+          "endSec": 24.16
+        },
+        {
+          "word": "to",
+          "startSec": 24.16,
+          "endSec": 24.24
+        },
+        {
+          "word": "a",
+          "startSec": 24.24,
+          "endSec": 24.32
+        },
+        {
+          "word": "brewery",
+          "startSec": 24.32,
+          "endSec": 24.6
+        },
+        {
+          "word": "supplier,",
+          "startSec": 24.6,
+          "endSec": 25.16
+        },
+        {
+          "word": "who",
+          "startSec": 25.16,
+          "endSec": 25.7
+        },
+        {
+          "word": "signed",
+          "startSec": 25.7,
+          "endSec": 25.86
+        },
+        {
+          "word": "again",
+          "startSec": 25.86,
+          "endSec": 26.26
+        },
+        {
+          "word": "to",
+          "startSec": 26.26,
+          "endSec": 26.5
+        },
+        {
+          "word": "pay",
+          "startSec": 26.5,
+          "endSec": 26.64
+        },
+        {
+          "word": "a",
+          "startSec": 26.64,
+          "endSec": 26.74
+        },
+        {
+          "word": "farmer.",
+          "startSec": 26.74,
+          "endSec": 27.02
+        },
+        {
+          "word": "Every",
+          "startSec": 27.34,
+          "endSec": 27.52
+        },
+        {
+          "word": "signature",
+          "startSec": 27.52,
+          "endSec": 27.96
+        },
+        {
+          "word": "stacked",
+          "startSec": 27.96,
+          "endSec": 28.22
+        },
+        {
+          "word": "pure",
+          "startSec": 28.22,
+          "endSec": 28.6
+        },
+        {
+          "word": "local",
+          "startSec": 28.6,
+          "endSec": 29.14
+        },
+        {
+          "word": "trust",
+          "startSec": 29.14,
+          "endSec": 29.38
+        },
+        {
+          "word": "onto",
+          "startSec": 29.38,
+          "endSec": 29.82
+        },
+        {
+          "word": "paper.",
+          "startSec": 29.82,
+          "endSec": 30.1
+        },
+        {
+          "word": "Follow",
+          "startSec": 30.42,
+          "endSec": 30.62
+        },
+        {
+          "word": "for",
+          "startSec": 30.62,
+          "endSec": 30.8
+        },
+        {
+          "word": "wild",
+          "startSec": 30.8,
+          "endSec": 31.0
+        },
+        {
+          "word": "money",
+          "startSec": 31.0,
+          "endSec": 31.24
+        },
+        {
+          "word": "history",
+          "startSec": 31.24,
+          "endSec": 31.66
+        },
+        {
+          "word": "explained",
+          "startSec": 31.66,
+          "endSec": 32.0
+        },
+        {
+          "word": "clearly.",
+          "startSec": 32.0,
+          "endSec": 32.34
+        }
+      ],
+      "brollDurationSec": 15.63
+    },
+    {
+      "id": "short2",
+      "compId": "Ep07Short2Vertical",
+      "title": "Why Ireland's 1970 Pub Banking Trick Would Fail Today",
+      "voSrc": "audio/ep07/vertical/ep07_short2_vo.mp3",
+      "bgmSrc": "audio/nbe_grooves/bgm_groove_float.mp3",
+      "voDurationSec": 31.095,
+      "durationFrames": 963,
+      "durationSec": 32.1,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.22,
+      "maxBeatSec": 13.5,
+      "beats": [
+        {
+          "id": "b01_hook_myth",
+          "role": "hook_myth",
+          "startFrame": 0,
+          "endFrame": 188,
+          "durationFrames": 188,
+          "subBeats": [
+            {
+              "id": "b01_hook_myth_s01",
+              "startFrame": 0,
+              "durationFrames": 94
+            },
+            {
+              "id": "b01_hook_myth_s02",
+              "startFrame": 94,
+              "durationFrames": 94
+            }
+          ]
+        },
+        {
+          "id": "b02_real_bill",
+          "role": "real_bill",
+          "startFrame": 188,
+          "endFrame": 593,
+          "durationFrames": 405,
+          "subBeats": [
+            {
+              "id": "b02_real_bill_s01",
+              "startFrame": 0,
+              "durationFrames": 81
+            },
+            {
+              "id": "b02_real_bill_s02",
+              "startFrame": 81,
+              "durationFrames": 85
+            },
+            {
+              "id": "b02_real_bill_s03",
+              "startFrame": 166,
+              "durationFrames": 77
+            },
+            {
+              "id": "b02_real_bill_s04",
+              "startFrame": 243,
+              "durationFrames": 81
+            },
+            {
+              "id": "b02_real_bill_s05",
+              "startFrame": 324,
+              "durationFrames": 81
+            }
+          ]
+        },
+        {
+          "id": "b03_banner_twist",
+          "role": "banner_twist",
+          "startFrame": 593,
+          "endFrame": 805,
+          "durationFrames": 212,
+          "subBeats": [
+            {
+              "id": "b03_banner_twist_s01",
+              "startFrame": 0,
+              "durationFrames": 114
+            },
+            {
+              "id": "b03_banner_twist_s02",
+              "startFrame": 114,
+              "durationFrames": 98
+            }
+          ]
+        },
+        {
+          "id": "b04_kicker",
+          "role": "kicker",
+          "startFrame": 805,
+          "endFrame": 963,
+          "durationFrames": 158,
+          "subBeats": [
+            {
+              "id": "b04_kicker_s01",
+              "startFrame": 0,
+              "durationFrames": 79
+            },
+            {
+              "id": "b04_kicker_s02",
+              "startFrame": 79,
+              "durationFrames": 79
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Everybody",
+          "startSec": 0.0,
+          "endSec": 0.2
+        },
+        {
+          "word": "loves",
+          "startSec": 0.2,
+          "endSec": 0.56
+        },
+        {
+          "word": "the",
+          "startSec": 0.56,
+          "endSec": 0.76
+        },
+        {
+          "word": "internet",
+          "startSec": 0.76,
+          "endSec": 0.92
+        },
+        {
+          "word": "legend",
+          "startSec": 0.92,
+          "endSec": 1.32
+        },
+        {
+          "word": "of",
+          "startSec": 1.32,
+          "endSec": 1.52
+        },
+        {
+          "word": "Ireland",
+          "startSec": 1.52,
+          "endSec": 1.82
+        },
+        {
+          "word": "running",
+          "startSec": 1.82,
+          "endSec": 2.3
+        },
+        {
+          "word": "without",
+          "startSec": 2.3,
+          "endSec": 2.58
+        },
+        {
+          "word": "banks",
+          "startSec": 2.58,
+          "endSec": 2.84
+        },
+        {
+          "word": "in",
+          "startSec": 2.84,
+          "endSec": 3.0
+        },
+        {
+          "word": "nineteen",
+          "startSec": 3.0,
+          "endSec": 3.383
+        },
+        {
+          "word": "seventy",
+          "startSec": 3.383,
+          "endSec": 3.719
+        },
+        {
+          "word": "\u2014",
+          "startSec": 3.719,
+          "endSec": 3.92
+        },
+        {
+          "word": "until",
+          "startSec": 3.92,
+          "endSec": 4.22
+        },
+        {
+          "word": "you",
+          "startSec": 4.22,
+          "endSec": 4.48
+        },
+        {
+          "word": "check",
+          "startSec": 4.48,
+          "endSec": 4.66
+        },
+        {
+          "word": "the",
+          "startSec": 4.66,
+          "endSec": 4.8
+        },
+        {
+          "word": "Central",
+          "startSec": 4.8,
+          "endSec": 4.98
+        },
+        {
+          "word": "Bank",
+          "startSec": 4.98,
+          "endSec": 5.24
+        },
+        {
+          "word": "of",
+          "startSec": 5.24,
+          "endSec": 5.34
+        },
+        {
+          "word": "Ireland's",
+          "startSec": 5.34,
+          "endSec": 5.9
+        },
+        {
+          "word": "hidden",
+          "startSec": 5.9,
+          "endSec": 5.98
+        },
+        {
+          "word": "bill.",
+          "startSec": 5.98,
+          "endSec": 6.26
+        },
+        {
+          "word": "Sixty",
+          "startSec": 6.26,
+          "endSec": 6.693
+        },
+        {
+          "word": "percent",
+          "startSec": 6.693,
+          "endSec": 7.3
+        },
+        {
+          "word": "of",
+          "startSec": 7.3,
+          "endSec": 7.44
+        },
+        {
+          "word": "surveyed",
+          "startSec": 7.44,
+          "endSec": 7.66
+        },
+        {
+          "word": "firms",
+          "startSec": 7.66,
+          "endSec": 8.0
+        },
+        {
+          "word": "had",
+          "startSec": 8.0,
+          "endSec": 8.26
+        },
+        {
+          "word": "to",
+          "startSec": 8.26,
+          "endSec": 8.36
+        },
+        {
+          "word": "pull",
+          "startSec": 8.36,
+          "endSec": 8.5
+        },
+        {
+          "word": "workers",
+          "startSec": 8.5,
+          "endSec": 8.72
+        },
+        {
+          "word": "off",
+          "startSec": 8.72,
+          "endSec": 8.94
+        },
+        {
+          "word": "real",
+          "startSec": 8.94,
+          "endSec": 9.18
+        },
+        {
+          "word": "jobs",
+          "startSec": 9.18,
+          "endSec": 9.56
+        },
+        {
+          "word": "just",
+          "startSec": 9.56,
+          "endSec": 9.94
+        },
+        {
+          "word": "to",
+          "startSec": 9.94,
+          "endSec": 10.08
+        },
+        {
+          "word": "chase",
+          "startSec": 10.08,
+          "endSec": 10.36
+        },
+        {
+          "word": "cash",
+          "startSec": 10.36,
+          "endSec": 10.72
+        },
+        {
+          "word": "and",
+          "startSec": 10.72,
+          "endSec": 10.9
+        },
+        {
+          "word": "track",
+          "startSec": 10.9,
+          "endSec": 11.1
+        },
+        {
+          "word": "IOUs.",
+          "startSec": 11.1,
+          "endSec": 11.8
+        },
+        {
+          "word": "Irish",
+          "startSec": 12.06,
+          "endSec": 12.14
+        },
+        {
+          "word": "stock",
+          "startSec": 12.14,
+          "endSec": 12.42
+        },
+        {
+          "word": "market",
+          "startSec": 12.42,
+          "endSec": 12.68
+        },
+        {
+          "word": "trading",
+          "startSec": 12.68,
+          "endSec": 12.94
+        },
+        {
+          "word": "dropped",
+          "startSec": 12.94,
+          "endSec": 13.22
+        },
+        {
+          "word": "one-third,",
+          "startSec": 13.22,
+          "endSec": 14.28
+        },
+        {
+          "word": "property",
+          "startSec": 14.28,
+          "endSec": 14.36
+        },
+        {
+          "word": "deeds",
+          "startSec": 14.36,
+          "endSec": 14.68
+        },
+        {
+          "word": "stayed",
+          "startSec": 14.68,
+          "endSec": 14.98
+        },
+        {
+          "word": "physically",
+          "startSec": 14.98,
+          "endSec": 15.3
+        },
+        {
+          "word": "trapped",
+          "startSec": 15.3,
+          "endSec": 15.72
+        },
+        {
+          "word": "in",
+          "startSec": 15.72,
+          "endSec": 15.9
+        },
+        {
+          "word": "locked",
+          "startSec": 15.9,
+          "endSec": 16.04
+        },
+        {
+          "word": "vaults,",
+          "startSec": 16.04,
+          "endSec": 16.72
+        },
+        {
+          "word": "and",
+          "startSec": 16.72,
+          "endSec": 16.78
+        },
+        {
+          "word": "police",
+          "startSec": 16.78,
+          "endSec": 17.0
+        },
+        {
+          "word": "later",
+          "startSec": 17.0,
+          "endSec": 17.3
+        },
+        {
+          "word": "investigated",
+          "startSec": 17.3,
+          "endSec": 17.76
+        },
+        {
+          "word": "seven",
+          "startSec": 17.76,
+          "endSec": 17.895
+        },
+        {
+          "word": "hundred",
+          "startSec": 17.895,
+          "endSec": 18.085
+        },
+        {
+          "word": "fifty",
+          "startSec": 18.085,
+          "endSec": 18.22
+        },
+        {
+          "word": "fraud",
+          "startSec": 18.22,
+          "endSec": 19.08
+        },
+        {
+          "word": "cases.",
+          "startSec": 19.08,
+          "endSec": 19.4
+        },
+        {
+          "word": "When",
+          "startSec": 19.76,
+          "endSec": 19.86
+        },
+        {
+          "word": "Irish",
+          "startSec": 19.86,
+          "endSec": 20.02
+        },
+        {
+          "word": "banks",
+          "startSec": 20.02,
+          "endSec": 20.24
+        },
+        {
+          "word": "struck",
+          "startSec": 20.24,
+          "endSec": 20.46
+        },
+        {
+          "word": "again",
+          "startSec": 20.46,
+          "endSec": 20.84
+        },
+        {
+          "word": "in",
+          "startSec": 20.84,
+          "endSec": 21.0
+        },
+        {
+          "word": "nineteen",
+          "startSec": 21.0,
+          "endSec": 21.451
+        },
+        {
+          "word": "seventy-six,",
+          "startSec": 21.451,
+          "endSec": 22.14
+        },
+        {
+          "word": "one",
+          "startSec": 22.14,
+          "endSec": 22.26
+        },
+        {
+          "word": "fed-up",
+          "startSec": 22.26,
+          "endSec": 22.535
+        },
+        {
+          "word": "pub",
+          "startSec": 22.535,
+          "endSec": 22.7
+        },
+        {
+          "word": "hung",
+          "startSec": 22.7,
+          "endSec": 22.88
+        },
+        {
+          "word": "a",
+          "startSec": 22.88,
+          "endSec": 23.0
+        },
+        {
+          "word": "blunt",
+          "startSec": 23.0,
+          "endSec": 23.2
+        },
+        {
+          "word": "sign:",
+          "startSec": 23.2,
+          "endSec": 23.56
+        },
+        {
+          "word": "When",
+          "startSec": 23.88,
+          "endSec": 23.92
+        },
+        {
+          "word": "the",
+          "startSec": 23.9,
+          "endSec": 24.0
+        },
+        {
+          "word": "banks",
+          "startSec": 24.0,
+          "endSec": 24.2
+        },
+        {
+          "word": "start",
+          "startSec": 24.2,
+          "endSec": 24.42
+        },
+        {
+          "word": "serving",
+          "startSec": 24.42,
+          "endSec": 24.72
+        },
+        {
+          "word": "booze,",
+          "startSec": 24.72,
+          "endSec": 24.92
+        },
+        {
+          "word": "we",
+          "startSec": 25.3,
+          "endSec": 25.36
+        },
+        {
+          "word": "will",
+          "startSec": 25.36,
+          "endSec": 25.54
+        },
+        {
+          "word": "start",
+          "startSec": 25.54,
+          "endSec": 25.7
+        },
+        {
+          "word": "cashing",
+          "startSec": 25.7,
+          "endSec": 26.04
+        },
+        {
+          "word": "cheques.",
+          "startSec": 26.04,
+          "endSec": 26.84
+        },
+        {
+          "word": "Historical",
+          "startSec": 26.84,
+          "endSec": 26.88
+        },
+        {
+          "word": "analysis",
+          "startSec": 26.86,
+          "endSec": 27.14
+        },
+        {
+          "word": "only,",
+          "startSec": 27.14,
+          "endSec": 27.62
+        },
+        {
+          "word": "not",
+          "startSec": 27.82,
+          "endSec": 27.94
+        },
+        {
+          "word": "financial",
+          "startSec": 27.94,
+          "endSec": 28.1
+        },
+        {
+          "word": "advice.",
+          "startSec": 28.1,
+          "endSec": 28.46
+        },
+        {
+          "word": "Real",
+          "startSec": 28.46,
+          "endSec": 29.0
+        },
+        {
+          "word": "money",
+          "startSec": 29.0,
+          "endSec": 29.2
+        },
+        {
+          "word": "only",
+          "startSec": 29.2,
+          "endSec": 29.6
+        },
+        {
+          "word": "works",
+          "startSec": 29.6,
+          "endSec": 29.9
+        },
+        {
+          "word": "when",
+          "startSec": 29.9,
+          "endSec": 30.08
+        },
+        {
+          "word": "people",
+          "startSec": 30.08,
+          "endSec": 30.24
+        },
+        {
+          "word": "trust",
+          "startSec": 30.24,
+          "endSec": 30.5
+        },
+        {
+          "word": "settlement.",
+          "startSec": 30.5,
+          "endSec": 30.78
+        }
+      ],
+      "brollDurationSec": 13.4
+    }
+  ]
+}

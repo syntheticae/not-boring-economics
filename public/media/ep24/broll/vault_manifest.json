@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep24",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep24",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep24",
+  "assetName": "ep24_broll_vault.tar.gz",
+  "archiveBytes": 38204780,
+  "archiveSha256": "96fb58a84bc4b5a45afc579e0db124b4eb92a9066d55fb7876cfe1f31de0858e",
+  "rawTotalBytes": 38219415,
+  "clipCount": 16,
+  "archivedUtc": "2026-12-29T01:16:28Z",
+  "restoreCommand": "py scripts/archive_episode_media.py restore --episode ep24",
+  "files": [
+    {
+      "name": "broll_01_onion_slice.mp4",
+      "bytes": 1499031,
+      "sha256": "ab4c202ddc341095409c812163f9cd6e31e9136d5c1dc12f4f60d7cefc96a0f2"
+    },
+    {
+      "name": "broll_02_farm_crate.mp4",
+      "bytes": 1028940,
+      "sha256": "ac433ac42f6d12d442ffc8155a48924210c532395d1a190bc27567ae435c4c23"
+    },
+    {
+      "name": "broll_03_chicago_skyline.mp4",
+      "bytes": 3386776,
+      "sha256": "67a01b482a928fe3a8fee0ddd2e930a2898e51f343b196160f7c160888a895d5"
+    },
+    {
+      "name": "broll_04_harvest_crates.mp4",
+      "bytes": 3181981,
+      "sha256": "9ff7974eca6fd528c5365a484dd26af94e6b74d5a739d2c8799fec7dadd98d2b"
+    },
+    {
+      "name": "broll_05_freight_farm.mp4",
+      "bytes": 1842099,
+      "sha256": "6d76953ed9a212399b525e2469259ab34fce65f834285dde5f4b7bc2df67bc7d"
+    },
+    {
+      "name": "broll_06_winter_train.mp4",
+      "bytes": 2214399,
+      "sha256": "dfe8d9d336513574861588e21c41471e8dbe8196053495844575ed9a3fbae99d"
+    },
+    {
+      "name": "broll_07_freight_curve.mp4",
+      "bytes": 2361370,
+      "sha256": "c26bc37cc980c50b3ee682f4c7c95e68244c0338c2cd57af3cb065efbe0e93ca"
+    },
+    {
+      "name": "broll_08_trading_desk.mp4",
+      "bytes": 723861,
+      "sha256": "289058e162040b3562e6d867f7eeb4259eafccc6c47f0c736110a3dd7fca66fb"
+    },
+    {
+      "name": "broll_09_dollar_count.mp4",
+      "bytes": 1596214,
+      "sha256": "2526fc2ece9c8f9bacdeb9e69a1ab1bb0f9d63aed7dc00fb6a4d04c4f951a9bd"
+    },
+    {
+      "name": "broll_10_capitol_dc.mp4",
+      "bytes": 3638510,
+      "sha256": "b272afbe35f6ab304fe9d6a037c3c53629c8083ebc4b668ccc8045b9bcc3804e"
+    },
+    {
+      "name": "broll_11_courthouse.mp4",
+      "bytes": 1220699,
+      "sha256": "054ca4693625b50a309b75e7e730d538710e5c78c1214f1edd9fdf4e344f4783"
+    },
+    {
+      "name": "broll_12_tractor_field.mp4",
+      "bytes": 3442641,
+      "sha256": "2755659de826d757d3d2a92ce95d896aba7fbdce36b7a4e4ab84f6001b001983"
+    },
+    {
+      "name": "broll_13_harvester.mp4",
+      "bytes": 4378561,
+      "sha256": "ba5189647055834a2819ae968a995d6d2a830079127b1ec463220031831189fa"
+    },
+    {
+      "name": "broll_14_highway_truck.mp4",
+      "bytes": 4202061,
+      "sha256": "7818ecedc530be5d4322f0cfdee5e5de9ff7727d6ff60549d702e012ce998d53"
+    },
+    {
+      "name": "broll_15_popcorn_cinema.mp4",
+      "bytes": 1623978,
+      "sha256": "f0b3ca202d78a81fe9525259093e84022c73e2ff2fbbce853e9a9d1862b318d0"
+    },
+    {
+      "name": "broll_16_onion_chop.mp4",
+      "bytes": 1878294,
+      "sha256": "39e6fce44b240de9a2333fceb0adf793835f99ba45d303e741202d861c4b4a23"
+    }
+  ]
+}

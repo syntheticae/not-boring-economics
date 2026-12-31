@@ -1,0 +1,1673 @@
+{
+  "episode": "ep17",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep17Short1Vertical",
+      "title": "Why That 25% Tip Screen Is Sold at a $220M Loss",
+      "voSrc": "audio/ep17/vertical/ep17_short1_vo.mp3",
+      "bgmSrc": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "voDurationSec": 44.761,
+      "durationFrames": 1373,
+      "durationSec": 45.767,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.46,
+      "maxBeatSec": 17.53,
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 414,
+          "durationFrames": 414,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 83
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 83,
+              "durationFrames": 93
+            },
+            {
+              "id": "b01_hook_s03",
+              "startFrame": 176,
+              "durationFrames": 75
+            },
+            {
+              "id": "b01_hook_s04",
+              "startFrame": 251,
+              "durationFrames": 80
+            },
+            {
+              "id": "b01_hook_s05",
+              "startFrame": 331,
+              "durationFrames": 83
+            }
+          ]
+        },
+        {
+          "id": "b02_hardware_bait",
+          "role": "hardware_bait",
+          "startFrame": 414,
+          "endFrame": 940,
+          "durationFrames": 526,
+          "subBeats": [
+            {
+              "id": "b02_hardware_bait_s01",
+              "startFrame": 0,
+              "durationFrames": 118
+            },
+            {
+              "id": "b02_hardware_bait_s02",
+              "startFrame": 118,
+              "durationFrames": 78
+            },
+            {
+              "id": "b02_hardware_bait_s03",
+              "startFrame": 196,
+              "durationFrames": 93
+            },
+            {
+              "id": "b02_hardware_bait_s04",
+              "startFrame": 289,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_hardware_bait_s05",
+              "startFrame": 364,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_hardware_bait_s06",
+              "startFrame": 439,
+              "durationFrames": 87
+            }
+          ]
+        },
+        {
+          "id": "b03_swipe_toll",
+          "role": "swipe_toll",
+          "startFrame": 940,
+          "endFrame": 1373,
+          "durationFrames": 433,
+          "subBeats": [
+            {
+              "id": "b03_swipe_toll_s01",
+              "startFrame": 0,
+              "durationFrames": 87
+            },
+            {
+              "id": "b03_swipe_toll_s02",
+              "startFrame": 87,
+              "durationFrames": 86
+            },
+            {
+              "id": "b03_swipe_toll_s03",
+              "startFrame": 173,
+              "durationFrames": 87
+            },
+            {
+              "id": "b03_swipe_toll_s04",
+              "startFrame": 260,
+              "durationFrames": 86
+            },
+            {
+              "id": "b03_swipe_toll_s05",
+              "startFrame": 346,
+              "durationFrames": 87
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Why",
+          "startSec": 0.0,
+          "endSec": 0.14
+        },
+        {
+          "word": "does",
+          "startSec": 0.14,
+          "endSec": 0.24
+        },
+        {
+          "word": "a",
+          "startSec": 0.24,
+          "endSec": 0.34
+        },
+        {
+          "word": "tech",
+          "startSec": 0.34,
+          "endSec": 0.48
+        },
+        {
+          "word": "company",
+          "startSec": 0.48,
+          "endSec": 0.8
+        },
+        {
+          "word": "lose",
+          "startSec": 0.8,
+          "endSec": 1.06
+        },
+        {
+          "word": "two",
+          "startSec": 1.06,
+          "endSec": 1.143
+        },
+        {
+          "word": "hundred",
+          "startSec": 1.143,
+          "endSec": 1.335
+        },
+        {
+          "word": "twenty",
+          "startSec": 1.335,
+          "endSec": 1.5
+        },
+        {
+          "word": "million",
+          "startSec": 1.5,
+          "endSec": 2.28
+        },
+        {
+          "word": "dollars",
+          "startSec": 2.28,
+          "endSec": 2.44
+        },
+        {
+          "word": "a",
+          "startSec": 2.28,
+          "endSec": 2.86
+        },
+        {
+          "word": "year",
+          "startSec": 2.86,
+          "endSec": 3.0
+        },
+        {
+          "word": "selling",
+          "startSec": 3.0,
+          "endSec": 3.26
+        },
+        {
+          "word": "coffee",
+          "startSec": 3.26,
+          "endSec": 3.5
+        },
+        {
+          "word": "shops",
+          "startSec": 3.5,
+          "endSec": 3.88
+        },
+        {
+          "word": "that",
+          "startSec": 3.88,
+          "endSec": 4.08
+        },
+        {
+          "word": "awkward",
+          "startSec": 4.08,
+          "endSec": 4.46
+        },
+        {
+          "word": "twenty-five",
+          "startSec": 4.46,
+          "endSec": 5.048
+        },
+        {
+          "word": "percent",
+          "startSec": 5.048,
+          "endSec": 5.46
+        },
+        {
+          "word": "tip",
+          "startSec": 5.46,
+          "endSec": 5.66
+        },
+        {
+          "word": "screen?",
+          "startSec": 5.66,
+          "endSec": 5.88
+        },
+        {
+          "word": "Behind",
+          "startSec": 6.36,
+          "endSec": 6.62
+        },
+        {
+          "word": "one",
+          "startSec": 6.62,
+          "endSec": 6.86
+        },
+        {
+          "word": "in",
+          "startSec": 6.86,
+          "endSec": 6.98
+        },
+        {
+          "word": "every",
+          "startSec": 6.98,
+          "endSec": 7.14
+        },
+        {
+          "word": "five",
+          "startSec": 7.14,
+          "endSec": 7.46
+        },
+        {
+          "word": "restaurants",
+          "startSec": 7.46,
+          "endSec": 7.76
+        },
+        {
+          "word": "in",
+          "startSec": 7.76,
+          "endSec": 8.02
+        },
+        {
+          "word": "America",
+          "startSec": 8.02,
+          "endSec": 8.28
+        },
+        {
+          "word": "sits",
+          "startSec": 8.28,
+          "endSec": 8.64
+        },
+        {
+          "word": "a",
+          "startSec": 8.64,
+          "endSec": 8.78
+        },
+        {
+          "word": "company",
+          "startSec": 8.78,
+          "endSec": 8.98
+        },
+        {
+          "word": "called",
+          "startSec": 8.98,
+          "endSec": 9.3
+        },
+        {
+          "word": "Toast,",
+          "startSec": 9.3,
+          "endSec": 9.58
+        },
+        {
+          "word": "and",
+          "startSec": 10.0,
+          "endSec": 10.14
+        },
+        {
+          "word": "its",
+          "startSec": 10.14,
+          "endSec": 10.26
+        },
+        {
+          "word": "SEC",
+          "startSec": 10.26,
+          "endSec": 10.54
+        },
+        {
+          "word": "Form",
+          "startSec": 10.54,
+          "endSec": 10.94
+        },
+        {
+          "word": "10-K",
+          "startSec": 10.94,
+          "endSec": 11.4
+        },
+        {
+          "word": "reveals",
+          "startSec": 11.4,
+          "endSec": 11.7
+        },
+        {
+          "word": "a",
+          "startSec": 11.7,
+          "endSec": 11.88
+        },
+        {
+          "word": "wild",
+          "startSec": 11.88,
+          "endSec": 12.18
+        },
+        {
+          "word": "razor-and-blade",
+          "startSec": 12.18,
+          "endSec": 13.04
+        },
+        {
+          "word": "trap!",
+          "startSec": 13.04,
+          "endSec": 13.36
+        },
+        {
+          "word": "In",
+          "startSec": 13.8,
+          "endSec": 13.9
+        },
+        {
+          "word": "twenty",
+          "startSec": 13.9,
+          "endSec": 14.124
+        },
+        {
+          "word": "twenty-five,",
+          "startSec": 14.124,
+          "endSec": 14.58
+        },
+        {
+          "word": "Toast",
+          "startSec": 14.58,
+          "endSec": 14.7
+        },
+        {
+          "word": "collected",
+          "startSec": 14.7,
+          "endSec": 15.06
+        },
+        {
+          "word": "one",
+          "startSec": 15.06,
+          "endSec": 15.135
+        },
+        {
+          "word": "hundred",
+          "startSec": 15.135,
+          "endSec": 15.31
+        },
+        {
+          "word": "eighty",
+          "startSec": 15.31,
+          "endSec": 15.46
+        },
+        {
+          "word": "million",
+          "startSec": 15.46,
+          "endSec": 16.26
+        },
+        {
+          "word": "dollars",
+          "startSec": 16.26,
+          "endSec": 16.42
+        },
+        {
+          "word": "selling",
+          "startSec": 16.26,
+          "endSec": 16.84
+        },
+        {
+          "word": "terminals",
+          "startSec": 16.84,
+          "endSec": 17.14
+        },
+        {
+          "word": "and",
+          "startSec": 17.14,
+          "endSec": 17.42
+        },
+        {
+          "word": "installation,",
+          "startSec": 17.42,
+          "endSec": 17.74
+        },
+        {
+          "word": "yet",
+          "startSec": 18.14,
+          "endSec": 18.26
+        },
+        {
+          "word": "spent",
+          "startSec": 18.26,
+          "endSec": 18.46
+        },
+        {
+          "word": "four",
+          "startSec": 18.46,
+          "endSec": 18.605
+        },
+        {
+          "word": "hundred",
+          "startSec": 18.605,
+          "endSec": 18.86
+        },
+        {
+          "word": "million",
+          "startSec": 18.86,
+          "endSec": 19.42
+        },
+        {
+          "word": "dollars",
+          "startSec": 19.42,
+          "endSec": 19.58
+        },
+        {
+          "word": "delivering",
+          "startSec": 19.42,
+          "endSec": 20.18
+        },
+        {
+          "word": "them.",
+          "startSec": 20.18,
+          "endSec": 20.32
+        },
+        {
+          "word": "That's",
+          "startSec": 20.72,
+          "endSec": 20.9
+        },
+        {
+          "word": "a",
+          "startSec": 20.9,
+          "endSec": 20.94
+        },
+        {
+          "word": "negative",
+          "startSec": 20.94,
+          "endSec": 21.16
+        },
+        {
+          "word": "one",
+          "startSec": 21.16,
+          "endSec": 21.342
+        },
+        {
+          "word": "hundred",
+          "startSec": 21.342,
+          "endSec": 21.768
+        },
+        {
+          "word": "twenty-two",
+          "startSec": 21.768,
+          "endSec": 22.315
+        },
+        {
+          "word": "percent",
+          "startSec": 22.315,
+          "endSec": 22.74
+        },
+        {
+          "word": "hardware",
+          "startSec": 22.74,
+          "endSec": 23.0
+        },
+        {
+          "word": "margin!",
+          "startSec": 23.0,
+          "endSec": 23.42
+        },
+        {
+          "word": "Why",
+          "startSec": 23.74,
+          "endSec": 23.8
+        },
+        {
+          "word": "burn",
+          "startSec": 23.8,
+          "endSec": 23.98
+        },
+        {
+          "word": "cash",
+          "startSec": 23.98,
+          "endSec": 24.14
+        },
+        {
+          "word": "putting",
+          "startSec": 24.14,
+          "endSec": 24.4
+        },
+        {
+          "word": "screens",
+          "startSec": 24.4,
+          "endSec": 24.62
+        },
+        {
+          "word": "on",
+          "startSec": 24.62,
+          "endSec": 24.82
+        },
+        {
+          "word": "counters?",
+          "startSec": 24.82,
+          "endSec": 25.02
+        },
+        {
+          "word": "Because",
+          "startSec": 25.6,
+          "endSec": 25.8
+        },
+        {
+          "word": "once",
+          "startSec": 25.8,
+          "endSec": 26.0
+        },
+        {
+          "word": "a",
+          "startSec": 26.0,
+          "endSec": 26.14
+        },
+        {
+          "word": "kitchen",
+          "startSec": 26.14,
+          "endSec": 26.34
+        },
+        {
+          "word": "wires",
+          "startSec": 26.34,
+          "endSec": 26.62
+        },
+        {
+          "word": "its",
+          "startSec": 26.62,
+          "endSec": 26.84
+        },
+        {
+          "word": "menus",
+          "startSec": 26.84,
+          "endSec": 27.12
+        },
+        {
+          "word": "and",
+          "startSec": 27.12,
+          "endSec": 27.44
+        },
+        {
+          "word": "grill",
+          "startSec": 27.44,
+          "endSec": 27.6
+        },
+        {
+          "word": "printers",
+          "startSec": 27.6,
+          "endSec": 27.84
+        },
+        {
+          "word": "into",
+          "startSec": 27.84,
+          "endSec": 28.14
+        },
+        {
+          "word": "Toast,",
+          "startSec": 28.14,
+          "endSec": 28.36
+        },
+        {
+          "word": "switching",
+          "startSec": 28.72,
+          "endSec": 28.94
+        },
+        {
+          "word": "out",
+          "startSec": 28.94,
+          "endSec": 29.2
+        },
+        {
+          "word": "on",
+          "startSec": 29.2,
+          "endSec": 29.47
+        },
+        {
+          "word": "a",
+          "startSec": 29.47,
+          "endSec": 29.63
+        },
+        {
+          "word": "Friday",
+          "startSec": 29.47,
+          "endSec": 29.59
+        },
+        {
+          "word": "night",
+          "startSec": 29.59,
+          "endSec": 29.75
+        },
+        {
+          "word": "is",
+          "startSec": 29.75,
+          "endSec": 29.99
+        },
+        {
+          "word": "nearly",
+          "startSec": 29.99,
+          "endSec": 30.13
+        },
+        {
+          "word": "impossible.",
+          "startSec": 30.13,
+          "endSec": 30.61
+        },
+        {
+          "word": "Locked",
+          "startSec": 31.35,
+          "endSec": 31.43
+        },
+        {
+          "word": "onto",
+          "startSec": 31.43,
+          "endSec": 31.59
+        },
+        {
+          "word": "one",
+          "startSec": 31.59,
+          "endSec": 31.772
+        },
+        {
+          "word": "hundred",
+          "startSec": 31.772,
+          "endSec": 32.197
+        },
+        {
+          "word": "sixty-four",
+          "startSec": 32.197,
+          "endSec": 32.744
+        },
+        {
+          "word": "thousand",
+          "startSec": 32.744,
+          "endSec": 33.23
+        },
+        {
+          "word": "counters,",
+          "startSec": 33.23,
+          "endSec": 33.57
+        },
+        {
+          "word": "Toast",
+          "startSec": 33.89,
+          "endSec": 33.95
+        },
+        {
+          "word": "collects",
+          "startSec": 33.95,
+          "endSec": 34.25
+        },
+        {
+          "word": "over",
+          "startSec": 34.25,
+          "endSec": 34.51
+        },
+        {
+          "word": "five",
+          "startSec": 34.51,
+          "endSec": 34.89
+        },
+        {
+          "word": "billion",
+          "startSec": 34.89,
+          "endSec": 35.31
+        },
+        {
+          "word": "dollars",
+          "startSec": 35.31,
+          "endSec": 35.47
+        },
+        {
+          "word": "in",
+          "startSec": 35.31,
+          "endSec": 35.81
+        },
+        {
+          "word": "fintech",
+          "startSec": 35.81,
+          "endSec": 36.15
+        },
+        {
+          "word": "fees",
+          "startSec": 36.15,
+          "endSec": 36.39
+        },
+        {
+          "word": "on",
+          "startSec": 36.39,
+          "endSec": 36.59
+        },
+        {
+          "word": "one",
+          "startSec": 36.59,
+          "endSec": 36.656
+        },
+        {
+          "word": "hundred",
+          "startSec": 36.656,
+          "endSec": 36.81
+        },
+        {
+          "word": "ninety-five",
+          "startSec": 36.81,
+          "endSec": 37.03
+        },
+        {
+          "word": "billion",
+          "startSec": 37.03,
+          "endSec": 37.93
+        },
+        {
+          "word": "dollars",
+          "startSec": 37.93,
+          "endSec": 38.09
+        },
+        {
+          "word": "of",
+          "startSec": 37.93,
+          "endSec": 38.19
+        },
+        {
+          "word": "card",
+          "startSec": 38.19,
+          "endSec": 38.37
+        },
+        {
+          "word": "swipes.",
+          "startSec": 38.37,
+          "endSec": 38.67
+        },
+        {
+          "word": "And",
+          "startSec": 39.21,
+          "endSec": 39.25
+        },
+        {
+          "word": "because",
+          "startSec": 39.23,
+          "endSec": 39.43
+        },
+        {
+          "word": "total",
+          "startSec": 39.43,
+          "endSec": 39.69
+        },
+        {
+          "word": "swipe",
+          "startSec": 39.69,
+          "endSec": 39.95
+        },
+        {
+          "word": "volume",
+          "startSec": 39.95,
+          "endSec": 40.33
+        },
+        {
+          "word": "includes",
+          "startSec": 40.33,
+          "endSec": 40.59
+        },
+        {
+          "word": "your",
+          "startSec": 40.59,
+          "endSec": 40.89
+        },
+        {
+          "word": "digital",
+          "startSec": 40.89,
+          "endSec": 41.17
+        },
+        {
+          "word": "tip,",
+          "startSec": 41.17,
+          "endSec": 41.45
+        },
+        {
+          "word": "every",
+          "startSec": 41.79,
+          "endSec": 41.95
+        },
+        {
+          "word": "twenty-five",
+          "startSec": 41.95,
+          "endSec": 42.421
+        },
+        {
+          "word": "percent",
+          "startSec": 42.421,
+          "endSec": 42.75
+        },
+        {
+          "word": "tap",
+          "startSec": 42.75,
+          "endSec": 43.01
+        },
+        {
+          "word": "automatically",
+          "startSec": 43.01,
+          "endSec": 43.57
+        },
+        {
+          "word": "pays",
+          "startSec": 43.57,
+          "endSec": 44.05
+        },
+        {
+          "word": "Toast",
+          "startSec": 44.05,
+          "endSec": 44.25
+        },
+        {
+          "word": "more!",
+          "startSec": 44.25,
+          "endSec": 44.49
+        }
+      ]
+    },
+    {
+      "id": "short2",
+      "compId": "Ep17Short2Vertical",
+      "title": "Why Cafe Owners Never Turn Off the 25% Tip Screen",
+      "voSrc": "audio/ep17/vertical/ep17_short2_vo.mp3",
+      "bgmSrc": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "voDurationSec": 42.717,
+      "durationFrames": 1312,
+      "durationSec": 43.733,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.2,
+      "maxBeatSec": 17.33,
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 339,
+          "durationFrames": 339,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 85
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 85,
+              "durationFrames": 85
+            },
+            {
+              "id": "b01_hook_s03",
+              "startFrame": 170,
+              "durationFrames": 84
+            },
+            {
+              "id": "b01_hook_s04",
+              "startFrame": 254,
+              "durationFrames": 85
+            }
+          ]
+        },
+        {
+          "id": "b02_wage_shift",
+          "role": "wage_shift",
+          "startFrame": 339,
+          "endFrame": 792,
+          "durationFrames": 453,
+          "subBeats": [
+            {
+              "id": "b02_wage_shift_s01",
+              "startFrame": 0,
+              "durationFrames": 91
+            },
+            {
+              "id": "b02_wage_shift_s02",
+              "startFrame": 91,
+              "durationFrames": 91
+            },
+            {
+              "id": "b02_wage_shift_s03",
+              "startFrame": 182,
+              "durationFrames": 90
+            },
+            {
+              "id": "b02_wage_shift_s04",
+              "startFrame": 272,
+              "durationFrames": 90
+            },
+            {
+              "id": "b02_wage_shift_s05",
+              "startFrame": 362,
+              "durationFrames": 91
+            }
+          ]
+        },
+        {
+          "id": "b03_loan_siphon",
+          "role": "loan_siphon",
+          "startFrame": 792,
+          "endFrame": 1312,
+          "durationFrames": 520,
+          "subBeats": [
+            {
+              "id": "b03_loan_siphon_s01",
+              "startFrame": 0,
+              "durationFrames": 87
+            },
+            {
+              "id": "b03_loan_siphon_s02",
+              "startFrame": 87,
+              "durationFrames": 86
+            },
+            {
+              "id": "b03_loan_siphon_s03",
+              "startFrame": 173,
+              "durationFrames": 87
+            },
+            {
+              "id": "b03_loan_siphon_s04",
+              "startFrame": 260,
+              "durationFrames": 104
+            },
+            {
+              "id": "b03_loan_siphon_s05",
+              "startFrame": 364,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_loan_siphon_s06",
+              "startFrame": 439,
+              "durationFrames": 81
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Restaurant",
+          "startSec": 0.0,
+          "endSec": 0.22
+        },
+        {
+          "word": "owners",
+          "startSec": 0.22,
+          "endSec": 0.5
+        },
+        {
+          "word": "control",
+          "startSec": 0.5,
+          "endSec": 0.76
+        },
+        {
+          "word": "their",
+          "startSec": 0.76,
+          "endSec": 1.16
+        },
+        {
+          "word": "own",
+          "startSec": 1.16,
+          "endSec": 1.3
+        },
+        {
+          "word": "tablet",
+          "startSec": 1.3,
+          "endSec": 1.48
+        },
+        {
+          "word": "settings,",
+          "startSec": 1.48,
+          "endSec": 1.96
+        },
+        {
+          "word": "and",
+          "startSec": 2.14,
+          "endSec": 2.2
+        },
+        {
+          "word": "card",
+          "startSec": 2.2,
+          "endSec": 2.46
+        },
+        {
+          "word": "fees",
+          "startSec": 2.46,
+          "endSec": 2.7
+        },
+        {
+          "word": "take",
+          "startSec": 2.7,
+          "endSec": 3.0
+        },
+        {
+          "word": "a",
+          "startSec": 3.0,
+          "endSec": 3.08
+        },
+        {
+          "word": "cut",
+          "startSec": 3.08,
+          "endSec": 3.28
+        },
+        {
+          "word": "of",
+          "startSec": 3.28,
+          "endSec": 3.42
+        },
+        {
+          "word": "every",
+          "startSec": 3.42,
+          "endSec": 3.76
+        },
+        {
+          "word": "tip",
+          "startSec": 3.76,
+          "endSec": 4.02
+        },
+        {
+          "word": "too.",
+          "startSec": 4.24,
+          "endSec": 4.34
+        },
+        {
+          "word": "So",
+          "startSec": 4.5,
+          "endSec": 4.56
+        },
+        {
+          "word": "why",
+          "startSec": 4.56,
+          "endSec": 4.84
+        },
+        {
+          "word": "don't",
+          "startSec": 4.84,
+          "endSec": 5.02
+        },
+        {
+          "word": "coffee",
+          "startSec": 5.02,
+          "endSec": 5.26
+        },
+        {
+          "word": "shops",
+          "startSec": 5.26,
+          "endSec": 5.5
+        },
+        {
+          "word": "turn",
+          "startSec": 5.5,
+          "endSec": 5.84
+        },
+        {
+          "word": "that",
+          "startSec": 5.84,
+          "endSec": 6.0
+        },
+        {
+          "word": "twenty-five",
+          "startSec": 6.0,
+          "endSec": 6.459
+        },
+        {
+          "word": "percent",
+          "startSec": 6.459,
+          "endSec": 6.78
+        },
+        {
+          "word": "tip",
+          "startSec": 6.78,
+          "endSec": 7.0
+        },
+        {
+          "word": "screen",
+          "startSec": 7.0,
+          "endSec": 7.2
+        },
+        {
+          "word": "off?",
+          "startSec": 7.2,
+          "endSec": 7.58
+        },
+        {
+          "word": "Two",
+          "startSec": 8.04,
+          "endSec": 8.14
+        },
+        {
+          "word": "hidden",
+          "startSec": 8.14,
+          "endSec": 8.46
+        },
+        {
+          "word": "incentives",
+          "startSec": 8.46,
+          "endSec": 8.88
+        },
+        {
+          "word": "keep",
+          "startSec": 8.88,
+          "endSec": 9.2
+        },
+        {
+          "word": "those",
+          "startSec": 9.2,
+          "endSec": 9.4
+        },
+        {
+          "word": "giant",
+          "startSec": 9.4,
+          "endSec": 9.64
+        },
+        {
+          "word": "buttons",
+          "startSec": 9.64,
+          "endSec": 10.02
+        },
+        {
+          "word": "locked",
+          "startSec": 10.02,
+          "endSec": 10.58
+        },
+        {
+          "word": "on!",
+          "startSec": 10.58,
+          "endSec": 10.84
+        },
+        {
+          "word": "First,",
+          "startSec": 11.3,
+          "endSec": 11.48
+        },
+        {
+          "word": "menu-board",
+          "startSec": 11.48,
+          "endSec": 12.12
+        },
+        {
+          "word": "psychology!",
+          "startSec": 12.12,
+          "endSec": 12.32
+        },
+        {
+          "word": "Raising",
+          "startSec": 12.92,
+          "endSec": 13.12
+        },
+        {
+          "word": "an",
+          "startSec": 13.12,
+          "endSec": 13.22
+        },
+        {
+          "word": "iced",
+          "startSec": 13.22,
+          "endSec": 13.3
+        },
+        {
+          "word": "coffee",
+          "startSec": 13.3,
+          "endSec": 13.52
+        },
+        {
+          "word": "from",
+          "startSec": 13.52,
+          "endSec": 13.82
+        },
+        {
+          "word": "five",
+          "startSec": 13.82,
+          "endSec": 13.936
+        },
+        {
+          "word": "dollars",
+          "startSec": 13.936,
+          "endSec": 14.14
+        },
+        {
+          "word": "to",
+          "startSec": 14.14,
+          "endSec": 14.56
+        },
+        {
+          "word": "six",
+          "startSec": 14.56,
+          "endSec": 14.685
+        },
+        {
+          "word": "twenty-five",
+          "startSec": 14.685,
+          "endSec": 15.1
+        },
+        {
+          "word": "on",
+          "startSec": 15.1,
+          "endSec": 15.26
+        },
+        {
+          "word": "the",
+          "startSec": 15.26,
+          "endSec": 15.34
+        },
+        {
+          "word": "wall",
+          "startSec": 15.34,
+          "endSec": 15.46
+        },
+        {
+          "word": "sign",
+          "startSec": 15.46,
+          "endSec": 15.72
+        },
+        {
+          "word": "scares",
+          "startSec": 15.72,
+          "endSec": 16.14
+        },
+        {
+          "word": "customers",
+          "startSec": 16.14,
+          "endSec": 16.52
+        },
+        {
+          "word": "out",
+          "startSec": 16.52,
+          "endSec": 16.9
+        },
+        {
+          "word": "the",
+          "startSec": 16.9,
+          "endSec": 17.06
+        },
+        {
+          "word": "door.",
+          "startSec": 17.06,
+          "endSec": 17.36
+        },
+        {
+          "word": "Letting",
+          "startSec": 17.78,
+          "endSec": 17.94
+        },
+        {
+          "word": "a",
+          "startSec": 17.94,
+          "endSec": 18.14
+        },
+        {
+          "word": "swivel",
+          "startSec": 18.14,
+          "endSec": 18.44
+        },
+        {
+          "word": "screen",
+          "startSec": 18.44,
+          "endSec": 18.62
+        },
+        {
+          "word": "nudge",
+          "startSec": 18.62,
+          "endSec": 18.9
+        },
+        {
+          "word": "a",
+          "startSec": 18.9,
+          "endSec": 18.98
+        },
+        {
+          "word": "one-dollar-twenty-five-cent",
+          "startSec": 18.98,
+          "endSec": 19.8
+        },
+        {
+          "word": "tip",
+          "startSec": 19.8,
+          "endSec": 20.2
+        },
+        {
+          "word": "at",
+          "startSec": 20.2,
+          "endSec": 20.34
+        },
+        {
+          "word": "checkout",
+          "startSec": 20.34,
+          "endSec": 20.58
+        },
+        {
+          "word": "lets",
+          "startSec": 20.58,
+          "endSec": 20.96
+        },
+        {
+          "word": "cafes",
+          "startSec": 20.96,
+          "endSec": 21.16
+        },
+        {
+          "word": "advertise",
+          "startSec": 21.16,
+          "endSec": 21.58
+        },
+        {
+          "word": "twenty-four",
+          "startSec": 21.58,
+          "endSec": 22.062
+        },
+        {
+          "word": "dollars",
+          "startSec": 22.062,
+          "endSec": 22.4
+        },
+        {
+          "word": "an",
+          "startSec": 22.4,
+          "endSec": 22.78
+        },
+        {
+          "word": "hour",
+          "startSec": 22.78,
+          "endSec": 22.94
+        },
+        {
+          "word": "with",
+          "startSec": 22.94,
+          "endSec": 23.1
+        },
+        {
+          "word": "tips",
+          "startSec": 23.1,
+          "endSec": 23.22
+        },
+        {
+          "word": "included",
+          "startSec": 23.22,
+          "endSec": 23.6
+        },
+        {
+          "word": "while",
+          "startSec": 23.6,
+          "endSec": 24.08
+        },
+        {
+          "word": "keeping",
+          "startSec": 24.08,
+          "endSec": 24.24
+        },
+        {
+          "word": "menu",
+          "startSec": 24.24,
+          "endSec": 24.52
+        },
+        {
+          "word": "prices",
+          "startSec": 24.52,
+          "endSec": 24.86
+        },
+        {
+          "word": "artificially",
+          "startSec": 24.86,
+          "endSec": 25.52
+        },
+        {
+          "word": "low!",
+          "startSec": 25.52,
+          "endSec": 25.92
+        },
+        {
+          "word": "Second,",
+          "startSec": 26.4,
+          "endSec": 26.44
+        },
+        {
+          "word": "daily-swipe",
+          "startSec": 26.44,
+          "endSec": 27.2
+        },
+        {
+          "word": "loans!",
+          "startSec": 27.2,
+          "endSec": 27.6
+        },
+        {
+          "word": "Inside",
+          "startSec": 28.22,
+          "endSec": 28.48
+        },
+        {
+          "word": "Note",
+          "startSec": 28.48,
+          "endSec": 28.82
+        },
+        {
+          "word": "Four",
+          "startSec": 28.82,
+          "endSec": 29.08
+        },
+        {
+          "word": "of",
+          "startSec": 29.08,
+          "endSec": 29.2
+        },
+        {
+          "word": "Toast's",
+          "startSec": 29.2,
+          "endSec": 29.36
+        },
+        {
+          "word": "Form",
+          "startSec": 29.36,
+          "endSec": 29.64
+        },
+        {
+          "word": "10-K",
+          "startSec": 29.64,
+          "endSec": 30.14
+        },
+        {
+          "word": "sits",
+          "startSec": 30.14,
+          "endSec": 30.52
+        },
+        {
+          "word": "Toast",
+          "startSec": 30.52,
+          "endSec": 30.72
+        },
+        {
+          "word": "Capital.",
+          "startSec": 30.72,
+          "endSec": 31.16
+        },
+        {
+          "word": "Because",
+          "startSec": 31.82,
+          "endSec": 32.0
+        },
+        {
+          "word": "the",
+          "startSec": 32.0,
+          "endSec": 32.14
+        },
+        {
+          "word": "terminal",
+          "startSec": 32.14,
+          "endSec": 32.36
+        },
+        {
+          "word": "sees",
+          "startSec": 32.36,
+          "endSec": 32.6
+        },
+        {
+          "word": "every",
+          "startSec": 32.6,
+          "endSec": 32.96
+        },
+        {
+          "word": "latte",
+          "startSec": 32.96,
+          "endSec": 33.36
+        },
+        {
+          "word": "sold",
+          "startSec": 33.36,
+          "endSec": 33.56
+        },
+        {
+          "word": "in",
+          "startSec": 33.56,
+          "endSec": 33.76
+        },
+        {
+          "word": "real",
+          "startSec": 33.76,
+          "endSec": 33.9
+        },
+        {
+          "word": "time,",
+          "startSec": 33.9,
+          "endSec": 34.28
+        },
+        {
+          "word": "Toast's",
+          "startSec": 34.46,
+          "endSec": 34.86
+        },
+        {
+          "word": "bank",
+          "startSec": 34.86,
+          "endSec": 34.94
+        },
+        {
+          "word": "partner",
+          "startSec": 34.94,
+          "endSec": 35.24
+        },
+        {
+          "word": "wires",
+          "startSec": 35.24,
+          "endSec": 35.5
+        },
+        {
+          "word": "restaurants",
+          "startSec": 35.5,
+          "endSec": 35.86
+        },
+        {
+          "word": "loans",
+          "startSec": 35.86,
+          "endSec": 36.2
+        },
+        {
+          "word": "up",
+          "startSec": 36.2,
+          "endSec": 36.48
+        },
+        {
+          "word": "to",
+          "startSec": 36.48,
+          "endSec": 36.6
+        },
+        {
+          "word": "three",
+          "startSec": 36.6,
+          "endSec": 36.796
+        },
+        {
+          "word": "hundred",
+          "startSec": 36.796,
+          "endSec": 37.071
+        },
+        {
+          "word": "thousand",
+          "startSec": 37.071,
+          "endSec": 37.385
+        },
+        {
+          "word": "dollars",
+          "startSec": 37.385,
+          "endSec": 37.66
+        },
+        {
+          "word": "the",
+          "startSec": 37.66,
+          "endSec": 38.16
+        },
+        {
+          "word": "next",
+          "startSec": 38.16,
+          "endSec": 38.28
+        },
+        {
+          "word": "day,",
+          "startSec": 38.28,
+          "endSec": 38.52
+        },
+        {
+          "word": "then",
+          "startSec": 39.0,
+          "endSec": 39.04
+        },
+        {
+          "word": "skims",
+          "startSec": 39.0,
+          "endSec": 39.26
+        },
+        {
+          "word": "repayment",
+          "startSec": 39.26,
+          "endSec": 39.48
+        },
+        {
+          "word": "straight",
+          "startSec": 39.48,
+          "endSec": 39.84
+        },
+        {
+          "word": "off",
+          "startSec": 39.84,
+          "endSec": 40.04
+        },
+        {
+          "word": "every",
+          "startSec": 40.04,
+          "endSec": 40.28
+        },
+        {
+          "word": "card",
+          "startSec": 40.28,
+          "endSec": 40.52
+        },
+        {
+          "word": "swipe",
+          "startSec": 40.52,
+          "endSec": 40.72
+        },
+        {
+          "word": "before",
+          "startSec": 40.72,
+          "endSec": 41.06
+        },
+        {
+          "word": "the",
+          "startSec": 41.06,
+          "endSec": 41.18
+        },
+        {
+          "word": "owner's",
+          "startSec": 41.18,
+          "endSec": 41.46
+        },
+        {
+          "word": "payout",
+          "startSec": 41.46,
+          "endSec": 41.729
+        },
+        {
+          "word": "ever",
+          "startSec": 41.729,
+          "endSec": 41.908
+        },
+        {
+          "word": "lands!",
+          "startSec": 41.908,
+          "endSec": 42.32
+        }
+      ]
+    }
+  ]
+}

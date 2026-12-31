@@ -1,0 +1,72 @@
+{
+  "episode": "ep17",
+  "title": "Why Tip Screens Are Sold at a $220M Loss",
+  "thumbnail": "media/ep17/Ep17_Thumb_A.png",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "chapters": [
+    {
+      "id": "ch01",
+      "compId": "Ep17Ch01ColdOpen",
+      "title": "The Twelve-Second Coffee & The Swivel Trap",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "parts": [
+        "[[BEAT:swivel_awkwardness]] Why are you staring at a twenty-five percent tip screen that Toast lost millions to put on that counter? Walk into almost any neighborhood coffee shop today and order a plain iced coffee. Nobody brings a menu to your booth. Nobody refills your water glass. A barista grabs a plastic cup, pours cold brew over ice, and snaps on a lid. It takes twelve seconds flat. Then comes the move you already know by heart. The cashier grips a matte-black touchscreen and spins it straight toward your chest. They smile and say it's just going to ask you a quick question. [[BEAT:blame_the_cafe_myth]] Three giant buttons light up in front of the whole line behind you. Twenty percent. Twenty-five percent. Thirty percent. Hunting for the tiny no-tip button feels like a public confession. So millions of people tap twenty-five percent and walk out annoyed. Most customers assume local cafe owners suddenly got greedy. Yet if you trace the cable under that wood counter, you'll find a different player. A public Boston tech company named Toast now sits inside one of every five restaurants in America. [[BEAT:forensic_roadmap]] Open Toast's audited twenty twenty-five SEC Form 10-K, and a wild loss jumps off the page. Toast took in one hundred eighty million dollars selling terminals and installation. Yet it spent four hundred million dollars delivering them. That's a deliberate two-hundred-twenty-million-dollar loss on hardware in a single year! Why would any company burn hundreds of millions putting screens on counters? Let's audit the SEC filings to follow every cent of your swipe. As always, this is forensic economics, never financial advice."
+      ]
+    },
+    {
+      "id": "ch02",
+      "compId": "Ep17Ch02TheHardwareBait",
+      "title": "Minus 122%: The Hardware Loss-Leader Bait",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "parts": [
+        "[[BEAT:four_hundred_million_cost]] Start on line three of Toast's income statement: hardware and professional services. Commercial restaurant gear isn't a cheap living-room tablet. A busy dining room needs spill-proof swivel screens, tap readers, handhelds, and heat-proof kitchen printers. Building, shipping, and installing that hardware cost Toast four hundred million dollars in twenty twenty-five. Yet Toast charged restaurants just one hundred eighty million dollars for all of it. Run the math. Toast booked a negative one hundred twenty-two percent gross margin on its own hardware! [[BEAT:kitchen_switching_moat]] That wasn't a one-year supply mistake either. Check Toast's Form 10-K and Q3 twenty twenty-six filings. Toast lost one hundred eighty-one million dollars on hardware in twenty twenty-three. It lost one hundred seventy million in twenty twenty-four, and two hundred twenty million in twenty twenty-five. Then it lost another two hundred twenty-five million in just the first nine months of twenty twenty-six! That's nearly eight hundred million dollars of subsidized hardware in under four years. Toast isn't bad at pricing electronics. It's running King Camp Gillette's classic razor-and-blade trap inside a hot commercial kitchen. Once a restaurant wires its menus, timecards, delivery apps, and grill printers into one system, it's stuck. Ripping out your point-of-sale on a Friday night is like doing heart surgery mid-sprint. [[BEAT:eight_x_harvest]] Subsidizing the counter screen bought Toast massive real-estate lock-in. By December twenty twenty-five, Toast powered one hundred sixty-four thousand restaurant locations. That's roughly twenty percent of every restaurant in the United States! By September twenty twenty-six, its footprint climbed to one hundred eighty-nine thousand locations. Once a counter locks in, two recurring profit engines switch on. In twenty twenty-five, Toast booked nine hundred thirty-six million dollars in software subscriptions at a seventy-one point eight percent gross margin. On top of that, it pulled in over five billion dollars in fintech revenue. Together, those two recurring streams generated one point eight two billion dollars in gross profit. That's more than eight times what Toast lost putting the screens on the counter!"
+      ]
+    },
+    {
+      "id": "ch03",
+      "compId": "Ep17Ch03TheFiveBillionTollbooth",
+      "title": "Where Every Swipe Goes: The 59-Cent Tollbooth",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_float.mp3",
+      "parts": [
+        "[[BEAT:eighty_two_percent_fintech]] Look closer at Toast's six point one five billion dollars in twenty twenty-five revenue. Software subscriptions aren't even the main event. Nearly eighty-two percent of Toast's entire revenue, five billion thirty-seven million dollars, comes from one line: financial technology solutions. On the counter, Toast looks like a gadget and software vendor. On its Form 10-K, Toast is a massive payment tollbooth. In twenty twenty-five alone, diners swiped one hundred ninety-five point one billion dollars in Gross Payment Volume across Toast screens. Over the twelve months ended September twenty twenty-six, that volume hit two hundred twenty-five billion dollars! [[BEAT:interchange_waterfall]] Trace a one-hundred-dollar dinner tab swiped on Toast using its audited twenty twenty-five ratios. Out of every hundred dollars swiped, Toast records two dollars and fifty-eight cents in gross fintech revenue. Toast doesn't keep all of that cut. One dollar and ninety-nine cents flows straight out as fintech cost of revenue. That pays interchange fees to your credit-card bank plus network tolls to Visa or Mastercard. After paying the banks and card rails, Toast keeps fifty-nine cents per hundred in pure fintech gross profit. Fifty-nine basis points sounds tiny on one taco order. Multiply it across nearly two hundred billion dollars of meals, and Toast nets one point one five billion dollars in fintech gross profit! [[BEAT:gpv_includes_tips]] Now read the exact sentence inside Item Seven of Toast's Form 10-K. Gross Payment Volume is the sum of total dollars processed across Toast locations. And as restaurants process more G-P-V, Toast earns higher fintech revenue. Catch what sits inside total dollars processed. It isn't just the burger and sales tax. Every time you tap a digital tip instead of dropping cash in a jar, total card volume jumps. And every percentage toll on the rail scales right up with your tip!"
+      ]
+    },
+    {
+      "id": "ch04",
+      "compId": "Ep17Ch04ChoiceArchitectureAndWages",
+      "title": "Why Both Toast and Cafe Owners Keep 25% Switched On",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "parts": [
+        "[[BEAT:default_nudge_math]] Walk through an illustrative five-dollar iced coffee order to see how default buttons move billions. Ten years ago, you paid with a five-dollar bill and dropped a quarter in a glass jar. Card processors got zero percent of that cash jar. Now spin a touchscreen forward showing twenty, twenty-five, and thirty percent tiles. In a landmark twenty fourteen American Economic Journal study of New York taxi screens, economists Kareem Haggag and Giovanni Paci proved something powerful. Simply showing higher preset buttons boosted average tips by over ten percent! When a rushed buyer taps twenty-five percent on a five-dollar coffee, that adds a dollar twenty-five. The card swipe instantly jumps twenty-five percent to six dollars and twenty-five cents, without brewing one extra drop of coffee! [[BEAT:owner_wage_subsidy]] That raises an obvious question. Cafe owners control their own tablet settings, and card fees clip roughly two and a half percent off every tip too. So why don't restaurant owners switch the tip prompt off? Follow the payroll math. Under U.S. Department of Labor rules, the federal tipped cash wage floor has sat frozen at two dollars and thirteen cents an hour since nineteen ninety-one. Even in full-wage cities, coffee shops face fierce hourly wage inflation. Printing six twenty-five for an iced coffee on the wall menu scares customers out the door. Letting a swivel screen collect that extra dollar twenty-five at checkout solves the owner's problem. They can advertise twenty-four dollars an hour with tips included, while keeping menu prices artificially low! [[BEAT:ninety_nine_cent_revolt]] Toast also learned the hard way that invisible percentage tolls beat visible fees. In summer twenty twenty-four, per company releases and trade press, Toast tested a visible ninety-nine-cent consumer fee on online orders over ten dollars. Diners and restaurant owners erupted so furiously that Toast killed the ninety-nine-cent fee within weeks. Yet an invisible two-point-five-eight percent gross toll inside restaurant swipes collects over five billion dollars a year without a single protest."
+      ]
+    },
+    {
+      "id": "ch05",
+      "compId": "Ep17Ch05TheCountertopSiphon3D",
+      "title": "Inside the 3D Countertop Swipe & Loan Siphon",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "parts": [
+        "[[BEAT:counter_siphon_diorama]] Step inside a three-dimensional coffee counter to watch the whole flywheel spin at once. Up top, a terminal sold at a two-hundred-twenty-million-dollar annual loss nudges card swipes higher. Every hundred dollars swiped routes one dollar ninety-nine to card banks, while fifty-nine cents of fintech spread and seventy-two-percent-margin software fees drop straight into Toast's vault. [[BEAT:daily_loan_skim_diorama]] Now rotate beneath the counter to Toast's second fintech hook: Toast Capital. Because Toast sees every latte and taco sold in real time, its industrial bank partner wires restaurants working-capital loans up to three hundred thousand dollars the next business day. Then Toast skims repayment automatically out of every card swipe before the owner's payout ever lands!"
+      ]
+    },
+    {
+      "id": "ch06",
+      "compId": "Ep17Ch06ToastCapitalAndPeers",
+      "title": "Toast Capital & The $500 Billion POS Turf War",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "parts": [
+        "[[BEAT:toast_capital_10k]] Verify how that lending loop works inside Note Four of Toast's twenty twenty-five Form 10-K. Traditional banks hate lending to independent restaurants because paper tax returns look shaky. Toast doesn't guess what a bistro earned last April. It watches tonight's dinner rush live. Through an FDIC-insured Utah industrial bank partner, Toast Capital markets restaurant loans up to three hundred thousand dollars. Toast collects origination and servicing fees inside its five-billion-dollar fintech segment, and deducts a fixed slice of every card transaction automatically until the loan is repaid. Even after ninety-one million dollars in credit-loss expense and a forty-six-million-dollar loan reserve, Toast's balance sheet is a fortress. It ended twenty twenty-five with zero long-term bank debt, one point nine nine billion dollars in cash and marketable securities, and six hundred eight million dollars in free cash flow! [[BEAT:profit_flip_2023_2026]] Watch how fast GAAP profits flipped once enough counters locked in. In twenty twenty-three, Toast lost two hundred forty-six million dollars net. In twenty twenty-four, it turned profitable at nineteen million dollars. In twenty twenty-five, net income jumped to three hundred forty-two million dollars. And in just the first nine months of twenty twenty-six, net profit hit four hundred forty-nine million dollars! [[BEAT:pos_turf_war_peers]] Toast isn't running this countertop playbook alone either. Compare the twenty twenty-five Form 10-K filings of its three giant POS rivals. Block's Square processed two hundred fifty-nine point six billion dollars in G-P-V across four and a half million sellers, earning one point seven one billion dollars in operating income. Shift4 deploys subsidized SkyTab restaurant stations to book four point one eight billion dollars in gross revenue. And Fiserv, owner of Clover terminals and Clover Capital, generated twenty-one point one nine billion dollars in revenue and five point eight two billion dollars in operating profit!"
+      ]
+    },
+    {
+      "id": "ch07",
+      "compId": "Ep17Ch07TheCountertopVerdict",
+      "title": "The Countertop Verdict: Who Really Wins?",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_float.mp3",
+      "parts": [
+        "[[BEAT:four_way_scoreboard]] Step back from the espresso bar and score all four players at that counter. Baristas and counter staff get real hourly pay bumps without counting on a loose-change jar. Restaurant owners get commercial hardware at less than half its manufacturing cost. They also get next-day loans repaid automatically on slow Tuesdays, while shifting wage inflation off the wall menu and onto the checkout screen. Customers absorb the awkwardness, paying twenty to twenty-five percent social-pressure surcharges on twelve-second counter handoffs. [[BEAT:the_silent_house]] Yet the biggest winner in the room never steams milk or wipes down a booth. Behind the glass sit card networks, issuing banks, and POS platforms like Toast. They've turned two hundred twenty-five billion dollars of trailing meals and digital tips into an automated toll road that collects on every tap. [[BEAT:closing_takeaway]] Next time a matte-black tablet swivels toward you after a five-dollar coffee, look past the awkward tip buttons. You're looking at a two-hundred-twenty-million-dollar hardware loss leader built to bolt a five-billion-dollar tollbooth onto one in five restaurants in America. Next episode, we run an economic thought experiment: if AI creates universal abundance and money disappears, who actually gets the beach house? Subscribe if you like your economics with receipts."
+      ]
+    }
+  ]
+}

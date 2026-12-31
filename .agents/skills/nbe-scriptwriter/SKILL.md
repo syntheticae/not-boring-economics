@@ -1,0 +1,38 @@
+---
+name: nbe-scriptwriter
+description: >-
+  Draft high-retention, human-sounding spoken scripts for Not Boring Economics (v5.4) —
+  covering 16:9 7-chapter episodes and 2 standalone 9:16 Shorts for locked narrator Puck.
+  Use BEFORE spending Gemini TTS quota on any new NBE episode.
+---
+
+# Not Boring Economics — Scriptwriter Playbook (`nbe-scriptwriter`, v5.4)
+
+Every word goes aloud through locked narrator **`Puck`** (`gemini-3.8-flash-tts`): steady **`~192 WPM`** (`0.88–1.12×`) on 16:9, breathable **`~180 WPM`** (`0.88–1.08×`) on 9:16 Shorts. Follow tone & `humanizer` rules in `.agents/skills/nbe-pipeline/references/voice.md`.
+
+## 1. Mandatory 5-Hook Competition (Ch01, Short1, Short2)
+Draft **5 distinct openers** each for **Ch01**, **Short1**, and **Short2** (`nbe-yt-hooks/hooks.json`) and score with `hookscore.py`:
+```bash
+python3 .agents/skills/nbe-yt-hooks/hookscore.py --hook "Your candidate opening line"
+```
+- **Hard Floor:** Ch01, Short1, AND Short2 MUST score **`>= 65/100`**.
+- **Anti-Clone & Title:** Never repeat `N-1` Ch01's 2-word stem or back-to-back `"If..., why...?"`; never duplicate 2-word stems across Short1/Short2. Keep core title twist inside first **`40c`** (`<= 44c` target).
+- **Stakes First:** Open with direct `"you"` stakes and **`<= 3` numeric concepts** (digits or words) in the first 60 words.
+
+## 2. Anti-Number-Wall & Spoken Rhythm (Synced 100% with Gate S)
+- **Numeric Caps:** **`<= 14/300w` hard (`<= 12/300w` target)** per chapter; **`<= 3` nums/`[[BEAT:...]]` target (`> 4` fail)**; **`< 6` nums in any 3 consecutive sentences** (`>= 6` = Auto-Fail #3). Offload tables to charts/receipts.
+- **Direct `"You"`:** Present in **`>= 5/7` chapters** + both Shorts; **`0` consecutive middle chapters (`ch02–ch06`) lacking `"you"`**.
+- **Anti-Monotony & Pacing:** `12–18w` avg sentences (`<= 20%` `> 25w`), **`maxRunNoShort <= 14`** consecutive `> 9w` sentences (`> 20` fail), **`stdev >= 5.5`**, **`>= 12%` `<= 8w` punchlines**, **`>= 1` causal turn** (`but/so/yet/instead/until/however`) per `120w`, **`ch05 <= 250w`** (~78s 3D render budget).
+
+## 3. Standalone Shorts (`short1`, `short2`)
+- **Budget:** **`125–155w`** (`< 105w` or `> 165w` fail), **`<= 6` nums hard (`<= 5` target)**, **`1–2` mandatory `[[PAUSE:0.45..0.65]]`** twist breaths (`0` = fail; spliced post-Whisper).
+- **Loop & Captions:** End on an **open grammatical bridge** (`where/why/yet/so/that/though/which/...` — NEVER closed `.`/`!`) flowing into word 1. **BAN** promo outros (`"Full 10-minute..."`, `"Subscribe"`, `"Part 2"`, `"Link in bio"`). Keep single display tokens **`<= 16c`** (`VerticalCaptionBand` safety).
+
+## 4. Pronunciation Layer & Puck Diction Hygiene
+- **Automatic `.tld` + `pronunciationOverrides` (`scripts/tts_pronunciation.py`):** ALWAYS write clean display text (`.ai`, `.io`, `.tv`, `.si`, `.com`, `.org`, `.net`, `.co`, `.gov`, `.edu`). `generate_episode_vo.py` auto-expands TLDs for Puck (`dot A I`, `dot com`) and remaps timings back 1:1 onto clean `.ai` for captions & `.en.srt`. **NEVER write phonetic hacks (`dot-AI`, `dot A-I`) in visible text (hard ERROR)!** Add optional `"pronunciationOverrides": {".agent": "dot agent"}` for custom TLDs/names.
+- **Avoid Puck Slurs:** Swap `cautiously` → `slowly`/`carefully`, sentence-initial `Add <noun>` → `Plus`, `single-<noun>` → `individual`/`one`, 3+-part hyphens, slashes (`\w+/\w+`), Latin abbrevs (`e.g./i.e./etc./vs.`), Roman numerals, and multi-word proper-noun possessives.
+
+## 5. Pre-TTS Gate Sequence
+1. `python3 scripts/audit_script_craft.py --episode <epXX> --strict` (`0` errors; inspect `ttsHazards` & `ungroundedFigures`).
+2. `python3 scripts/pre_flight_lint.py --episode <epXX> --pre-tts` (`0` errors).
+3. Pass Gate S (`nbe-script-reviewer`) → run `python3 scripts/generate_episode_vo.py --episode <epXX> --phase synth --target all --workers 4` → check `qa_diff_report.json` + listen to `out/<epXX>_vo/qa_mp3/*.mp3` via `view_file` → `--phase align`.

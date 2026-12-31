@@ -1,0 +1,918 @@
+1
+00:00:00,000 --> 00:00:03,980
+Why would you lose an eleven-dollar winter
+sweatshirt for two cheap packs of dry
+
+2
+00:00:04,000 --> 00:00:05,980
+ramen when cigarettes never got banned?
+
+3
+00:00:06,000 --> 00:00:09,740
+Tear open a crinkly foil packet
+on any grocery aisle outside.
+
+4
+00:00:10,260 --> 00:00:13,020
+It's the cheapest meal in America,
+built for broke college nights.
+
+5
+00:00:13,500 --> 00:00:14,500
+You don't lock it in a safe.
+
+6
+00:00:14,760 --> 00:00:16,100
+You don't pay your laundry bill with it.
+
+7
+00:00:16,440 --> 00:00:17,340
+Yet walk past a U.S.
+
+8
+00:00:17,360 --> 00:00:20,880
+state prison commissary window, and
+this exact square of dry wheat noodles
+
+9
+00:00:20,900 --> 00:00:22,760
+transforms into hard currency.
+
+10
+00:00:23,460 --> 00:00:24,880
+Most people assume they already know why.
+
+11
+00:00:25,380 --> 00:00:27,380
+Movies taught us cigarettes
+ruled prison trade for a century,
+
+12
+00:00:27,620 --> 00:00:31,360
+so when states restricted smoking, inmates
+grabbed the next cheap item on the shelf.
+
+13
+00:00:31,800 --> 00:00:33,040
+It sounds neat, and it's wrong.
+
+14
+00:00:33,540 --> 00:00:37,480
+Sociologist Michael Gibson-Light spent
+eighteen months inside a major Sunbelt men's
+
+15
+00:00:37,500 --> 00:00:40,800
+state prison conducting eighty-two
+interviews with prisoners and staff.
+
+16
+00:00:41,160 --> 00:00:43,060
+At that facility, tobacco
+wasn't banned at all.
+
+17
+00:00:43,460 --> 00:00:46,220
+Inmates still bought cigarettes
+legally at the commissary every week,
+
+18
+00:00:46,480 --> 00:00:47,820
+and smoking rates stayed steady.
+
+19
+00:00:48,120 --> 00:00:50,460
+Even so, cigarettes lost
+their crown as money.
+
+20
+00:00:51,100 --> 00:00:54,260
+Instant ramen, called a soup on the yard,
+took over as the unit of account for
+
+21
+00:00:54,280 --> 00:00:55,580
+clothes, haircuts, vegetables,
+
+22
+00:00:56,100 --> 00:00:56,760
+and weekly chores.
+
+23
+00:00:56,780 --> 00:01:00,360
+As one inmate told Gibson-Light, you can
+tell how rich a man is by counting the
+
+24
+00:01:00,380 --> 00:01:01,380
+soups stacked in his locker.
+
+25
+00:01:01,400 --> 00:01:03,460
+Twenty soups meant serious wealth.
+
+26
+00:01:03,980 --> 00:01:06,500
+Let's audit official state and
+federal commissary price sheets,
+
+27
+00:01:06,780 --> 00:01:11,020
+prison wage schedules, and eighty years of
+captive monetary history to see why soup
+
+28
+00:01:11,040 --> 00:01:12,040
+beat tobacco.
+
+29
+00:01:12,260 --> 00:01:13,700
+As always, this is forensic economics,
+
+30
+00:01:14,220 --> 00:01:15,220
+never financial advice.
+
+31
+00:01:16,633 --> 00:01:20,313
+To understand why a currency dies, look
+at why cigarettes won the job first.
+
+32
+00:01:20,833 --> 00:01:24,173
+In nineteen forty-two, German troops
+captured a young British officer named Richard
+
+33
+00:01:24,193 --> 00:01:27,933
+Radford and sent him to a prisoner-of-war
+camp holding roughly two thousand men.
+
+34
+00:01:28,253 --> 00:01:31,533
+Cash was useless there, yet Red Cross
+parcels arrived with tinned beef,
+
+35
+00:01:31,553 --> 00:01:35,433
+jam, chocolate, and twenty-five to
+fifty cigarettes per man each week.
+
+36
+00:01:35,873 --> 00:01:36,893
+Within weeks, barter vanished.
+
+37
+00:01:37,553 --> 00:01:39,433
+In his famous nineteen
+forty-five Economica paper,
+
+38
+00:01:39,933 --> 00:01:43,713
+Radford recorded how cigarettes rose
+from an ordinary snack into full textbook
+
+39
+00:01:43,733 --> 00:01:44,273
+money.
+
+40
+00:01:44,293 --> 00:01:47,653
+Even non-smokers refused barter and
+sold everything strictly for cigarettes.
+
+41
+00:01:48,273 --> 00:01:52,213
+The camp's public Exchange and Mart shop
+posted fixed cigarette prices with zero
+
+42
+00:01:52,233 --> 00:01:53,473
+haggling allowed.
+
+43
+00:01:53,493 --> 00:01:54,753
+A cup of tea cost two cigarettes.
+
+44
+00:01:55,213 --> 00:01:56,913
+A chocolate ration cost fifteen.
+
+45
+00:01:56,933 --> 00:01:59,853
+A bread loaf cost forty, and a cotton
+shirt averaged eighty cigarettes.
+
+46
+00:02:00,453 --> 00:02:04,193
+Tobacco worked because it nailed every
+classic monetary test from economist Carl
+
+47
+00:02:04,213 --> 00:02:05,033
+Menger.
+
+48
+00:02:05,053 --> 00:02:06,053
+Factory cigarettes were portable,
+
+49
+00:02:06,453 --> 00:02:10,153
+durable, identical in size, and divisible
+down to single sticks for small change.
+
+50
+00:02:10,593 --> 00:02:13,293
+Better yet, Radford watched
+Gresham's Law unfold in real time.
+
+51
+00:02:13,313 --> 00:02:16,553
+Clever inmates rolled loose tobacco out
+of factory sticks between their fingers,
+
+52
+00:02:16,853 --> 00:02:19,453
+spending thin degraded cigarettes
+while hoarding dense ones.
+
+53
+00:02:19,853 --> 00:02:23,433
+When Allied air raids delayed Red Cross
+trucks, smokers literally burned up the
+
+54
+00:02:23,453 --> 00:02:25,153
+money supply, triggering
+camp-wide deflation!
+
+55
+00:02:25,753 --> 00:02:29,026
+Still, tobacco ruled American prisons
+from the Civil War until July two thousand
+
+56
+00:02:29,046 --> 00:02:31,573
+four, when the Federal Bureau of
+Prisons banned smoking nationwide.
+
+57
+00:02:32,253 --> 00:02:35,713
+Federal inmates briefly pivoted to stamps
+and one-dollar-forty foil pouches of
+
+58
+00:02:35,733 --> 00:02:37,556
+mackerel fillets called macks.
+
+59
+00:02:37,576 --> 00:02:39,393
+Yet in state prisons where
+tobacco stayed legal,
+
+60
+00:02:39,713 --> 00:02:41,633
+a deeper fiscal shock
+killed cigarette money.
+
+61
+00:02:43,133 --> 00:02:46,753
+Currencies don't flip after a hundred
+years without a massive shock to human
+
+62
+00:02:46,773 --> 00:02:47,633
+survival.
+
+63
+00:02:47,653 --> 00:02:49,473
+At the Sunbelt state prison
+Gibson-Light audited,
+
+64
+00:02:49,753 --> 00:02:51,493
+that shock hit the cafeteria line.
+
+65
+00:02:51,753 --> 00:02:55,213
+As prison populations swelled and state
+budgets tightened after two thousand,
+
+66
+00:02:55,233 --> 00:02:58,173
+corrections departments outsourced
+dining halls to private contractors.
+
+67
+00:02:58,753 --> 00:03:02,353
+A food-service supervisor inside the
+facility gave Gibson-Light the exact per-meal
+
+68
+00:03:02,373 --> 00:03:03,073
+figure.
+
+69
+00:03:03,093 --> 00:03:05,573
+Under state management, the kitchen
+spent two dollars per inmate tray.
+
+70
+00:03:05,953 --> 00:03:06,953
+Under the private contract,
+
+71
+00:03:07,153 --> 00:03:09,553
+spending dropped to one dollar
+and twenty-five cents per tray,
+
+72
+00:03:09,873 --> 00:03:11,593
+a thirty-seven point five percent cut!
+
+73
+00:03:11,613 --> 00:03:13,913
+Hot weekday lunches turned
+into cold sack lunches,
+
+74
+00:03:14,233 --> 00:03:16,933
+dinner portions shrank, and weekend
+lunch disappeared completely.
+
+75
+00:03:17,413 --> 00:03:20,773
+When inmates leave the dining hall hungry,
+you can't eat a cigarette or a postage
+
+76
+00:03:20,793 --> 00:03:21,533
+stamp.
+
+77
+00:03:21,553 --> 00:03:25,393
+Instant ramen packs three hundred eighty
+warm, salty calories into a sealed block
+
+78
+00:03:25,413 --> 00:03:27,273
+that lasts over a year without a fridge.
+
+79
+00:03:27,833 --> 00:03:30,833
+Check Table Two of Gibson-Light's
+published study to see the two-price paradox this
+
+80
+00:03:30,853 --> 00:03:31,533
+created.
+
+81
+00:03:31,553 --> 00:03:34,713
+At the prison commissary window, one
+packet of Maruchan ramen carried a sticker
+
+82
+00:03:34,733 --> 00:03:36,113
+price of fifty-nine cents.
+
+83
+00:03:36,133 --> 00:03:39,393
+Yet out on the yard, two soups costing
+one dollar and eighteen cents bought a
+
+84
+00:03:39,413 --> 00:03:42,813
+brand-new thermal sweatshirt priced
+at ten dollars and eighty-one cents!
+
+85
+00:03:42,833 --> 00:03:45,293
+That's a nine point two
+times purchasing-power jump.
+
+86
+00:03:45,673 --> 00:03:48,033
+The same exchange board priced
+the entire informal economy.
+
+87
+00:03:48,513 --> 00:03:52,133
+One fifty-nine-cent soup bought five
+tailor-made cigarettes worth two dollars at the
+
+88
+00:03:52,153 --> 00:03:54,133
+canteen, a three point four times premium.
+
+89
+00:03:54,433 --> 00:03:57,733
+Two soups bought five stamped envelopes
+worth two dollars and ninety-five cents.
+
+90
+00:03:57,753 --> 00:04:00,493
+One soup paid for smuggling fresh
+onions or peppers from the kitchen,
+
+91
+00:04:00,893 --> 00:04:03,953
+or hired another inmate to clean your
+bunk and wash your laundry all week.
+
+92
+00:04:03,973 --> 00:04:07,913
+Hunger turned a fifty-nine-cent noodle
+block into high-powered base money.
+
+93
+00:04:09,433 --> 00:04:12,073
+To a shopper outside,
+fifty-nine cents sounds trivial.
+
+94
+00:04:12,553 --> 00:04:16,033
+Convert that price into prison labor
+hours, and the math flips upside down.
+
+95
+00:04:16,273 --> 00:04:18,293
+According to the ACLU and
+the Prison Policy Initiative,
+
+96
+00:04:18,673 --> 00:04:20,833
+over one point two
+million people sit in U.S.
+
+97
+00:04:20,853 --> 00:04:24,793
+state and federal prisons, and roughly
+sixty-five percent hold institutional jobs.
+
+98
+00:04:25,253 --> 00:04:27,993
+They mop corridors, cook meals,
+wash laundry, and maintain grounds.
+
+99
+00:04:28,473 --> 00:04:32,593
+Across America, regular non-industry
+prison jobs pay an average of fourteen to
+
+100
+00:04:32,613 --> 00:04:33,973
+sixty-three cents an hour.
+
+101
+00:04:34,273 --> 00:04:36,893
+The ACLU's national survey put
+the lower average even tighter,
+
+102
+00:04:36,913 --> 00:04:38,713
+at thirteen to fifty-two cents an hour.
+
+103
+00:04:38,733 --> 00:04:42,873
+Now divide a single fifty-nine-cent ramen
+packet by a fourteen-cent hourly wage.
+
+104
+00:04:43,213 --> 00:04:47,033
+Buying one block of dry noodles takes four
+point two hours of institutional work!
+
+105
+00:04:47,373 --> 00:04:50,093
+Buying a twenty-soup locker
+stash takes eighty-four hours,
+
+106
+00:04:50,333 --> 00:04:52,573
+more than two full forty-hour workweeks!
+
+107
+00:04:52,593 --> 00:04:55,313
+And in seven states, including
+Texas, Florida, Arkansas,
+
+108
+00:04:55,633 --> 00:05:00,213
+Georgia, and Alabama, most regular prison
+jobs pay zero dollars and zero cents an
+
+109
+00:05:00,233 --> 00:05:00,913
+hour.
+
+110
+00:05:00,933 --> 00:05:04,513
+No amount of mopping floors in a zero-wage
+unit buys a single soup at the window.
+
+111
+00:05:04,913 --> 00:05:07,733
+That gap forces outside families
+to fund the internal money supply.
+
+112
+00:05:07,753 --> 00:05:11,213
+When attorney Stephen Raher at the Prison
+Policy Initiative audited full annual
+
+113
+00:05:11,233 --> 00:05:13,353
+commissary ledgers across
+Illinois, Massachusetts,
+
+114
+00:05:13,833 --> 00:05:17,063
+and Washington, incarcerated people spent
+an average of nine hundred forty-seven
+
+115
+00:05:17,083 --> 00:05:18,853
+dollars a year at the canteen.
+
+116
+00:05:19,413 --> 00:05:22,078
+Meanwhile, typical prison wages brought
+in just one hundred eighty to six hundred
+
+117
+00:05:22,098 --> 00:05:23,313
+sixty dollars a year.
+
+118
+00:05:23,733 --> 00:05:26,993
+Over seventy percent of every commissary
+dollar went straight to food and drinks,
+
+119
+00:05:27,333 --> 00:05:29,313
+paid largely by relatives
+wiring money from home.
+
+120
+00:05:30,800 --> 00:05:34,080
+Put this captive monetary system in three
+dimensions and compare it to a normal
+
+121
+00:05:34,100 --> 00:05:34,800
+economy.
+
+122
+00:05:34,820 --> 00:05:38,200
+Outside, a central bank issues dollars
+while competing supermarkets fight to sell
+
+123
+00:05:38,220 --> 00:05:39,220
+you cheap groceries.
+
+124
+00:05:39,460 --> 00:05:41,780
+Inside prison, inmates don't
+control the money supply.
+
+125
+00:05:42,220 --> 00:05:45,600
+One monopoly commissary window
+issues every single ramen brick,
+
+126
+00:05:46,040 --> 00:05:49,140
+and strict bag limits cap purchases at
+twenty to twenty-four soups per visit.
+
+127
+00:05:49,440 --> 00:05:51,320
+Now follow the cash
+flowing behind that window.
+
+128
+00:05:51,560 --> 00:05:53,800
+Families wire outside
+dollars into trust accounts,
+
+129
+00:05:54,280 --> 00:05:56,540
+inmates convert those dollars
+into marked-up ramen currency,
+
+130
+00:05:56,960 --> 00:06:00,880
+and states collect commission cuts up to
+thirty-five point six percent on every
+
+131
+00:06:00,900 --> 00:06:01,900
+sale!
+
+132
+00:06:02,667 --> 00:06:06,007
+In April twenty twenty-four, investigative
+reporters at The Appeal published a
+
+133
+00:06:06,027 --> 00:06:09,587
+nine-month audit of official commissary
+price lists across forty-six states.
+
+134
+00:06:10,007 --> 00:06:11,807
+If prison canteens worked
+like normal retail stores,
+
+135
+00:06:12,027 --> 00:06:15,187
+an identical three-ounce pack of Maruchan
+ramen would cost roughly the same
+
+136
+00:06:15,207 --> 00:06:16,027
+nationwide.
+
+137
+00:06:16,047 --> 00:06:18,747
+Outside at Target, a single pack
+sold for about thirty-five cents.
+
+138
+00:06:18,767 --> 00:06:22,747
+Inside Federal Bureau of Prisons camps,
+TRUFACS lists priced ramen between thirty
+
+139
+00:06:22,767 --> 00:06:26,107
+and fifty cents, and Texas listed
+low-sodium ramen at thirty-five cents.
+
+140
+00:06:26,127 --> 00:06:29,825
+Yet Missouri charged fifty-seven cents,
+and Florida prisons charged one dollar and
+
+141
+00:06:29,845 --> 00:06:31,767
+six cents, more than
+triple Target's price!
+
+142
+00:06:31,787 --> 00:06:32,907
+Even inside Arkansas,
+
+143
+00:06:33,387 --> 00:06:36,503
+the exact same chicken ramen cost
+twenty-nine cents at one prison and forty-nine
+
+144
+00:06:36,523 --> 00:06:37,523
+cents down the road.
+
+145
+00:06:37,607 --> 00:06:40,667
+Why do monopoly prices swing by
+more than three hundred percent?
+
+146
+00:06:40,687 --> 00:06:41,687
+Follow the vendor contracts.
+
+147
+00:06:41,947 --> 00:06:45,287
+Private commissary giants bid for
+exclusive state monopolies by promising state
+
+148
+00:06:45,307 --> 00:06:48,407
+corrections agencies a percentage
+kickback, legally called a site commission.
+
+149
+00:06:48,787 --> 00:06:51,867
+Under Florida's five-year,
+one-hundred-seventy-five-million-dollar contract with
+
+150
+00:06:51,887 --> 00:06:55,247
+Keefe Group, the state takes a thirty-five
+point six percent commission on marked-up
+
+151
+00:06:55,267 --> 00:06:56,267
+canteen items!
+
+152
+00:06:56,287 --> 00:06:58,107
+Kentucky takes sixteen
+percent from Union Supply,
+
+153
+00:06:58,367 --> 00:07:01,387
+while Tennessee vendors charge families
+six dollars per online deposit.
+
+154
+00:07:01,407 --> 00:07:04,467
+Economists call profit from
+issuing currency seigniorage.
+
+155
+00:07:04,487 --> 00:07:07,547
+Here, the state and its vendor effectively
+charge a markup on the yard's base money.
+
+156
+00:07:07,787 --> 00:07:10,667
+Watchdogs and The Appeal also pointed
+out a striking corporate overlap:
+
+157
+00:07:11,027 --> 00:07:13,227
+TKC Holdings, backed by
+private equity firm H.I.G.
+
+158
+00:07:13,247 --> 00:07:17,307
+Capital, owns both commissary giant Keefe
+Group and prison dining contractor Trinity
+
+159
+00:07:17,327 --> 00:07:18,327
+Services Group.
+
+160
+00:07:18,367 --> 00:07:21,747
+There's no audited proof that any vendor
+degrades cafeteria meals on purpose to
+
+161
+00:07:21,767 --> 00:07:22,727
+boost noodle sales.
+
+162
+00:07:22,747 --> 00:07:25,607
+You don't even need a conspiracy, though,
+because when lean dining budgets and
+
+163
+00:07:25,627 --> 00:07:27,747
+high-margin canteen
+monopolies sit side by side,
+
+164
+00:07:28,047 --> 00:07:30,267
+every hungry evening pushes
+commissary demand higher.
+
+165
+00:07:31,834 --> 00:07:35,734
+Strip away the crinkly orange wrapper,
+and prison ramen delivers a masterclass on
+
+166
+00:07:35,754 --> 00:07:37,034
+what money actually is.
+
+167
+00:07:37,354 --> 00:07:39,574
+Modern dollars work by government
+decree and public trust.
+
+168
+00:07:39,594 --> 00:07:43,274
+If the financial system froze tomorrow,
+you couldn't boil a twenty-dollar bill for
+
+169
+00:07:43,294 --> 00:07:43,814
+dinner.
+
+170
+00:07:43,834 --> 00:07:44,994
+Ramen isn't fiat currency.
+
+171
+00:07:45,514 --> 00:07:48,214
+It's pure commodity money
+with an edible survival floor.
+
+172
+00:07:48,494 --> 00:07:50,394
+If every informal trade on
+the yard stopped tonight,
+
+173
+00:07:50,714 --> 00:07:54,074
+a twenty-soup stash in your locker still
+feeds you seven thousand six hundred
+
+174
+00:07:54,094 --> 00:07:55,094
+calories.
+
+175
+00:07:55,134 --> 00:07:57,834
+That intrinsic floor also creates
+commodity money's biggest flaw.
+
+176
+00:07:58,154 --> 00:08:01,294
+Just like Radford's smokers burned the
+cigarette supply in nineteen forty-four,
+
+177
+00:08:01,314 --> 00:08:04,094
+hungry inmates eat the ramen
+money supply every single night!
+
+178
+00:08:04,414 --> 00:08:06,474
+To keep liquidity flowing
+between commissary days,
+
+179
+00:08:06,714 --> 00:08:09,314
+informal inmate stores lend
+soups on two-for-one credit,
+
+180
+00:08:09,594 --> 00:08:12,354
+meaning borrow one soup today,
+repay two on canteen day.
+
+181
+00:08:12,634 --> 00:08:14,414
+That's a one hundred percent
+weekly interest rate,
+
+182
+00:08:14,434 --> 00:08:18,294
+proving credit markets and loan sharks
+emerge automatically even when dollars are
+
+183
+00:08:18,314 --> 00:08:19,074
+banned.
+
+184
+00:08:19,094 --> 00:08:21,614
+Meanwhile, a few states finally
+started capping canteen markups,
+
+185
+00:08:21,874 --> 00:08:25,134
+with Michigan trimming food markups to
+fourteen percent and California capping
+
+186
+00:08:25,154 --> 00:08:27,194
+markups at thirty-five percent
+through twenty twenty-eight.
+
+187
+00:08:27,214 --> 00:08:29,614
+Whenever a society's currency
+changes, pay attention,
+
+188
+00:08:30,154 --> 00:08:32,574
+because money always mirrors
+what people fear losing most.
+
+189
+00:08:33,074 --> 00:08:36,274
+When basic meals were secure, prisoners
+traded tobacco to buy a moment of escape.
+
+190
+00:08:36,614 --> 00:08:37,614
+When meal trays shrank to
+
+191
+00:08:38,494 --> 00:08:41,354
+a dollar twenty-five, a fifty-nine-cent
+block of noodles dethroned a hundred-year
+
+192
+00:08:41,374 --> 00:08:42,394
+cigarette standard overnight.
+
+193
+00:08:43,134 --> 00:08:46,574
+Next episode, we hit the street corner
+outside to solve why CVS opens directly
+
+194
+00:08:46,594 --> 00:08:49,154
+across from Walgreens and
+rivals cluster right next door.
+
+195
+00:08:49,534 --> 00:08:51,234
+Subscribe if you like your
+economics with receipts.

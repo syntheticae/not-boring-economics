@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep09",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep09",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep09",
+  "assetName": "ep09_assets_vault.tar.gz",
+  "archiveBytes": 22667159,
+  "archiveSha256": "023a943c3f59e15f18e33f175245110607cdccc44481061cdaa586a2bf68aa02",
+  "rawTotalBytes": 24818010,
+  "fileCount": 13,
+  "archivedUtc": "2026-12-31T03:35:39Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep09 --scope all",
+  "files": [
+    {
+      "path": "public/audio/ep09/full/ep09_ch01_vo.mp3",
+      "bytes": 2297133,
+      "sha256": "d4082006f2a6c5a2dd00c4349db4a7e6f25958441ccc38aecdb2c593908480b4"
+    },
+    {
+      "path": "public/audio/ep09/full/ep09_ch02_vo.mp3",
+      "bytes": 2820909,
+      "sha256": "1b681063049a4e2834a5bb11373691fedaa81d46c4637ab63b20d8e8f90e4c44"
+    },
+    {
+      "path": "public/audio/ep09/full/ep09_ch03_vo.mp3",
+      "bytes": 2767917,
+      "sha256": "7afd52c45c3cbf1aca1dc6441d0936f8dc81bffaf1576bcc6c8f3957e9a3788e"
+    },
+    {
+      "path": "public/audio/ep09/full/ep09_ch04_vo.mp3",
+      "bytes": 3145773,
+      "sha256": "e8e98e8c5a0d81cd937a02a0cb5ce983fd32852e7eaf98b5ae977e5f1c2e10f4"
+    },
+    {
+      "path": "public/audio/ep09/full/ep09_ch05_vo.mp3",
+      "bytes": 3022893,
+      "sha256": "9406ecf5f3904231f9a5e9cf330d6d5e130731b385bd0a2899ea4269003e4341"
+    },
+    {
+      "path": "public/audio/ep09/full/ep09_ch06_vo.mp3",
+      "bytes": 2462253,
+      "sha256": "0967c939502a967cfe9d956ec1018a40acc3633b0ff084b448714b7523d51db9"
+    },
+    {
+      "path": "public/audio/ep09/full/ep09_ch07_vo.mp3",
+      "bytes": 2694189,
+      "sha256": "919810f39b41591d3410b9be39ff56eb3a484f5bf50d4a81fc4ece846061a365"
+    },
+    {
+      "path": "public/audio/ep09/vertical/ep09_short1_vo.mp3",
+      "bytes": 1052973,
+      "sha256": "185d93baab225277851eb5d9da460c07021f291f6127e9ecfc6073b9d68e329f"
+    },
+    {
+      "path": "public/audio/ep09/vertical/ep09_short2_vo.mp3",
+      "bytes": 1117485,
+      "sha256": "522dcc3efa395c83592b5994a4dd602f241c7dac71229eb3c37f6ba930feec7f"
+    },
+    {
+      "path": "public/audio/ep09/vertical/ep09_teaser1_vo.mp3",
+      "bytes": 1028397,
+      "sha256": "cf02726b28112131922526732f9d5c6b06f530278751bb22135f65d64967f248"
+    },
+    {
+      "path": "public/media/ep09/adam_smith_bust_cutout.png",
+      "bytes": 500345,
+      "sha256": "5d924465efde818db8989d5fffe876e3f153ad91a38e1b7381bc2c67bea233b9"
+    },
+    {
+      "path": "public/media/ep09/ep09_thumb_a.png",
+      "bytes": 1134773,
+      "sha256": "d23ad9a68f84bb295d6fa8d60c07d2bfdd0306a0993de9784356f642d30d80c1"
+    },
+    {
+      "path": "public/media/ep09/wealth_of_nations_book_cutout.png",
+      "bytes": 772970,
+      "sha256": "06d3ec414ce7f129cd8866c14f7b32ecd4c686df848f1721c96cc7b877d11962"
+    }
+  ]
+}

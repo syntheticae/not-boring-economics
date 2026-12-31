@@ -1,0 +1,1023 @@
+1
+00:00:00,000 --> 00:00:05,180
+Why are you wasting twice the drive while
+a 1929 math trap costs CVS and Walgreens
+
+2
+00:00:05,200 --> 00:00:06,500
+billions on your corner?
+
+3
+00:00:07,020 --> 00:00:10,280
+Pull up to almost any suburban red light
+in America and look out your windshield.
+
+4
+00:00:10,840 --> 00:00:14,380
+On the left corner sits a red brick
+CVS pharmacy with a drive-thru lane.
+
+5
+00:00:14,400 --> 00:00:17,680
+Right across the painted crosswalk sits
+a blue Walgreens selling the exact same
+
+6
+00:00:17,700 --> 00:00:19,600
+painkillers, greeting
+cards, and toothpaste.
+
+7
+00:00:20,120 --> 00:00:22,640
+Yet drive a few miles deeper into
+the neighborhoods behind them,
+
+8
+00:00:22,660 --> 00:00:24,600
+and families don't have a
+single drugstore nearby.
+
+9
+00:00:25,180 --> 00:00:28,320
+You'll see the exact same pileup across
+every highway exit in the country.
+
+10
+00:00:28,340 --> 00:00:30,760
+Burger King plants its
+sign beside McDonald's.
+
+11
+00:00:30,940 --> 00:00:32,260
+Lowe's builds across from Home Depot.
+
+12
+00:00:32,280 --> 00:00:36,360
+Car dealerships cram onto one strip of
+asphalt while the next exits sit completely
+
+13
+00:00:36,380 --> 00:00:37,280
+empty.
+
+14
+00:00:37,300 --> 00:00:41,180
+Most shoppers blame lazy city zoning
+boards, or assume rival executives are just
+
+15
+00:00:41,200 --> 00:00:42,200
+petty copycats.
+
+16
+00:00:42,520 --> 00:00:44,060
+Both guesses miss the real culprit.
+
+17
+00:00:44,500 --> 00:00:48,180
+In March nineteen twenty-nine, a Columbia
+University mathematical economist named
+
+18
+00:00:48,200 --> 00:00:50,100
+Harold Hotelling proved something wild.
+
+19
+00:00:50,600 --> 00:00:54,940
+Even when two rival bosses hate each
+other, pure rational self-interest drags them
+
+20
+00:00:54,960 --> 00:00:57,680
+onto the exact same street corner,
+hurting customers in the process.
+
+21
+00:00:58,120 --> 00:01:01,940
+Yet fifty years later, three European
+game theorists uncovered a fatal flaw in
+
+22
+00:01:01,960 --> 00:01:02,960
+Hotelling's famous equation.
+
+23
+00:01:03,420 --> 00:01:06,660
+According to their math, two identical
+stores standing wall to wall shouldn't
+
+24
+00:01:06,680 --> 00:01:07,560
+survive at all.
+
+25
+00:01:07,580 --> 00:01:09,900
+They should wipe out each other's
+profits in a brutal price war.
+
+26
+00:01:10,200 --> 00:01:13,640
+So why did American chains still sign
+thirty-seven billion dollars' worth of
+
+27
+00:01:13,660 --> 00:01:14,660
+overlapping corner leases,
+
+28
+00:01:15,340 --> 00:01:18,200
+and why are more than three thousand of
+those pharmacies suddenly shutting their
+
+29
+00:01:18,220 --> 00:01:18,940
+doors?
+
+30
+00:01:18,960 --> 00:01:21,160
+Let's audit the spatial math,
+peer-reviewed retail data,
+
+31
+00:01:21,180 --> 00:01:23,080
+and official SEC Form 10-K filings.
+
+32
+00:01:23,660 --> 00:01:25,080
+As always, this is forensic economics,
+
+33
+00:01:25,740 --> 00:01:26,740
+never financial advice.
+
+34
+00:01:28,000 --> 00:01:31,860
+To see how rival chains trap themselves,
+strip away the traffic lights and walk onto
+
+35
+00:01:31,880 --> 00:01:34,460
+Hotelling's original nineteen
+twenty-nine thought experiment.
+
+36
+00:01:34,900 --> 00:01:37,860
+Picture a straight one-mile
+boardwalk along a sunny beach.
+
+37
+00:01:38,320 --> 00:01:41,980
+A thousand thirsty swimmers sit spread out
+evenly from the north pier to the south
+
+38
+00:01:42,000 --> 00:01:42,480
+pier.
+
+39
+00:01:42,500 --> 00:01:46,580
+Two pushcarts, one red and one blue, sell
+the exact same ice-cold lemonade at a
+
+40
+00:01:46,600 --> 00:01:48,040
+fixed price of three dollars a cup.
+
+41
+00:01:48,400 --> 00:01:51,560
+Because the drinks and prices match,
+swimmers don't care about brand loyalty.
+
+42
+00:01:52,060 --> 00:01:54,840
+Every customer simply walks to whichever
+cart sits closer to their towel.
+
+43
+00:01:54,860 --> 00:01:59,400
+Suppose a smart city planner placed both
+carts to save everyone's feet under the hot
+
+44
+00:01:59,420 --> 00:01:59,980
+sun.
+
+45
+00:02:00,000 --> 00:02:03,500
+The planner parks the red cart at the
+one-quarter-mile mark and the blue cart at the
+
+46
+00:02:03,520 --> 00:02:04,520
+three-quarter-mile mark.
+
+47
+00:02:04,640 --> 00:02:05,640
+Check that split.
+
+48
+00:02:05,660 --> 00:02:08,160
+Red serves the left half of the
+beach, Blue serves the right half,
+
+49
+00:02:08,400 --> 00:02:10,500
+so each vendor gets an even
+fifty percent of the crowd.
+
+50
+00:02:10,980 --> 00:02:12,780
+Better yet, nobody walks
+farther than a quarter mile,
+
+51
+00:02:12,800 --> 00:02:15,280
+and the average swimmer walks
+just one-eighth of a mile.
+
+52
+00:02:15,620 --> 00:02:16,620
+It's clean, fair,
+
+53
+00:02:16,900 --> 00:02:18,260
+and unbeatable for the public.
+
+54
+00:02:18,540 --> 00:02:21,660
+Except that peaceful layout
+lasts about five minutes.
+
+55
+00:02:22,020 --> 00:02:24,020
+Watch what happens when
+the red vendor gets greedy.
+
+56
+00:02:24,040 --> 00:02:26,660
+If Red rolls its cart toward
+the center of the boardwalk,
+
+57
+00:02:27,040 --> 00:02:30,000
+every swimmer behind its back
+still has nowhere closer to go.
+
+58
+00:02:30,460 --> 00:02:33,620
+Meanwhile, Red steals a slice of middle
+swimmers right out of Blue's half!
+
+59
+00:02:33,900 --> 00:02:36,960
+Blue isn't going to watch its sales
+bleed away, so Blue rolls inward too.
+
+60
+00:02:37,380 --> 00:02:40,440
+Both vendors keep inching toward the
+middle until they lock back-to-back at the
+
+61
+00:02:40,460 --> 00:02:41,460
+exact halfway mark.
+
+62
+00:02:41,760 --> 00:02:42,760
+Now audit the scoreboard.
+
+63
+00:02:43,120 --> 00:02:45,220
+Red gets fifty percent,
+Blue gets fifty percent,
+
+64
+00:02:45,240 --> 00:02:47,480
+and neither vendor sold one extra cup!
+
+65
+00:02:47,880 --> 00:02:50,260
+Yet swimmers at the ends of the
+beach now trudge half a mile,
+
+66
+00:02:50,540 --> 00:02:54,040
+doubling the average customer walk from
+one-eighth of a mile to a full quarter mile.
+
+67
+00:02:54,060 --> 00:02:56,680
+Hotelling called this excessive sameness,
+
+68
+00:02:56,700 --> 00:03:00,640
+writing in The Economic Journal that
+unregulated competition packs business
+
+69
+00:03:00,660 --> 00:03:05,260
+districts too tightly and makes everything
+from church sermons to apple cider far
+
+70
+00:03:05,280 --> 00:03:06,280
+too alike.
+
+71
+00:03:07,467 --> 00:03:11,327
+For half a century, economics professors
+taught Hotelling's beach as the universal
+
+72
+00:03:11,347 --> 00:03:12,487
+reason rivals cluster.
+
+73
+00:03:13,127 --> 00:03:15,787
+There was just one problem
+hiding in Hotelling's fine print.
+
+74
+00:03:16,147 --> 00:03:19,707
+He assumed both lemonade carts kept
+their prices frozen while moving!
+
+75
+00:03:20,307 --> 00:03:23,358
+In September nineteen seventy-nine,
+economists Claude d'Aspremont,
+
+76
+00:03:23,378 --> 00:03:27,567
+Jean Gabszewicz, and Jacques-Francois
+Thisse published a sharp six-page rebuttal in
+
+77
+00:03:27,587 --> 00:03:28,847
+the journal Econometrica.
+
+78
+00:03:29,047 --> 00:03:33,087
+They ran the exact same boardwalk math,
+but handed both vendors a marker to change
+
+79
+00:03:33,107 --> 00:03:34,087
+their price signs.
+
+80
+00:03:34,107 --> 00:03:37,547
+The moment prices can move, standing
+shoulder to shoulder turns suicidal.
+
+81
+00:03:38,267 --> 00:03:39,127
+Think about why.
+
+82
+00:03:39,147 --> 00:03:42,847
+When two carts sit half a mile apart,
+cutting your price by ten cents only tempts a
+
+83
+00:03:42,867 --> 00:03:44,627
+few undecided swimmers
+near the middle line.
+
+84
+00:03:44,947 --> 00:03:47,407
+When two identical carts stand
+wall to wall at the center,
+
+85
+00:03:47,867 --> 00:03:49,707
+Zero feet of walking separates them!
+
+86
+00:03:49,967 --> 00:03:51,907
+Drop your lemonade from
+three dollars to two ninety,
+
+87
+00:03:51,927 --> 00:03:55,247
+and you don't just win a few people, you
+steal one hundred percent of your rival's
+
+88
+00:03:55,267 --> 00:03:56,307
+line on the spot!
+
+89
+00:03:56,627 --> 00:03:59,487
+Seconds later, your rival slashes to two
+eighty to snatch the whole beach back.
+
+90
+00:03:59,507 --> 00:04:02,947
+Within twenty minutes, both carts undercut
+each other all the way down to the raw
+
+91
+00:04:02,967 --> 00:04:05,587
+cost of lemons and ice,
+earning zero profit.
+
+92
+00:04:05,607 --> 00:04:09,427
+In game theory, d'Aspremont's team proved
+that no stable price equilibrium even
+
+93
+00:04:09,447 --> 00:04:11,867
+exists when identical sellers
+stand too close together.
+
+94
+00:04:12,187 --> 00:04:15,527
+To survive price competition, smart
+rivals run to opposite ends of town,
+
+95
+00:04:15,827 --> 00:04:17,407
+a strategy called maximum differentiation.
+
+96
+00:04:18,227 --> 00:04:20,107
+You can verify that prediction
+on real American streets.
+
+97
+00:04:20,587 --> 00:04:23,907
+In two thousand two, economists Janet Netz
+and Beck Taylor mapped hundreds of Los
+
+98
+00:04:23,927 --> 00:04:26,807
+Angeles gasoline stations for The
+Review of Economics and Statistics.
+
+99
+00:04:27,287 --> 00:04:30,087
+Because drivers spot three-foot
+glowing fuel prices from blocks away,
+
+100
+00:04:30,367 --> 00:04:33,747
+stations selling plain regular unleaded
+spaced themselves farther apart wherever
+
+101
+00:04:33,767 --> 00:04:35,187
+local price wars ran hot.
+
+102
+00:04:35,207 --> 00:04:38,047
+They only survived on the same corner
+if one station added a car wash,
+
+103
+00:04:38,287 --> 00:04:41,367
+repair bays, or a mini-mart so they
+didn't have to fight purely on gas prices.
+
+104
+00:04:42,967 --> 00:04:45,307
+If standing next door
+triggers deadly price wars,
+
+105
+00:04:45,567 --> 00:04:49,327
+why do Burger King, Lowe's, and car
+dealers still pack onto the exact same block?
+
+106
+00:04:49,747 --> 00:04:52,327
+Two real-world forces
+overpower the price-war risk.
+
+107
+00:04:52,727 --> 00:04:54,507
+Force number one is free
+corporate espionage.
+
+108
+00:04:54,527 --> 00:04:58,087
+Before McDonald's buys a suburban lot,
+its real-estate analysts spend months
+
+109
+00:04:58,107 --> 00:05:00,727
+auditing commuter traffic
+counts, household incomes,
+
+110
+00:05:00,747 --> 00:05:02,387
+school zones, and left-turn lane timing.
+
+111
+00:05:02,867 --> 00:05:04,287
+That demographic homework costs a fortune.
+
+112
+00:05:04,687 --> 00:05:07,627
+In a famous two thousand five RAND Journal
+of Economics paper titled Where's the
+
+113
+00:05:07,647 --> 00:05:11,487
+Beef, economists Otto Toivanen and Michael
+Waterson studied every McDonald's and
+
+114
+00:05:11,507 --> 00:05:14,287
+Burger King opening across hundreds of
+British districts between nineteen ninety-one
+
+115
+00:05:14,307 --> 00:05:15,767
+and nineteen ninety-five.
+
+116
+00:05:15,787 --> 00:05:19,347
+They discovered a powerful spillover
+effect: having a rival burger outlet already in
+
+117
+00:05:19,367 --> 00:05:22,507
+a district significantly boosted the odds
+that the competing chain entered that
+
+118
+00:05:22,527 --> 00:05:23,587
+exact same area!
+
+119
+00:05:23,947 --> 00:05:27,027
+Why pay for risky guesswork when you can
+let your rival test the water and park
+
+120
+00:05:27,047 --> 00:05:28,227
+right beside a proven winner?
+
+121
+00:05:28,667 --> 00:05:31,847
+Force number two comes from shopper
+psychology whenever purchases get expensive or
+
+122
+00:05:31,867 --> 00:05:32,567
+uncertain.
+
+123
+00:05:32,587 --> 00:05:34,487
+Buying a diamond engagement
+ring, a leather sofa,
+
+124
+00:05:34,767 --> 00:05:37,527
+or a used pickup truck doesn't work
+like grabbing a cup of lemonade.
+
+125
+00:05:37,747 --> 00:05:40,927
+You want to inspect five options in
+person, and you don't trust the first
+
+126
+00:05:40,947 --> 00:05:42,027
+salesperson's price tag.
+
+127
+00:05:42,327 --> 00:05:45,507
+Economist Hideo Konishi proved in his two
+thousand five Journal of Urban Economics
+
+128
+00:05:45,527 --> 00:05:49,267
+study that competing specialty stores
+cluster on Auto Rows and Manhattan's
+
+129
+00:05:49,287 --> 00:05:52,107
+Forty-Seventh Street Diamond District
+to slash consumer search costs.
+
+130
+00:05:52,547 --> 00:05:55,287
+Imagine one isolated jewelry shop
+sitting twenty minutes out of town.
+
+131
+00:05:55,527 --> 00:05:58,307
+Shoppers skip that drive because if
+the store's rings look overpriced,
+
+132
+00:05:58,327 --> 00:06:01,187
+their whole afternoon is wasted, and
+the jeweler knows they're captive.
+
+133
+00:06:01,587 --> 00:06:03,867
+Put twelve rival jewelers
+shoulder to shoulder on one block,
+
+134
+00:06:03,887 --> 00:06:06,527
+and the cluster itself acts
+as a price-honesty guarantee!
+
+135
+00:06:07,107 --> 00:06:10,947
+Shoppers flock to that single street
+knowing rivals have to bid fairly,
+
+136
+00:06:11,147 --> 00:06:16,147
+growing total foot traffic so fast that
+a slice of a giant crowd beats owning an
+
+137
+00:06:16,167 --> 00:06:17,167
+empty corner alone.
+
+138
+00:06:18,567 --> 00:06:21,127
+Put an American four-way suburban
+intersection in three dimensions,
+
+139
+00:06:21,487 --> 00:06:24,087
+and you'll see how pharmacy giants
+turned Hotelling's beach into a
+
+140
+00:06:24,107 --> 00:06:26,267
+thirty-seven-billion-dollar
+real-estate trap.
+
+141
+00:06:26,607 --> 00:06:29,087
+Because health insurance co-pays shielded
+prescription prices at the register,
+
+142
+00:06:29,487 --> 00:06:32,127
+CVS and Walgreens didn't
+fear a gas-station price war.
+
+143
+00:06:32,427 --> 00:06:35,807
+Instead, both chains signed
+fifteen-to-twenty-five-year triple-net leases on the
+
+144
+00:06:35,827 --> 00:06:39,687
+exact same signalized hard corners just
+to intercept drivers before they turned
+
+145
+00:06:39,707 --> 00:06:40,427
+left!
+
+146
+00:06:40,447 --> 00:06:43,747
+Now rotate behind those brick facades as
+prescriptions shift to mail delivery and
+
+147
+00:06:43,767 --> 00:06:45,587
+online carts steal front-store toiletries.
+
+148
+00:06:45,787 --> 00:06:49,307
+Customer traffic splits across twin
+corners, yet locked twenty-year rent obligations
+
+149
+00:06:49,327 --> 00:06:52,727
+keep siphoning nearly six billion
+dollars a year out of both chains!
+
+150
+00:06:54,367 --> 00:06:58,507
+Open the audited SEC Form 10-K balance
+sheets for CVS Health and Walgreens Boots
+
+151
+00:06:58,527 --> 00:07:02,447
+Alliance, and the price tag of that corner
+arms race hits like a freight train.
+
+152
+00:07:02,727 --> 00:07:04,807
+Under ASC eight-forty-two
+lease accounting rules,
+
+153
+00:07:04,887 --> 00:07:07,567
+corporations can't hide long-term
+store rent off the books anymore.
+
+154
+00:07:08,067 --> 00:07:10,507
+According to CVS Health's
+twenty twenty-five Form 10-K,
+
+155
+00:07:10,747 --> 00:07:14,627
+CVS ended the year carrying fifteen point
+three eight billion dollars in operating
+
+156
+00:07:14,647 --> 00:07:17,567
+lease liabilities across more than
+nine thousand retail locations,
+
+157
+00:07:17,807 --> 00:07:20,967
+paying two point four billion dollars
+a year in operating lease cost.
+
+158
+00:07:20,987 --> 00:07:25,017
+Across the crosswalk, Walgreens' last
+full Form 10-K reported twenty-three point
+
+159
+00:07:25,037 --> 00:07:28,776
+three billion dollars in operating lease
+liabilities across eighty-five hundred
+
+160
+00:07:28,796 --> 00:07:29,507
+sixty U.S.
+
+161
+00:07:29,527 --> 00:07:32,936
+stores, with twenty-one point six six
+billion still sitting on its mid-twenty
+
+162
+00:07:32,956 --> 00:07:36,487
+twenty-five balance sheet and three point
+four seven billion dollars a year in lease
+
+163
+00:07:36,507 --> 00:07:37,267
+expense!
+
+164
+00:07:37,287 --> 00:07:40,067
+Add just those two rivals together, and
+you're staring at roughly thirty-seven
+
+165
+00:07:40,087 --> 00:07:43,907
+billion dollars in locked real-estate
+commitments and five point eight seven billion
+
+166
+00:07:43,927 --> 00:07:45,247
+dollars in annual lease bills!
+
+167
+00:07:45,527 --> 00:07:49,167
+For twenty years, high prescription
+margins easily paid that corner premium while
+
+168
+00:07:49,187 --> 00:07:52,307
+impulse buyers grabbed markup shampoo,
+candy, and batteries up front.
+
+169
+00:07:52,667 --> 00:07:54,587
+Then two jaws snapped shut at once.
+
+170
+00:07:54,947 --> 00:07:58,107
+Pharmacy benefit managers compressed
+prescription reimbursement rates to the bone,
+
+171
+00:07:58,367 --> 00:08:01,747
+while Amazon, Target, and Costco drained
+away the high-margin front-of-store
+
+172
+00:08:01,767 --> 00:08:02,767
+shopping basket.
+
+173
+00:08:02,847 --> 00:08:05,167
+When front-store sales shrivel and
+prescriptions arrive on your porch,
+
+174
+00:08:05,507 --> 00:08:08,587
+paying double rent to split one
+intersection becomes mathematical poison.
+
+175
+00:08:09,107 --> 00:08:12,117
+CVS completed nine hundred store closures
+between twenty twenty-two and twenty
+
+176
+00:08:12,137 --> 00:08:13,987
+twenty-four to thin out
+overlapping density,
+
+177
+00:08:14,587 --> 00:08:17,627
+then slated roughly two hundred seventy
+more closures in twenty twenty-five.
+
+178
+00:08:17,647 --> 00:08:21,387
+Walgreens launched a twelve-hundred-store
+shutdown covering fourteen percent of its
+
+179
+00:08:21,407 --> 00:08:21,767
+U.S.
+
+180
+00:08:21,787 --> 00:08:25,067
+footprint before private-equity firm
+Sycamore Partners bought the company out in a
+
+181
+00:08:25,087 --> 00:08:27,347
+ten-billion-dollar August
+twenty twenty-five deal.
+
+182
+00:08:27,767 --> 00:08:31,147
+And third-wheel rival Rite Aid filed its
+second Chapter Eleven bankruptcy in May
+
+183
+00:08:31,167 --> 00:08:34,244
+twenty twenty-five, liquidating and
+closing every single one of its more than twelve
+
+184
+00:08:34,264 --> 00:08:35,347
+hundred remaining stores!
+
+185
+00:08:36,934 --> 00:08:38,554
+Once you learn to spot
+Hotelling's gravity,
+
+186
+00:08:39,034 --> 00:08:41,454
+you'll realize it bends far more
+than brick-and-mortar real estate.
+
+187
+00:08:41,714 --> 00:08:43,854
+Check your flight search screen the
+next time you book a morning trip.
+
+188
+00:08:44,094 --> 00:08:47,514
+Three rival airlines will schedule jets
+between the exact same two cities at
+
+189
+00:08:47,534 --> 00:08:49,794
+eight-oh-five, eight-ten, and
+eight-fifteen in the morning,
+
+190
+00:08:50,094 --> 00:08:52,054
+leaving eleven-thirty completely empty!
+
+191
+00:08:52,454 --> 00:08:55,714
+Economists Severin Borenstein and Janet
+Netz proved in the International Journal of
+
+192
+00:08:55,734 --> 00:08:59,354
+Industrial Organization that airlines
+treat the twenty-four-hour clock just like
+
+193
+00:08:59,374 --> 00:09:00,514
+Hotelling's one-mile beach.
+
+194
+00:09:00,974 --> 00:09:04,654
+Whenever fare competition softens,
+carriers bunch departure times right around peak
+
+195
+00:09:04,674 --> 00:09:07,154
+commuter windows to split
+business flyers down the middle,
+
+196
+00:09:07,374 --> 00:09:09,954
+even though passengers stuck with
+mid-morning schedules get stranded.
+
+197
+00:09:10,414 --> 00:09:13,314
+You can watch the exact same clustering
+play out inside your pocket every single
+
+198
+00:09:13,334 --> 00:09:13,794
+day.
+
+199
+00:09:13,814 --> 00:09:15,834
+Smartphone rectangles look
+nearly indistinguishable.
+
+200
+00:09:16,374 --> 00:09:20,114
+Streaming services greenlight copycat
+true-crime docuseries in the exact same month,
+
+201
+00:09:20,494 --> 00:09:23,374
+and rival social apps clone the same
+vertical video feed within weeks.
+
+202
+00:09:23,794 --> 00:09:27,334
+Whenever executives care more about not
+losing the median customer than inventing
+
+203
+00:09:27,354 --> 00:09:30,134
+new territory, every competitor
+gravitates toward safe,
+
+204
+00:09:30,334 --> 00:09:31,214
+crowded sameness.
+
+205
+00:09:31,234 --> 00:09:34,594
+Ninety-seven years after Harold
+Hotelling sketched two carts on a line,
+
+206
+00:09:34,614 --> 00:09:38,234
+America's hollowed-out pharmacy corners
+prove that spatial game theory always
+
+207
+00:09:38,254 --> 00:09:39,254
+collects its bill.
+
+208
+00:09:39,474 --> 00:09:42,474
+Opening right next door to your fiercest
+rival works brilliantly when you're pooling
+
+209
+00:09:42,494 --> 00:09:44,554
+comparison shoppers like
+Manhattan's Diamond District,
+
+210
+00:09:44,874 --> 00:09:47,014
+or free-riding on traffic
+research with sticky prices.
+
+211
+00:09:47,474 --> 00:09:50,854
+The instant buyers stop walking across the
+crosswalk and start comparing prices on
+
+212
+00:09:50,874 --> 00:09:54,451
+glass screens, twenty-year corner leases
+turn from a defensive fortress into dead
+
+213
+00:09:54,471 --> 00:09:54,954
+weight.
+
+214
+00:09:54,974 --> 00:09:58,554
+Next episode, we crack open a fresh
+corporate Form 10-K filing to follow where
+
+215
+00:09:58,574 --> 00:10:01,614
+billions in seemingly ordinary
+customer cash really end up.
+
+216
+00:10:01,874 --> 00:10:03,534
+Subscribe if you like your
+economics with receipts.

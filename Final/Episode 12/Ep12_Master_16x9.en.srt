@@ -1,0 +1,916 @@
+1
+00:00:00,000 --> 00:00:02,300
+Imagine a Yale economist
+walking into a room,
+
+2
+00:00:02,520 --> 00:00:06,200
+holding up a crisp one-dollar bill, and
+auctioning it off to the highest bidder.
+
+3
+00:00:06,500 --> 00:00:08,800
+Two simple rules: bids
+rise five cents at a time,
+
+4
+00:00:08,960 --> 00:00:10,160
+and the highest bidder wins the dollar.
+
+5
+00:00:10,380 --> 00:00:11,200
+Sounds easy, right?
+
+6
+00:00:11,220 --> 00:00:13,160
+Nobody on earth would ever bid
+more than ninety-five cents.
+
+7
+00:00:13,560 --> 00:00:15,440
+Now add ONE tiny twist:
+
+8
+00:00:15,900 --> 00:00:18,440
+the second-highest bidder
+ALSO has to pay their bid —
+
+9
+00:00:18,460 --> 00:00:20,300
+and walks away with absolutely nothing.
+
+10
+00:00:20,780 --> 00:00:24,520
+That single tweak — invented by game
+theorist Martin Shubik in nineteen seventy-one
+
+11
+00:00:24,540 --> 00:00:27,160
+and published in the Journal
+of Conflict Resolution —
+
+12
+00:00:27,180 --> 00:00:30,980
+turns sharp, rational adults
+into financial kamikazes.
+
+13
+00:00:31,000 --> 00:00:33,740
+When Shubik ran the Dollar Auction
+at parties and university seminars,
+
+14
+00:00:34,200 --> 00:00:38,420
+a single one-dollar bill routinely drew
+total payments of three to five dollars.
+
+15
+00:00:38,740 --> 00:00:42,540
+And in two thousand two, Northwestern
+Kellogg professor Keith Murnihan documented an
+
+16
+00:00:42,560 --> 00:00:47,440
+executive MBA class where bidding for one
+twenty-dollar bill spiraled all the way to
+
+17
+00:00:47,460 --> 00:00:50,660
+two thousand dollars — one
+hundred times face value!
+
+18
+00:00:51,120 --> 00:00:53,680
+Wait — how do elite MBA
+students, online shoppers,
+
+19
+00:00:53,700 --> 00:00:57,960
+and billion-dollar telecom boards fall
+straight into a trap a fifth-grader can spot
+
+20
+00:00:57,980 --> 00:00:58,300
+on paper?
+
+21
+00:00:58,320 --> 00:01:01,600
+Because once two rivals cross
+one razor-thin penny threshold,
+
+22
+00:01:02,080 --> 00:01:04,680
+every outrageous bid becomes
+mathematically rational!
+
+23
+00:01:05,220 --> 00:01:09,440
+From one hundred sixty-six thousand
+real-world penny auctions to eighty-one billion
+
+24
+00:01:09,460 --> 00:01:10,340
+dollars in U.S.
+
+25
+00:01:10,360 --> 00:01:14,400
+5G spectrum wars, let's audit the
+exact math of the Dollar Auction —
+
+26
+00:01:14,420 --> 00:01:16,500
+and how to spot it before
+you ever raise a paddle.
+
+27
+00:01:16,900 --> 00:01:20,100
+As always, this is forensic economic
+analysis, never financial advice.
+
+28
+00:01:21,700 --> 00:01:25,740
+Let's climb the bidding ladder one nickel
+at a time so you can feel the snare snap
+
+29
+00:01:25,760 --> 00:01:26,740
+shut in real time.
+
+30
+00:01:26,760 --> 00:01:30,560
+Bidder A opens at fifty cents — an easy
+fifty-cent profit if nobody answers.
+
+31
+00:01:30,580 --> 00:01:34,120
+Bidder B jumps to fifty-five cents —
+still forty-five cents of free cash.
+
+32
+00:01:34,620 --> 00:01:38,260
+Back and forth the two paddles climb until
+Bidder A sits at ninety-five cents and
+
+33
+00:01:38,280 --> 00:01:40,160
+Bidder B hits one full dollar.
+
+34
+00:01:40,500 --> 00:01:41,320
+Freeze the clock right here.
+
+35
+00:01:41,340 --> 00:01:44,020
+Bidder B holds the high bid
+at one dollar — zero profit,
+
+36
+00:01:44,280 --> 00:01:45,120
+zero loss.
+
+37
+00:01:45,140 --> 00:01:47,300
+Now put yourself in Bidder A's
+chair and check your two options.
+
+38
+00:01:47,800 --> 00:01:50,780
+Option one: drop out right now and
+lose ninety-five cents for certain.
+
+39
+00:01:50,800 --> 00:01:53,800
+Option two: bid one dollar and five cents.
+
+40
+00:01:53,820 --> 00:01:56,300
+If you win at one-oh-five,
+you hand over a dollar five,
+
+41
+00:01:56,580 --> 00:02:00,480
+collect the dollar bill, and lose only
+FIVE cents instead of ninety-five cents!
+
+42
+00:02:00,680 --> 00:02:03,780
+Bidding MORE than a dollar for a
+dollar just saved you ninety cents!
+
+43
+00:02:04,220 --> 00:02:07,520
+Now flip the table to Bidder B, who is
+suddenly staring at a guaranteed one-dollar
+
+44
+00:02:07,540 --> 00:02:08,480
+loss.
+
+45
+00:02:08,500 --> 00:02:12,220
+Bid one dollar and ten cents, and B
+slashes their loss from one dollar down to ten
+
+46
+00:02:12,240 --> 00:02:14,160
+cents — another ninety-cent rescue!
+
+47
+00:02:14,540 --> 00:02:18,220
+Every single nickel above one dollar
+offers the exact same seductive bargain:
+
+48
+00:02:18,240 --> 00:02:21,680
+risk five more cents to cut a
+certain loss by ninety cents.
+
+49
+00:02:22,080 --> 00:02:25,320
+By the time Bidder A finally wins at
+three dollars and forty cents and Bidder B
+
+50
+00:02:25,340 --> 00:02:27,320
+surrenders at three dollars
+and thirty-five cents,
+
+51
+00:02:27,340 --> 00:02:29,540
+the winner loses two
+dollars and forty cents,
+
+52
+00:02:29,560 --> 00:02:31,773
+the runner-up bleeds three
+dollars and thirty-five cents,
+
+53
+00:02:31,793 --> 00:02:34,620
+and the auctioneer pockets six
+dollars and seventy-five cents —
+
+54
+00:02:34,640 --> 00:02:37,780
+a five-dollar-seventy-five pure
+windfall off one dollar bill!
+
+55
+00:02:39,267 --> 00:02:43,407
+If the arithmetic alone wasn't brutal
+enough, human psychology pours gasoline right
+
+56
+00:02:43,427 --> 00:02:44,307
+onto the ladder.
+
+57
+00:02:44,327 --> 00:02:47,067
+In his landmark nineteen eighty
+study, Too Much Invested to Quit,
+
+58
+00:02:47,387 --> 00:02:50,767
+psychologist Allan Teger tracked
+laboratory pairs playing the Dollar Auction and
+
+59
+00:02:50,787 --> 00:02:52,667
+caught a sharp three-stage mental flip.
+
+60
+00:02:52,987 --> 00:02:55,647
+Early on, bidders chase economic
+profit — grabbing a cheap dollar.
+
+61
+00:02:56,047 --> 00:02:59,567
+Right at the ninety-five-cent threshold,
+the motive flips to damage control —
+
+62
+00:02:59,587 --> 00:03:00,587
+rescuing a sunk bid.
+
+63
+00:03:00,907 --> 00:03:03,367
+Past two dollars, cold
+math vanishes completely:
+
+64
+00:03:03,947 --> 00:03:07,207
+players flip into interpersonal spite,
+raising the paddle just to punish their rival
+
+65
+00:03:07,227 --> 00:03:08,547
+and save face in front of the room.
+
+66
+00:03:08,567 --> 00:03:12,007
+That competitive heat explains how
+Keith Murnighan's Kellogg executive MBA
+
+67
+00:03:12,027 --> 00:03:15,507
+classrooms regularly pushed a plain
+twenty-dollar bill above fifty dollars —
+
+68
+00:03:15,527 --> 00:03:18,687
+and in his famous two thousand two
+Journal of Management Education report,
+
+69
+00:03:19,167 --> 00:03:23,407
+two executives locked eyes and escalated
+a single twenty-dollar bill all the way to
+
+70
+00:03:23,427 --> 00:03:24,887
+two thousand dollars!
+
+71
+00:03:24,907 --> 00:03:27,087
+Neither bidder thought a twenty
+was magically worth two grand;
+
+72
+00:03:27,527 --> 00:03:29,907
+both players simply refused to
+be the fool who blinked first.
+
+73
+00:03:30,347 --> 00:03:32,447
+Think that madness stays trapped
+inside business-school lectures?
+
+74
+00:03:32,947 --> 00:03:36,327
+Meet the commercial Dollar Auction:
+online penny auctions like Swoopo.
+
+75
+00:03:36,347 --> 00:03:38,807
+Every time you click bid, the
+item price ticks up one penny,
+
+76
+00:03:39,167 --> 00:03:42,987
+the countdown clock resets, and you pay
+a non-refundable seventy-five-cent fee —
+
+77
+00:03:43,007 --> 00:03:44,007
+win or lose!
+
+78
+00:03:44,147 --> 00:03:46,267
+In a two thousand sixteen Review
+of Economic Studies paper,
+
+79
+00:03:46,487 --> 00:03:50,113
+UC Berkeley Haas economist Ned Augenblick
+audited one hundred sixty-six thousand
+
+80
+00:03:50,133 --> 00:03:52,207
+real-world penny auctions
+spanning four years.
+
+81
+00:03:52,227 --> 00:03:55,127
+Standard rational equilibrium
+predicts zero percent profit.
+
+82
+00:03:55,487 --> 00:03:56,487
+The audited reality?
+
+83
+00:03:56,827 --> 00:03:59,587
+Average auctioneer profit
+margins exceeded fifty percent!
+
+84
+00:03:59,607 --> 00:04:03,527
+Even wilder: across more than two
+thousand auctions for direct cash prizes —
+
+85
+00:04:03,547 --> 00:04:07,147
+literal online Dollar Auctions — total
+bidder payments averaged two hundred four
+
+86
+00:04:07,167 --> 00:04:09,107
+percent of the cash prize's face value.
+
+87
+00:04:09,507 --> 00:04:13,027
+Real shoppers paid two dollars and four
+cents for every dollar of literal cash!
+
+88
+00:04:14,767 --> 00:04:18,467
+Now scale Martin Shubik's five-cent
+parlor game up by eleven zeros.
+
+89
+00:04:18,947 --> 00:04:21,967
+In March two thousand, the British
+government auctioned five twenty-year licenses
+
+90
+00:04:21,987 --> 00:04:24,627
+for third-generation — 3G
+— mobile radio spectrum.
+
+91
+00:04:25,167 --> 00:04:28,847
+Before bidding opened, the UK Treasury
+forecast total proceeds of roughly one to
+
+92
+00:04:28,867 --> 00:04:29,567
+three billion pounds.
+
+93
+00:04:29,587 --> 00:04:31,867
+One hundred fifty relentless rounds later,
+
+94
+00:04:31,887 --> 00:04:36,307
+five telecom giants signed checks totaling
+twenty-two point five billion pounds —
+
+95
+00:04:36,327 --> 00:04:39,627
+roughly thirty-four billion dollars, two
+and a half percent of Britain's entire
+
+96
+00:04:39,647 --> 00:04:43,027
+Gross National Product, and seven and a
+half times the Treasury's high estimate!
+
+97
+00:04:43,047 --> 00:04:46,727
+Four months later, Germany ran its own
+3G spectrum sale and shattered the record
+
+98
+00:04:46,747 --> 00:04:49,007
+again at fifty point eight billion euros —
+
+99
+00:04:49,027 --> 00:04:50,947
+nearly one hundred billion Deutsche Marks!
+
+100
+00:04:50,967 --> 00:04:54,027
+Wait: why did telecom boards escalate
+like Dollar Auction players when losing
+
+101
+00:04:54,047 --> 00:04:55,107
+bidders did not pay the government?
+
+102
+00:04:55,487 --> 00:04:56,847
+Because of ALREADY-SUNK networks!
+
+103
+00:04:57,327 --> 00:05:00,267
+Incumbent carriers had already poured
+tens of billions into cell towers,
+
+104
+00:05:00,787 --> 00:05:02,267
+retail stores, and subscriber bases.
+
+105
+00:05:02,567 --> 00:05:05,607
+Walking away without 3G spectrum
+threatened to turn those sunk networks into
+
+106
+00:05:05,627 --> 00:05:09,627
+obsolete stranded assets — making every
+marginal round feel like overpaying slightly
+
+107
+00:05:09,647 --> 00:05:11,527
+more versus losing the entire business.
+
+108
+00:05:11,547 --> 00:05:15,247
+After the dust settled, European telecom
+market valuations fell roughly sixty
+
+109
+00:05:15,267 --> 00:05:18,387
+percent from their peaks, British
+Telecom's leadership was forced out,
+
+110
+00:05:18,587 --> 00:05:21,867
+and British mobile carrier O2's chief
+executive openly admitted to shareholders in
+
+111
+00:05:21,887 --> 00:05:24,447
+two thousand three that too much
+was paid at the top of the market.
+
+112
+00:05:24,747 --> 00:05:26,987
+Did corporate boardrooms cure
+the fever two decades later?
+
+113
+00:05:27,267 --> 00:05:30,351
+Pull the Federal Communications
+Commission's official ledger for Auction One Hundred
+
+114
+00:05:30,371 --> 00:05:31,787
+Seven — the twenty twenty-one U.S.
+
+115
+00:05:31,807 --> 00:05:33,327
+5G C-Band spectrum sale.
+
+116
+00:05:33,347 --> 00:05:36,307
+Fifty-seven qualified bidders fought
+across five thousand six hundred eighty-four
+
+117
+00:05:36,327 --> 00:05:40,687
+licenses, blowing past Wall Street's
+thirty-to-forty-billion-dollar estimates to
+
+118
+00:05:40,707 --> 00:05:43,467
+reach eighty-one point one seven
+billion dollars in gross bids!
+
+119
+00:05:43,907 --> 00:05:47,287
+Verizon alone pledged forty-five
+point four five billion dollars —
+
+120
+00:05:47,307 --> 00:05:50,767
+announcing a twenty-five-billion-dollar
+JPMorgan Chase loan to fund it —
+
+121
+00:05:50,787 --> 00:05:54,727
+while AT&T pledged twenty-three point
+four billion and T-Mobile nine point three
+
+122
+00:05:54,747 --> 00:05:55,367
+billion.
+
+123
+00:05:55,387 --> 00:05:56,767
+When your rival holds mid-band 5G,
+
+124
+00:05:57,227 --> 00:06:00,547
+quitting feels fatal — so every round
+becomes one more nickel on the ladder.
+
+125
+00:06:02,100 --> 00:06:05,700
+Put the Dollar Auction engine into three
+dimensions and you can watch the trap lock
+
+126
+00:06:05,720 --> 00:06:06,720
+in real time.
+
+127
+00:06:07,080 --> 00:06:09,300
+At dead center sits one fixed prize —
+
+128
+00:06:09,320 --> 00:06:11,660
+a single one-dollar bill
+that never grows an inch.
+
+129
+00:06:12,140 --> 00:06:16,500
+On either side, two rival paddles climb
+step by step past ninety-five cents,
+
+130
+00:06:16,700 --> 00:06:20,960
+stacking tall crimson debt towers while
+golden payment coins pour straight into the
+
+131
+00:06:20,980 --> 00:06:23,980
+auctioneer's vault from BOTH players
+— winner and runner-up alike.
+
+132
+00:06:24,400 --> 00:06:27,380
+Now pull back from a classroom
+table to national radio airwaves.
+
+133
+00:06:27,680 --> 00:06:30,860
+The exact same mechanics play out
+beneath billion-dollar telecom towers:
+
+134
+00:06:30,880 --> 00:06:33,320
+once carriers sink vast
+networks into the ground,
+
+135
+00:06:33,640 --> 00:06:37,680
+fear of stranded assets stacks massive
+spectrum debt blocks right on top of the
+
+136
+00:06:37,700 --> 00:06:38,320
+prize.
+
+137
+00:06:38,340 --> 00:06:40,840
+Look at what happened in Britain once
+bidders finally felt the hangover:
+
+138
+00:06:41,140 --> 00:06:45,220
+UK spectrum proceeds collapsed from
+twenty-two point five billion pounds in 3G down
+
+139
+00:06:45,240 --> 00:06:49,640
+to two point three billion in 4G and
+just one point three eight billion in 5G
+
+140
+00:06:50,400 --> 00:06:53,840
+— a ninety-four percent plunge once
+telecoms stopped playing the escalation game.
+
+141
+00:06:55,267 --> 00:06:57,827
+Wait — is the Dollar Auction
+mathematically unbeatable,
+
+142
+00:06:58,227 --> 00:07:00,227
+or does game theory offer
+an actual escape hatch?
+
+143
+00:07:00,607 --> 00:07:03,927
+In nineteen eighty-six, Barry O'Neill
+published the formal solution in the Journal
+
+144
+00:07:03,947 --> 00:07:04,947
+of Conflict Resolution.
+
+145
+00:07:05,507 --> 00:07:08,247
+Assume both bidders hold a
+known, finite cash limit —
+
+146
+00:07:08,267 --> 00:07:10,067
+say two dollars and
+fifty cents in nickels.
+
+147
+00:07:10,267 --> 00:07:12,567
+Instead of reacting
+forward one bid at a time,
+
+148
+00:07:12,587 --> 00:07:15,107
+O'Neill worked BACKWARD
+from the very last nickel.
+
+149
+00:07:15,567 --> 00:07:19,607
+Under perfect backward induction, the
+rational first player opens at exactly sixty
+
+150
+00:07:19,627 --> 00:07:22,367
+cents — and the second player
+stays completely silent!
+
+151
+00:07:22,767 --> 00:07:24,747
+Zero bidding war, forty-cent clean profit!
+
+152
+00:07:24,767 --> 00:07:28,447
+Then why does O'Neill's clean equilibrium
+almost never appear in the wild?
+
+153
+00:07:28,827 --> 00:07:29,827
+Three brutal reasons.
+
+154
+00:07:30,167 --> 00:07:33,787
+First, in business and daily life, you
+almost never know your rival's true cash
+
+155
+00:07:33,807 --> 00:07:35,027
+limit or borrowing capacity.
+
+156
+00:07:35,627 --> 00:07:39,347
+Second, human brains struggle to compute
+ten moves of backward induction under a
+
+157
+00:07:39,367 --> 00:07:39,787
+ticking clock.
+
+158
+00:07:39,807 --> 00:07:42,647
+And third, a twenty nineteen
+laboratory study by Morone,
+
+159
+00:07:42,667 --> 00:07:46,987
+Nuzzo, and Caferra found that solo
+first-time bidders escalate far worse than
+
+160
+00:07:47,007 --> 00:07:50,207
+disciplined teams — proving that
+ego and isolation fuel the spiral!
+
+161
+00:07:50,667 --> 00:07:54,407
+Yet look at the encouraging proof buried
+inside both lab experiments and Britain's
+
+162
+00:07:54,427 --> 00:07:55,427
+official spectrum archives:
+
+163
+00:07:55,867 --> 00:07:57,467
+experience DOES break the spell.
+
+164
+00:07:57,847 --> 00:08:00,847
+Just as repeated lab players stop
+overbidding after getting burned once,
+
+165
+00:08:01,247 --> 00:08:05,047
+UK mobile carriers learned from their
+twenty-two-point-five-billion-pound 3G
+
+166
+00:08:05,067 --> 00:08:05,747
+hangover.
+
+167
+00:08:05,767 --> 00:08:09,547
+When Britain auctioned 4G in twenty
+thirteen, total bids dropped ninety percent to
+
+168
+00:08:09,567 --> 00:08:13,267
+two point three billion pounds; by the
+twenty eighteen and twenty twenty-one 5G
+
+169
+00:08:13,287 --> 00:08:16,979
+auctions, proceeds settled cleanly at
+one point three seven and one point three
+
+170
+00:08:16,999 --> 00:08:17,999
+eight billion pounds.
+
+171
+00:08:18,147 --> 00:08:21,367
+Once boards locked in a hard
+walk-away ceiling BEFORE round one,
+
+172
+00:08:21,647 --> 00:08:23,047
+the Dollar Auction lost its grip.
+
+173
+00:08:24,567 --> 00:08:27,027
+Step out of the lecture
+hall and scan your own life,
+
+174
+00:08:27,427 --> 00:08:29,984
+because Dollar Auctions
+wear everyday disguises —
+
+175
+00:08:30,004 --> 00:08:31,004
+real-estate bidding wars,
+
+176
+00:08:31,487 --> 00:08:32,487
+startup price subsidies,
+
+177
+00:08:32,987 --> 00:08:35,107
+endless lawsuits, and project scope creep.
+
+178
+00:08:35,467 --> 00:08:38,887
+Before you ever commit round one,
+run a three-point forensic check:
+
+179
+00:08:39,327 --> 00:08:41,367
+Are your prior bids
+non-refundable even if you lose?
+
+180
+00:08:41,627 --> 00:08:44,127
+Is a visible rival pushing
+you under time pressure?
+
+181
+00:08:44,347 --> 00:08:46,447
+And do you lack a written walk-away limit?
+
+182
+00:08:46,647 --> 00:08:50,252
+If all three boxes light up red, remember
+the sharpest irony in Martin Shubik's
+
+183
+00:08:50,272 --> 00:08:53,847
+nineteen seventy-one paper: once two
+players cross the break-even threshold,
+
+184
+00:08:54,407 --> 00:08:58,027
+the smartest move is no longer winning —
+it is taking the early loss while it is
+
+185
+00:08:58,047 --> 00:09:00,427
+still small, or refusing to
+raise your paddle at all.
+
+186
+00:09:00,907 --> 00:09:05,147
+The ONLY guaranteed winner of an
+open-ended all-pay war is the auctioneer holding
+
+187
+00:09:05,167 --> 00:09:05,967
+the gavel.
+
+188
+00:09:05,987 --> 00:09:10,267
+So the next time a tiny incremental choice
+whispers that just one more bid will
+
+189
+00:09:10,287 --> 00:09:11,847
+rescue everything you already spent,
+
+190
+00:09:12,327 --> 00:09:16,067
+picture that crisp one-dollar bill selling
+for three dollars and forty cents —
+
+191
+00:09:16,087 --> 00:09:18,367
+and walk away while your
+wallet is still intact.
+
+192
+00:09:18,387 --> 00:09:22,507
+Next episode, we audit another hidden
+economic puzzle straight from official public
+
+193
+00:09:22,527 --> 00:09:23,307
+records.
+
+194
+00:09:23,327 --> 00:09:24,927
+Subscribe if you like your
+economics with receipts.

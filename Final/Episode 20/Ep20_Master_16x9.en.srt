@@ -1,0 +1,1054 @@
+1
+00:00:00,000 --> 00:00:03,520
+If you tried depositing corporate cash
+at Wells Fargo after twenty eighteen,
+
+2
+00:00:03,540 --> 00:00:06,620
+why did federal law stop your
+bank from taking your money?
+
+3
+00:00:06,880 --> 00:00:09,880
+Banks exist to pull in deposits
+and lend them out for profit.
+
+4
+00:00:10,140 --> 00:00:12,400
+Turning away money breaks
+the oldest rule in finance.
+
+5
+00:00:12,840 --> 00:00:16,720
+Yet for years, Wells Fargo actually had to
+shut the door on new institutional cash!
+
+6
+00:00:17,260 --> 00:00:19,600
+Why would a banking giant
+refuse free deposits?
+
+7
+00:00:20,340 --> 00:00:21,400
+Look at the math behind the punishment.
+
+8
+00:00:21,800 --> 00:00:25,440
+Branch tellers chasing a sales quota
+collected roughly two point six million dollars
+
+9
+00:00:25,460 --> 00:00:27,360
+in unauthorized account fees.
+
+10
+00:00:27,380 --> 00:00:30,880
+In February twenty eighteen, the Federal
+Reserve answered with a penalty it had
+
+11
+00:00:30,900 --> 00:00:32,440
+never used on a major U.S.
+
+12
+00:00:32,460 --> 00:00:36,000
+bank: a hard one point nine
+five trillion dollar asset cap.
+
+13
+00:00:36,240 --> 00:00:39,680
+For seven years and four months, Wells
+Fargo couldn't grow its balance sheet past
+
+14
+00:00:39,700 --> 00:00:40,960
+its twenty seventeen size.
+
+15
+00:00:41,340 --> 00:00:43,520
+While rivals exploded during
+the pandemic cash wave,
+
+16
+00:00:43,960 --> 00:00:46,580
+Wells Fargo sat frozen inside
+a regulatory glass box.
+
+17
+00:00:47,140 --> 00:00:50,520
+Then on June third, twenty twenty-five,
+the Fed finally unbolted the lid,
+
+18
+00:00:50,540 --> 00:00:54,160
+and assets jumped three hundred
+twenty-three billion dollars in fifteen months!
+
+19
+00:00:54,700 --> 00:00:57,740
+Today we're auditing Wells
+Fargo, JPMorgan, Bank of America,
+
+20
+00:00:58,020 --> 00:01:01,780
+and Citigroup using SEC Form 10-Ks,
+twenty twenty-six Form 10-Qs,
+
+21
+00:01:02,040 --> 00:01:03,040
+and Federal Reserve orders.
+
+22
+00:01:03,400 --> 00:01:05,560
+As always, this is pure
+corporate accounting forensics,
+
+23
+00:01:06,120 --> 00:01:07,120
+never financial advice.
+
+24
+00:01:08,567 --> 00:01:10,107
+Rewind to twenty sixteen.
+
+25
+00:01:10,127 --> 00:01:11,627
+Wells Fargo wasn't a struggling bank.
+
+26
+00:01:11,887 --> 00:01:15,687
+It was America's most valuable bank by
+market cap and third largest by assets,
+
+27
+00:01:16,167 --> 00:01:17,247
+serving one in three U.S.
+
+28
+00:01:17,267 --> 00:01:19,527
+households across more
+than six thousand branches.
+
+29
+00:01:20,027 --> 00:01:21,947
+Its signature strategy was cross-selling.
+
+30
+00:01:21,967 --> 00:01:25,527
+Management called retail branches stores
+and pushed a slogan straight from its
+
+31
+00:01:25,547 --> 00:01:27,587
+twenty ten annual report: Eight is Great.
+
+32
+00:01:27,987 --> 00:01:31,007
+CEO John Stumpf even joked they picked
+eight because it rhymed with great.
+
+33
+00:01:31,407 --> 00:01:34,167
+While competing big banks averaged
+under three products per customer,
+
+34
+00:01:34,487 --> 00:01:36,427
+Wells Fargo pushed staff to sell eight!
+
+35
+00:01:36,447 --> 00:01:40,087
+By twenty fifteen, the bank reported an
+average of six point three products per
+
+36
+00:01:40,107 --> 00:01:41,087
+retail household.
+
+37
+00:01:41,107 --> 00:01:44,327
+That's where economist Charles Goodhart's
+nineteen seventy-five law took over.
+
+38
+00:01:44,607 --> 00:01:47,327
+When a measure becomes a target,
+it stops being a good measure.
+
+39
+00:01:47,747 --> 00:01:50,047
+Branch managers ranked workers
+daily on new account openings.
+
+40
+00:01:50,387 --> 00:01:54,127
+Employees who missed quota risked
+termination and damaging U5 industry filings that
+
+41
+00:01:54,147 --> 00:01:55,307
+blocked future banking jobs.
+
+42
+00:01:55,727 --> 00:01:58,827
+So desperate tellers manufactured
+numbers instead of real customers.
+
+43
+00:01:59,287 --> 00:02:00,747
+They moved money between
+accounts without permission,
+
+44
+00:02:01,227 --> 00:02:04,787
+issued unwanted debit cards, and set
+customer PINs to zero zero zero zero.
+
+45
+00:02:04,807 --> 00:02:08,307
+An initial twenty sixteen probe found
+roughly two point one million unauthorized
+
+46
+00:02:08,327 --> 00:02:09,847
+deposit and credit card accounts.
+
+47
+00:02:10,147 --> 00:02:13,447
+An expanded twenty seventeen third-party
+review of one hundred sixty-five million
+
+48
+00:02:13,467 --> 00:02:16,907
+accounts pushed that estimate to roughly
+three point five million potentially
+
+49
+00:02:16,927 --> 00:02:19,247
+unauthorized accounts going
+back to two thousand nine.
+
+50
+00:02:19,267 --> 00:02:20,687
+Now check the direct fee receipt.
+
+51
+00:02:21,027 --> 00:02:24,127
+Wells Fargo initially refunded just two
+point six million dollars in unauthorized
+
+52
+00:02:24,147 --> 00:02:26,647
+fees, averaging twenty-five
+dollars per refunded account.
+
+53
+00:02:26,947 --> 00:02:28,907
+Later refunds reached six
+point one million dollars,
+
+54
+00:02:28,927 --> 00:02:32,287
+which a Stanford case study noted was
+still under six million dollars in direct
+
+55
+00:02:32,307 --> 00:02:32,687
+fees.
+
+56
+00:02:32,707 --> 00:02:34,847
+Yet direct penalties snowballed fast.
+
+57
+00:02:35,367 --> 00:02:38,977
+Regulators hit Wells Fargo for one hundred
+eighty-five million dollars in twenty
+
+58
+00:02:38,997 --> 00:02:42,807
+sixteen, one billion in twenty eighteen,
+a three billion dollar Justice Department
+
+59
+00:02:42,827 --> 00:02:46,507
+and SEC settlement in twenty twenty, and
+three point seven billion from the CFPB in
+
+60
+00:02:46,527 --> 00:02:47,387
+twenty twenty-two.
+
+61
+00:02:47,407 --> 00:02:50,727
+Even after roughly fifty-three
+hundred firings and billions in fines,
+
+62
+00:02:51,247 --> 00:02:52,887
+big banks survive cash fines all the time.
+
+63
+00:02:53,187 --> 00:02:54,747
+Cash fines weren't what
+broke Wells Fargo's engine.
+
+64
+00:02:56,467 --> 00:02:59,827
+On February second, twenty eighteen,
+the Federal Reserve dropped a completely
+
+65
+00:02:59,847 --> 00:03:00,847
+different weapon.
+
+66
+00:03:00,967 --> 00:03:04,505
+Its consent order capped Wells Fargo's
+consolidated assets at its year-end twenty
+
+67
+00:03:04,525 --> 00:03:08,427
+seventeen size: one point
+nine five trillion dollars.
+
+68
+00:03:08,447 --> 00:03:11,667
+Most headlines treated that number like
+a slap on the wrist because two trillion
+
+69
+00:03:11,687 --> 00:03:12,687
+still sounds enormous.
+
+70
+00:03:13,247 --> 00:03:15,267
+They missed how a bank
+balance sheet actually works.
+
+71
+00:03:15,787 --> 00:03:19,047
+Look at the basic accounting equation:
+Assets equal Liabilities plus Equity.
+
+72
+00:03:19,487 --> 00:03:22,087
+When a business deposits ten million
+dollars into a checking account,
+
+73
+00:03:22,347 --> 00:03:24,027
+that deposit sits on the liability side.
+
+74
+00:03:24,047 --> 00:03:27,667
+At the exact same instant, the bank holds
+ten million dollars of cash reserves on
+
+75
+00:03:27,687 --> 00:03:28,687
+the asset side!
+
+76
+00:03:28,927 --> 00:03:30,947
+Both sides swell together,
+dollar for dollar.
+
+77
+00:03:31,247 --> 00:03:33,927
+That means a hard asset cap is
+secretly a hard deposit cap.
+
+78
+00:03:34,247 --> 00:03:35,647
+When pandemic stimulus flooded U.S.
+
+79
+00:03:35,667 --> 00:03:38,187
+banks with trillions in twenty
+twenty and twenty twenty-one,
+
+80
+00:03:38,207 --> 00:03:39,547
+Wells Fargo couldn't absorb the wave.
+
+81
+00:03:39,967 --> 00:03:41,887
+To stay under one point
+nine five trillion dollars,
+
+82
+00:03:41,907 --> 00:03:43,667
+it had to turn away institutional cash,
+
+83
+00:03:44,427 --> 00:03:45,427
+cap trading inventory,
+
+84
+00:03:45,567 --> 00:03:46,607
+and shrink commercial balances.
+
+85
+00:03:47,087 --> 00:03:48,847
+In an October twenty
+twenty-five Fortune interview,
+
+86
+00:03:49,187 --> 00:03:52,847
+CEO Charlie Scharf estimated the cap
+forced Wells Fargo to leave roughly six hundred
+
+87
+00:03:52,867 --> 00:03:55,527
+billion dollars of
+customer cash on the table!
+
+88
+00:03:55,827 --> 00:03:59,967
+Open Wells Fargo's audited SEC Form 10-K
+asset column from twenty seventeen through
+
+89
+00:03:59,987 --> 00:04:00,852
+twenty twenty-four.
+
+90
+00:04:00,872 --> 00:04:02,607
+Twenty seventeen: one
+point nine five trillion.
+
+91
+00:04:02,627 --> 00:04:04,607
+Twenty twenty: one point
+nine five trillion.
+
+92
+00:04:04,627 --> 00:04:06,927
+Twenty twenty-one: one
+point nine five trillion.
+
+93
+00:04:06,947 --> 00:04:09,547
+Twenty twenty-four: one
+point nine three trillion.
+
+94
+00:04:09,967 --> 00:04:13,762
+Across seven full years, Wells Fargo's
+total assets actually shrank by one point one
+
+95
+00:04:13,782 --> 00:04:14,347
+percent!
+
+96
+00:04:14,367 --> 00:04:17,527
+Now look at its three uncapped peers
+over those exact same seven years.
+
+97
+00:04:17,547 --> 00:04:21,687
+JPMorgan Chase surged fifty-eight percent
+from two point five three trillion to four
+
+98
+00:04:21,707 --> 00:04:22,707
+trillion dollars.
+
+99
+00:04:22,727 --> 00:04:25,707
+Bank of America climbed forty-three
+percent to three point two six trillion.
+
+100
+00:04:26,187 --> 00:04:29,207
+Even Citigroup, which trailed
+Wells Fargo in twenty seventeen,
+
+101
+00:04:29,227 --> 00:04:33,207
+grew twenty-seven point seven percent to
+two point three five trillion and stole
+
+102
+00:04:33,227 --> 00:04:34,227
+third place!
+
+103
+00:04:35,334 --> 00:04:37,574
+Freezing a bank's balance sheet
+doesn't just stall headlines.
+
+104
+00:04:37,594 --> 00:04:39,894
+It starves compounding interest income.
+
+105
+00:04:40,234 --> 00:04:43,074
+Check audited twenty seventeen
+Form 10-Ks across all three giants.
+
+106
+00:04:43,534 --> 00:04:47,134
+Wells Fargo generated forty-nine point six
+billion dollars in net interest income,
+
+107
+00:04:47,554 --> 00:04:50,194
+barely half a billion behind
+JPMorgan's fifty point one billion!
+
+108
+00:04:50,614 --> 00:04:54,114
+It actually beat Bank of America's
+forty-five point two billion by over four billion
+
+109
+00:04:54,134 --> 00:04:54,834
+dollars.
+
+110
+00:04:54,854 --> 00:04:58,234
+In net profit, Wells Fargo earned
+twenty-two point two billion dollars,
+
+111
+00:04:58,254 --> 00:05:01,034
+beating Bank of America's eighteen point
+two billion and sitting right behind
+
+112
+00:05:01,054 --> 00:05:03,074
+JPMorgan's twenty-four point four billion.
+
+113
+00:05:03,094 --> 00:05:05,902
+Now fast-forward to twenty
+twenty-four and twenty twenty-five.
+
+114
+00:05:05,922 --> 00:05:09,279
+JPMorgan added nine hundred sixty-two
+billion dollars in deposits through twenty
+
+115
+00:05:09,299 --> 00:05:11,994
+twenty-four, while Wells Fargo
+added just thirty-six billion.
+
+116
+00:05:12,254 --> 00:05:15,752
+By twenty twenty-five, JPMorgan's net
+interest income nearly doubled to ninety-five
+
+117
+00:05:15,772 --> 00:05:17,294
+point four billion dollars.
+
+118
+00:05:17,314 --> 00:05:19,194
+Bank of America's climbed
+to sixty point one billion.
+
+119
+00:05:19,614 --> 00:05:21,874
+Wells Fargo's dropped to
+forty-seven point five billion,
+
+120
+00:05:22,134 --> 00:05:23,334
+lower than eight years earlier!
+
+121
+00:05:23,834 --> 00:05:26,674
+Add up cumulative net income across the
+seven capped years from twenty eighteen
+
+122
+00:05:26,694 --> 00:05:28,234
+through twenty twenty-four.
+
+123
+00:05:28,254 --> 00:05:30,854
+Wells Fargo earned one hundred
+twenty point one billion dollars.
+
+124
+00:05:30,874 --> 00:05:33,334
+Bank of America earned one hundred
+eighty-six point three billion,
+
+125
+00:05:33,354 --> 00:05:34,674
+sixty-six billion more.
+
+126
+00:05:34,694 --> 00:05:37,374
+JPMorgan earned two hundred
+ninety-two point one billion,
+
+127
+00:05:37,694 --> 00:05:40,274
+a staggering one hundred
+seventy-two billion dollars more!
+
+128
+00:05:40,574 --> 00:05:43,874
+Meanwhile, Charlie Scharf told Fortune
+Wells Fargo spent an extra two point five
+
+129
+00:05:43,894 --> 00:05:47,414
+billion dollars a year and added ten
+thousand risk managers just to rebuild
+
+130
+00:05:47,434 --> 00:05:48,434
+compliance controls.
+
+131
+00:05:48,854 --> 00:05:52,544
+So how did Wells Fargo still earn
+twenty-one point three billion dollars in twenty
+
+132
+00:05:52,564 --> 00:05:54,174
+twenty-five while trapped under a ceiling?
+
+133
+00:05:54,554 --> 00:05:58,145
+First, it slashed costs, trimming
+headcount from roughly two hundred sixty-three
+
+134
+00:05:58,165 --> 00:06:01,894
+thousand in twenty seventeen to two
+hundred five thousand in twenty twenty-five and
+
+135
+00:06:01,914 --> 00:06:05,294
+shrinking retail branches from over six
+thousand down to four thousand sixty-eight
+
+136
+00:06:05,314 --> 00:06:06,994
+by Q3 twenty twenty-six.
+
+137
+00:06:07,014 --> 00:06:09,754
+Second, it pivoted hard into
+balance-sheet-light fee income.
+
+138
+00:06:10,134 --> 00:06:12,474
+Per Exhibit 13 of its FY2025 Form 10-K,
+
+139
+00:06:12,754 --> 00:06:16,014
+Wealth Management pulled in twelve point
+six billion dollars in fees and Investment
+
+140
+00:06:16,034 --> 00:06:19,634
+Banking brought in eleven point seven
+billion, lifting noninterest fees to
+
+141
+00:06:19,654 --> 00:06:22,694
+forty-three point three percent of its
+eighty-three point seven billion dollar
+
+142
+00:06:22,714 --> 00:06:25,694
+revenue because advisory fees
+don't expand your total assets.
+
+143
+00:06:27,501 --> 00:06:31,181
+Step onto our studio desk to see why a
+balance-sheet ceiling hits harder than any
+
+144
+00:06:31,201 --> 00:06:31,921
+fine.
+
+145
+00:06:31,941 --> 00:06:35,281
+On the left, Wells Fargo's vault tries
+to absorb incoming customer deposits,
+
+146
+00:06:35,821 --> 00:06:40,181
+yet a bolted one point nine five trillion
+dollar steel ceiling locks the lid flat.
+
+147
+00:06:40,501 --> 00:06:43,741
+Every extra gold coin bounces straight
+off that beam and spills sideways into
+
+148
+00:06:43,761 --> 00:06:45,601
+uncapped rivals towering beside it.
+
+149
+00:06:45,901 --> 00:06:47,901
+Now jump to June third,
+twenty twenty-five.
+
+150
+00:06:47,921 --> 00:06:51,521
+The second regulators unbolt that steel
+cap, trapped capital surges back into
+
+151
+00:06:51,541 --> 00:06:53,741
+commercial loans, trading
+desks, and corporate deposits.
+
+152
+00:06:53,761 --> 00:06:57,481
+Assets jump three hundred twenty-three
+billion dollars in fifteen months.
+
+153
+00:06:58,001 --> 00:06:59,801
+Yet during those seven frozen years,
+
+154
+00:07:00,321 --> 00:07:02,041
+rejected corporate deposits
+didn't just disappear.
+
+155
+00:07:02,421 --> 00:07:03,801
+They flowed somewhere far more fragile.
+
+156
+00:07:05,301 --> 00:07:08,901
+Here's the systemic twist almost nobody
+connects to Wells Fargo's fake accounts.
+
+157
+00:07:09,361 --> 00:07:12,761
+When America's third-largest bank turns
+away hundreds of billions in corporate cash,
+
+158
+00:07:13,021 --> 00:07:14,581
+that money doesn't vanish into thin air.
+
+159
+00:07:14,841 --> 00:07:16,081
+It migrates down the street.
+
+160
+00:07:16,501 --> 00:07:18,341
+In an October twenty
+twenty-four empirical study,
+
+161
+00:07:18,421 --> 00:07:22,661
+finance professors Tianyue Ruan and
+Siddharth Vij tracked FDIC branch data and bank
+
+162
+00:07:22,681 --> 00:07:25,981
+Call Reports to trace every dollar
+that left Wells Fargo's doorstep.
+
+163
+00:07:26,361 --> 00:07:28,001
+Deposit banking is surprisingly local.
+
+164
+00:07:28,421 --> 00:07:31,441
+Corporate treasurers prefer placing
+operating cash with nearby banks where they hold
+
+165
+00:07:31,461 --> 00:07:32,201
+credit lines.
+
+166
+00:07:32,221 --> 00:07:34,581
+Wells Fargo dominated
+California, the West Coast,
+
+167
+00:07:34,601 --> 00:07:35,701
+and Sunbelt markets.
+
+168
+00:07:35,721 --> 00:07:40,121
+Ruan and Vij estimate the asset cap forced
+Wells Fargo to leave a deposit gap equal
+
+169
+00:07:40,141 --> 00:07:42,281
+to two point two percent of all U.S.
+
+170
+00:07:42,301 --> 00:07:43,921
+bank deposits by twenty twenty-one!
+
+171
+00:07:43,941 --> 00:07:47,501
+Crucially, Wells Fargo protected insured
+retail checking accounts and shed large,
+
+172
+00:07:47,861 --> 00:07:51,561
+uninsured corporate balances above the two
+hundred fifty thousand dollar FDIC limit.
+
+173
+00:07:51,801 --> 00:07:55,421
+Smaller, less-regulated regional banks
+operating right next door to Wells Fargo
+
+174
+00:07:55,441 --> 00:07:57,781
+branches soaked up that
+flood of uninsured cash,
+
+175
+00:07:57,801 --> 00:08:00,081
+and didn't even have to pay
+high rates to attract it.
+
+176
+00:08:00,101 --> 00:08:03,341
+For two years of near-zero rates, those
+regional banks looked like winners.
+
+177
+00:08:03,941 --> 00:08:07,021
+Then the Federal Reserve hiked interest
+rates rapidly in twenty twenty-two and
+
+178
+00:08:07,041 --> 00:08:07,997
+twenty twenty-three.
+
+179
+00:08:08,017 --> 00:08:11,441
+Ruan and Vij found that regional banks
+geographically closer to Wells Fargo held
+
+180
+00:08:11,461 --> 00:08:13,341
+higher shares of flighty
+uninsured deposits,
+
+181
+00:08:14,101 --> 00:08:16,081
+suffered sharper deposit
+outflows once rates climbed,
+
+182
+00:08:16,501 --> 00:08:19,421
+and saw steeper stock plunges during
+the twenty twenty-three regional banking
+
+183
+00:08:19,441 --> 00:08:20,241
+crisis!
+
+184
+00:08:20,261 --> 00:08:23,861
+Punishing one heavily stress-tested
+megabank with a hard asset wall accidentally
+
+185
+00:08:23,881 --> 00:08:27,721
+pushed hot corporate deposits onto
+smaller, less-hedged regional balance sheets.
+
+186
+00:08:29,268 --> 00:08:33,188
+After seven years, four months, and
+thirteen terminated regulatory consent orders,
+
+187
+00:08:33,508 --> 00:08:36,566
+the Federal Reserve lifted Wells
+Fargo's asset cap on June third,
+
+188
+00:08:36,586 --> 00:08:37,628
+twenty twenty-five.
+
+189
+00:08:37,648 --> 00:08:41,888
+Its FY2025 Form 10-K confirms the growth
+cap is gone while remaining governance
+
+190
+00:08:41,908 --> 00:08:42,908
+provisions stay active.
+
+191
+00:08:43,228 --> 00:08:46,388
+Management celebrated with
+two-thousand-dollar employee bonuses and an immediate
+
+192
+00:08:46,408 --> 00:08:47,408
+balance-sheet sprint.
+
+193
+00:08:47,688 --> 00:08:50,628
+Look how violently the spring
+uncoiled in audited SEC filings.
+
+194
+00:08:51,068 --> 00:08:54,728
+Total assets jumped two hundred nineteen
+billion dollars in twenty twenty-five to
+
+195
+00:08:54,748 --> 00:08:58,308
+two point one five trillion, then surged
+to two point two five trillion by September
+
+196
+00:08:58,328 --> 00:08:59,468
+twenty twenty-six.
+
+197
+00:08:59,488 --> 00:09:02,508
+That's three hundred twenty-three billion
+dollars of balance-sheet expansion in just
+
+198
+00:09:02,528 --> 00:09:03,528
+fifteen months!
+
+199
+00:09:03,688 --> 00:09:05,388
+Where did Wells Fargo
+deploy that freed capacity?
+
+200
+00:09:05,908 --> 00:09:07,768
+Check the Q3 twenty twenty-six Form 10-Q.
+
+201
+00:09:07,948 --> 00:09:10,748
+Total loans crossed one point
+zero three trillion dollars,
+
+202
+00:09:10,768 --> 00:09:12,808
+total deposits reached one
+point five zero trillion,
+
+203
+00:09:12,828 --> 00:09:16,548
+and trading assets excluding derivatives
+hit two hundred billion dollars,
+
+204
+00:09:16,568 --> 00:09:18,908
+up more than sixty billion from
+twenty twenty-four's average!
+
+205
+00:09:19,128 --> 00:09:21,688
+Management is chasing Wall Street
+trading and dealmaking hard,
+
+206
+00:09:22,088 --> 00:09:22,668
+lifting its U.S.
+
+207
+00:09:22,688 --> 00:09:25,228
+M&A rank from twelfth to
+eighth in twenty twenty-five.
+
+208
+00:09:25,248 --> 00:09:27,028
+Yet growth comes with a trade-off.
+
+209
+00:09:27,048 --> 00:09:30,335
+Wells Fargo's taxable-equivalent net
+interest margin dipped from two point six one
+
+210
+00:09:30,355 --> 00:09:34,148
+percent to two point four three percent as
+lower-yielding markets assets filled the
+
+211
+00:09:34,168 --> 00:09:34,828
+new room.
+
+212
+00:09:34,848 --> 00:09:38,448
+And its own Q3 twenty twenty-six filing
+notes it still sits fourth in U.S.
+
+213
+00:09:38,468 --> 00:09:42,208
+assets, less than half the size of
+JPMorgan's five point zero nine trillion dollar
+
+214
+00:09:42,228 --> 00:09:43,228
+colossus.
+
+215
+00:09:43,288 --> 00:09:45,068
+Put the whole decade on
+one forensic receipt.
+
+216
+00:09:45,348 --> 00:09:49,128
+Chasing two point six million dollars in
+fake-account fees triggered billions in
+
+217
+00:09:49,148 --> 00:09:52,948
+fines, seven point three years frozen
+at one point nine five trillion dollars,
+
+218
+00:09:52,968 --> 00:09:56,928
+and a sixty-six to one hundred seventy-two
+billion dollar cumulative profit gap
+
+219
+00:09:56,948 --> 00:09:58,268
+behind uncapped rivals.
+
+220
+00:09:58,288 --> 00:10:00,408
+Goodhart's Law isn't an academic footnote.
+
+221
+00:10:00,748 --> 00:10:03,928
+Turn a bad metric into a quota, and
+your balance sheet can pay for a decade.
+
+222
+00:10:04,368 --> 00:10:06,948
+Next episode, we jump to a
+brilliant market-design puzzle:
+
+223
+00:10:07,288 --> 00:10:11,088
+you can't legally buy a human kidney, so
+Nobel economists built a swap algorithm
+
+224
+00:10:11,108 --> 00:10:12,108
+instead.
+
+225
+00:10:12,208 --> 00:10:13,748
+Subscribe if you like your
+economics with receipts.

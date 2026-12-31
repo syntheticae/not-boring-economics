@@ -1,0 +1,1658 @@
+{
+  "episode": "ep31",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep31Short1Vertical",
+      "title": "Why a $16 Cocktail Leaves Bars Less Than $1 in Profit",
+      "voSrc": "audio/ep31/vertical/ep31_short1_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "voDurationSec": 44.154,
+      "wpm": 179.4,
+      "durationFrames": 1348,
+      "durationSec": 44.933,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.3,
+      "maxBeatSec": 19.13,
+      "pauseWindowsSec": [
+        [
+          18.9,
+          19.42
+        ],
+        [
+          38.06,
+          38.56
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 217,
+          "durationFrames": 217,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 107
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 107,
+              "durationFrames": 110
+            }
+          ]
+        },
+        {
+          "id": "b02_prime_cost_bite",
+          "role": "prime_cost_bite",
+          "startFrame": 217,
+          "endFrame": 589,
+          "durationFrames": 372,
+          "subBeats": [
+            {
+              "id": "b02_prime_cost_bite_s01",
+              "startFrame": 0,
+              "durationFrames": 96
+            },
+            {
+              "id": "b02_prime_cost_bite_s02",
+              "startFrame": 96,
+              "durationFrames": 90
+            },
+            {
+              "id": "b02_prime_cost_bite_s03",
+              "startFrame": 186,
+              "durationFrames": 93
+            },
+            {
+              "id": "b02_prime_cost_bite_s04",
+              "startFrame": 279,
+              "durationFrames": 93
+            }
+          ]
+        },
+        {
+          "id": "b03_empty_tuesday_trap",
+          "role": "empty_tuesday_trap",
+          "startFrame": 589,
+          "endFrame": 1163,
+          "durationFrames": 574,
+          "subBeats": [
+            {
+              "id": "b03_empty_tuesday_trap_s01",
+              "startFrame": 0,
+              "durationFrames": 87
+            },
+            {
+              "id": "b03_empty_tuesday_trap_s02",
+              "startFrame": 87,
+              "durationFrames": 77
+            },
+            {
+              "id": "b03_empty_tuesday_trap_s03",
+              "startFrame": 164,
+              "durationFrames": 82
+            },
+            {
+              "id": "b03_empty_tuesday_trap_s04",
+              "startFrame": 246,
+              "durationFrames": 82
+            },
+            {
+              "id": "b03_empty_tuesday_trap_s05",
+              "startFrame": 328,
+              "durationFrames": 82
+            },
+            {
+              "id": "b03_empty_tuesday_trap_s06",
+              "startFrame": 410,
+              "durationFrames": 82
+            },
+            {
+              "id": "b03_empty_tuesday_trap_s07",
+              "startFrame": 492,
+              "durationFrames": 82
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_turn",
+          "role": "loop_turn",
+          "startFrame": 1163,
+          "endFrame": 1348,
+          "durationFrames": 185,
+          "subBeats": [
+            {
+              "id": "b04_loop_turn_s01",
+              "startFrame": 0,
+              "durationFrames": 92
+            },
+            {
+              "id": "b04_loop_turn_s02",
+              "startFrame": 92,
+              "durationFrames": 93
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "You",
+          "startSec": 0.0,
+          "endSec": 0.08
+        },
+        {
+          "word": "hand",
+          "startSec": 0.08,
+          "endSec": 0.24
+        },
+        {
+          "word": "a",
+          "startSec": 0.24,
+          "endSec": 0.34
+        },
+        {
+          "word": "bartender",
+          "startSec": 0.34,
+          "endSec": 0.46
+        },
+        {
+          "word": "$16",
+          "startSec": 0.46,
+          "endSec": 1.1
+        },
+        {
+          "word": "for",
+          "startSec": 1.1,
+          "endSec": 1.92
+        },
+        {
+          "word": "$3.20",
+          "startSec": 1.92,
+          "endSec": 3.1
+        },
+        {
+          "word": "of",
+          "startSec": 3.1,
+          "endSec": 3.42
+        },
+        {
+          "word": "liquor,",
+          "startSec": 3.42,
+          "endSec": 3.56
+        },
+        {
+          "word": "yet",
+          "startSec": 3.94,
+          "endSec": 4.06
+        },
+        {
+          "word": "your",
+          "startSec": 4.06,
+          "endSec": 4.22
+        },
+        {
+          "word": "favorite",
+          "startSec": 4.22,
+          "endSec": 4.42
+        },
+        {
+          "word": "bar",
+          "startSec": 4.42,
+          "endSec": 4.72
+        },
+        {
+          "word": "still",
+          "startSec": 4.72,
+          "endSec": 5.08
+        },
+        {
+          "word": "keeps",
+          "startSec": 5.08,
+          "endSec": 5.4
+        },
+        {
+          "word": "under",
+          "startSec": 5.4,
+          "endSec": 5.66
+        },
+        {
+          "word": "a",
+          "startSec": 5.66,
+          "endSec": 5.86
+        },
+        {
+          "word": "dollar",
+          "startSec": 5.86,
+          "endSec": 6.24
+        },
+        {
+          "word": "in",
+          "startSec": 6.24,
+          "endSec": 6.48
+        },
+        {
+          "word": "cash.",
+          "startSec": 6.48,
+          "endSec": 6.72
+        },
+        {
+          "word": "On",
+          "startSec": 7.22,
+          "endSec": 7.28
+        },
+        {
+          "word": "paper,",
+          "startSec": 7.28,
+          "endSec": 7.46
+        },
+        {
+          "word": "that",
+          "startSec": 7.76,
+          "endSec": 7.84
+        },
+        {
+          "word": "drink",
+          "startSec": 7.84,
+          "endSec": 7.98
+        },
+        {
+          "word": "looks",
+          "startSec": 7.98,
+          "endSec": 8.18
+        },
+        {
+          "word": "like",
+          "startSec": 8.18,
+          "endSec": 8.4
+        },
+        {
+          "word": "an",
+          "startSec": 8.4,
+          "endSec": 8.52
+        },
+        {
+          "word": "unstoppable",
+          "startSec": 8.52,
+          "endSec": 8.84
+        },
+        {
+          "word": "money",
+          "startSec": 8.84,
+          "endSec": 9.3
+        },
+        {
+          "word": "printer.",
+          "startSec": 9.3,
+          "endSec": 9.52
+        },
+        {
+          "word": "In",
+          "startSec": 10.0,
+          "endSec": 10.04
+        },
+        {
+          "word": "reality,",
+          "startSec": 10.04,
+          "endSec": 10.42
+        },
+        {
+          "word": "heavy",
+          "startSec": 10.74,
+          "endSec": 11.06
+        },
+        {
+          "word": "free-pours,",
+          "startSec": 11.06,
+          "endSec": 11.88
+        },
+        {
+          "word": "spillage,",
+          "startSec": 11.88,
+          "endSec": 12.28
+        },
+        {
+          "word": "and",
+          "startSec": 12.44,
+          "endSec": 12.48
+        },
+        {
+          "word": "staff",
+          "startSec": 12.48,
+          "endSec": 12.74
+        },
+        {
+          "word": "payroll",
+          "startSec": 12.74,
+          "endSec": 13.06
+        },
+        {
+          "word": "quickly",
+          "startSec": 13.06,
+          "endSec": 13.48
+        },
+        {
+          "word": "eat",
+          "startSec": 13.48,
+          "endSec": 13.8
+        },
+        {
+          "word": "57%",
+          "startSec": 13.8,
+          "endSec": 14.24
+        },
+        {
+          "word": "of",
+          "startSec": 14.76,
+          "endSec": 15.04
+        },
+        {
+          "word": "the",
+          "startSec": 15.04,
+          "endSec": 15.12
+        },
+        {
+          "word": "tab",
+          "startSec": 15.12,
+          "endSec": 15.3
+        },
+        {
+          "word": "before",
+          "startSec": 15.3,
+          "endSec": 15.66
+        },
+        {
+          "word": "the",
+          "startSec": 15.66,
+          "endSec": 15.84
+        },
+        {
+          "word": "landlord",
+          "startSec": 15.84,
+          "endSec": 16.0
+        },
+        {
+          "word": "even",
+          "startSec": 16.0,
+          "endSec": 16.44
+        },
+        {
+          "word": "sends",
+          "startSec": 16.44,
+          "endSec": 16.7
+        },
+        {
+          "word": "a",
+          "startSec": 16.7,
+          "endSec": 16.82
+        },
+        {
+          "word": "bill",
+          "startSec": 16.82,
+          "endSec": 17.0
+        },
+        {
+          "word": "or",
+          "startSec": 17.0,
+          "endSec": 17.38
+        },
+        {
+          "word": "the",
+          "startSec": 17.38,
+          "endSec": 17.5
+        },
+        {
+          "word": "card",
+          "startSec": 17.5,
+          "endSec": 17.74
+        },
+        {
+          "word": "network",
+          "startSec": 17.74,
+          "endSec": 17.96
+        },
+        {
+          "word": "takes",
+          "startSec": 17.96,
+          "endSec": 18.24
+        },
+        {
+          "word": "its",
+          "startSec": 18.24,
+          "endSec": 18.44
+        },
+        {
+          "word": "cut.",
+          "startSec": 18.44,
+          "endSec": 18.68
+        },
+        {
+          "word": "Then",
+          "startSec": 19.64,
+          "endSec": 19.68
+        },
+        {
+          "word": "comes",
+          "startSec": 19.68,
+          "endSec": 19.9
+        },
+        {
+          "word": "the",
+          "startSec": 19.9,
+          "endSec": 20.14
+        },
+        {
+          "word": "real",
+          "startSec": 20.14,
+          "endSec": 20.28
+        },
+        {
+          "word": "killer.",
+          "startSec": 20.28,
+          "endSec": 20.56
+        },
+        {
+          "word": "A",
+          "startSec": 21.04,
+          "endSec": 21.08
+        },
+        {
+          "word": "bar",
+          "startSec": 21.04,
+          "endSec": 21.18
+        },
+        {
+          "word": "pays",
+          "startSec": 21.18,
+          "endSec": 21.4
+        },
+        {
+          "word": "rent,",
+          "startSec": 21.4,
+          "endSec": 21.62
+        },
+        {
+          "word": "walk-in",
+          "startSec": 21.62,
+          "endSec": 22.16
+        },
+        {
+          "word": "coolers,",
+          "startSec": 22.16,
+          "endSec": 22.54
+        },
+        {
+          "word": "insurance,",
+          "startSec": 22.72,
+          "endSec": 22.96
+        },
+        {
+          "word": "and",
+          "startSec": 23.38,
+          "endSec": 23.54
+        },
+        {
+          "word": "build-out",
+          "startSec": 23.54,
+          "endSec": 23.9
+        },
+        {
+          "word": "debt",
+          "startSec": 23.9,
+          "endSec": 24.04
+        },
+        {
+          "word": "across",
+          "startSec": 24.04,
+          "endSec": 24.34
+        },
+        {
+          "word": "all",
+          "startSec": 24.34,
+          "endSec": 24.8
+        },
+        {
+          "word": "168",
+          "startSec": 24.8,
+          "endSec": 25.68
+        },
+        {
+          "word": "hours",
+          "startSec": 25.68,
+          "endSec": 26.2
+        },
+        {
+          "word": "of",
+          "startSec": 26.2,
+          "endSec": 26.36
+        },
+        {
+          "word": "the",
+          "startSec": 26.36,
+          "endSec": 26.48
+        },
+        {
+          "word": "week,",
+          "startSec": 26.48,
+          "endSec": 26.68
+        },
+        {
+          "word": "while",
+          "startSec": 27.02,
+          "endSec": 27.14
+        },
+        {
+          "word": "crowds",
+          "startSec": 27.14,
+          "endSec": 27.3
+        },
+        {
+          "word": "mostly",
+          "startSec": 27.3,
+          "endSec": 27.78
+        },
+        {
+          "word": "pack",
+          "startSec": 27.78,
+          "endSec": 27.92
+        },
+        {
+          "word": "the",
+          "startSec": 27.92,
+          "endSec": 28.06
+        },
+        {
+          "word": "stools",
+          "startSec": 28.06,
+          "endSec": 28.28
+        },
+        {
+          "word": "on",
+          "startSec": 28.28,
+          "endSec": 28.5
+        },
+        {
+          "word": "Friday",
+          "startSec": 28.5,
+          "endSec": 28.78
+        },
+        {
+          "word": "and",
+          "startSec": 28.78,
+          "endSec": 29.02
+        },
+        {
+          "word": "Saturday",
+          "startSec": 29.02,
+          "endSec": 29.22
+        },
+        {
+          "word": "nights.",
+          "startSec": 29.22,
+          "endSec": 29.62
+        },
+        {
+          "word": "Empty",
+          "startSec": 30.02,
+          "endSec": 30.26
+        },
+        {
+          "word": "midweek",
+          "startSec": 30.26,
+          "endSec": 30.64
+        },
+        {
+          "word": "shifts",
+          "startSec": 30.64,
+          "endSec": 30.96
+        },
+        {
+          "word": "burn",
+          "startSec": 30.96,
+          "endSec": 31.36
+        },
+        {
+          "word": "through",
+          "startSec": 31.36,
+          "endSec": 31.68
+        },
+        {
+          "word": "weekend",
+          "startSec": 31.68,
+          "endSec": 31.98
+        },
+        {
+          "word": "profits",
+          "startSec": 31.98,
+          "endSec": 32.52
+        },
+        {
+          "word": "fast,",
+          "startSec": 32.52,
+          "endSec": 33.0
+        },
+        {
+          "word": "leaving",
+          "startSec": 33.44,
+          "endSec": 33.72
+        },
+        {
+          "word": "healthy",
+          "startSec": 33.72,
+          "endSec": 34.04
+        },
+        {
+          "word": "surviving",
+          "startSec": 34.22,
+          "endSec": 34.56
+        },
+        {
+          "word": "bars",
+          "startSec": 34.56,
+          "endSec": 34.84
+        },
+        {
+          "word": "with",
+          "startSec": 34.84,
+          "endSec": 35.12
+        },
+        {
+          "word": "barely",
+          "startSec": 35.12,
+          "endSec": 35.32
+        },
+        {
+          "word": "$0.96",
+          "startSec": 35.32,
+          "endSec": 36.08
+        },
+        {
+          "word": "in",
+          "startSec": 36.08,
+          "endSec": 36.62
+        },
+        {
+          "word": "pre-tax",
+          "startSec": 36.62,
+          "endSec": 37.06
+        },
+        {
+          "word": "profit",
+          "startSec": 37.06,
+          "endSec": 37.5
+        },
+        {
+          "word": "per",
+          "startSec": 37.5,
+          "endSec": 37.62
+        },
+        {
+          "word": "drink.",
+          "startSec": 37.62,
+          "endSec": 37.86
+        },
+        {
+          "word": "You",
+          "startSec": 38.76,
+          "endSec": 38.8
+        },
+        {
+          "word": "aren't",
+          "startSec": 38.8,
+          "endSec": 39.02
+        },
+        {
+          "word": "really",
+          "startSec": 39.02,
+          "endSec": 39.14
+        },
+        {
+          "word": "buying",
+          "startSec": 39.14,
+          "endSec": 39.36
+        },
+        {
+          "word": "overpriced",
+          "startSec": 39.36,
+          "endSec": 39.92
+        },
+        {
+          "word": "booze",
+          "startSec": 39.92,
+          "endSec": 40.18
+        },
+        {
+          "word": "at",
+          "startSec": 40.18,
+          "endSec": 40.48
+        },
+        {
+          "word": "the",
+          "startSec": 40.48,
+          "endSec": 40.58
+        },
+        {
+          "word": "counter.",
+          "startSec": 40.58,
+          "endSec": 40.82
+        },
+        {
+          "word": "You're",
+          "startSec": 41.16,
+          "endSec": 41.26
+        },
+        {
+          "word": "subsidizing",
+          "startSec": 41.26,
+          "endSec": 41.76
+        },
+        {
+          "word": "an",
+          "startSec": 41.76,
+          "endSec": 42.02
+        },
+        {
+          "word": "empty",
+          "startSec": 42.02,
+          "endSec": 42.3
+        },
+        {
+          "word": "Tuesday",
+          "startSec": 42.3,
+          "endSec": 42.56
+        },
+        {
+          "word": "room,",
+          "startSec": 42.56,
+          "endSec": 43.0
+        },
+        {
+          "word": "which",
+          "startSec": 43.22,
+          "endSec": 43.38
+        },
+        {
+          "word": "is",
+          "startSec": 43.38,
+          "endSec": 43.5
+        },
+        {
+          "word": "why",
+          "startSec": 43.5,
+          "endSec": 44.12
+        }
+      ]
+    },
+    {
+      "id": "short2",
+      "compId": "Ep31Short2Vertical",
+      "title": "Why One River Crossing Turns a $2,500 Bar Permit Into $600,000",
+      "voSrc": "audio/ep31/vertical/ep31_short2_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "voDurationSec": 51.611,
+      "wpm": 168.4,
+      "durationFrames": 1571,
+      "durationSec": 52.367,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.26,
+      "maxBeatSec": 19.9,
+      "pauseWindowsSec": [
+        [
+          24.93,
+          25.45
+        ],
+        [
+          44.76,
+          45.26
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 214,
+          "durationFrames": 214,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 91
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 91,
+              "durationFrames": 123
+            }
+          ]
+        },
+        {
+          "id": "b02_quota_scarcity",
+          "role": "quota_scarcity",
+          "startFrame": 214,
+          "endFrame": 768,
+          "durationFrames": 554,
+          "subBeats": [
+            {
+              "id": "b02_quota_scarcity_s01",
+              "startFrame": 0,
+              "durationFrames": 79
+            },
+            {
+              "id": "b02_quota_scarcity_s02",
+              "startFrame": 79,
+              "durationFrames": 79
+            },
+            {
+              "id": "b02_quota_scarcity_s03",
+              "startFrame": 158,
+              "durationFrames": 79
+            },
+            {
+              "id": "b02_quota_scarcity_s04",
+              "startFrame": 237,
+              "durationFrames": 80
+            },
+            {
+              "id": "b02_quota_scarcity_s05",
+              "startFrame": 317,
+              "durationFrames": 79
+            },
+            {
+              "id": "b02_quota_scarcity_s06",
+              "startFrame": 396,
+              "durationFrames": 79
+            },
+            {
+              "id": "b02_quota_scarcity_s07",
+              "startFrame": 475,
+              "durationFrames": 79
+            }
+          ]
+        },
+        {
+          "id": "b03_hidden_debt_toll",
+          "role": "hidden_debt_toll",
+          "startFrame": 768,
+          "endFrame": 1365,
+          "durationFrames": 597,
+          "subBeats": [
+            {
+              "id": "b03_hidden_debt_toll_s01",
+              "startFrame": 0,
+              "durationFrames": 85
+            },
+            {
+              "id": "b03_hidden_debt_toll_s02",
+              "startFrame": 85,
+              "durationFrames": 114
+            },
+            {
+              "id": "b03_hidden_debt_toll_s03",
+              "startFrame": 199,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_hidden_debt_toll_s04",
+              "startFrame": 274,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_hidden_debt_toll_s05",
+              "startFrame": 349,
+              "durationFrames": 87
+            },
+            {
+              "id": "b03_hidden_debt_toll_s06",
+              "startFrame": 436,
+              "durationFrames": 76
+            },
+            {
+              "id": "b03_hidden_debt_toll_s07",
+              "startFrame": 512,
+              "durationFrames": 85
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_turn",
+          "role": "loop_turn",
+          "startFrame": 1365,
+          "endFrame": 1571,
+          "durationFrames": 206,
+          "subBeats": [
+            {
+              "id": "b04_loop_turn_s01",
+              "startFrame": 0,
+              "durationFrames": 103
+            },
+            {
+              "id": "b04_loop_turn_s02",
+              "startFrame": 103,
+              "durationFrames": 103
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "You",
+          "startSec": 0.0,
+          "endSec": 0.14
+        },
+        {
+          "word": "pay",
+          "startSec": 0.14,
+          "endSec": 0.26
+        },
+        {
+          "word": "up",
+          "startSec": 0.26,
+          "endSec": 0.42
+        },
+        {
+          "word": "to",
+          "startSec": 0.42,
+          "endSec": 0.54
+        },
+        {
+          "word": "$600,000",
+          "startSec": 0.54,
+          "endSec": 1.66
+        },
+        {
+          "word": "for",
+          "startSec": 1.66,
+          "endSec": 2.22
+        },
+        {
+          "word": "a",
+          "startSec": 2.22,
+          "endSec": 2.32
+        },
+        {
+          "word": "Boston",
+          "startSec": 2.32,
+          "endSec": 2.5
+        },
+        {
+          "word": "bar",
+          "startSec": 2.5,
+          "endSec": 2.82
+        },
+        {
+          "word": "permit,",
+          "startSec": 2.82,
+          "endSec": 3.04
+        },
+        {
+          "word": "yet",
+          "startSec": 3.28,
+          "endSec": 3.38
+        },
+        {
+          "word": "Cambridge",
+          "startSec": 3.38,
+          "endSec": 3.72
+        },
+        {
+          "word": "across",
+          "startSec": 3.72,
+          "endSec": 4.14
+        },
+        {
+          "word": "the",
+          "startSec": 4.14,
+          "endSec": 4.38
+        },
+        {
+          "word": "bridge",
+          "startSec": 4.38,
+          "endSec": 4.52
+        },
+        {
+          "word": "still",
+          "startSec": 4.52,
+          "endSec": 4.9
+        },
+        {
+          "word": "charges",
+          "startSec": 4.9,
+          "endSec": 5.24
+        },
+        {
+          "word": "just",
+          "startSec": 5.24,
+          "endSec": 5.52
+        },
+        {
+          "word": "$2,500.",
+          "startSec": 5.52,
+          "endSec": 7.14
+        },
+        {
+          "word": "Both",
+          "startSec": 7.14,
+          "endSec": 7.36
+        },
+        {
+          "word": "cities",
+          "startSec": 7.36,
+          "endSec": 7.6
+        },
+        {
+          "word": "sit",
+          "startSec": 7.6,
+          "endSec": 7.86
+        },
+        {
+          "word": "right",
+          "startSec": 7.86,
+          "endSec": 8.12
+        },
+        {
+          "word": "across",
+          "startSec": 8.12,
+          "endSec": 8.34
+        },
+        {
+          "word": "the",
+          "startSec": 8.34,
+          "endSec": 8.52
+        },
+        {
+          "word": "Charles",
+          "startSec": 8.52,
+          "endSec": 8.66
+        },
+        {
+          "word": "River,",
+          "startSec": 8.66,
+          "endSec": 8.94
+        },
+        {
+          "word": "but",
+          "startSec": 9.1,
+          "endSec": 9.18
+        },
+        {
+          "word": "a",
+          "startSec": 9.18,
+          "endSec": 9.34
+        },
+        {
+          "word": "1933",
+          "startSec": 9.34,
+          "endSec": 9.82
+        },
+        {
+          "word": "quota",
+          "startSec": 9.82,
+          "endSec": 10.28
+        },
+        {
+          "word": "law",
+          "startSec": 10.28,
+          "endSec": 10.62
+        },
+        {
+          "word": "capped",
+          "startSec": 10.62,
+          "endSec": 11.06
+        },
+        {
+          "word": "liquor",
+          "startSec": 11.06,
+          "endSec": 11.4
+        },
+        {
+          "word": "licenses",
+          "startSec": 11.4,
+          "endSec": 11.9
+        },
+        {
+          "word": "across",
+          "startSec": 11.9,
+          "endSec": 12.22
+        },
+        {
+          "word": "hundreds",
+          "startSec": 12.22,
+          "endSec": 12.64
+        },
+        {
+          "word": "of",
+          "startSec": 12.64,
+          "endSec": 12.84
+        },
+        {
+          "word": "Massachusetts",
+          "startSec": 12.84,
+          "endSec": 13.14
+        },
+        {
+          "word": "towns",
+          "startSec": 13.14,
+          "endSec": 13.66
+        },
+        {
+          "word": "after",
+          "startSec": 13.66,
+          "endSec": 14.12
+        },
+        {
+          "word": "Prohibition",
+          "startSec": 14.12,
+          "endSec": 14.42
+        },
+        {
+          "word": "ended.",
+          "startSec": 14.42,
+          "endSec": 14.88
+        },
+        {
+          "word": "Cambridge",
+          "startSec": 15.54,
+          "endSec": 15.58
+        },
+        {
+          "word": "won",
+          "startSec": 15.54,
+          "endSec": 15.86
+        },
+        {
+          "word": "local",
+          "startSec": 15.86,
+          "endSec": 16.14
+        },
+        {
+          "word": "control",
+          "startSec": 16.14,
+          "endSec": 16.56
+        },
+        {
+          "word": "and",
+          "startSec": 16.56,
+          "endSec": 16.82
+        },
+        {
+          "word": "issues",
+          "startSec": 16.82,
+          "endSec": 17.02
+        },
+        {
+          "word": "municipal",
+          "startSec": 17.02,
+          "endSec": 17.26
+        },
+        {
+          "word": "permits",
+          "startSec": 17.26,
+          "endSec": 17.74
+        },
+        {
+          "word": "directly.",
+          "startSec": 17.74,
+          "endSec": 18.18
+        },
+        {
+          "word": "Boston",
+          "startSec": 18.9,
+          "endSec": 18.94
+        },
+        {
+          "word": "stayed",
+          "startSec": 18.9,
+          "endSec": 19.18
+        },
+        {
+          "word": "locked",
+          "startSec": 19.18,
+          "endSec": 19.6
+        },
+        {
+          "word": "under",
+          "startSec": 19.6,
+          "endSec": 19.92
+        },
+        {
+          "word": "strict",
+          "startSec": 19.92,
+          "endSec": 20.2
+        },
+        {
+          "word": "state",
+          "startSec": 20.2,
+          "endSec": 20.58
+        },
+        {
+          "word": "quotas,",
+          "startSec": 20.58,
+          "endSec": 20.84
+        },
+        {
+          "word": "turning",
+          "startSec": 21.26,
+          "endSec": 21.42
+        },
+        {
+          "word": "private",
+          "startSec": 21.42,
+          "endSec": 21.74
+        },
+        {
+          "word": "resale",
+          "startSec": 21.74,
+          "endSec": 22.16
+        },
+        {
+          "word": "licenses",
+          "startSec": 22.16,
+          "endSec": 22.44
+        },
+        {
+          "word": "into",
+          "startSec": 22.44,
+          "endSec": 22.8
+        },
+        {
+          "word": "scarce",
+          "startSec": 22.8,
+          "endSec": 23.06
+        },
+        {
+          "word": "assets",
+          "startSec": 23.06,
+          "endSec": 23.64
+        },
+        {
+          "word": "traded",
+          "startSec": 23.64,
+          "endSec": 24.02
+        },
+        {
+          "word": "like",
+          "startSec": 24.02,
+          "endSec": 24.3
+        },
+        {
+          "word": "real",
+          "startSec": 24.3,
+          "endSec": 24.46
+        },
+        {
+          "word": "estate.",
+          "startSec": 24.46,
+          "endSec": 24.78
+        },
+        {
+          "word": "A",
+          "startSec": 25.6,
+          "endSec": 25.66
+        },
+        {
+          "word": "state",
+          "startSec": 25.66,
+          "endSec": 25.82
+        },
+        {
+          "word": "auditor",
+          "startSec": 25.82,
+          "endSec": 26.18
+        },
+        {
+          "word": "report",
+          "startSec": 26.18,
+          "endSec": 26.54
+        },
+        {
+          "word": "estimated",
+          "startSec": 26.54,
+          "endSec": 26.9
+        },
+        {
+          "word": "those",
+          "startSec": 26.9,
+          "endSec": 27.22
+        },
+        {
+          "word": "caps",
+          "startSec": 27.22,
+          "endSec": 27.44
+        },
+        {
+          "word": "cost",
+          "startSec": 27.44,
+          "endSec": 27.72
+        },
+        {
+          "word": "Massachusetts",
+          "startSec": 27.72,
+          "endSec": 28.16
+        },
+        {
+          "word": "roughly",
+          "startSec": 28.16,
+          "endSec": 28.76
+        },
+        {
+          "word": "490",
+          "startSec": 28.76,
+          "endSec": 29.26
+        },
+        {
+          "word": "restaurants",
+          "startSec": 29.26,
+          "endSec": 30.32
+        },
+        {
+          "word": "before",
+          "startSec": 30.32,
+          "endSec": 30.76
+        },
+        {
+          "word": "lawmakers",
+          "startSec": 30.76,
+          "endSec": 31.08
+        },
+        {
+          "word": "finally",
+          "startSec": 31.08,
+          "endSec": 31.46
+        },
+        {
+          "word": "created",
+          "startSec": 31.46,
+          "endSec": 31.92
+        },
+        {
+          "word": "fresh,",
+          "startSec": 31.92,
+          "endSec": 32.24
+        },
+        {
+          "word": "mostly",
+          "startSec": 32.5,
+          "endSec": 32.82
+        },
+        {
+          "word": "non-transferable",
+          "startSec": 32.82,
+          "endSec": 33.64
+        },
+        {
+          "word": "Boston",
+          "startSec": 33.64,
+          "endSec": 33.92
+        },
+        {
+          "word": "permits.",
+          "startSec": 33.92,
+          "endSec": 34.18
+        },
+        {
+          "word": "New",
+          "startSec": 34.66,
+          "endSec": 34.82
+        },
+        {
+          "word": "Jersey",
+          "startSec": 34.82,
+          "endSec": 35.08
+        },
+        {
+          "word": "runs",
+          "startSec": 35.08,
+          "endSec": 35.34
+        },
+        {
+          "word": "a",
+          "startSec": 35.34,
+          "endSec": 35.5
+        },
+        {
+          "word": "similar",
+          "startSec": 35.5,
+          "endSec": 35.78
+        },
+        {
+          "word": "postwar",
+          "startSec": 35.78,
+          "endSec": 36.22
+        },
+        {
+          "word": "population",
+          "startSec": 36.22,
+          "endSec": 36.62
+        },
+        {
+          "word": "bottleneck",
+          "startSec": 36.62,
+          "endSec": 37.2
+        },
+        {
+          "word": "where",
+          "startSec": 37.48,
+          "endSec": 37.6
+        },
+        {
+          "word": "suburban",
+          "startSec": 37.6,
+          "endSec": 37.78
+        },
+        {
+          "word": "licenses",
+          "startSec": 37.78,
+          "endSec": 38.32
+        },
+        {
+          "word": "have",
+          "startSec": 38.32,
+          "endSec": 38.54
+        },
+        {
+          "word": "sold",
+          "startSec": 38.54,
+          "endSec": 38.68
+        },
+        {
+          "word": "for",
+          "startSec": 38.68,
+          "endSec": 38.86
+        },
+        {
+          "word": "up",
+          "startSec": 38.86,
+          "endSec": 38.96
+        },
+        {
+          "word": "to",
+          "startSec": 38.96,
+          "endSec": 39.06
+        },
+        {
+          "word": "$1.6",
+          "startSec": 39.06,
+          "endSec": 39.72
+        },
+        {
+          "word": "million.",
+          "startSec": 39.72,
+          "endSec": 40.12
+        },
+        {
+          "word": "Financing",
+          "startSec": 40.92,
+          "endSec": 41.32
+        },
+        {
+          "word": "that",
+          "startSec": 41.32,
+          "endSec": 41.5
+        },
+        {
+          "word": "permit",
+          "startSec": 41.5,
+          "endSec": 41.7
+        },
+        {
+          "word": "piles",
+          "startSec": 41.7,
+          "endSec": 42.0
+        },
+        {
+          "word": "crushing",
+          "startSec": 42.0,
+          "endSec": 42.34
+        },
+        {
+          "word": "debt",
+          "startSec": 42.34,
+          "endSec": 42.72
+        },
+        {
+          "word": "onto",
+          "startSec": 42.72,
+          "endSec": 42.92
+        },
+        {
+          "word": "every",
+          "startSec": 42.92,
+          "endSec": 43.38
+        },
+        {
+          "word": "drink",
+          "startSec": 43.38,
+          "endSec": 43.62
+        },
+        {
+          "word": "before",
+          "startSec": 43.62,
+          "endSec": 43.96
+        },
+        {
+          "word": "opening",
+          "startSec": 43.96,
+          "endSec": 44.26
+        },
+        {
+          "word": "night.",
+          "startSec": 44.26,
+          "endSec": 44.52
+        },
+        {
+          "word": "When",
+          "startSec": 45.5,
+          "endSec": 45.54
+        },
+        {
+          "word": "state",
+          "startSec": 45.5,
+          "endSec": 45.66
+        },
+        {
+          "word": "quotas",
+          "startSec": 45.66,
+          "endSec": 45.9
+        },
+        {
+          "word": "freeze",
+          "startSec": 45.9,
+          "endSec": 46.14
+        },
+        {
+          "word": "supply",
+          "startSec": 46.14,
+          "endSec": 46.38
+        },
+        {
+          "word": "on",
+          "startSec": 46.38,
+          "endSec": 46.64
+        },
+        {
+          "word": "one",
+          "startSec": 46.64,
+          "endSec": 46.86
+        },
+        {
+          "word": "side",
+          "startSec": 46.86,
+          "endSec": 47.2
+        },
+        {
+          "word": "of",
+          "startSec": 47.2,
+          "endSec": 47.3
+        },
+        {
+          "word": "a",
+          "startSec": 47.3,
+          "endSec": 47.38
+        },
+        {
+          "word": "city",
+          "startSec": 47.38,
+          "endSec": 47.52
+        },
+        {
+          "word": "border,",
+          "startSec": 47.52,
+          "endSec": 47.78
+        },
+        {
+          "word": "artificial",
+          "startSec": 48.16,
+          "endSec": 48.34
+        },
+        {
+          "word": "scarcity",
+          "startSec": 48.34,
+          "endSec": 48.96
+        },
+        {
+          "word": "explodes",
+          "startSec": 48.96,
+          "endSec": 49.36
+        },
+        {
+          "word": "the",
+          "startSec": 49.36,
+          "endSec": 49.98
+        },
+        {
+          "word": "resale",
+          "startSec": 49.98,
+          "endSec": 50.3
+        },
+        {
+          "word": "price,",
+          "startSec": 50.3,
+          "endSec": 50.5
+        },
+        {
+          "word": "which",
+          "startSec": 50.78,
+          "endSec": 50.96
+        },
+        {
+          "word": "is",
+          "startSec": 50.96,
+          "endSec": 51.06
+        },
+        {
+          "word": "why",
+          "startSec": 51.06,
+          "endSec": 51.58
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1603 @@
+{
+  "episode": "ep34",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep34Short1Vertical",
+      "title": "Why Raising Buffet Prices Breaks the Kitchen's Math",
+      "voSrc": "audio/ep34/vertical/ep34_short1_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "voDurationSec": 45.803,
+      "wpm": 179.5,
+      "durationFrames": 1397,
+      "durationSec": 46.567,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.3,
+      "maxBeatSec": 19.83,
+      "pauseWindowsSec": [
+        [
+          19.89,
+          20.41
+        ],
+        [
+          39.73,
+          40.23
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 200,
+          "durationFrames": 200,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 100
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 100,
+              "durationFrames": 100
+            }
+          ]
+        },
+        {
+          "id": "b02_subsidy_math",
+          "role": "subsidy_math",
+          "startFrame": 200,
+          "endFrame": 619,
+          "durationFrames": 419,
+          "subBeats": [
+            {
+              "id": "b02_subsidy_math_s01",
+              "startFrame": 0,
+              "durationFrames": 101
+            },
+            {
+              "id": "b02_subsidy_math_s02",
+              "startFrame": 101,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_subsidy_math_s03",
+              "startFrame": 176,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_subsidy_math_s04",
+              "startFrame": 251,
+              "durationFrames": 84
+            },
+            {
+              "id": "b02_subsidy_math_s05",
+              "startFrame": 335,
+              "durationFrames": 84
+            }
+          ]
+        },
+        {
+          "id": "b03_spiral_twist",
+          "role": "spiral_twist",
+          "startFrame": 619,
+          "endFrame": 1214,
+          "durationFrames": 595,
+          "subBeats": [
+            {
+              "id": "b03_spiral_twist_s01",
+              "startFrame": 0,
+              "durationFrames": 117
+            },
+            {
+              "id": "b03_spiral_twist_s02",
+              "startFrame": 117,
+              "durationFrames": 81
+            },
+            {
+              "id": "b03_spiral_twist_s03",
+              "startFrame": 198,
+              "durationFrames": 85
+            },
+            {
+              "id": "b03_spiral_twist_s04",
+              "startFrame": 283,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_spiral_twist_s05",
+              "startFrame": 358,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_spiral_twist_s06",
+              "startFrame": 433,
+              "durationFrames": 77
+            },
+            {
+              "id": "b03_spiral_twist_s07",
+              "startFrame": 510,
+              "durationFrames": 85
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_turn",
+          "role": "loop_turn",
+          "startFrame": 1214,
+          "endFrame": 1397,
+          "durationFrames": 183,
+          "subBeats": [
+            {
+              "id": "b04_loop_turn_s01",
+              "startFrame": 0,
+              "durationFrames": 92
+            },
+            {
+              "id": "b04_loop_turn_s02",
+              "startFrame": 92,
+              "durationFrames": 91
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Hiking",
+          "startSec": 0.0,
+          "endSec": 0.22
+        },
+        {
+          "word": "your",
+          "startSec": 0.22,
+          "endSec": 0.42
+        },
+        {
+          "word": "$12",
+          "startSec": 0.42,
+          "endSec": 0.8
+        },
+        {
+          "word": "buffet",
+          "startSec": 0.8,
+          "endSec": 1.24
+        },
+        {
+          "word": "bill",
+          "startSec": 1.24,
+          "endSec": 1.62
+        },
+        {
+          "word": "to",
+          "startSec": 1.62,
+          "endSec": 1.78
+        },
+        {
+          "word": "$19",
+          "startSec": 1.78,
+          "endSec": 2.12
+        },
+        {
+          "word": "actually",
+          "startSec": 2.12,
+          "endSec": 2.98
+        },
+        {
+          "word": "wrecks",
+          "startSec": 2.98,
+          "endSec": 3.54
+        },
+        {
+          "word": "the",
+          "startSec": 3.54,
+          "endSec": 3.64
+        },
+        {
+          "word": "kitchen's",
+          "startSec": 3.64,
+          "endSec": 4.08
+        },
+        {
+          "word": "math,",
+          "startSec": 4.08,
+          "endSec": 4.24
+        },
+        {
+          "word": "yet",
+          "startSec": 4.52,
+          "endSec": 4.7
+        },
+        {
+          "word": "restaurants",
+          "startSec": 4.7,
+          "endSec": 5.08
+        },
+        {
+          "word": "still",
+          "startSec": 5.08,
+          "endSec": 5.52
+        },
+        {
+          "word": "raise",
+          "startSec": 5.52,
+          "endSec": 5.72
+        },
+        {
+          "word": "prices.",
+          "startSec": 5.72,
+          "endSec": 6.2
+        },
+        {
+          "word": "Unlimited",
+          "startSec": 6.66,
+          "endSec": 6.88
+        },
+        {
+          "word": "dining",
+          "startSec": 6.88,
+          "endSec": 7.32
+        },
+        {
+          "word": "only",
+          "startSec": 7.32,
+          "endSec": 7.72
+        },
+        {
+          "word": "survives",
+          "startSec": 7.72,
+          "endSec": 8.2
+        },
+        {
+          "word": "on",
+          "startSec": 8.2,
+          "endSec": 8.6
+        },
+        {
+          "word": "cross-subsidies.",
+          "startSec": 8.6,
+          "endSec": 10.04
+        },
+        {
+          "word": "When",
+          "startSec": 10.04,
+          "endSec": 10.14
+        },
+        {
+          "word": "you",
+          "startSec": 10.14,
+          "endSec": 10.24
+        },
+        {
+          "word": "pay",
+          "startSec": 10.24,
+          "endSec": 10.34
+        },
+        {
+          "word": "a",
+          "startSec": 10.34,
+          "endSec": 10.48
+        },
+        {
+          "word": "flat",
+          "startSec": 10.48,
+          "endSec": 10.6
+        },
+        {
+          "word": "door",
+          "startSec": 10.6,
+          "endSec": 10.82
+        },
+        {
+          "word": "price,",
+          "startSec": 10.82,
+          "endSec": 11.08
+        },
+        {
+          "word": "the",
+          "startSec": 11.32,
+          "endSec": 11.38
+        },
+        {
+          "word": "kitchen",
+          "startSec": 11.38,
+          "endSec": 11.62
+        },
+        {
+          "word": "bets",
+          "startSec": 11.62,
+          "endSec": 11.82
+        },
+        {
+          "word": "most",
+          "startSec": 11.82,
+          "endSec": 12.24
+        },
+        {
+          "word": "guests",
+          "startSec": 12.24,
+          "endSec": 12.52
+        },
+        {
+          "word": "won't",
+          "startSec": 12.52,
+          "endSec": 13.06
+        },
+        {
+          "word": "overdo",
+          "startSec": 13.06,
+          "endSec": 13.48
+        },
+        {
+          "word": "it.",
+          "startSec": 13.48,
+          "endSec": 13.64
+        },
+        {
+          "word": "Light",
+          "startSec": 14.04,
+          "endSec": 14.14
+        },
+        {
+          "word": "eaters",
+          "startSec": 14.14,
+          "endSec": 14.48
+        },
+        {
+          "word": "who",
+          "startSec": 14.48,
+          "endSec": 14.64
+        },
+        {
+          "word": "grab",
+          "startSec": 14.64,
+          "endSec": 14.8
+        },
+        {
+          "word": "a",
+          "startSec": 14.8,
+          "endSec": 14.9
+        },
+        {
+          "word": "quick",
+          "startSec": 14.9,
+          "endSec": 15.04
+        },
+        {
+          "word": "salad",
+          "startSec": 15.04,
+          "endSec": 15.3
+        },
+        {
+          "word": "and",
+          "startSec": 15.3,
+          "endSec": 15.6
+        },
+        {
+          "word": "a",
+          "startSec": 15.6,
+          "endSec": 15.68
+        },
+        {
+          "word": "warm",
+          "startSec": 15.68,
+          "endSec": 15.84
+        },
+        {
+          "word": "roll",
+          "startSec": 15.84,
+          "endSec": 16.08
+        },
+        {
+          "word": "directly",
+          "startSec": 16.08,
+          "endSec": 16.627
+        },
+        {
+          "word": "fund",
+          "startSec": 16.627,
+          "endSec": 16.9
+        },
+        {
+          "word": "hungry",
+          "startSec": 16.9,
+          "endSec": 17.18
+        },
+        {
+          "word": "diners",
+          "startSec": 17.18,
+          "endSec": 17.66
+        },
+        {
+          "word": "stacking",
+          "startSec": 17.66,
+          "endSec": 17.9
+        },
+        {
+          "word": "heavy",
+          "startSec": 17.9,
+          "endSec": 18.28
+        },
+        {
+          "word": "plates",
+          "startSec": 18.28,
+          "endSec": 18.56
+        },
+        {
+          "word": "of",
+          "startSec": 18.56,
+          "endSec": 18.82
+        },
+        {
+          "word": "roast",
+          "startSec": 18.82,
+          "endSec": 18.98
+        },
+        {
+          "word": "beef",
+          "startSec": 18.98,
+          "endSec": 19.24
+        },
+        {
+          "word": "and",
+          "startSec": 19.24,
+          "endSec": 19.42
+        },
+        {
+          "word": "shrimp.",
+          "startSec": 19.42,
+          "endSec": 19.68
+        },
+        {
+          "word": "Yet",
+          "startSec": 20.62,
+          "endSec": 20.68
+        },
+        {
+          "word": "after",
+          "startSec": 20.78,
+          "endSec": 21.06
+        },
+        {
+          "word": "ground",
+          "startSec": 21.06,
+          "endSec": 21.26
+        },
+        {
+          "word": "beef",
+          "startSec": 21.26,
+          "endSec": 21.46
+        },
+        {
+          "word": "jumped",
+          "startSec": 21.46,
+          "endSec": 21.64
+        },
+        {
+          "word": "77%,",
+          "startSec": 21.64,
+          "endSec": 22.9
+        },
+        {
+          "word": "kitchens",
+          "startSec": 22.9,
+          "endSec": 23.28
+        },
+        {
+          "word": "couldn't",
+          "startSec": 23.28,
+          "endSec": 23.8
+        },
+        {
+          "word": "hold",
+          "startSec": 23.8,
+          "endSec": 24.0
+        },
+        {
+          "word": "the",
+          "startSec": 24.0,
+          "endSec": 24.16
+        },
+        {
+          "word": "old",
+          "startSec": 24.16,
+          "endSec": 24.28
+        },
+        {
+          "word": "price.",
+          "startSec": 24.28,
+          "endSec": 24.52
+        },
+        {
+          "word": "So",
+          "startSec": 25.1,
+          "endSec": 25.18
+        },
+        {
+          "word": "management",
+          "startSec": 25.26,
+          "endSec": 25.48
+        },
+        {
+          "word": "raised",
+          "startSec": 25.48,
+          "endSec": 25.8
+        },
+        {
+          "word": "the",
+          "startSec": 25.8,
+          "endSec": 26.02
+        },
+        {
+          "word": "door",
+          "startSec": 26.02,
+          "endSec": 26.18
+        },
+        {
+          "word": "ticket.",
+          "startSec": 26.18,
+          "endSec": 26.36
+        },
+        {
+          "word": "Who",
+          "startSec": 26.8,
+          "endSec": 26.86
+        },
+        {
+          "word": "quit",
+          "startSec": 26.86,
+          "endSec": 27.04
+        },
+        {
+          "word": "first?",
+          "startSec": 27.04,
+          "endSec": 27.22
+        },
+        {
+          "word": "Not",
+          "startSec": 27.86,
+          "endSec": 27.9
+        },
+        {
+          "word": "the",
+          "startSec": 27.9,
+          "endSec": 28.08
+        },
+        {
+          "word": "heavy",
+          "startSec": 28.08,
+          "endSec": 28.28
+        },
+        {
+          "word": "eaters,",
+          "startSec": 28.28,
+          "endSec": 28.66
+        },
+        {
+          "word": "because",
+          "startSec": 28.66,
+          "endSec": 29.06
+        },
+        {
+          "word": "they're",
+          "startSec": 29.06,
+          "endSec": 29.38
+        },
+        {
+          "word": "still",
+          "startSec": 29.38,
+          "endSec": 29.58
+        },
+        {
+          "word": "beating",
+          "startSec": 29.58,
+          "endSec": 29.76
+        },
+        {
+          "word": "the",
+          "startSec": 29.76,
+          "endSec": 29.9
+        },
+        {
+          "word": "house.",
+          "startSec": 29.9,
+          "endSec": 30.08
+        },
+        {
+          "word": "Instead,",
+          "startSec": 30.08,
+          "endSec": 30.76
+        },
+        {
+          "word": "modest",
+          "startSec": 31.06,
+          "endSec": 31.32
+        },
+        {
+          "word": "diners",
+          "startSec": 31.32,
+          "endSec": 31.78
+        },
+        {
+          "word": "walked",
+          "startSec": 31.78,
+          "endSec": 32.02
+        },
+        {
+          "word": "out",
+          "startSec": 32.02,
+          "endSec": 32.3
+        },
+        {
+          "word": "first.",
+          "startSec": 32.3,
+          "endSec": 32.54
+        },
+        {
+          "word": "Losing",
+          "startSec": 33.06,
+          "endSec": 33.34
+        },
+        {
+          "word": "light",
+          "startSec": 33.34,
+          "endSec": 33.54
+        },
+        {
+          "word": "eaters",
+          "startSec": 33.54,
+          "endSec": 33.88
+        },
+        {
+          "word": "pushed",
+          "startSec": 33.88,
+          "endSec": 34.12
+        },
+        {
+          "word": "average",
+          "startSec": 34.12,
+          "endSec": 34.48
+        },
+        {
+          "word": "plate",
+          "startSec": 34.48,
+          "endSec": 34.86
+        },
+        {
+          "word": "costs",
+          "startSec": 34.86,
+          "endSec": 35.06
+        },
+        {
+          "word": "higher,",
+          "startSec": 35.06,
+          "endSec": 35.56
+        },
+        {
+          "word": "while",
+          "startSec": 35.88,
+          "endSec": 35.92
+        },
+        {
+          "word": "even",
+          "startSec": 35.92,
+          "endSec": 36.22
+        },
+        {
+          "word": "surviving",
+          "startSec": 36.22,
+          "endSec": 36.56
+        },
+        {
+          "word": "leader",
+          "startSec": 36.56,
+          "endSec": 36.88
+        },
+        {
+          "word": "Golden",
+          "startSec": 36.88,
+          "endSec": 37.18
+        },
+        {
+          "word": "Corral",
+          "startSec": 37.18,
+          "endSec": 37.58
+        },
+        {
+          "word": "shrank",
+          "startSec": 37.58,
+          "endSec": 37.88
+        },
+        {
+          "word": "30.4%",
+          "startSec": 37.88,
+          "endSec": 39.02
+        },
+        {
+          "word": "from",
+          "startSec": 39.02,
+          "endSec": 39.22
+        },
+        {
+          "word": "its",
+          "startSec": 39.22,
+          "endSec": 39.34
+        },
+        {
+          "word": "peak.",
+          "startSec": 39.34,
+          "endSec": 39.5
+        },
+        {
+          "word": "Every",
+          "startSec": 40.46,
+          "endSec": 40.62
+        },
+        {
+          "word": "price",
+          "startSec": 40.62,
+          "endSec": 40.86
+        },
+        {
+          "word": "hike",
+          "startSec": 40.86,
+          "endSec": 41.08
+        },
+        {
+          "word": "chases",
+          "startSec": 41.08,
+          "endSec": 41.6
+        },
+        {
+          "word": "off",
+          "startSec": 41.6,
+          "endSec": 41.74
+        },
+        {
+          "word": "the",
+          "startSec": 41.74,
+          "endSec": 41.88
+        },
+        {
+          "word": "light",
+          "startSec": 41.88,
+          "endSec": 42.02
+        },
+        {
+          "word": "eaters",
+          "startSec": 42.02,
+          "endSec": 42.38
+        },
+        {
+          "word": "funding",
+          "startSec": 42.38,
+          "endSec": 42.56
+        },
+        {
+          "word": "your",
+          "startSec": 42.56,
+          "endSec": 42.88
+        },
+        {
+          "word": "plate",
+          "startSec": 42.88,
+          "endSec": 43.14
+        },
+        {
+          "word": "and",
+          "startSec": 43.14,
+          "endSec": 43.4
+        },
+        {
+          "word": "leaves",
+          "startSec": 43.4,
+          "endSec": 43.56
+        },
+        {
+          "word": "hungrier",
+          "startSec": 43.56,
+          "endSec": 44.02
+        },
+        {
+          "word": "diners",
+          "startSec": 44.02,
+          "endSec": 44.5
+        },
+        {
+          "word": "behind,",
+          "startSec": 44.5,
+          "endSec": 44.72
+        },
+        {
+          "word": "so",
+          "startSec": 45.38,
+          "endSec": 45.78
+        }
+      ]
+    },
+    {
+      "id": "short2",
+      "compId": "Ep34Short2Vertical",
+      "title": "Why Buffets Shrink Your Plate and Charge $3.99 for Soda",
+      "voSrc": "audio/ep34/vertical/ep34_short2_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "voDurationSec": 43.45,
+      "wpm": 179.6,
+      "durationFrames": 1326,
+      "durationSec": 44.2,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.3,
+      "maxBeatSec": 18.63,
+      "pauseWindowsSec": [
+        [
+          18.31,
+          18.83
+        ],
+        [
+          36.91,
+          37.41
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 182,
+          "durationFrames": 182,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 91
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 91,
+              "durationFrames": 91
+            }
+          ]
+        },
+        {
+          "id": "b02_waste_trap",
+          "role": "waste_trap",
+          "startFrame": 182,
+          "endFrame": 569,
+          "durationFrames": 387,
+          "subBeats": [
+            {
+              "id": "b02_waste_trap_s01",
+              "startFrame": 0,
+              "durationFrames": 77
+            },
+            {
+              "id": "b02_waste_trap_s02",
+              "startFrame": 77,
+              "durationFrames": 78
+            },
+            {
+              "id": "b02_waste_trap_s03",
+              "startFrame": 155,
+              "durationFrames": 77
+            },
+            {
+              "id": "b02_waste_trap_s04",
+              "startFrame": 232,
+              "durationFrames": 78
+            },
+            {
+              "id": "b02_waste_trap_s05",
+              "startFrame": 310,
+              "durationFrames": 77
+            }
+          ]
+        },
+        {
+          "id": "b03_floor_tricks",
+          "role": "floor_tricks",
+          "startFrame": 569,
+          "endFrame": 1128,
+          "durationFrames": 559,
+          "subBeats": [
+            {
+              "id": "b03_floor_tricks_s01",
+              "startFrame": 0,
+              "durationFrames": 92
+            },
+            {
+              "id": "b03_floor_tricks_s02",
+              "startFrame": 92,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_floor_tricks_s03",
+              "startFrame": 167,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_floor_tricks_s04",
+              "startFrame": 242,
+              "durationFrames": 77
+            },
+            {
+              "id": "b03_floor_tricks_s05",
+              "startFrame": 319,
+              "durationFrames": 80
+            },
+            {
+              "id": "b03_floor_tricks_s06",
+              "startFrame": 399,
+              "durationFrames": 80
+            },
+            {
+              "id": "b03_floor_tricks_s07",
+              "startFrame": 479,
+              "durationFrames": 80
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_turn",
+          "role": "loop_turn",
+          "startFrame": 1128,
+          "endFrame": 1326,
+          "durationFrames": 198,
+          "subBeats": [
+            {
+              "id": "b04_loop_turn_s01",
+              "startFrame": 0,
+              "durationFrames": 82
+            },
+            {
+              "id": "b04_loop_turn_s02",
+              "startFrame": 82,
+              "durationFrames": 116
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Buffets",
+          "startSec": 0.0,
+          "endSec": 0.28
+        },
+        {
+          "word": "shrink",
+          "startSec": 0.28,
+          "endSec": 0.54
+        },
+        {
+          "word": "your",
+          "startSec": 0.54,
+          "endSec": 0.76
+        },
+        {
+          "word": "plate",
+          "startSec": 0.76,
+          "endSec": 0.94
+        },
+        {
+          "word": "by",
+          "startSec": 0.94,
+          "endSec": 1.16
+        },
+        {
+          "word": "3",
+          "startSec": 1.16,
+          "endSec": 1.42
+        },
+        {
+          "word": "centimeters",
+          "startSec": 1.42,
+          "endSec": 1.82
+        },
+        {
+          "word": "and",
+          "startSec": 1.82,
+          "endSec": 2.24
+        },
+        {
+          "word": "charge",
+          "startSec": 2.24,
+          "endSec": 2.52
+        },
+        {
+          "word": "$3.99",
+          "startSec": 2.52,
+          "endSec": 3.22
+        },
+        {
+          "word": "for",
+          "startSec": 3.22,
+          "endSec": 3.52
+        },
+        {
+          "word": "soda,",
+          "startSec": 3.52,
+          "endSec": 3.72
+        },
+        {
+          "word": "yet",
+          "startSec": 4.14,
+          "endSec": 4.22
+        },
+        {
+          "word": "almost",
+          "startSec": 4.22,
+          "endSec": 4.54
+        },
+        {
+          "word": "nobody",
+          "startSec": 4.54,
+          "endSec": 4.92
+        },
+        {
+          "word": "catches",
+          "startSec": 4.92,
+          "endSec": 5.24
+        },
+        {
+          "word": "the",
+          "startSec": 5.24,
+          "endSec": 5.46
+        },
+        {
+          "word": "math.",
+          "startSec": 5.46,
+          "endSec": 5.68
+        },
+        {
+          "word": "Unlike",
+          "startSec": 6.08,
+          "endSec": 6.16
+        },
+        {
+          "word": "regular",
+          "startSec": 6.16,
+          "endSec": 6.6
+        },
+        {
+          "word": "kitchens",
+          "startSec": 6.6,
+          "endSec": 6.98
+        },
+        {
+          "word": "that",
+          "startSec": 6.98,
+          "endSec": 7.24
+        },
+        {
+          "word": "cook",
+          "startSec": 7.24,
+          "endSec": 7.42
+        },
+        {
+          "word": "after",
+          "startSec": 7.42,
+          "endSec": 7.72
+        },
+        {
+          "word": "you",
+          "startSec": 7.72,
+          "endSec": 8.02
+        },
+        {
+          "word": "order,",
+          "startSec": 8.02,
+          "endSec": 8.26
+        },
+        {
+          "word": "a",
+          "startSec": 8.6,
+          "endSec": 8.68
+        },
+        {
+          "word": "buffet",
+          "startSec": 8.68,
+          "endSec": 8.92
+        },
+        {
+          "word": "must",
+          "startSec": 8.92,
+          "endSec": 9.16
+        },
+        {
+          "word": "look",
+          "startSec": 9.16,
+          "endSec": 9.6
+        },
+        {
+          "word": "full",
+          "startSec": 9.6,
+          "endSec": 10.0
+        },
+        {
+          "word": "all",
+          "startSec": 10.0,
+          "endSec": 10.44
+        },
+        {
+          "word": "night.",
+          "startSec": 10.44,
+          "endSec": 10.76
+        },
+        {
+          "word": "A",
+          "startSec": 11.08,
+          "endSec": 11.12
+        },
+        {
+          "word": "Finnish",
+          "startSec": 11.12,
+          "endSec": 11.36
+        },
+        {
+          "word": "audit",
+          "startSec": 11.36,
+          "endSec": 11.6
+        },
+        {
+          "word": "of",
+          "startSec": 11.6,
+          "endSec": 11.78
+        },
+        {
+          "word": "buffet",
+          "startSec": 11.78,
+          "endSec": 11.92
+        },
+        {
+          "word": "kitchens",
+          "startSec": 11.92,
+          "endSec": 12.36
+        },
+        {
+          "word": "found",
+          "startSec": 12.36,
+          "endSec": 12.6
+        },
+        {
+          "word": "17.5%",
+          "startSec": 12.6,
+          "endSec": 14.08
+        },
+        {
+          "word": "of",
+          "startSec": 14.08,
+          "endSec": 14.22
+        },
+        {
+          "word": "all",
+          "startSec": 14.22,
+          "endSec": 14.48
+        },
+        {
+          "word": "prepared",
+          "startSec": 14.48,
+          "endSec": 14.68
+        },
+        {
+          "word": "food",
+          "startSec": 14.68,
+          "endSec": 15.12
+        },
+        {
+          "word": "ends",
+          "startSec": 15.12,
+          "endSec": 15.307
+        },
+        {
+          "word": "up",
+          "startSec": 15.307,
+          "endSec": 15.4
+        },
+        {
+          "word": "wasted,",
+          "startSec": 15.4,
+          "endSec": 15.72
+        },
+        {
+          "word": "mostly",
+          "startSec": 16.16,
+          "endSec": 16.42
+        },
+        {
+          "word": "dumped",
+          "startSec": 16.42,
+          "endSec": 16.86
+        },
+        {
+          "word": "straight",
+          "startSec": 16.86,
+          "endSec": 17.34
+        },
+        {
+          "word": "from",
+          "startSec": 17.34,
+          "endSec": 17.6
+        },
+        {
+          "word": "the",
+          "startSec": 17.6,
+          "endSec": 17.7
+        },
+        {
+          "word": "serving",
+          "startSec": 17.7,
+          "endSec": 17.94
+        },
+        {
+          "word": "line.",
+          "startSec": 17.94,
+          "endSec": 18.18
+        },
+        {
+          "word": "To",
+          "startSec": 18.96,
+          "endSec": 19.08
+        },
+        {
+          "word": "survive,",
+          "startSec": 19.08,
+          "endSec": 19.36
+        },
+        {
+          "word": "operators",
+          "startSec": 19.74,
+          "endSec": 20.16
+        },
+        {
+          "word": "engineer",
+          "startSec": 20.16,
+          "endSec": 20.7
+        },
+        {
+          "word": "every",
+          "startSec": 20.7,
+          "endSec": 21.12
+        },
+        {
+          "word": "step",
+          "startSec": 21.12,
+          "endSec": 21.6
+        },
+        {
+          "word": "you",
+          "startSec": 21.6,
+          "endSec": 21.76
+        },
+        {
+          "word": "take.",
+          "startSec": 21.76,
+          "endSec": 22.04
+        },
+        {
+          "word": "Cheap",
+          "startSec": 22.38,
+          "endSec": 22.54
+        },
+        {
+          "word": "salad",
+          "startSec": 22.54,
+          "endSec": 22.84
+        },
+        {
+          "word": "and",
+          "startSec": 22.84,
+          "endSec": 23.04
+        },
+        {
+          "word": "potatoes",
+          "startSec": 23.04,
+          "endSec": 23.28
+        },
+        {
+          "word": "sit",
+          "startSec": 23.28,
+          "endSec": 23.66
+        },
+        {
+          "word": "up",
+          "startSec": 23.66,
+          "endSec": 23.76
+        },
+        {
+          "word": "front",
+          "startSec": 23.76,
+          "endSec": 23.94
+        },
+        {
+          "word": "while",
+          "startSec": 23.94,
+          "endSec": 24.28
+        },
+        {
+          "word": "pricey",
+          "startSec": 24.28,
+          "endSec": 24.58
+        },
+        {
+          "word": "beef",
+          "startSec": 24.58,
+          "endSec": 24.96
+        },
+        {
+          "word": "hides",
+          "startSec": 24.96,
+          "endSec": 25.36
+        },
+        {
+          "word": "behind",
+          "startSec": 25.36,
+          "endSec": 25.68
+        },
+        {
+          "word": "a",
+          "startSec": 25.68,
+          "endSec": 25.84
+        },
+        {
+          "word": "slow",
+          "startSec": 25.84,
+          "endSec": 26.04
+        },
+        {
+          "word": "carver.",
+          "startSec": 26.04,
+          "endSec": 26.44
+        },
+        {
+          "word": "Shrinking",
+          "startSec": 26.88,
+          "endSec": 27.06
+        },
+        {
+          "word": "plates",
+          "startSec": 27.06,
+          "endSec": 27.34
+        },
+        {
+          "word": "cut",
+          "startSec": 27.34,
+          "endSec": 27.58
+        },
+        {
+          "word": "food",
+          "startSec": 27.58,
+          "endSec": 27.76
+        },
+        {
+          "word": "waste",
+          "startSec": 27.76,
+          "endSec": 27.96
+        },
+        {
+          "word": "by",
+          "startSec": 27.96,
+          "endSec": 28.22
+        },
+        {
+          "word": "19.5%",
+          "startSec": 28.22,
+          "endSec": 29.7
+        },
+        {
+          "word": "in",
+          "startSec": 29.7,
+          "endSec": 29.94
+        },
+        {
+          "word": "a",
+          "startSec": 29.94,
+          "endSec": 30.02
+        },
+        {
+          "word": "Norwegian",
+          "startSec": 30.02,
+          "endSec": 30.24
+        },
+        {
+          "word": "hotel",
+          "startSec": 30.24,
+          "endSec": 30.62
+        },
+        {
+          "word": "field",
+          "startSec": 30.62,
+          "endSec": 30.96
+        },
+        {
+          "word": "test.",
+          "startSec": 30.96,
+          "endSec": 31.24
+        },
+        {
+          "word": "Meanwhile,",
+          "startSec": 31.7,
+          "endSec": 31.9
+        },
+        {
+          "word": "your",
+          "startSec": 31.94,
+          "endSec": 32.24
+        },
+        {
+          "word": "separate",
+          "startSec": 32.24,
+          "endSec": 32.5
+        },
+        {
+          "word": "fountain",
+          "startSec": 32.5,
+          "endSec": 32.76
+        },
+        {
+          "word": "drink",
+          "startSec": 32.76,
+          "endSec": 33.02
+        },
+        {
+          "word": "carries",
+          "startSec": 33.02,
+          "endSec": 33.34
+        },
+        {
+          "word": "nearly",
+          "startSec": 33.34,
+          "endSec": 33.56
+        },
+        {
+          "word": "a",
+          "startSec": 33.56,
+          "endSec": 33.8
+        },
+        {
+          "word": "90%",
+          "startSec": 33.8,
+          "endSec": 34.14
+        },
+        {
+          "word": "gross",
+          "startSec": 34.58,
+          "endSec": 34.78
+        },
+        {
+          "word": "margin",
+          "startSec": 34.78,
+          "endSec": 35.14
+        },
+        {
+          "word": "that",
+          "startSec": 35.14,
+          "endSec": 35.4
+        },
+        {
+          "word": "pays",
+          "startSec": 35.4,
+          "endSec": 35.68
+        },
+        {
+          "word": "for",
+          "startSec": 35.68,
+          "endSec": 36.02
+        },
+        {
+          "word": "the",
+          "startSec": 36.02,
+          "endSec": 36.1
+        },
+        {
+          "word": "meat",
+          "startSec": 36.1,
+          "endSec": 36.26
+        },
+        {
+          "word": "on",
+          "startSec": 36.26,
+          "endSec": 36.36
+        },
+        {
+          "word": "your",
+          "startSec": 36.36,
+          "endSec": 36.48
+        },
+        {
+          "word": "plate.",
+          "startSec": 36.48,
+          "endSec": 36.72
+        },
+        {
+          "word": "Without",
+          "startSec": 37.6,
+          "endSec": 37.72
+        },
+        {
+          "word": "hidden",
+          "startSec": 37.72,
+          "endSec": 38.0
+        },
+        {
+          "word": "brakes",
+          "startSec": 38.0,
+          "endSec": 38.24
+        },
+        {
+          "word": "on",
+          "startSec": 38.24,
+          "endSec": 38.44
+        },
+        {
+          "word": "your",
+          "startSec": 38.44,
+          "endSec": 38.52
+        },
+        {
+          "word": "appetite",
+          "startSec": 38.52,
+          "endSec": 38.8
+        },
+        {
+          "word": "and",
+          "startSec": 38.8,
+          "endSec": 39.32
+        },
+        {
+          "word": "high-margin",
+          "startSec": 39.32,
+          "endSec": 39.8
+        },
+        {
+          "word": "drinks,",
+          "startSec": 39.8,
+          "endSec": 40.32
+        },
+        {
+          "word": "unlimited",
+          "startSec": 40.66,
+          "endSec": 40.82
+        },
+        {
+          "word": "food",
+          "startSec": 40.82,
+          "endSec": 41.2
+        },
+        {
+          "word": "bleeds",
+          "startSec": 41.2,
+          "endSec": 41.6
+        },
+        {
+          "word": "cash",
+          "startSec": 41.6,
+          "endSec": 41.74
+        },
+        {
+          "word": "fast,",
+          "startSec": 41.74,
+          "endSec": 42.16
+        },
+        {
+          "word": "which",
+          "startSec": 42.6,
+          "endSec": 42.7
+        },
+        {
+          "word": "is",
+          "startSec": 42.7,
+          "endSec": 42.84
+        },
+        {
+          "word": "why",
+          "startSec": 42.84,
+          "endSec": 43.04
+        }
+      ]
+    }
+  ]
+}

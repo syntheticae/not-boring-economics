@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep24",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep24",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep24",
+  "assetName": "ep24_assets_vault.tar.gz",
+  "archiveBytes": 21329355,
+  "archiveSha256": "81ad4b76982988b1e584dc110e7ff1e1900674735b2f8f00fe000b6baeff0bee",
+  "rawTotalBytes": 23531769,
+  "fileCount": 10,
+  "archivedUtc": "2026-12-31T03:36:09Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep24 --scope all",
+  "files": [
+    {
+      "path": "public/audio/ep24/full/ep24_ch01_vo.mp3",
+      "bytes": 2605869,
+      "sha256": "29b5ef83e66fedb33dd6b306e1e4b0c3de95b9c508c1046021e491bb4259c8cd"
+    },
+    {
+      "path": "public/audio/ep24/full/ep24_ch02_vo.mp3",
+      "bytes": 2893869,
+      "sha256": "cf7a23fcdfb3303be235d021d240c4ebc197bbaa98d6304186d184f41470927b"
+    },
+    {
+      "path": "public/audio/ep24/full/ep24_ch03_vo.mp3",
+      "bytes": 2785581,
+      "sha256": "3eb9493ac27e4fa86d99875589a32071d3551cba5f4813f956402592291fa7ec"
+    },
+    {
+      "path": "public/audio/ep24/full/ep24_ch04_vo.mp3",
+      "bytes": 2874669,
+      "sha256": "675bedc493a96aa74f8c784e420301fdadd91224f675cdf956323d98ca817360"
+    },
+    {
+      "path": "public/audio/ep24/full/ep24_ch05_vo.mp3",
+      "bytes": 2726445,
+      "sha256": "500af364aa2ba6be73e1865c3a2f2b40dc38b132cb2550598becb52e5411ef4f"
+    },
+    {
+      "path": "public/audio/ep24/full/ep24_ch06_vo.mp3",
+      "bytes": 2776365,
+      "sha256": "7d5fcbf75dc8d08652877b2579709266da4f547951a51782e863bd4c1b97a0c2"
+    },
+    {
+      "path": "public/audio/ep24/full/ep24_ch07_vo.mp3",
+      "bytes": 2795565,
+      "sha256": "9e09eee0c90e5d0973dcd52c9e94f0a4f5242deba96bb31626229214ea8dfd67"
+    },
+    {
+      "path": "public/audio/ep24/vertical/ep24_short1_vo.mp3",
+      "bytes": 1446189,
+      "sha256": "ba1357bee9e20eb1e4bfcae7169ac3ac9e8f9f3faa8bbfc91904e127b9f393d0"
+    },
+    {
+      "path": "public/audio/ep24/vertical/ep24_short2_vo.mp3",
+      "bytes": 1519917,
+      "sha256": "81ab9291ab900146f51a7ad15c437ca63da62cc7affb85047f5805d65126cd29"
+    },
+    {
+      "path": "public/media/ep24/Ep24_Thumb_A.png",
+      "bytes": 1107300,
+      "sha256": "21e0c30b536000066d93fbbe8cb0045b3f35bd3847627d3437525d9ccb223035"
+    }
+  ]
+}

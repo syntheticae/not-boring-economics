@@ -1,0 +1,126 @@
+{
+  "episode": "ep16",
+  "title": "Why Do Rivals Open Right Next Door?",
+  "pillar": "Everyday Paradox",
+  "evidenceTrack": "Track 2",
+  "ticker": null,
+  "thumbnailText": "SAME CORNER",
+  "thumbnailFile": "Final/Episode 16/Ep16_Thumb_A.png",
+  "srtEnFile": "Final/Episode 16/Ep16_Master_16x9.en.srt",
+  "description": "Why do CVS and Walgreens spend billions opening directly across the street from each other—while families three miles deeper into the neighborhood don't have a single pharmacy nearby? In March 1929, Columbia University mathematical economist Harold Hotelling proved in The Economic Journal that pure rational self-interest drags two competing sellers onto the exact same middle spot ('excessive sameness'), splitting market share 50/50 while doubling the average customer's trip from 1/8 of a mile to 1/4 of a mile. Yet 50 years later, Claude d'Aspremont, J. Jaskold Gabszewicz, and Jacques-François Thisse (Econometrica, 1979) uncovered a fatal twist: once rivals can cut prices, standing wall to wall triggers a cutthroat price war to zero profit—pushing commodity sellers like Los Angeles gas stations farther apart (Netz & Taylor, 2002). So why did Burger King follow McDonald's across British districts (Toivanen & Waterson, RAND Journal, 2005), why do jewelers pack Manhattan's 47th Street Diamond District (Konishi, 2005), and how did 15-to-25-year triple-net corner leases trap CVS Health and Walgreens Boots Alliance under ~$37 billion in audited SEC Form 10-K operating lease liabilities ($5.87B/yr in lease expense) before more than 3,500 U.S. pharmacies shut their doors?\n\nDisclaimer: Forensic economic, academic, and SEC Form 10-K archival analysis only—never financial, investment, legal, or tax advice.\n\nChapters:\n0:00 The Same-Corner Drugstore Paradox\n1:28 Hotelling's 1929 Beach & The 2× Travel Penalty\n3:07 1979: The Econometrica Price-War Plot Twist\n4:43 Free Espionage & The Diamond District Magnet\n6:19 Inside the 3D Hard-Corner Lease Trap\n6:54 The $37 Billion SEC 10-K Lease Bill & 3,570+ Closures\n8:37 8:00 AM Flights, Copycat Feeds & How Clusters Break\n\nPrimary Track 2 Academic & SEC Form 10-K Sources:\n- Harold Hotelling (March 1929), \"Stability in Competition\", The Economic Journal 39(153):41–57: https://doi.org/10.2307/2224214\n- Claude d'Aspremont, J. Jaskold Gabszewicz & Jacques-François Thisse (Sept 1979), \"On Hotelling's 'Stability in Competition'\", Econometrica 47(5):1145–1150: https://doi.org/10.2307/1911955\n- Janet S. Netz & Beck A. Taylor (Feb 2002), \"Maximum or Minimum Differentiation? Location Patterns of Retail Outlets\", The Review of Economics and Statistics 84(1):162–175: https://doi.org/10.1162/003465302317331991\n- Otto Toivanen & Michael Waterson (Autumn 2005), \"Market Structure and Entry: Where's the Beef?\", The RAND Journal of Economics 36(3):680–699: https://www.jstor.org/stable/4135237\n- Hideo Konishi (Sept 2005), \"Concentration of Competing Retail Stores\", Journal of Urban Economics 58(3):488–512: https://doi.org/10.1016/j.jue.2005.08.005\n- Severin Borenstein & Janet S. Netz (July 1999), \"Why Do All the Flights Leave at 8 am?\", International Journal of Industrial Organization 17(5):611–640: https://doi.org/10.1016/S0167-7187(97)00056-8\n- CVS Health Corporation FY2025 Form 10-K (CIK 0000064803, Accession 0000064803-26-000010): https://www.sec.gov/edgar/browse/?CIK=0000064803\n- Walgreens Boots Alliance, Inc. FY2024 Form 10-K & Q3 FY2025 Form 10-Q (CIK 0001618921): https://www.sec.gov/edgar/browse/?CIK=0001618921",
+  "tags": [
+    "Hotelling's law",
+    "why stores open next to each other",
+    "CVS vs Walgreens",
+    "spatial competition economics",
+    "game theory explained",
+    "why Burger King opens next to McDonald's",
+    "pharmacy closures explained",
+    "everyday economics",
+    "Not Boring Economics",
+    "forensic economics"
+  ],
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep16Short1Vertical",
+      "role": "standalone_short",
+      "title": "Why CVS Opens Right Across From Walgreens",
+      "description": "Why do CVS and Walgreens open directly across the crosswalk while neighborhoods miles away have zero drugstores? Harold Hotelling's 1929 beach-cart game theory proves selfish rivals slide inward to dead center—splitting sales 50/50 while doubling your drive, and locking CVS & Walgreens into ~$37B of store leases. Forensic economics, never financial advice."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep16Short2Vertical",
+      "role": "standalone_short",
+      "title": "How Burger King Free-Rides on McDonald's Homework",
+      "description": "If standing next door triggers price wars (Econometrica, 1979), why do Burger King and car dealers still pack onto one block? A 2005 RAND Journal study proved followers free-ride on a rival's expensive traffic research, while Konishi (2005) showed multi-store clusters act as a fair-price magnet. Forensic economics, never financial advice."
+    }
+  ],
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v4.2",
+    "startedUtc": "2026-12-26T04:38:05Z",
+    "dispatchedUtc": "2026-12-26T05:41:12Z",
+    "completedUtc": "2026-12-26T06:29:39Z",
+    "totalCycleMinutes": 111.6,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 111.6,
+    "preProdMinutes": 63.1,
+    "cloudRenderMinutes": 13.9,
+    "proofQaMinutes": 33.7,
+    "deltaVsPrevMinutes": 8.4,
+    "tempoMedianPct": null,
+    "lufs": -14.8,
+    "truePeak": -3.7,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 1.9,
+      "sec_research": 6.8,
+      "script_vo": 9.4,
+      "broll": 15.2,
+      "tsx": 5.3,
+      "stills_qa": 24.6,
+      "qa_handoff": 33.7,
+      "cloudRender": 13.9
+    },
+    "topBottleneck": "qa_handoff 826MB home download + stills_qa (24.6m across Gate B R1->R2) & broll (15.2m) — preProd 63.2m & cloud_render 13.95m (837s, 14/14 green first try: bundle 45s, master-teasers 1m13s)!",
+    "upgradeApplied": "Mode Lokal Hybrid takeover after Remote limit; promoted HotellingLineArena (Gate B R2 96/100, PROMOTE) + HotellingCornerDiorama (luma 231.39-234.56) to src/components/nbe/; cleared Gate A in 1 round (86/100); added chunk-resume & Azure SAS token refresh to pull_cloud_artifacts.py; enforced highlightColor=yellow ban in pre_flight_lint.py & Windows npx resolution in render_episode_stills.py"
+  },
+  "cloudRunId": "51904349806",
+  "durationSec": 607.51,
+  "openingArchetype": "LiveWarehouseReceiptHook",
+  "thumbnailArchetype": "TactilePhysicalMetaphor",
+  "gateReviews": {
+    "gateA": {
+      "verdict": "PASS",
+      "rounds": 1,
+      "r1Score": 86,
+      "finalScore": 86
+    },
+    "gateB": {
+      "verdict": "PASS",
+      "rounds": 2,
+      "r1Score": 84,
+      "finalScore": 96,
+      "rndVerdict": "PROMOTE",
+      "r2Model": "flash"
+    },
+    "innovationBet": {
+      "name": "HotellingLineArena",
+      "gateBScore": 96,
+      "verdict": "PROMOTE",
+      "promotedPath": "src/components/nbe/HotellingLineArena.tsx"
+    }
+  },
+  "outputs": {
+    "master16x9": {
+      "file": "Ep16_Master_16x9.mp4",
+      "durationSec": 607.51,
+      "bytes": 825866802,
+      "sha256": "4befa1705d504eb1cd85e2ab61fdf5b0ac8d108e2ba61fb0fe13bfedea68cb0b",
+      "lufs": -14.8,
+      "truePeak": -3.7,
+      "lra": 2.4
+    },
+    "verticals": [
+      {
+        "file": "Ep16_Short1_9x16.mp4",
+        "durationSec": 41.01,
+        "bytes": 29948887,
+        "sha256": "c3c7dac49a0fc7a66eda878138ae9e234936c6633a536fc4e190859710fafdd1",
+        "lufs": -14.5,
+        "truePeak": -4.4,
+        "lra": 1.8
+      },
+      {
+        "file": "Ep16_Short2_9x16.mp4",
+        "durationSec": 40.71,
+        "bytes": 30666308,
+        "sha256": "e03bf81f3b0b308b5aafc1287e158f826638b174369c45c698840c591eb3cfe1",
+        "lufs": -14.5,
+        "truePeak": -4.3,
+        "lra": 1.8
+      }
+    ]
+  }
+}

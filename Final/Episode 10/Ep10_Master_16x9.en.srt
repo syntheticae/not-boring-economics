@@ -1,0 +1,965 @@
+1
+00:00:00,000 --> 00:00:02,040
+Imagine waking up tomorrow,
+opening your wallet,
+
+2
+00:00:02,360 --> 00:00:05,760
+and seeing an expiration date
+stamped across every single banknote.
+
+3
+00:00:05,780 --> 00:00:08,640
+Hold a hundred-dollar bill past day thirty
+without paying a one-percent renewal
+
+4
+00:00:08,660 --> 00:00:10,900
+stamp, and the note goes completely void.
+
+5
+00:00:11,340 --> 00:00:12,700
+What do you do in the
+next forty-eight hours?
+
+6
+00:00:13,160 --> 00:00:14,740
+You do not park it in a drawer.
+
+7
+00:00:15,180 --> 00:00:17,760
+You buy groceries, pay the
+barber, settle your hardware bill,
+
+8
+00:00:17,940 --> 00:00:20,340
+and clear overdue tabs before
+the clock hits midnight —
+
+9
+00:00:20,360 --> 00:00:23,360
+and the moment the baker takes your
+note, she races to spend it too.
+
+10
+00:00:23,640 --> 00:00:27,760
+That sounds like a dystopian sci-fi plot,
+except one desperate Alpine town actually
+
+11
+00:00:27,780 --> 00:00:29,920
+tried it in the depths
+of the Great Depression.
+
+12
+00:00:30,260 --> 00:00:34,060
+In July nineteen thirty-two, Wörgl,
+Austria printed expiring local money that lost
+
+13
+00:00:34,080 --> 00:00:35,920
+one percent of its value every month.
+
+14
+00:00:36,320 --> 00:00:40,160
+Within thirteen and a half months,
+unemployment in Wörgl fell sixteen percent while
+
+15
+00:00:40,180 --> 00:00:42,840
+the rest of Austria surged
+nineteen percent higher —
+
+16
+00:00:42,860 --> 00:00:45,600
+and over one hundred seventy other
+towns lined up to copy the blueprint.
+
+17
+00:00:46,060 --> 00:00:49,380
+Then the Austrian National Bank dragged
+the town into court and killed the currency
+
+18
+00:00:49,400 --> 00:00:50,260
+overnight.
+
+19
+00:00:50,280 --> 00:00:53,740
+Why did rotting money jump-start a frozen
+town, and why would putting a thirty-day
+
+20
+00:00:53,760 --> 00:00:56,280
+fuse on every modern paycheck
+wreck a normal economy?
+
+21
+00:00:56,660 --> 00:00:58,600
+Let's open the real
+nineteen thirty-two ledgers,
+
+22
+00:00:58,840 --> 00:00:59,840
+modern central-bank data,
+
+23
+00:01:00,180 --> 00:01:02,500
+and a million-person digital
+coupon experiment to find out.
+
+24
+00:01:02,780 --> 00:01:05,600
+As always, this is forensic monetary
+history and economic theory,
+
+25
+00:01:05,880 --> 00:01:06,880
+never financial advice.
+
+26
+00:01:08,333 --> 00:01:12,313
+To understand expiring money, start with
+a strange flaw that German-Argentine
+
+27
+00:01:12,333 --> 00:01:15,393
+merchant Silvio Gesell spotted
+in nineteen sixteen in his book,
+
+28
+00:01:15,633 --> 00:01:16,833
+The Natural Economic Order.
+
+29
+00:01:17,233 --> 00:01:19,133
+Look at every physical thing humans trade.
+
+30
+00:01:19,573 --> 00:01:21,133
+A farmer's wheat rots in the silo.
+
+31
+00:01:21,493 --> 00:01:22,713
+Fresh milk sours in days.
+
+32
+00:01:22,913 --> 00:01:25,493
+Shoes go out of style,
+and idle machines rust.
+
+33
+00:01:26,233 --> 00:01:28,693
+Every real good has a carrying cost —
+
+34
+00:01:28,713 --> 00:01:30,573
+wait too long to sell
+it, and nature taxes you.
+
+35
+00:01:30,953 --> 00:01:32,533
+Cash is the one giant exception.
+
+36
+00:01:33,173 --> 00:01:35,133
+Paper money sits in a vault
+with zero physical decay.
+
+37
+00:01:35,153 --> 00:01:38,213
+During a deflationary crash,
+when prices drop every month,
+
+38
+00:01:38,533 --> 00:01:41,913
+holding idle cash actually hands
+you a guaranteed risk-free return.
+
+39
+00:01:42,233 --> 00:01:45,173
+Now plug that into Irving Fisher's
+classic equation of exchange:
+
+40
+00:01:45,753 --> 00:01:50,193
+M times V equals P times Q — money supply
+times circulation velocity equals prices
+
+41
+00:01:50,213 --> 00:01:51,433
+times real output.
+
+42
+00:01:51,813 --> 00:01:54,373
+An economy does not need money
+to disappear for trade to die;
+
+43
+00:01:54,573 --> 00:01:58,313
+it only needs velocity to freeze while
+everyone hoards bills waiting for lower
+
+44
+00:01:58,333 --> 00:01:59,013
+prices tomorrow.
+
+45
+00:01:59,033 --> 00:02:01,553
+Gesell's radical cure
+was called Freigeld —
+
+46
+00:02:01,573 --> 00:02:04,873
+shrinking money carrying a demurrage
+fee of zero point one percent per week,
+
+47
+00:02:04,893 --> 00:02:06,373
+or five point two percent per year.
+
+48
+00:02:06,713 --> 00:02:09,173
+Put a tiny rot tax on
+idle bills, he argued,
+
+49
+00:02:09,373 --> 00:02:11,913
+and cash loses its unfair
+superpower over real goods.
+
+50
+00:02:12,273 --> 00:02:14,833
+People either spend it immediately
+or deposit it at a bank,
+
+51
+00:02:15,013 --> 00:02:17,273
+which must lend it out fast to
+avoid paying the stamp itself.
+
+52
+00:02:17,793 --> 00:02:21,213
+Even John Maynard Keynes praised the math
+in Chapter Twenty-Three of The General
+
+53
+00:02:21,233 --> 00:02:25,433
+Theory in nineteen thirty-six, writing
+that the idea behind stamped money is sound —
+
+54
+00:02:25,453 --> 00:02:28,253
+and that the future would learn more
+from the spirit of Gesell than from Marx.
+
+55
+00:02:28,753 --> 00:02:33,533
+Yet one tiny town tested Gesell's theory
+four years before Keynes ever published a
+
+56
+00:02:33,553 --> 00:02:34,553
+word.
+
+57
+00:02:35,200 --> 00:02:38,260
+Step into Wörgl, Austria in the
+summer of nineteen thirty-two —
+
+58
+00:02:38,280 --> 00:02:42,140
+an Alpine railway town of four thousand
+two hundred sixteen people watching its
+
+59
+00:02:42,160 --> 00:02:43,660
+entire livelihood collapse.
+
+60
+00:02:44,160 --> 00:02:47,760
+The local cellulose factory had slashed
+payroll from roughly four hundred workers
+
+61
+00:02:47,780 --> 00:02:49,960
+down to four men guarding silent machines.
+
+62
+00:02:50,540 --> 00:02:53,260
+The nearby cement plant shrank
+from roughly fifty workers to two.
+
+63
+00:02:53,620 --> 00:02:57,120
+Between three hundred fifty and four
+hundred residents inside town were jobless,
+
+64
+00:02:57,420 --> 00:03:00,040
+with fifteen hundred unemployed
+across the surrounding valley.
+
+65
+00:03:00,060 --> 00:03:04,064
+The town hall owed one point three million
+schillings in debt against nineteen
+
+66
+00:03:04,084 --> 00:03:07,416
+thirty-one municipal revenue of just
+fifty-five thousand one hundred eleven
+
+67
+00:03:07,436 --> 00:03:08,120
+schillings.
+
+68
+00:03:08,140 --> 00:03:11,860
+On July eighth, nineteen thirty-two, Mayor
+Michael Unterguggenberger won unanimous
+
+69
+00:03:11,880 --> 00:03:14,540
+town-council approval for
+an emergency experiment.
+
+70
+00:03:14,940 --> 00:03:18,040
+Instead of spending the town's remaining
+Austrian schillings once and watching them
+
+71
+00:03:18,060 --> 00:03:21,460
+vanish out of the valley, he parked
+national schillings in the local Raiffeisen
+
+72
+00:03:21,480 --> 00:03:25,020
+savings bank as full backing and printed
+thirty-two thousand schillings of local
+
+73
+00:03:25,040 --> 00:03:27,880
+Labor Certificates in one,
+five, and ten schilling bills.
+
+74
+00:03:28,400 --> 00:03:30,040
+Roughly twelve thousand
+schillings were released,
+
+75
+00:03:30,380 --> 00:03:33,040
+with about five thousand five hundred
+to eight thousand schillings actively
+
+76
+00:03:33,060 --> 00:03:36,300
+circulating — around four thousand
+were actually hoarded as souvenirs.
+
+77
+00:03:36,660 --> 00:03:39,140
+Here was the hook printed right
+on the bill's right margin:
+
+78
+00:03:39,160 --> 00:03:41,020
+twelve monthly stamp boxes.
+
+79
+00:03:41,420 --> 00:03:45,600
+At the end of every month, each
+certificate lost one percent of its face value —
+
+80
+00:03:45,620 --> 00:03:48,340
+twelve percent a year — unless the holder
+walked to the Parish Hall and bought a
+
+81
+00:03:48,360 --> 00:03:51,880
+one-percent adhesive relief stamp
+paid in national schillings.
+
+82
+00:03:51,900 --> 00:03:55,400
+Converting a certificate back into regular
+Austrian schillings carried a two-percent
+
+83
+00:03:55,420 --> 00:03:56,060
+redemption fee.
+
+84
+00:03:56,080 --> 00:03:59,860
+Suddenly, holding a bill on the
+thirty-first felt like holding a burning match.
+
+85
+00:04:00,460 --> 00:04:03,800
+Nobody wanted to buy that stamp — so every
+single worker and merchant passed the
+
+86
+00:04:03,820 --> 00:04:04,940
+note along the same day.
+
+87
+00:04:06,467 --> 00:04:09,067
+Open the thirteen-and-a-half-month
+audit of Wörgl's stamp scrip,
+
+88
+00:04:09,087 --> 00:04:11,387
+and the velocity jump leaps off the paper.
+
+89
+00:04:11,747 --> 00:04:13,647
+According to Unterguggenberger
+Institute records,
+
+90
+00:04:13,867 --> 00:04:17,667
+those roughly seven to eight thousand
+actively circulating schillings changed hands
+
+91
+00:04:17,687 --> 00:04:21,267
+nine to ten times faster than
+ordinary Austrian schillings.
+
+92
+00:04:21,287 --> 00:04:23,587
+Residents did not just buy
+bread and repair roofs —
+
+93
+00:04:23,607 --> 00:04:28,167
+they lined up at town hall to pay overdue
+taxes and even pre-pay future local taxes
+
+94
+00:04:28,187 --> 00:04:30,647
+just to hand the bills
+off before month-end.
+
+95
+00:04:30,667 --> 00:04:34,103
+That single revolving pool of backed
+certificates financed more than one hundred
+
+96
+00:04:34,123 --> 00:04:37,747
+thousand schillings in real municipal
+projects: seven rebuilt streets stretching
+
+97
+00:04:37,767 --> 00:04:40,587
+four miles, a concrete
+bridge, upgraded waterworks,
+
+98
+00:04:40,707 --> 00:04:44,867
+and even a ski jump — putting roughly one
+hundred people back to work directly and
+
+99
+00:04:44,887 --> 00:04:45,887
+through local suppliers.
+
+100
+00:04:46,107 --> 00:04:49,367
+Now compare the employment scoreboard:
+over those thirteen and a half months,
+
+101
+00:04:49,647 --> 00:04:53,207
+unemployment in Wörgl fell sixteen percent
+while national Austrian unemployment
+
+102
+00:04:53,227 --> 00:04:57,287
+climbed nineteen percent — a
+thirty-five-percentage-point divergence inside the
+
+103
+00:04:57,307 --> 00:04:58,307
+exact same depression.
+
+104
+00:04:58,647 --> 00:05:00,607
+News exploded across Europe and America.
+
+105
+00:05:00,627 --> 00:05:04,487
+Over one hundred seventy to two hundred
+Austrian mayors prepared to launch identical
+
+106
+00:05:04,507 --> 00:05:05,327
+stamp-scrip bills.
+
+107
+00:05:05,347 --> 00:05:08,287
+Yale economist Irving Fisher
+sent an investigator to Wörgl,
+
+108
+00:05:08,307 --> 00:05:10,947
+published Stamp Scrip in nineteen
+thirty-three, and helped draft the
+
+109
+00:05:10,967 --> 00:05:14,467
+Bankhead-Pettengill Bill proposing up to
+one billion dollars in United States dated
+
+110
+00:05:14,487 --> 00:05:15,007
+scrip.
+
+111
+00:05:15,027 --> 00:05:16,227
+Both waves hit a brick wall.
+
+112
+00:05:16,487 --> 00:05:19,247
+President Roosevelt banned further local
+United States scrip issues in March
+
+113
+00:05:19,267 --> 00:05:22,527
+nineteen thirty-three, and in September
+nineteen thirty-three the Austrian National
+
+114
+00:05:22,547 --> 00:05:25,047
+Bank enforced its legal banknote
+monopoly through the courts,
+
+115
+00:05:25,407 --> 00:05:26,487
+shutting Wörgl's currency down.
+
+116
+00:05:26,507 --> 00:05:30,467
+The experiment ended on a high note —
+which hides the exact economic traps that
+
+117
+00:05:30,487 --> 00:05:33,347
+trigger if you scale expiring
+money to an entire country.
+
+118
+00:05:34,767 --> 00:05:39,067
+Put two identical mini-economies side by
+side in 3D with the exact same supply of
+
+119
+00:05:39,087 --> 00:05:39,907
+money on the table.
+
+120
+00:05:39,927 --> 00:05:43,387
+On the left, zero-decay cash
+piles into a motionless vault —
+
+121
+00:05:43,407 --> 00:05:46,387
+velocity stalls near one, leaving
+workers and workshops idle.
+
+122
+00:05:46,747 --> 00:05:50,127
+On the right, a one-percent monthly stamp
+forces every note back onto the street
+
+123
+00:05:50,147 --> 00:05:51,147
+nine times faster.
+
+124
+00:05:51,447 --> 00:05:53,267
+When factories are sitting
+empty and labor is unemployed,
+
+125
+00:05:53,867 --> 00:05:56,767
+cranking velocity unlocks real
+output without lighting a price fire.
+
+126
+00:05:57,047 --> 00:06:00,487
+Now switch that exact same machine to a
+healthy economy already running near full
+
+127
+00:06:00,507 --> 00:06:01,087
+employment.
+
+128
+00:06:01,107 --> 00:06:04,247
+Every baker, factory shift, and
+delivery truck is already booked solid,
+
+129
+00:06:04,267 --> 00:06:06,687
+so real output Q hits a hard ceiling.
+
+130
+00:06:07,067 --> 00:06:10,567
+Plug rising velocity V back
+into M times V equals P times Q:
+
+131
+00:06:10,927 --> 00:06:14,687
+if output cannot expand, forcing everyone
+to dump cash before day thirty simply
+
+132
+00:06:14,707 --> 00:06:18,147
+pushes prices P straight up
+into hot-potato inflation.
+
+133
+00:06:18,807 --> 00:06:21,370
+Even John Maynard Keynes spotted the
+second failure mode back in nineteen
+
+134
+00:06:21,390 --> 00:06:22,067
+thirty-six.
+
+135
+00:06:22,087 --> 00:06:23,967
+If your paycheck rots every
+thirty days while gold,
+
+136
+00:06:24,287 --> 00:06:26,107
+foreign dollars, stocks,
+and durable goods do not,
+
+137
+00:06:26,647 --> 00:06:29,387
+rational people will not passively
+eat a twelve-percent annual tax.
+
+138
+00:06:29,847 --> 00:06:33,287
+On day twenty-nine, everyone dumps
+expiring bills into non-expiring substitutes —
+
+139
+00:06:33,307 --> 00:06:36,467
+starving cash circulation
+while inflating asset bubbles.
+
+140
+00:06:38,034 --> 00:06:40,734
+Think expiring money vanished
+in nineteen thirty-three?
+
+141
+00:06:40,754 --> 00:06:45,274
+Three real-world modern experiments
+quietly ran Gesell's exact math at scale —
+
+142
+00:06:45,294 --> 00:06:46,834
+and their data settles the debate.
+
+143
+00:06:47,154 --> 00:06:49,554
+First, drive just across the
+Austrian border into Bavaria,
+
+144
+00:06:49,734 --> 00:06:53,015
+Germany, where the Chiemgauer regional
+currency has operated since two thousand
+
+145
+00:06:53,035 --> 00:06:54,494
+three, pegged one-to-one to the euro.
+
+146
+00:06:54,754 --> 00:06:58,854
+After a ninety-day grace window, bills
+carry a six-percent annual demurrage —
+
+147
+00:06:58,874 --> 00:07:01,914
+three percent every six months, or
+zero point zero one six percent per day
+
+148
+00:07:01,934 --> 00:07:02,834
+digitally.
+
+149
+00:07:02,854 --> 00:07:05,714
+It circulates roughly two and a half
+to three times faster than the euro,
+
+150
+00:07:05,994 --> 00:07:08,274
+generating about seven million
+euros in annual turnover.
+
+151
+00:07:08,754 --> 00:07:12,657
+Yet a Deutsche Bundesbank study noted
+Chiemgauer volume equals under zero point zero
+
+152
+00:07:12,677 --> 00:07:14,954
+zero two percent of Bavarian GDP —
+
+153
+00:07:14,974 --> 00:07:18,934
+and cited economist Gerhard Rösl's
+estimate that forcing demurrage universally onto
+
+154
+00:07:18,954 --> 00:07:22,914
+the euro would inflict a
+one-hundred-thirty-euro per-person annual welfare cost,
+
+155
+00:07:23,094 --> 00:07:25,614
+acting like a permanent
+tax on cash holders.
+
+156
+00:07:25,634 --> 00:07:28,794
+Second, look at modern central banks
+during the last decade's near-zero slump.
+
+157
+00:07:29,114 --> 00:07:31,894
+The European Central Bank pushed its
+deposit facility rate down to negative zero
+
+158
+00:07:31,914 --> 00:07:34,514
+point five zero percent from twenty
+nineteen to twenty twenty-two,
+
+159
+00:07:34,534 --> 00:07:37,714
+while the Swiss National Bank held
+negative zero point seven five percent from
+
+160
+00:07:37,734 --> 00:07:39,314
+twenty fifteen to twenty twenty-two.
+
+161
+00:07:39,334 --> 00:07:41,554
+That was digital demurrage
+on commercial bank reserves —
+
+162
+00:07:41,574 --> 00:07:44,334
+yet banks refused to pass negative
+rates onto ordinary savers,
+
+163
+00:07:44,594 --> 00:07:47,494
+because zero-percent paper banknotes
+offered an immediate escape hatch.
+
+164
+00:07:47,714 --> 00:07:50,174
+Third, look at what actually
+worked without breaking savings:
+
+165
+00:07:50,554 --> 00:07:52,114
+targeted expiring digital vouchers.
+
+166
+00:07:52,654 --> 00:07:55,854
+In twenty twenty, Hangzhou issued
+short-window use-it-or-lose-it digital consumption
+
+167
+00:07:55,874 --> 00:07:56,594
+coupons.
+
+168
+00:07:56,614 --> 00:08:00,594
+Analyzing over one million users,
+economists at the University of Chicago and Peking
+
+169
+00:08:00,614 --> 00:08:04,874
+University found every one yuan of
+expiring subsidy triggered three point four to
+
+170
+00:08:04,894 --> 00:08:07,174
+five point eight yuan in extra spending —
+
+171
+00:08:07,194 --> 00:08:10,834
+replicated at three point one to three
+point three times across multiple cities in
+
+172
+00:08:10,854 --> 00:08:13,234
+NBER working paper three
+two three seven six.
+
+173
+00:08:13,254 --> 00:08:17,154
+Compare that with non-expiring
+United States CARES Act cash checks,
+
+174
+00:08:17,174 --> 00:08:20,394
+where Coibion and coauthors found roughly
+forty percent went to immediate spending
+
+175
+00:08:20,794 --> 00:08:22,954
+while sixty percent was
+saved or paid off debt.
+
+176
+00:08:24,334 --> 00:08:26,694
+Put all ninety years of evidence
+onto one closing ledger,
+
+177
+00:08:26,714 --> 00:08:28,374
+and the whole puzzle snaps into focus.
+
+178
+00:08:28,854 --> 00:08:31,714
+We ask every currency to perform two
+jobs that pull in opposite directions:
+
+179
+00:08:32,074 --> 00:08:35,854
+act as a fast medium of exchange today,
+and act as a reliable store of value for
+
+180
+00:08:35,874 --> 00:08:36,414
+tomorrow.
+
+181
+00:08:36,434 --> 00:08:40,134
+Putting a thirty-day expiration stamp on
+all money supercharges job number one by
+
+182
+00:08:40,154 --> 00:08:41,394
+blowing up job number two.
+
+183
+00:08:41,754 --> 00:08:44,334
+Worse, universal expiring
+cash hits unevenly.
+
+184
+00:08:44,434 --> 00:08:48,634
+Wealthy households effortlessly dodge a
+twelve-percent rot tax by parking savings in
+
+185
+00:08:48,654 --> 00:08:51,234
+stocks, bonds, and real estate
+that never need a monthly stamp.
+
+186
+00:08:51,754 --> 00:08:54,354
+Working families holding emergency
+rent cash, small shop registers,
+
+187
+00:08:54,374 --> 00:08:56,554
+and unbanked households
+absorb the full decay.
+
+188
+00:08:57,034 --> 00:09:00,294
+That is why permanent demurrage failed
+to conquer modern monetary systems —
+
+189
+00:09:00,314 --> 00:09:04,034
+even while central banks quietly rely on
+mild two-percent target inflation as a
+
+190
+00:09:04,054 --> 00:09:06,874
+gentle, non-confiscatory nudge
+against infinite hoarding.
+
+191
+00:09:07,194 --> 00:09:09,474
+So what really happens if your
+money expires in thirty days?
+
+192
+00:09:10,034 --> 00:09:12,514
+Inside a frozen depression town
+with idle hands and zero inflation,
+
+193
+00:09:12,794 --> 00:09:16,174
+it acts like a defibrillator — jolting
+circulation nine times faster and putting
+
+194
+00:09:16,194 --> 00:09:17,194
+roofs over heads.
+
+195
+00:09:17,334 --> 00:09:20,274
+Inside a full-employment modern economy,
+running that defibrillator twenty-four
+
+196
+00:09:20,294 --> 00:09:23,594
+hours a day triggers flight into
+real assets, punishes cash savers,
+
+197
+00:09:23,614 --> 00:09:24,614
+and bids up prices.
+
+198
+00:09:24,794 --> 00:09:27,334
+Modern economics solved the paradox
+by separating the two tools:
+
+199
+00:09:27,614 --> 00:09:30,774
+keep paychecks durable, and reserve
+expiration dates strictly for targeted crisis
+
+200
+00:09:30,794 --> 00:09:31,654
+vouchers.
+
+201
+00:09:31,674 --> 00:09:34,694
+Next episode, we are cracking open
+another corporate Form ten-K to audit a
+
+202
+00:09:34,714 --> 00:09:36,994
+billion-dollar illusion
+hiding in plain sight.
+
+203
+00:09:37,294 --> 00:09:38,834
+Subscribe if you like your
+economics with receipts.

@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep07",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep07",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep07",
+  "assetName": "ep07_assets_vault.tar.gz",
+  "archiveBytes": 21647936,
+  "archiveSha256": "52aae3b89c4240633da3ed68ddaeea4496e0623795eb6d5672afa1a31e0aa986",
+  "rawTotalBytes": 23627829,
+  "fileCount": 14,
+  "archivedUtc": "2026-12-31T03:35:37Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep07 --scope all",
+  "files": [
+    {
+      "path": "public/audio/ep07/full/ep07_ch01_vo.mp3",
+      "bytes": 1768749,
+      "sha256": "b5f706321f1dff38d0a97e913b28856de477b789978689a5e0bb06984e550c7f"
+    },
+    {
+      "path": "public/audio/ep07/full/ep07_ch02_vo.mp3",
+      "bytes": 2922285,
+      "sha256": "7bf06ed1a36eb8f9587934bac5dc4876c1a42cb601dc93cd7f245453d928f6e8"
+    },
+    {
+      "path": "public/audio/ep07/full/ep07_ch03_vo.mp3",
+      "bytes": 2732589,
+      "sha256": "5dfa95fc2d34025a281abefcca5bc855a48920dd1249e8a91a868463489ea01a"
+    },
+    {
+      "path": "public/audio/ep07/full/ep07_ch04_vo.mp3",
+      "bytes": 2720301,
+      "sha256": "f6bfbf745486efd4d4df3251c034c4db83e67ff0b70214748eb9fcd8ca2c0741"
+    },
+    {
+      "path": "public/audio/ep07/full/ep07_ch05_vo.mp3",
+      "bytes": 2514477,
+      "sha256": "aa72eeb0cbc2749dc035698153b8caa4cb8c2437874f1c8bd8c25efde8b284ac"
+    },
+    {
+      "path": "public/audio/ep07/full/ep07_ch06_vo.mp3",
+      "bytes": 2931501,
+      "sha256": "e9daac0a2e09ea9e2dcdadbefd9a73dc1ab72f6ba759d7ceac1feb5b61a1072d"
+    },
+    {
+      "path": "public/audio/ep07/full/ep07_ch07_vo.mp3",
+      "bytes": 2337069,
+      "sha256": "f206b55ce9d5028d0980544029c7b6c0a95892d908b3741866a5b552ff6ed443"
+    },
+    {
+      "path": "public/audio/ep07/vertical/ep07_short1_vo.mp3",
+      "bytes": 1048365,
+      "sha256": "8a57eb6b6e3fffd5f502b03feee71105d32c8cd811378f59381cba5b232d4e2a"
+    },
+    {
+      "path": "public/audio/ep07/vertical/ep07_short2_vo.mp3",
+      "bytes": 996909,
+      "sha256": "b8369f4a134c95b8e1e7e20bf3bc3c457b5e28afe0d52334c6afceb585e3b8c3"
+    },
+    {
+      "path": "public/audio/ep07/vertical/ep07_teaser1_vo.mp3",
+      "bytes": 949293,
+      "sha256": "81d719d996e91343302d253ed6790232888c6ab148509f2b69472847d92f041c"
+    },
+    {
+      "path": "public/media/ep07/bank_padlock_cutout.png",
+      "bytes": 630362,
+      "sha256": "d548086ac475d8ab8a4fe1fbc632c679fe150537e8e30557b964958a6d6d15a3"
+    },
+    {
+      "path": "public/media/ep07/ep07_thumb_a.png",
+      "bytes": 1238887,
+      "sha256": "b4b36d01ec6c805682d33ca86df21bfe99c7e32270cc9b9a45280ca0947b3a76"
+    },
+    {
+      "path": "public/media/ep07/pub_pint_cutout.png",
+      "bytes": 475161,
+      "sha256": "49e79f32b143b3a58dd7f86edb97bb19490318b964c74798a26d0f997175d15a"
+    },
+    {
+      "path": "public/media/ep07/rubber_stamp_cutout.png",
+      "bytes": 361881,
+      "sha256": "63131c12874fdc9a0afd376b0a0fd423f29af6fbaabd0e7a0a6f51ad7ad7c673"
+    }
+  ]
+}

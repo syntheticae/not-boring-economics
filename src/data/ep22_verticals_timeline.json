@@ -1,0 +1,1593 @@
+{
+  "episode": "ep22",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep22Short1Vertical",
+      "title": "Why Rolex Dealers Reject Your $10,050 Cash",
+      "voSrc": "audio/ep22/vertical/ep22_short1_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "voDurationSec": 46.068,
+      "durationFrames": 1405,
+      "durationSec": 46.833,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.3,
+      "maxBeatSec": 22.5,
+      "pauseWindowsSec": [
+        [
+          19.04,
+          19.56
+        ],
+        [
+          41.58,
+          42.08
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 181,
+          "durationFrames": 181,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 90
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 90,
+              "durationFrames": 91
+            }
+          ]
+        },
+        {
+          "id": "b02_store_margin_trap",
+          "role": "store_margin_trap",
+          "startFrame": 181,
+          "endFrame": 593,
+          "durationFrames": 412,
+          "subBeats": [
+            {
+              "id": "b02_store_margin_trap_s01",
+              "startFrame": 0,
+              "durationFrames": 82
+            },
+            {
+              "id": "b02_store_margin_trap_s02",
+              "startFrame": 82,
+              "durationFrames": 83
+            },
+            {
+              "id": "b02_store_margin_trap_s03",
+              "startFrame": 165,
+              "durationFrames": 82
+            },
+            {
+              "id": "b02_store_margin_trap_s04",
+              "startFrame": 247,
+              "durationFrames": 83
+            },
+            {
+              "id": "b02_store_margin_trap_s05",
+              "startFrame": 330,
+              "durationFrames": 82
+            }
+          ]
+        },
+        {
+          "id": "b03_allocation_ladder",
+          "role": "allocation_ladder",
+          "startFrame": 593,
+          "endFrame": 1268,
+          "durationFrames": 675,
+          "subBeats": [
+            {
+              "id": "b03_allocation_ladder_s01",
+              "startFrame": 0,
+              "durationFrames": 84
+            },
+            {
+              "id": "b03_allocation_ladder_s02",
+              "startFrame": 84,
+              "durationFrames": 86
+            },
+            {
+              "id": "b03_allocation_ladder_s03",
+              "startFrame": 170,
+              "durationFrames": 99
+            },
+            {
+              "id": "b03_allocation_ladder_s04",
+              "startFrame": 269,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_allocation_ladder_s05",
+              "startFrame": 344,
+              "durationFrames": 78
+            },
+            {
+              "id": "b03_allocation_ladder_s06",
+              "startFrame": 422,
+              "durationFrames": 84
+            },
+            {
+              "id": "b03_allocation_ladder_s07",
+              "startFrame": 506,
+              "durationFrames": 85
+            },
+            {
+              "id": "b03_allocation_ladder_s08",
+              "startFrame": 591,
+              "durationFrames": 84
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_payoff",
+          "role": "loop_payoff",
+          "startFrame": 1268,
+          "endFrame": 1405,
+          "durationFrames": 137,
+          "subBeats": [
+            {
+              "id": "b04_loop_payoff_s01",
+              "startFrame": 0,
+              "durationFrames": 137
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Why",
+          "startSec": 0.0,
+          "endSec": 0.18
+        },
+        {
+          "word": "can",
+          "startSec": 0.18,
+          "endSec": 0.38
+        },
+        {
+          "word": "a",
+          "startSec": 0.38,
+          "endSec": 0.5
+        },
+        {
+          "word": "$10,050",
+          "startSec": 0.5,
+          "endSec": 1.54
+        },
+        {
+          "word": "Rolex",
+          "startSec": 1.54,
+          "endSec": 2.2
+        },
+        {
+          "word": "waitlist",
+          "startSec": 2.2,
+          "endSec": 2.62
+        },
+        {
+          "word": "cost",
+          "startSec": 2.62,
+          "endSec": 2.92
+        },
+        {
+          "word": "you",
+          "startSec": 2.92,
+          "endSec": 3.12
+        },
+        {
+          "word": "thousands",
+          "startSec": 3.12,
+          "endSec": 3.56
+        },
+        {
+          "word": "before",
+          "startSec": 3.56,
+          "endSec": 4.2
+        },
+        {
+          "word": "a",
+          "startSec": 4.2,
+          "endSec": 4.36
+        },
+        {
+          "word": "dealer",
+          "startSec": 4.36,
+          "endSec": 4.54
+        },
+        {
+          "word": "ever",
+          "startSec": 4.54,
+          "endSec": 4.88
+        },
+        {
+          "word": "sells",
+          "startSec": 4.88,
+          "endSec": 5.18
+        },
+        {
+          "word": "you",
+          "startSec": 5.18,
+          "endSec": 5.34
+        },
+        {
+          "word": "the",
+          "startSec": 5.34,
+          "endSec": 5.44
+        },
+        {
+          "word": "watch?",
+          "startSec": 5.44,
+          "endSec": 5.62
+        },
+        {
+          "word": "Walk",
+          "startSec": 6.02,
+          "endSec": 6.18
+        },
+        {
+          "word": "into",
+          "startSec": 6.18,
+          "endSec": 6.36
+        },
+        {
+          "word": "a",
+          "startSec": 6.36,
+          "endSec": 6.48
+        },
+        {
+          "word": "luxury",
+          "startSec": 6.48,
+          "endSec": 6.68
+        },
+        {
+          "word": "watch",
+          "startSec": 6.68,
+          "endSec": 7.0
+        },
+        {
+          "word": "boutique",
+          "startSec": 7.0,
+          "endSec": 7.22
+        },
+        {
+          "word": "with",
+          "startSec": 7.22,
+          "endSec": 7.52
+        },
+        {
+          "word": "cash,",
+          "startSec": 7.52,
+          "endSec": 7.72
+        },
+        {
+          "word": "and",
+          "startSec": 7.72,
+          "endSec": 8.14
+        },
+        {
+          "word": "they'll",
+          "startSec": 8.14,
+          "endSec": 8.34
+        },
+        {
+          "word": "point",
+          "startSec": 8.34,
+          "endSec": 8.54
+        },
+        {
+          "word": "to",
+          "startSec": 8.54,
+          "endSec": 8.72
+        },
+        {
+          "word": "a",
+          "startSec": 8.72,
+          "endSec": 8.8
+        },
+        {
+          "word": "steel",
+          "startSec": 8.8,
+          "endSec": 8.94
+        },
+        {
+          "word": "Submariner",
+          "startSec": 8.94,
+          "endSec": 9.52
+        },
+        {
+          "word": "marked",
+          "startSec": 9.52,
+          "endSec": 9.84
+        },
+        {
+          "word": "Exhibition",
+          "startSec": 9.84,
+          "endSec": 10.28
+        },
+        {
+          "word": "Only.",
+          "startSec": 10.28,
+          "endSec": 10.84
+        },
+        {
+          "word": "Public",
+          "startSec": 11.16,
+          "endSec": 11.4
+        },
+        {
+          "word": "filings",
+          "startSec": 11.4,
+          "endSec": 11.64
+        },
+        {
+          "word": "show",
+          "startSec": 11.64,
+          "endSec": 11.98
+        },
+        {
+          "word": "giant",
+          "startSec": 11.98,
+          "endSec": 12.28
+        },
+        {
+          "word": "retailer",
+          "startSec": 12.28,
+          "endSec": 12.66
+        },
+        {
+          "word": "Watches",
+          "startSec": 12.66,
+          "endSec": 13.14
+        },
+        {
+          "word": "of",
+          "startSec": 13.14,
+          "endSec": 13.28
+        },
+        {
+          "word": "Switzerland",
+          "startSec": 13.28,
+          "endSec": 13.54
+        },
+        {
+          "word": "keeps",
+          "startSec": 13.54,
+          "endSec": 13.94
+        },
+        {
+          "word": "barely",
+          "startSec": 13.94,
+          "endSec": 14.24
+        },
+        {
+          "word": "8.5%",
+          "startSec": 14.24,
+          "endSec": 15.5
+        },
+        {
+          "word": "operating",
+          "startSec": 15.5,
+          "endSec": 15.94
+        },
+        {
+          "word": "profit",
+          "startSec": 15.94,
+          "endSec": 16.34
+        },
+        {
+          "word": "after",
+          "startSec": 16.34,
+          "endSec": 16.88
+        },
+        {
+          "word": "fancy",
+          "startSec": 16.88,
+          "endSec": 17.14
+        },
+        {
+          "word": "marble",
+          "startSec": 17.14,
+          "endSec": 17.42
+        },
+        {
+          "word": "leases",
+          "startSec": 17.42,
+          "endSec": 17.76
+        },
+        {
+          "word": "and",
+          "startSec": 17.76,
+          "endSec": 18.16
+        },
+        {
+          "word": "showroom",
+          "startSec": 18.16,
+          "endSec": 18.6
+        },
+        {
+          "word": "staff.",
+          "startSec": 18.6,
+          "endSec": 18.84
+        },
+        {
+          "word": "Now",
+          "startSec": 19.76,
+          "endSec": 19.86
+        },
+        {
+          "word": "imagine",
+          "startSec": 19.86,
+          "endSec": 20.2
+        },
+        {
+          "word": "a",
+          "startSec": 20.2,
+          "endSec": 20.34
+        },
+        {
+          "word": "hot",
+          "startSec": 20.34,
+          "endSec": 20.52
+        },
+        {
+          "word": "steel",
+          "startSec": 20.52,
+          "endSec": 20.78
+        },
+        {
+          "word": "watch",
+          "startSec": 20.78,
+          "endSec": 21.1
+        },
+        {
+          "word": "lands",
+          "startSec": 21.1,
+          "endSec": 21.38
+        },
+        {
+          "word": "in",
+          "startSec": 21.38,
+          "endSec": 21.56
+        },
+        {
+          "word": "their",
+          "startSec": 21.56,
+          "endSec": 21.68
+        },
+        {
+          "word": "safe",
+          "startSec": 21.68,
+          "endSec": 21.88
+        },
+        {
+          "word": "and",
+          "startSec": 21.88,
+          "endSec": 22.16
+        },
+        {
+          "word": "trades",
+          "startSec": 22.16,
+          "endSec": 22.34
+        },
+        {
+          "word": "thousands",
+          "startSec": 22.34,
+          "endSec": 22.82
+        },
+        {
+          "word": "above",
+          "startSec": 22.82,
+          "endSec": 23.36
+        },
+        {
+          "word": "retail",
+          "startSec": 23.36,
+          "endSec": 23.66
+        },
+        {
+          "word": "outside.",
+          "startSec": 23.66,
+          "endSec": 24.0
+        },
+        {
+          "word": "Sell",
+          "startSec": 24.58,
+          "endSec": 24.64
+        },
+        {
+          "word": "it",
+          "startSec": 24.64,
+          "endSec": 24.76
+        },
+        {
+          "word": "to",
+          "startSec": 24.76,
+          "endSec": 24.84
+        },
+        {
+          "word": "a",
+          "startSec": 24.84,
+          "endSec": 24.94
+        },
+        {
+          "word": "walk-in",
+          "startSec": 24.94,
+          "endSec": 25.24
+        },
+        {
+          "word": "stranger,",
+          "startSec": 25.24,
+          "endSec": 25.42
+        },
+        {
+          "word": "and",
+          "startSec": 25.42,
+          "endSec": 25.9
+        },
+        {
+          "word": "the",
+          "startSec": 25.9,
+          "endSec": 26.04
+        },
+        {
+          "word": "dealer",
+          "startSec": 26.04,
+          "endSec": 26.26
+        },
+        {
+          "word": "gives",
+          "startSec": 26.26,
+          "endSec": 26.5
+        },
+        {
+          "word": "away",
+          "startSec": 26.5,
+          "endSec": 26.76
+        },
+        {
+          "word": "pure",
+          "startSec": 26.76,
+          "endSec": 27.12
+        },
+        {
+          "word": "upside",
+          "startSec": 27.12,
+          "endSec": 27.52
+        },
+        {
+          "word": "to",
+          "startSec": 27.52,
+          "endSec": 27.8
+        },
+        {
+          "word": "a",
+          "startSec": 27.8,
+          "endSec": 27.88
+        },
+        {
+          "word": "possible",
+          "startSec": 27.88,
+          "endSec": 28.14
+        },
+        {
+          "word": "flipper.",
+          "startSec": 28.14,
+          "endSec": 28.74
+        },
+        {
+          "word": "Instead,",
+          "startSec": 28.74,
+          "endSec": 29.4
+        },
+        {
+          "word": "they",
+          "startSec": 29.68,
+          "endSec": 29.76
+        },
+        {
+          "word": "save",
+          "startSec": 29.76,
+          "endSec": 29.98
+        },
+        {
+          "word": "it",
+          "startSec": 29.98,
+          "endSec": 30.1
+        },
+        {
+          "word": "for",
+          "startSec": 30.1,
+          "endSec": 30.22
+        },
+        {
+          "word": "repeat",
+          "startSec": 30.22,
+          "endSec": 30.46
+        },
+        {
+          "word": "buyers",
+          "startSec": 30.46,
+          "endSec": 30.86
+        },
+        {
+          "word": "who",
+          "startSec": 30.86,
+          "endSec": 31.16
+        },
+        {
+          "word": "already",
+          "startSec": 31.16,
+          "endSec": 31.32
+        },
+        {
+          "word": "bought",
+          "startSec": 31.32,
+          "endSec": 31.6
+        },
+        {
+          "word": "diamond",
+          "startSec": 31.6,
+          "endSec": 31.92
+        },
+        {
+          "word": "jewelry",
+          "startSec": 31.92,
+          "endSec": 32.22
+        },
+        {
+          "word": "or",
+          "startSec": 32.67,
+          "endSec": 32.96
+        },
+        {
+          "word": "slow-moving",
+          "startSec": 32.96,
+          "endSec": 33.72
+        },
+        {
+          "word": "gold",
+          "startSec": 33.72,
+          "endSec": 33.88
+        },
+        {
+          "word": "watches",
+          "startSec": 33.88,
+          "endSec": 34.32
+        },
+        {
+          "word": "sitting",
+          "startSec": 34.32,
+          "endSec": 34.62
+        },
+        {
+          "word": "in",
+          "startSec": 34.62,
+          "endSec": 34.76
+        },
+        {
+          "word": "the",
+          "startSec": 34.76,
+          "endSec": 34.84
+        },
+        {
+          "word": "case.",
+          "startSec": 34.84,
+          "endSec": 35.02
+        },
+        {
+          "word": "Even",
+          "startSec": 35.52,
+          "endSec": 35.66
+        },
+        {
+          "word": "when",
+          "startSec": 35.66,
+          "endSec": 35.8
+        },
+        {
+          "word": "shoppers",
+          "startSec": 35.8,
+          "endSec": 35.94
+        },
+        {
+          "word": "sued",
+          "startSec": 35.94,
+          "endSec": 36.216
+        },
+        {
+          "word": "Herm\u00e8s",
+          "startSec": 36.216,
+          "endSec": 36.56
+        },
+        {
+          "word": "over",
+          "startSec": 36.56,
+          "endSec": 37.02
+        },
+        {
+          "word": "that",
+          "startSec": 37.02,
+          "endSec": 37.18
+        },
+        {
+          "word": "exact",
+          "startSec": 37.18,
+          "endSec": 37.36
+        },
+        {
+          "word": "luxury",
+          "startSec": 37.36,
+          "endSec": 37.92
+        },
+        {
+          "word": "game,",
+          "startSec": 37.92,
+          "endSec": 38.36
+        },
+        {
+          "word": "a",
+          "startSec": 38.76,
+          "endSec": 38.8
+        },
+        {
+          "word": "California",
+          "startSec": 38.8,
+          "endSec": 39.16
+        },
+        {
+          "word": "federal",
+          "startSec": 39.16,
+          "endSec": 39.5
+        },
+        {
+          "word": "judge",
+          "startSec": 39.5,
+          "endSec": 39.82
+        },
+        {
+          "word": "dismissed",
+          "startSec": 39.82,
+          "endSec": 40.24
+        },
+        {
+          "word": "the",
+          "startSec": 40.24,
+          "endSec": 40.74
+        },
+        {
+          "word": "tying",
+          "startSec": 40.74,
+          "endSec": 40.98
+        },
+        {
+          "word": "claim!",
+          "startSec": 40.98,
+          "endSec": 41.38
+        },
+        {
+          "word": "That",
+          "startSec": 42.28,
+          "endSec": 42.32
+        },
+        {
+          "word": "legal",
+          "startSec": 42.28,
+          "endSec": 42.46
+        },
+        {
+          "word": "green",
+          "startSec": 42.46,
+          "endSec": 42.76
+        },
+        {
+          "word": "light",
+          "startSec": 42.76,
+          "endSec": 43.06
+        },
+        {
+          "word": "and",
+          "startSec": 43.06,
+          "endSec": 43.3
+        },
+        {
+          "word": "razor-thin",
+          "startSec": 43.3,
+          "endSec": 43.98
+        },
+        {
+          "word": "store",
+          "startSec": 43.98,
+          "endSec": 44.22
+        },
+        {
+          "word": "margin",
+          "startSec": 44.22,
+          "endSec": 44.64
+        },
+        {
+          "word": "explain",
+          "startSec": 44.64,
+          "endSec": 45.04
+        },
+        {
+          "word": "the",
+          "startSec": 45.04,
+          "endSec": 45.32
+        },
+        {
+          "word": "real",
+          "startSec": 45.32,
+          "endSec": 45.48
+        },
+        {
+          "word": "puzzle:",
+          "startSec": 45.48,
+          "endSec": 45.76
+        }
+      ],
+      "brollDurationSec": 24.8
+    },
+    {
+      "id": "short2",
+      "compId": "Ep22Short2Vertical",
+      "title": "Why a Used Rolex Costs 30% More at Boutiques",
+      "voSrc": "audio/ep22/vertical/ep22_short2_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "voDurationSec": 41.005,
+      "durationFrames": 1253,
+      "durationSec": 41.767,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.28,
+      "maxBeatSec": 19.4,
+      "pauseWindowsSec": [
+        [
+          18.56,
+          19.08
+        ],
+        [
+          37.91,
+          38.41
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 229,
+          "durationFrames": 229,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 76
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 76,
+              "durationFrames": 77
+            },
+            {
+              "id": "b01_hook_s03",
+              "startFrame": 153,
+              "durationFrames": 76
+            }
+          ]
+        },
+        {
+          "id": "b02_rcpo_paradox",
+          "role": "rcpo_paradox",
+          "startFrame": 229,
+          "endFrame": 579,
+          "durationFrames": 350,
+          "subBeats": [
+            {
+              "id": "b02_rcpo_paradox_s01",
+              "startFrame": 0,
+              "durationFrames": 88
+            },
+            {
+              "id": "b02_rcpo_paradox_s02",
+              "startFrame": 88,
+              "durationFrames": 87
+            },
+            {
+              "id": "b02_rcpo_paradox_s03",
+              "startFrame": 175,
+              "durationFrames": 87
+            },
+            {
+              "id": "b02_rcpo_paradox_s04",
+              "startFrame": 262,
+              "durationFrames": 88
+            }
+          ]
+        },
+        {
+          "id": "b03_paper_trust_machine",
+          "role": "paper_trust_machine",
+          "startFrame": 579,
+          "endFrame": 1161,
+          "durationFrames": 582,
+          "subBeats": [
+            {
+              "id": "b03_paper_trust_machine_s01",
+              "startFrame": 0,
+              "durationFrames": 84
+            },
+            {
+              "id": "b03_paper_trust_machine_s02",
+              "startFrame": 84,
+              "durationFrames": 82
+            },
+            {
+              "id": "b03_paper_trust_machine_s03",
+              "startFrame": 166,
+              "durationFrames": 83
+            },
+            {
+              "id": "b03_paper_trust_machine_s04",
+              "startFrame": 249,
+              "durationFrames": 77
+            },
+            {
+              "id": "b03_paper_trust_machine_s05",
+              "startFrame": 326,
+              "durationFrames": 90
+            },
+            {
+              "id": "b03_paper_trust_machine_s06",
+              "startFrame": 416,
+              "durationFrames": 83
+            },
+            {
+              "id": "b03_paper_trust_machine_s07",
+              "startFrame": 499,
+              "durationFrames": 83
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_payoff",
+          "role": "loop_payoff",
+          "startFrame": 1161,
+          "endFrame": 1253,
+          "durationFrames": 92,
+          "subBeats": [
+            {
+              "id": "b04_loop_payoff_s01",
+              "startFrame": 0,
+              "durationFrames": 92
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "You",
+          "startSec": 0.0,
+          "endSec": 0.12
+        },
+        {
+          "word": "risk",
+          "startSec": 0.12,
+          "endSec": 0.28
+        },
+        {
+          "word": "paying",
+          "startSec": 0.28,
+          "endSec": 0.54
+        },
+        {
+          "word": "30%",
+          "startSec": 0.54,
+          "endSec": 0.92
+        },
+        {
+          "word": "extra",
+          "startSec": 1.28,
+          "endSec": 1.6
+        },
+        {
+          "word": "on",
+          "startSec": 1.6,
+          "endSec": 1.86
+        },
+        {
+          "word": "a",
+          "startSec": 1.86,
+          "endSec": 1.92
+        },
+        {
+          "word": "$15,000",
+          "startSec": 1.92,
+          "endSec": 2.84
+        },
+        {
+          "word": "used",
+          "startSec": 2.84,
+          "endSec": 3.52
+        },
+        {
+          "word": "Rolex",
+          "startSec": 3.52,
+          "endSec": 3.9
+        },
+        {
+          "word": "at",
+          "startSec": 3.9,
+          "endSec": 4.12
+        },
+        {
+          "word": "an",
+          "startSec": 4.12,
+          "endSec": 4.22
+        },
+        {
+          "word": "official",
+          "startSec": 4.22,
+          "endSec": 4.46
+        },
+        {
+          "word": "boutique,",
+          "startSec": 4.46,
+          "endSec": 4.8
+        },
+        {
+          "word": "yet",
+          "startSec": 5.18,
+          "endSec": 5.28
+        },
+        {
+          "word": "almost",
+          "startSec": 5.28,
+          "endSec": 5.58
+        },
+        {
+          "word": "nobody",
+          "startSec": 5.58,
+          "endSec": 5.88
+        },
+        {
+          "word": "knows",
+          "startSec": 5.88,
+          "endSec": 6.14
+        },
+        {
+          "word": "why",
+          "startSec": 6.14,
+          "endSec": 6.5
+        },
+        {
+          "word": "buyers",
+          "startSec": 6.5,
+          "endSec": 6.78
+        },
+        {
+          "word": "pay",
+          "startSec": 6.78,
+          "endSec": 7.18
+        },
+        {
+          "word": "it.",
+          "startSec": 7.18,
+          "endSec": 7.32
+        },
+        {
+          "word": "You'd",
+          "startSec": 7.64,
+          "endSec": 7.7
+        },
+        {
+          "word": "assume",
+          "startSec": 7.7,
+          "endSec": 7.96
+        },
+        {
+          "word": "buying",
+          "startSec": 7.96,
+          "endSec": 8.28
+        },
+        {
+          "word": "second-hand",
+          "startSec": 8.28,
+          "endSec": 8.74
+        },
+        {
+          "word": "saves",
+          "startSec": 8.74,
+          "endSec": 9.02
+        },
+        {
+          "word": "you",
+          "startSec": 9.02,
+          "endSec": 9.2
+        },
+        {
+          "word": "real",
+          "startSec": 9.2,
+          "endSec": 9.34
+        },
+        {
+          "word": "cash.",
+          "startSec": 9.34,
+          "endSec": 9.72
+        },
+        {
+          "word": "Yet",
+          "startSec": 10.18,
+          "endSec": 10.22
+        },
+        {
+          "word": "Morgan",
+          "startSec": 10.2,
+          "endSec": 10.42
+        },
+        {
+          "word": "Stanley",
+          "startSec": 10.42,
+          "endSec": 10.74
+        },
+        {
+          "word": "and",
+          "startSec": 10.74,
+          "endSec": 11.08
+        },
+        {
+          "word": "WatchCharts",
+          "startSec": 11.08,
+          "endSec": 11.54
+        },
+        {
+          "word": "data",
+          "startSec": 11.54,
+          "endSec": 11.76
+        },
+        {
+          "word": "show",
+          "startSec": 11.76,
+          "endSec": 12.08
+        },
+        {
+          "word": "Rolex",
+          "startSec": 12.08,
+          "endSec": 12.54
+        },
+        {
+          "word": "Certified",
+          "startSec": 12.54,
+          "endSec": 12.82
+        },
+        {
+          "word": "Pre-Owned",
+          "startSec": 12.82,
+          "endSec": 13.38
+        },
+        {
+          "word": "listings",
+          "startSec": 13.38,
+          "endSec": 13.68
+        },
+        {
+          "word": "carry",
+          "startSec": 13.68,
+          "endSec": 14.16
+        },
+        {
+          "word": "steep",
+          "startSec": 14.16,
+          "endSec": 14.54
+        },
+        {
+          "word": "double-digit",
+          "startSec": 14.54,
+          "endSec": 15.42
+        },
+        {
+          "word": "markups",
+          "startSec": 15.42,
+          "endSec": 15.88
+        },
+        {
+          "word": "over",
+          "startSec": 15.88,
+          "endSec": 16.14
+        },
+        {
+          "word": "gray-market",
+          "startSec": 16.14,
+          "endSec": 16.52
+        },
+        {
+          "word": "dealers",
+          "startSec": 16.52,
+          "endSec": 16.84
+        },
+        {
+          "word": "for",
+          "startSec": 16.84,
+          "endSec": 17.16
+        },
+        {
+          "word": "the",
+          "startSec": 17.16,
+          "endSec": 17.3
+        },
+        {
+          "word": "exact",
+          "startSec": 17.3,
+          "endSec": 17.48
+        },
+        {
+          "word": "same",
+          "startSec": 17.48,
+          "endSec": 17.98
+        },
+        {
+          "word": "reference!",
+          "startSec": 17.98,
+          "endSec": 18.34
+        },
+        {
+          "word": "Buyers",
+          "startSec": 19.3,
+          "endSec": 19.6
+        },
+        {
+          "word": "happily",
+          "startSec": 19.6,
+          "endSec": 19.8
+        },
+        {
+          "word": "pay",
+          "startSec": 19.8,
+          "endSec": 20.2
+        },
+        {
+          "word": "thousands",
+          "startSec": 20.2,
+          "endSec": 20.6
+        },
+        {
+          "word": "extra",
+          "startSec": 20.6,
+          "endSec": 21.04
+        },
+        {
+          "word": "for",
+          "startSec": 21.04,
+          "endSec": 21.26
+        },
+        {
+          "word": "official",
+          "startSec": 21.26,
+          "endSec": 21.52
+        },
+        {
+          "word": "Swiss",
+          "startSec": 21.52,
+          "endSec": 21.74
+        },
+        {
+          "word": "authentication,",
+          "startSec": 21.74,
+          "endSec": 22.1
+        },
+        {
+          "word": "a",
+          "startSec": 22.84,
+          "endSec": 22.88
+        },
+        {
+          "word": "fresh",
+          "startSec": 22.86,
+          "endSec": 23.02
+        },
+        {
+          "word": "factory",
+          "startSec": 23.02,
+          "endSec": 23.22
+        },
+        {
+          "word": "service,",
+          "startSec": 23.22,
+          "endSec": 23.66
+        },
+        {
+          "word": "and",
+          "startSec": 23.98,
+          "endSec": 24.1
+        },
+        {
+          "word": "a",
+          "startSec": 24.1,
+          "endSec": 24.18
+        },
+        {
+          "word": "guarantee",
+          "startSec": 24.18,
+          "endSec": 24.38
+        },
+        {
+          "word": "card.",
+          "startSec": 24.38,
+          "endSec": 24.84
+        },
+        {
+          "word": "Analysts",
+          "startSec": 25.26,
+          "endSec": 25.44
+        },
+        {
+          "word": "estimate",
+          "startSec": 25.44,
+          "endSec": 25.68
+        },
+        {
+          "word": "certified",
+          "startSec": 25.68,
+          "endSec": 26.02
+        },
+        {
+          "word": "sales",
+          "startSec": 26.02,
+          "endSec": 26.38
+        },
+        {
+          "word": "reached",
+          "startSec": 26.38,
+          "endSec": 26.64
+        },
+        {
+          "word": "half",
+          "startSec": 26.64,
+          "endSec": 27.02
+        },
+        {
+          "word": "a",
+          "startSec": 27.02,
+          "endSec": 27.22
+        },
+        {
+          "word": "billion",
+          "startSec": 27.22,
+          "endSec": 27.48
+        },
+        {
+          "word": "dollars",
+          "startSec": 27.48,
+          "endSec": 27.84
+        },
+        {
+          "word": "recently",
+          "startSec": 27.84,
+          "endSec": 28.14
+        },
+        {
+          "word": "and",
+          "startSec": 28.14,
+          "endSec": 28.52
+        },
+        {
+          "word": "are",
+          "startSec": 28.52,
+          "endSec": 28.6
+        },
+        {
+          "word": "racing",
+          "startSec": 28.6,
+          "endSec": 28.9
+        },
+        {
+          "word": "toward",
+          "startSec": 28.9,
+          "endSec": 29.12
+        },
+        {
+          "word": "a",
+          "startSec": 29.12,
+          "endSec": 29.4
+        },
+        {
+          "word": "billion-dollar",
+          "startSec": 29.4,
+          "endSec": 29.98
+        },
+        {
+          "word": "pace.",
+          "startSec": 29.98,
+          "endSec": 30.16
+        },
+        {
+          "word": "The",
+          "startSec": 30.68,
+          "endSec": 30.72
+        },
+        {
+          "word": "wild",
+          "startSec": 30.72,
+          "endSec": 30.86
+        },
+        {
+          "word": "twist?",
+          "startSec": 30.86,
+          "endSec": 31.12
+        },
+        {
+          "word": "Rolex",
+          "startSec": 31.62,
+          "endSec": 31.84
+        },
+        {
+          "word": "lets",
+          "startSec": 31.84,
+          "endSec": 32.0
+        },
+        {
+          "word": "participating",
+          "startSec": 32.0,
+          "endSec": 32.34
+        },
+        {
+          "word": "dealers",
+          "startSec": 32.34,
+          "endSec": 32.78
+        },
+        {
+          "word": "keep",
+          "startSec": 32.78,
+          "endSec": 33.06
+        },
+        {
+          "word": "all",
+          "startSec": 33.06,
+          "endSec": 33.32
+        },
+        {
+          "word": "the",
+          "startSec": 33.32,
+          "endSec": 33.48
+        },
+        {
+          "word": "retail",
+          "startSec": 33.48,
+          "endSec": 33.66
+        },
+        {
+          "word": "profit.",
+          "startSec": 33.66,
+          "endSec": 34.1
+        },
+        {
+          "word": "That",
+          "startSec": 34.42,
+          "endSec": 34.5
+        },
+        {
+          "word": "pays",
+          "startSec": 34.5,
+          "endSec": 34.66
+        },
+        {
+          "word": "stores",
+          "startSec": 34.66,
+          "endSec": 34.92
+        },
+        {
+          "word": "to",
+          "startSec": 34.92,
+          "endSec": 35.14
+        },
+        {
+          "word": "vault",
+          "startSec": 35.14,
+          "endSec": 35.34
+        },
+        {
+          "word": "used",
+          "startSec": 35.34,
+          "endSec": 35.56
+        },
+        {
+          "word": "watches",
+          "startSec": 35.56,
+          "endSec": 35.84
+        },
+        {
+          "word": "off",
+          "startSec": 35.84,
+          "endSec": 36.22
+        },
+        {
+          "word": "the",
+          "startSec": 36.22,
+          "endSec": 36.38
+        },
+        {
+          "word": "open",
+          "startSec": 36.38,
+          "endSec": 36.5
+        },
+        {
+          "word": "market",
+          "startSec": 36.5,
+          "endSec": 36.76
+        },
+        {
+          "word": "during",
+          "startSec": 36.76,
+          "endSec": 37.08
+        },
+        {
+          "word": "slower",
+          "startSec": 37.08,
+          "endSec": 37.28
+        },
+        {
+          "word": "months.",
+          "startSec": 37.28,
+          "endSec": 37.62
+        },
+        {
+          "word": "That's",
+          "startSec": 38.7,
+          "endSec": 38.94
+        },
+        {
+          "word": "the",
+          "startSec": 38.94,
+          "endSec": 39.04
+        },
+        {
+          "word": "exact",
+          "startSec": 39.04,
+          "endSec": 39.24
+        },
+        {
+          "word": "business",
+          "startSec": 39.24,
+          "endSec": 39.72
+        },
+        {
+          "word": "model",
+          "startSec": 39.72,
+          "endSec": 40.06
+        },
+        {
+          "word": "behind",
+          "startSec": 40.06,
+          "endSec": 40.32
+        },
+        {
+          "word": "a",
+          "startSec": 40.32,
+          "endSec": 40.44
+        },
+        {
+          "word": "market",
+          "startSec": 40.44,
+          "endSec": 40.66
+        },
+        {
+          "word": "where",
+          "startSec": 40.66,
+          "endSec": 40.84
+        }
+      ],
+      "brollDurationSec": 19.233
+    }
+  ]
+}

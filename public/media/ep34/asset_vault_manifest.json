@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep34",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep34",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep34",
+  "assetName": "ep34_assets_vault.tar.gz",
+  "archiveBytes": 16180227,
+  "archiveSha256": "cb44563f0b3153f00c54743d2790d69aa4ba2c4896bc40c98f7370c7d8671975",
+  "rawTotalBytes": 17651284,
+  "fileCount": 13,
+  "archivedUtc": "2026-12-31T03:36:25Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep34 --scope all",
+  "files": [
+    {
+      "path": "public/audio/ep34/full/ep34_ch01_vo.mp3",
+      "bytes": 1595949,
+      "sha256": "c855f807f20bbc0e85fa0fe460e6b7edd9739cb26c5129fd22e4daedf4d00c00"
+    },
+    {
+      "path": "public/audio/ep34/full/ep34_ch02_vo.mp3",
+      "bytes": 1665837,
+      "sha256": "edb7a62183e8593cdc53773497e4083e1599baf44e1166aa15230bb8bcb8458f"
+    },
+    {
+      "path": "public/audio/ep34/full/ep34_ch03_vo.mp3",
+      "bytes": 1784877,
+      "sha256": "8164472b176f257c113dd63cee646c1497aaa0ccd42c92606853900fc9fad6a9"
+    },
+    {
+      "path": "public/audio/ep34/full/ep34_ch04_vo.mp3",
+      "bytes": 1732653,
+      "sha256": "25f6a1ace0af9ba45d464da3c38a408ee1951780aedede017514b393152d7997"
+    },
+    {
+      "path": "public/audio/ep34/full/ep34_ch05_vo.mp3",
+      "bytes": 1605933,
+      "sha256": "62e7237a8bfb875a49913718b91efcbb1e0d103b1a54d31470e53f07bf47b513"
+    },
+    {
+      "path": "public/audio/ep34/full/ep34_ch06_vo.mp3",
+      "bytes": 1824813,
+      "sha256": "c8161c9c5f741ff53678aa31d85ab1167c67621a621bee8af14948b0f6e37884"
+    },
+    {
+      "path": "public/audio/ep34/full/ep34_ch07_vo.mp3",
+      "bytes": 1864749,
+      "sha256": "fb99d874f146d5d5b954878f8cc88cbcc33b80cb205037b547752983f8d1f0e9"
+    },
+    {
+      "path": "public/audio/ep34/vertical/ep34_short1_vo.mp3",
+      "bytes": 1467693,
+      "sha256": "6f2e5360283216c525b3750a291ea94eb936fe7bc04019f553f75df1230a5b52"
+    },
+    {
+      "path": "public/audio/ep34/vertical/ep34_short2_vo.mp3",
+      "bytes": 1392429,
+      "sha256": "cac4be286f387cb722da63ca62df041b0fb896062df2155b02e5f1b37cf453de"
+    },
+    {
+      "path": "public/media/ep34/Ep34_Thumb_A.png",
+      "bytes": 1339962,
+      "sha256": "c0952a664b0d226aff475af093ec91da6c9a8fade57b4fdf3945af3da286c4cc"
+    },
+    {
+      "path": "public/media/ep34/buffet_plate_cutout.png",
+      "bytes": 568099,
+      "sha256": "d51cc2e191517b71aaeb54e265077afd29b6f7d6b34b9d6322706010e7203f42"
+    },
+    {
+      "path": "public/media/ep34/chafing_dish_cutout.png",
+      "bytes": 542182,
+      "sha256": "d6eaf7f4ca7f56bc90fbf876268e8073a65d6a067e2c6b1d1a62235995c948fa"
+    },
+    {
+      "path": "public/media/ep34/serving_tongs_cutout.png",
+      "bytes": 266108,
+      "sha256": "d7c7cae74dd2fbbfb675921be479e2a67e40e540425f2caf8865e031e38299f8"
+    }
+  ]
+}

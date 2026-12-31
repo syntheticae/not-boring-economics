@@ -1,0 +1,71 @@
+{
+  "episode": "ep12",
+  "title": "Why Smart People Pay $3 for a $1 Bill",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "chapters": [
+    {
+      "id": "ch01",
+      "compId": "Ep12Ch01ColdOpen",
+      "title": "The $3 Dollar Bill",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "parts": [
+        "[[BEAT:price_tag_paradox]] Imagine a Yale economist walking into a room, holding up a crisp one-dollar bill, and auctioning it off to the highest bidder. Two simple rules: bids rise five cents at a time, and the highest bidder wins the dollar. Sounds easy, right? Nobody on earth would ever bid more than ninety-five cents. Now add ONE tiny twist: the second-highest bidder ALSO has to pay their bid — and walks away with absolutely nothing. [[BEAT:all_pay_twist]] That single tweak — invented by game theorist Martin Shubik in nineteen seventy-one and published in the Journal of Conflict Resolution — turns sharp, rational adults into financial kamikazes. When Shubik ran the Dollar Auction at parties and university seminars, a single one-dollar bill routinely drew total payments of three to five dollars. And in two thousand two, Northwestern Kellogg professor Keith Murnihan documented an executive MBA class where bidding for one twenty-dollar bill spiraled all the way to two thousand dollars — one hundred times face value! [[BEAT:central_question]] Wait — how do elite MBA students, online shoppers, and billion-dollar telecom boards fall straight into a trap a fifth-grader can spot on paper? Because once two rivals cross one razor-thin penny threshold, every outrageous bid becomes mathematically rational! From one hundred sixty-six thousand real-world penny auctions to eighty-one billion dollars in U.S. 5G spectrum wars, let's audit the exact math of the Dollar Auction — and how to spot it before you ever raise a paddle. As always, this is forensic economic analysis, never financial advice."
+      ]
+    },
+    {
+      "id": "ch02",
+      "compId": "Ep12Ch02TheEscalationTrap",
+      "title": "The $0.95 Mathematical Trap",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "parts": [
+        "[[BEAT:opening_bids]] Let's climb the bidding ladder one nickel at a time so you can feel the snare snap shut in real time. Bidder A opens at fifty cents — an easy fifty-cent profit if nobody answers. Bidder B jumps to fifty-five cents — still forty-five cents of free cash. Back and forth the two paddles climb until Bidder A sits at ninety-five cents and Bidder B hits one full dollar. [[BEAT:trap_ladder_bet]] Freeze the clock right here. Bidder B holds the high bid at one dollar — zero profit, zero loss. Now put yourself in Bidder A's chair and check your two options. Option one: drop out right now and lose ninety-five cents for certain. Option two: bid one dollar and five cents. If you win at one-oh-five, you hand over a dollar five, collect the dollar bill, and lose only FIVE cents instead of ninety-five cents! Bidding MORE than a dollar for a dollar just saved you ninety cents! [[BEAT:waterfall_spiral]] Now flip the table to Bidder B, who is suddenly staring at a guaranteed one-dollar loss. Bid one dollar and ten cents, and B slashes their loss from one dollar down to ten cents — another ninety-cent rescue! Every single nickel above one dollar offers the exact same seductive bargain: risk five more cents to cut a certain loss by ninety cents. By the time Bidder A finally wins at three dollars and forty cents and Bidder B surrenders at three dollars and thirty-five cents, the winner loses two dollars and forty cents, the runner-up bleeds three dollars and thirty-five cents, and the auctioneer pockets six dollars and seventy-five cents — a five-dollar-seventy-five pure windfall off one dollar bill!"
+      ]
+    },
+    {
+      "id": "ch03",
+      "compId": "Ep12Ch03ClassroomToPennyAuctions",
+      "title": "From MBA Classrooms to Penny Auctions",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "parts": [
+        "[[BEAT:teger_three_phases]] If the arithmetic alone wasn't brutal enough, human psychology pours gasoline right onto the ladder. In his landmark nineteen eighty study, Too Much Invested to Quit, psychologist Allan Teger tracked laboratory pairs playing the Dollar Auction and caught a sharp three-stage mental flip. Early on, bidders chase economic profit — grabbing a cheap dollar. Right at the ninety-five-cent threshold, the motive flips to damage control — rescuing a sunk bid. Past two dollars, cold math vanishes completely: players flip into interpersonal spite, raising the paddle just to punish their rival and save face in front of the room. [[BEAT:murnighan_2000]] That competitive heat explains how Keith Murnighan's Kellogg executive MBA classrooms regularly pushed a plain twenty-dollar bill above fifty dollars — and in his famous two thousand two Journal of Management Education report, two executives locked eyes and escalated a single twenty-dollar bill all the way to two thousand dollars! Neither bidder thought a twenty was magically worth two grand; both players simply refused to be the fool who blinked first. [[BEAT:penny_auction_audit]] Think that madness stays trapped inside business-school lectures? Meet the commercial Dollar Auction: online penny auctions like Swoopo. Every time you click bid, the item price ticks up one penny, the countdown clock resets, and you pay a non-refundable seventy-five-cent fee — win or lose! In a two thousand sixteen Review of Economic Studies paper, UC Berkeley Haas economist Ned Augenblick audited one hundred sixty-six thousand real-world penny auctions spanning four years. Standard rational equilibrium predicts zero percent profit. The audited reality? Average auctioneer profit margins exceeded fifty percent! Even wilder: across more than two thousand auctions for direct cash prizes — literal online Dollar Auctions — total bidder payments averaged two hundred four percent of the cash prize's face value. Real shoppers paid two dollars and four cents for every dollar of literal cash!"
+      ]
+    },
+    {
+      "id": "ch04",
+      "compId": "Ep12Ch04SpectrumBiddingWars",
+      "title": "The $81 Billion Spectrum War",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_float.mp3",
+      "parts": [
+        "[[BEAT:uk_3g_shock]] Now scale Martin Shubik's five-cent parlor game up by eleven zeros. In March two thousand, the British government auctioned five twenty-year licenses for third-generation — 3G — mobile radio spectrum. Before bidding opened, the UK Treasury forecast total proceeds of roughly one to three billion pounds. One hundred fifty relentless rounds later, five telecom giants signed checks totaling twenty-two point five billion pounds — roughly thirty-four billion dollars, two and a half percent of Britain's entire Gross National Product, and seven and a half times the Treasury's high estimate! [[BEAT:germany_and_sunk_networks]] Four months later, Germany ran its own 3G spectrum sale and shattered the record again at fifty point eight billion euros — nearly one hundred billion Deutsche Marks! Wait: why did telecom boards escalate like Dollar Auction players when losing bidders did not pay the government? Because of ALREADY-SUNK networks! Incumbent carriers had already poured tens of billions into cell towers, retail stores, and subscriber bases. Walking away without 3G spectrum threatened to turn those sunk networks into obsolete stranded assets — making every marginal round feel like overpaying slightly more versus losing the entire business. After the dust settled, European telecom market valuations fell roughly sixty percent from their peaks, British Telecom's leadership was forced out, and British mobile carrier O2's chief executive openly admitted to shareholders in two thousand three that too much was paid at the top of the market. [[BEAT:fcc_cband_2021]] Did corporate boardrooms cure the fever two decades later? Pull the Federal Communications Commission's official ledger for Auction One Hundred Seven — the twenty twenty-one U.S. 5G C-Band spectrum sale. Fifty-seven qualified bidders fought across five thousand six hundred eighty-four licenses, blowing past Wall Street's thirty-to-forty-billion-dollar estimates to reach eighty-one point one seven billion dollars in gross bids! Verizon alone pledged forty-five point four five billion dollars — announcing a twenty-five-billion-dollar JPMorgan Chase loan to fund it — while AT&T pledged twenty-three point four billion and T-Mobile nine point three billion. When your rival holds mid-band 5G, quitting feels fatal — so every round becomes one more nickel on the ladder."
+      ]
+    },
+    {
+      "id": "ch05",
+      "compId": "Ep12Ch05DollarTrapMachine3D",
+      "title": "Inside the Escalation Machine",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "parts": [
+        "[[BEAT:bidder_trap_machine]] Put the Dollar Auction engine into three dimensions and you can watch the trap lock in real time. At dead center sits one fixed prize — a single one-dollar bill that never grows an inch. On either side, two rival paddles climb step by step past ninety-five cents, stacking tall crimson debt towers while golden payment coins pour straight into the auctioneer's vault from BOTH players — winner and runner-up alike. [[BEAT:spectrum_overpay_machine]] Now pull back from a classroom table to national radio airwaves. The exact same mechanics play out beneath billion-dollar telecom towers: once carriers sink vast networks into the ground, fear of stranded assets stacks massive spectrum debt blocks right on top of the prize. Look at what happened in Britain once bidders finally felt the hangover: UK spectrum proceeds collapsed from twenty-two point five billion pounds in 3G down to two point three billion in 4G and just one point three eight billion in 5G — a ninety-four percent plunge once telecoms stopped playing the escalation game."
+      ]
+    },
+    {
+      "id": "ch06",
+      "compId": "Ep12Ch06TheMathExit",
+      "title": "The Game-Theory Escape Hatch",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "parts": [
+        "[[BEAT:oneill_backward_induction]] Wait — is the Dollar Auction mathematically unbeatable, or does game theory offer an actual escape hatch? In nineteen eighty-six, Barry O'Neill published the formal solution in the Journal of Conflict Resolution. Assume both bidders hold a known, finite cash limit — say two dollars and fifty cents in nickels. Instead of reacting forward one bid at a time, O'Neill worked BACKWARD from the very last nickel. Under perfect backward induction, the rational first player opens at exactly sixty cents — and the second player stays completely silent! Zero bidding war, forty-cent clean profit! [[BEAT:why_real_world_fails]] Then why does O'Neill's clean equilibrium almost never appear in the wild? Three brutal reasons. First, in business and daily life, you almost never know your rival's true cash limit or borrowing capacity. Second, human brains struggle to compute ten moves of backward induction under a ticking clock. And third, a twenty nineteen laboratory study by Morone, Nuzzo, and Caferra found that solo first-time bidders escalate far worse than disciplined teams — proving that ego and isolation fuel the spiral! [[BEAT:uk_learning_curve]] Yet look at the encouraging proof buried inside both lab experiments and Britain's official spectrum archives: experience DOES break the spell. Just as repeated lab players stop overbidding after getting burned once, UK mobile carriers learned from their twenty-two-point-five-billion-pound 3G hangover. When Britain auctioned 4G in twenty thirteen, total bids dropped ninety percent to two point three billion pounds; by the twenty eighteen and twenty twenty-one 5G auctions, proceeds settled cleanly at one point three seven and one point three eight billion pounds. Once boards locked in a hard walk-away ceiling BEFORE round one, the Dollar Auction lost its grip."
+      ]
+    },
+    {
+      "id": "ch07",
+      "compId": "Ep12Ch07TheVerdict",
+      "title": "How to Spot an All-Pay Trap",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_float.mp3",
+      "parts": [
+        "[[BEAT:three_warning_signs]] Step out of the lecture hall and scan your own life, because Dollar Auctions wear everyday disguises — real-estate bidding wars, startup price subsidies, endless lawsuits, and project scope creep. Before you ever commit round one, run a three-point forensic check: Are your prior bids non-refundable even if you lose? Is a visible rival pushing you under time pressure? And do you lack a written walk-away limit? [[BEAT:exit_receipt]] If all three boxes light up red, remember the sharpest irony in Martin Shubik's nineteen seventy-one paper: once two players cross the break-even threshold, the smartest move is no longer winning — it is taking the early loss while it is still small, or refusing to raise your paddle at all. The ONLY guaranteed winner of an open-ended all-pay war is the auctioneer holding the gavel. [[BEAT:closing_tease]] So the next time a tiny incremental choice whispers that just one more bid will rescue everything you already spent, picture that crisp one-dollar bill selling for three dollars and forty cents — and walk away while your wallet is still intact. Next episode, we audit another hidden economic puzzle straight from official public records. Subscribe if you like your economics with receipts."
+      ]
+    }
+  ]
+}

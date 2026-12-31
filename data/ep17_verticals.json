@@ -1,0 +1,23 @@
+{
+  "episode": "ep17",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep17Short1Vertical",
+      "kind": "standalone_short",
+      "title": "Why That 25% Tip Screen Is Sold at a $220M Loss",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "text": "[[BEAT:hook]] Why does a tech company lose two hundred twenty million dollars a year selling coffee shops that awkward twenty-five percent tip screen? Behind one in every five restaurants in America sits a company called Toast, and its SEC Form 10-K reveals a wild razor-and-blade trap! [[BEAT:hardware_bait]] In twenty twenty-five, Toast collected one hundred eighty million dollars selling terminals and installation, yet spent four hundred million dollars delivering them. That's a negative one hundred twenty-two percent hardware margin! Why burn cash putting screens on counters? Because once a kitchen wires its menus and grill printers into Toast, switching out on a Friday night is nearly impossible. [[BEAT:swipe_toll]] Locked onto one hundred sixty-four thousand counters, Toast collects over five billion dollars in fintech fees on one hundred ninety-five billion dollars of card swipes. And because total swipe volume includes your digital tip, every twenty-five percent tap automatically pays Toast more!"
+    },
+    {
+      "id": "short2",
+      "compId": "Ep17Short2Vertical",
+      "kind": "standalone_short",
+      "title": "Why Cafe Owners Never Turn Off the 25% Tip Screen",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "text": "[[BEAT:hook]] Restaurant owners control their own tablet settings, and card fees take a cut of every tip too. So why don't coffee shops turn that twenty-five percent tip screen off? Two hidden incentives keep those giant buttons locked on! [[BEAT:wage_shift]] First, menu-board psychology! Raising an iced coffee from five dollars to six twenty-five on the wall sign scares customers out the door. Letting a swivel screen nudge a one-dollar-twenty-five-cent tip at checkout lets cafes advertise twenty-four dollars an hour with tips included while keeping menu prices artificially low! [[BEAT:loan_siphon]] Second, daily-swipe loans! Inside Note Four of Toast's Form 10-K sits Toast Capital. Because the terminal sees every latte sold in real time, Toast's bank partner wires restaurants loans up to three hundred thousand dollars the next day, then skims repayment straight off every card swipe before the owner's payout ever lands!"
+    }
+  ]
+}

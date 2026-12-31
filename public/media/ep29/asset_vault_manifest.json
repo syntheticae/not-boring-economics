@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep29",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep29",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep29",
+  "assetName": "ep29_assets_vault.tar.gz",
+  "archiveBytes": 18293213,
+  "archiveSha256": "f4ada6f492d0622769e04029f0fd0c77ca8e177396bbb4f651950fcdacdffb27",
+  "rawTotalBytes": 20107506,
+  "fileCount": 12,
+  "archivedUtc": "2026-12-31T03:36:13Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep29 --scope all",
+  "files": [
+    {
+      "path": "public/audio/ep29/full/ep29_ch01_vo.mp3",
+      "bytes": 1894700,
+      "sha256": "a9e99443560683005126b5938600895db50f43128c7e8908e6cf1b2bec11dc65"
+    },
+    {
+      "path": "public/audio/ep29/full/ep29_ch02_vo.mp3",
+      "bytes": 2176556,
+      "sha256": "cf1dbc0e808ec962109b2c36e919738e135c312581f280eb751e9d30f6bd4c7d"
+    },
+    {
+      "path": "public/audio/ep29/full/ep29_ch03_vo.mp3",
+      "bytes": 2105900,
+      "sha256": "276b440748d074d6123b8430c45834214f9c6a9b73d8a6d2d3741b16b63bcaf1"
+    },
+    {
+      "path": "public/audio/ep29/full/ep29_ch04_vo.mp3",
+      "bytes": 2345516,
+      "sha256": "f11229990b9a5468c1ec64037b74e46e821631679d2b9f953e72157e7e8e9262"
+    },
+    {
+      "path": "public/audio/ep29/full/ep29_ch05_vo.mp3",
+      "bytes": 2184236,
+      "sha256": "e3448fb5b61d8510c90b4981164caf86a2bbfe58baf05b6e2c9964adf60c5ef3"
+    },
+    {
+      "path": "public/audio/ep29/full/ep29_ch06_vo.mp3",
+      "bytes": 2386220,
+      "sha256": "e628a17a288d7f562e188596a137e9c4ecdffcff4feca7a5380b6cc499e48436"
+    },
+    {
+      "path": "public/audio/ep29/full/ep29_ch07_vo.mp3",
+      "bytes": 2285612,
+      "sha256": "7da1bb6f03f0202d00e17090fb8ceca2b64bda1a4b6e4d0ca189be8a96fa1380"
+    },
+    {
+      "path": "public/audio/ep29/vertical/ep29_short1_vo.mp3",
+      "bytes": 1383212,
+      "sha256": "3d76485d4d407f7594300187128dd90d4209140f58e63c965f08e294142b1d7e"
+    },
+    {
+      "path": "public/audio/ep29/vertical/ep29_short2_vo.mp3",
+      "bytes": 1499180,
+      "sha256": "6583c614faed22fd51761a3206072e721ce0df765ffb78ea8db4ff1ad7113f4b"
+    },
+    {
+      "path": "public/media/ep29/Ep29_Thumb_A.png",
+      "bytes": 1013451,
+      "sha256": "05879fae2a700b0724c8e236d9bf68fdfd72728eb6dbb9f007a0f5182f9e880d"
+    },
+    {
+      "path": "public/media/ep29/contactless_terminal_cutout.png",
+      "bytes": 484578,
+      "sha256": "e8acf4de5ead9cd6ecc3c047bfafab383b21cd902330b973a6adfd7626c5384c"
+    },
+    {
+      "path": "public/media/ep29/thermal_receipt_cutout.png",
+      "bytes": 348345,
+      "sha256": "2065265c45e4fcb8873a958eab10be634205e5c53fcec93b7751c8239ab28238"
+    }
+  ]
+}

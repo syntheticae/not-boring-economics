@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep21",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep21",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep21",
+  "assetName": "ep21_broll_vault.tar.gz",
+  "archiveBytes": 39534382,
+  "archiveSha256": "086c146db545ada69c07a18bdf920b3a0c5de450b713ae1f7d6664efb4c0ab00",
+  "rawTotalBytes": 39546000,
+  "clipCount": 16,
+  "archivedUtc": "2026-12-28T02:07:22Z",
+  "restoreCommand": "py scripts/archive_episode_media.py restore --episode ep21",
+  "files": [
+    {
+      "name": "broll_01_crosswalk.mp4",
+      "bytes": 4860017,
+      "sha256": "c2765afd762533c39590db83c042f8e6e32160c1b885a3821805cad84334e6b9"
+    },
+    {
+      "name": "broll_02_capitol.mp4",
+      "bytes": 4821397,
+      "sha256": "bae66bdc45bbe5967a1e15e65b17ebb5361913647b49ff9af2de927c880ce202"
+    },
+    {
+      "name": "broll_03_dollars.mp4",
+      "bytes": 2207177,
+      "sha256": "8c61f55b1301e78f5fde58c6e2b3ff931ac7bb323d6decdec705d8cd9418017e"
+    },
+    {
+      "name": "broll_04_lab_clean.mp4",
+      "bytes": 1219800,
+      "sha256": "6fe227361b3ee3b6ebfee26a09d1566a6eb2eb8a5b8367852cc933072b3cbd9a"
+    },
+    {
+      "name": "broll_06_study_team.mp4",
+      "bytes": 1221500,
+      "sha256": "b352fa0c32108b36ed43063b316d8ffac8bc3f2f1060f3dfde98d1606ba44eda"
+    },
+    {
+      "name": "broll_07_desk_notes.mp4",
+      "bytes": 1132115,
+      "sha256": "99dd802cf6853693aee515245eae36d3acef2bbcf80374332575e485cc15d5ec"
+    },
+    {
+      "name": "broll_08_dominoes.mp4",
+      "bytes": 623637,
+      "sha256": "eb8d8193df9e1451aeb0f1b363ac998997cc287198b89658fe0c745970f2a70e"
+    },
+    {
+      "name": "broll_09_courier_van.mp4",
+      "bytes": 1429136,
+      "sha256": "de3c5a3e59d010dd8c9e759ad4a75a3f6152003bb634ac814484396e5066760d"
+    },
+    {
+      "name": "broll_10_airplane_sky.mp4",
+      "bytes": 811133,
+      "sha256": "c2f58f591654024df1b466ecdd7b866f566c47f1df563bd40ac096ef519f13c3"
+    },
+    {
+      "name": "broll_11_wing_clouds.mp4",
+      "bytes": 890462,
+      "sha256": "029ba49b63efccce416c24563d150a8d794b57e81cfa7c733473840b7a7419c6"
+    },
+    {
+      "name": "broll_12_glass_tower.mp4",
+      "bytes": 4243182,
+      "sha256": "59131d4aff8387c66ed42a38d99fa2a5c11631544d8217e5ccc904ec6d80dd93"
+    },
+    {
+      "name": "broll_13_city_skyline.mp4",
+      "bytes": 5346776,
+      "sha256": "5e5bf635834a46c3b74a0cdc66b048b53b3c07784f04cfaeae63e713ad27da57"
+    },
+    {
+      "name": "broll_14_library_books.mp4",
+      "bytes": 982164,
+      "sha256": "5923b5f8a0a5a25f1937a40179d37152f4d505723261df835aae15fc6189e0a4"
+    },
+    {
+      "name": "broll_16_produce_aisle.mp4",
+      "bytes": 1535079,
+      "sha256": "b78db167dc3c1a867faf2fc85f551c0e0d904dcd5540154a0c70c4d2b0c2f838"
+    },
+    {
+      "name": "broll_17_spring_park.mp4",
+      "bytes": 5054935,
+      "sha256": "524b87a9f92397f056fc4555b4e37f3d11ca5914e2ff816ecaa04c72035e0be2"
+    },
+    {
+      "name": "broll_18_global_skyline.mp4",
+      "bytes": 3167490,
+      "sha256": "6ca79bb15a2f49ed6e8e42538d768f0983b1da4ff84025dcf767240c2993c366"
+    }
+  ]
+}

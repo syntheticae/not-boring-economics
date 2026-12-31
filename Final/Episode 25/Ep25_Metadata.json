@@ -1,0 +1,124 @@
+{
+  "episode": "ep25",
+  "title": "Why \".ai\" Pays 47% of an Island's Budget",
+  "pillar": "Wild Money & History",
+  "evidenceTrack": "Track 2",
+  "ticker": null,
+  "thumbnailText": "$85M DOMAIN",
+  "thumbnailFile": "Final/Episode 25/Ep25_Thumb_A.png",
+  "srtEnFile": "Final/Episode 25/Ep25_Master_16x9.en.srt",
+  "description": "Every time a startup buys a .ai web address, registrars pay a mandatory two-year wholesale fee ($160 from March 5, 2026) — and almost every dollar wires straight to Anguilla, a flat British coral island of roughly 15,000 residents and 35 square miles in the Eastern Caribbean. We audit the actual IMF briefings, IANA root-zone delegation records, Government of Anguilla budget estimates, and Eastern Caribbean Central Bank (ECCB) tables (converted at the official EC$2.70 = US$1.00 peg): tracing how .ai registration revenue surged from $32.2M (21.1%) in 2023 and $38.6M (22.4%) in 2024 to $85.4M (EC$230.5M, 40.0%) in 2025, $80.4M (EC$217M, 47.5% — beating every local island tax combined) in just the first seven months of 2026, and $134.0M (EC$361.9M, crossing 51.5% of total government revenue) in Anguilla's passed 2027 budget. We trace how a 1995 volunteer email from $470/month tenant Vince Cate to internet pioneer Jon Postel built a sovereign tollbooth, why Anguilla's percentage revenue-share deal with Identity Digital crushed rival island codes — Tuvalu (.tv flat-fee leases capped at $5M/yr during Twitch's boom before a ~$10M/yr GoDaddy retender), British Indian Ocean Territory (.io privatized in 1997, sold for ~$70M, $0 royalties confirmed by the UK Foreign Office), and Slovenia (.si €10/yr cost-recovery) — how 7x higher capital spending is extending Clayton J. Lloyd International Airport to 7,000 feet, and why central bankers flagged a sharp renewal slide (~90% in IMF May 2024 data vs 64.7% cited by Anguilla's IT minister in late 2025), a razor-thin $1.4M net cushion on $165M in operating spending, and ICANN's newest TLD round — pushing Anguilla to earmark 20% ($26.8M/yr) toward a Norway-inspired Sovereign Wealth Fund.\n\nDisclaimer: Educational economic history, public-finance, and primary institutional analysis only — never financial, tax, legal, or domain-investment advice. Official IMF, ECCB, IANA, and Government of Anguilla budget figures are explicitly distinguished from trade-reported revenue-share estimates (~90%/~10%).\n\nChapters:\n0:00 The $160 Wholesale Fee on a Tiny Island\n1:26 Inside the Mandatory Two-Year Tollbooth\n2:57 How a 1995 Volunteer Email Built a Treasury\n4:41 Why Rival Island Domains Missed the Jackpot\n6:15 Turning Two Letters Into Concrete and Runways\n7:27 The Renewal Cliff Inside the Central Bank Report\n8:48 Can a Tiny Island Build a Digital Norway?\n\nPrimary Track 2 IMF, Central Bank, Government & Registry Sources:\n- IMF Country Focus (May 15, 2024) — Flavien Moreau, \"An AI-Powered Boost to Anguilla's Revenues\": https://www.imf.org/en/news/articles/2024/05/15/cf-an-ai-powered-boost-to-anguillas-revenues\n- Eastern Caribbean Central Bank (ECCB) — Anguilla Economic & Financial Review (June 2026): https://www.eccb-centralbank.org/viewPDF/documents/2026-09-04-15-27-31-Final-ECCU-EFR-June-2026-Anguilla.pdf\n- Eastern Caribbean Central Bank (ECCB) — Anguilla 2027 Budget Summary (Nov 2026): https://www.eccb-centralbank.org/viewPDF/documents/publications/2026-11-30-01-56-29-Anguilla-2026-Budget-Summary.pdf\n- Government of Anguilla — 2026 Recurrent and Capital Estimates & Budget Address: https://www.gov.ai/document/2026-03-18-011937_1898942126.pdf\n- IANA Root Zone Database — .ai Top-Level Domain Delegation Record: https://www.iana.org/domains/root/db/ai.html\n- Government of Anguilla — Medium-Term Economic & Fiscal Plan 2018–2020 (Hurricane Irma Baseline): https://lawrevision-ai.gov.ai/document/finance/MTEFP%202018-2020-%20Final.pdf\n- Plan Anguilla Economic Atlas (2026 Budget Estimates Line 13515): https://plananguilla.com/economy/\n- Anguilla Focus — Ministry of Finance 2025 Monthly .ai Receipts (EC$230.5M): https://anguillafocus.com/ai-domain-surge-brings-ec230m-windfall-to-anguilla-in-2025/\n- Anguilla Focus — 2027 Budget Address & 20% Sovereign Wealth Fund: https://anguillafocus.com/premier-sets-out-major-investment-plans-for-anguilla-in-2027-budget-address/\n- The Gleaner (Oct 9, 2026) — Premier Cora Richardson Hodge Jan–Jul 2026 Actuals (EC$217M / 47.5%): https://jamaica-gleaner.com/article/business/20261009/anguillas-ai-domain-registration-earns-us80m-year-date-more-all-taxes\n- Reboot (2023) — Jon Postel & Vince Cate 1995 .ai Delegation History: https://joinreboot.org/p/domains",
+  "tags": [
+    "Anguilla ai domain",
+    "why ai domains cost 160",
+    "Anguilla economy 2026 2027",
+    "digital tollbooth economics",
+    "Tuvalu tv vs Anguilla ai",
+    "why io pays zero royalties",
+    "Vince Cate Jon Postel 1995",
+    "Anguilla Sovereign Wealth Fund",
+    "country code top level domains",
+    "Not Boring Economics"
+  ],
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep25Short1Vertical",
+      "role": "standalone_short",
+      "title": "Why Your $160 .ai Domain Funds a Caribbean Island",
+      "description": "Every time a startup buys a .ai domain, registrars pay a mandatory two-year $160 wholesale fee — and almost every dollar wires to Anguilla, a 35-square-mile Caribbean island of ~15,000 people. Assigned ISO country code .ai purely off its name in 1995, Anguilla refused one-year trials, kept sovereign ownership, and crossed 1,000,000+ active domains — pulling in $85.4M in 2025 and budgeting over half of all government revenue from two letters. Educational public-finance analysis only — never financial advice."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep25Short2Vertical",
+      "role": "standalone_short",
+      "title": "Why .ai Made Millions While .io Paid Its Island $0",
+      "description": "Your registrar pays $50 wholesale for .io, yet the UK Foreign Office confirmed $0 in royalties ever reach the British Indian Ocean Territory after a 1997 private takeover later sold for ~$70M. Even Tuvalu stayed trapped for years under $5M/yr flat-fee .tv leases while Twitch exploded. Anguilla kept sovereign ownership of .ai and signed a percentage revenue share instead — pulling in $85.4M in 2025. Alphabet luck opens the door; contract structure decides who gets paid. Educational economic analysis only — never financial advice."
+    }
+  ],
+  "openingArchetype": "LiveWarehouseReceiptHook",
+  "thumbnailArchetype": "EditorialFlatLayForensics",
+  "bgmActs": [
+    "bgm_nbe_market_a.mp3"
+  ],
+  "durationSec": 610.01,
+  "gateReviews": {
+    "gateS": {
+      "verdict": "PASS",
+      "rounds": 3,
+      "finalScore": 88
+    },
+    "gateA": {
+      "verdict": "PASS",
+      "rounds": 3,
+      "finalScore": 87
+    },
+    "gateB": {
+      "verdict": "PASS",
+      "rounds": 2,
+      "r1Score": 72,
+      "finalScore": 94,
+      "rndVerdict": "PROMOTE",
+      "r2Model": "flash"
+    }
+  },
+  "cloudRunId": "52446066058",
+  "outputs": {
+    "master16x9": {
+      "file": "Ep25_Master_16x9.mp4",
+      "durationSec": 610.01,
+      "sizeMiB": 644.3,
+      "lufs": -14.5,
+      "truePeak": -3.1,
+      "bgmActCount": 1,
+      "sha256": "e079dc64cb5296a5608602f704368404b4235c212a7e8957625c9257c7c75a33"
+    },
+    "verticals": [
+      {
+        "file": "Ep25_Short1_9x16.mp4",
+        "durationSec": 48.81,
+        "sizeMiB": 39.92,
+        "lufs": -14.6,
+        "truePeak": -3.1,
+        "sha256": "54b35e959ec4b657dc095ffa38a72e961ed93b130349db7e23c37dfa32841489"
+      },
+      {
+        "file": "Ep25_Short2_9x16.mp4",
+        "durationSec": 49.31,
+        "sizeMiB": 39.28,
+        "lufs": -14.8,
+        "truePeak": -4.4,
+        "sha256": "d3b493ab3c8b35be77c6702526ad3b13f1638b04f9513db7ca7f04f7e67b9fdd"
+      }
+    ]
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v5.3",
+    "startedUtc": "2026-12-29T01:24:43Z",
+    "dispatchedUtc": "2026-12-29T04:05:58Z",
+    "completedUtc": "2026-12-29T04:35:44Z",
+    "totalCycleMinutes": 191.0,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 191.0,
+    "preProdMinutes": 161.2,
+    "cloudRenderMinutes": 14.5,
+    "proofQaMinutes": 14.4,
+    "deltaVsPrevMinutes": 44.0,
+    "tempoMedianPct": null,
+    "lufs": -14.5,
+    "truePeak": -3.1,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 1.9,
+      "sec_research": 38.9,
+      "script_vo": 39.7,
+      "tsx": 20.3,
+      "stills_qa": 60.4,
+      "qa_handoff": 14.4,
+      "cloudRender": 14.5
+    },
+    "topBottleneck": "stills_qa (60.4m across Gate B R1 72->R2 94/100 13-fix batch + cream-only MarkerChart surface audit) & script_vo/sec_research (78.6m incl. Gate A R1-R3 87/100 + Gate S R1-R3 88/100 + 3 verb+.ai TTS pronunciation re-synths) — cloud_render tied 14.5m (871s, 14/14 green first try: bundle 48s, Short2 3m25s, Short1 4m12s, Ch05 3D 4m42s, master-teasers 52s, master-16x9 4m56s, cleanup 7s)",
+    "upgradeApplied": "Shipped v5.3 Track 2 Wild Money & History flagship: rotated single-track master BGM to bgm_nbe_market_a.mp3 Funkeriffic (bgmActCount=1, 0 audio rescues), ultra-tight 0.2 WPM Puck VO lock (191.6-191.8 WPM across 7 chapters), zero adjacent-chapter B-roll repeats (16 clean daylight clips, 38.33 MB), promoted DigitalTollRegistryBoard (Gate B R2 94/100 PROMOTE) & IslandDomainDiorama (luma 216.72-228.11, 0.35-metalness gleaming gold coins, 4m42s 3D cloud render) to src/components/nbe/, upgraded dark-ink red contrast in shared StagedMarkerLineChart (#FF625B/#E5E2DA) & DioramaEditorialLayer (#FF756E), cataloged 3 cutouts (ai_keycap, coral_island, tollgate_booth)"
+  }
+}

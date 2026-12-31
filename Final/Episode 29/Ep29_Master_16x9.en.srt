@@ -1,0 +1,862 @@
+1
+00:00:00,000 --> 00:00:04,460
+Every tap on your Visa card pays a
+fee, yet Visa refuses to lend you $1.
+
+2
+00:00:05,020 --> 00:00:06,220
+Pull that plastic out of your wallet.
+
+3
+00:00:06,540 --> 00:00:08,800
+Most shoppers assume Visa
+owns the credit line,
+
+4
+00:00:09,080 --> 00:00:11,700
+mails the monthly bill, and
+pockets the entire checkout fee.
+
+5
+00:00:11,980 --> 00:00:12,780
+They're wrong.
+
+6
+00:00:12,800 --> 00:00:13,800
+Pure toll math.
+
+7
+00:00:13,880 --> 00:00:16,920
+Open the latest audited annual
+report Visa filed with the SEC,
+
+8
+00:00:16,940 --> 00:00:21,720
+and you'll see $45.9 billion in net
+revenue turning into $28.1 billion
+
+9
+00:00:21,740 --> 00:00:23,120
+in operating income.
+
+10
+00:00:23,480 --> 00:00:25,900
+That's a 61.2% operating margin.
+
+11
+00:00:26,220 --> 00:00:30,100
+Even after taxes, Visa kept more than
+half of every net dollar as pure profit.
+
+12
+00:00:30,520 --> 00:00:33,960
+Now flip straight to Visa's balance sheet
+and search for consumer credit card loans.
+
+13
+00:00:34,380 --> 00:00:35,380
+Not a dime.
+
+14
+00:00:35,540 --> 00:00:36,440
+Zero loans.
+
+15
+00:00:36,460 --> 00:00:39,260
+Search for cardholder default reserves,
+and you'll find nothing there either.
+
+16
+00:00:39,820 --> 00:00:41,780
+Visa doesn't issue plastic,
+set your interest rate,
+
+17
+00:00:41,800 --> 00:00:42,960
+or chase unpaid bills.
+
+18
+00:00:43,620 --> 00:00:47,300
+Instead, Visa runs a private digital
+highway linking banks and merchants across more
+
+19
+00:00:47,320 --> 00:00:48,400
+than 200 countries.
+
+20
+00:00:48,980 --> 00:00:50,680
+When you miss a payment,
+your bank eats the loss.
+
+21
+00:00:51,080 --> 00:00:54,940
+Yet Visa still beats the biggest lenders
+on Wall Street on profit margins by a mile.
+
+22
+00:00:55,360 --> 00:00:58,760
+So how did a company turn everyday
+plastic into a financial toll booth?
+
+23
+00:01:00,367 --> 00:01:04,727
+To understand why Visa lends nothing,
+rewind to September 1958 in Fresno,
+
+24
+00:01:04,747 --> 00:01:05,527
+California.
+
+25
+00:01:05,547 --> 00:01:07,807
+Bank of America mailed 65,000 live,
+
+26
+00:01:08,167 --> 00:01:10,947
+unsolicited BankAmericard credit
+cards straight to local homes.
+
+27
+00:01:11,247 --> 00:01:12,247
+Chaos erupted.
+
+28
+00:01:12,467 --> 00:01:14,307
+Shoppers went on wild
+spending sprees across town,
+
+29
+00:01:14,767 --> 00:01:18,387
+thieves raided unguarded mailboxes, and
+unpaid card balances exploded overnight.
+
+30
+00:01:18,987 --> 00:01:20,847
+The bank bled millions before
+stabilizing its experiment.
+
+31
+00:01:21,447 --> 00:01:24,127
+Rival bankers wanted a credit card
+network too, yet nobody wanted to feed a
+
+32
+00:01:24,147 --> 00:01:25,147
+competitor's brand.
+
+33
+00:01:25,267 --> 00:01:28,747
+So in 1966, Bank of America started
+licensing its card system to partner banks
+
+34
+00:01:28,767 --> 00:01:29,087
+nationwide.
+
+35
+00:01:29,107 --> 00:01:30,627
+Friction followed immediately.
+
+36
+00:01:31,067 --> 00:01:33,547
+Paper authorization slips clogged
+phone lines, fraud spiked,
+
+37
+00:01:33,987 --> 00:01:36,627
+and local lenders fought bitterly over
+who absorbed cross-state defaults.
+
+38
+00:01:37,287 --> 00:01:40,127
+Then a sharp regional banker
+named Dee Hock stepped up in 1970.
+
+39
+00:01:40,607 --> 00:01:43,827
+He convinced warring banks to spin off the
+shared clearing rules into an independent
+
+40
+00:01:43,847 --> 00:01:46,787
+member cooperative called National
+BankAmericard Incorporated.
+
+41
+00:01:47,087 --> 00:01:49,847
+Six years later, the group picked a
+crisp global name that sounded the same
+
+42
+00:01:49,867 --> 00:01:50,507
+anywhere.
+
+43
+00:01:50,527 --> 00:01:51,527
+They called it Visa.
+
+44
+00:01:51,687 --> 00:01:54,927
+That cooperative design locked in the
+exact edge behind every card in your wallet
+
+45
+00:01:54,947 --> 00:01:55,587
+today.
+
+46
+00:01:55,607 --> 00:01:57,467
+Member banks kept the lending
+risk and customer accounts,
+
+47
+00:01:57,487 --> 00:01:58,987
+while the network only routed messages.
+
+48
+00:01:59,447 --> 00:02:04,287
+When Visa went public in March 2008,
+investors paid $17.9 billion in what was then
+
+49
+00:02:04,307 --> 00:02:05,867
+America's largest IPO.
+
+50
+00:02:05,887 --> 00:02:06,647
+They didn't buy a bank.
+
+51
+00:02:06,667 --> 00:02:07,547
+They bought the highway.
+
+52
+00:02:07,567 --> 00:02:08,567
+Zero loans.
+
+53
+00:02:09,534 --> 00:02:12,974
+Watch what really happens the next time
+you tap your credit card for $100 at a
+
+54
+00:02:12,994 --> 00:02:13,854
+neighborhood shop.
+
+55
+00:02:13,874 --> 00:02:18,314
+Store owners hate card fees because the
+business typically loses about $2.30 on that
+
+56
+00:02:18,334 --> 00:02:20,614
+sale, based on Federal Reserve
+and industry benchmarks.
+
+57
+00:02:21,094 --> 00:02:22,974
+Merchants curse the
+Visa logo on your card.
+
+58
+00:02:23,374 --> 00:02:24,394
+They're staring at the wrong slice.
+
+59
+00:02:25,074 --> 00:02:28,034
+Trace the four-party payment rail and
+follow where that merchant charge actually
+
+60
+00:02:28,054 --> 00:02:28,934
+lands.
+
+61
+00:02:28,954 --> 00:02:31,174
+Your own issuing bank grabs the
+biggest share as interchange,
+
+62
+00:02:31,674 --> 00:02:33,534
+roughly $1.80 on a
+typical credit purchase.
+
+63
+00:02:33,954 --> 00:02:36,974
+Federal Reserve economists and a
+Government Accountability Office review confirm
+
+64
+00:02:36,994 --> 00:02:40,234
+interchange makes up around 80%
+of total card processing costs.
+
+65
+00:02:40,654 --> 00:02:43,214
+That cut funds your cash-back
+points and absorbs bad debt.
+
+66
+00:02:43,474 --> 00:02:46,674
+Next, the store's payment processor takes
+a small cut to run checkout terminals and
+
+67
+00:02:46,694 --> 00:02:47,694
+settle daily deposits.
+
+68
+00:02:47,914 --> 00:02:49,474
+So how much does Visa
+pocket on that swipe?
+
+69
+00:02:49,894 --> 00:02:52,534
+Its baseline network
+assessment runs about 14 cents.
+
+70
+00:02:52,554 --> 00:02:53,554
+Just pennies.
+
+71
+00:02:53,594 --> 00:02:53,814
+That's it.
+
+72
+00:02:53,834 --> 00:02:57,874
+Pennies sound tiny until you open Visa's
+latest operating ledger and look at global
+
+73
+00:02:57,894 --> 00:02:58,894
+transaction volume.
+
+74
+00:02:59,054 --> 00:03:04,014
+Last year, Visa moved $15.3 trillion
+in payments volume across 281.3
+
+75
+00:03:04,034 --> 00:03:08,074
+billion processed transactions as
+thousands of swipes flew across its wires every
+
+76
+00:03:08,094 --> 00:03:08,754
+second.
+
+77
+00:03:08,774 --> 00:03:13,834
+Multiply those tiny tolls across that
+flood, and Visa pulls in $45.9 billion in net
+
+78
+00:03:13,854 --> 00:03:14,614
+revenue.
+
+79
+00:03:14,634 --> 00:03:15,634
+Pure scale.
+
+80
+00:03:16,501 --> 00:03:20,021
+Why can't giant banks match Visa's
+profitability even though they grab the biggest
+
+81
+00:03:20,041 --> 00:03:21,041
+piece of every swipe?
+
+82
+00:03:21,341 --> 00:03:23,221
+Lending to humans is brutally expensive.
+
+83
+00:03:23,721 --> 00:03:27,241
+Open JPMorgan Chase's latest annual
+report and inspect its credit card book.
+
+84
+00:03:27,261 --> 00:03:32,421
+JPMorgan holds $247.8 billion in card
+loans and set aside $14.2 billion
+
+85
+00:03:32,441 --> 00:03:34,901
+for credit losses, with cards
+driving most of that hit.
+
+86
+00:03:35,321 --> 00:03:38,141
+Now compare American Express, a
+closed-loop network that acts as both the payment
+
+87
+00:03:38,161 --> 00:03:39,161
+rail and the lender.
+
+88
+00:03:39,321 --> 00:03:40,961
+Amex hauled in far more
+net revenue than Visa.
+
+89
+00:03:41,421 --> 00:03:45,401
+Yet Amex booked $5.3 billion in credit
+loss provisions and spent billions more
+
+90
+00:03:45,421 --> 00:03:46,441
+funding cardmember rewards.
+
+91
+00:03:46,841 --> 00:03:49,321
+After paying for debt and
+defaults, Amex finished with a 15%
+
+92
+00:03:49,801 --> 00:03:50,601
+net margin.
+
+93
+00:03:50,621 --> 00:03:51,561
+Not even close.
+
+94
+00:03:51,581 --> 00:03:52,521
+Zero match.
+
+95
+00:03:52,541 --> 00:03:55,121
+Visa shoved every bit of that lending
+baggage onto partner banks instead.
+
+96
+00:03:55,601 --> 00:03:57,701
+Only Mastercard copies
+that pure toll-booth model,
+
+97
+00:03:58,021 --> 00:04:01,541
+posting a 57.6% operating margin
+without consumer card loans.
+
+98
+00:04:01,821 --> 00:04:05,621
+Meanwhile, Visa runs its global VisaNet
+servers for just $1.1 billion a year.
+
+99
+00:04:06,021 --> 00:04:08,141
+Lean engineering beats
+branch payroll every time.
+
+100
+00:04:08,421 --> 00:04:11,221
+Even Visa's headline margin hides
+stronger core economics underneath.
+
+101
+00:04:11,681 --> 00:04:14,621
+Visa booked $1.76 billion in
+legal accruals last fiscal year.
+
+102
+00:04:14,641 --> 00:04:18,941
+Strip out those litigation charges, and
+core operating margin jumps to 65.1%.
+
+103
+00:04:18,961 --> 00:04:22,221
+Better yet, Visa built a pre-IPO shield
+called the Retrospective Responsibility
+
+104
+00:04:22,241 --> 00:04:23,221
+Plan.
+
+105
+00:04:23,241 --> 00:04:24,181
+Whenever Visa funds covered U.S.
+
+106
+00:04:24,201 --> 00:04:27,661
+legal escrows, legacy banks' Class B
+shares convert into fewer Class A shares.
+
+107
+00:04:28,221 --> 00:04:29,401
+Even the legal bill circles back to banks.
+
+108
+00:04:30,968 --> 00:04:35,108
+Picture this entire business as a bright
+toll bridge stretched between your bank and
+
+109
+00:04:35,128 --> 00:04:36,128
+your favorite coffee shop.
+
+110
+00:04:36,428 --> 00:04:40,168
+On the left side sits the issuing bank,
+stacked high with borrower debt and unpaid
+
+111
+00:04:40,188 --> 00:04:40,968
+bills.
+
+112
+00:04:40,988 --> 00:04:44,148
+On the right sits the merchant, eager
+to accept whatever plastic you pull out.
+
+113
+00:04:44,468 --> 00:04:46,048
+Visa doesn't own the bank or the shop.
+
+114
+00:04:46,248 --> 00:04:47,288
+It just owns the span.
+
+115
+00:04:47,848 --> 00:04:51,608
+Whenever you tap plastic, an encrypted
+authorization packet races across that bridge
+
+116
+00:04:51,628 --> 00:04:52,628
+in milliseconds.
+
+117
+00:04:52,848 --> 00:04:56,688
+Routing one extra latte swipe costs Visa
+almost nothing in added network expense.
+
+118
+00:04:57,108 --> 00:04:59,128
+Once the fiber lines and
+fraud engines are built,
+
+119
+00:04:59,388 --> 00:05:01,428
+extra traffic drops straight
+into operating profit.
+
+120
+00:05:01,908 --> 00:05:04,628
+So you get software economics
+layered right over physical spending.
+
+121
+00:05:04,988 --> 00:05:06,768
+Still, let's keep the
+accounting completely honest.
+
+122
+00:05:07,148 --> 00:05:08,668
+Visa isn't immune to every risk.
+
+123
+00:05:08,988 --> 00:05:12,488
+Its annual filing discloses a settlement
+guarantee if a member bank fails before
+
+124
+00:05:12,508 --> 00:05:13,508
+settling card payments.
+
+125
+00:05:13,948 --> 00:05:17,308
+That daily exposure averaged
+$100.4 billion last year,
+
+126
+00:05:17,588 --> 00:05:19,528
+backed by $9.7 billion in collateral.
+
+127
+00:05:20,088 --> 00:05:21,628
+Yet historical losses have stayed minimal.
+
+128
+00:05:21,948 --> 00:05:25,028
+However, there's one steep bill Visa
+does pay to keep traffic flowing.
+
+129
+00:05:25,048 --> 00:05:28,788
+Big banks control the cards in your
+wallet, so they demand hefty volume rebates.
+
+130
+00:05:29,128 --> 00:05:33,808
+Last fiscal year, Visa deducted $18.3
+billion in client incentives straight off
+
+131
+00:05:33,828 --> 00:05:34,828
+gross revenue.
+
+132
+00:05:34,868 --> 00:05:35,868
+That's nearly 29%
+
+133
+00:05:36,008 --> 00:05:38,808
+handed back to banks and big
+merchants just to lock in volume.
+
+134
+00:05:40,401 --> 00:05:41,781
+A private toll booth this profitable
+
+135
+00:05:42,241 --> 00:05:45,001
+inevitably draws angry merchants
+and aggressive regulators.
+
+136
+00:05:45,501 --> 00:05:48,521
+Congress fired the first big shot in
+2010 through the Durbin Amendment.
+
+137
+00:05:48,901 --> 00:05:52,741
+Federal Reserve Regulation Two capped
+debit interchange for large banks at 21 cents
+
+138
+00:05:52,961 --> 00:05:54,421
+plus a tiny fraction of each purchase.
+
+139
+00:05:54,921 --> 00:05:58,541
+It also required banks to put two
+unaffiliated routing networks on every debit card.
+
+140
+00:05:58,841 --> 00:06:01,441
+Federal prosecutors argue Visa
+protected its turf anyway.
+
+141
+00:06:01,961 --> 00:06:03,321
+In September 2024, the U.S.
+
+142
+00:06:03,341 --> 00:06:07,081
+Justice Department sued Visa for allegedly
+monopolizing American debit markets.
+
+143
+00:06:07,371 --> 00:06:09,321
+The lawsuit claims Visa handles over 60%
+
+144
+00:06:09,821 --> 00:06:10,061
+of U.S.
+
+145
+00:06:10,081 --> 00:06:13,721
+debit volume and collects more than
+$7 billion in annual debit fees.
+
+146
+00:06:14,061 --> 00:06:17,621
+Prosecutors allege Visa threatened steep
+volume penalties whenever banks or tech
+
+147
+00:06:17,641 --> 00:06:19,961
+partners routed payments
+onto cheaper rival rails.
+
+148
+00:06:20,421 --> 00:06:23,801
+Visa denies wrongdoing and insists
+merchants already enjoy fierce payment
+
+149
+00:06:23,821 --> 00:06:24,721
+competition.
+
+150
+00:06:24,741 --> 00:06:27,741
+Yet a federal judge refused to
+dismiss the case in June 2025.
+
+151
+00:06:28,121 --> 00:06:31,881
+Meanwhile, merchants spent years battling
+card networks in federal court over credit
+
+152
+00:06:31,901 --> 00:06:32,741
+card rules.
+
+153
+00:06:32,761 --> 00:06:35,521
+A judge tossed out a massive
+proposed settlement as too weak.
+
+154
+00:06:35,541 --> 00:06:38,661
+Visa and Mastercard had to return with a
+revised deal that won preliminary approval
+
+155
+00:06:38,681 --> 00:06:39,681
+in 2026.
+
+156
+00:06:40,001 --> 00:06:41,581
+Why do those courtroom fights never stop?
+
+157
+00:06:41,881 --> 00:06:43,941
+Debit fees face a
+federal ceiling, yet U.S.
+
+158
+00:06:43,961 --> 00:06:47,181
+credit card interchange stays
+completely uncapped under federal law.
+
+159
+00:06:47,501 --> 00:06:49,781
+Every time you swipe a premium
+rewards card for travel points,
+
+160
+00:06:50,101 --> 00:06:51,181
+merchants still foot the bill.
+
+161
+00:06:51,581 --> 00:06:54,681
+So retailers keep pressing Congress
+and courts to pry open the toll lane.
+
+162
+00:06:56,134 --> 00:07:00,254
+Even with antitrust lawyers circling, Visa
+isn't waiting passively for basic swipe
+
+163
+00:07:00,274 --> 00:07:01,334
+assessments to shrink.
+
+164
+00:07:01,634 --> 00:07:05,334
+Check its latest revenue mix and you'll
+spot a second profit engine surging fast.
+
+165
+00:07:05,354 --> 00:07:08,094
+Value-added services,
+covering fraud scoring,
+
+166
+00:07:08,434 --> 00:07:13,174
+security tokens, and data consulting,
+jumped to $14.2 billion last year.
+
+167
+00:07:13,534 --> 00:07:15,914
+That side business now powers
+a huge slice of growth.
+
+168
+00:07:16,234 --> 00:07:19,194
+Because Visa needs so little physical
+equipment to keep global servers humming,
+
+169
+00:07:19,574 --> 00:07:21,834
+almost all of its net profit
+turns into spendable cash.
+
+170
+00:07:21,854 --> 00:07:26,594
+Last fiscal year, Visa spent just $1.7
+billion on capital expenditures while
+
+171
+00:07:26,614 --> 00:07:29,734
+generating $22.1 billion
+in free cash flow.
+
+172
+00:07:30,054 --> 00:07:34,034
+Management turned around and sent $25.6
+billion back to shareholders through
+
+173
+00:07:34,054 --> 00:07:35,054
+buybacks and dividends.
+
+174
+00:07:35,254 --> 00:07:35,934
+Pure cash.
+
+175
+00:07:35,954 --> 00:07:36,814
+Zero bloat.
+
+176
+00:07:36,834 --> 00:07:39,354
+That cash machine runs on a
+classic two-sided network lock.
+
+177
+00:07:39,734 --> 00:07:43,314
+Local shops can't reject cards carried by
+billions of shoppers without handing sales
+
+178
+00:07:43,334 --> 00:07:44,554
+straight to the store next door.
+
+179
+00:07:44,934 --> 00:07:48,154
+And banks can't abandon a network
+accepted at more than 400 million merchant
+
+180
+00:07:48,174 --> 00:07:49,174
+locations worldwide.
+
+181
+00:07:49,514 --> 00:07:50,894
+Both sides stay locked on the bridge.
+
+182
+00:07:50,914 --> 00:07:53,134
+So the next time you tap
+your Visa card for coffee,
+
+183
+00:07:53,414 --> 00:07:55,034
+skip the myth that Visa is your lender.
+
+184
+00:07:55,474 --> 00:07:58,614
+Your bank carries the debt, funds your
+points, and worries when bills go unpaid.
+
+185
+00:07:59,454 --> 00:08:01,474
+Visa just owns the digital
+turnstile in the middle.
+
+186
+00:08:01,814 --> 00:08:03,934
+It takes pennies per tap,
+holds no consumer loans,
+
+187
+00:08:04,274 --> 00:08:07,234
+and keeps over 60 cents of operating
+profit on every net dollar.

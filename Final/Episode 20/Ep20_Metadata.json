@@ -1,0 +1,117 @@
+{
+  "episode": "ep20",
+  "title": "How $2.6M in Fake Fees Froze Wells Fargo",
+  "pillar": "Company Forensics",
+  "evidenceTrack": "Track 1",
+  "ticker": "WFC",
+  "thumbnailText": "$1.95T CAP",
+  "thumbnailFile": "Final/Episode 20/Ep20_Thumb_A.png",
+  "srtEnFile": "Final/Episode 20/Ep20_Master_16x9.en.srt",
+  "description": "Why would America's third-largest bank literally turn away corporate cash for over seven years? Banks exist to pull in deposits—yet from February 2, 2018 until June 3, 2025, the Federal Reserve locked Wells Fargo (NYSE: WFC) under an unprecedented $1.95 trillion asset cap after its 'Eight Is Great' retail cross-selling quota led branch staff to open roughly 3.5 million potentially unauthorized accounts chasing just $2.6 million in initial refunded fees (later $6.1 million total; < $6M per Stanford GSB). Because every $1 of customer deposits adds $1 of cash or reserves to a bank's asset side, an asset cap is secretly a deposit cap. Audited SEC Form 10-K filings across FY2017–FY2025 reveal the compounding cost: Wells Fargo's consolidated assets shrank -1.1% from $1,951.8B (2017) to $1,929.9B (2024), while uncapped rivals ran away—JPMorgan Chase grew +58.0% ($2.53T to $4.00T, adding +$962B in deposits), Bank of America grew +43.0% ($2.28T to $3.26T), and Citigroup grew +27.7% ($1.84T to $2.35T), pushing Wells Fargo from 3rd to 4th in U.S. assets. Across those seven capped years (2018–2024), Wells Fargo's cumulative GAAP net income ($120.13B) trailed Bank of America ($186.25B) by $66.1B and JPMorgan ($292.06B) by $171.9B, even as Wells pivoted 43.3% of FY2025 revenue ($36.22B of $83.70B) into balance-sheet-light fees and cut headcount by ~58,000 roles and nearly a third of its branches. Even wilder: an October 2024 empirical study by finance professors Tianyue Ruan and Siddharth Vij found the cap forced Wells Fargo to leave a deposit gap equal to 2.2% of all U.S. bank deposits by 2021—pushing flighty uninsured corporate balances (> $250K FDIC limit) onto geographically nearby regional banks that suffered sharper outflows during the 2023 regional banking crisis. The second the Fed lifted the cap on June 3, 2025 (after 13 closed consent orders), Wells Fargo's Q3 2026 Form 10-Q shows total assets surged +$323.4B in 15 months to $2.25T, loans crossed $1.03T, and trading assets excluding derivatives hit $200.0B.\n\nDisclaimer: Forensic corporate accounting and economic incentive analysis only—never financial, investment, or legal advice.\n\nChapters:\n0:00 The Bank That Had to Reject Cash\n1:09 Goodhart's Law & The $2.6M Receipt\n2:56 Why an Asset Cap Is a Deposit Cap\n4:35 The $172B Compounding Gap & Fee Pivot\n6:28 Inside the 3D Asset-Cap Vault\n7:05 The Unintended 2023 Regional Bank Spillover\n8:29 2025-2026 Breakout & The Goodhart Verdict\n\nPrimary Audited SEC 10-K/10-Q & Regulatory Sources:\n- Wells Fargo & Company FY2025 Form 10-K (SEC EDGAR, filed Feb 24, 2026): https://www.sec.gov/Archives/edgar/data/72971/000007297126000133/0000072971-26-000133-index.html\n- Wells Fargo & Company Q3 2026 Form 10-Q (SEC EDGAR, filed Oct 28, 2026): https://www.sec.gov/Archives/edgar/data/72971/000007297126000327/0000072971-26-000327-index.html\n- Wells Fargo & Company FY2017 Form 10-K (Cap Baseline, filed Mar 1, 2018): https://www.sec.gov/Archives/edgar/data/72971/000007297118000272/0000072971-18-000272-index.html\n- JPMorgan Chase & Co. FY2025 Form 10-K & Q3 2026 Form 10-Q: https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/0001628280-26-008131-index.html\n- Bank of America Corp. FY2025 Form 10-K & Q3 2026 Form 10-Q: https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/0000070858-26-000157-index.html\n- Citigroup Inc. FY2025 Form 10-K: https://www.sec.gov/Archives/edgar/data/831001/000083100126000011/0000831001-26-000011-index.html\n- Board of Governors of the Federal Reserve System — Feb 2, 2018 Asset Cap Consent Order & June 3, 2025 Removal (FRASER): https://fraser.stlouisfed.org/title/9237/item/731631\n- Stanford Closer Look Series (Brian Tayan, 2019), The Wells Fargo Cross-Selling Scandal: https://corpgov.law.harvard.edu/2019/02/06/the-wells-fargo-cross-selling-scandal-2/\n- Tianyue Ruan & Siddharth Vij (Oct 2024), Size-Based Regulation and Bank Fragility: Evidence from the Wells Fargo Asset Cap: https://siddharthvij.com/pdf/WellsFargo.pdf\n- Fortune (Oct 9, 2025), CEO Charlie Scharf Management Estimate (~$600B foregone deposits, +$2.5B/yr compliance): https://fortune.com/article/wells-fargo-was-reeling-from-scandal-jamie-dimon-protege-charlie-scharf-bet-his-career-on-saving-the-173-year-old-bank/",
+  "tags": [
+    "Wells Fargo asset cap",
+    "Wells Fargo fake accounts",
+    "Federal Reserve asset cap",
+    "Wells Fargo vs JPMorgan",
+    "Goodhart's Law economics",
+    "2023 regional banking crisis",
+    "bank balance sheet explained",
+    "SEC 10-K forensics",
+    "Not Boring Economics",
+    "corporate finance breakdown"
+  ],
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep20Short1Vertical",
+      "role": "standalone_short",
+      "title": "Why a $1.95T Bank Had to Reject Customer Cash",
+      "description": "Because every $1 of customer deposits adds $1 of cash to a bank's asset side, the Federal Reserve's $1.95T asset cap on Wells Fargo (2018–2025) secretly acted as a deposit cap—freezing WFC at -1.1% growth while JPMorgan surged +58% to $4.00T. The second the cap lifted on June 3, 2025, Wells Fargo jumped +$323B in 15 months (SEC Form 10-K / Q3 2026 10-Q). Educational accounting forensics only, never financial advice."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep20Short2Vertical",
+      "role": "standalone_short",
+      "title": "How Punishing Wells Fargo Shook Regional Banks",
+      "description": "Finance professors Tianyue Ruan and Siddharth Vij (2024) found the Federal Reserve's $1.95T asset cap on Wells Fargo left a deposit gap equal to 2.2% of all U.S. bank deposits by 2021—pushing flighty uninsured corporate balances (> $250K FDIC limit) onto nearby regional banks that suffered sharper deposit flight when interest rates jumped in 2023. Educational economic forensics only, never financial advice."
+    }
+  ],
+  "openingArchetype": "LiveWarehouseReceiptHook",
+  "thumbnailArchetype": "SurrealMaterialTransform",
+  "durationSec": 617.51,
+  "gateReviews": {
+    "gateA": {
+      "verdict": "PASS",
+      "rounds": 1,
+      "r1Score": 91,
+      "finalScore": 91
+    },
+    "gateB": {
+      "verdict": "PASS",
+      "rounds": 2,
+      "r1Score": 78,
+      "finalScore": 95,
+      "rndVerdict": "PROMOTE",
+      "r2Model": "flash"
+    }
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v4.2",
+    "startedUtc": "2026-12-27T16:08:57Z",
+    "dispatchedUtc": "2026-12-27T17:32:17Z",
+    "completedUtc": "2026-12-27T17:56:39Z",
+    "totalCycleMinutes": 107.7,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 107.7,
+    "preProdMinutes": 83.3,
+    "cloudRenderMinutes": 14.8,
+    "proofQaMinutes": 8.3,
+    "deltaVsPrevMinutes": -27.2,
+    "tempoMedianPct": null,
+    "lufs": -14.5,
+    "truePeak": -3.8,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 2.2,
+      "sec_research": 11.2,
+      "script_vo": 16.9,
+      "broll": 0.7,
+      "tsx": 13.5,
+      "stills_qa": 38.9,
+      "qa_handoff": 8.3,
+      "cloudRender": 14.8
+    },
+    "topBottleneck": "stills_qa (38.9m across Gate B R1->R2 + batched 10-fix pass; NEW STILLS RECORD 41 stills in 35.5s & 4-still micro-delta 13.3s) & script_vo (16.9m across 9 Puck TTS calls + audio QA) — preProd cut -28.0m vs EP19; cloud_render 14.8m (885s, 14/14 green first try w/ NEW ALL-TIME RECORDS Ch05 3D 3m31s & Short2 2m24s!)",
+    "upgradeApplied": "Promoted AssetCapCeilingBoard (Gate B R2 95/100, PROMOTE) & BankCapVaultDiorama (luma 231.18-231.81, ALL-TIME 3D CLOUD RECORD 3m31s) to src/components/nbe/; added noteColor/arrowColor props to CutoutStage.tsx (EP19 lesson #1); upgraded ForensicMapCanvas.tsx w/ SAFE_9X16 pin clamping, vertical progress-bar clearance scrim, white ink arc labels & labelDy; cleared Gate A in 1 round (91/100); hoisted 3 bank cutouts to public/media/nbe/; set new stills (41 in 35.5s) & Short2 (2m24s) records"
+  },
+  "cloudRunId": "52145617831",
+  "outputs": {
+    "master16x9": {
+      "file": "Ep20_Master_16x9.mp4",
+      "durationSec": 617.51,
+      "sizeMiB": 616.75,
+      "lufs": -14.5,
+      "truePeak": -3.8,
+      "sha256": "a185def627751862ea523a9da1e280f7cac8ea55df43d8a608f1a4158a9d739c"
+    },
+    "verticals": [
+      {
+        "file": "Ep20_Short1_9x16.mp4",
+        "durationSec": 43.81,
+        "sizeMiB": 29.19,
+        "lufs": -14.5,
+        "truePeak": -4.3,
+        "sha256": "ae65d03315af4fd4ea7c4eb0e5f280088d92feaedc95de9b10b33c38c808ae09"
+      },
+      {
+        "file": "Ep20_Short2_9x16.mp4",
+        "durationSec": 43.11,
+        "sizeMiB": 32.17,
+        "lufs": -14.4,
+        "truePeak": -4.2,
+        "sha256": "79ef54f14917161d3c0ad1d1192c475687b5e54adf5990c3228ecc259531726e"
+      }
+    ]
+  }
+}

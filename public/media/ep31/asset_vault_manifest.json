@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep31",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep31",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep31",
+  "assetName": "ep31_assets_vault.tar.gz",
+  "archiveBytes": 19117356,
+  "archiveSha256": "07f74b9b5c0d3cba0246c74ab15ca7e953ac16387390c15531f60d4dc922e80c",
+  "rawTotalBytes": 20972760,
+  "fileCount": 12,
+  "archivedUtc": "2026-12-31T03:36:17Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep31 --scope all",
+  "files": [
+    {
+      "path": "public/audio/ep31/full/ep31_ch01_vo.mp3",
+      "bytes": 2214956,
+      "sha256": "a6d4c7850511867b8ed48cddd73ed6b3967029cb30891105f38b397d2ed1e350"
+    },
+    {
+      "path": "public/audio/ep31/full/ep31_ch02_vo.mp3",
+      "bytes": 2316332,
+      "sha256": "0905104fa42eda9c306d019008bd81f7357b75bb60b5c3c9d2c5e5c9b3715ca8"
+    },
+    {
+      "path": "public/audio/ep31/full/ep31_ch03_vo.mp3",
+      "bytes": 2314796,
+      "sha256": "b2ef4385e39f38c6863ea4f3ed0ed4ddee0d429d6b5904700447f162f36135b4"
+    },
+    {
+      "path": "public/audio/ep31/full/ep31_ch04_vo.mp3",
+      "bytes": 2276396,
+      "sha256": "816713090bd0f4e3073bfc2be30639705a485bc0e82640cd72838d3bb37d09f3"
+    },
+    {
+      "path": "public/audio/ep31/full/ep31_ch05_vo.mp3",
+      "bytes": 2026028,
+      "sha256": "95a8eb4bd927672b8e4e88fc7a2e0abd0076935c2813003c1014f10a9cba7551"
+    },
+    {
+      "path": "public/audio/ep31/full/ep31_ch06_vo.mp3",
+      "bytes": 2456108,
+      "sha256": "bb4ce48855bdfd5d9ced27809f42a8fc5eeaeb9c6e26deb4344e0d9e9cbe0d85"
+    },
+    {
+      "path": "public/audio/ep31/full/ep31_ch07_vo.mp3",
+      "bytes": 2374700,
+      "sha256": "c2824545a51ff933c00f6ca44ee88f9e40682501ad0f5e7e3d1afbf5440e1bd3"
+    },
+    {
+      "path": "public/audio/ep31/vertical/ep31_short1_vo.mp3",
+      "bytes": 1414700,
+      "sha256": "2564c8cc8553754c0447a6c4afc0e95f3d4c7174327c6e7a28d96f231926a3f4"
+    },
+    {
+      "path": "public/audio/ep31/vertical/ep31_short2_vo.mp3",
+      "bytes": 1653548,
+      "sha256": "f10e54aa7a6d08959714e1027b0a919a8fe44da3c3989a2531324b2574da292a"
+    },
+    {
+      "path": "public/media/ep31/Ep31_Thumb_A.png",
+      "bytes": 1204250,
+      "sha256": "b64652f773df6af4c42ed611c5d15f259a372f4be0360ef77d6f9469a946a11f"
+    },
+    {
+      "path": "public/media/ep31/cocktail_glass_cutout.png",
+      "bytes": 532028,
+      "sha256": "d848d2f62fe5a20b00f14671291f9aea3ac944693b652668e4eb365345fe6c12"
+    },
+    {
+      "path": "public/media/ep31/liquor_bottle_cutout.png",
+      "bytes": 188918,
+      "sha256": "e478f157f2a236826e5039d9025db7e5005849431af27971048eeb3a9a12ec61"
+    }
+  ]
+}

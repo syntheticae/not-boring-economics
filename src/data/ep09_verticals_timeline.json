@@ -1,0 +1,1984 @@
+{
+  "episode": "ep09",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "verticals": [
+    {
+      "id": "teaser1",
+      "compId": "Ep09Teaser1Vertical",
+      "title": "Adam Smith Becomes Amazon's CEO. Does He Break It Up?",
+      "voSrc": "audio/ep09/vertical/ep09_teaser1_vo.mp3",
+      "bgmSrc": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "voDurationSec": 32.068,
+      "durationFrames": 993,
+      "durationSec": 33.1,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.0,
+      "maxBeatSec": 10.4,
+      "beats": [
+        {
+          "id": "b01_hook_myth",
+          "role": "hook_myth",
+          "startFrame": 0,
+          "endFrame": 271,
+          "durationFrames": 271,
+          "subBeats": [
+            {
+              "id": "b01_hook_myth_s01",
+              "startFrame": 0,
+              "durationFrames": 90
+            },
+            {
+              "id": "b01_hook_myth_s02",
+              "startFrame": 90,
+              "durationFrames": 91
+            },
+            {
+              "id": "b01_hook_myth_s03",
+              "startFrame": 181,
+              "durationFrames": 90
+            }
+          ]
+        },
+        {
+          "id": "b02_doctrine_split",
+          "role": "doctrine_split",
+          "startFrame": 271,
+          "endFrame": 557,
+          "durationFrames": 286,
+          "subBeats": [
+            {
+              "id": "b02_doctrine_split_s01",
+              "startFrame": 0,
+              "durationFrames": 109
+            },
+            {
+              "id": "b02_doctrine_split_s02",
+              "startFrame": 109,
+              "durationFrames": 82
+            },
+            {
+              "id": "b02_doctrine_split_s03",
+              "startFrame": 191,
+              "durationFrames": 95
+            }
+          ]
+        },
+        {
+          "id": "b03_red_flag",
+          "role": "red_flag",
+          "startFrame": 557,
+          "endFrame": 869,
+          "durationFrames": 312,
+          "subBeats": [
+            {
+              "id": "b03_red_flag_s01",
+              "startFrame": 0,
+              "durationFrames": 78
+            },
+            {
+              "id": "b03_red_flag_s02",
+              "startFrame": 78,
+              "durationFrames": 78
+            },
+            {
+              "id": "b03_red_flag_s03",
+              "startFrame": 156,
+              "durationFrames": 78
+            },
+            {
+              "id": "b03_red_flag_s04",
+              "startFrame": 234,
+              "durationFrames": 78
+            }
+          ]
+        },
+        {
+          "id": "b04_cta",
+          "role": "cta",
+          "startFrame": 869,
+          "endFrame": 993,
+          "durationFrames": 124,
+          "subBeats": [
+            {
+              "id": "b04_cta_s01",
+              "startFrame": 0,
+              "durationFrames": 124
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Everyone",
+          "startSec": 0.0,
+          "endSec": 0.24
+        },
+        {
+          "word": "assumes",
+          "startSec": 0.24,
+          "endSec": 0.4
+        },
+        {
+          "word": "Adam",
+          "startSec": 0.4,
+          "endSec": 0.76
+        },
+        {
+          "word": "Smith",
+          "startSec": 0.76,
+          "endSec": 1.02
+        },
+        {
+          "word": "would",
+          "startSec": 1.02,
+          "endSec": 1.18
+        },
+        {
+          "word": "applaud",
+          "startSec": 1.18,
+          "endSec": 1.48
+        },
+        {
+          "word": "Amazon",
+          "startSec": 1.48,
+          "endSec": 1.92
+        },
+        {
+          "word": "\u2014",
+          "startSec": 1.92,
+          "endSec": 2.4
+        },
+        {
+          "word": "yet",
+          "startSec": 2.4,
+          "endSec": 2.54
+        },
+        {
+          "word": "his",
+          "startSec": 2.54,
+          "endSec": 2.8
+        },
+        {
+          "word": "seventeen",
+          "startSec": 2.8,
+          "endSec": 3.151
+        },
+        {
+          "word": "seventy-six",
+          "startSec": 3.151,
+          "endSec": 3.54
+        },
+        {
+          "word": "book",
+          "startSec": 3.54,
+          "endSec": 3.96
+        },
+        {
+          "word": "mentions",
+          "startSec": 3.96,
+          "endSec": 4.26
+        },
+        {
+          "word": "the",
+          "startSec": 4.26,
+          "endSec": 4.46
+        },
+        {
+          "word": "invisible",
+          "startSec": 4.46,
+          "endSec": 4.8
+        },
+        {
+          "word": "hand",
+          "startSec": 4.8,
+          "endSec": 5.1
+        },
+        {
+          "word": "just",
+          "startSec": 5.1,
+          "endSec": 5.38
+        },
+        {
+          "word": "three",
+          "startSec": 5.38,
+          "endSec": 5.74
+        },
+        {
+          "word": "times",
+          "startSec": 5.74,
+          "endSec": 6.16
+        },
+        {
+          "word": "and",
+          "startSec": 6.16,
+          "endSec": 6.54
+        },
+        {
+          "word": "attacks",
+          "startSec": 6.54,
+          "endSec": 6.78
+        },
+        {
+          "word": "monopoly",
+          "startSec": 6.78,
+          "endSec": 7.32
+        },
+        {
+          "word": "over",
+          "startSec": 7.32,
+          "endSec": 7.62
+        },
+        {
+          "word": "one",
+          "startSec": 7.62,
+          "endSec": 7.68
+        },
+        {
+          "word": "hundred",
+          "startSec": 7.68,
+          "endSec": 7.82
+        },
+        {
+          "word": "fifty",
+          "startSec": 7.82,
+          "endSec": 7.92
+        },
+        {
+          "word": "times.",
+          "startSec": 7.92,
+          "endSec": 8.8
+        },
+        {
+          "word": "Drop",
+          "startSec": 9.02,
+          "endSec": 9.22
+        },
+        {
+          "word": "him",
+          "startSec": 9.22,
+          "endSec": 9.36
+        },
+        {
+          "word": "in",
+          "startSec": 9.36,
+          "endSec": 9.444
+        },
+        {
+          "word": "Amazon's",
+          "startSec": 9.444,
+          "endSec": 9.74
+        },
+        {
+          "word": "CEO",
+          "startSec": 9.74,
+          "endSec": 9.98
+        },
+        {
+          "word": "chair",
+          "startSec": 9.98,
+          "endSec": 10.4
+        },
+        {
+          "word": "with",
+          "startSec": 10.4,
+          "endSec": 10.56
+        },
+        {
+          "word": "the",
+          "startSec": 10.56,
+          "endSec": 10.66
+        },
+        {
+          "word": "audited",
+          "startSec": 10.66,
+          "endSec": 11.04
+        },
+        {
+          "word": "twenty",
+          "startSec": 11.04,
+          "endSec": 11.197
+        },
+        {
+          "word": "twenty-five",
+          "startSec": 11.197,
+          "endSec": 11.46
+        },
+        {
+          "word": "Form",
+          "startSec": 11.46,
+          "endSec": 11.5
+        },
+        {
+          "word": "ten-K.",
+          "startSec": 11.5,
+          "endSec": 12.68
+        },
+        {
+          "word": "He",
+          "startSec": 12.68,
+          "endSec": 12.78
+        },
+        {
+          "word": "would",
+          "startSec": 12.78,
+          "endSec": 12.84
+        },
+        {
+          "word": "actually",
+          "startSec": 12.84,
+          "endSec": 13.04
+        },
+        {
+          "word": "keep",
+          "startSec": 13.04,
+          "endSec": 13.3
+        },
+        {
+          "word": "the",
+          "startSec": 13.3,
+          "endSec": 13.48
+        },
+        {
+          "word": "two-hundred-twelve-billion-dollar",
+          "startSec": 13.48,
+          "endSec": 14.52
+        },
+        {
+          "word": "logistics",
+          "startSec": 14.52,
+          "endSec": 15.04
+        },
+        {
+          "word": "pin",
+          "startSec": 15.04,
+          "endSec": 15.32
+        },
+        {
+          "word": "factory",
+          "startSec": 15.32,
+          "endSec": 15.64
+        },
+        {
+          "word": "and",
+          "startSec": 15.64,
+          "endSec": 16.06
+        },
+        {
+          "word": "AWS",
+          "startSec": 16.06,
+          "endSec": 16.46
+        },
+        {
+          "word": "cloud",
+          "startSec": 16.46,
+          "endSec": 16.84
+        },
+        {
+          "word": "canal",
+          "startSec": 16.84,
+          "endSec": 17.08
+        },
+        {
+          "word": "intact",
+          "startSec": 17.08,
+          "endSec": 17.4
+        },
+        {
+          "word": "for",
+          "startSec": 17.4,
+          "endSec": 17.74
+        },
+        {
+          "word": "consumers.",
+          "startSec": 17.74,
+          "endSec": 18.02
+        },
+        {
+          "word": "Where",
+          "startSec": 18.58,
+          "endSec": 18.62
+        },
+        {
+          "word": "does",
+          "startSec": 18.6,
+          "endSec": 18.72
+        },
+        {
+          "word": "he",
+          "startSec": 18.72,
+          "endSec": 18.78
+        },
+        {
+          "word": "swing",
+          "startSec": 18.78,
+          "endSec": 18.9
+        },
+        {
+          "word": "the",
+          "startSec": 18.9,
+          "endSec": 19.06
+        },
+        {
+          "word": "knife?",
+          "startSec": 19.06,
+          "endSec": 19.16
+        },
+        {
+          "word": "Amazon",
+          "startSec": 19.74,
+          "endSec": 19.78
+        },
+        {
+          "word": "collects",
+          "startSec": 19.74,
+          "endSec": 19.98
+        },
+        {
+          "word": "two",
+          "startSec": 19.98,
+          "endSec": 20.117
+        },
+        {
+          "word": "hundred",
+          "startSec": 20.117,
+          "endSec": 20.436
+        },
+        {
+          "word": "forty",
+          "startSec": 20.436,
+          "endSec": 20.664
+        },
+        {
+          "word": "point",
+          "startSec": 20.664,
+          "endSec": 20.892
+        },
+        {
+          "word": "eight",
+          "startSec": 20.892,
+          "endSec": 21.12
+        },
+        {
+          "word": "billion",
+          "startSec": 21.12,
+          "endSec": 21.46
+        },
+        {
+          "word": "dollars",
+          "startSec": 21.46,
+          "endSec": 21.62
+        },
+        {
+          "word": "in",
+          "startSec": 21.46,
+          "endSec": 21.96
+        },
+        {
+          "word": "third-party",
+          "startSec": 21.96,
+          "endSec": 22.34
+        },
+        {
+          "word": "seller",
+          "startSec": 22.34,
+          "endSec": 22.56
+        },
+        {
+          "word": "fees",
+          "startSec": 22.56,
+          "endSec": 22.82
+        },
+        {
+          "word": "and",
+          "startSec": 22.82,
+          "endSec": 23.02
+        },
+        {
+          "word": "ads",
+          "startSec": 23.02,
+          "endSec": 23.24
+        },
+        {
+          "word": "while",
+          "startSec": 23.24,
+          "endSec": 23.66
+        },
+        {
+          "word": "simultaneously",
+          "startSec": 23.66,
+          "endSec": 24.2
+        },
+        {
+          "word": "competing",
+          "startSec": 24.2,
+          "endSec": 24.8
+        },
+        {
+          "word": "with",
+          "startSec": 24.8,
+          "endSec": 25.2
+        },
+        {
+          "word": "two",
+          "startSec": 25.2,
+          "endSec": 25.23
+        },
+        {
+          "word": "hundred",
+          "startSec": 25.228,
+          "endSec": 25.295
+        },
+        {
+          "word": "sixty-nine",
+          "startSec": 25.295,
+          "endSec": 25.38
+        },
+        {
+          "word": "billion",
+          "startSec": 25.38,
+          "endSec": 26.22
+        },
+        {
+          "word": "of",
+          "startSec": 26.22,
+          "endSec": 26.48
+        },
+        {
+          "word": "its",
+          "startSec": 26.48,
+          "endSec": 26.58
+        },
+        {
+          "word": "own",
+          "startSec": 26.58,
+          "endSec": 26.78
+        },
+        {
+          "word": "retail",
+          "startSec": 26.78,
+          "endSec": 27.04
+        },
+        {
+          "word": "goods",
+          "startSec": 27.04,
+          "endSec": 27.44
+        },
+        {
+          "word": "inside",
+          "startSec": 27.44,
+          "endSec": 27.8
+        },
+        {
+          "word": "the",
+          "startSec": 27.8,
+          "endSec": 28.24
+        },
+        {
+          "word": "arena",
+          "startSec": 28.24,
+          "endSec": 28.36
+        },
+        {
+          "word": "it",
+          "startSec": 28.36,
+          "endSec": 28.68
+        },
+        {
+          "word": "rules.",
+          "startSec": 28.68,
+          "endSec": 28.96
+        },
+        {
+          "word": "Tap",
+          "startSec": 28.96,
+          "endSec": 29.48
+        },
+        {
+          "word": "Related",
+          "startSec": 29.48,
+          "endSec": 29.64
+        },
+        {
+          "word": "Video",
+          "startSec": 29.64,
+          "endSec": 29.98
+        },
+        {
+          "word": "for",
+          "startSec": 29.98,
+          "endSec": 30.18
+        },
+        {
+          "word": "Adam",
+          "startSec": 30.18,
+          "endSec": 30.4
+        },
+        {
+          "word": "Smith's",
+          "startSec": 30.4,
+          "endSec": 30.78
+        },
+        {
+          "word": "full",
+          "startSec": 30.78,
+          "endSec": 31.02
+        },
+        {
+          "word": "surgical",
+          "startSec": 31.02,
+          "endSec": 31.4
+        },
+        {
+          "word": "verdict.",
+          "startSec": 31.4,
+          "endSec": 31.7
+        }
+      ]
+    },
+    {
+      "id": "short1",
+      "compId": "Ep09Short1Vertical",
+      "title": "The 1776 Quote That Predicted Big Tech",
+      "voSrc": "audio/ep09/vertical/ep09_short1_vo.mp3",
+      "bgmSrc": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "voDurationSec": 32.838,
+      "durationFrames": 1016,
+      "durationSec": 33.867,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.2,
+      "maxBeatSec": 12.23,
+      "beats": [
+        {
+          "id": "b01_hook_quote",
+          "role": "hook_quote",
+          "startFrame": 0,
+          "endFrame": 274,
+          "durationFrames": 274,
+          "subBeats": [
+            {
+              "id": "b01_hook_quote_s01",
+              "startFrame": 0,
+              "durationFrames": 91
+            },
+            {
+              "id": "b01_hook_quote_s02",
+              "startFrame": 91,
+              "durationFrames": 92
+            },
+            {
+              "id": "b01_hook_quote_s03",
+              "startFrame": 183,
+              "durationFrames": 91
+            }
+          ]
+        },
+        {
+          "id": "b02_eic_to_amzn",
+          "role": "eic_to_amzn",
+          "startFrame": 274,
+          "endFrame": 517,
+          "durationFrames": 243,
+          "subBeats": [
+            {
+              "id": "b02_eic_to_amzn_s01",
+              "startFrame": 0,
+              "durationFrames": 81
+            },
+            {
+              "id": "b02_eic_to_amzn_s02",
+              "startFrame": 81,
+              "durationFrames": 79
+            },
+            {
+              "id": "b02_eic_to_amzn_s03",
+              "startFrame": 160,
+              "durationFrames": 83
+            }
+          ]
+        },
+        {
+          "id": "b03_toll_diorama",
+          "role": "toll_diorama",
+          "startFrame": 517,
+          "endFrame": 884,
+          "durationFrames": 367,
+          "subBeats": [
+            {
+              "id": "b03_toll_diorama_s01",
+              "startFrame": 0,
+              "durationFrames": 92
+            },
+            {
+              "id": "b03_toll_diorama_s02",
+              "startFrame": 92,
+              "durationFrames": 116
+            },
+            {
+              "id": "b03_toll_diorama_s03",
+              "startFrame": 208,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_toll_diorama_s04",
+              "startFrame": 283,
+              "durationFrames": 84
+            }
+          ]
+        },
+        {
+          "id": "b04_close_note",
+          "role": "close_note",
+          "startFrame": 884,
+          "endFrame": 1016,
+          "durationFrames": 132,
+          "subBeats": [
+            {
+              "id": "b04_close_note_s01",
+              "startFrame": 0,
+              "durationFrames": 132
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Two",
+          "startSec": 0.0,
+          "endSec": 0.04
+        },
+        {
+          "word": "hundred",
+          "startSec": 0.04,
+          "endSec": 0.133
+        },
+        {
+          "word": "fifty",
+          "startSec": 0.133,
+          "endSec": 0.2
+        },
+        {
+          "word": "years",
+          "startSec": 0.2,
+          "endSec": 0.96
+        },
+        {
+          "word": "before",
+          "startSec": 0.96,
+          "endSec": 1.22
+        },
+        {
+          "word": "Big",
+          "startSec": 1.22,
+          "endSec": 1.4
+        },
+        {
+          "word": "Tech,",
+          "startSec": 1.4,
+          "endSec": 1.6
+        },
+        {
+          "word": "Adam",
+          "startSec": 1.88,
+          "endSec": 2.02
+        },
+        {
+          "word": "Smith",
+          "startSec": 2.02,
+          "endSec": 2.24
+        },
+        {
+          "word": "wrote",
+          "startSec": 2.24,
+          "endSec": 2.42
+        },
+        {
+          "word": "one",
+          "startSec": 2.42,
+          "endSec": 2.72
+        },
+        {
+          "word": "sentence",
+          "startSec": 2.72,
+          "endSec": 2.98
+        },
+        {
+          "word": "that",
+          "startSec": 2.98,
+          "endSec": 3.2
+        },
+        {
+          "word": "explains",
+          "startSec": 3.2,
+          "endSec": 3.46
+        },
+        {
+          "word": "modern",
+          "startSec": 3.46,
+          "endSec": 3.82
+        },
+        {
+          "word": "platform",
+          "startSec": 3.82,
+          "endSec": 4.26
+        },
+        {
+          "word": "monopolies:",
+          "startSec": 4.26,
+          "endSec": 5.0
+        },
+        {
+          "word": "No",
+          "startSec": 5.3,
+          "endSec": 5.38
+        },
+        {
+          "word": "two",
+          "startSec": 5.38,
+          "endSec": 5.66
+        },
+        {
+          "word": "characters",
+          "startSec": 5.66,
+          "endSec": 6.04
+        },
+        {
+          "word": "seem",
+          "startSec": 6.04,
+          "endSec": 6.42
+        },
+        {
+          "word": "more",
+          "startSec": 6.42,
+          "endSec": 6.64
+        },
+        {
+          "word": "inconsistent",
+          "startSec": 6.64,
+          "endSec": 6.9
+        },
+        {
+          "word": "than",
+          "startSec": 6.9,
+          "endSec": 7.4
+        },
+        {
+          "word": "those",
+          "startSec": 7.4,
+          "endSec": 7.56
+        },
+        {
+          "word": "of",
+          "startSec": 7.56,
+          "endSec": 7.72
+        },
+        {
+          "word": "trader",
+          "startSec": 7.72,
+          "endSec": 7.96
+        },
+        {
+          "word": "and",
+          "startSec": 7.96,
+          "endSec": 8.38
+        },
+        {
+          "word": "sovereign.",
+          "startSec": 8.38,
+          "endSec": 8.7
+        },
+        {
+          "word": "In",
+          "startSec": 9.12,
+          "endSec": 9.18
+        },
+        {
+          "word": "seventeen",
+          "startSec": 9.18,
+          "endSec": 9.63
+        },
+        {
+          "word": "seventy-six,",
+          "startSec": 9.63,
+          "endSec": 10.24
+        },
+        {
+          "word": "he",
+          "startSec": 10.24,
+          "endSec": 10.32
+        },
+        {
+          "word": "was",
+          "startSec": 10.32,
+          "endSec": 10.42
+        },
+        {
+          "word": "blasting",
+          "startSec": 10.42,
+          "endSec": 10.84
+        },
+        {
+          "word": "the",
+          "startSec": 10.84,
+          "endSec": 11.14
+        },
+        {
+          "word": "East",
+          "startSec": 11.14,
+          "endSec": 11.3
+        },
+        {
+          "word": "India",
+          "startSec": 11.3,
+          "endSec": 11.52
+        },
+        {
+          "word": "Company",
+          "startSec": 11.52,
+          "endSec": 11.78
+        },
+        {
+          "word": "for",
+          "startSec": 11.78,
+          "endSec": 12.0
+        },
+        {
+          "word": "acting",
+          "startSec": 12.0,
+          "endSec": 12.2
+        },
+        {
+          "word": "as",
+          "startSec": 12.2,
+          "endSec": 12.42
+        },
+        {
+          "word": "both",
+          "startSec": 12.42,
+          "endSec": 12.56
+        },
+        {
+          "word": "government",
+          "startSec": 12.56,
+          "endSec": 12.88
+        },
+        {
+          "word": "umpire",
+          "startSec": 12.88,
+          "endSec": 13.36
+        },
+        {
+          "word": "and",
+          "startSec": 13.36,
+          "endSec": 13.8
+        },
+        {
+          "word": "competing",
+          "startSec": 13.8,
+          "endSec": 14.14
+        },
+        {
+          "word": "merchant.",
+          "startSec": 14.14,
+          "endSec": 14.46
+        },
+        {
+          "word": "Now",
+          "startSec": 15.16,
+          "endSec": 15.2
+        },
+        {
+          "word": "check",
+          "startSec": 15.18,
+          "endSec": 15.32
+        },
+        {
+          "word": "Amazon's",
+          "startSec": 15.32,
+          "endSec": 15.84
+        },
+        {
+          "word": "audited",
+          "startSec": 15.84,
+          "endSec": 16.16
+        },
+        {
+          "word": "Form",
+          "startSec": 16.16,
+          "endSec": 16.42
+        },
+        {
+          "word": "ten-K.",
+          "startSec": 16.42,
+          "endSec": 17.24
+        },
+        {
+          "word": "Independent",
+          "startSec": 17.24,
+          "endSec": 17.32
+        },
+        {
+          "word": "merchants",
+          "startSec": 17.32,
+          "endSec": 17.74
+        },
+        {
+          "word": "supply",
+          "startSec": 17.74,
+          "endSec": 18.0
+        },
+        {
+          "word": "sixty-one",
+          "startSec": 18.0,
+          "endSec": 18.523
+        },
+        {
+          "word": "percent",
+          "startSec": 18.523,
+          "endSec": 18.98
+        },
+        {
+          "word": "of",
+          "startSec": 18.98,
+          "endSec": 19.1
+        },
+        {
+          "word": "paid",
+          "startSec": 19.1,
+          "endSec": 19.26
+        },
+        {
+          "word": "units",
+          "startSec": 19.26,
+          "endSec": 19.54
+        },
+        {
+          "word": "and",
+          "startSec": 19.54,
+          "endSec": 19.76
+        },
+        {
+          "word": "pay",
+          "startSec": 19.76,
+          "endSec": 19.92
+        },
+        {
+          "word": "Amazon",
+          "startSec": 19.92,
+          "endSec": 20.2
+        },
+        {
+          "word": "two",
+          "startSec": 20.2,
+          "endSec": 20.358
+        },
+        {
+          "word": "hundred",
+          "startSec": 20.358,
+          "endSec": 20.728
+        },
+        {
+          "word": "forty",
+          "startSec": 20.728,
+          "endSec": 20.992
+        },
+        {
+          "word": "point",
+          "startSec": 20.992,
+          "endSec": 21.256
+        },
+        {
+          "word": "eight",
+          "startSec": 21.256,
+          "endSec": 21.52
+        },
+        {
+          "word": "billion",
+          "startSec": 21.52,
+          "endSec": 21.86
+        },
+        {
+          "word": "dollars",
+          "startSec": 21.86,
+          "endSec": 22.3
+        },
+        {
+          "word": "a",
+          "startSec": 22.3,
+          "endSec": 22.44
+        },
+        {
+          "word": "year",
+          "startSec": 22.44,
+          "endSec": 22.62
+        },
+        {
+          "word": "in",
+          "startSec": 22.62,
+          "endSec": 22.8
+        },
+        {
+          "word": "seller",
+          "startSec": 22.8,
+          "endSec": 23.0
+        },
+        {
+          "word": "fees",
+          "startSec": 23.0,
+          "endSec": 23.28
+        },
+        {
+          "word": "and",
+          "startSec": 23.28,
+          "endSec": 23.48
+        },
+        {
+          "word": "ads",
+          "startSec": 23.48,
+          "endSec": 23.7
+        },
+        {
+          "word": "\u2014",
+          "startSec": 23.7,
+          "endSec": 24.18
+        },
+        {
+          "word": "while",
+          "startSec": 24.18,
+          "endSec": 24.24
+        },
+        {
+          "word": "Amazon",
+          "startSec": 24.24,
+          "endSec": 24.5
+        },
+        {
+          "word": "runs",
+          "startSec": 24.5,
+          "endSec": 24.74
+        },
+        {
+          "word": "a",
+          "startSec": 24.74,
+          "endSec": 24.9
+        },
+        {
+          "word": "two-hundred-sixty-nine-billion-dollar",
+          "startSec": 24.9,
+          "endSec": 26.363
+        },
+        {
+          "word": "first-party",
+          "startSec": 26.363,
+          "endSec": 26.82
+        },
+        {
+          "word": "store",
+          "startSec": 26.82,
+          "endSec": 27.04
+        },
+        {
+          "word": "right",
+          "startSec": 27.04,
+          "endSec": 27.28
+        },
+        {
+          "word": "beside",
+          "startSec": 27.28,
+          "endSec": 27.64
+        },
+        {
+          "word": "them",
+          "startSec": 27.64,
+          "endSec": 27.8
+        },
+        {
+          "word": "and",
+          "startSec": 27.8,
+          "endSec": 28.2
+        },
+        {
+          "word": "writes",
+          "startSec": 28.2,
+          "endSec": 28.4
+        },
+        {
+          "word": "the",
+          "startSec": 28.4,
+          "endSec": 28.6
+        },
+        {
+          "word": "search",
+          "startSec": 28.6,
+          "endSec": 28.8
+        },
+        {
+          "word": "and",
+          "startSec": 28.8,
+          "endSec": 29.02
+        },
+        {
+          "word": "Prime",
+          "startSec": 29.02,
+          "endSec": 29.16
+        },
+        {
+          "word": "rules.",
+          "startSec": 29.16,
+          "endSec": 29.48
+        },
+        {
+          "word": "Never",
+          "startSec": 29.48,
+          "endSec": 30.0
+        },
+        {
+          "word": "let",
+          "startSec": 30.0,
+          "endSec": 30.18
+        },
+        {
+          "word": "the",
+          "startSec": 30.18,
+          "endSec": 30.28
+        },
+        {
+          "word": "umpire",
+          "startSec": 30.28,
+          "endSec": 30.52
+        },
+        {
+          "word": "play",
+          "startSec": 30.52,
+          "endSec": 30.76
+        },
+        {
+          "word": "in",
+          "startSec": 30.76,
+          "endSec": 30.88
+        },
+        {
+          "word": "the",
+          "startSec": 30.88,
+          "endSec": 31.0
+        },
+        {
+          "word": "match.",
+          "startSec": 31.0,
+          "endSec": 31.2
+        },
+        {
+          "word": "Follow",
+          "startSec": 31.64,
+          "endSec": 31.68
+        },
+        {
+          "word": "for",
+          "startSec": 31.64,
+          "endSec": 31.82
+        },
+        {
+          "word": "real",
+          "startSec": 31.82,
+          "endSec": 31.98
+        },
+        {
+          "word": "economics.",
+          "startSec": 31.98,
+          "endSec": 32.26
+        }
+      ]
+    },
+    {
+      "id": "short2",
+      "compId": "Ep09Short2Vertical",
+      "title": "Why Adam Smith Would Save AWS",
+      "voSrc": "audio/ep09/vertical/ep09_short2_vo.mp3",
+      "bgmSrc": "audio/nbe_grooves/bgm_groove_float.mp3",
+      "voDurationSec": 34.857,
+      "durationFrames": 1076,
+      "durationSec": 35.867,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.22,
+      "maxBeatSec": 12.9,
+      "beats": [
+        {
+          "id": "b01_hook_canal",
+          "role": "hook_canal",
+          "startFrame": 0,
+          "endFrame": 209,
+          "durationFrames": 209,
+          "subBeats": [
+            {
+              "id": "b01_hook_canal_s01",
+              "startFrame": 0,
+              "durationFrames": 79
+            },
+            {
+              "id": "b01_hook_canal_s02",
+              "startFrame": 79,
+              "durationFrames": 130
+            }
+          ]
+        },
+        {
+          "id": "b02_four_rules",
+          "role": "four_rules",
+          "startFrame": 209,
+          "endFrame": 494,
+          "durationFrames": 285,
+          "subBeats": [
+            {
+              "id": "b02_four_rules_s01",
+              "startFrame": 0,
+              "durationFrames": 99
+            },
+            {
+              "id": "b02_four_rules_s02",
+              "startFrame": 99,
+              "durationFrames": 86
+            },
+            {
+              "id": "b02_four_rules_s03",
+              "startFrame": 185,
+              "durationFrames": 100
+            }
+          ]
+        },
+        {
+          "id": "b03_aws_numbers",
+          "role": "aws_numbers",
+          "startFrame": 494,
+          "endFrame": 881,
+          "durationFrames": 387,
+          "subBeats": [
+            {
+              "id": "b03_aws_numbers_s01",
+              "startFrame": 0,
+              "durationFrames": 77
+            },
+            {
+              "id": "b03_aws_numbers_s02",
+              "startFrame": 77,
+              "durationFrames": 78
+            },
+            {
+              "id": "b03_aws_numbers_s03",
+              "startFrame": 155,
+              "durationFrames": 77
+            },
+            {
+              "id": "b03_aws_numbers_s04",
+              "startFrame": 232,
+              "durationFrames": 79
+            },
+            {
+              "id": "b03_aws_numbers_s05",
+              "startFrame": 311,
+              "durationFrames": 76
+            }
+          ]
+        },
+        {
+          "id": "b04_kicker",
+          "role": "kicker",
+          "startFrame": 881,
+          "endFrame": 1076,
+          "durationFrames": 195,
+          "subBeats": [
+            {
+              "id": "b04_kicker_s01",
+              "startFrame": 0,
+              "durationFrames": 105
+            },
+            {
+              "id": "b04_kicker_s02",
+              "startFrame": 105,
+              "durationFrames": 90
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Most",
+          "startSec": 0.0,
+          "endSec": 0.12
+        },
+        {
+          "word": "people",
+          "startSec": 0.12,
+          "endSec": 0.26
+        },
+        {
+          "word": "think",
+          "startSec": 0.26,
+          "endSec": 0.44
+        },
+        {
+          "word": "Adam",
+          "startSec": 0.44,
+          "endSec": 0.66
+        },
+        {
+          "word": "Smith",
+          "startSec": 0.66,
+          "endSec": 0.88
+        },
+        {
+          "word": "hated",
+          "startSec": 0.88,
+          "endSec": 1.22
+        },
+        {
+          "word": "every",
+          "startSec": 1.22,
+          "endSec": 1.66
+        },
+        {
+          "word": "giant",
+          "startSec": 1.66,
+          "endSec": 1.9
+        },
+        {
+          "word": "corporation",
+          "startSec": 1.9,
+          "endSec": 2.18
+        },
+        {
+          "word": "\u2014",
+          "startSec": 2.18,
+          "endSec": 2.64
+        },
+        {
+          "word": "yet",
+          "startSec": 2.64,
+          "endSec": 2.74
+        },
+        {
+          "word": "he",
+          "startSec": 2.74,
+          "endSec": 2.88
+        },
+        {
+          "word": "wrote",
+          "startSec": 2.88,
+          "endSec": 3.0
+        },
+        {
+          "word": "an",
+          "startSec": 3.0,
+          "endSec": 3.16
+        },
+        {
+          "word": "exact",
+          "startSec": 3.16,
+          "endSec": 3.4
+        },
+        {
+          "word": "exception",
+          "startSec": 3.4,
+          "endSec": 3.92
+        },
+        {
+          "word": "that",
+          "startSec": 3.92,
+          "endSec": 4.08
+        },
+        {
+          "word": "explains",
+          "startSec": 4.08,
+          "endSec": 4.28
+        },
+        {
+          "word": "why",
+          "startSec": 4.28,
+          "endSec": 4.62
+        },
+        {
+          "word": "he",
+          "startSec": 4.62,
+          "endSec": 4.84
+        },
+        {
+          "word": "would",
+          "startSec": 4.84,
+          "endSec": 4.92
+        },
+        {
+          "word": "actually",
+          "startSec": 4.92,
+          "endSec": 5.2
+        },
+        {
+          "word": "save",
+          "startSec": 5.2,
+          "endSec": 5.66
+        },
+        {
+          "word": "Amazon",
+          "startSec": 5.66,
+          "endSec": 6.06
+        },
+        {
+          "word": "Web",
+          "startSec": 6.06,
+          "endSec": 6.3
+        },
+        {
+          "word": "Services.",
+          "startSec": 6.3,
+          "endSec": 6.6
+        },
+        {
+          "word": "In",
+          "startSec": 6.98,
+          "endSec": 7.02
+        },
+        {
+          "word": "Book",
+          "startSec": 7.0,
+          "endSec": 7.1
+        },
+        {
+          "word": "Five",
+          "startSec": 7.1,
+          "endSec": 7.38
+        },
+        {
+          "word": "of",
+          "startSec": 7.38,
+          "endSec": 7.48
+        },
+        {
+          "word": "The",
+          "startSec": 7.48,
+          "endSec": 7.56
+        },
+        {
+          "word": "Wealth",
+          "startSec": 7.56,
+          "endSec": 7.68
+        },
+        {
+          "word": "of",
+          "startSec": 7.68,
+          "endSec": 7.8
+        },
+        {
+          "word": "Nations,",
+          "startSec": 7.8,
+          "endSec": 7.98
+        },
+        {
+          "word": "Smith",
+          "startSec": 8.24,
+          "endSec": 8.4
+        },
+        {
+          "word": "warned",
+          "startSec": 8.4,
+          "endSec": 8.64
+        },
+        {
+          "word": "joint-stock",
+          "startSec": 8.64,
+          "endSec": 9.22
+        },
+        {
+          "word": "corporations",
+          "startSec": 9.22,
+          "endSec": 9.54
+        },
+        {
+          "word": "breed",
+          "startSec": 9.54,
+          "endSec": 9.98
+        },
+        {
+          "word": "waste,",
+          "startSec": 9.98,
+          "endSec": 10.28
+        },
+        {
+          "word": "except",
+          "startSec": 10.28,
+          "endSec": 10.98
+        },
+        {
+          "word": "in",
+          "startSec": 10.98,
+          "endSec": 11.3
+        },
+        {
+          "word": "four",
+          "startSec": 11.3,
+          "endSec": 11.64
+        },
+        {
+          "word": "capital-heavy",
+          "startSec": 11.64,
+          "endSec": 12.44
+        },
+        {
+          "word": "routinized",
+          "startSec": 12.44,
+          "endSec": 12.92
+        },
+        {
+          "word": "utilities:",
+          "startSec": 12.92,
+          "endSec": 13.12
+        },
+        {
+          "word": "banking,",
+          "startSec": 13.52,
+          "endSec": 13.7
+        },
+        {
+          "word": "insurance,",
+          "startSec": 14.18,
+          "endSec": 14.22
+        },
+        {
+          "word": "waterworks,",
+          "startSec": 14.22,
+          "endSec": 15.22
+        },
+        {
+          "word": "and",
+          "startSec": 15.22,
+          "endSec": 15.26
+        },
+        {
+          "word": "navigable",
+          "startSec": 15.24,
+          "endSec": 15.7
+        },
+        {
+          "word": "canals.",
+          "startSec": 15.7,
+          "endSec": 16.06
+        },
+        {
+          "word": "Now",
+          "startSec": 16.46,
+          "endSec": 16.5
+        },
+        {
+          "word": "check",
+          "startSec": 16.48,
+          "endSec": 16.64
+        },
+        {
+          "word": "Amazon's",
+          "startSec": 16.64,
+          "endSec": 17.12
+        },
+        {
+          "word": "fiscal",
+          "startSec": 17.12,
+          "endSec": 17.22
+        },
+        {
+          "word": "twenty",
+          "startSec": 17.22,
+          "endSec": 17.422
+        },
+        {
+          "word": "twenty-five",
+          "startSec": 17.422,
+          "endSec": 17.76
+        },
+        {
+          "word": "Form",
+          "startSec": 17.76,
+          "endSec": 18.08
+        },
+        {
+          "word": "ten-K:",
+          "startSec": 18.08,
+          "endSec": 18.88
+        },
+        {
+          "word": "AWS",
+          "startSec": 18.88,
+          "endSec": 18.92
+        },
+        {
+          "word": "pulled",
+          "startSec": 18.88,
+          "endSec": 19.22
+        },
+        {
+          "word": "in",
+          "startSec": 19.22,
+          "endSec": 19.36
+        },
+        {
+          "word": "one",
+          "startSec": 19.36,
+          "endSec": 19.497
+        },
+        {
+          "word": "hundred",
+          "startSec": 19.497,
+          "endSec": 19.818
+        },
+        {
+          "word": "twenty-eight",
+          "startSec": 19.818,
+          "endSec": 20.322
+        },
+        {
+          "word": "point",
+          "startSec": 20.322,
+          "endSec": 20.551
+        },
+        {
+          "word": "seven",
+          "startSec": 20.551,
+          "endSec": 20.78
+        },
+        {
+          "word": "billion",
+          "startSec": 20.78,
+          "endSec": 21.12
+        },
+        {
+          "word": "dollars",
+          "startSec": 21.12,
+          "endSec": 21.54
+        },
+        {
+          "word": "in",
+          "startSec": 21.54,
+          "endSec": 21.68
+        },
+        {
+          "word": "sales",
+          "startSec": 21.68,
+          "endSec": 21.84
+        },
+        {
+          "word": "and",
+          "startSec": 21.84,
+          "endSec": 22.22
+        },
+        {
+          "word": "forty-five",
+          "startSec": 22.22,
+          "endSec": 22.792
+        },
+        {
+          "word": "point",
+          "startSec": 22.792,
+          "endSec": 23.109
+        },
+        {
+          "word": "six",
+          "startSec": 23.109,
+          "endSec": 23.3
+        },
+        {
+          "word": "billion",
+          "startSec": 23.3,
+          "endSec": 23.52
+        },
+        {
+          "word": "in",
+          "startSec": 23.52,
+          "endSec": 23.7
+        },
+        {
+          "word": "operating",
+          "startSec": 23.7,
+          "endSec": 24.02
+        },
+        {
+          "word": "profit",
+          "startSec": 24.02,
+          "endSec": 24.38
+        },
+        {
+          "word": "\u2014",
+          "startSec": 25.0,
+          "endSec": 25.46
+        },
+        {
+          "word": "fifty-seven",
+          "startSec": 25.46,
+          "endSec": 25.648
+        },
+        {
+          "word": "percent",
+          "startSec": 25.648,
+          "endSec": 25.78
+        },
+        {
+          "word": "of",
+          "startSec": 25.648,
+          "endSec": 25.678
+        },
+        {
+          "word": "Amazon's",
+          "startSec": 25.648,
+          "endSec": 26.06
+        },
+        {
+          "word": "entire",
+          "startSec": 26.06,
+          "endSec": 26.38
+        },
+        {
+          "word": "profit,",
+          "startSec": 26.38,
+          "endSec": 26.82
+        },
+        {
+          "word": "backed",
+          "startSec": 26.82,
+          "endSec": 27.08
+        },
+        {
+          "word": "by",
+          "startSec": 27.08,
+          "endSec": 27.34
+        },
+        {
+          "word": "one",
+          "startSec": 27.34,
+          "endSec": 27.386
+        },
+        {
+          "word": "hundred",
+          "startSec": 27.386,
+          "endSec": 27.492
+        },
+        {
+          "word": "twenty-eight",
+          "startSec": 27.492,
+          "endSec": 27.66
+        },
+        {
+          "word": "billion",
+          "startSec": 27.66,
+          "endSec": 28.28
+        },
+        {
+          "word": "in",
+          "startSec": 28.28,
+          "endSec": 28.48
+        },
+        {
+          "word": "annual",
+          "startSec": 28.48,
+          "endSec": 28.74
+        },
+        {
+          "word": "capital",
+          "startSec": 28.74,
+          "endSec": 29.06
+        },
+        {
+          "word": "spending.",
+          "startSec": 29.06,
+          "endSec": 29.38
+        },
+        {
+          "word": "Cloud",
+          "startSec": 29.38,
+          "endSec": 29.82
+        },
+        {
+          "word": "servers",
+          "startSec": 29.82,
+          "endSec": 30.0
+        },
+        {
+          "word": "are",
+          "startSec": 30.0,
+          "endSec": 30.32
+        },
+        {
+          "word": "modern",
+          "startSec": 30.32,
+          "endSec": 30.54
+        },
+        {
+          "word": "canals",
+          "startSec": 30.54,
+          "endSec": 30.92
+        },
+        {
+          "word": "\u2014",
+          "startSec": 30.92,
+          "endSec": 31.32
+        },
+        {
+          "word": "keep",
+          "startSec": 31.32,
+          "endSec": 31.42
+        },
+        {
+          "word": "the",
+          "startSec": 31.42,
+          "endSec": 31.56
+        },
+        {
+          "word": "scale,",
+          "startSec": 31.56,
+          "endSec": 31.72
+        },
+        {
+          "word": "open",
+          "startSec": 32.0,
+          "endSec": 32.24
+        },
+        {
+          "word": "the",
+          "startSec": 32.24,
+          "endSec": 32.36
+        },
+        {
+          "word": "tolls.",
+          "startSec": 32.36,
+          "endSec": 32.86
+        },
+        {
+          "word": "Economic",
+          "startSec": 32.86,
+          "endSec": 33.02
+        },
+        {
+          "word": "history",
+          "startSec": 33.02,
+          "endSec": 33.32
+        },
+        {
+          "word": "only,",
+          "startSec": 33.32,
+          "endSec": 33.52
+        },
+        {
+          "word": "never",
+          "startSec": 33.74,
+          "endSec": 33.96
+        },
+        {
+          "word": "financial",
+          "startSec": 33.96,
+          "endSec": 34.26
+        },
+        {
+          "word": "advice.",
+          "startSec": 34.26,
+          "endSec": 34.54
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "episode": "ep16",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep16Short1Vertical",
+      "kind": "standalone_short",
+      "title": "Why CVS Opens Right Across From Walgreens",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "text": "[[BEAT:hook]] Why do CVS and Walgreens spend billions opening directly across the street from each other while neighborhoods three miles away have zero drugstores? It's not bad city zoning. It's a nineteen twenty-nine game-theory trap called Hotelling's Law! [[BEAT:beach_trap]] Picture two lemonade carts on a one-mile beach. To save everyone's feet, they should park at the one-quarter and three-quarter marks. Each gets half the beach, and swimmers walk just one-eighth of a mile. Except if Red slides toward the center, it keeps everyone behind it and steals Blue's middle crowd! [[BEAT:double_drive]] Blue slides inward to fight back until both carts lock back-to-back at dead center. Neither sells one extra cup, yet the average customer walk doubles! And when prescriptions moved online, that corner arms race stuck CVS and Walgreens with thirty-seven billion dollars in long-term store leases!"
+    },
+    {
+      "id": "short2",
+      "compId": "Ep16Short2Vertical",
+      "kind": "standalone_short",
+      "title": "How Burger King Free-Rides on McDonald's Homework",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "text": "[[BEAT:hook]] Ever notice how everywhere McDonald's builds a drive-thru, a Burger King pops up right across the highway? In nineteen seventy-nine, game theorists proved two identical stores standing side by side should go broke in a price war. So why do burger chains and car dealers still pack onto one block? [[BEAT:free_espionage]] First, free corporate espionage! Auditing highway traffic, demographics, and turn lanes costs hundreds of thousands of dollars. A famous RAND Journal study of British districts proved rival burger chains jump into spots where a competitor already opened, free-riding on the leader's expensive homework! [[BEAT:search_magnet]] Second, comparison trust! On Auto Rows and Manhattan's Diamond District, one lonely store scares shoppers away because they fear getting overcharged. Ten rivals on one block guarantee fair price checks, pulling triple the buyers onto that single street!"
+    }
+  ]
+}

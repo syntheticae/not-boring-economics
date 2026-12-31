@@ -1,0 +1,23 @@
+{
+  "episode": "ep26",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep26Short1Vertical",
+      "kind": "standalone_short",
+      "title": "Why Starbucks Holds More Deposits Than 85% of U.S. Banks",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "text": "[[BEAT:hook]] Most American banks pay dearly for customer deposits, yet Starbucks holds $1.7 billion of your cash at 0% interest without FDIC insurance. [[BEAT:balance_sheet_proof]] That sounds completely made up, yet Starbucks' latest audited Form 10-K proves everyday drinkers actually fund it! Every time you top up your Starbucks app chasing bonus Stars, that balance doesn't sit in an escrow account earning yield for you. Instead, it flows directly into Starbucks' corporate treasury. [[PAUSE:0.52]] [[BEAT:fdic_shock]] Check official federal banking records from the FDIC. Out of all active insured banks across America, 85% hold smaller total deposit books than Starbucks' prepaid coffee float! Real commercial banks have to pay interest, fund compliance teams, and follow strict reserve ratios just to gather deposits. Starbucks pays you nothing! [[PAUSE:0.50]] [[BEAT:loop_turn]] You can't even withdraw your balance as cash, yet millions of regulars still reload their phones anyway, even though"
+    },
+    {
+      "id": "short2",
+      "compId": "Ep26Short2Vertical",
+      "kind": "standalone_short",
+      "title": "How Forgotten Gift Cards Pay Starbucks $222M a Year",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "text": "[[BEAT:hook]] Never toss your old Starbucks card until you see how forgotten balances paid Starbucks $222 million at zero cost. [[BEAT:breakage_proof]] Almost everyone has a half-spent gift card buried in a kitchen drawer or a few stray dollars stranded inside an old app login. In corporate accounting, those permanently unredeemed card balances have a blunt name: breakage. [[PAUSE:0.52]] [[BEAT:washington_loophole]] Starbucks' latest audited Form 10-K reveals customers abandoned $222.2 million in one fiscal year. That supplied 6% of Starbucks' entire operating profit without roasting a bean or steaming milk! Normally, if you abandon cash in a checking account, your state seizes it. Yet Starbucks is incorporated in Washington State, where local law exempts compliant gift cards from state seizure. [[PAUSE:0.50]] [[BEAT:loop_turn]] Most of your stray coffee change turns directly into pure corporate profit on the books, so"
+    }
+  ]
+}

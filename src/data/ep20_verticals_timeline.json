@@ -1,0 +1,1638 @@
+{
+  "episode": "ep20",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep20Short1Vertical",
+      "title": "Why a $1.95T Bank Had to Reject Customer Cash",
+      "voSrc": "audio/ep20/vertical/ep20_short1_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "voDurationSec": 42.668,
+      "durationFrames": 1311,
+      "durationSec": 43.7,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.26,
+      "maxBeatSec": 17.43,
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 304,
+          "durationFrames": 304,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 76
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 76,
+              "durationFrames": 76
+            },
+            {
+              "id": "b01_hook_s03",
+              "startFrame": 152,
+              "durationFrames": 76
+            },
+            {
+              "id": "b01_hook_s04",
+              "startFrame": 228,
+              "durationFrames": 76
+            }
+          ]
+        },
+        {
+          "id": "b02_cap_math",
+          "role": "cap_math",
+          "startFrame": 304,
+          "endFrame": 788,
+          "durationFrames": 484,
+          "subBeats": [
+            {
+              "id": "b02_cap_math_s01",
+              "startFrame": 0,
+              "durationFrames": 81
+            },
+            {
+              "id": "b02_cap_math_s02",
+              "startFrame": 81,
+              "durationFrames": 80
+            },
+            {
+              "id": "b02_cap_math_s03",
+              "startFrame": 161,
+              "durationFrames": 81
+            },
+            {
+              "id": "b02_cap_math_s04",
+              "startFrame": 242,
+              "durationFrames": 81
+            },
+            {
+              "id": "b02_cap_math_s05",
+              "startFrame": 323,
+              "durationFrames": 83
+            },
+            {
+              "id": "b02_cap_math_s06",
+              "startFrame": 406,
+              "durationFrames": 78
+            }
+          ]
+        },
+        {
+          "id": "b03_peer_gap_breakout",
+          "role": "peer_gap_breakout",
+          "startFrame": 788,
+          "endFrame": 1311,
+          "durationFrames": 523,
+          "subBeats": [
+            {
+              "id": "b03_peer_gap_breakout_s01",
+              "startFrame": 0,
+              "durationFrames": 87
+            },
+            {
+              "id": "b03_peer_gap_breakout_s02",
+              "startFrame": 87,
+              "durationFrames": 87
+            },
+            {
+              "id": "b03_peer_gap_breakout_s03",
+              "startFrame": 174,
+              "durationFrames": 88
+            },
+            {
+              "id": "b03_peer_gap_breakout_s04",
+              "startFrame": 262,
+              "durationFrames": 87
+            },
+            {
+              "id": "b03_peer_gap_breakout_s05",
+              "startFrame": 349,
+              "durationFrames": 87
+            },
+            {
+              "id": "b03_peer_gap_breakout_s06",
+              "startFrame": 436,
+              "durationFrames": 87
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Why",
+          "startSec": 0.0,
+          "endSec": 0.18
+        },
+        {
+          "word": "would",
+          "startSec": 0.18,
+          "endSec": 0.32
+        },
+        {
+          "word": "a",
+          "startSec": 0.32,
+          "endSec": 0.4
+        },
+        {
+          "word": "giant",
+          "startSec": 0.4,
+          "endSec": 0.7
+        },
+        {
+          "word": "American",
+          "startSec": 0.7,
+          "endSec": 1.2
+        },
+        {
+          "word": "bank",
+          "startSec": 1.2,
+          "endSec": 1.52
+        },
+        {
+          "word": "literally",
+          "startSec": 1.52,
+          "endSec": 1.88
+        },
+        {
+          "word": "turn",
+          "startSec": 1.88,
+          "endSec": 2.38
+        },
+        {
+          "word": "away",
+          "startSec": 2.38,
+          "endSec": 2.68
+        },
+        {
+          "word": "corporate",
+          "startSec": 2.68,
+          "endSec": 3.04
+        },
+        {
+          "word": "cash?",
+          "startSec": 3.04,
+          "endSec": 3.4
+        },
+        {
+          "word": "Banks",
+          "startSec": 3.74,
+          "endSec": 3.92
+        },
+        {
+          "word": "make",
+          "startSec": 3.92,
+          "endSec": 4.12
+        },
+        {
+          "word": "money",
+          "startSec": 4.12,
+          "endSec": 4.42
+        },
+        {
+          "word": "by",
+          "startSec": 4.42,
+          "endSec": 4.62
+        },
+        {
+          "word": "pulling",
+          "startSec": 4.62,
+          "endSec": 5.0
+        },
+        {
+          "word": "in",
+          "startSec": 5.0,
+          "endSec": 5.18
+        },
+        {
+          "word": "deposits!",
+          "startSec": 5.18,
+          "endSec": 5.42
+        },
+        {
+          "word": "Yet",
+          "startSec": 6.06,
+          "endSec": 6.2
+        },
+        {
+          "word": "for",
+          "startSec": 6.2,
+          "endSec": 6.34
+        },
+        {
+          "word": "over",
+          "startSec": 6.34,
+          "endSec": 6.52
+        },
+        {
+          "word": "seven",
+          "startSec": 6.52,
+          "endSec": 6.88
+        },
+        {
+          "word": "years,",
+          "startSec": 6.88,
+          "endSec": 7.24
+        },
+        {
+          "word": "Wells",
+          "startSec": 7.54,
+          "endSec": 7.58
+        },
+        {
+          "word": "Fargo",
+          "startSec": 7.58,
+          "endSec": 7.8
+        },
+        {
+          "word": "had",
+          "startSec": 7.8,
+          "endSec": 8.12
+        },
+        {
+          "word": "to",
+          "startSec": 8.12,
+          "endSec": 8.24
+        },
+        {
+          "word": "tell",
+          "startSec": 8.24,
+          "endSec": 8.42
+        },
+        {
+          "word": "big",
+          "startSec": 8.42,
+          "endSec": 8.58
+        },
+        {
+          "word": "depositors",
+          "startSec": 8.58,
+          "endSec": 9.22
+        },
+        {
+          "word": "no.",
+          "startSec": 9.48,
+          "endSec": 9.78
+        },
+        {
+          "word": "After",
+          "startSec": 10.12,
+          "endSec": 10.3
+        },
+        {
+          "word": "tellers",
+          "startSec": 10.3,
+          "endSec": 10.64
+        },
+        {
+          "word": "opened",
+          "startSec": 10.64,
+          "endSec": 10.8
+        },
+        {
+          "word": "millions",
+          "startSec": 10.8,
+          "endSec": 11.18
+        },
+        {
+          "word": "of",
+          "startSec": 11.18,
+          "endSec": 11.52
+        },
+        {
+          "word": "fake",
+          "startSec": 11.52,
+          "endSec": 11.68
+        },
+        {
+          "word": "accounts",
+          "startSec": 11.68,
+          "endSec": 12.04
+        },
+        {
+          "word": "chasing",
+          "startSec": 12.18,
+          "endSec": 12.34
+        },
+        {
+          "word": "roughly",
+          "startSec": 12.34,
+          "endSec": 12.58
+        },
+        {
+          "word": "two",
+          "startSec": 12.58,
+          "endSec": 12.782
+        },
+        {
+          "word": "point",
+          "startSec": 12.782,
+          "endSec": 13.118
+        },
+        {
+          "word": "six",
+          "startSec": 13.118,
+          "endSec": 13.32
+        },
+        {
+          "word": "million",
+          "startSec": 13.32,
+          "endSec": 13.62
+        },
+        {
+          "word": "dollars",
+          "startSec": 13.62,
+          "endSec": 13.78
+        },
+        {
+          "word": "in",
+          "startSec": 13.62,
+          "endSec": 14.1
+        },
+        {
+          "word": "fees,",
+          "startSec": 14.1,
+          "endSec": 14.3
+        },
+        {
+          "word": "the",
+          "startSec": 14.76,
+          "endSec": 14.82
+        },
+        {
+          "word": "Federal",
+          "startSec": 14.82,
+          "endSec": 14.98
+        },
+        {
+          "word": "Reserve",
+          "startSec": 14.98,
+          "endSec": 15.32
+        },
+        {
+          "word": "slapped",
+          "startSec": 15.32,
+          "endSec": 15.5
+        },
+        {
+          "word": "Wells",
+          "startSec": 15.5,
+          "endSec": 15.84
+        },
+        {
+          "word": "Fargo",
+          "startSec": 15.84,
+          "endSec": 16.06
+        },
+        {
+          "word": "with",
+          "startSec": 16.06,
+          "endSec": 16.36
+        },
+        {
+          "word": "a",
+          "startSec": 16.36,
+          "endSec": 16.44
+        },
+        {
+          "word": "hard",
+          "startSec": 16.44,
+          "endSec": 16.64
+        },
+        {
+          "word": "one",
+          "startSec": 16.64,
+          "endSec": 16.797
+        },
+        {
+          "word": "point",
+          "startSec": 16.797,
+          "endSec": 17.06
+        },
+        {
+          "word": "nine",
+          "startSec": 17.06,
+          "endSec": 17.27
+        },
+        {
+          "word": "five",
+          "startSec": 17.27,
+          "endSec": 17.48
+        },
+        {
+          "word": "trillion",
+          "startSec": 17.48,
+          "endSec": 18.04
+        },
+        {
+          "word": "dollar",
+          "startSec": 18.04,
+          "endSec": 18.2
+        },
+        {
+          "word": "asset",
+          "startSec": 18.04,
+          "endSec": 18.8
+        },
+        {
+          "word": "cap",
+          "startSec": 18.8,
+          "endSec": 19.0
+        },
+        {
+          "word": "in",
+          "startSec": 19.0,
+          "endSec": 19.38
+        },
+        {
+          "word": "twenty",
+          "startSec": 19.38,
+          "endSec": 19.716
+        },
+        {
+          "word": "eighteen.",
+          "startSec": 19.716,
+          "endSec": 20.4
+        },
+        {
+          "word": "Because",
+          "startSec": 20.4,
+          "endSec": 20.44
+        },
+        {
+          "word": "every",
+          "startSec": 20.42,
+          "endSec": 20.64
+        },
+        {
+          "word": "dollar",
+          "startSec": 20.64,
+          "endSec": 21.08
+        },
+        {
+          "word": "of",
+          "startSec": 21.08,
+          "endSec": 21.26
+        },
+        {
+          "word": "customer",
+          "startSec": 21.26,
+          "endSec": 21.52
+        },
+        {
+          "word": "deposits",
+          "startSec": 21.52,
+          "endSec": 21.78
+        },
+        {
+          "word": "adds",
+          "startSec": 21.78,
+          "endSec": 22.28
+        },
+        {
+          "word": "a",
+          "startSec": 22.28,
+          "endSec": 22.32
+        },
+        {
+          "word": "dollar",
+          "startSec": 22.28,
+          "endSec": 22.58
+        },
+        {
+          "word": "of",
+          "startSec": 22.58,
+          "endSec": 22.7
+        },
+        {
+          "word": "cash",
+          "startSec": 22.7,
+          "endSec": 22.88
+        },
+        {
+          "word": "to",
+          "startSec": 22.88,
+          "endSec": 23.14
+        },
+        {
+          "word": "a",
+          "startSec": 23.14,
+          "endSec": 23.18
+        },
+        {
+          "word": "bank's",
+          "startSec": 23.16,
+          "endSec": 23.4
+        },
+        {
+          "word": "assets,",
+          "startSec": 23.4,
+          "endSec": 23.68
+        },
+        {
+          "word": "an",
+          "startSec": 24.08,
+          "endSec": 24.24
+        },
+        {
+          "word": "asset",
+          "startSec": 24.24,
+          "endSec": 24.46
+        },
+        {
+          "word": "cap",
+          "startSec": 24.46,
+          "endSec": 24.72
+        },
+        {
+          "word": "is",
+          "startSec": 24.72,
+          "endSec": 24.96
+        },
+        {
+          "word": "secretly",
+          "startSec": 24.96,
+          "endSec": 25.28
+        },
+        {
+          "word": "a",
+          "startSec": 25.28,
+          "endSec": 25.56
+        },
+        {
+          "word": "deposit",
+          "startSec": 25.56,
+          "endSec": 25.8
+        },
+        {
+          "word": "cap!",
+          "startSec": 25.8,
+          "endSec": 26.26
+        },
+        {
+          "word": "From",
+          "startSec": 26.26,
+          "endSec": 26.66
+        },
+        {
+          "word": "twenty",
+          "startSec": 26.66,
+          "endSec": 26.772
+        },
+        {
+          "word": "seventeen",
+          "startSec": 26.772,
+          "endSec": 26.94
+        },
+        {
+          "word": "through",
+          "startSec": 26.94,
+          "endSec": 27.5
+        },
+        {
+          "word": "twenty",
+          "startSec": 27.5,
+          "endSec": 27.79
+        },
+        {
+          "word": "twenty-four,",
+          "startSec": 27.79,
+          "endSec": 28.38
+        },
+        {
+          "word": "audited",
+          "startSec": 28.38,
+          "endSec": 28.9
+        },
+        {
+          "word": "SEC",
+          "startSec": 28.9,
+          "endSec": 29.22
+        },
+        {
+          "word": "Form",
+          "startSec": 29.22,
+          "endSec": 29.54
+        },
+        {
+          "word": "10-Ks",
+          "startSec": 29.54,
+          "endSec": 30.2
+        },
+        {
+          "word": "show",
+          "startSec": 30.2,
+          "endSec": 30.34
+        },
+        {
+          "word": "Wells",
+          "startSec": 30.34,
+          "endSec": 30.5
+        },
+        {
+          "word": "Fargo's",
+          "startSec": 30.5,
+          "endSec": 30.94
+        },
+        {
+          "word": "assets",
+          "startSec": 30.94,
+          "endSec": 31.18
+        },
+        {
+          "word": "shrank",
+          "startSec": 31.18,
+          "endSec": 31.51
+        },
+        {
+          "word": "one",
+          "startSec": 31.51,
+          "endSec": 31.675
+        },
+        {
+          "word": "point",
+          "startSec": 31.675,
+          "endSec": 31.95
+        },
+        {
+          "word": "one",
+          "startSec": 31.95,
+          "endSec": 32.115
+        },
+        {
+          "word": "percent",
+          "startSec": 32.115,
+          "endSec": 32.5
+        },
+        {
+          "word": "while",
+          "startSec": 32.5,
+          "endSec": 32.86
+        },
+        {
+          "word": "JPMorgan",
+          "startSec": 32.86,
+          "endSec": 33.36
+        },
+        {
+          "word": "exploded",
+          "startSec": 33.36,
+          "endSec": 33.7
+        },
+        {
+          "word": "fifty-eight",
+          "startSec": 33.7,
+          "endSec": 34.347
+        },
+        {
+          "word": "percent",
+          "startSec": 34.347,
+          "endSec": 34.8
+        },
+        {
+          "word": "to",
+          "startSec": 34.8,
+          "endSec": 35.08
+        },
+        {
+          "word": "four",
+          "startSec": 35.08,
+          "endSec": 35.36
+        },
+        {
+          "word": "trillion",
+          "startSec": 35.36,
+          "endSec": 35.64
+        },
+        {
+          "word": "dollars!",
+          "startSec": 35.64,
+          "endSec": 36.32
+        },
+        {
+          "word": "The",
+          "startSec": 36.32,
+          "endSec": 36.46
+        },
+        {
+          "word": "second",
+          "startSec": 36.46,
+          "endSec": 36.8
+        },
+        {
+          "word": "the",
+          "startSec": 36.8,
+          "endSec": 36.92
+        },
+        {
+          "word": "Fed",
+          "startSec": 36.92,
+          "endSec": 37.06
+        },
+        {
+          "word": "lifted",
+          "startSec": 37.06,
+          "endSec": 37.3
+        },
+        {
+          "word": "that",
+          "startSec": 37.3,
+          "endSec": 37.48
+        },
+        {
+          "word": "cap",
+          "startSec": 37.48,
+          "endSec": 37.62
+        },
+        {
+          "word": "in",
+          "startSec": 37.62,
+          "endSec": 37.82
+        },
+        {
+          "word": "June",
+          "startSec": 37.82,
+          "endSec": 37.96
+        },
+        {
+          "word": "twenty",
+          "startSec": 37.96,
+          "endSec": 38.342
+        },
+        {
+          "word": "twenty-five,",
+          "startSec": 38.342,
+          "endSec": 39.12
+        },
+        {
+          "word": "Wells",
+          "startSec": 39.12,
+          "endSec": 39.16
+        },
+        {
+          "word": "Fargo",
+          "startSec": 39.14,
+          "endSec": 39.38
+        },
+        {
+          "word": "surged",
+          "startSec": 39.38,
+          "endSec": 39.521
+        },
+        {
+          "word": "three",
+          "startSec": 39.521,
+          "endSec": 39.638
+        },
+        {
+          "word": "hundred",
+          "startSec": 39.638,
+          "endSec": 39.802
+        },
+        {
+          "word": "twenty-three",
+          "startSec": 39.802,
+          "endSec": 40.06
+        },
+        {
+          "word": "billion",
+          "startSec": 40.06,
+          "endSec": 41.12
+        },
+        {
+          "word": "dollars",
+          "startSec": 41.12,
+          "endSec": 41.28
+        },
+        {
+          "word": "in",
+          "startSec": 41.12,
+          "endSec": 41.68
+        },
+        {
+          "word": "fifteen",
+          "startSec": 41.68,
+          "endSec": 42.0
+        },
+        {
+          "word": "months.",
+          "startSec": 42.0,
+          "endSec": 42.28
+        }
+      ]
+    },
+    {
+      "id": "short2",
+      "compId": "Ep20Short2Vertical",
+      "title": "How Punishing Wells Fargo Shook Regional Banks",
+      "voSrc": "audio/ep20/vertical/ep20_short2_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_payoff_a.mp3",
+      "voDurationSec": 42.059,
+      "durationFrames": 1292,
+      "durationSec": 43.067,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.28,
+      "maxBeatSec": 18.4,
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 232,
+          "durationFrames": 232,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 77
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 77,
+              "durationFrames": 78
+            },
+            {
+              "id": "b01_hook_s03",
+              "startFrame": 155,
+              "durationFrames": 77
+            }
+          ]
+        },
+        {
+          "id": "b02_spillover_gap",
+          "role": "spillover_gap",
+          "startFrame": 232,
+          "endFrame": 784,
+          "durationFrames": 552,
+          "subBeats": [
+            {
+              "id": "b02_spillover_gap_s01",
+              "startFrame": 0,
+              "durationFrames": 92
+            },
+            {
+              "id": "b02_spillover_gap_s02",
+              "startFrame": 92,
+              "durationFrames": 120
+            },
+            {
+              "id": "b02_spillover_gap_s03",
+              "startFrame": 212,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_spillover_gap_s04",
+              "startFrame": 287,
+              "durationFrames": 81
+            },
+            {
+              "id": "b02_spillover_gap_s05",
+              "startFrame": 368,
+              "durationFrames": 92
+            },
+            {
+              "id": "b02_spillover_gap_s06",
+              "startFrame": 460,
+              "durationFrames": 92
+            }
+          ]
+        },
+        {
+          "id": "b03_regional_crisis",
+          "role": "regional_crisis",
+          "startFrame": 784,
+          "endFrame": 1292,
+          "durationFrames": 508,
+          "subBeats": [
+            {
+              "id": "b03_regional_crisis_s01",
+              "startFrame": 0,
+              "durationFrames": 87
+            },
+            {
+              "id": "b03_regional_crisis_s02",
+              "startFrame": 87,
+              "durationFrames": 110
+            },
+            {
+              "id": "b03_regional_crisis_s03",
+              "startFrame": 197,
+              "durationFrames": 77
+            },
+            {
+              "id": "b03_regional_crisis_s04",
+              "startFrame": 274,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_regional_crisis_s05",
+              "startFrame": 349,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_regional_crisis_s06",
+              "startFrame": 424,
+              "durationFrames": 84
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "How",
+          "startSec": 0.0,
+          "endSec": 0.2
+        },
+        {
+          "word": "did",
+          "startSec": 0.2,
+          "endSec": 0.3
+        },
+        {
+          "word": "a",
+          "startSec": 0.3,
+          "endSec": 0.36
+        },
+        {
+          "word": "Federal",
+          "startSec": 0.36,
+          "endSec": 0.64
+        },
+        {
+          "word": "Reserve",
+          "startSec": 0.64,
+          "endSec": 1.0
+        },
+        {
+          "word": "punishment",
+          "startSec": 1.0,
+          "endSec": 1.34
+        },
+        {
+          "word": "on",
+          "startSec": 1.34,
+          "endSec": 1.7
+        },
+        {
+          "word": "one",
+          "startSec": 1.7,
+          "endSec": 1.92
+        },
+        {
+          "word": "giant",
+          "startSec": 1.92,
+          "endSec": 2.24
+        },
+        {
+          "word": "bank",
+          "startSec": 2.24,
+          "endSec": 2.62
+        },
+        {
+          "word": "accidentally",
+          "startSec": 2.62,
+          "endSec": 3.22
+        },
+        {
+          "word": "make",
+          "startSec": 3.22,
+          "endSec": 3.62
+        },
+        {
+          "word": "smaller",
+          "startSec": 3.62,
+          "endSec": 4.0
+        },
+        {
+          "word": "American",
+          "startSec": 4.0,
+          "endSec": 4.42
+        },
+        {
+          "word": "banks",
+          "startSec": 4.42,
+          "endSec": 4.84
+        },
+        {
+          "word": "more",
+          "startSec": 4.84,
+          "endSec": 5.04
+        },
+        {
+          "word": "fragile?",
+          "startSec": 5.04,
+          "endSec": 5.38
+        },
+        {
+          "word": "Follow",
+          "startSec": 5.74,
+          "endSec": 5.98
+        },
+        {
+          "word": "the",
+          "startSec": 5.98,
+          "endSec": 6.26
+        },
+        {
+          "word": "rejected",
+          "startSec": 6.26,
+          "endSec": 6.64
+        },
+        {
+          "word": "deposits!",
+          "startSec": 6.64,
+          "endSec": 7.0
+        },
+        {
+          "word": "In",
+          "startSec": 7.74,
+          "endSec": 7.78
+        },
+        {
+          "word": "twenty",
+          "startSec": 7.78,
+          "endSec": 7.906
+        },
+        {
+          "word": "eighteen,",
+          "startSec": 7.906,
+          "endSec": 8.12
+        },
+        {
+          "word": "the",
+          "startSec": 8.12,
+          "endSec": 8.42
+        },
+        {
+          "word": "Fed",
+          "startSec": 8.42,
+          "endSec": 8.56
+        },
+        {
+          "word": "froze",
+          "startSec": 8.56,
+          "endSec": 8.76
+        },
+        {
+          "word": "Wells",
+          "startSec": 8.76,
+          "endSec": 8.94
+        },
+        {
+          "word": "Fargo",
+          "startSec": 8.94,
+          "endSec": 9.14
+        },
+        {
+          "word": "at",
+          "startSec": 9.14,
+          "endSec": 9.38
+        },
+        {
+          "word": "one",
+          "startSec": 9.38,
+          "endSec": 9.496
+        },
+        {
+          "word": "point",
+          "startSec": 9.496,
+          "endSec": 9.69
+        },
+        {
+          "word": "nine",
+          "startSec": 9.69,
+          "endSec": 9.845
+        },
+        {
+          "word": "five",
+          "startSec": 9.845,
+          "endSec": 10.0
+        },
+        {
+          "word": "trillion",
+          "startSec": 10.0,
+          "endSec": 10.56
+        },
+        {
+          "word": "dollars",
+          "startSec": 10.56,
+          "endSec": 10.72
+        },
+        {
+          "word": "in",
+          "startSec": 10.56,
+          "endSec": 11.04
+        },
+        {
+          "word": "assets",
+          "startSec": 11.04,
+          "endSec": 11.26
+        },
+        {
+          "word": "over",
+          "startSec": 11.26,
+          "endSec": 11.64
+        },
+        {
+          "word": "its",
+          "startSec": 11.64,
+          "endSec": 11.8
+        },
+        {
+          "word": "fake-account",
+          "startSec": 11.8,
+          "endSec": 12.26
+        },
+        {
+          "word": "scandal.",
+          "startSec": 12.26,
+          "endSec": 12.68
+        },
+        {
+          "word": "When",
+          "startSec": 13.02,
+          "endSec": 13.06
+        },
+        {
+          "word": "pandemic",
+          "startSec": 13.06,
+          "endSec": 13.5
+        },
+        {
+          "word": "stimulus",
+          "startSec": 13.5,
+          "endSec": 13.86
+        },
+        {
+          "word": "flooded",
+          "startSec": 13.86,
+          "endSec": 14.26
+        },
+        {
+          "word": "the",
+          "startSec": 14.26,
+          "endSec": 14.52
+        },
+        {
+          "word": "economy,",
+          "startSec": 14.52,
+          "endSec": 14.8
+        },
+        {
+          "word": "Wells",
+          "startSec": 15.24,
+          "endSec": 15.28
+        },
+        {
+          "word": "Fargo",
+          "startSec": 15.24,
+          "endSec": 15.5
+        },
+        {
+          "word": "couldn't",
+          "startSec": 15.5,
+          "endSec": 15.96
+        },
+        {
+          "word": "hold",
+          "startSec": 15.96,
+          "endSec": 16.2
+        },
+        {
+          "word": "the",
+          "startSec": 16.2,
+          "endSec": 16.4
+        },
+        {
+          "word": "extra",
+          "startSec": 16.4,
+          "endSec": 16.56
+        },
+        {
+          "word": "cash.",
+          "startSec": 16.56,
+          "endSec": 16.94
+        },
+        {
+          "word": "Finance",
+          "startSec": 17.54,
+          "endSec": 17.58
+        },
+        {
+          "word": "professors",
+          "startSec": 17.54,
+          "endSec": 17.98
+        },
+        {
+          "word": "Tianyue",
+          "startSec": 17.98,
+          "endSec": 18.464
+        },
+        {
+          "word": "Ruan",
+          "startSec": 18.464,
+          "endSec": 18.74
+        },
+        {
+          "word": "and",
+          "startSec": 18.74,
+          "endSec": 18.88
+        },
+        {
+          "word": "Siddharth",
+          "startSec": 18.88,
+          "endSec": 19.2
+        },
+        {
+          "word": "Vij",
+          "startSec": 19.2,
+          "endSec": 19.5
+        },
+        {
+          "word": "found",
+          "startSec": 19.5,
+          "endSec": 19.72
+        },
+        {
+          "word": "the",
+          "startSec": 19.72,
+          "endSec": 19.86
+        },
+        {
+          "word": "cap",
+          "startSec": 19.86,
+          "endSec": 20.0
+        },
+        {
+          "word": "forced",
+          "startSec": 20.0,
+          "endSec": 20.28
+        },
+        {
+          "word": "Wells",
+          "startSec": 20.28,
+          "endSec": 20.56
+        },
+        {
+          "word": "Fargo",
+          "startSec": 20.56,
+          "endSec": 20.86
+        },
+        {
+          "word": "to",
+          "startSec": 20.86,
+          "endSec": 21.16
+        },
+        {
+          "word": "leave",
+          "startSec": 21.16,
+          "endSec": 21.34
+        },
+        {
+          "word": "a",
+          "startSec": 21.34,
+          "endSec": 21.44
+        },
+        {
+          "word": "deposit",
+          "startSec": 21.44,
+          "endSec": 21.74
+        },
+        {
+          "word": "gap",
+          "startSec": 21.74,
+          "endSec": 22.02
+        },
+        {
+          "word": "equal",
+          "startSec": 22.02,
+          "endSec": 22.36
+        },
+        {
+          "word": "to",
+          "startSec": 22.36,
+          "endSec": 22.5
+        },
+        {
+          "word": "two",
+          "startSec": 22.5,
+          "endSec": 22.677
+        },
+        {
+          "word": "point",
+          "startSec": 22.677,
+          "endSec": 22.971
+        },
+        {
+          "word": "two",
+          "startSec": 22.971,
+          "endSec": 23.148
+        },
+        {
+          "word": "percent",
+          "startSec": 23.148,
+          "endSec": 23.56
+        },
+        {
+          "word": "of",
+          "startSec": 23.56,
+          "endSec": 23.78
+        },
+        {
+          "word": "all",
+          "startSec": 23.78,
+          "endSec": 24.08
+        },
+        {
+          "word": "U.S.",
+          "startSec": 24.08,
+          "endSec": 24.4
+        },
+        {
+          "word": "bank",
+          "startSec": 24.4,
+          "endSec": 24.66
+        },
+        {
+          "word": "deposits",
+          "startSec": 24.66,
+          "endSec": 25.0
+        },
+        {
+          "word": "by",
+          "startSec": 25.0,
+          "endSec": 25.24
+        },
+        {
+          "word": "twenty",
+          "startSec": 25.24,
+          "endSec": 25.521
+        },
+        {
+          "word": "twenty-one!",
+          "startSec": 25.521,
+          "endSec": 26.14
+        },
+        {
+          "word": "Wells",
+          "startSec": 26.14,
+          "endSec": 26.28
+        },
+        {
+          "word": "Fargo",
+          "startSec": 26.28,
+          "endSec": 26.58
+        },
+        {
+          "word": "kept",
+          "startSec": 26.58,
+          "endSec": 26.88
+        },
+        {
+          "word": "insured",
+          "startSec": 26.88,
+          "endSec": 27.3
+        },
+        {
+          "word": "retail",
+          "startSec": 27.3,
+          "endSec": 27.64
+        },
+        {
+          "word": "accounts",
+          "startSec": 27.64,
+          "endSec": 28.1
+        },
+        {
+          "word": "and",
+          "startSec": 28.1,
+          "endSec": 28.32
+        },
+        {
+          "word": "shed",
+          "startSec": 28.32,
+          "endSec": 28.6
+        },
+        {
+          "word": "large,",
+          "startSec": 28.6,
+          "endSec": 29.02
+        },
+        {
+          "word": "uninsured",
+          "startSec": 29.02,
+          "endSec": 29.54
+        },
+        {
+          "word": "corporate",
+          "startSec": 29.54,
+          "endSec": 30.06
+        },
+        {
+          "word": "cash",
+          "startSec": 30.06,
+          "endSec": 30.36
+        },
+        {
+          "word": "above",
+          "startSec": 30.36,
+          "endSec": 30.7
+        },
+        {
+          "word": "the",
+          "startSec": 30.7,
+          "endSec": 30.84
+        },
+        {
+          "word": "two",
+          "startSec": 30.84,
+          "endSec": 30.95
+        },
+        {
+          "word": "hundred",
+          "startSec": 30.95,
+          "endSec": 31.206
+        },
+        {
+          "word": "fifty",
+          "startSec": 31.206,
+          "endSec": 31.388
+        },
+        {
+          "word": "thousand",
+          "startSec": 31.388,
+          "endSec": 31.681
+        },
+        {
+          "word": "dollar",
+          "startSec": 31.681,
+          "endSec": 31.9
+        },
+        {
+          "word": "FDIC",
+          "startSec": 31.9,
+          "endSec": 32.32
+        },
+        {
+          "word": "limit.",
+          "startSec": 32.32,
+          "endSec": 32.7
+        },
+        {
+          "word": "Nearby",
+          "startSec": 32.98,
+          "endSec": 33.22
+        },
+        {
+          "word": "regional",
+          "startSec": 33.22,
+          "endSec": 33.6
+        },
+        {
+          "word": "banks",
+          "startSec": 33.6,
+          "endSec": 33.84
+        },
+        {
+          "word": "soaked",
+          "startSec": 33.84,
+          "endSec": 34.2
+        },
+        {
+          "word": "up",
+          "startSec": 34.2,
+          "endSec": 34.42
+        },
+        {
+          "word": "that",
+          "startSec": 34.42,
+          "endSec": 34.6
+        },
+        {
+          "word": "flighty",
+          "startSec": 34.6,
+          "endSec": 35.06
+        },
+        {
+          "word": "money,",
+          "startSec": 35.06,
+          "endSec": 35.26
+        },
+        {
+          "word": "leaving",
+          "startSec": 35.46,
+          "endSec": 35.6
+        },
+        {
+          "word": "them",
+          "startSec": 35.6,
+          "endSec": 35.78
+        },
+        {
+          "word": "far",
+          "startSec": 35.78,
+          "endSec": 36.1
+        },
+        {
+          "word": "more",
+          "startSec": 36.1,
+          "endSec": 36.32
+        },
+        {
+          "word": "exposed",
+          "startSec": 36.32,
+          "endSec": 36.62
+        },
+        {
+          "word": "when",
+          "startSec": 36.62,
+          "endSec": 36.9
+        },
+        {
+          "word": "interest",
+          "startSec": 36.9,
+          "endSec": 37.16
+        },
+        {
+          "word": "rates",
+          "startSec": 37.16,
+          "endSec": 37.36
+        },
+        {
+          "word": "spiked",
+          "startSec": 37.36,
+          "endSec": 37.68
+        },
+        {
+          "word": "in",
+          "startSec": 37.68,
+          "endSec": 37.98
+        },
+        {
+          "word": "twenty",
+          "startSec": 37.98,
+          "endSec": 38.257
+        },
+        {
+          "word": "twenty-three!",
+          "startSec": 38.257,
+          "endSec": 38.96
+        },
+        {
+          "word": "Punishing",
+          "startSec": 38.96,
+          "endSec": 39.14
+        },
+        {
+          "word": "one",
+          "startSec": 39.14,
+          "endSec": 39.44
+        },
+        {
+          "word": "giant",
+          "startSec": 39.44,
+          "endSec": 39.68
+        },
+        {
+          "word": "pushed",
+          "startSec": 39.68,
+          "endSec": 40.0
+        },
+        {
+          "word": "systemic",
+          "startSec": 40.0,
+          "endSec": 40.52
+        },
+        {
+          "word": "risk",
+          "startSec": 40.52,
+          "endSec": 40.92
+        },
+        {
+          "word": "straight",
+          "startSec": 40.92,
+          "endSec": 41.28
+        },
+        {
+          "word": "next",
+          "startSec": 41.28,
+          "endSec": 41.52
+        },
+        {
+          "word": "door.",
+          "startSec": 41.52,
+          "endSec": 41.82
+        }
+      ]
+    }
+  ]
+}

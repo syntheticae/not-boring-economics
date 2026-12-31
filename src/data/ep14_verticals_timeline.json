@@ -1,0 +1,1598 @@
+{
+  "episode": "ep14",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep14Short1Vertical",
+      "title": "Where Your $30 Uber Ride Actually Goes",
+      "voSrc": "audio/ep14/vertical/ep14_short1_vo.mp3",
+      "bgmSrc": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "voDurationSec": 40.875,
+      "durationFrames": 1257,
+      "durationSec": 41.9,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.24,
+      "maxBeatSec": 16.7,
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 301,
+          "durationFrames": 301,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 75
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 75,
+              "durationFrames": 75
+            },
+            {
+              "id": "b01_hook_s03",
+              "startFrame": 150,
+              "durationFrames": 76
+            },
+            {
+              "id": "b01_hook_s04",
+              "startFrame": 226,
+              "durationFrames": 75
+            }
+          ]
+        },
+        {
+          "id": "b02_split",
+          "role": "split",
+          "startFrame": 301,
+          "endFrame": 802,
+          "durationFrames": 501,
+          "subBeats": [
+            {
+              "id": "b02_split_s01",
+              "startFrame": 0,
+              "durationFrames": 93
+            },
+            {
+              "id": "b02_split_s02",
+              "startFrame": 93,
+              "durationFrames": 87
+            },
+            {
+              "id": "b02_split_s03",
+              "startFrame": 180,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_split_s04",
+              "startFrame": 255,
+              "durationFrames": 79
+            },
+            {
+              "id": "b02_split_s05",
+              "startFrame": 334,
+              "durationFrames": 84
+            },
+            {
+              "id": "b02_split_s06",
+              "startFrame": 418,
+              "durationFrames": 83
+            }
+          ]
+        },
+        {
+          "id": "b03_vault",
+          "role": "vault",
+          "startFrame": 802,
+          "endFrame": 1257,
+          "durationFrames": 455,
+          "subBeats": [
+            {
+              "id": "b03_vault_s01",
+              "startFrame": 0,
+              "durationFrames": 115
+            },
+            {
+              "id": "b03_vault_s02",
+              "startFrame": 115,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_vault_s03",
+              "startFrame": 190,
+              "durationFrames": 83
+            },
+            {
+              "id": "b03_vault_s04",
+              "startFrame": 273,
+              "durationFrames": 91
+            },
+            {
+              "id": "b03_vault_s05",
+              "startFrame": 364,
+              "durationFrames": 91
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Your",
+          "startSec": 0.0,
+          "endSec": 0.1
+        },
+        {
+          "word": "thirty-dollar",
+          "startSec": 0.1,
+          "endSec": 0.5
+        },
+        {
+          "word": "Uber",
+          "startSec": 0.5,
+          "endSec": 0.78
+        },
+        {
+          "word": "ride",
+          "startSec": 0.78,
+          "endSec": 1.06
+        },
+        {
+          "word": "costs",
+          "startSec": 1.06,
+          "endSec": 1.32
+        },
+        {
+          "word": "double",
+          "startSec": 1.32,
+          "endSec": 1.78
+        },
+        {
+          "word": "what",
+          "startSec": 1.78,
+          "endSec": 2.02
+        },
+        {
+          "word": "you",
+          "startSec": 2.02,
+          "endSec": 2.12
+        },
+        {
+          "word": "remember,",
+          "startSec": 2.12,
+          "endSec": 2.36
+        },
+        {
+          "word": "while",
+          "startSec": 2.62,
+          "endSec": 2.7
+        },
+        {
+          "word": "your",
+          "startSec": 2.7,
+          "endSec": 2.82
+        },
+        {
+          "word": "driver",
+          "startSec": 2.82,
+          "endSec": 3.06
+        },
+        {
+          "word": "swears",
+          "startSec": 3.06,
+          "endSec": 3.44
+        },
+        {
+          "word": "their",
+          "startSec": 3.44,
+          "endSec": 3.62
+        },
+        {
+          "word": "cut",
+          "startSec": 3.62,
+          "endSec": 3.84
+        },
+        {
+          "word": "keeps",
+          "startSec": 3.84,
+          "endSec": 4.06
+        },
+        {
+          "word": "shrinking.",
+          "startSec": 4.06,
+          "endSec": 4.36
+        },
+        {
+          "word": "Both",
+          "startSec": 4.76,
+          "endSec": 4.82
+        },
+        {
+          "word": "of",
+          "startSec": 4.82,
+          "endSec": 4.96
+        },
+        {
+          "word": "you",
+          "startSec": 4.96,
+          "endSec": 5.06
+        },
+        {
+          "word": "think",
+          "startSec": 5.06,
+          "endSec": 5.28
+        },
+        {
+          "word": "the",
+          "startSec": 5.28,
+          "endSec": 5.42
+        },
+        {
+          "word": "app",
+          "startSec": 5.42,
+          "endSec": 5.6
+        },
+        {
+          "word": "pocketed",
+          "startSec": 5.6,
+          "endSec": 6.04
+        },
+        {
+          "word": "half.",
+          "startSec": 6.04,
+          "endSec": 6.32
+        },
+        {
+          "word": "Open",
+          "startSec": 6.72,
+          "endSec": 6.88
+        },
+        {
+          "word": "Uber's",
+          "startSec": 6.88,
+          "endSec": 7.2
+        },
+        {
+          "word": "twenty",
+          "startSec": 7.2,
+          "endSec": 7.365
+        },
+        {
+          "word": "twenty-five",
+          "startSec": 7.365,
+          "endSec": 7.64
+        },
+        {
+          "word": "Form",
+          "startSec": 7.64,
+          "endSec": 8.0
+        },
+        {
+          "word": "ten-K",
+          "startSec": 8.0,
+          "endSec": 8.48
+        },
+        {
+          "word": "and",
+          "startSec": 8.48,
+          "endSec": 8.74
+        },
+        {
+          "word": "trace",
+          "startSec": 8.74,
+          "endSec": 8.94
+        },
+        {
+          "word": "every",
+          "startSec": 8.94,
+          "endSec": 9.32
+        },
+        {
+          "word": "cent.",
+          "startSec": 9.32,
+          "endSec": 9.7
+        },
+        {
+          "word": "Across",
+          "startSec": 10.04,
+          "endSec": 10.16
+        },
+        {
+          "word": "one",
+          "startSec": 10.16,
+          "endSec": 10.306
+        },
+        {
+          "word": "hundred",
+          "startSec": 10.306,
+          "endSec": 10.647
+        },
+        {
+          "word": "ninety-three",
+          "startSec": 10.647,
+          "endSec": 11.182
+        },
+        {
+          "word": "point",
+          "startSec": 11.182,
+          "endSec": 11.425
+        },
+        {
+          "word": "five",
+          "startSec": 11.425,
+          "endSec": 11.62
+        },
+        {
+          "word": "billion",
+          "startSec": 11.62,
+          "endSec": 12.04
+        },
+        {
+          "word": "dollars",
+          "startSec": 12.04,
+          "endSec": 12.2
+        },
+        {
+          "word": "of",
+          "startSec": 12.04,
+          "endSec": 12.46
+        },
+        {
+          "word": "platform",
+          "startSec": 12.46,
+          "endSec": 12.64
+        },
+        {
+          "word": "bookings,",
+          "startSec": 12.64,
+          "endSec": 13.12
+        },
+        {
+          "word": "seventy-three",
+          "startSec": 13.12,
+          "endSec": 13.769
+        },
+        {
+          "word": "point",
+          "startSec": 13.769,
+          "endSec": 14.039
+        },
+        {
+          "word": "one",
+          "startSec": 14.039,
+          "endSec": 14.201
+        },
+        {
+          "word": "percent",
+          "startSec": 14.201,
+          "endSec": 14.58
+        },
+        {
+          "word": "passes",
+          "startSec": 14.58,
+          "endSec": 14.92
+        },
+        {
+          "word": "straight",
+          "startSec": 14.92,
+          "endSec": 15.24
+        },
+        {
+          "word": "to",
+          "startSec": 15.24,
+          "endSec": 15.42
+        },
+        {
+          "word": "drivers",
+          "startSec": 15.42,
+          "endSec": 15.66
+        },
+        {
+          "word": "and",
+          "startSec": 15.66,
+          "endSec": 15.82
+        },
+        {
+          "word": "merchants.",
+          "startSec": 15.82,
+          "endSec": 16.02
+        },
+        {
+          "word": "On",
+          "startSec": 16.48,
+          "endSec": 16.54
+        },
+        {
+          "word": "a",
+          "startSec": 16.54,
+          "endSec": 16.62
+        },
+        {
+          "word": "proportional",
+          "startSec": 16.62,
+          "endSec": 16.74
+        },
+        {
+          "word": "thirty-dollar",
+          "startSec": 16.74,
+          "endSec": 17.3
+        },
+        {
+          "word": "receipt,",
+          "startSec": 17.3,
+          "endSec": 17.76
+        },
+        {
+          "word": "that's",
+          "startSec": 17.98,
+          "endSec": 18.08
+        },
+        {
+          "word": "twenty-one",
+          "startSec": 18.08,
+          "endSec": 18.461
+        },
+        {
+          "word": "dollars",
+          "startSec": 18.461,
+          "endSec": 18.758
+        },
+        {
+          "word": "and",
+          "startSec": 18.758,
+          "endSec": 18.885
+        },
+        {
+          "word": "ninety-three",
+          "startSec": 18.885,
+          "endSec": 19.35
+        },
+        {
+          "word": "cents.",
+          "startSec": 19.35,
+          "endSec": 19.74
+        },
+        {
+          "word": "Uber",
+          "startSec": 19.74,
+          "endSec": 19.92
+        },
+        {
+          "word": "records",
+          "startSec": 19.92,
+          "endSec": 20.26
+        },
+        {
+          "word": "eight",
+          "startSec": 20.26,
+          "endSec": 20.46
+        },
+        {
+          "word": "dollars",
+          "startSec": 20.46,
+          "endSec": 20.74
+        },
+        {
+          "word": "and",
+          "startSec": 20.74,
+          "endSec": 20.86
+        },
+        {
+          "word": "seven",
+          "startSec": 20.86,
+          "endSec": 21.06
+        },
+        {
+          "word": "cents",
+          "startSec": 21.06,
+          "endSec": 21.26
+        },
+        {
+          "word": "as",
+          "startSec": 21.26,
+          "endSec": 21.68
+        },
+        {
+          "word": "revenue,",
+          "startSec": 21.68,
+          "endSec": 21.88
+        },
+        {
+          "word": "but",
+          "startSec": 21.96,
+          "endSec": 22.22
+        },
+        {
+          "word": "four",
+          "startSec": 22.22,
+          "endSec": 22.346
+        },
+        {
+          "word": "dollars",
+          "startSec": 22.346,
+          "endSec": 22.566
+        },
+        {
+          "word": "and",
+          "startSec": 22.566,
+          "endSec": 22.66
+        },
+        {
+          "word": "eighty-six",
+          "startSec": 22.66,
+          "endSec": 22.943
+        },
+        {
+          "word": "cents",
+          "startSec": 22.943,
+          "endSec": 23.1
+        },
+        {
+          "word": "vanishes",
+          "startSec": 23.1,
+          "endSec": 23.96
+        },
+        {
+          "word": "into",
+          "startSec": 23.96,
+          "endSec": 24.26
+        },
+        {
+          "word": "Cost",
+          "startSec": 24.26,
+          "endSec": 24.56
+        },
+        {
+          "word": "of",
+          "startSec": 24.56,
+          "endSec": 24.78
+        },
+        {
+          "word": "Revenue,",
+          "startSec": 24.78,
+          "endSec": 25.02
+        },
+        {
+          "word": "led",
+          "startSec": 25.3,
+          "endSec": 25.44
+        },
+        {
+          "word": "by",
+          "startSec": 25.44,
+          "endSec": 25.64
+        },
+        {
+          "word": "commercial",
+          "startSec": 25.64,
+          "endSec": 25.94
+        },
+        {
+          "word": "auto",
+          "startSec": 25.94,
+          "endSec": 26.34
+        },
+        {
+          "word": "insurance!",
+          "startSec": 26.34,
+          "endSec": 26.72
+        },
+        {
+          "word": "After",
+          "startSec": 26.72,
+          "endSec": 27.28
+        },
+        {
+          "word": "overhead,",
+          "startSec": 27.28,
+          "endSec": 27.72
+        },
+        {
+          "word": "Uber's",
+          "startSec": 27.96,
+          "endSec": 28.26
+        },
+        {
+          "word": "real",
+          "startSec": 28.26,
+          "endSec": 28.4
+        },
+        {
+          "word": "operating",
+          "startSec": 28.4,
+          "endSec": 28.7
+        },
+        {
+          "word": "profit",
+          "startSec": 28.7,
+          "endSec": 29.16
+        },
+        {
+          "word": "is",
+          "startSec": 29.16,
+          "endSec": 29.38
+        },
+        {
+          "word": "eighty-six",
+          "startSec": 29.38,
+          "endSec": 29.964
+        },
+        {
+          "word": "cents.",
+          "startSec": 29.964,
+          "endSec": 30.56
+        },
+        {
+          "word": "The",
+          "startSec": 30.56,
+          "endSec": 30.72
+        },
+        {
+          "word": "twist?",
+          "startSec": 30.72,
+          "endSec": 30.86
+        },
+        {
+          "word": "Uber",
+          "startSec": 31.24,
+          "endSec": 31.38
+        },
+        {
+          "word": "built",
+          "startSec": 31.38,
+          "endSec": 31.64
+        },
+        {
+          "word": "its",
+          "startSec": 31.64,
+          "endSec": 31.86
+        },
+        {
+          "word": "own",
+          "startSec": 31.86,
+          "endSec": 32.02
+        },
+        {
+          "word": "captive",
+          "startSec": 32.02,
+          "endSec": 32.28
+        },
+        {
+          "word": "insurance",
+          "startSec": 32.28,
+          "endSec": 32.58
+        },
+        {
+          "word": "vault",
+          "startSec": 32.58,
+          "endSec": 32.98
+        },
+        {
+          "word": "holding",
+          "startSec": 33.18,
+          "endSec": 33.36
+        },
+        {
+          "word": "thirteen",
+          "startSec": 33.36,
+          "endSec": 33.769
+        },
+        {
+          "word": "point",
+          "startSec": 33.769,
+          "endSec": 34.024
+        },
+        {
+          "word": "seven",
+          "startSec": 34.024,
+          "endSec": 34.28
+        },
+        {
+          "word": "billion",
+          "startSec": 34.28,
+          "endSec": 34.72
+        },
+        {
+          "word": "dollars",
+          "startSec": 34.72,
+          "endSec": 34.88
+        },
+        {
+          "word": "in",
+          "startSec": 34.72,
+          "endSec": 35.2
+        },
+        {
+          "word": "reserves",
+          "startSec": 35.2,
+          "endSec": 35.34
+        },
+        {
+          "word": "by",
+          "startSec": 35.34,
+          "endSec": 35.72
+        },
+        {
+          "word": "third-quarter",
+          "startSec": 35.72,
+          "endSec": 36.287
+        },
+        {
+          "word": "twenty",
+          "startSec": 36.287,
+          "endSec": 36.571
+        },
+        {
+          "word": "twenty-six,",
+          "startSec": 36.571,
+          "endSec": 37.1
+        },
+        {
+          "word": "earning",
+          "startSec": 37.1,
+          "endSec": 37.28
+        },
+        {
+          "word": "hundreds",
+          "startSec": 37.28,
+          "endSec": 37.7
+        },
+        {
+          "word": "of",
+          "startSec": 37.7,
+          "endSec": 37.86
+        },
+        {
+          "word": "millions",
+          "startSec": 37.86,
+          "endSec": 38.04
+        },
+        {
+          "word": "in",
+          "startSec": 38.04,
+          "endSec": 38.34
+        },
+        {
+          "word": "bond",
+          "startSec": 38.34,
+          "endSec": 38.58
+        },
+        {
+          "word": "interest",
+          "startSec": 38.58,
+          "endSec": 38.86
+        },
+        {
+          "word": "while",
+          "startSec": 39.14,
+          "endSec": 39.26
+        },
+        {
+          "word": "claims",
+          "startSec": 39.26,
+          "endSec": 39.52
+        },
+        {
+          "word": "wait",
+          "startSec": 39.52,
+          "endSec": 39.78
+        },
+        {
+          "word": "years",
+          "startSec": 39.78,
+          "endSec": 40.08
+        },
+        {
+          "word": "to",
+          "startSec": 40.08,
+          "endSec": 40.34
+        },
+        {
+          "word": "settle!",
+          "startSec": 40.34,
+          "endSec": 40.56
+        }
+      ]
+    },
+    {
+      "id": "short2",
+      "compId": "Ep14Short2Vertical",
+      "title": "Why Uber's Profit Dropped 92% While Cash Surged",
+      "voSrc": "audio/ep14/vertical/ep14_short2_vo.mp3",
+      "bgmSrc": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "voDurationSec": 36.781,
+      "durationFrames": 1134,
+      "durationSec": 37.8,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.22,
+      "maxBeatSec": 17.13,
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 355,
+          "durationFrames": 355,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 103
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 103,
+              "durationFrames": 85
+            },
+            {
+              "id": "b01_hook_s03",
+              "startFrame": 188,
+              "durationFrames": 78
+            },
+            {
+              "id": "b01_hook_s04",
+              "startFrame": 266,
+              "durationFrames": 89
+            }
+          ]
+        },
+        {
+          "id": "b02_tax_mirage",
+          "role": "tax_mirage",
+          "startFrame": 355,
+          "endFrame": 869,
+          "durationFrames": 514,
+          "subBeats": [
+            {
+              "id": "b02_tax_mirage_s01",
+              "startFrame": 0,
+              "durationFrames": 86
+            },
+            {
+              "id": "b02_tax_mirage_s02",
+              "startFrame": 86,
+              "durationFrames": 85
+            },
+            {
+              "id": "b02_tax_mirage_s03",
+              "startFrame": 171,
+              "durationFrames": 86
+            },
+            {
+              "id": "b02_tax_mirage_s04",
+              "startFrame": 257,
+              "durationFrames": 86
+            },
+            {
+              "id": "b02_tax_mirage_s05",
+              "startFrame": 343,
+              "durationFrames": 85
+            },
+            {
+              "id": "b02_tax_mirage_s06",
+              "startFrame": 428,
+              "durationFrames": 86
+            }
+          ]
+        },
+        {
+          "id": "b03_cash_truth",
+          "role": "cash_truth",
+          "startFrame": 869,
+          "endFrame": 1134,
+          "durationFrames": 265,
+          "subBeats": [
+            {
+              "id": "b03_cash_truth_s01",
+              "startFrame": 0,
+              "durationFrames": 88
+            },
+            {
+              "id": "b03_cash_truth_s02",
+              "startFrame": 88,
+              "durationFrames": 89
+            },
+            {
+              "id": "b03_cash_truth_s03",
+              "startFrame": 177,
+              "durationFrames": 88
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "In",
+          "startSec": 0.0,
+          "endSec": 0.06
+        },
+        {
+          "word": "third-quarter",
+          "startSec": 0.06,
+          "endSec": 0.553
+        },
+        {
+          "word": "twenty",
+          "startSec": 0.553,
+          "endSec": 0.8
+        },
+        {
+          "word": "twenty-six,",
+          "startSec": 0.8,
+          "endSec": 1.26
+        },
+        {
+          "word": "Uber's",
+          "startSec": 1.26,
+          "endSec": 1.48
+        },
+        {
+          "word": "headline",
+          "startSec": 1.48,
+          "endSec": 1.68
+        },
+        {
+          "word": "net",
+          "startSec": 1.68,
+          "endSec": 1.94
+        },
+        {
+          "word": "profit",
+          "startSec": 1.94,
+          "endSec": 2.12
+        },
+        {
+          "word": "crashed",
+          "startSec": 2.12,
+          "endSec": 2.36
+        },
+        {
+          "word": "ninety-two",
+          "startSec": 2.36,
+          "endSec": 2.894
+        },
+        {
+          "word": "percent,",
+          "startSec": 2.894,
+          "endSec": 3.44
+        },
+        {
+          "word": "dropping",
+          "startSec": 3.44,
+          "endSec": 3.7
+        },
+        {
+          "word": "from",
+          "startSec": 3.7,
+          "endSec": 3.96
+        },
+        {
+          "word": "six",
+          "startSec": 3.96,
+          "endSec": 4.124
+        },
+        {
+          "word": "point",
+          "startSec": 4.124,
+          "endSec": 4.396
+        },
+        {
+          "word": "six",
+          "startSec": 4.396,
+          "endSec": 4.56
+        },
+        {
+          "word": "billion",
+          "startSec": 4.56,
+          "endSec": 4.78
+        },
+        {
+          "word": "dollars",
+          "startSec": 4.78,
+          "endSec": 4.94
+        },
+        {
+          "word": "down",
+          "startSec": 4.78,
+          "endSec": 5.22
+        },
+        {
+          "word": "to",
+          "startSec": 5.22,
+          "endSec": 5.32
+        },
+        {
+          "word": "five",
+          "startSec": 5.32,
+          "endSec": 5.386
+        },
+        {
+          "word": "hundred",
+          "startSec": 5.386,
+          "endSec": 5.501
+        },
+        {
+          "word": "twelve",
+          "startSec": 5.501,
+          "endSec": 5.6
+        },
+        {
+          "word": "million.",
+          "startSec": 5.6,
+          "endSec": 6.28
+        },
+        {
+          "word": "Yet",
+          "startSec": 6.52,
+          "endSec": 6.68
+        },
+        {
+          "word": "in",
+          "startSec": 6.68,
+          "endSec": 6.88
+        },
+        {
+          "word": "that",
+          "startSec": 6.88,
+          "endSec": 7.0
+        },
+        {
+          "word": "exact",
+          "startSec": 7.0,
+          "endSec": 7.12
+        },
+        {
+          "word": "same",
+          "startSec": 7.12,
+          "endSec": 7.38
+        },
+        {
+          "word": "quarter,",
+          "startSec": 7.38,
+          "endSec": 7.58
+        },
+        {
+          "word": "Uber's",
+          "startSec": 7.82,
+          "endSec": 8.06
+        },
+        {
+          "word": "real",
+          "startSec": 8.06,
+          "endSec": 8.3
+        },
+        {
+          "word": "operating",
+          "startSec": 8.3,
+          "endSec": 8.64
+        },
+        {
+          "word": "profit",
+          "startSec": 8.64,
+          "endSec": 9.0
+        },
+        {
+          "word": "jumped",
+          "startSec": 9.0,
+          "endSec": 9.28
+        },
+        {
+          "word": "thirty",
+          "startSec": 9.28,
+          "endSec": 9.615
+        },
+        {
+          "word": "percent!",
+          "startSec": 9.615,
+          "endSec": 10.24
+        },
+        {
+          "word": "How",
+          "startSec": 10.24,
+          "endSec": 10.58
+        },
+        {
+          "word": "can",
+          "startSec": 10.58,
+          "endSec": 10.7
+        },
+        {
+          "word": "both",
+          "startSec": 10.7,
+          "endSec": 10.8
+        },
+        {
+          "word": "numbers",
+          "startSec": 10.8,
+          "endSec": 11.04
+        },
+        {
+          "word": "be",
+          "startSec": 11.04,
+          "endSec": 11.24
+        },
+        {
+          "word": "true?",
+          "startSec": 11.24,
+          "endSec": 11.38
+        },
+        {
+          "word": "Open",
+          "startSec": 11.84,
+          "endSec": 11.88
+        },
+        {
+          "word": "Uber's",
+          "startSec": 11.84,
+          "endSec": 12.16
+        },
+        {
+          "word": "twenty",
+          "startSec": 12.16,
+          "endSec": 12.287
+        },
+        {
+          "word": "twenty-five",
+          "startSec": 12.287,
+          "endSec": 12.5
+        },
+        {
+          "word": "Form",
+          "startSec": 12.5,
+          "endSec": 12.92
+        },
+        {
+          "word": "ten-K.",
+          "startSec": 12.92,
+          "endSec": 13.72
+        },
+        {
+          "word": "Uber",
+          "startSec": 13.72,
+          "endSec": 13.76
+        },
+        {
+          "word": "earned",
+          "startSec": 13.72,
+          "endSec": 13.94
+        },
+        {
+          "word": "five",
+          "startSec": 13.94,
+          "endSec": 14.127
+        },
+        {
+          "word": "point",
+          "startSec": 14.127,
+          "endSec": 14.36
+        },
+        {
+          "word": "five",
+          "startSec": 14.36,
+          "endSec": 14.547
+        },
+        {
+          "word": "seven",
+          "startSec": 14.547,
+          "endSec": 14.78
+        },
+        {
+          "word": "billion",
+          "startSec": 14.78,
+          "endSec": 14.96
+        },
+        {
+          "word": "dollars",
+          "startSec": 14.96,
+          "endSec": 15.12
+        },
+        {
+          "word": "in",
+          "startSec": 14.96,
+          "endSec": 15.46
+        },
+        {
+          "word": "operating",
+          "startSec": 15.46,
+          "endSec": 15.64
+        },
+        {
+          "word": "profit,",
+          "startSec": 15.64,
+          "endSec": 16.1
+        },
+        {
+          "word": "yet",
+          "startSec": 16.1,
+          "endSec": 16.32
+        },
+        {
+          "word": "reported",
+          "startSec": 16.32,
+          "endSec": 16.58
+        },
+        {
+          "word": "ten",
+          "startSec": 16.58,
+          "endSec": 16.782
+        },
+        {
+          "word": "point",
+          "startSec": 16.782,
+          "endSec": 17.12
+        },
+        {
+          "word": "zero",
+          "startSec": 17.12,
+          "endSec": 17.39
+        },
+        {
+          "word": "five",
+          "startSec": 17.39,
+          "endSec": 17.66
+        },
+        {
+          "word": "billion",
+          "startSec": 17.66,
+          "endSec": 18.02
+        },
+        {
+          "word": "dollars",
+          "startSec": 18.02,
+          "endSec": 18.18
+        },
+        {
+          "word": "in",
+          "startSec": 18.02,
+          "endSec": 18.4
+        },
+        {
+          "word": "net",
+          "startSec": 18.4,
+          "endSec": 18.54
+        },
+        {
+          "word": "profit",
+          "startSec": 18.54,
+          "endSec": 18.8
+        },
+        {
+          "word": "because",
+          "startSec": 18.8,
+          "endSec": 19.14
+        },
+        {
+          "word": "it",
+          "startSec": 19.14,
+          "endSec": 19.22
+        },
+        {
+          "word": "booked",
+          "startSec": 19.22,
+          "endSec": 19.32
+        },
+        {
+          "word": "a",
+          "startSec": 19.32,
+          "endSec": 19.46
+        },
+        {
+          "word": "negative",
+          "startSec": 19.46,
+          "endSec": 19.7
+        },
+        {
+          "word": "four",
+          "startSec": 19.7,
+          "endSec": 19.904
+        },
+        {
+          "word": "point",
+          "startSec": 19.904,
+          "endSec": 20.16
+        },
+        {
+          "word": "three",
+          "startSec": 20.16,
+          "endSec": 20.416
+        },
+        {
+          "word": "five",
+          "startSec": 20.416,
+          "endSec": 20.62
+        },
+        {
+          "word": "billion",
+          "startSec": 20.62,
+          "endSec": 20.9
+        },
+        {
+          "word": "dollar",
+          "startSec": 20.9,
+          "endSec": 21.06
+        },
+        {
+          "word": "tax",
+          "startSec": 20.9,
+          "endSec": 21.38
+        },
+        {
+          "word": "bill!",
+          "startSec": 21.38,
+          "endSec": 21.68
+        },
+        {
+          "word": "Unlocking",
+          "startSec": 22.02,
+          "endSec": 22.34
+        },
+        {
+          "word": "a",
+          "startSec": 22.34,
+          "endSec": 22.44
+        },
+        {
+          "word": "five",
+          "startSec": 22.44,
+          "endSec": 22.68
+        },
+        {
+          "word": "billion",
+          "startSec": 22.68,
+          "endSec": 22.88
+        },
+        {
+          "word": "dollar",
+          "startSec": 22.88,
+          "endSec": 23.04
+        },
+        {
+          "word": "Netherlands",
+          "startSec": 22.88,
+          "endSec": 23.54
+        },
+        {
+          "word": "deferred-tax",
+          "startSec": 23.54,
+          "endSec": 24.12
+        },
+        {
+          "word": "shield",
+          "startSec": 24.12,
+          "endSec": 24.4
+        },
+        {
+          "word": "from",
+          "startSec": 24.4,
+          "endSec": 24.58
+        },
+        {
+          "word": "old",
+          "startSec": 24.58,
+          "endSec": 24.86
+        },
+        {
+          "word": "startup",
+          "startSec": 24.86,
+          "endSec": 25.36
+        },
+        {
+          "word": "losses",
+          "startSec": 25.36,
+          "endSec": 25.52
+        },
+        {
+          "word": "inflated",
+          "startSec": 25.52,
+          "endSec": 25.9
+        },
+        {
+          "word": "reported",
+          "startSec": 25.9,
+          "endSec": 26.46
+        },
+        {
+          "word": "profit",
+          "startSec": 26.46,
+          "endSec": 26.86
+        },
+        {
+          "word": "while",
+          "startSec": 26.86,
+          "endSec": 27.12
+        },
+        {
+          "word": "cash",
+          "startSec": 27.12,
+          "endSec": 27.3
+        },
+        {
+          "word": "taxes",
+          "startSec": 27.3,
+          "endSec": 27.64
+        },
+        {
+          "word": "were",
+          "startSec": 27.64,
+          "endSec": 27.94
+        },
+        {
+          "word": "just",
+          "startSec": 27.94,
+          "endSec": 28.1
+        },
+        {
+          "word": "three",
+          "startSec": 28.1,
+          "endSec": 28.148
+        },
+        {
+          "word": "hundred",
+          "startSec": 28.148,
+          "endSec": 28.214
+        },
+        {
+          "word": "forty-five",
+          "startSec": 28.214,
+          "endSec": 28.3
+        },
+        {
+          "word": "million.",
+          "startSec": 28.3,
+          "endSec": 28.96
+        },
+        {
+          "word": "Once",
+          "startSec": 28.96,
+          "endSec": 29.34
+        },
+        {
+          "word": "that",
+          "startSec": 29.34,
+          "endSec": 29.5
+        },
+        {
+          "word": "one-time",
+          "startSec": 29.5,
+          "endSec": 29.8
+        },
+        {
+          "word": "tax",
+          "startSec": 29.8,
+          "endSec": 30.02
+        },
+        {
+          "word": "boost",
+          "startSec": 30.02,
+          "endSec": 30.22
+        },
+        {
+          "word": "lapped",
+          "startSec": 30.22,
+          "endSec": 30.52
+        },
+        {
+          "word": "in",
+          "startSec": 30.52,
+          "endSec": 30.62
+        },
+        {
+          "word": "twenty",
+          "startSec": 30.62,
+          "endSec": 30.906
+        },
+        {
+          "word": "twenty-six,",
+          "startSec": 30.906,
+          "endSec": 31.44
+        },
+        {
+          "word": "paper",
+          "startSec": 31.44,
+          "endSec": 31.54
+        },
+        {
+          "word": "net",
+          "startSec": 31.54,
+          "endSec": 31.8
+        },
+        {
+          "word": "income",
+          "startSec": 31.8,
+          "endSec": 32.0
+        },
+        {
+          "word": "plunged",
+          "startSec": 32.0,
+          "endSec": 32.34
+        },
+        {
+          "word": "ninety-two",
+          "startSec": 32.34,
+          "endSec": 32.846
+        },
+        {
+          "word": "percent",
+          "startSec": 32.846,
+          "endSec": 33.24
+        },
+        {
+          "word": "even",
+          "startSec": 33.24,
+          "endSec": 33.58
+        },
+        {
+          "word": "as",
+          "startSec": 33.58,
+          "endSec": 33.7
+        },
+        {
+          "word": "Uber",
+          "startSec": 33.7,
+          "endSec": 33.84
+        },
+        {
+          "word": "generated",
+          "startSec": 33.84,
+          "endSec": 34.24
+        },
+        {
+          "word": "seven",
+          "startSec": 34.24,
+          "endSec": 34.509
+        },
+        {
+          "word": "point",
+          "startSec": 34.509,
+          "endSec": 34.778
+        },
+        {
+          "word": "six",
+          "startSec": 34.778,
+          "endSec": 34.94
+        },
+        {
+          "word": "billion",
+          "startSec": 34.94,
+          "endSec": 35.22
+        },
+        {
+          "word": "dollars",
+          "startSec": 35.22,
+          "endSec": 35.38
+        },
+        {
+          "word": "in",
+          "startSec": 35.22,
+          "endSec": 35.64
+        },
+        {
+          "word": "nine-month",
+          "startSec": 35.64,
+          "endSec": 35.94
+        },
+        {
+          "word": "free",
+          "startSec": 35.94,
+          "endSec": 36.14
+        },
+        {
+          "word": "cash",
+          "startSec": 36.14,
+          "endSec": 36.34
+        },
+        {
+          "word": "flow!",
+          "startSec": 36.34,
+          "endSec": 36.56
+        }
+      ]
+    }
+  ]
+}

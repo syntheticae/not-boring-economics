@@ -1,0 +1,88 @@
+{
+  "episode": "ep30",
+  "title": "Why Flying Farther Costs $200 Less",
+  "thumbnail": "media/ep30/Ep30_Thumb_A.png",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "GAO": "G A O",
+    "DINAMO": "DYNAMO",
+    "Skiplagged": "Skip lagged",
+    "Aktarer": "Ak-tah-rer",
+    "Zaman": "Zah-mahn",
+    "Lufthansa": "Loof-tahn-zah",
+    "Pigou": "Pee-goo",
+    "Borenstein": "Boren-steen",
+    "Brueckner": "Brook-ner",
+    "Spiller": "Spill-er",
+    "Gaggero": "Gah-jeh-ro",
+    "Luttmann": "Loot-mahn",
+    "Hengqing": "Heng-ching",
+    "Ye": "Yeh"
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "compId": "Ep30Ch01HiddenCityHook",
+      "title": "Why Flying Farther Costs Over $200 Less",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:charlotte_fare_paradox]] How can your airline charge you over $400 to stop in Charlotte, yet only $150 to fly past it to New York? Sounds backward. In 2023, CBS News documented a teenager flying out of Gainesville, Florida on that exact American Airlines itinerary. Booking past Charlotte to New York cut his airfare by more than half. [[BEAT:gate_cancellation]] He didn't want New York at all. His family lived near Charlotte, so he planned to walk out during the layover. Instead, gate agents spotted his North Carolina ID, canceled the itinerary, and required a full-price nonstop replacement ticket. American then issued a three-year ban. [[BEAT:hidden_city_scale]] Economists call this pricing quirk hidden-city ticketing, and it's far from a rare glitch. A landmark economic study by Gaggero and Luttmann tracked nearly half a million fares across major carriers. Nearly 24% of legacy airline itineraries were cheaper when booking a farther destination. Budget carriers showed that inversion under 4% of the time. [[BEAT:pricing_puzzle]] Think about how weird that looks on paper. Flying farther burns extra jet fuel, uses another crew, and fills another seat. Yet the longer itinerary costs over $200 less than getting off halfway. You aren't looking at a software mistake. You're looking at the hidden architecture of modern airfare."
+      ]
+    },
+    {
+      "id": "ch02",
+      "compId": "Ep30Ch02DeregulationOrigin",
+      "title": "How 1978 Deregulation Built Fortress Hubs",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:cab_regulated_era]] Airfares didn't always bend geometry like this. Before late 1978, you couldn't stumble onto a cheaper connecting flight in America. A federal agency called the Civil Aeronautics Board approved every route and set ticket prices strictly by distance. Fly more miles, pay more cash. Simple math. [[BEAT:deregulation_act]] Then Congress flipped the switch. On October 24, 1978, President Jimmy Carter signed the Airline Deregulation Act into law, stripping federal regulators of control over routes and fares. Airlines could suddenly fly anywhere they liked and charge whatever your market would bear. The old direct route map shattered fast. [[BEAT:hub_spoke_funnel]] Carriers realized flying half-empty planes directly between small towns burned cash. So they rebuilt America around hub and spoke funnels. Instead of linking dozens of spoke cities directly, an airline collects travelers from every nearby town, pours them into a central hub, and connects them onward. Economists Jan Brueckner and Pablo Spiller proved in 1994 that funneling traffic through hubs creates massive economies of density. [[BEAT:fortress_consolidation]] Bigger planes fly fuller cabins and leave more often, slashing per-seat operating costs. Travelers in tiny spoke cities gained faster nationwide connections. Yet that exact same funnel handed legacy carriers something far more lucrative at the center of the wheel. It gave them fortress hubs."
+      ]
+    },
+    {
+      "id": "ch03",
+      "compId": "Ep30Ch03FortressHubMath",
+      "title": "Fortress Hubs and Third-Degree Price Discrimination",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:fortress_share_data]] Look at federal Department of Transportation market-share data, and you'll see why hub geography rewires ticket prices. American Airlines controls nearly 89% of system traffic at Charlotte when you count its regional partners. Delta commands over 80% of traffic in Atlanta with its regional affiliates. United dominates Newark and Houston the exact same way. [[BEAT:hub_premium_proof]] Dominance shows up straight on your receipt. Economist Severin Borenstein proved that an airline holding half an endpoint airport's traffic charges roughly 12% more than a small rival on comparable routes. Yet a landmark 2001 federal audit went even further. Across dominated hubs lacking a low-fare competitor, millions of passengers paid an average hub premium of 41%. [[BEAT:pigou_price_split]] That's textbook third-degree price discrimination, first mapped by economist Arthur Pigou. Airlines don't price seats by miles or fuel burned. Instead, they price competition between specific city pairs. If you need a nonstop flight straight into Charlotte for a client meeting, your schedule is tight and your choices are thin. So you pay the fortress toll. [[BEAT:arbitrage_board_split]] Now watch what happens on the exact same morning plane if your ticket continues to New York. On Gainesville to New York, American has to fight Delta through Atlanta plus rival airlines serving nearby Florida airports. Suddenly you've got options. So American slashes the connecting fare to match competitors, while the nonstop flyer pays $250 more for a shorter ride."
+      ]
+    },
+    {
+      "id": "ch04",
+      "compId": "Ep30Ch04YieldManagementEngine",
+      "title": "Inside the Algorithms Pricing Your Seat",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:perishable_inventory]] Why would an airline ever discount a connecting seat down to $150 when jet fuel and pilots cost a fortune? Because an airplane seat is the most perishable product on earth. Once that cabin door locks before takeoff, an empty seat earns $0 forever. Yet you can't shelve it for tomorrow. [[BEAT:tiny_marginal_cost]] Meanwhile, federal aviation data shows U.S. domestic flights already run over 80% full on average. The jet, the pilots, and the airport gate are paid for either way. Putting an extra passenger into an open seat adds under $50 in extra fuel weight and handling. So anything above that helps pay down fixed overhead. [[BEAT:littlewood_emsr_math]] Airlines turned that math into an algorithmic science. Back in 1972, Kenneth Littlewood at British Overseas Airways wrote a crisp rule: sell a cheap seat only if it beats the expected value of holding it for a late buyer. MIT researchers later expanded that rule into multi-class yield management software. [[BEAT:crandall_dinamo_win]] Instead of cutting every fare to fight budget rivals, American Airlines CEO Robert Crandall launched a yield engine called DINAMO in 1985 alongside discounted Super Saver fares. Upstart rival People Express collapsed soon after. A peer-reviewed operations journal later reported American's software generated $1.4 billion in added revenue over three years. That code still builds invisible price fences inside every cabin today."
+      ]
+    },
+    {
+      "id": "ch05",
+      "compId": "Ep30Ch05HubSpokeRunway3D",
+      "title": "Inside the Fortress Hub Runway",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:runway_diorama_3d]] Picture a bright fortress hub terminal from above so you can watch both fares move at once. A commercial jet touches down on the Charlotte runway after flying in from Gainesville. Inside that cabin, passengers sit side by side. They eat the exact same pretzels and breathe the exact same air. [[BEAT:coin_stack_divergence_3d]] Yet their fare stacks look totally different. At the Charlotte nonstop gate, American controls nearly 89% of the traffic, so the nonstop fare towers above $400. Just past that gate, the connecting leg continues toward a fiercely contested New York market, dropping the combined ticket to $150. Same plane. Same seat. Wildly different leverage. [[BEAT:price_fence_breach]] Hidden-city ticketing smashes straight through that price fence. A hub traveler buys the cheaper contested ticket and walks out into Charlotte. Still, the airline's physical network pushes back automatically. Checked suitcases always get tagged to the final destination, and skipping a connecting leg cancels every remaining flight on your itinerary. [[BEAT:late_week_spike]] Remember that large academic study of airline fares. Early bookings showed modest hidden-city gaps around $24 on average. Yet inside the final week before takeoff, when urgent business flyers can't wait, average savings jumped past $100. Timing widens the fence fast."
+      ]
+    },
+    {
+      "id": "ch06",
+      "compId": "Ep30Ch06SkiplaggedLawsuits",
+      "title": "Why Airlines Took Hidden-City Sites to Court",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:contract_not_crime]] Here's the legal twist most travelers miss. Getting off a plane during a layover isn't a crime under federal law. Instead, airlines ban hidden-city tickets inside their private Contract of Carriage. Break that fine print, and a carrier can cancel remaining legs, wipe out frequent-flyer miles, or ban you from flying. [[BEAT:united_zaman_dismissal]] Enforcing rules against millions of flyers is messy, so airlines went after the websites exposing the gaps. In November 2014, United Airlines and Orbitz sued the founder of Skiplagged, Aktarer Zaman, in Chicago for $75,000 in alleged lost revenue. Orbitz reached a settlement. Months later, Judge John Robert Blakey dismissed United's suit because Zaman operated in New York, not Illinois. [[BEAT:lufthansa_berlin_loss]] European courts pushed back even harder. In 2019, a Berlin court rejected Lufthansa's claim for 2,112 euros against a passenger who skipped the final return leg of a round-trip business ticket between Oslo and Seattle via Frankfurt. The judge tossed the suit over opaque fare rules, and Lufthansa dropped its appeal. [[BEAT:american_skiplagged_verdict]] So American Airlines tried a sharper legal weapon in Texas federal court. Judge Mark Pittman dismissed American's contract and interference claims, and jurors awarded $0 on trademark claims. However, Judge Pittman had already found copyright infringement over American's website materials, so jurors awarded $9.4 million in damages and forfeited profits. Pittman upheld that verdict plus a permanent injunction in 2025, and both sides are now appealing."
+      ]
+    },
+    {
+      "id": "ch07",
+      "compId": "Ep30Ch07CrossSubsidyTrap",
+      "title": "Why Banning Hub Pricing Could Raise Your Fare",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:obvious_fix_trap]] After seeing a $400 nonstop sit beside a $150 connecting ticket, the obvious fix sounds easy. Force airlines to price strictly by miles, or ban them from enforcing hidden-city rules. Problem solved, right? Not so fast. Economics rarely hands out free lunches. [[BEAT:gao_audit_warning]] Back in 2001, federal GAO auditors investigated hidden-city rules after finding inverted fares in roughly 17% of surveyed domestic markets. Federal analysts reached a blunt conclusion. If Congress forced airlines to allow hidden-city ticketing, carriers wouldn't slash nonstop hub prices down to match discounts. Instead, they'd protect hub profits by hiking connecting fares. [[BEAT:wang_ye_equilibrium]] Later mathematical modeling backed up that warning. A 2016 Transportation Science study by Tong Wang and Hengqing Ye showed widespread hidden-city arbitrage can cut airline revenue by up to 50% in the worst case. To stop the bleeding, airlines pull cheap fare buckets off thin spoke routes. Smaller cities lose flights, and budget connecting travelers pay higher prices. [[BEAT:final_boarding_takeaway]] So your airline ticket isn't a mileage meter measuring jet fuel across the sky. It's a live map of market power, perishable seats, and cross-subsidies linking small towns to giant fortress hubs. Every time a longer flight costs $200 less than a direct seat, you're watching competition win across the full route while monopoly still holds the hub."
+      ]
+    }
+  ]
+}

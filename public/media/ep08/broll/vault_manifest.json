@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep08",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep08",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep08",
+  "assetName": "ep08_broll_vault.tar.gz",
+  "archiveBytes": 38709345,
+  "archiveSha256": "4eae351b7528a9af5ab6de9617b0fa1f502dea34bcbac32c0f4898bd770596ef",
+  "rawTotalBytes": 38718720,
+  "clipCount": 12,
+  "archivedUtc": "2026-12-24T02:06:10Z",
+  "restoreCommand": "py scripts/archive_episode_media.py restore --episode ep08",
+  "files": [
+    {
+      "name": "broll_01_server_rack.mp4",
+      "bytes": 1456146,
+      "sha256": "0aa844d7ec5780093d54b922fbd3fcbfc36ec3a566eb6b9008d91ac262e20f4f"
+    },
+    {
+      "name": "broll_02_smartphone_user.mp4",
+      "bytes": 3777893,
+      "sha256": "96ade07028bb50fd10022451c86ed58e7a4109879e8607bf882794eb224bf2be"
+    },
+    {
+      "name": "broll_03_microchip_board.mp4",
+      "bytes": 2509716,
+      "sha256": "c144c520609b8a4ab81bcf45cd116cd0ead5916788331c6efd1283b3e1375028"
+    },
+    {
+      "name": "broll_04_silicon_cpu.mp4",
+      "bytes": 2115330,
+      "sha256": "beb95ad3610571e647df9534da4b4d323077ce3b16c0ee7230655c595f157b66"
+    },
+    {
+      "name": "broll_05_cash_fan.mp4",
+      "bytes": 3194030,
+      "sha256": "5a727a2c2899eeabcc6899c77271aa11e31aa2ba2853b75113904b0608d6a0df"
+    },
+    {
+      "name": "broll_06_counting_dollars.mp4",
+      "bytes": 4896737,
+      "sha256": "8824f42003fc1f415c6ef2ed27e24655924c7379eddacca3218e898da2353779"
+    },
+    {
+      "name": "broll_07_dollar_calculator.mp4",
+      "bytes": 2923314,
+      "sha256": "84ff0688f0b98959347d4d091ad2c605d5ae297354d803d3e2bcaa8282e51525"
+    },
+    {
+      "name": "broll_08_audit_desk.mp4",
+      "bytes": 1567702,
+      "sha256": "5e85374f9cfe8c73e69e23b95db155e03e744b5b4a1d28c74f88c3e57110a428"
+    },
+    {
+      "name": "broll_09_boardroom_audit.mp4",
+      "bytes": 2260391,
+      "sha256": "728b1ee58cbb59dab751257e2cb10aea40235329df1c9b45afe5abe2e03572e9"
+    },
+    {
+      "name": "broll_10_glass_skyline.mp4",
+      "bytes": 6800792,
+      "sha256": "001a7df32ad7c83d27f1e14cd80e8d3baa00d854cde6cd20f16a6ceecc58bcb2"
+    },
+    {
+      "name": "broll_11_crane_buildout.mp4",
+      "bytes": 5250315,
+      "sha256": "b36f95c1441407ab2fb517ebc023fbc39a54555f8b349c28f4b645b9d291e1e8"
+    },
+    {
+      "name": "broll_12_power_grid.mp4",
+      "bytes": 1966354,
+      "sha256": "28c1f016ae9f86ba65c0292a9aa4ed501bd68989b7715282102d7628aa96ea31"
+    }
+  ]
+}

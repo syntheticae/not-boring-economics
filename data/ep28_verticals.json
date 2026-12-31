@@ -1,0 +1,30 @@
+{
+  "episode": "ep28",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "Leicester": "Lester",
+    "4011": "forty eleven",
+    "PLU": "P L U",
+    "FMI": "F M I",
+    "ECR": "E C R"
+  },
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep28Short1Vertical",
+      "kind": "standalone_short",
+      "title": "Why One Unscanned Steak Wipes Out 10 Paid Grocery Carts",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "text": "[[BEAT:hook]] When you pay $100 for groceries, the store keeps barely $2, yet one unscanned $20 steak still wipes out nearly ten paid carts. [[BEAT:payroll_bait]] Supermarkets bet big on self-checkout because replacing four human cashiers with one attendant saves $98,640 a year in base wages. On a corporate spreadsheet, letting you scan and bag groceries for free looked like easy profit. [[PAUSE:0.52]] [[BEAT:margin_wipeout]] Then independent retail auditors checked actual lane losses. Stores running self-checkout saw missing inventory run up to 147% higher than at staffed lanes. Because grocery profit margins sit razor thin, losing an extra sliver of food wipes out every dollar of payroll savings and pushes the pod into the red. [[PAUSE:0.50]] [[BEAT:loop_turn]] That math forced chains like Target and Dollar General to cap express lanes or rip machines right off the floor, because"
+    },
+    {
+      "id": "short2",
+      "compId": "Ep28Short2Vertical",
+      "kind": "standalone_short",
+      "title": "Why Honest Mistakes Broke Self-Checkout as Much as Theft",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "text": "[[BEAT:hook]] You pay the price after 12,000 stores pulled kiosks, yet over half of self-checkout losses still happen without theft. [[BEAT:error_split]] Retail chains love blaming brazen shoplifters when they rip out kiosks across America. Yet a global University of Leicester survey spanning 93 major chains found deliberate theft drives less than half of self-checkout inventory loss. [[PAUSE:0.52]] [[BEAT:friction_math]] So where does the rest vanish? Honest, rushed shoppers just like you. Tired customers miss barcodes on soda packs, forget cases of water under the cart, or tap the wrong produce code on a finicky screen. Even beyond jokes about punching code 4011 for cheap bananas, everyday errors freeze kiosks while one frazzled attendant sprints across six lanes. [[PAUSE:0.50]] [[BEAT:loop_turn]] That hidden friction forced Target to cap express kiosks at ten items and pushed major chains to bring cashiers back, which is why"
+    }
+  ]
+}

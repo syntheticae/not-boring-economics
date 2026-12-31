@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep32",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep32",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep32",
+  "assetName": "ep32_assets_vault.tar.gz",
+  "archiveBytes": 16097999,
+  "archiveSha256": "5ef78f7033011d689677e8907134dc9a66a753b0e883e70328cebd37ebae3b75",
+  "rawTotalBytes": 17753297,
+  "fileCount": 11,
+  "archivedUtc": "2026-12-31T03:36:20Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep32 --scope all",
+  "files": [
+    {
+      "path": "public/audio/ep32/full/ep32_ch01_vo.mp3",
+      "bytes": 2095916,
+      "sha256": "adc34e81e4ef26aa7ab9b69725efb23d1ce48a7eec0e9bb68cc504e05a81b634"
+    },
+    {
+      "path": "public/audio/ep32/full/ep32_ch02_vo.mp3",
+      "bytes": 2145836,
+      "sha256": "5d70ea4531eb30ce6c4864173980846e2f5d086e0db0a9857c35889f768a9b61"
+    },
+    {
+      "path": "public/audio/ep32/full/ep32_ch03_vo.mp3",
+      "bytes": 1824812,
+      "sha256": "4d5c0949f11f3c332ca0a41f91ae0846832e158a46aa62ec6d8262fe6975941f"
+    },
+    {
+      "path": "public/audio/ep32/full/ep32_ch04_vo.mp3",
+      "bytes": 2025260,
+      "sha256": "04c8c5ede8554ef7edf811c4b12576ce8f39ecd3ccd29f9814613b38d5e5c93c"
+    },
+    {
+      "path": "public/audio/ep32/full/ep32_ch05_vo.mp3",
+      "bytes": 1675820,
+      "sha256": "47e44e3964157e89db96fa09e0e797d24f79c9d66a29ad18c4e5dba4324fcf21"
+    },
+    {
+      "path": "public/audio/ep32/full/ep32_ch06_vo.mp3",
+      "bytes": 2056748,
+      "sha256": "fea0816bb3b229f8581b95968bfd14598dcc5b1e86cbd2e275149a1a681d33bc"
+    },
+    {
+      "path": "public/audio/ep32/full/ep32_ch07_vo.mp3",
+      "bytes": 1897004,
+      "sha256": "3c9780f49e65d9668de24bc41081d7dc683799be703494d364928a1007d5104e"
+    },
+    {
+      "path": "public/audio/ep32/vertical/ep32_short1_vo.mp3",
+      "bytes": 1531436,
+      "sha256": "aff7d2101f158f9c4661416e9e4ca118607800874c8b3deed437e6e8be01cbb1"
+    },
+    {
+      "path": "public/audio/ep32/vertical/ep32_short2_vo.mp3",
+      "bytes": 1479212,
+      "sha256": "f102fede3f0db54c972a94f5a09e13745ac9e74f194beb20abb355128a137709"
+    },
+    {
+      "path": "public/media/ep32/dough_ball_cutout.png",
+      "bytes": 527481,
+      "sha256": "e2feed97a1967ea693c5ead32b6f0c16db8672892bddddc601a5ae31e9feee8b"
+    },
+    {
+      "path": "public/media/ep32/pizza_box_cutout.png",
+      "bytes": 493772,
+      "sha256": "bcc667e6135da812e81e25bfd17bf3e6d5cb167cc7ea60e21ca0be75818d8c49"
+    }
+  ]
+}

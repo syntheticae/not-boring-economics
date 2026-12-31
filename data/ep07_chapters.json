@@ -1,0 +1,71 @@
+{
+  "episode": "ep07",
+  "title": "Ireland Closed Its Banks for 6 Months. Pubs Took Over.",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "chapters": [
+    {
+      "id": "ch01",
+      "compId": "Ep07Ch01ColdOpen",
+      "title": "May 1, 1970: 85% of Money Disappeared",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "parts": [
+        "[[BEAT:audit_slam]] On May first, nineteen seventy, Ireland locked the front doors of its four biggest clearing banks — and did not reopen them for two hundred days. Pull the official ledger line from that spring. Roughly eighty-five percent of the country's clearing money supply vanished behind heavy brass padlocks overnight. If that happened to your checking account tomorrow morning, you'd expect empty supermarket shelves, frozen payrolls, and an instant depression. [[BEAT:closure_freeze]] Instead, Ireland pulled off an experiment economists still study fifty-six years later. Ordinary citizens walked straight down to the corner pub, slid handwritten personal cheques across mahogany counters, and kept an entire modern nation running for six and a half months. By the time the dust settled, an estimated five billion pounds in uncleared cheques had stacked up — nearly three times Ireland's entire annual GDP. [[BEAT:gdp_paradox]] Now here's the twist that broke textbook economics. Real GDP didn't crash. It kept growing — up two point six six percent in nineteen seventy. No bank tellers. No clearing computers. No ATMs. Just eleven thousand pubs, one bartender for every hundred ninety adults, and the oldest financial engine on earth. Shared trust."
+      ]
+    },
+    {
+      "id": "ch02",
+      "compId": "Ep07Ch02TheBankLockout",
+      "title": "How Four Banks Froze a Whole Country",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "parts": [
+        "[[BEAT:three_strikes]] First, why on earth were the banks closed? Not a panic. Not a solvency crash. It was a bitter pay dispute between bank workers and the four dominant Associated Banks — Bank of Ireland, Allied Irish Banks, Northern Bank, and Ulster Bank. Ireland actually lived through three major bank strikes between nineteen sixty-six and nineteen seventy-six — nineteen sixty-six, nineteen seventy, and nineteen seventy-six — adding up to nearly a full year without clearing banks. Nineteen seventy was the monster: doors shut May first, reopened November seventeenth, and because short working hours began back in April, clearing backlogs didn't fully normalize until early nineteen seventy-one. [[BEAT:money_supply_split]] Here's how deep the freeze went. Those four Associated Banks held roughly sixty percent of all Irish bank deposits — and powered roughly eighty-five percent of everyday cheque clearing and payments. Once their iron gates slammed shut, physical banknotes plus the handful of tiny non-Associated banks left open accounted for less than fifteen percent of Ireland's normal money supply. [[BEAT:cash_scramble]] People saw the storm coming in April and ran to withdraw cash before the doors locked, pushing currency above December holiday levels. Then came the wild workaround documented by the Central Bank of Ireland in nineteen seventy-one. Deposits at open non-Associated banks surged seventy percent — adding one hundred million pounds. Post Office Savings Bank accounts climbed forty-three million pounds, and building societies added sixteen million. Irish currency in circulation jumped eighteen million pounds, over twelve percent. And British pounds — accepted one-for-one in Irish shops — flooded in eightfold, rocketing from five million pounds to roughly forty million, equal to a quarter of all Irish cash in circulation. Households paid in cash climbed from half to roughly sixty percent. Still, cash alone wasn't nearly enough to run an economy."
+      ]
+    },
+    {
+      "id": "ch03",
+      "compId": "Ep07Ch03PubsAsClearinghouses",
+      "title": "Why 11,000 Pubs Became Ireland's Central Bank",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "parts": [
+        "[[BEAT:pub_density]] So where do you get working money when eighty-five percent of your payments network is locked in vaults? Ireland already had the world's densest alternative branch network hiding in plain sight. Roughly eleven thousand local pubs — plus twelve thousand neighborhood shops. Do the math for nineteen seventy: Ireland had one pub for every one hundred ninety adults. Way more pubs than bank branches ever existed. [[BEAT:dempsey_quote]] Listen to John Dempsey, a publican in Balbriggan near Dublin, recorded in the Bank of England archives from nineteen seventy: I deal only with my regulars. I refuse strangers. I suppose I've been able to keep a few local factories going. Read that sentence again — that's not bartending. That's credit underwriting. [[BEAT:trust_engine]] Every night behind a dark wood bar, a publican spent hours listening to who kept a steady job, whose farm sold cattle, who owned a workshop, and who never paid a tab. Economists call that asymmetric information solved by social capital. A distant banker in Dublin reads a three-page loan form. Your bartender watches whether you buy a round on Friday and know your neighbors' names. [[BEAT:pub_loop]] Watch the clearing loop spin. A cash-rich pub takes a handwritten cheque from a regular customer and hands back banknotes for groceries or payroll. Then the pub uses that cash — or endorses the very same cheque — to settle its bill with a brewer or local wholesaler. Meanwhile, chain stores like Dunnes kept cash recycling too. Up three flights of stairs in Dunnes' accounts office, a schoolteacher nervously traded a forty-five-pound monthly salary cheque straight for banknotes. The pub wasn't pouring pints anymore. It was Ireland's central bank."
+      ]
+    },
+    {
+      "id": "ch04",
+      "compId": "Ep07Ch04EndorsedChequeMoney",
+      "title": "How Handwritten Cheques Turned Into Cash",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_float.mp3",
+      "parts": [
+        "[[BEAT:cheque_chain_bet]] Now pause and watch the magic trick at the heart of the entire strike — how a dead piece of paper came back to life as money. Take an illustrative forty-five-pound personal cheque, matching the exact scale of that Dublin teacher's paycheck. Normally, you write a cheque on Monday, a bank clears it on Wednesday, and the money settles. With every bank locked shut, there's no clearing date — nobody knows if the strike ends in two weeks or two years. So the cheque becomes a circulating IOU. First hop: the worker signs the front and hands it to the pub counter. Second hop: the publican flips it over, signs his name on the back — backing it with his own reputation — and passes it to a brewery driver or local supplier. Third hop: that supplier signs beneath him and pays a farmer. Every signature stacks another layer of local trust on top of one slip of paper. [[BEAT:desk_mountain]] Slide across the evidence desk and watch how big that pile grew. Mid-dispute, Bank of England archive staff estimated roughly ten million cheques totaling over three billion pounds were floating around Ireland completely uncleared. By the time the strike finally ended in November, economist Antoin Murphy's classic nineteen seventy-eight study counted a cumulative backlog of roughly five billion pounds. Put that beside Ireland's nineteen seventy GDP — about four point four billion U.S. dollars, or roughly one point eight three billion Irish pounds at the one-to-one sterling peg. That uncleared mountain was nearly three times the nation's entire annual output. [[BEAT:dunnes_teller]] Think about that. Every citizen wasn't just using money — they were issuing private, handwritten, reputation-backed credit every time they pulled a fountain pen from their pocket."
+      ]
+    },
+    {
+      "id": "ch05",
+      "compId": "Ep07Ch05VaultVsPub3D",
+      "title": "Inside the £5 Billion Shadow Ledger",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "parts": [
+        "[[BEAT:diorama_intro]] Place those two worlds side by side in miniature and the scale gets absurd. On one side, Ireland's locked stone banking vaults — holding paper ledgers, clearing stamps, and frozen deposit accounts. On the other, a brightly lit web of eleven thousand neighborhood pubs and twelve thousand shops actively recycling coins and handwritten IOUs. While the formal vault sat silent for two hundred days, the shadow ledger built up a pile of uncleared paper nearly three times taller than the country's entire yearly GDP. [[BEAT:gdp_resilience]] Now pull the macroeconomic scoreboard from nineteen sixty-eight to nineteen seventy-one. Real Irish GDP jumped eight point two four percent in sixty-eight and five point eight six percent in sixty-nine. In nineteen seventy — the bank-strike year everyone feared would flatten the island — real growth slowed, yes, down to two point six six percent. Notice the sign in front of that number. Plus. Positive growth. By seventy-one, growth ticked right back up to three point four seven percent. Antoin Murphy's nineteen seventy-eight study found no evidence that vanishing banks wrecked Irish retail sales either. [[BEAT:cbi_quote]] Even the official investigators sounded stunned. Read the Central Bank of Ireland's exact nineteen seventy-one conclusion word for word: What emerges from the study is that the Irish economy continued to function for a reasonably long period of time with its main clearing banks closed for business. And the Confederation of Irish Industry told the government inquiry it heard zero cases of firms forced to halt production while the strike ran. Case closed, right? Pubs beat banks?"
+      ]
+    },
+    {
+      "id": "ch06",
+      "compId": "Ep07Ch06HiddenCracks",
+      "title": "The Real Bill Nobody Talks About",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "parts": [
+        "[[BEAT:diy_banking]] Wait — hold on. This is where internet legends lie to you, because the real archives tell a much sharper story. Running an economy on pub counters wasn't free. It was brutally expensive in hidden ways. Start with productivity. According to the Central Bank of Ireland's own survey, sixty percent of firms had to divert their staff away from real work just to play amateur banker — chasing cash, verifying regulars, and tracking scribbled IOUs. One Irish building contractor told investigators he spent every Wednesday through Friday scraping together cash for wages and couldn't do any other work, losing roughly twenty thousand pounds. [[BEAT:stalled_deals]] Capital froze next. Roughly twenty percent of retail firms and under twenty percent of manufacturers — mostly small shops under a hundred workers — cancelled or postponed investment projects. Under ten percent of manufacturers even trimmed imports over payment headaches. Property deals stalled completely because land deeds were physically trapped inside locked bank vaults. And Ireland's stock market trading volume plunged roughly one-third. [[BEAT:fraud_and_failure]] Then came the trust bill. When the vaults finally reopened and ten million cheques flooded in at once, bounced paper and fraud came out of the shadows. Police investigated roughly seven hundred fifty fraud cases linked to the informal cheque network — mostly small sums, yet a sharp reminder that nobody could truly check their bank balance for six months. One sizable shipping company, Palgrave Murphy, even failed around that time — though economists still debate how much blame belongs to the strike. [[BEAT:booze_banner]] Want proof the publicans didn't find it glamorous? When Ireland's banks struck again six years later in nineteen seventy-six, one fed-up pub owner hung a blunt banner right across the bar: When the banks start serving booze, we will start cashing cheques."
+      ]
+    },
+    {
+      "id": "ch07",
+      "compId": "Ep07Ch07WhatMoneyReallyIs",
+      "title": "What Money Actually Is (And Why 2026 Couldn't Copy It)",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_float.mp3",
+      "parts": [
+        "[[BEAT:solvency_vs_liquidity]] So why did Ireland pull off a miracle in nineteen seventy — and why would that exact playbook explode in two days today? Economist Malte Krueger and Bank of England historians Ben Norman and Peter Zimmerman point straight to one crucial difference: solvency versus liquidity. In Ireland nineteen seventy, nobody feared the banks were broke. Everyone knew the money was sitting safely behind brass locks until the wage strike ended. Compare that to Greece in twenty fifteen, when banks closed to stop a terrified run on insolvent balances. You don't accept a stranger's IOU if you think the bank behind it might vanish forever. [[BEAT:digital_callback]] Even more important, Krueger showed risk compounds with time. Every extra month without final clearing swelled the mountain of unverified cheques. If the strike had dragged on another six months, trust would have snapped — just like it did for modern economies built on real-time digital cards, global supply chains, and zero personal pub ledgers. Strip away the romantic myth, and Ireland nineteen seventy reveals one timeless rule: money isn't paper or gold or plastic. Money is a ledger of shared trust — and banks simply scale that trust beyond the people who know your name. Note clearly that this is historical economic education only — never financial, tax, or investment advice. [[BEAT:ep08_tease]] Next episode: we jump back to modern Wall Street for a fresh Form 10-K audit — pulling the live filings behind one of today's biggest corporate cash paradoxes."
+      ]
+    }
+  ]
+}

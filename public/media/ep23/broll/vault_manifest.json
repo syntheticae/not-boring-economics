@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep23",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep23",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep23",
+  "assetName": "ep23_broll_vault.tar.gz",
+  "archiveBytes": 39964186,
+  "archiveSha256": "b72388c3b6f8aa062f3633fb1ba4984be281f64d2769c30df1899c84bc09856f",
+  "rawTotalBytes": 39978767,
+  "clipCount": 16,
+  "archivedUtc": "2026-12-28T17:32:36Z",
+  "restoreCommand": "py scripts/archive_episode_media.py restore --episode ep23",
+  "files": [
+    {
+      "name": "broll_01_fries_scoop.mp4",
+      "bytes": 1272347,
+      "sha256": "4157905490c97f0cf32a480867f35b004018ddced9dbf3619d43c9db76b5abf1"
+    },
+    {
+      "name": "broll_02_takeout_bags.mp4",
+      "bytes": 1039381,
+      "sha256": "7f7e4c36897776b318b3d61dc63ecc644f973024ca05bf2624c1a19487bbe3b7"
+    },
+    {
+      "name": "broll_03_burger_fries.mp4",
+      "bytes": 1254715,
+      "sha256": "534285c0103f2ea5a41100abc99d1d8037bb3a618d475e0def5e3475e279f900"
+    },
+    {
+      "name": "broll_04_patty_grill.mp4",
+      "bytes": 1981707,
+      "sha256": "ac0a6cdda2343a393f817ea8aa95947c5c81f628c13a15577f8bd9ef9751f5ac"
+    },
+    {
+      "name": "broll_05_fryer_basket.mp4",
+      "bytes": 1760573,
+      "sha256": "6f57b0528b0a816b03ce3465279b97ed675f25a36fa0a5f19c199584836e8dda"
+    },
+    {
+      "name": "broll_06_suburban_corner.mp4",
+      "bytes": 3973349,
+      "sha256": "0ce64b89246c4edfc0e7f97b201099def764cc3aaf511023e940956dabfed57e"
+    },
+    {
+      "name": "broll_07_highway_aerial.mp4",
+      "bytes": 3517197,
+      "sha256": "af3617394253c2da8e8bd1edaf11c477978d8d206ba15ce73706bf9b122592d9"
+    },
+    {
+      "name": "broll_08_intersection.mp4",
+      "bytes": 3961449,
+      "sha256": "f067d00c69da6af8747bda21ea360e7014a02a8f7b4f7f3ad04d923b67f3af4d"
+    },
+    {
+      "name": "broll_09_keys_handoff.mp4",
+      "bytes": 1121653,
+      "sha256": "5b8a573ded37b0f82298bb8fd45ad22117b076d9cb83513f7dc8a348159fcc8b"
+    },
+    {
+      "name": "broll_10_lease_signing.mp4",
+      "bytes": 1037958,
+      "sha256": "b0e23054d0168fcc8f315ba4cf2f0ed5d31ada51d0898934556ddfe240f5228e"
+    },
+    {
+      "name": "broll_11_dollar_macro.mp4",
+      "bytes": 3842942,
+      "sha256": "1dcd822322fbfaafad6359b2b8df1a2301aaaae9a7243417510244ac9e8cd1ef"
+    },
+    {
+      "name": "broll_12_cash_payout.mp4",
+      "bytes": 2086064,
+      "sha256": "e180c31c95ba0861a1fa7028e6076a6f1392e8225db33279a8755bb2d0ec16fa"
+    },
+    {
+      "name": "broll_13_crane_site.mp4",
+      "bytes": 3470978,
+      "sha256": "7f5392547755b72f371b68d5cbb4ab1c62aa76ed4dcf1c61d1db955ecfe85b05"
+    },
+    {
+      "name": "broll_14_commercial_lot.mp4",
+      "bytes": 3183602,
+      "sha256": "37eb3632a1f0f124c26ffcfd68844a1f79c8059444749708556384deb85181dc"
+    },
+    {
+      "name": "broll_15_financial_towers.mp4",
+      "bytes": 2919365,
+      "sha256": "2dab36d60594402b5281c3683400ec84aee9de5b9b5a2647a1f911522a051f30"
+    },
+    {
+      "name": "broll_16_empty_dining.mp4",
+      "bytes": 3555487,
+      "sha256": "6d57f502163a8995bf1e2563dc8225b823cacb6aedc38244afdba2988cf36371"
+    }
+  ]
+}

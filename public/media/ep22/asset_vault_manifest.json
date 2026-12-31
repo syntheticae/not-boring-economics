@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep22",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep22",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep22",
+  "assetName": "ep22_assets_vault.tar.gz",
+  "archiveBytes": 22426610,
+  "archiveSha256": "775c7c81fa2f0073c8692d706837f83d0e02f109b3d7c3f57cf8441908c290f1",
+  "rawTotalBytes": 24518476,
+  "fileCount": 13,
+  "archivedUtc": "2026-12-31T03:36:03Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep22 --scope all",
+  "files": [
+    {
+      "path": "public/audio/ep22/full/ep22_ch01_vo.mp3",
+      "bytes": 2378541,
+      "sha256": "676ebb7c329fecac890f4ef4c0023317b483f8d5a743ecfe668b5e0209b90fca"
+    },
+    {
+      "path": "public/audio/ep22/full/ep22_ch02_vo.mp3",
+      "bytes": 2873133,
+      "sha256": "cea62914de37e5690832217d18be5dacd94d93aff5ac46aa01c7d0027efcb586"
+    },
+    {
+      "path": "public/audio/ep22/full/ep22_ch03_vo.mp3",
+      "bytes": 2839341,
+      "sha256": "63f25245dee58ad6d9d597ec6926e09260ae60c836e80b753494f354093a550d"
+    },
+    {
+      "path": "public/audio/ep22/full/ep22_ch04_vo.mp3",
+      "bytes": 2834733,
+      "sha256": "bbd6023616cdfb4ae6828930cc57fe7a7ddd36e9a11f1bd0cb784579174fac3b"
+    },
+    {
+      "path": "public/audio/ep22/full/ep22_ch05_vo.mp3",
+      "bytes": 2296365,
+      "sha256": "7f354be8a851ef118d2eec8e7993427a4b4716f502b7dc939ddf3dd9eb690359"
+    },
+    {
+      "path": "public/audio/ep22/full/ep22_ch06_vo.mp3",
+      "bytes": 2783277,
+      "sha256": "2b954544bad32eb9105be896f92a4fc3fdf9ff0a1d39e6fa29023c39801d0807"
+    },
+    {
+      "path": "public/audio/ep22/full/ep22_ch07_vo.mp3",
+      "bytes": 2509101,
+      "sha256": "a64cd14142bd0fc254815cf32cd9c643e3e2fdc119d8612b7da5c3587addcdb9"
+    },
+    {
+      "path": "public/audio/ep22/vertical/ep22_short1_vo.mp3",
+      "bytes": 1476141,
+      "sha256": "76609c7c00c4b62dccf012f4c6d52d2c3c849048f5bff6d009fac8617b28fcb7"
+    },
+    {
+      "path": "public/audio/ep22/vertical/ep22_short2_vo.mp3",
+      "bytes": 1314093,
+      "sha256": "1df49c5ee39a4e74de6b7bacfd2e2fd13e0bb31ed1efe4bcf7c3e18c7cfa2a37"
+    },
+    {
+      "path": "public/media/ep22/Ep22_Thumb_A.png",
+      "bytes": 1297307,
+      "sha256": "d6167fa56a6bb0c26a88fc914d9c3f79b719f61de572124ecf6f05604b0e0e54"
+    },
+    {
+      "path": "public/media/ep22/cpo_wax_seal_cutout.png",
+      "bytes": 676030,
+      "sha256": "506232c329079d37289bbad7ca562f40a0bbba02b820b61c3d966b45c5b36b94"
+    },
+    {
+      "path": "public/media/ep22/steel_watch_cutout.png",
+      "bytes": 467016,
+      "sha256": "0317215b06b97d43f01b18cff5e50f48380c6e35d4b7968b091a63996062e8d8"
+    },
+    {
+      "path": "public/media/ep22/watch_box_cutout.png",
+      "bytes": 773398,
+      "sha256": "a7cee3711bf85a6a5ed320c2fde2637d2742b4bf597e4107a61b4503bc202bc9"
+    }
+  ]
+}

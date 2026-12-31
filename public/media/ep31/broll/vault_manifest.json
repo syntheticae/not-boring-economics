@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep31",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep31",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep31",
+  "assetName": "ep31_broll_vault.tar.gz",
+  "archiveBytes": 22727672,
+  "archiveSha256": "fa17e2381007066d6358d9522e10b7261da49f522eb1a8a6bbe9c55c17302a3a",
+  "rawTotalBytes": 22745306,
+  "clipCount": 16,
+  "archivedUtc": "2026-12-30T04:15:20Z",
+  "restoreCommand": "py scripts/archive_episode_media.py restore --episode ep31",
+  "files": [
+    {
+      "name": "broll_01_cocktail_pour.mp4",
+      "bytes": 1244736,
+      "sha256": "6edcca2035dfc9cfef90e2bd531e5f5e6b0f3c4c4aa89727674354d0affdbd0f"
+    },
+    {
+      "name": "broll_02_wine_service.mp4",
+      "bytes": 1203268,
+      "sha256": "b8d1984e4665498413135c4255cd02c14ecd97cd7c6ff1158b8dd6050b5e3b70"
+    },
+    {
+      "name": "broll_03_draft_beer_mug.mp4",
+      "bytes": 1477255,
+      "sha256": "d90f51dcbe4310597870ede2a68a9cc1ea1b11361d7442fb0c4eb9e1762f26e8"
+    },
+    {
+      "name": "broll_04_empty_bar_tables.mp4",
+      "bytes": 2445924,
+      "sha256": "ce1e700f051c23c675e69ce1bb76a2d69907e2f2e1b78f8c96501310ab1e4be0"
+    },
+    {
+      "name": "broll_05_empty_lounge.mp4",
+      "bytes": 2084631,
+      "sha256": "5eb6088de6a7050e069212613336f66a4ab1e18d2a79b45bfd14a90fd2e7034a"
+    },
+    {
+      "name": "broll_06_empty_dining_room.mp4",
+      "bytes": 1107888,
+      "sha256": "4962bdea4ad56e8bc3e1d530d71d4186a60edc6de3323a49c33eae5398d89f78"
+    },
+    {
+      "name": "broll_07_empty_cafe_seats.mp4",
+      "bytes": 1771532,
+      "sha256": "bbec8d6c97e5b720e8dac2e1ba451dbc12920342f462c6d5f832a1c11ed869ea"
+    },
+    {
+      "name": "broll_08_dollar_fan.mp4",
+      "bytes": 1660388,
+      "sha256": "52a84c62a77a92a0e80e97a8bf2e853943f5932b34fd6783170bc124b05aacfa"
+    },
+    {
+      "name": "broll_09_counting_bills.mp4",
+      "bytes": 1839389,
+      "sha256": "1f1f6af4a1c64aa6838f3f741b0b08bd6fd6f73548b24b1da9f421da2e0258b2"
+    },
+    {
+      "name": "broll_10_cash_register_count.mp4",
+      "bytes": 1049975,
+      "sha256": "c4a14de508ee25a3a50da6e182c04ab1b40ecc0a66cbd34f67eafe6e79f1f5de"
+    },
+    {
+      "name": "broll_11_counter_staff.mp4",
+      "bytes": 1025578,
+      "sha256": "c042fe681500df10063118e89df02bdb7596ef0dc729b0f59cc19c0137262da9"
+    },
+    {
+      "name": "broll_12_kitchen_labor.mp4",
+      "bytes": 2361563,
+      "sha256": "0dc6d97e941a91f6d686f7fd14d532040df269d007191fbd0d797b031a6aacca"
+    },
+    {
+      "name": "broll_13_lease_keys.mp4",
+      "bytes": 853782,
+      "sha256": "383f084e677676cc54151cca62cc0a28bbc29cf71416fbb69d4e4ce08a0ee0ec"
+    },
+    {
+      "name": "broll_14_lease_meeting.mp4",
+      "bytes": 985193,
+      "sha256": "06dc5876b1b0e9842a5199029cda94263fcd1b9db4719e93c9868bebfd90b3e9"
+    },
+    {
+      "name": "broll_15_ledger_review.mp4",
+      "bytes": 637398,
+      "sha256": "d2b45ce49ba198e0dd769595749017feb7a32f37aedb19a5d54b0a4739169622"
+    },
+    {
+      "name": "broll_16_dining_guests.mp4",
+      "bytes": 996806,
+      "sha256": "1b60e6d1059c7224537262054d01f506bd20bbdc2de2cef66031aa39909bef92"
+    }
+  ]
+}

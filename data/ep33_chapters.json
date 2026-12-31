@@ -1,0 +1,87 @@
+{
+  "episode": "ep33",
+  "title": "Drive a New Car 10 Feet and Lose $5,100",
+  "thumbnail": "media/ep33/Ep33_Thumb_A.png",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "Akerlof": "Ack er loff",
+    "Akerlof's": "Ack er loffs",
+    "iSeeCars": "eye see cars",
+    "CARFAX": "Car Fax",
+    "Magnuson-Moss": "Mag nuh sun Moss",
+    "Stiglitz": "Stig litz",
+    "Reber": "Ree ber",
+    "Weiss": "Wice",
+    "SUVs": "S U Vs",
+    "LEAF": "Leaf",
+    "$51,091": "fifty one thousand ninety one dollars",
+    "$5,100": "five thousand one hundred dollars",
+    "$1,000": "one thousand dollars"
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "compId": "Ep33Ch01CurbDropParadoxHook",
+      "title": "Why a 10-Foot Drive Erases $5,100 Before Any Wear",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:curb_drop_hook]] Why do you instantly lose $5,100 driving a brand-new car 10 feet, even though nothing inside it broke? Wait a second. You've probably heard the showroom rumor that a shiny new car loses 20% the moment its tires touch the street. That part is actually a myth. Auto trackers like Edmunds show that steeper slide takes a full year, while Edmunds and CARFAX put the instant title-transfer hit roughly half as deep. [[BEAT:sticker_reality]] Still, that curb drop hurts plenty when Kelley Blue Book puts the average American new-car price at $51,091. Roll past the dealership exit gate, and about 10% evaporates right away before you even count non-refundable sales tax. Your tires aren't worn. The engine oil is spotless. Mechanically, that car is identical to the showroom model parked right behind you. [[BEAT:asymmetric_twist]] So why won't a stranger pay you what you just paid the dealer moments ago? Because the second you try to resell a barely touched car, you walk straight into a brutal economic trap. Buyers can't peer inside your transmission, yet they assume you already have. That hidden suspicion carries a Nobel Prize name, and it shapes far more than car lots. Let's run the math."
+      ]
+    },
+    {
+      "id": "ch02",
+      "compId": "Ep33Ch02RejectedNobelPaper",
+      "title": "The 13-Page Used-Car Paper Rejected Three Times",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:three_rejections]] Back in the late 1960s, a young Berkeley economist named George Akerlof explained that exact curb drop in a 13-page paper about bad used cars. Journal editors hated it. First, the American Economic Review rejected it for being trivial. Next, the Journal of Political Economy rejected it as flat-out wrong, arguing that if Akerlof were right, everyday goods like eggs couldn't even trade. [[BEAT:fourth_journal_nobel]] Yet another elite journal, the Review of Economic Studies, turned it down for triviality too. Imagine getting laughed out of top editorial offices over used sedans. Instead of quitting, Akerlof tried again, and the Quarterly Journal of Economics finally published it in August 1970 under a playful title: The Market for Lemons. Decades later, that rejected manuscript won him the 2001 Nobel Prize alongside Michael Spence and Joseph Stiglitz. [[BEAT:core_insight]] So why did brilliant editors miss such a huge idea? Old textbooks assumed you and a seller stare at the exact same facts before shaking hands. Akerlof flipped a vital switch. What happens when the seller knows whether a car is a clean peach or a defective lemon, while you're stuck guessing from shiny paint? Once information tilts, healthy markets can snap shut."
+      ]
+    },
+    {
+      "id": "ch03",
+      "compId": "Ep33Ch03AkerlofUnravelingMath",
+      "title": "Inside Akerlof's Adverse Selection Spiral",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:peach_vs_lemon_setup]] Picture a stripped-down used-car lot modeled on Akerlof's 1970 proof. Half the cars parked there are spotless peaches, and half are hidden lemons worth only a fraction as much to their owners. Better yet, suppose you value every car higher than its owner does, so mutually profitable deals ought to clear the entire lot. In a transparent world, peaches trade high and lemons trade cheap. [[BEAT:blind_offer_trap]] Now blindfold the buyer. You can't tell which hood hides a cracked engine block, so you refuse to pay full peach money. Instead, you bid for the average car sitting on the asphalt. That midpoint bid poisons the lot. Every lemon owner sprints to grab your cash, while peach owners see a lowball offer and drive home. [[BEAT:unraveling_spiral]] Once the good cars leave, average quality on the lot sinks fast. You catch on, so you slash your offer lower. In Akerlof's formal model, buyers value every car at 1.5 times the seller's floor. Yet at any asking price, your top bid still lands at just three-quarters of that price. Good cars vanish, bad cars crowd them out, and trade collapses."
+      ]
+    },
+    {
+      "id": "ch04",
+      "compId": "Ep33Ch04EmpiricalDepreciationCurve",
+      "title": "Where the $5,100 Curb Drop Meets 5-Year Reality",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:curb_to_year_one]] You can watch that buyer suspicion play out across real American depreciation curves. Steer a typical $51,091 new car past the gate, and resale value drops right away before the odometer even turns. Keep it through the first year, and Kelley Blue Book and Edmunds track total losses near 20%, well before major mechanical wear begins. [[BEAT:five_year_iseecars]] Zoom out over a longer ownership stretch, and the gap across vehicle classes gets wild. An iSeeCars study tracking over 950,000 used vehicles sold into 2026 found an average 41.8% drop after half a decade. Not every car falls alike. Instead, pickup trucks held their ground best, with hybrids staying nearly as resilient. [[BEAT:ev_luxury_cliff]] Now glance at the opposite end of the lot. Electric vehicles dropped 57.2% over the same span, while the Nissan LEAF fell 63.1%. Why do simple trucks age gently, yet luxury SUVs and electric cars plunge so hard? Because buyers worry about hidden battery wear and steep electronics repairs they can't verify on a short test drive. So wherever uncertainty widens, you demand a deeper discount upfront."
+      ]
+    },
+    {
+      "id": "ch05",
+      "compId": "Ep33Ch05RealWorldAutoTests",
+      "title": "The Surprise Audit: Where Lemons Actually Hide",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:bond_puzzle]] Wait a minute. If Akerlof's model predicts total collapse, how do millions of used cars still change hands every year? In 1982, economist Eric Bond audited U.S. Census truck records and hit a surprise. Same-age pickups bought used didn't actually need more repairs than ones bought new. [[BEAT:diorama_lemon_lot]] Bond hadn't broken Akerlof's theory. Instead, look closely at where lemons hide. A landmark wholesale auction study caught used-car dealers keeping clean cream puffs on their own lots while offloading weaker vehicles at auction. Next time you compare a franchised showroom against private classifieds, the gap looks even sharper. Swiss researchers tracked 5,333 official vehicle inspections and measured that split directly. Only 52.7% of privately sold used cars passed completely defect-free, compared with 83.3% of dealer-sold cars. [[BEAT:ebay_photos_proof]] Where sellers can hide flaws behind a friendly handshake, lemon risk surges. Yet economist Gregory Lewis analyzed over 80,000 eBay Motors auctions and proved a sharp fix. Sellers who posted extra detailed photos and honest defect notes won noticeably higher bids, because clear evidence works like an enforceable promise."
+      ]
+    },
+    {
+      "id": "ch06",
+      "compId": "Ep33Ch06CounteractingInstitutions",
+      "title": "How Warranties, CARFAX, and Lemon Laws Save the Lot",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:akerlof_four_fixes]] That's why Akerlof closed his paper with a survival manual for uncertain markets. Real industries escape total collapse by building counteracting institutions that push defect risk back onto the seller. Warranties, brand reputations, inspections, and strict legal rules all fight hidden secrets. [[BEAT:cpo_premium]] Today, you can measure the exact market price of killing uncertainty. Automakers inspect late-model trade-ins and attach factory Certified Pre-Owned warranties. Americans bought 2.61 million certified used vehicles in 2025, willingly paying an average 3.6% premium over comparable uncertified cars just to erase lemon fear. That premium buys peace of mind. [[BEAT:carfax_records]] Independent data networks shrink the blindfold too, so sellers can't easily hide a rough past. CARFAX launched in 1984 to fight odometer rollbacks and now draws on over 35 billion vehicle records from police departments, repair shops, and state registries. In seconds, you can check whether a gleaming sedan survived a flood or salvage crash. [[BEAT:lemon_laws_shield]] Lawmakers built a floor underneath buyers as well. Congress passed the federal Magnuson-Moss Warranty Act in 1975. Then in 1982, Connecticut enacted America's first state auto Lemon Law so automakers had to buy back chronically defective cars. None of these shields wipes out the curb discount, yet together they keep the used-car market moving."
+      ]
+    },
+    {
+      "id": "ch07",
+      "compId": "Ep33Ch07BeyondTheCarLot",
+      "title": "Why the Lemon Trap Runs Far Beyond Used Cars",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:health_death_spiral]] Once you recognize asymmetric information, you spot the exact same spiral far beyond car dealerships. Look at health insurance. When Harvard switched employees to a fixed voucher in 1995, healthier workers exited its generous plan for cheaper coverage. Economists David Cutler and Sarah Reber watched annual premiums jump roughly $1,000 the next year as sicker members stayed behind. Within three years, that plan collapsed. [[BEAT:credit_rationing_trap]] Banking runs into the same wall. Nobel laureate Joseph Stiglitz and Andrew Weiss proved in 1981 that lenders can't just crank interest rates sky-high until every borrower gets funded. Raise rates too far, and safe borrowers walk away, leaving mostly risky applicants likely to default. So banks ration credit instead. [[BEAT:final_curb_lesson]] Return policies, credit bureaus, factory warranties, and college diplomas all exist for the exact same practical reason. They bridge the costly gap between what one side knows and what the other side fears. You aren't really paying for worn rubber when you roll a spotless new car off a showroom lot. That instant $5,100 haircut is simply the toll you pay for becoming a stranger in a market built on trust."
+      ]
+    }
+  ]
+}

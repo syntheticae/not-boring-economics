@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep26",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep26",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep26",
+  "assetName": "ep26_broll_vault.tar.gz",
+  "archiveBytes": 25859637,
+  "archiveSha256": "2765673e79c990724160ed0af3bae2b3a51a644d9d9e7e8b36a8de77ae30379d",
+  "rawTotalBytes": 25877681,
+  "clipCount": 16,
+  "archivedUtc": "2026-12-29T08:51:08Z",
+  "restoreCommand": "py scripts/archive_episode_media.py restore --episode ep26",
+  "files": [
+    {
+      "name": "broll_01_latte_pour.mp4",
+      "bytes": 1240052,
+      "sha256": "0f0d1924f55d3f4d2ac43f5ba17fc01d7ac34b605384daed09de6b63c8b5e4b1"
+    },
+    {
+      "name": "broll_02_coffee_pour.mp4",
+      "bytes": 1150006,
+      "sha256": "9733deef3aee7664dd463b498d357be551eee8b7941bc445ff88907fa93a021a"
+    },
+    {
+      "name": "broll_03_barista_counter.mp4",
+      "bytes": 1303845,
+      "sha256": "a68378412119123129440bc60667b86e997a362d5c1e99f0849a18d39dce8f33"
+    },
+    {
+      "name": "broll_04_pourover_brew.mp4",
+      "bytes": 717254,
+      "sha256": "a7d9cd286581802e303cca7a79a52d33efbeadc2adebc66c3c58ccab65ade35e"
+    },
+    {
+      "name": "broll_05_espresso_triple.mp4",
+      "bytes": 577706,
+      "sha256": "d8c869aad854714655f2d28b6aefba43910d7630ec8ad2a936e57dd95a95cf86"
+    },
+    {
+      "name": "broll_06_phone_hands.mp4",
+      "bytes": 1210319,
+      "sha256": "c72d3301b509f23ebc2661ebb755567779ab6b0ce5649d079cd03e974c1dee89"
+    },
+    {
+      "name": "broll_07_woman_phone_daylight.mp4",
+      "bytes": 2423818,
+      "sha256": "8aecdc140f4d6729f83635d53a760c3ffb8241724af27d5b569d198c2c042243"
+    },
+    {
+      "name": "broll_08_cafe_phone_red.mp4",
+      "bytes": 788209,
+      "sha256": "2277b5394416133995b069da09a1d23aee998238aba1feaa9e4917a9e827be21"
+    },
+    {
+      "name": "broll_09_portafilter_lock.mp4",
+      "bytes": 777135,
+      "sha256": "4d2311aa82d21a50f2c1a38a2fe3a6527660823c156a89b6eccb7a87f5212486"
+    },
+    {
+      "name": "broll_10_financial_towers.mp4",
+      "bytes": 5270215,
+      "sha256": "28d5834284eaedce9b2bf203aa2e00abe496d546b707ad74578283af83a73f5e"
+    },
+    {
+      "name": "broll_11_fanning_hundreds.mp4",
+      "bytes": 2161928,
+      "sha256": "0c215ec931ffb48d3e0ade7f5f4dcbf14b963dd1ba861ed8a3e8d0e64d37134d"
+    },
+    {
+      "name": "broll_12_counting_cash.mp4",
+      "bytes": 2298985,
+      "sha256": "03770801bbddd3f47372ad0bfb9293268d3f22547e18c2f1e15da639ed1884ab"
+    },
+    {
+      "name": "broll_13_cash_hands_bright.mp4",
+      "bytes": 1463636,
+      "sha256": "15ff6927333bfa96c11479525119b221726c0a14fa43525a290bcf4e2343d425"
+    },
+    {
+      "name": "broll_14_glass_banks_sky.mp4",
+      "bytes": 2605374,
+      "sha256": "d131c15d4f2574b2314c7bfdcd2a9e7c9718aae09d6c83147ffc9111b931a3ba"
+    },
+    {
+      "name": "broll_15_morning_cup.mp4",
+      "bytes": 701280,
+      "sha256": "d8e15d94f20621db4d9bfab1774db175b5d2d6f25c75d6477ad5a9fa2f458e39"
+    },
+    {
+      "name": "broll_16_desk_notes_coffee.mp4",
+      "bytes": 1187919,
+      "sha256": "f282dc45be84913fc43feda3afe5e39367076d3aedcf7fbc6d60655112089e25"
+    }
+  ]
+}

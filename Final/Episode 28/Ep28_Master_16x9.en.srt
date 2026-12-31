@@ -1,0 +1,769 @@
+1
+00:00:00,000 --> 00:00:02,100
+You get paid $0 to scan
+your own groceries,
+
+2
+00:00:02,640 --> 00:00:04,520
+yet self-checkout still drives up to 147%
+
+3
+00:00:05,700 --> 00:00:06,820
+higher store losses.
+
+4
+00:00:07,500 --> 00:00:10,520
+Walk into almost any big supermarket
+today, and you'll notice something strange.
+
+5
+00:00:10,960 --> 00:00:14,760
+The gleaming kiosk banks that retail
+chains spent a decade installing are suddenly
+
+6
+00:00:14,780 --> 00:00:17,980
+roped off, capped at small baskets,
+or ripped straight out of the floor.
+
+7
+00:00:18,520 --> 00:00:18,860
+Hold on.
+
+8
+00:00:18,880 --> 00:00:21,880
+Why would billion-dollar chains
+turn down free customer labor?
+
+9
+00:00:22,400 --> 00:00:25,840
+Dollar General pulled or converted
+self-checkout across 12,000 stores.
+
+10
+00:00:26,500 --> 00:00:28,580
+Target slapped strict item
+limits across most of its stores,
+
+11
+00:00:28,600 --> 00:00:32,940
+and upscale British grocer Booths yanked
+machines out of 26 of 28 supermarkets.
+
+12
+00:00:33,680 --> 00:00:34,760
+Those aren't tiny experiments.
+
+13
+00:00:35,320 --> 00:00:37,620
+On a corporate spreadsheet,
+self-checkout looked unbeatable.
+
+14
+00:00:37,820 --> 00:00:41,440
+Swap four staffed checkout lanes for
+a compact pod of kiosks watched by one
+
+15
+00:00:41,460 --> 00:00:43,860
+attendant, and your front-end
+wage bill plunges overnight.
+
+16
+00:00:43,880 --> 00:00:46,180
+Shoppers scan their own
+milk, weigh their own fruit,
+
+17
+00:00:46,380 --> 00:00:48,340
+and bag their own groceries
+without earning a dime.
+
+18
+00:00:48,720 --> 00:00:49,940
+What could possibly go wrong?
+
+19
+00:00:50,320 --> 00:00:52,360
+Quite a lot, as store
+auditors learned the hard way.
+
+20
+00:00:52,640 --> 00:00:55,760
+Hand untrained, rushed shoppers the
+barcode scanner inside a razor-thin grocery
+
+21
+00:00:55,780 --> 00:00:58,220
+business, and you open a
+massive inventory leak.
+
+22
+00:00:58,240 --> 00:01:01,980
+Because food retail runs on pennies per
+dollar, that leak can wipe out every cent of
+
+23
+00:01:02,000 --> 00:01:03,000
+payroll savings.
+
+24
+00:01:03,080 --> 00:01:06,960
+So how did free customer labor become one
+of retail's costliest miscalculations?
+
+25
+00:01:08,500 --> 00:01:11,040
+To understand why grocery
+chains went all in on kiosks,
+
+26
+00:01:11,260 --> 00:01:13,720
+look at one of the largest controllable
+expenses on a store's ledger:
+
+27
+00:01:13,740 --> 00:01:14,940
+front-end payroll.
+
+28
+00:01:15,300 --> 00:01:18,420
+Latest Bureau of Labor Statistics figures
+show the median American cashier earns
+
+29
+00:01:18,440 --> 00:01:22,580
+$15.81 an hour, or $32,880 a year.
+
+30
+00:01:22,900 --> 00:01:25,380
+Spread that across more than three
+million cashier jobs nationwide,
+
+31
+00:01:25,400 --> 00:01:27,760
+and labor jumps right
+off the boardroom slide.
+
+32
+00:01:28,040 --> 00:01:29,880
+Here was the pitch hardware
+vendors sold to retail executives.
+
+33
+00:01:30,460 --> 00:01:33,460
+A traditional cashier lane
+register costs roughly $1,500,
+
+34
+00:01:33,480 --> 00:01:36,000
+yet it demands a paid
+human clerk on every shift.
+
+35
+00:01:36,020 --> 00:01:40,260
+By contrast, a four-lane self-checkout
+pod costs around $125,000 installed.
+
+36
+00:01:40,700 --> 00:01:41,740
+Steep hardware upfront, sure.
+
+37
+00:01:42,080 --> 00:01:44,880
+Yet one store attendant can
+oversee four to six kiosks at once.
+
+38
+00:01:45,320 --> 00:01:48,380
+Run that napkin math on paper, and you'd
+probably sign the purchase order too.
+
+39
+00:01:48,740 --> 00:01:50,940
+Replace four cashiers with
+one attendant on that pod,
+
+40
+00:01:51,240 --> 00:01:56,220
+and cutting three full-time roles saves
+roughly $98,640 a year in base wages alone.
+
+41
+00:01:56,640 --> 00:01:58,440
+Factor in payroll taxes
+and scheduling overhead,
+
+42
+00:01:58,460 --> 00:02:01,660
+and those metal boxes promised
+full payback in barely over a year.
+
+43
+00:02:02,000 --> 00:02:05,060
+Past that break-even date, chains expected
+pure labor savings for years to come.
+
+44
+00:02:05,080 --> 00:02:07,080
+That spreadsheet missed one huge reality.
+
+45
+00:02:07,540 --> 00:02:10,480
+Executives treated human cashiers
+like slow barcode-scanning machines.
+
+46
+00:02:11,000 --> 00:02:14,420
+In reality, trained clerks guard the
+store's inventory while moving your cart out
+
+47
+00:02:14,440 --> 00:02:15,440
+the door.
+
+48
+00:02:16,433 --> 00:02:19,993
+University of Leicester criminologist
+Adrian Beck led landmark loss studies for the
+
+49
+00:02:20,013 --> 00:02:23,473
+ECR Retail Loss group across major
+chains in the United States and Europe.
+
+50
+00:02:23,893 --> 00:02:27,233
+His team audited billions in fixed
+self-checkout sales against traditional staffed
+
+51
+00:02:27,253 --> 00:02:27,993
+stores.
+
+52
+00:02:28,013 --> 00:02:31,313
+The gap shocked operators, because
+fixed self-checkout pushed losses 33%
+
+53
+00:02:31,933 --> 00:02:32,933
+to 147%
+
+54
+00:02:33,513 --> 00:02:34,213
+higher.
+
+55
+00:02:34,233 --> 00:02:37,193
+Without strict weight scales,
+inventory losses ran well past double.
+
+56
+00:02:37,613 --> 00:02:41,493
+Across heavy self-checkout grocery
+formats, total shrink climbed near 4% of sales.
+
+57
+00:02:41,953 --> 00:02:45,473
+Compare that with the 1.6% American retail
+average logged by the National Retail
+
+58
+00:02:45,493 --> 00:02:45,853
+Federation.
+
+59
+00:02:45,873 --> 00:02:49,713
+That gap looks small on a slide, yet it
+wrecks a grocery store's income statement.
+
+60
+00:02:50,033 --> 00:02:52,093
+Supermarkets aren't software
+giants with lush margins.
+
+61
+00:02:52,493 --> 00:02:56,113
+Food Industry Association data shows
+American grocers averaged roughly 2% in
+
+62
+00:02:56,133 --> 00:02:58,233
+after-tax net profit
+margins over recent years.
+
+63
+00:02:58,653 --> 00:03:02,073
+So out of every dollar you spend on food,
+the store keeps barely a couple pennies.
+
+64
+00:03:02,433 --> 00:03:03,733
+There's zero cushion
+for missing merchandise.
+
+65
+00:03:04,353 --> 00:03:07,533
+Look at what happens on a busy
+self-checkout pod moving $8 million a year in
+
+66
+00:03:07,553 --> 00:03:08,213
+groceries.
+
+67
+00:03:08,233 --> 00:03:10,273
+Those cashier wage savings
+look solid on paper.
+
+68
+00:03:10,513 --> 00:03:15,593
+Yet losing just an extra 1.5% of inventory
+to unscanned food drains $120,000 a year.
+
+69
+00:03:15,913 --> 00:03:19,233
+So the entire payroll win evaporates
+overnight, and the kiosk pod flips straight
+
+70
+00:03:19,253 --> 00:03:20,253
+into the red.
+
+71
+00:03:21,200 --> 00:03:25,240
+When you hear about retail losses, you
+probably picture bold shoplifters sprinting
+
+72
+00:03:25,260 --> 00:03:26,240
+past security.
+
+73
+00:03:26,260 --> 00:03:28,060
+Store executives leaned
+hard on that narrative too.
+
+74
+00:03:28,380 --> 00:03:32,920
+Yet a global University of Leicester
+survey across 93 retail chains in 25 countries
+
+75
+00:03:32,940 --> 00:03:34,760
+exposed a far thornier truth.
+
+76
+00:03:35,200 --> 00:03:37,560
+Retailers blamed less than
+half of self-checkout shrink,
+
+77
+00:03:37,860 --> 00:03:39,800
+roughly 48%, on deliberate theft.
+
+78
+00:03:40,300 --> 00:03:40,760
+Wait a second.
+
+79
+00:03:40,780 --> 00:03:42,440
+So where does the other half vanish?
+
+80
+00:03:42,960 --> 00:03:44,840
+Ordinary, honest shoppers like you.
+
+81
+00:03:45,180 --> 00:03:48,640
+Think about what happens when you wheel
+a crowded cart up to a tiny kiosk after a
+
+82
+00:03:48,660 --> 00:03:49,400
+long shift.
+
+83
+00:03:49,420 --> 00:03:52,740
+You miss the barcode on a soda pack, or
+forget the case of water sitting under your
+
+84
+00:03:52,760 --> 00:03:53,360
+cart.
+
+85
+00:03:53,380 --> 00:03:54,700
+Then comes produce lookup friction.
+
+86
+00:03:55,240 --> 00:03:59,660
+A June 2026 ECR study measured missed
+scans in up to 4.8% of transactions,
+
+87
+00:04:00,120 --> 00:04:01,760
+alongside steady produce code mistakes.
+
+88
+00:04:02,240 --> 00:04:05,960
+Everyone jokes about punching code 4011
+for cheap bananas while weighing pricey meat
+
+89
+00:04:05,980 --> 00:04:06,980
+or avocados.
+
+90
+00:04:07,020 --> 00:04:08,020
+Sometimes that's intentional.
+
+91
+00:04:08,380 --> 00:04:11,920
+Just as often, rushed shoppers tap the
+wrong apple variety on a finicky screen.
+
+92
+00:04:12,360 --> 00:04:15,960
+Trained cashiers memorize produce codes
+and hear instantly when a barcode fails to
+
+93
+00:04:15,980 --> 00:04:16,500
+beep.
+
+94
+00:04:16,520 --> 00:04:17,960
+Exhausted customers don't.
+
+95
+00:04:18,200 --> 00:04:21,440
+Every time the screen locks up and flashes
+red, one frazzled attendant sprints
+
+96
+00:04:21,460 --> 00:04:22,480
+across six lanes at once.
+
+97
+00:04:23,080 --> 00:04:25,660
+Instead of waiting, shoppers grow
+irritated, abandon full carts,
+
+98
+00:04:25,680 --> 00:04:27,220
+or walk out with unpaid items.
+
+99
+00:04:28,767 --> 00:04:31,547
+Picture a live six-kiosk
+supermarket pod from above,
+
+100
+00:04:31,927 --> 00:04:34,087
+and the economic bottleneck
+jumps right off the floor.
+
+101
+00:04:34,407 --> 00:04:36,487
+Watch what happens when small
+baskets roll through first.
+
+102
+00:04:36,867 --> 00:04:39,987
+You grab bread, milk, and eggs, tap your
+card, and walk out in under a minute.
+
+103
+00:04:40,287 --> 00:04:43,987
+The weight scale matches every beep, so
+thin grocery profit flows cleanly into the
+
+104
+00:04:44,007 --> 00:04:45,007
+register.
+
+105
+00:04:45,107 --> 00:04:49,187
+Now push a towering forty-item family
+cart into that exact same steel stall.
+
+106
+00:04:49,547 --> 00:04:50,887
+There's nowhere to stack
+unloaded groceries.
+
+107
+00:04:51,467 --> 00:04:54,867
+The tiny bagging deck fills up halfway
+through and triggers constant alert lights.
+
+108
+00:04:55,307 --> 00:04:59,147
+Every red flash pulls the lone attendant
+across the aisle and leaves the other five
+
+109
+00:04:59,167 --> 00:05:00,167
+machines unwatched.
+
+110
+00:05:00,427 --> 00:05:03,487
+That split second of chaos is where
+supermarket profit bleeds away.
+
+111
+00:05:03,827 --> 00:05:07,947
+Every missed barcode, stacked tray, or
+mistyped fruit code drains wholesale cash
+
+112
+00:05:07,967 --> 00:05:09,007
+straight off the scale.
+
+113
+00:05:09,507 --> 00:05:11,747
+Because the grocer already
+paid suppliers upfront,
+
+114
+00:05:11,767 --> 00:05:16,247
+one unscanned twenty-dollar steak wipes
+out the net profit from nearly ten paid
+
+115
+00:05:16,267 --> 00:05:17,267
+hundred-dollar carts.
+
+116
+00:05:17,667 --> 00:05:20,727
+You cut hourly wages, yet opened
+a leak one attendant can't seal.
+
+117
+00:05:22,300 --> 00:05:25,840
+Once retail executives looked past
+headline crime stories and audited lane-level
+
+118
+00:05:25,860 --> 00:05:28,020
+numbers, a wave of pullbacks hit fast.
+
+119
+00:05:28,480 --> 00:05:30,820
+You saw reversals erupt across
+totally different retail tiers,
+
+120
+00:05:30,840 --> 00:05:33,280
+from discount stores to upscale grocers.
+
+121
+00:05:33,300 --> 00:05:36,940
+Each chain faced slightly different
+customers, yet every shift traced straight back
+
+122
+00:05:36,960 --> 00:05:37,960
+to checkout economics.
+
+123
+00:05:38,240 --> 00:05:39,200
+Start with Target.
+
+124
+00:05:39,220 --> 00:05:42,960
+In March 2024, Target restricted express
+self-checkout to ten items or fewer across
+
+125
+00:05:42,980 --> 00:05:44,740
+most of its roughly 2,000 stores.
+
+126
+00:05:45,100 --> 00:05:46,380
+Their store pilot proved something simple.
+
+127
+00:05:46,500 --> 00:05:50,260
+Keeping stuffed family carts off
+self-checkout made express kiosks twice as fast
+
+128
+00:05:50,280 --> 00:05:52,220
+while routing full carts
+back to staffed lanes.
+
+129
+00:05:52,500 --> 00:05:54,220
+Discount retailers moved
+even more aggressively,
+
+130
+00:05:54,620 --> 00:05:57,720
+because thin margins on small baskets
+couldn't absorb extra inventory loss.
+
+131
+00:05:57,740 --> 00:06:01,820
+Dollar General confirmed removing or
+converting self-checkout across 12,000 stores,
+
+132
+00:06:01,840 --> 00:06:04,060
+and kept machines only in
+select low-shrink sites.
+
+133
+00:06:04,340 --> 00:06:08,280
+Meanwhile, Five Below shifted toward 75%
+associate-assisted checkout chainwide,
+
+134
+00:06:08,300 --> 00:06:10,020
+and went even higher in
+high-loss neighborhoods.
+
+135
+00:06:10,360 --> 00:06:14,100
+Across the Atlantic, Booths pulled
+kiosks from 26 of 28 supermarkets because
+
+136
+00:06:14,120 --> 00:06:16,580
+executives said robots couldn't
+deliver warm human service.
+
+137
+00:06:17,060 --> 00:06:19,400
+Even Walmart selectively pulled
+machines in cities like Albuquerque,
+
+138
+00:06:19,820 --> 00:06:22,180
+Cleveland, and Saint Louis, though
+it never quit kiosks nationwide.
+
+139
+00:06:22,840 --> 00:06:25,980
+Costco took another route: it kept its
+lanes, but stationed staff to check photo
+
+140
+00:06:26,000 --> 00:06:27,000
+membership cards.
+
+141
+00:06:28,167 --> 00:06:29,847
+So did self-checkout actually die?
+
+142
+00:06:30,327 --> 00:06:31,167
+Not quite.
+
+143
+00:06:31,187 --> 00:06:35,467
+Even after the wave of removals, ECR data
+from June 2026 showed self-checkout still
+
+144
+00:06:35,487 --> 00:06:36,707
+processes about 54%
+
+145
+00:06:37,427 --> 00:06:38,427
+of store transactions.
+
+146
+00:06:38,767 --> 00:06:39,767
+The kiosk itself survived.
+
+147
+00:06:40,307 --> 00:06:44,067
+What died was the boardroom fantasy that
+supermarkets could run entire front ends
+
+148
+00:06:44,087 --> 00:06:45,407
+with zero human cashiers.
+
+149
+00:06:45,867 --> 00:06:48,387
+Instead, chains are spending
+heavily to close the monitoring gap.
+
+150
+00:06:48,707 --> 00:06:51,920
+Retailers are bolting overhead
+computer-vision cameras from Everseen and Diebold
+
+151
+00:06:51,940 --> 00:06:53,607
+Nixdorf above self-checkout scanners.
+
+152
+00:06:54,127 --> 00:06:57,007
+Slide an unscanned item toward your bag,
+and the screen instantly replays a short
+
+153
+00:06:57,027 --> 00:06:57,607
+clip of your hands.
+
+154
+00:06:57,627 --> 00:07:02,207
+Independent ECR audits found those gentle
+on-screen nudges push over 80% of shoppers
+
+155
+00:07:02,227 --> 00:07:03,607
+to scan the missed item themselves.
+
+156
+00:07:04,147 --> 00:07:07,127
+Plus, receipt-scanning exit
+gates trim walkaways by 28%.
+
+157
+00:07:07,147 --> 00:07:10,807
+Yet every camera, cloud vision
+subscription, and repair visit eats further into the
+
+158
+00:07:10,827 --> 00:07:12,847
+payroll savings that
+originally justified the pod.
+
+159
+00:07:13,367 --> 00:07:16,627
+Cheap automation stopped looking cheap
+once stores had to buy robot eyes to police
+
+160
+00:07:16,647 --> 00:07:17,487
+shoppers.
+
+161
+00:07:17,507 --> 00:07:20,467
+That leaves grocery retail settling
+into a permanent basket-size divide.
+
+162
+00:07:20,847 --> 00:07:24,047
+Grab five lunch items, and a
+camera-watched express kiosk still beats waiting behind
+
+163
+00:07:24,067 --> 00:07:24,907
+a full cart.
+
+164
+00:07:24,927 --> 00:07:28,167
+Wheel a loaded weekly haul up front,
+though, and a paid human cashier remains the
+
+165
+00:07:28,187 --> 00:07:30,807
+fastest, cheapest loss filter
+a supermarket can hire.

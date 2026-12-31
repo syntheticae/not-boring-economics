@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep25",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep25",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep25",
+  "assetName": "ep25_broll_vault.tar.gz",
+  "archiveBytes": 40177688,
+  "archiveSha256": "fd334b13b792a9abd5814ca8a0c127091b810c52059f3153590f0b19e1c3e994",
+  "rawTotalBytes": 40191388,
+  "clipCount": 16,
+  "archivedUtc": "2026-12-29T04:38:12Z",
+  "restoreCommand": "py scripts/archive_episode_media.py restore --episode ep25",
+  "files": [
+    {
+      "name": "broll_01_caribbean_coast.mp4",
+      "bytes": 3134302,
+      "sha256": "85491a241094def37b76ab357cb494ccb153e97402f771efe54b9c83a4c6b7dd"
+    },
+    {
+      "name": "broll_02_palm_beach.mp4",
+      "bytes": 3125130,
+      "sha256": "5c18bdf5b84b1917605e968dcb34265a72ff11089eb98ff69d5f122678e2f027"
+    },
+    {
+      "name": "broll_03_turquoise_reef.mp4",
+      "bytes": 5588580,
+      "sha256": "ae02f5bcc95a6b597b5e0665e3fd02b02becc12ea8596f6629ea39cc7345b24a"
+    },
+    {
+      "name": "broll_04_sandbar_aerial.mp4",
+      "bytes": 5175374,
+      "sha256": "044db53c327296c8e53e6c1d7d4153ad95c451d0a39f5890bbb675fc9bb5b4d8"
+    },
+    {
+      "name": "broll_05_beach_waves.mp4",
+      "bytes": 4872468,
+      "sha256": "731567685021629e24c39b57fd87059637f05506c5cf28d5e29ec89261c1b48a"
+    },
+    {
+      "name": "broll_06_laptop_coffee.mp4",
+      "bytes": 1107844,
+      "sha256": "e19472a82579ac0a822dc9549f954b48f8718a949cb596e53420a9cf169a1293"
+    },
+    {
+      "name": "broll_07_macbook_typing.mp4",
+      "bytes": 1162307,
+      "sha256": "dae3e93948ef24cdce719b5a45d5e72fe922f713acd2fbba36626117c795af7c"
+    },
+    {
+      "name": "broll_08_ethernet_patch.mp4",
+      "bytes": 655837,
+      "sha256": "e52f08fc7715df856c9072088a411450324a72143f82a624a8daa98fd6c0ef8c"
+    },
+    {
+      "name": "broll_09_wing_takeoff.mp4",
+      "bytes": 1034233,
+      "sha256": "3a4fcf645873f3c3ad982809721efbcc9fb8bb53fef0e3b1a15d9d06f4dd4b88"
+    },
+    {
+      "name": "broll_10_prop_hopper.mp4",
+      "bytes": 2362394,
+      "sha256": "cd51750bac19010560551e0d9de18fcc366fd09c8180e65c2739da6ebb3a420c"
+    },
+    {
+      "name": "broll_11_jet_runway.mp4",
+      "bytes": 926047,
+      "sha256": "bddb2b23f5b02c94412a0637f9494e340d06f5f8baea6787a2c29725c6235b73"
+    },
+    {
+      "name": "broll_12_storm_surf.mp4",
+      "bytes": 1807132,
+      "sha256": "143ae6bcddb0988daef1ef78ab7da767804d2a17493156eda7c26b31f74e49c2"
+    },
+    {
+      "name": "broll_13_cash_fan.mp4",
+      "bytes": 1662459,
+      "sha256": "05a3a7053487d80f6f64bd4444df935748023b347e8d340c3596b991cb905bae"
+    },
+    {
+      "name": "broll_14_cash_counting.mp4",
+      "bytes": 1170424,
+      "sha256": "6876038c92483bcf668b76e724a4f0c14657d837b5ddfcaf3bc28684bb204db6"
+    },
+    {
+      "name": "broll_15_road_roller.mp4",
+      "bytes": 1690143,
+      "sha256": "cf183d6887194526ddbefcbf600b7db55c25bc81739cb342ffc9d89ebc8bf7c2"
+    },
+    {
+      "name": "broll_16_highway_aerial.mp4",
+      "bytes": 4716714,
+      "sha256": "f2afd6f5f2f691408e03b6be08d5ff592db0e386ee9eea27576db9629e9d4a89"
+    }
+  ]
+}

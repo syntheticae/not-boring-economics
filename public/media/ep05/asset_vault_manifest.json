@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep05",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep05",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep05",
+  "assetName": "ep05_assets_vault.tar.gz",
+  "archiveBytes": 23378221,
+  "archiveSha256": "7b92259fb5d2219cae0073721cc5ec0d1f41165cd0feff9f0f6ba202e6530921",
+  "rawTotalBytes": 25638006,
+  "fileCount": 14,
+  "archivedUtc": "2026-12-31T03:35:18Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep05 --scope all",
+  "files": [
+    {
+      "path": "public/audio/ep05/full/ep05_ch01_vo.mp3",
+      "bytes": 2596653,
+      "sha256": "223280c998c12c5efbb67991df5e4b447aec47be8d113b52e4a6b1d50115ba3b"
+    },
+    {
+      "path": "public/audio/ep05/full/ep05_ch02_vo.mp3",
+      "bytes": 2846253,
+      "sha256": "475c87046a3ccd5d41de766b4753f128c90cdfdb415eb91e05cde95173be55bc"
+    },
+    {
+      "path": "public/audio/ep05/full/ep05_ch03_vo.mp3",
+      "bytes": 2756397,
+      "sha256": "6841053011f18ff04137f10a53295d018fc8e3b816beeed27799840f467b85d0"
+    },
+    {
+      "path": "public/audio/ep05/full/ep05_ch04_vo.mp3",
+      "bytes": 2888493,
+      "sha256": "2ec3856ea8208e39819891b34f1845f77c7692e3f1941f478f5c486a66156a80"
+    },
+    {
+      "path": "public/audio/ep05/full/ep05_ch05_vo.mp3",
+      "bytes": 2882349,
+      "sha256": "e3796cbba71acbbad6772d98beef728b2bdd1eabdd6bbb27b05ce71d9326d217"
+    },
+    {
+      "path": "public/audio/ep05/full/ep05_ch06_vo.mp3",
+      "bytes": 4002093,
+      "sha256": "6cb9c3fea36717faf7fb76bc6f1e4987e190f6fd8d1aeed1ab766fed02d85c58"
+    },
+    {
+      "path": "public/audio/ep05/full/ep05_ch07_vo.mp3",
+      "bytes": 2341677,
+      "sha256": "b47ec42c06d679ca3671dc28bc0195bc15e946dac8adff2233d06dc91727e7ce"
+    },
+    {
+      "path": "public/audio/ep05/vertical/ep05_short1_vo.mp3",
+      "bytes": 976173,
+      "sha256": "3be16f28910984b00540512fac7ee4db5b36bf2d8574708435e0d7f3c5b3724a"
+    },
+    {
+      "path": "public/audio/ep05/vertical/ep05_short2_vo.mp3",
+      "bytes": 1033005,
+      "sha256": "fe41a8492b9752f97de4a54e6d57c568f476dd43f0d796bb7efd623d518809ce"
+    },
+    {
+      "path": "public/audio/ep05/vertical/ep05_teaser1_vo.mp3",
+      "bytes": 911661,
+      "sha256": "b02fbda0fd8101903061168762b5443cbd67453e8f0c81c39bd8288cbcf3a99b"
+    },
+    {
+      "path": "public/media/ep05/concert_ticket_cutout.png",
+      "bytes": 527583,
+      "sha256": "8cd4ed00bbbc7419002f29869b562d47b000651a242bdc52672384c09db32c0a"
+    },
+    {
+      "path": "public/media/ep05/ep05_thumb_a.png",
+      "bytes": 1143566,
+      "sha256": "77e48ea52b2cf85b5709f4ee91be4358b56263ecbdabaae5a3cbd61a7a0b8d60"
+    },
+    {
+      "path": "public/media/ep05/gavel_cutout.png",
+      "bytes": 339447,
+      "sha256": "4154d94385831896c8154d44b66529ad331a4b9c6732322d8d741990dfa74953"
+    },
+    {
+      "path": "public/media/ep05/pa_speaker_cutout.png",
+      "bytes": 392656,
+      "sha256": "ff4044948356f31b02b8203dd38d4c831860ada062c2d7d4ddd656abe6dafd31"
+    }
+  ]
+}

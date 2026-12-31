@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep04",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep04",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep04",
+  "assetName": "ep04_broll_vault.tar.gz",
+  "archiveBytes": 27323900,
+  "archiveSha256": "b1d500107a7bffbf371094faae6fc663b9ad07ab285647c11d67a8d4e232f41c",
+  "rawTotalBytes": 27340320,
+  "clipCount": 12,
+  "archivedUtc": "2026-12-23T02:42:38Z",
+  "restoreCommand": "py scripts/archive_episode_media.py restore --episode ep04",
+  "files": [
+    {
+      "name": "broll_01_porch_box.mp4",
+      "bytes": 2192729,
+      "sha256": "4cc3a84a992b3db51c59475ac0f8ffdea8254556b8623c3417938215aff664c4"
+    },
+    {
+      "name": "broll_02_delivery_van.mp4",
+      "bytes": 3026667,
+      "sha256": "7f3a34335ab1e1466ce4b3c8a1dd7a40cc37576a246d02553969f900b3fb7e47"
+    },
+    {
+      "name": "broll_03_conveyor.mp4",
+      "bytes": 2583747,
+      "sha256": "557f08b8d875bc0189c046bb5c69522d572e18a140c24bbf5919c20e09628d38"
+    },
+    {
+      "name": "broll_04_taping_box.mp4",
+      "bytes": 1873739,
+      "sha256": "6ef9fb31aa42dbafc60dc433ca46ebef9e9e1d9e8d6c7e131d3a23abe53b66f6"
+    },
+    {
+      "name": "broll_05_warehouse_aisle.mp4",
+      "bytes": 2919349,
+      "sha256": "f6bf06d0198db13d9d4e1327fe702c947366e3b2f70ebdfe10cac2a42956d552"
+    },
+    {
+      "name": "broll_06_phone_shop.mp4",
+      "bytes": 2064987,
+      "sha256": "b889d692735cf280de96ac52ecedd9535b0426aa2557086a019e87470d0e6178"
+    },
+    {
+      "name": "broll_07_retail_aisle.mp4",
+      "bytes": 3231760,
+      "sha256": "0a41a32e0aed003ad1aa89622b2dd4e18f4833fc892f06c359f7f2010a81528e"
+    },
+    {
+      "name": "broll_08_ad_laptop.mp4",
+      "bytes": 752972,
+      "sha256": "c27ae0d0e2ec68210d8c3632412b3dd43bcf7cd4fa3e11e4035b4701cb315605"
+    },
+    {
+      "name": "broll_09_small_biz.mp4",
+      "bytes": 1400553,
+      "sha256": "83e9f92166c30a4164f73f4939cfaca9d837d33d820de832df2044e76e25ff6c"
+    },
+    {
+      "name": "broll_10_server_rack.mp4",
+      "bytes": 1214486,
+      "sha256": "4ca04a313500ea333216bd2fd9e24da23a22f66c41e1a506e0208bc5d6d4df23"
+    },
+    {
+      "name": "broll_11_card_cash.mp4",
+      "bytes": 2971840,
+      "sha256": "47177b65a8e900595eef3f347f0d114fee0e8522140c42dc5ff9d7d7d5dc9902"
+    },
+    {
+      "name": "broll_12_concert_crowd.mp4",
+      "bytes": 3107491,
+      "sha256": "35a6af6069f0189a4d5294c288afb8570f6f47cb3697a1e91b28cb7c235523c9"
+    }
+  ]
+}

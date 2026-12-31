@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep03",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep03",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep03",
+  "assetName": "ep03_broll_vault.tar.gz",
+  "archiveBytes": 33579498,
+  "archiveSha256": "c731229a4e859b951de766e686b0d0322e4ce2b865968893227a52c6e2c8489a",
+  "rawTotalBytes": 33597749,
+  "clipCount": 12,
+  "archivedUtc": "2026-12-23T02:42:16Z",
+  "restoreCommand": "py scripts/archive_episode_media.py restore --episode ep03",
+  "files": [
+    {
+      "name": "broll_01_takeoff.mp4",
+      "bytes": 2841887,
+      "sha256": "06d60c46bf6389e915610dab79d461bde49eb7e89c127a8029a7dfb5e064bb25"
+    },
+    {
+      "name": "broll_02_cabin.mp4",
+      "bytes": 3293004,
+      "sha256": "5f99652e3fb3ecd15f70ff3b12dd3603784e602f7d63cd8f1907c2fb29eabd9d"
+    },
+    {
+      "name": "broll_03_airport.mp4",
+      "bytes": 3549308,
+      "sha256": "39695548e1ea4e3182deee5cdd63e0f25d467b3c89d8ab7ed18f3e8d0eb4ed48"
+    },
+    {
+      "name": "broll_04_piggy_bank.mp4",
+      "bytes": 1663511,
+      "sha256": "252c61f14cf7bba2735dc13cd6d5810864af8b42dcaabdd999eb028f5686f89b"
+    },
+    {
+      "name": "broll_05_shopping.mp4",
+      "bytes": 2433011,
+      "sha256": "416f7c82de5821dc0e9dd01c0f2c21b13c172bdd40ac2d88fe59b3dd0743f8f2"
+    },
+    {
+      "name": "broll_06_cash.mp4",
+      "bytes": 4611078,
+      "sha256": "9f7fd55cea708fda8fb7895cddd37554a1b227da6be6e14b53a4b7f94bfd3e92"
+    },
+    {
+      "name": "broll_07_jet_engine.mp4",
+      "bytes": 972265,
+      "sha256": "8837fb505ef7d2521114400fa03c8b04c74bc3f56d873cdc0c4eb5b126abc433"
+    },
+    {
+      "name": "broll_08_fuel_truck.mp4",
+      "bytes": 2234774,
+      "sha256": "3a58480573e23fcff7054d1626341208ed978a8f3881b2544db4307fe652b036"
+    },
+    {
+      "name": "broll_09_bank_hq.mp4",
+      "bytes": 4079217,
+      "sha256": "4c4dc9bb87875c5bb211c6c8c0117d790da90b3bfe3063123273194d1458ac8a"
+    },
+    {
+      "name": "broll_10_ledger.mp4",
+      "bytes": 3012396,
+      "sha256": "c3b6c4fde74e382ef6c9a08ca7de6fd51f75a95f04ff33088fffa152dc59df72"
+    },
+    {
+      "name": "broll_11_boarding.mp4",
+      "bytes": 3140649,
+      "sha256": "f98871bad1e8cbbaa50655ef3f2a4624626ddf5193eb8abb4b54c3930d3dfbe2"
+    },
+    {
+      "name": "broll_12_sky_cruise.mp4",
+      "bytes": 1766649,
+      "sha256": "9c722a9c7e198bcc707b859693d6c699bd4f6dd51a3b3cfb8bba6636f6bbfdee"
+    }
+  ]
+}

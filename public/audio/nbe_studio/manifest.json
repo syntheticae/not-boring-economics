@@ -1,0 +1,110 @@
+{
+  "version": "v5.2.1",
+  "sourceMode": "cc0-curated",
+  "totalBytes": 9482628,
+  "maxBytes": 12582912,
+  "rotationCycles": [
+    [
+      "bgm_nbe_forensic_a.mp3",
+      "bgm_nbe_market_a.mp3"
+    ],
+    [
+      "bgm_nbe_market_a.mp3",
+      "bgm_nbe_market_b.mp3"
+    ],
+    [
+      "bgm_nbe_market_b.mp3",
+      "bgm_nbe_forensic_a.mp3"
+    ]
+  ],
+  "bannedTracks": [
+    {
+      "file": "bgm_nbe_tension_a.mp3",
+      "title": "Final Step",
+      "artist": "Rafael Krux (FreePD CC0)",
+      "reason": "Permanently banned (v5.2 / EP21 00:59-01:58): bombastic war-movie trailer percussion clashes with NBE bright editorial tone."
+    },
+    {
+      "file": "bgm_nbe_tension_b.mp3",
+      "title": "Asking Questions",
+      "artist": "Rafael Krux (FreePD CC0)",
+      "reason": "Permanently banned (v5.2 / EP21 06:49-08:15): dark melancholic true-crime piano/strings clash with NBE bright editorial tone."
+    }
+  ],
+  "retiredTracks": [
+    {
+      "file": "bgm_nbe_forensic_b.mp3",
+      "title": "Beat One",
+      "artist": "Kevin MacLeod (FreePD CC0)",
+      "reason": "Retired in v5.2.1 user curation (banned on ep >= 22); replaced by curated 3-track bank."
+    },
+    {
+      "file": "bgm_nbe_payoff_a.mp3",
+      "title": "3 am West End",
+      "artist": "Kevin MacLeod (FreePD CC0)",
+      "reason": "Retired in v5.2.1 user curation (banned on ep >= 22); replaced by curated 3-track bank."
+    },
+    {
+      "file": "bgm_nbe_payoff_b.mp3",
+      "title": "Groovin",
+      "artist": "Brian Boyko (FreePD CC0)",
+      "reason": "Retired in v5.2.1 user curation (banned on ep >= 22); replaced by curated 3-track bank."
+    }
+  ],
+  "tracks": [
+    {
+      "id": "nbe_market_a",
+      "file": "bgm_nbe_market_a.mp3",
+      "mood": "market_pulse",
+      "variant": "a",
+      "tier": 1,
+      "title": "Funkeriffic",
+      "artist": "Kevin MacLeod (FreePD CC0)",
+      "bpm": 114,
+      "loopStartSec": 4.0,
+      "durationSec": 204.5,
+      "integratedLufs": -16.4,
+      "lraLu": 3.9,
+      "bytes": 3272876,
+      "license": "CC0 1.0 Universal (Public Domain Dedication \u2014 https://creativecommons.org/publicdomain/zero/1.0/)",
+      "sourceUrlOrGenerator": "https://raw.githubusercontent.com/SoundSafari/CC0-1.0-Music/main/freepd.com/Funkeriffic.mp3",
+      "sha256": "27669aa846bab7fa4a6eacff37b8ad2b559e8f6920f6eef0f98d3a146036854a"
+    },
+    {
+      "id": "nbe_forensic_a",
+      "file": "bgm_nbe_forensic_a.mp3",
+      "mood": "forensic_groove",
+      "variant": "a",
+      "tier": 2,
+      "title": "Gotta Keep On Movin",
+      "artist": "Bryan Teoh (FreePD CC0)",
+      "bpm": 112,
+      "loopStartSec": 14.0,
+      "durationSec": 135.5,
+      "integratedLufs": -16.4,
+      "lraLu": 5.9,
+      "bytes": 2168876,
+      "license": "CC0 1.0 Universal (Public Domain Dedication \u2014 https://creativecommons.org/publicdomain/zero/1.0/)",
+      "sourceUrlOrGenerator": "https://raw.githubusercontent.com/SoundSafari/CC0-1.0-Music/main/freepd.com/Gotta%20Keep%20On%20Movin.mp3",
+      "sha256": "67430adcad35c822fc0257e4e3a67d420d7d7dfb6a8a6417c8597fe054600727"
+    },
+    {
+      "id": "nbe_market_b",
+      "file": "bgm_nbe_market_b.mp3",
+      "mood": "market_pulse",
+      "variant": "b",
+      "tier": 3,
+      "title": "Take the Ride",
+      "artist": "Bryan Teoh (FreePD CC0)",
+      "bpm": 115,
+      "loopStartSec": 14.0,
+      "durationSec": 252.5,
+      "integratedLufs": -16.4,
+      "lraLu": 5.3,
+      "bytes": 4040876,
+      "license": "CC0 1.0 Universal (Public Domain Dedication \u2014 https://creativecommons.org/publicdomain/zero/1.0/)",
+      "sourceUrlOrGenerator": "https://raw.githubusercontent.com/SoundSafari/CC0-1.0-Music/main/freepd.com/Take%20the%20Ride.mp3",
+      "sha256": "9597138ccc415e219f235ae2ba5e6ebc3e6d220f198ac06a400b1be73a9bca56"
+    }
+  ]
+}

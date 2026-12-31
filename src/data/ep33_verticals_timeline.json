@@ -1,0 +1,1603 @@
+{
+  "episode": "ep33",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep33Short1Vertical",
+      "title": "Why Driving a New Car 10 Feet Costs You $5,100",
+      "voSrc": "audio/ep33/vertical/ep33_short1_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "voDurationSec": 43.106,
+      "wpm": 179.6,
+      "durationFrames": 1316,
+      "durationSec": 43.867,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.38,
+      "maxBeatSec": 16.93,
+      "pauseWindowsSec": [
+        [
+          21.3,
+          21.82
+        ],
+        [
+          38.25,
+          38.75
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 214,
+          "durationFrames": 214,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 107
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 107,
+              "durationFrames": 107
+            }
+          ]
+        },
+        {
+          "id": "b02_myth_vs_math",
+          "role": "myth_vs_math",
+          "startFrame": 214,
+          "endFrame": 661,
+          "durationFrames": 447,
+          "subBeats": [
+            {
+              "id": "b02_myth_vs_math_s01",
+              "startFrame": 0,
+              "durationFrames": 88
+            },
+            {
+              "id": "b02_myth_vs_math_s02",
+              "startFrame": 88,
+              "durationFrames": 91
+            },
+            {
+              "id": "b02_myth_vs_math_s03",
+              "startFrame": 179,
+              "durationFrames": 89
+            },
+            {
+              "id": "b02_myth_vs_math_s04",
+              "startFrame": 268,
+              "durationFrames": 90
+            },
+            {
+              "id": "b02_myth_vs_math_s05",
+              "startFrame": 358,
+              "durationFrames": 89
+            }
+          ]
+        },
+        {
+          "id": "b03_lemon_twist",
+          "role": "lemon_twist",
+          "startFrame": 661,
+          "endFrame": 1169,
+          "durationFrames": 508,
+          "subBeats": [
+            {
+              "id": "b03_lemon_twist_s01",
+              "startFrame": 0,
+              "durationFrames": 99
+            },
+            {
+              "id": "b03_lemon_twist_s02",
+              "startFrame": 99,
+              "durationFrames": 103
+            },
+            {
+              "id": "b03_lemon_twist_s03",
+              "startFrame": 202,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_lemon_twist_s04",
+              "startFrame": 277,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_lemon_twist_s05",
+              "startFrame": 352,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_lemon_twist_s06",
+              "startFrame": 427,
+              "durationFrames": 81
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_turn",
+          "role": "loop_turn",
+          "startFrame": 1169,
+          "endFrame": 1316,
+          "durationFrames": 147,
+          "subBeats": [
+            {
+              "id": "b04_loop_turn_s01",
+              "startFrame": 0,
+              "durationFrames": 147
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "You",
+          "startSec": 0.0,
+          "endSec": 0.14
+        },
+        {
+          "word": "lose",
+          "startSec": 0.14,
+          "endSec": 0.32
+        },
+        {
+          "word": "$5,100",
+          "startSec": 0.32,
+          "endSec": 1.6
+        },
+        {
+          "word": "in",
+          "startSec": 1.6,
+          "endSec": 2.56
+        },
+        {
+          "word": "10",
+          "startSec": 2.56,
+          "endSec": 2.96
+        },
+        {
+          "word": "feet",
+          "startSec": 2.96,
+          "endSec": 3.34
+        },
+        {
+          "word": "without",
+          "startSec": 3.34,
+          "endSec": 3.7
+        },
+        {
+          "word": "denting",
+          "startSec": 3.7,
+          "endSec": 4.28
+        },
+        {
+          "word": "your",
+          "startSec": 4.28,
+          "endSec": 4.38
+        },
+        {
+          "word": "new",
+          "startSec": 4.38,
+          "endSec": 4.5
+        },
+        {
+          "word": "car,",
+          "startSec": 4.5,
+          "endSec": 4.76
+        },
+        {
+          "word": "yet",
+          "startSec": 5.06,
+          "endSec": 5.18
+        },
+        {
+          "word": "nothing",
+          "startSec": 5.18,
+          "endSec": 5.6
+        },
+        {
+          "word": "inside",
+          "startSec": 5.6,
+          "endSec": 5.94
+        },
+        {
+          "word": "the",
+          "startSec": 5.94,
+          "endSec": 6.14
+        },
+        {
+          "word": "engine",
+          "startSec": 6.14,
+          "endSec": 6.28
+        },
+        {
+          "word": "broke.",
+          "startSec": 6.28,
+          "endSec": 6.66
+        },
+        {
+          "word": "People",
+          "startSec": 7.12,
+          "endSec": 7.32
+        },
+        {
+          "word": "love",
+          "startSec": 7.32,
+          "endSec": 7.64
+        },
+        {
+          "word": "repeating",
+          "startSec": 7.64,
+          "endSec": 8.06
+        },
+        {
+          "word": "that",
+          "startSec": 8.06,
+          "endSec": 8.36
+        },
+        {
+          "word": "new",
+          "startSec": 8.36,
+          "endSec": 8.5
+        },
+        {
+          "word": "cars",
+          "startSec": 8.5,
+          "endSec": 8.78
+        },
+        {
+          "word": "drop",
+          "startSec": 8.78,
+          "endSec": 9.0
+        },
+        {
+          "word": "20%",
+          "startSec": 9.0,
+          "endSec": 9.36
+        },
+        {
+          "word": "at",
+          "startSec": 9.36,
+          "endSec": 9.8
+        },
+        {
+          "word": "the",
+          "startSec": 9.8,
+          "endSec": 9.88
+        },
+        {
+          "word": "curb,",
+          "startSec": 9.88,
+          "endSec": 10.08
+        },
+        {
+          "word": "which",
+          "startSec": 10.34,
+          "endSec": 10.5
+        },
+        {
+          "word": "is",
+          "startSec": 10.5,
+          "endSec": 10.82
+        },
+        {
+          "word": "actually",
+          "startSec": 10.82,
+          "endSec": 11.16
+        },
+        {
+          "word": "a",
+          "startSec": 11.16,
+          "endSec": 11.34
+        },
+        {
+          "word": "myth.",
+          "startSec": 11.34,
+          "endSec": 11.5
+        },
+        {
+          "word": "Auto",
+          "startSec": 11.94,
+          "endSec": 12.04
+        },
+        {
+          "word": "trackers",
+          "startSec": 12.04,
+          "endSec": 12.5
+        },
+        {
+          "word": "show",
+          "startSec": 12.5,
+          "endSec": 12.68
+        },
+        {
+          "word": "that",
+          "startSec": 12.68,
+          "endSec": 12.84
+        },
+        {
+          "word": "bigger",
+          "startSec": 12.84,
+          "endSec": 13.12
+        },
+        {
+          "word": "slide",
+          "startSec": 13.12,
+          "endSec": 13.46
+        },
+        {
+          "word": "takes",
+          "startSec": 13.46,
+          "endSec": 13.82
+        },
+        {
+          "word": "a",
+          "startSec": 13.82,
+          "endSec": 13.96
+        },
+        {
+          "word": "full",
+          "startSec": 13.96,
+          "endSec": 14.24
+        },
+        {
+          "word": "year,",
+          "startSec": 14.24,
+          "endSec": 14.7
+        },
+        {
+          "word": "while",
+          "startSec": 15.06,
+          "endSec": 15.2
+        },
+        {
+          "word": "rolling",
+          "startSec": 15.2,
+          "endSec": 15.62
+        },
+        {
+          "word": "off",
+          "startSec": 15.62,
+          "endSec": 15.96
+        },
+        {
+          "word": "the",
+          "startSec": 15.96,
+          "endSec": 16.1
+        },
+        {
+          "word": "dealership",
+          "startSec": 16.1,
+          "endSec": 16.32
+        },
+        {
+          "word": "lot",
+          "startSec": 16.32,
+          "endSec": 16.7
+        },
+        {
+          "word": "instantly",
+          "startSec": 16.92,
+          "endSec": 17.38
+        },
+        {
+          "word": "wipes",
+          "startSec": 17.38,
+          "endSec": 17.7
+        },
+        {
+          "word": "out",
+          "startSec": 17.7,
+          "endSec": 17.96
+        },
+        {
+          "word": "roughly",
+          "startSec": 17.96,
+          "endSec": 18.26
+        },
+        {
+          "word": "10%",
+          "startSec": 18.26,
+          "endSec": 18.66
+        },
+        {
+          "word": "of",
+          "startSec": 19.02,
+          "endSec": 19.22
+        },
+        {
+          "word": "an",
+          "startSec": 19.22,
+          "endSec": 19.3
+        },
+        {
+          "word": "average",
+          "startSec": 19.3,
+          "endSec": 19.62
+        },
+        {
+          "word": "American",
+          "startSec": 19.62,
+          "endSec": 20.08
+        },
+        {
+          "word": "new",
+          "startSec": 20.08,
+          "endSec": 20.26
+        },
+        {
+          "word": "car's",
+          "startSec": 20.26,
+          "endSec": 20.58
+        },
+        {
+          "word": "purchase",
+          "startSec": 20.58,
+          "endSec": 20.88
+        },
+        {
+          "word": "price.",
+          "startSec": 20.88,
+          "endSec": 21.08
+        },
+        {
+          "word": "Why",
+          "startSec": 22.04,
+          "endSec": 22.28
+        },
+        {
+          "word": "won't",
+          "startSec": 22.28,
+          "endSec": 22.58
+        },
+        {
+          "word": "any",
+          "startSec": 22.58,
+          "endSec": 22.72
+        },
+        {
+          "word": "stranger",
+          "startSec": 22.72,
+          "endSec": 23.0
+        },
+        {
+          "word": "pay",
+          "startSec": 23.0,
+          "endSec": 23.3
+        },
+        {
+          "word": "you",
+          "startSec": 23.3,
+          "endSec": 23.44
+        },
+        {
+          "word": "full",
+          "startSec": 23.44,
+          "endSec": 23.66
+        },
+        {
+          "word": "price",
+          "startSec": 23.66,
+          "endSec": 23.96
+        },
+        {
+          "word": "moments",
+          "startSec": 23.96,
+          "endSec": 24.4
+        },
+        {
+          "word": "after",
+          "startSec": 24.4,
+          "endSec": 24.78
+        },
+        {
+          "word": "you",
+          "startSec": 24.78,
+          "endSec": 25.0
+        },
+        {
+          "word": "buy",
+          "startSec": 25.0,
+          "endSec": 25.16
+        },
+        {
+          "word": "it?",
+          "startSec": 25.16,
+          "endSec": 25.34
+        },
+        {
+          "word": "Because",
+          "startSec": 25.64,
+          "endSec": 25.84
+        },
+        {
+          "word": "the",
+          "startSec": 25.84,
+          "endSec": 25.98
+        },
+        {
+          "word": "second",
+          "startSec": 25.98,
+          "endSec": 26.28
+        },
+        {
+          "word": "you",
+          "startSec": 26.28,
+          "endSec": 26.44
+        },
+        {
+          "word": "turn",
+          "startSec": 26.44,
+          "endSec": 26.52
+        },
+        {
+          "word": "around",
+          "startSec": 26.52,
+          "endSec": 26.74
+        },
+        {
+          "word": "to",
+          "startSec": 26.74,
+          "endSec": 26.88
+        },
+        {
+          "word": "sell",
+          "startSec": 26.88,
+          "endSec": 27.12
+        },
+        {
+          "word": "an",
+          "startSec": 27.12,
+          "endSec": 27.3
+        },
+        {
+          "word": "untouched",
+          "startSec": 27.3,
+          "endSec": 27.68
+        },
+        {
+          "word": "car,",
+          "startSec": 27.68,
+          "endSec": 28.76
+        },
+        {
+          "word": "buyers",
+          "startSec": 28.76,
+          "endSec": 28.94
+        },
+        {
+          "word": "assume",
+          "startSec": 28.94,
+          "endSec": 29.32
+        },
+        {
+          "word": "you",
+          "startSec": 29.32,
+          "endSec": 29.54
+        },
+        {
+          "word": "spotted",
+          "startSec": 29.54,
+          "endSec": 29.96
+        },
+        {
+          "word": "a",
+          "startSec": 29.96,
+          "endSec": 30.18
+        },
+        {
+          "word": "hidden",
+          "startSec": 30.18,
+          "endSec": 30.34
+        },
+        {
+          "word": "defect",
+          "startSec": 30.34,
+          "endSec": 30.66
+        },
+        {
+          "word": "they",
+          "startSec": 30.66,
+          "endSec": 31.1
+        },
+        {
+          "word": "can't",
+          "startSec": 31.1,
+          "endSec": 31.46
+        },
+        {
+          "word": "see.",
+          "startSec": 31.46,
+          "endSec": 31.6
+        },
+        {
+          "word": "Economists",
+          "startSec": 32.26,
+          "endSec": 32.48
+        },
+        {
+          "word": "call",
+          "startSec": 32.48,
+          "endSec": 32.72
+        },
+        {
+          "word": "that",
+          "startSec": 32.72,
+          "endSec": 32.92
+        },
+        {
+          "word": "adverse",
+          "startSec": 32.92,
+          "endSec": 33.4
+        },
+        {
+          "word": "selection,",
+          "startSec": 33.4,
+          "endSec": 33.78
+        },
+        {
+          "word": "the",
+          "startSec": 34.44,
+          "endSec": 34.48
+        },
+        {
+          "word": "exact",
+          "startSec": 34.46,
+          "endSec": 34.62
+        },
+        {
+          "word": "trap",
+          "startSec": 34.62,
+          "endSec": 35.12
+        },
+        {
+          "word": "George",
+          "startSec": 35.12,
+          "endSec": 35.42
+        },
+        {
+          "word": "Akerlof",
+          "startSec": 35.42,
+          "endSec": 36.0
+        },
+        {
+          "word": "proved",
+          "startSec": 36.0,
+          "endSec": 36.26
+        },
+        {
+          "word": "in",
+          "startSec": 36.26,
+          "endSec": 36.52
+        },
+        {
+          "word": "his",
+          "startSec": 36.52,
+          "endSec": 36.64
+        },
+        {
+          "word": "Nobel",
+          "startSec": 36.64,
+          "endSec": 36.86
+        },
+        {
+          "word": "Prize",
+          "startSec": 36.86,
+          "endSec": 37.24
+        },
+        {
+          "word": "used-car",
+          "startSec": 37.24,
+          "endSec": 37.8
+        },
+        {
+          "word": "paper.",
+          "startSec": 37.8,
+          "endSec": 38.04
+        },
+        {
+          "word": "You",
+          "startSec": 38.96,
+          "endSec": 39.08
+        },
+        {
+          "word": "aren't",
+          "startSec": 39.08,
+          "endSec": 39.3
+        },
+        {
+          "word": "paying",
+          "startSec": 39.3,
+          "endSec": 39.44
+        },
+        {
+          "word": "for",
+          "startSec": 39.44,
+          "endSec": 39.64
+        },
+        {
+          "word": "tire",
+          "startSec": 39.64,
+          "endSec": 39.98
+        },
+        {
+          "word": "wear",
+          "startSec": 39.98,
+          "endSec": 40.28
+        },
+        {
+          "word": "at",
+          "startSec": 40.28,
+          "endSec": 40.48
+        },
+        {
+          "word": "all,",
+          "startSec": 40.48,
+          "endSec": 40.62
+        },
+        {
+          "word": "just",
+          "startSec": 41.02,
+          "endSec": 41.06
+        },
+        {
+          "word": "for",
+          "startSec": 41.02,
+          "endSec": 41.32
+        },
+        {
+          "word": "buyer",
+          "startSec": 41.32,
+          "endSec": 41.58
+        },
+        {
+          "word": "suspicion,",
+          "startSec": 41.58,
+          "endSec": 42.14
+        },
+        {
+          "word": "so",
+          "startSec": 42.72,
+          "endSec": 42.76
+        }
+      ]
+    },
+    {
+      "id": "short2",
+      "compId": "Ep33Short2Vertical",
+      "title": "The Rejected Used-Car Paper That Won the Nobel Prize",
+      "voSrc": "audio/ep33/vertical/ep33_short2_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "voDurationSec": 46.872,
+      "wpm": 179.3,
+      "durationFrames": 1429,
+      "durationSec": 47.633,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.32,
+      "maxBeatSec": 22.7,
+      "pauseWindowsSec": [
+        [
+          18.2,
+          18.72
+        ],
+        [
+          40.84,
+          41.34
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 222,
+          "durationFrames": 222,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 95
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 95,
+              "durationFrames": 127
+            }
+          ]
+        },
+        {
+          "id": "b02_rejections",
+          "role": "rejections",
+          "startFrame": 222,
+          "endFrame": 566,
+          "durationFrames": 344,
+          "subBeats": [
+            {
+              "id": "b02_rejections_s01",
+              "startFrame": 0,
+              "durationFrames": 80
+            },
+            {
+              "id": "b02_rejections_s02",
+              "startFrame": 80,
+              "durationFrames": 91
+            },
+            {
+              "id": "b02_rejections_s03",
+              "startFrame": 171,
+              "durationFrames": 83
+            },
+            {
+              "id": "b02_rejections_s04",
+              "startFrame": 254,
+              "durationFrames": 90
+            }
+          ]
+        },
+        {
+          "id": "b03_nobel_proof",
+          "role": "nobel_proof",
+          "startFrame": 566,
+          "endFrame": 1247,
+          "durationFrames": 681,
+          "subBeats": [
+            {
+              "id": "b03_nobel_proof_s01",
+              "startFrame": 0,
+              "durationFrames": 80
+            },
+            {
+              "id": "b03_nobel_proof_s02",
+              "startFrame": 80,
+              "durationFrames": 123
+            },
+            {
+              "id": "b03_nobel_proof_s03",
+              "startFrame": 203,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_nobel_proof_s04",
+              "startFrame": 278,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_nobel_proof_s05",
+              "startFrame": 353,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_nobel_proof_s06",
+              "startFrame": 428,
+              "durationFrames": 83
+            },
+            {
+              "id": "b03_nobel_proof_s07",
+              "startFrame": 511,
+              "durationFrames": 77
+            },
+            {
+              "id": "b03_nobel_proof_s08",
+              "startFrame": 588,
+              "durationFrames": 93
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_turn",
+          "role": "loop_turn",
+          "startFrame": 1247,
+          "endFrame": 1429,
+          "durationFrames": 182,
+          "subBeats": [
+            {
+              "id": "b04_loop_turn_s01",
+              "startFrame": 0,
+              "durationFrames": 91
+            },
+            {
+              "id": "b04_loop_turn_s02",
+              "startFrame": 91,
+              "durationFrames": 91
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "You",
+          "startSec": 0.0,
+          "endSec": 0.12
+        },
+        {
+          "word": "still",
+          "startSec": 0.12,
+          "endSec": 0.44
+        },
+        {
+          "word": "lose",
+          "startSec": 0.44,
+          "endSec": 0.78
+        },
+        {
+          "word": "$5,100",
+          "startSec": 0.78,
+          "endSec": 1.92
+        },
+        {
+          "word": "at",
+          "startSec": 1.92,
+          "endSec": 2.56
+        },
+        {
+          "word": "the",
+          "startSec": 2.56,
+          "endSec": 2.64
+        },
+        {
+          "word": "dealership",
+          "startSec": 2.64,
+          "endSec": 2.84
+        },
+        {
+          "word": "curb,",
+          "startSec": 2.84,
+          "endSec": 3.18
+        },
+        {
+          "word": "yet",
+          "startSec": 3.6,
+          "endSec": 3.64
+        },
+        {
+          "word": "three",
+          "startSec": 3.62,
+          "endSec": 3.94
+        },
+        {
+          "word": "top",
+          "startSec": 3.94,
+          "endSec": 4.22
+        },
+        {
+          "word": "journals",
+          "startSec": 4.22,
+          "endSec": 4.52
+        },
+        {
+          "word": "rejected",
+          "startSec": 4.52,
+          "endSec": 5.1
+        },
+        {
+          "word": "the",
+          "startSec": 5.1,
+          "endSec": 5.38
+        },
+        {
+          "word": "1970",
+          "startSec": 5.38,
+          "endSec": 5.58
+        },
+        {
+          "word": "paper",
+          "startSec": 5.58,
+          "endSec": 6.14
+        },
+        {
+          "word": "explaining",
+          "startSec": 6.32,
+          "endSec": 6.64
+        },
+        {
+          "word": "why.",
+          "startSec": 6.64,
+          "endSec": 6.96
+        },
+        {
+          "word": "When",
+          "startSec": 7.4,
+          "endSec": 7.44
+        },
+        {
+          "word": "young",
+          "startSec": 7.4,
+          "endSec": 7.54
+        },
+        {
+          "word": "Berkeley",
+          "startSec": 7.54,
+          "endSec": 7.72
+        },
+        {
+          "word": "economist",
+          "startSec": 7.72,
+          "endSec": 8.2
+        },
+        {
+          "word": "George",
+          "startSec": 8.2,
+          "endSec": 8.44
+        },
+        {
+          "word": "Akerlof",
+          "startSec": 8.44,
+          "endSec": 8.94
+        },
+        {
+          "word": "wrote",
+          "startSec": 8.94,
+          "endSec": 9.1
+        },
+        {
+          "word": "about",
+          "startSec": 9.1,
+          "endSec": 9.3
+        },
+        {
+          "word": "shady",
+          "startSec": 9.3,
+          "endSec": 9.52
+        },
+        {
+          "word": "used",
+          "startSec": 9.52,
+          "endSec": 9.84
+        },
+        {
+          "word": "cars,",
+          "startSec": 9.84,
+          "endSec": 10.06
+        },
+        {
+          "word": "the",
+          "startSec": 10.48,
+          "endSec": 10.54
+        },
+        {
+          "word": "American",
+          "startSec": 10.54,
+          "endSec": 10.82
+        },
+        {
+          "word": "Economic",
+          "startSec": 10.82,
+          "endSec": 11.24
+        },
+        {
+          "word": "Review",
+          "startSec": 11.24,
+          "endSec": 11.52
+        },
+        {
+          "word": "dismissed",
+          "startSec": 11.52,
+          "endSec": 11.86
+        },
+        {
+          "word": "his",
+          "startSec": 11.86,
+          "endSec": 12.2
+        },
+        {
+          "word": "draft",
+          "startSec": 12.2,
+          "endSec": 12.4
+        },
+        {
+          "word": "as",
+          "startSec": 12.4,
+          "endSec": 12.72
+        },
+        {
+          "word": "trivial.",
+          "startSec": 12.72,
+          "endSec": 13.1
+        },
+        {
+          "word": "Next,",
+          "startSec": 13.62,
+          "endSec": 13.76
+        },
+        {
+          "word": "the",
+          "startSec": 13.82,
+          "endSec": 13.92
+        },
+        {
+          "word": "Journal",
+          "startSec": 13.92,
+          "endSec": 14.08
+        },
+        {
+          "word": "of",
+          "startSec": 14.08,
+          "endSec": 14.26
+        },
+        {
+          "word": "Political",
+          "startSec": 14.26,
+          "endSec": 14.38
+        },
+        {
+          "word": "Economy",
+          "startSec": 14.38,
+          "endSec": 14.82
+        },
+        {
+          "word": "called",
+          "startSec": 14.82,
+          "endSec": 15.12
+        },
+        {
+          "word": "it",
+          "startSec": 15.12,
+          "endSec": 15.24
+        },
+        {
+          "word": "flat-out",
+          "startSec": 15.24,
+          "endSec": 15.62
+        },
+        {
+          "word": "wrong,",
+          "startSec": 15.62,
+          "endSec": 15.86
+        },
+        {
+          "word": "and",
+          "startSec": 15.86,
+          "endSec": 16.34
+        },
+        {
+          "word": "another",
+          "startSec": 16.34,
+          "endSec": 16.66
+        },
+        {
+          "word": "elite",
+          "startSec": 16.66,
+          "endSec": 17.0
+        },
+        {
+          "word": "journal",
+          "startSec": 17.0,
+          "endSec": 17.26
+        },
+        {
+          "word": "turned",
+          "startSec": 17.26,
+          "endSec": 17.58
+        },
+        {
+          "word": "it",
+          "startSec": 17.58,
+          "endSec": 17.68
+        },
+        {
+          "word": "away",
+          "startSec": 17.68,
+          "endSec": 17.86
+        },
+        {
+          "word": "too.",
+          "startSec": 17.86,
+          "endSec": 18.04
+        },
+        {
+          "word": "Yet",
+          "startSec": 18.88,
+          "endSec": 19.0
+        },
+        {
+          "word": "his",
+          "startSec": 19.0,
+          "endSec": 19.16
+        },
+        {
+          "word": "short",
+          "startSec": 19.16,
+          "endSec": 19.38
+        },
+        {
+          "word": "paper",
+          "startSec": 19.38,
+          "endSec": 19.64
+        },
+        {
+          "word": "proved",
+          "startSec": 19.64,
+          "endSec": 20.12
+        },
+        {
+          "word": "a",
+          "startSec": 20.12,
+          "endSec": 20.28
+        },
+        {
+          "word": "brutal",
+          "startSec": 20.28,
+          "endSec": 20.7
+        },
+        {
+          "word": "market",
+          "startSec": 20.7,
+          "endSec": 21.18
+        },
+        {
+          "word": "rule.",
+          "startSec": 21.18,
+          "endSec": 21.52
+        },
+        {
+          "word": "Whenever",
+          "startSec": 22.02,
+          "endSec": 22.06
+        },
+        {
+          "word": "sellers",
+          "startSec": 22.02,
+          "endSec": 22.26
+        },
+        {
+          "word": "unload",
+          "startSec": 22.26,
+          "endSec": 22.72
+        },
+        {
+          "word": "a",
+          "startSec": 22.72,
+          "endSec": 22.88
+        },
+        {
+          "word": "barely",
+          "startSec": 22.88,
+          "endSec": 23.14
+        },
+        {
+          "word": "driven",
+          "startSec": 23.14,
+          "endSec": 23.44
+        },
+        {
+          "word": "car",
+          "startSec": 23.44,
+          "endSec": 23.76
+        },
+        {
+          "word": "and",
+          "startSec": 23.76,
+          "endSec": 24.0
+        },
+        {
+          "word": "buyers",
+          "startSec": 24.0,
+          "endSec": 24.18
+        },
+        {
+          "word": "must",
+          "startSec": 24.18,
+          "endSec": 24.52
+        },
+        {
+          "word": "guess",
+          "startSec": 24.52,
+          "endSec": 24.78
+        },
+        {
+          "word": "from",
+          "startSec": 24.78,
+          "endSec": 25.06
+        },
+        {
+          "word": "shiny",
+          "startSec": 25.06,
+          "endSec": 25.3
+        },
+        {
+          "word": "paint,",
+          "startSec": 25.3,
+          "endSec": 25.64
+        },
+        {
+          "word": "buyers",
+          "startSec": 26.06,
+          "endSec": 26.18
+        },
+        {
+          "word": "bid",
+          "startSec": 26.18,
+          "endSec": 26.44
+        },
+        {
+          "word": "low",
+          "startSec": 26.44,
+          "endSec": 26.62
+        },
+        {
+          "word": "for",
+          "startSec": 26.62,
+          "endSec": 26.88
+        },
+        {
+          "word": "an",
+          "startSec": 26.88,
+          "endSec": 27.0
+        },
+        {
+          "word": "average",
+          "startSec": 27.0,
+          "endSec": 27.34
+        },
+        {
+          "word": "car.",
+          "startSec": 27.34,
+          "endSec": 27.78
+        },
+        {
+          "word": "Good",
+          "startSec": 28.24,
+          "endSec": 28.28
+        },
+        {
+          "word": "owners",
+          "startSec": 28.26,
+          "endSec": 28.44
+        },
+        {
+          "word": "walk",
+          "startSec": 28.44,
+          "endSec": 28.94
+        },
+        {
+          "word": "away,",
+          "startSec": 28.94,
+          "endSec": 29.24
+        },
+        {
+          "word": "leaving",
+          "startSec": 29.24,
+          "endSec": 29.7
+        },
+        {
+          "word": "defective",
+          "startSec": 29.7,
+          "endSec": 29.9
+        },
+        {
+          "word": "lemons",
+          "startSec": 29.9,
+          "endSec": 30.52
+        },
+        {
+          "word": "behind",
+          "startSec": 30.52,
+          "endSec": 30.94
+        },
+        {
+          "word": "until",
+          "startSec": 30.94,
+          "endSec": 31.28
+        },
+        {
+          "word": "honest",
+          "startSec": 31.28,
+          "endSec": 31.58
+        },
+        {
+          "word": "trade",
+          "startSec": 31.58,
+          "endSec": 31.92
+        },
+        {
+          "word": "unravels.",
+          "startSec": 31.92,
+          "endSec": 32.6
+        },
+        {
+          "word": "That",
+          "startSec": 32.9,
+          "endSec": 32.96
+        },
+        {
+          "word": "rejected",
+          "startSec": 32.96,
+          "endSec": 33.22
+        },
+        {
+          "word": "manuscript",
+          "startSec": 33.22,
+          "endSec": 33.66
+        },
+        {
+          "word": "won",
+          "startSec": 33.66,
+          "endSec": 33.98
+        },
+        {
+          "word": "the",
+          "startSec": 33.98,
+          "endSec": 34.12
+        },
+        {
+          "word": "2001",
+          "startSec": 34.12,
+          "endSec": 34.8
+        },
+        {
+          "word": "Nobel",
+          "startSec": 34.8,
+          "endSec": 35.2
+        },
+        {
+          "word": "Prize",
+          "startSec": 35.2,
+          "endSec": 35.64
+        },
+        {
+          "word": "and",
+          "startSec": 35.64,
+          "endSec": 36.06
+        },
+        {
+          "word": "explains",
+          "startSec": 36.06,
+          "endSec": 36.24
+        },
+        {
+          "word": "why",
+          "startSec": 36.24,
+          "endSec": 36.5
+        },
+        {
+          "word": "modern",
+          "startSec": 36.5,
+          "endSec": 36.74
+        },
+        {
+          "word": "factory",
+          "startSec": 36.74,
+          "endSec": 37.06
+        },
+        {
+          "word": "warranties,",
+          "startSec": 37.06,
+          "endSec": 37.52
+        },
+        {
+          "word": "certified",
+          "startSec": 37.86,
+          "endSec": 38.1
+        },
+        {
+          "word": "inspections,",
+          "startSec": 38.1,
+          "endSec": 38.48
+        },
+        {
+          "word": "and",
+          "startSec": 38.48,
+          "endSec": 39.08
+        },
+        {
+          "word": "vehicle",
+          "startSec": 39.08,
+          "endSec": 39.3
+        },
+        {
+          "word": "history",
+          "startSec": 39.3,
+          "endSec": 39.68
+        },
+        {
+          "word": "reports",
+          "startSec": 39.68,
+          "endSec": 40.1
+        },
+        {
+          "word": "exist.",
+          "startSec": 40.1,
+          "endSec": 40.6
+        },
+        {
+          "word": "Whenever",
+          "startSec": 41.58,
+          "endSec": 41.66
+        },
+        {
+          "word": "a",
+          "startSec": 41.66,
+          "endSec": 41.86
+        },
+        {
+          "word": "stranger",
+          "startSec": 41.86,
+          "endSec": 42.06
+        },
+        {
+          "word": "doubts",
+          "startSec": 42.06,
+          "endSec": 42.42
+        },
+        {
+          "word": "why",
+          "startSec": 42.42,
+          "endSec": 42.7
+        },
+        {
+          "word": "you're",
+          "startSec": 42.7,
+          "endSec": 42.84
+        },
+        {
+          "word": "selling",
+          "startSec": 42.84,
+          "endSec": 43.06
+        },
+        {
+          "word": "a",
+          "startSec": 43.06,
+          "endSec": 43.22
+        },
+        {
+          "word": "barely",
+          "startSec": 43.22,
+          "endSec": 43.34
+        },
+        {
+          "word": "used",
+          "startSec": 43.34,
+          "endSec": 43.6
+        },
+        {
+          "word": "car,",
+          "startSec": 43.6,
+          "endSec": 43.84
+        },
+        {
+          "word": "that",
+          "startSec": 44.26,
+          "endSec": 44.36
+        },
+        {
+          "word": "hidden",
+          "startSec": 44.36,
+          "endSec": 44.56
+        },
+        {
+          "word": "fear",
+          "startSec": 44.56,
+          "endSec": 44.9
+        },
+        {
+          "word": "slashes",
+          "startSec": 44.9,
+          "endSec": 45.66
+        },
+        {
+          "word": "their",
+          "startSec": 45.66,
+          "endSec": 45.92
+        },
+        {
+          "word": "offer,",
+          "startSec": 45.92,
+          "endSec": 46.1
+        },
+        {
+          "word": "so",
+          "startSec": 46.54,
+          "endSec": 46.64
+        }
+      ]
+    }
+  ]
+}

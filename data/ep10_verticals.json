@@ -1,0 +1,28 @@
+{
+  "episode": "ep10",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "verticals": [
+    {
+      "id": "teaser1",
+      "compId": "Ep10Teaser1Vertical",
+      "title": "Your Money Expires in 30 Days. What Do You Do?",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "text": "[[BEAT:hook_expire]] What happens if every bill in your wallet expires in thirty days? You do not save it — you race to spend it before midnight. [[BEAT:worgl_proof]] One Austrian town actually ran this experiment in nineteen thirty-two. Wörgl printed notes that lost one percent every month unless you bought a renewal stamp. Circulation jumped nine to ten times faster, and unemployment fell sixteen percent while Austria's rose nineteen percent. [[BEAT:ban_twist]] Then the central bank banned it in court — and modern studies explain why expiring cash fixes a crash yet wrecks a normal economy. [[BEAT:cta]] Tap Related Video for the full ninety-year ledger."
+    },
+    {
+      "id": "short1",
+      "compId": "Ep10Short1Vertical",
+      "title": "The 1932 Town That Made Money Rot",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_main.mp3",
+      "text": "[[BEAT:hook_town]] In nineteen thirty-two, a broke Alpine town of four thousand people beat the Great Depression by making its money lose value on purpose. [[BEAT:stamp_mechanic]] Mayor Michael Unterguggenberger backed thirty-two thousand schillings of local certificates with one brutal rule: every month-end, each bill lost one percent unless you paid for an adhesive relief stamp. [[BEAT:velocity_boom]] Nobody wanted to hold cash on the thirty-first. Bills circulated nine to ten times faster, funding over one hundred thousand schillings in paved streets, a bridge, and advance tax payments — cutting town unemployment sixteen percent while Austria climbed nineteen percent. [[BEAT:close_ban]] Over one hundred seventy towns tried to copy it before the central bank shut it down. Follow for real economics."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep10Short2Vertical",
+      "title": "Why Expiring Coupons Beat Cash Stimulus",
+      "bgmFile": "audio/nbe_grooves/bgm_groove_float.mp3",
+      "text": "[[BEAT:hook_coupon]] Why did tiny expiring digital coupons outperform giant cash stimulus checks by more than seven to one? [[BEAT:cash_baseline]] When the United States mailed non-expiring CARES Act checks in twenty twenty, economists Coibion and coauthors found roughly forty percent went straight into spending while sixty percent was saved or paid off debt. [[BEAT:hangzhou_data]] Compare that with Hangzhou's short-window use-it-or-lose-it digital vouchers: analyzing over one million users, University of Chicago researchers found every one yuan of expiring subsidy drove three point four to five point eight yuan of extra spending. [[BEAT:kicker]] Expiring all money wrecks savings — expiring targeted stimulus supercharges velocity. Economic history only, never financial advice."
+    }
+  ]
+}

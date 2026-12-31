@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep22",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep22",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep22",
+  "assetName": "ep22_broll_vault.tar.gz",
+  "archiveBytes": 39716016,
+  "archiveSha256": "2c3224ddac49995749c2cec14b7e8253150b82900a5474745bcf5af768cc0e8a",
+  "rawTotalBytes": 39727329,
+  "clipCount": 16,
+  "archivedUtc": "2026-12-28T11:53:17Z",
+  "restoreCommand": "py scripts/archive_episode_media.py restore --episode ep22",
+  "files": [
+    {
+      "name": "broll_01_watch_green.mp4",
+      "bytes": 1380080,
+      "sha256": "6d41966b5016cbd547d3806f80a2c6e58ec4f6abc5fdbeff90d55ed6864e99a1"
+    },
+    {
+      "name": "broll_02_watch_gears.mp4",
+      "bytes": 1759423,
+      "sha256": "55bd56fb60cc895ed4a5912d40e237edacb0265adfe9d58fe7ca37f01be33467"
+    },
+    {
+      "name": "broll_03_gold_movement.mp4",
+      "bytes": 1255932,
+      "sha256": "6e4354236dd65b950ffd8bd43b903606cae0efbde79ed95fd78e409c8da088bc"
+    },
+    {
+      "name": "broll_04_cash_fan.mp4",
+      "bytes": 2616512,
+      "sha256": "3ffe6d8cfebdf24a264843f7283808fe3044473b5b7e0fa313c56fef04a52243"
+    },
+    {
+      "name": "broll_05_cash_count.mp4",
+      "bytes": 1703813,
+      "sha256": "acdc65978dd392169665c4baf13b388cbab8288ac075e9e5a0056a0957623047"
+    },
+    {
+      "name": "broll_06_phone_browse.mp4",
+      "bytes": 3162288,
+      "sha256": "795d97f0665ed784fa410dd3000626551b2b835830f245494b044ac6b843925d"
+    },
+    {
+      "name": "broll_07_bright_desk.mp4",
+      "bytes": 916049,
+      "sha256": "789fc6a9e4f5de4f07dc8d9480a74f1cbfe4b6877d82c05fd2678bc668c7a3d7"
+    },
+    {
+      "name": "broll_08_diamond_rings.mp4",
+      "bytes": 2642175,
+      "sha256": "01c8ebc01f67ac2f3b05a8f823e6b1d23c31106dd1128932d43af5a5900473bd"
+    },
+    {
+      "name": "broll_09_gold_rings.mp4",
+      "bytes": 1851141,
+      "sha256": "8e0bf27e43c7d7a748374a55eb72df46037bdfe8a8560344781599101c74a252"
+    },
+    {
+      "name": "broll_10_legal_gavel.mp4",
+      "bytes": 1340550,
+      "sha256": "396954e63135305b69bb4cdea561196e34c9a17edaf6ada08a5e7e389b311f03"
+    },
+    {
+      "name": "broll_11_geneva_bridge.mp4",
+      "bytes": 5924599,
+      "sha256": "2d8c9ebd9d075b7e906f51fa22895caa4898f660bb6eb6474bb13271ec24bf01"
+    },
+    {
+      "name": "broll_12_lake_geneva.mp4",
+      "bytes": 5693894,
+      "sha256": "540f40127feb70c89fb9764f1a133f5277b3cea7fa09a3e599dd1a591b8fd312"
+    },
+    {
+      "name": "broll_13_boardroom_charts.mp4",
+      "bytes": 2035718,
+      "sha256": "2d55a354d185fc33eafafef5c89b59db448cd306196500d9a816927bb8f9a8fa"
+    },
+    {
+      "name": "broll_14_pocket_watches.mp4",
+      "bytes": 2120773,
+      "sha256": "1eef67b00134e2b4b9f76519e54d12c46e9c5e142f4d0560c3b0f8f773e50c1f"
+    },
+    {
+      "name": "broll_15_swiss_alps_train.mp4",
+      "bytes": 2909433,
+      "sha256": "daadf8119e5d0b4170d00b008bc3df0828a844824abc444c8e76a3a54df3739c"
+    },
+    {
+      "name": "broll_16_swiss_valley.mp4",
+      "bytes": 2414949,
+      "sha256": "c6978dad2969b6025a51f930ef31231020b159cefcee0738a4ad4355a3b107a6"
+    }
+  ]
+}

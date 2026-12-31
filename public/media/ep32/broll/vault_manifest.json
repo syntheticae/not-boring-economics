@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep32",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep32",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep32",
+  "assetName": "ep32_broll_vault.tar.gz",
+  "archiveBytes": 36866207,
+  "archiveSha256": "9940bbac81ad589e34b66493807038c552420a6c59c8f3e822839bccff8bf7a9",
+  "rawTotalBytes": 36881118,
+  "clipCount": 16,
+  "archivedUtc": "2026-12-30T05:57:52Z",
+  "restoreCommand": "py scripts/archive_episode_media.py restore --episode ep32",
+  "files": [
+    {
+      "name": "broll_01_pepperoni_pizza.mp4",
+      "bytes": 1269491,
+      "sha256": "63cd7c973500a8dbe76b7c6e5381b9f1362cdf7b468fa3e754b1a8c151a6649a"
+    },
+    {
+      "name": "broll_02_dough_pressing.mp4",
+      "bytes": 1295794,
+      "sha256": "538dabb15eeb26f19124a6f31011bb485a4cef15d857fafcf919b31a3d351ada"
+    },
+    {
+      "name": "broll_03_dough_balls_tray.mp4",
+      "bytes": 1761895,
+      "sha256": "55cc53eed8d687a3dd9c13daed47f23abbb3393a2ca8e55234d6dd5ae9134103"
+    },
+    {
+      "name": "broll_04_pizza_baking.mp4",
+      "bytes": 1145130,
+      "sha256": "f08ea689be232bcbe02ad96ba693f5666df6d8514b36ddefdbff3231cea2ff80"
+    },
+    {
+      "name": "broll_05_cheese_pizza_oven.mp4",
+      "bytes": 1555914,
+      "sha256": "fb528604ec6fd79d9d25e182233a6c27cbb0eb0baa7e696a7567f96b93fba017"
+    },
+    {
+      "name": "broll_06_dough_conveyor.mp4",
+      "bytes": 1856028,
+      "sha256": "f7221468a6326ed233c69ef2cbe02c67e5b7087962bf0d09547ae3693aac1458"
+    },
+    {
+      "name": "broll_07_kneading_dough.mp4",
+      "bytes": 2746821,
+      "sha256": "0d3bf61a6ff3cac8b248fb8265865ac04bcfc4d5ae0e1b7cf60e60ebdb224a8d"
+    },
+    {
+      "name": "broll_08_pizza_prep_overhead.mp4",
+      "bytes": 674599,
+      "sha256": "6094e83cd5f213176f271631eb387830223d15ac68affdca3ba8b98e3586b602"
+    },
+    {
+      "name": "broll_09_highway_truck.mp4",
+      "bytes": 4136587,
+      "sha256": "bb5f0697686ec0d066cc961cd55741ee843b869b751cf0fa2d4bde7ed9b2d923"
+    },
+    {
+      "name": "broll_10_interstate_freight.mp4",
+      "bytes": 3115446,
+      "sha256": "3acd700d110290e705ed1d09d59cfaa79c1b3ebc68840a63591a34292591f52e"
+    },
+    {
+      "name": "broll_11_cardboard_machine.mp4",
+      "bytes": 1865854,
+      "sha256": "b17a77807d80660a5214402e2d104118199cbf0da533fcc5e43ed0c05dbfca0a"
+    },
+    {
+      "name": "broll_12_box_rollers.mp4",
+      "bytes": 2256735,
+      "sha256": "5f819bb00f84740df1481980861b406ec039b23cb872ba404b2427d4fd6c9450"
+    },
+    {
+      "name": "broll_13_counting_cash.mp4",
+      "bytes": 1806764,
+      "sha256": "218ffe057aefcdd48b327638ff2a80ad23837214c66e9b8adb65904ddf9f846b"
+    },
+    {
+      "name": "broll_14_cash_margin.mp4",
+      "bytes": 1162556,
+      "sha256": "6bca471c4532ad9ed78e9dac2381cd08eb6ef42132b02530845441030a30189c"
+    },
+    {
+      "name": "broll_15_wheat_commodity.mp4",
+      "bytes": 6233964,
+      "sha256": "f553334e6b8dea27c6160f33ee1ca3468c7d365fc15cc7b3b842fe3cf20de520"
+    },
+    {
+      "name": "broll_16_bakery_conveyor.mp4",
+      "bytes": 3997540,
+      "sha256": "06c9a2add812818a382b4323cc7e723db3bfdce70f37cd692f2cbdbe55e43d09"
+    }
+  ]
+}

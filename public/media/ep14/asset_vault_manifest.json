@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep14",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep14",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep14",
+  "assetName": "ep14_assets_vault.tar.gz",
+  "archiveBytes": 21405319,
+  "archiveSha256": "bb2cc35daaef81366fd4989f6b4b26e96e8b676e8b5e9ee507fa31e0fe8e5163",
+  "rawTotalBytes": 23412993,
+  "fileCount": 13,
+  "archivedUtc": "2026-12-31T03:35:43Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep14 --scope all",
+  "files": [
+    {
+      "path": "public/audio/ep14/full/ep14_ch01_vo.mp3",
+      "bytes": 2370861,
+      "sha256": "0a96a46b1b2398209263792b4cdd6f7c63bb780b3483067573186d5e83e73102"
+    },
+    {
+      "path": "public/audio/ep14/full/ep14_ch02_vo.mp3",
+      "bytes": 2804013,
+      "sha256": "405912ac9cad6210047d256c3a22068d80830c7ba5950ce58096fd40a2629d93"
+    },
+    {
+      "path": "public/audio/ep14/full/ep14_ch03_vo.mp3",
+      "bytes": 3226413,
+      "sha256": "44d55f7233c2241716174ead5a9f3b3b903d1888d993ec00f59c61189bcb735b"
+    },
+    {
+      "path": "public/audio/ep14/full/ep14_ch04_vo.mp3",
+      "bytes": 3088173,
+      "sha256": "e4e4350d3e83a7b2490a44c016187fb83d1922a2db4d988decefc7af724fb0c9"
+    },
+    {
+      "path": "public/audio/ep14/full/ep14_ch05_vo.mp3",
+      "bytes": 1289517,
+      "sha256": "bc864b92555c4414618b43d028d3f08c3a50feba9a2a921e16518204acfc4f4f"
+    },
+    {
+      "path": "public/audio/ep14/full/ep14_ch06_vo.mp3",
+      "bytes": 2833965,
+      "sha256": "0db311598503af65bc55e08f30a6c37f2e9d61c2d1d2035edd92238e94110b43"
+    },
+    {
+      "path": "public/audio/ep14/full/ep14_ch07_vo.mp3",
+      "bytes": 2797101,
+      "sha256": "91d18af3f51eb951a0d7ab120d8b5f90c774ff14e09570444bbc984d4bda2344"
+    },
+    {
+      "path": "public/audio/ep14/vertical/ep14_short1_vo.mp3",
+      "bytes": 1310253,
+      "sha256": "341ad7e8e7f63fb7173a783d20c3988632775a0d1c5a490067455573d816f12b"
+    },
+    {
+      "path": "public/audio/ep14/vertical/ep14_short2_vo.mp3",
+      "bytes": 1178925,
+      "sha256": "8b92838bdd1cad8916e5d3cbc25df07ea2ba4ab2b0fff077d7264de95a7b5949"
+    },
+    {
+      "path": "public/media/ep14/Ep14_Thumb_A.png",
+      "bytes": 1069674,
+      "sha256": "e6256b67f9c584db4974d3cd6d7abaf940f7b0c02fd1b0a0a97db0089826b860"
+    },
+    {
+      "path": "public/media/ep14/rideshare_car_cutout.png",
+      "bytes": 434036,
+      "sha256": "2ef5f7258653acb10bcda29934c06747a20d11ed256cb13c3154ecc2dd6270f9"
+    },
+    {
+      "path": "public/media/ep14/steel_vault_cutout.png",
+      "bytes": 553475,
+      "sha256": "108cfb015a26db357d3b102a62c1f8891e533396c6dd3da4bd5506ac597b5c3d"
+    },
+    {
+      "path": "public/media/ep14/waymo_robotaxi_cutout.png",
+      "bytes": 456587,
+      "sha256": "052cbed6968cfe10ae912bd56d7b0047b9d17f8aa65b4b0adae41fbcb934dbb2"
+    }
+  ]
+}

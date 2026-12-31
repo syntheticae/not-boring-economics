@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep03",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep03",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep03",
+  "assetName": "ep03_assets_vault.tar.gz",
+  "archiveBytes": 21797765,
+  "archiveSha256": "8111b5a25f71df5e9aa5712ce6a9b95d957e67f36ca0e34296bb38dc59579564",
+  "rawTotalBytes": 24047775,
+  "fileCount": 13,
+  "archivedUtc": "2026-12-31T03:35:25Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep03 --scope all",
+  "files": [
+    {
+      "path": "public/audio/ep03/full/ep03_ch01_vo.mp3",
+      "bytes": 2387757,
+      "sha256": "e8e342a4f4f400d1bfa40623b8ae758c49ad2998eb4dfa9b2d710cfbce223ba1"
+    },
+    {
+      "path": "public/audio/ep03/full/ep03_ch02_vo.mp3",
+      "bytes": 2966829,
+      "sha256": "ff795d6bcec7ddf05e7e34dd60b809b72fd73785aabdf3231aa192d041433a3b"
+    },
+    {
+      "path": "public/audio/ep03/full/ep03_ch03_vo.mp3",
+      "bytes": 2964525,
+      "sha256": "4dfde3d6b7c7e05486d3daceefc88c5aba1488c2e5affd7bd615a151e38ea82d"
+    },
+    {
+      "path": "public/audio/ep03/full/ep03_ch04_vo.mp3",
+      "bytes": 3176493,
+      "sha256": "9e13c34cc97b8e59b581c41fa6690897347306357c828046141e2b29f5d0d29c"
+    },
+    {
+      "path": "public/audio/ep03/full/ep03_ch05_vo.mp3",
+      "bytes": 3532845,
+      "sha256": "412e3409814a1696c41cc9e694f885a2c33ac9f7589e6ba410c89f3032c74360"
+    },
+    {
+      "path": "public/audio/ep03/full/ep03_ch06_vo.mp3",
+      "bytes": 2604333,
+      "sha256": "75125f595d9d3f933f151bc6929d70c2823371918d40fc53f15dc1506f0bd9c7"
+    },
+    {
+      "path": "public/audio/ep03/full/ep03_ch07_vo.mp3",
+      "bytes": 2261037,
+      "sha256": "7691754a813e333c6071e70379873fb76711c00ea388d7b3ce3cf82da9495efa"
+    },
+    {
+      "path": "public/audio/ep03/vertical/ep03_short1_vo.mp3",
+      "bytes": 1116717,
+      "sha256": "c1854c3c6c2b44df373896feaebf4927f88e8b789fb1876e5231c01d81eb3dcf"
+    },
+    {
+      "path": "public/audio/ep03/vertical/ep03_short2_vo.mp3",
+      "bytes": 1004589,
+      "sha256": "65848df08bc849e3557c0bfa4a8f798d409c0952ca4021f7c3961f2bb1cb6b31"
+    },
+    {
+      "path": "public/audio/ep03/vertical/ep03_teaser1_vo.mp3",
+      "bytes": 909357,
+      "sha256": "7bf2aa414694cccca78f1b37a9033604ad25857d95fdc35da7e129c346eae27b"
+    },
+    {
+      "path": "public/media/ep03/boarding_pass_cutout.png",
+      "bytes": 513577,
+      "sha256": "6903e8fd84999f766266d443186f28a5108472d1132c6c6337d149643955f50f"
+    },
+    {
+      "path": "public/media/ep03/ep03_thumb_v5a_risograph_bait_nano.jpg",
+      "bytes": 218058,
+      "sha256": "496df52d919a42088a8250f44c5b62e7c6adeb04a04f8468853d8c59f36df699"
+    },
+    {
+      "path": "public/media/ep03/gold_card_cutout.png",
+      "bytes": 391658,
+      "sha256": "ac893e8211627c6cfecab9bee4235e776429945ca798171cd62e7acc58d711e6"
+    }
+  ]
+}

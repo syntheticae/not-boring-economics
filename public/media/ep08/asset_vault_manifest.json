@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep08",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep08",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep08",
+  "assetName": "ep08_assets_vault.tar.gz",
+  "archiveBytes": 25203020,
+  "archiveSha256": "08da3c133924a3dfd0b269566245742d15b6129a026ebb1d8ff0b976a3f75b2b",
+  "rawTotalBytes": 27523297,
+  "fileCount": 13,
+  "archivedUtc": "2026-12-31T03:35:34Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep08 --scope all",
+  "files": [
+    {
+      "path": "public/audio/ep08/full/ep08_ch01_vo.mp3",
+      "bytes": 2175021,
+      "sha256": "861bbb395a67b671912de4fc7900c3de025834f56aef7d25eb6caeae0e0da30b"
+    },
+    {
+      "path": "public/audio/ep08/full/ep08_ch02_vo.mp3",
+      "bytes": 2995245,
+      "sha256": "ff8f29b7b04108590987698bd093c9096042e96ea1fd9d4f380744fb95904d8b"
+    },
+    {
+      "path": "public/audio/ep08/full/ep08_ch03_vo.mp3",
+      "bytes": 3506733,
+      "sha256": "d4e7dec06bae81266a7af7a9069fceafbd04241453db3cca1ad0ff49e1d27e29"
+    },
+    {
+      "path": "public/audio/ep08/full/ep08_ch04_vo.mp3",
+      "bytes": 3782445,
+      "sha256": "9d8a07979568c40248e95a8e4b04747542b780a694e27b06d5b8878b2f7bd755"
+    },
+    {
+      "path": "public/audio/ep08/full/ep08_ch05_vo.mp3",
+      "bytes": 3095853,
+      "sha256": "963ab3d416c54f25de0935d309fe9d46481b16c2f36d57f6214dd5ae01892374"
+    },
+    {
+      "path": "public/audio/ep08/full/ep08_ch06_vo.mp3",
+      "bytes": 2979885,
+      "sha256": "bb5f78daaf32e696eb45b92726fb72b4808b200053cd11e2f4e28033bbcbddb1"
+    },
+    {
+      "path": "public/audio/ep08/full/ep08_ch07_vo.mp3",
+      "bytes": 3295533,
+      "sha256": "a84c12c48ce9ef584f0a4b7aee22f02a1dc4420fa0ac3cb9235a636e3ba69dd9"
+    },
+    {
+      "path": "public/audio/ep08/vertical/ep08_short1_vo.mp3",
+      "bytes": 1085229,
+      "sha256": "275cba820b9a96eb3605e53ce1233faef32263d76244fd4ef9d352447c9d622e"
+    },
+    {
+      "path": "public/audio/ep08/vertical/ep08_short2_vo.mp3",
+      "bytes": 993837,
+      "sha256": "01086a6a7e0aca9845157220c988b16a0ee6661d20b7fedb42ad91d8eeba600b"
+    },
+    {
+      "path": "public/audio/ep08/vertical/ep08_teaser1_vo.mp3",
+      "bytes": 1015341,
+      "sha256": "9246baa4ed8c81ee649d91947e92437a1f477ab9d76565a3ee420e43c515c2ab"
+    },
+    {
+      "path": "public/media/ep08/century_bond_cutout.png",
+      "bytes": 544785,
+      "sha256": "f0f6945afb4d92fa1cd9cf750765bdf23c540475c766b63b23df4a70a1ddec30"
+    },
+    {
+      "path": "public/media/ep08/ep08_thumb_a.png",
+      "bytes": 1596803,
+      "sha256": "f424ea3dd528327f655053701b29a5e33f8dbd4d7b50f20463f84f7ef7d6161a"
+    },
+    {
+      "path": "public/media/ep08/waymo_robotaxi_cutout.png",
+      "bytes": 456587,
+      "sha256": "052cbed6968cfe10ae912bd56d7b0047b9d17f8aa65b4b0adae41fbcb934dbb2"
+    }
+  ]
+}

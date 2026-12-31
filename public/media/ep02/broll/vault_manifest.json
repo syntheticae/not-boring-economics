@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep02",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep02",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep02",
+  "assetName": "ep02_broll_vault.tar.gz",
+  "archiveBytes": 32240149,
+  "archiveSha256": "f9fda47bfc3f51d62293543ff475776c676a28090dc4e137fbd53c8b57b8be70",
+  "rawTotalBytes": 32249360,
+  "clipCount": 12,
+  "archivedUtc": "2026-12-23T02:41:52Z",
+  "restoreCommand": "py scripts/archive_episode_media.py restore --episode ep02",
+  "files": [
+    {
+      "name": "broll_01_datacenter.mp4",
+      "bytes": 2015588,
+      "sha256": "051d1624fb3388e4719319981f064b77e17d2ad67952d6366d3ada627488b79c"
+    },
+    {
+      "name": "broll_02_microchip.mp4",
+      "bytes": 2215614,
+      "sha256": "37f67c125035fb91df0a06192bc8bb30c1229f3da70716da9aa7f0cc4bcaf9a1"
+    },
+    {
+      "name": "broll_03_circuit.mp4",
+      "bytes": 4105737,
+      "sha256": "d3712d960fc28ce890bd855f326a3a30437b10a3b5a6cc75832ec281630528d2"
+    },
+    {
+      "name": "broll_04_cash.mp4",
+      "bytes": 3141621,
+      "sha256": "ed212279d0f0b3326e4b84b1fffba89508bbc2a947b0e0b1486bda09ff633ec8"
+    },
+    {
+      "name": "broll_05_office_ledger.mp4",
+      "bytes": 2679429,
+      "sha256": "27750f33c5d36f6f119e5efa9f80ea2045b26ae588022199267443d4d123f056"
+    },
+    {
+      "name": "broll_06_power_grid.mp4",
+      "bytes": 2547981,
+      "sha256": "0a300aa44220502053264ddce900928669de8aa33f79e9da59083033b5d2223d"
+    },
+    {
+      "name": "broll_07_gpu_gtx.mp4",
+      "bytes": 1036769,
+      "sha256": "8800fd5fa5adb9847299262abbe19b53ba18bf50c055d236fc3273003cb0f1fd"
+    },
+    {
+      "name": "broll_08_office_desk.mp4",
+      "bytes": 1341694,
+      "sha256": "7e0a28683b41b6e46f26374d9af4495d50ee41c6957070b5cff92d354a442258"
+    },
+    {
+      "name": "broll_09_building.mp4",
+      "bytes": 5638756,
+      "sha256": "052b7b7bff0facd7a67b24f5152d1d55aed63db9ef4c6eb72195ac866150566a"
+    },
+    {
+      "name": "broll_10_wafer_tech.mp4",
+      "bytes": 1709533,
+      "sha256": "b927ce33a09cddd68ae638976e38d4e66135dc013c324d44ec8217678e9b276d"
+    },
+    {
+      "name": "broll_11_cpu_socket.mp4",
+      "bytes": 2535623,
+      "sha256": "2c03ebcf66320ee47f8b2d528230f306b7c3cb21cc318ad4497ab84402bb1649"
+    },
+    {
+      "name": "broll_12_skyscrapers.mp4",
+      "bytes": 3281015,
+      "sha256": "e7586f536355ce9f131113114bd223e97640122d67ad227fab387e371ca96b0c"
+    }
+  ]
+}

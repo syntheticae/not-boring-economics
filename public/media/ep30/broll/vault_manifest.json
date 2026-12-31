@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep30",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep30",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep30",
+  "assetName": "ep30_broll_vault.tar.gz",
+  "archiveBytes": 21976437,
+  "archiveSha256": "4272313e626b6d6adc3658cb7a2a92927de2ff17e9afa3e943f3299f069d11f7",
+  "rawTotalBytes": 21995336,
+  "clipCount": 16,
+  "archivedUtc": "2026-12-30T01:50:53Z",
+  "restoreCommand": "py scripts/archive_episode_media.py restore --episode ep30",
+  "files": [
+    {
+      "name": "broll_01_apron_hub.mp4",
+      "bytes": 704050,
+      "sha256": "6058c6412811142acda3bf7bc444912bd9cd4fd2788e56ce197144078fa13384"
+    },
+    {
+      "name": "broll_02_wing_clouds.mp4",
+      "bytes": 658807,
+      "sha256": "41dbb52897ec98c7604a8657630129dac468b928372cd48e059858d870f8de79"
+    },
+    {
+      "name": "broll_03_terminal_walk.mp4",
+      "bytes": 2940232,
+      "sha256": "feda7ef1b200ebad8653a69b20e0053521f1cc7bd313e17ebab934c98b910117"
+    },
+    {
+      "name": "broll_04_jet_apron.mp4",
+      "bytes": 688396,
+      "sha256": "05d39304f69e9e60536327575e6ed3d184906f5ee752542086a6b03e873600c2"
+    },
+    {
+      "name": "broll_05_wing_aerial.mp4",
+      "bytes": 2586175,
+      "sha256": "f3b91395cbdd1132d75f5f980a606833a2a5d9ef6d850084eb2ebe653be43bc9"
+    },
+    {
+      "name": "broll_06_tarmac_hub_lineup.mp4",
+      "bytes": 1000045,
+      "sha256": "2ec33fddbb333c4056dab8bfa7504dfcd8a1368810ee1331892cac21ed605591"
+    },
+    {
+      "name": "broll_07_cockpit_approach.mp4",
+      "bytes": 1276783,
+      "sha256": "f4413c8b95fcfac9cd169cf1be0c5b4f9f3ef3e81f7b1a9b99d61c18068d986c"
+    },
+    {
+      "name": "broll_08_runway_drone.mp4",
+      "bytes": 2054081,
+      "sha256": "ed37af2fc6d15aa7560695b56cf5c5e81af63f9d5aa3ec2fc54e33ebfa6beb85"
+    },
+    {
+      "name": "broll_09_jet_climb.mp4",
+      "bytes": 373830,
+      "sha256": "95a0d8be7996b0d7bc8aa26f7d7404732f305e9928c24c8edbb307f9344d8dc5"
+    },
+    {
+      "name": "broll_10_control_tower.mp4",
+      "bytes": 1157141,
+      "sha256": "3ef1771e61651755e2804183a0bf6575d2c8a69651191562cb2181a93ea04e15"
+    },
+    {
+      "name": "broll_11_seatbelt_cabin.mp4",
+      "bytes": 1743482,
+      "sha256": "17d476c3936c70eb84bf81ba9842013f8905d2065a7caa658c9392a54fdc5f10"
+    },
+    {
+      "name": "broll_12_luggage_belt.mp4",
+      "bytes": 1455840,
+      "sha256": "dea22529708d7579c736f19b95268539000253878c013b25d8c9a48d4714bd85"
+    },
+    {
+      "name": "broll_13_courtroom_gavel.mp4",
+      "bytes": 855550,
+      "sha256": "32d5f9e20253a2482ccf57b4b92ba5397b9b6c08c8d5a6166715ee647a09efe6"
+    },
+    {
+      "name": "broll_14_business_skyline.mp4",
+      "bytes": 1507926,
+      "sha256": "8c0ef3c4706a26b0fe97f09a87863e98a6d5f62d3c1f5f66b0845ecc4e92277a"
+    },
+    {
+      "name": "broll_15_spoke_city_river.mp4",
+      "bytes": 2252052,
+      "sha256": "eb363797b312d97bc5d6dd8a5e5f3a284346ed556c9d5af3b1e96d541b49d921"
+    },
+    {
+      "name": "broll_16_wing_golden_clouds.mp4",
+      "bytes": 740946,
+      "sha256": "adf5c767ac7d567b25046de1bd29f7504bd2f7fc3866922fa5e400dbffe7414a"
+    }
+  ]
+}

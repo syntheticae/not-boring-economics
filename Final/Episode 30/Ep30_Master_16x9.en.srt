@@ -1,0 +1,817 @@
+1
+00:00:00,000 --> 00:00:03,280
+How can your airline charge you
+over $400 to stop in Charlotte,
+
+2
+00:00:03,720 --> 00:00:06,720
+yet only $150 to fly past it to New York?
+
+3
+00:00:07,040 --> 00:00:08,040
+Sounds backward.
+
+4
+00:00:08,060 --> 00:00:11,560
+In 2023, CBS News documented a
+teenager flying out of Gainesville,
+
+5
+00:00:11,820 --> 00:00:14,420
+Florida on that exact
+American Airlines itinerary.
+
+6
+00:00:14,440 --> 00:00:17,760
+Booking past Charlotte to New York
+cut his airfare by more than half.
+
+7
+00:00:18,100 --> 00:00:19,120
+He didn't want New York at all.
+
+8
+00:00:19,460 --> 00:00:20,460
+His family lived near Charlotte,
+
+9
+00:00:20,800 --> 00:00:22,480
+so he planned to walk
+out during the layover.
+
+10
+00:00:22,820 --> 00:00:25,480
+Instead, gate agents spotted
+his North Carolina ID,
+
+11
+00:00:26,160 --> 00:00:29,400
+canceled the itinerary, and required a
+full-price nonstop replacement ticket.
+
+12
+00:00:29,420 --> 00:00:31,660
+American then issued a three-year ban.
+
+13
+00:00:32,060 --> 00:00:34,440
+Economists call this pricing
+quirk hidden-city ticketing,
+
+14
+00:00:34,700 --> 00:00:35,720
+and it's far from a rare glitch.
+
+15
+00:00:36,220 --> 00:00:39,420
+A landmark economic study by Gaggero and
+Luttmann tracked nearly half a million
+
+16
+00:00:39,440 --> 00:00:40,780
+fares across major carriers.
+
+17
+00:00:41,460 --> 00:00:42,460
+Nearly 24%
+
+18
+00:00:42,640 --> 00:00:45,900
+of legacy airline itineraries were cheaper
+when booking a farther destination.
+
+19
+00:00:46,440 --> 00:00:48,900
+Budget carriers showed that
+inversion under 4% of the time.
+
+20
+00:00:49,200 --> 00:00:50,500
+Think about how weird that looks on paper.
+
+21
+00:00:51,100 --> 00:00:53,700
+Flying farther burns extra
+jet fuel, uses another crew,
+
+22
+00:00:54,120 --> 00:00:55,120
+and fills another seat.
+
+23
+00:00:55,280 --> 00:00:58,660
+Yet the longer itinerary costs over
+$200 less than getting off halfway.
+
+24
+00:00:58,680 --> 00:01:00,640
+You aren't looking at a software mistake.
+
+25
+00:01:01,060 --> 00:01:03,260
+You're looking at the hidden
+architecture of modern airfare.
+
+26
+00:01:04,733 --> 00:01:06,973
+Airfares didn't always
+bend geometry like this.
+
+27
+00:01:07,353 --> 00:01:11,113
+Before late 1978, you couldn't stumble
+onto a cheaper connecting flight in America.
+
+28
+00:01:11,553 --> 00:01:15,213
+A federal agency called the Civil
+Aeronautics Board approved every route and set
+
+29
+00:01:15,233 --> 00:01:16,613
+ticket prices strictly by distance.
+
+30
+00:01:16,913 --> 00:01:18,113
+Fly more miles, pay more cash.
+
+31
+00:01:18,533 --> 00:01:19,213
+Simple math.
+
+32
+00:01:19,233 --> 00:01:20,453
+Then Congress flipped the switch.
+
+33
+00:01:20,913 --> 00:01:25,233
+On October 24, 1978, President Jimmy
+Carter signed the Airline Deregulation Act into
+
+34
+00:01:25,253 --> 00:01:28,533
+law, stripping federal regulators
+of control over routes and fares.
+
+35
+00:01:29,193 --> 00:01:32,053
+Airlines could suddenly fly anywhere they
+liked and charge whatever your market
+
+36
+00:01:32,073 --> 00:01:32,393
+would bear.
+
+37
+00:01:32,413 --> 00:01:34,333
+The old direct route map shattered fast.
+
+38
+00:01:34,833 --> 00:01:38,493
+Carriers realized flying half-empty planes
+directly between small towns burned cash.
+
+39
+00:01:38,913 --> 00:01:41,353
+So they rebuilt America
+around hub and spoke funnels.
+
+40
+00:01:41,693 --> 00:01:43,573
+Instead of linking dozens
+of spoke cities directly,
+
+41
+00:01:43,933 --> 00:01:46,033
+an airline collects travelers
+from every nearby town,
+
+42
+00:01:46,233 --> 00:01:48,413
+pours them into a central
+hub, and connects them onward.
+
+43
+00:01:48,433 --> 00:01:52,633
+Economists Jan Brueckner and Pablo Spiller
+proved in 1994 that funneling traffic
+
+44
+00:01:52,653 --> 00:01:55,133
+through hubs creates massive
+economies of density.
+
+45
+00:01:55,513 --> 00:01:57,493
+Bigger planes fly fuller
+cabins and leave more often,
+
+46
+00:01:57,733 --> 00:01:59,173
+slashing per-seat operating costs.
+
+47
+00:01:59,533 --> 00:02:02,113
+Travelers in tiny spoke cities
+gained faster nationwide connections.
+
+48
+00:02:02,653 --> 00:02:06,353
+Yet that exact same funnel handed legacy
+carriers something far more lucrative at
+
+49
+00:02:06,373 --> 00:02:07,113
+the center of the wheel.
+
+50
+00:02:07,133 --> 00:02:08,453
+It gave them fortress hubs.
+
+51
+00:02:10,166 --> 00:02:12,646
+Look at federal Department of
+Transportation market-share data,
+
+52
+00:02:12,966 --> 00:02:15,546
+and you'll see why hub
+geography rewires ticket prices.
+
+53
+00:02:15,966 --> 00:02:17,466
+American Airlines controls nearly 89%
+
+54
+00:02:17,926 --> 00:02:20,286
+of system traffic at Charlotte when
+you count its regional partners.
+
+55
+00:02:20,726 --> 00:02:23,786
+Delta commands over 80% of traffic in
+Atlanta with its regional affiliates.
+
+56
+00:02:24,386 --> 00:02:26,946
+United dominates Newark and
+Houston the exact same way.
+
+57
+00:02:27,346 --> 00:02:28,806
+Dominance shows up
+straight on your receipt.
+
+58
+00:02:29,426 --> 00:02:32,246
+Economist Severin Borenstein proved
+that an airline holding half an endpoint
+
+59
+00:02:32,266 --> 00:02:36,646
+airport's traffic charges roughly 12% more
+than a small rival on comparable routes.
+
+60
+00:02:36,666 --> 00:02:39,806
+Yet a landmark 2001 federal
+audit went even further.
+
+61
+00:02:40,206 --> 00:02:42,286
+Across dominated hubs lacking
+a low-fare competitor,
+
+62
+00:02:42,646 --> 00:02:46,366
+millions of passengers paid
+an average hub premium of 41%.
+
+63
+00:02:46,386 --> 00:02:48,346
+That's textbook third-degree
+price discrimination,
+
+64
+00:02:48,866 --> 00:02:50,966
+first mapped by economist Arthur Pigou.
+
+65
+00:02:50,986 --> 00:02:53,326
+Airlines don't price seats
+by miles or fuel burned.
+
+66
+00:02:53,866 --> 00:02:56,546
+Instead, they price competition
+between specific city pairs.
+
+67
+00:02:56,906 --> 00:02:59,486
+If you need a nonstop flight straight
+into Charlotte for a client meeting,
+
+68
+00:02:59,786 --> 00:03:01,606
+your schedule is tight
+and your choices are thin.
+
+69
+00:03:01,906 --> 00:03:03,206
+So you pay the fortress toll.
+
+70
+00:03:03,226 --> 00:03:06,946
+Now watch what happens on the exact same
+morning plane if your ticket continues to
+
+71
+00:03:06,966 --> 00:03:07,606
+New York.
+
+72
+00:03:07,626 --> 00:03:11,246
+On Gainesville to New York, American has
+to fight Delta through Atlanta plus rival
+
+73
+00:03:11,266 --> 00:03:12,826
+airlines serving nearby Florida airports.
+
+74
+00:03:13,506 --> 00:03:14,506
+Suddenly you've got options.
+
+75
+00:03:14,966 --> 00:03:17,186
+So American slashes the connecting
+fare to match competitors,
+
+76
+00:03:17,646 --> 00:03:19,206
+while the nonstop flyer pays $250
+
+77
+00:03:19,726 --> 00:03:20,926
+more for a shorter ride.
+
+78
+00:03:22,433 --> 00:03:27,013
+Why would an airline ever discount a
+connecting seat down to $150 when jet fuel and
+
+79
+00:03:27,033 --> 00:03:28,093
+pilots cost a fortune?
+
+80
+00:03:28,493 --> 00:03:31,113
+Because an airplane seat is the
+most perishable product on earth.
+
+81
+00:03:31,553 --> 00:03:35,273
+Once that cabin door locks before
+takeoff, an empty seat earns $0 forever.
+
+82
+00:03:35,813 --> 00:03:37,193
+Yet you can't shelve it for tomorrow.
+
+83
+00:03:37,813 --> 00:03:39,493
+Meanwhile, federal
+aviation data shows U.S.
+
+84
+00:03:39,513 --> 00:03:42,393
+domestic flights already run
+over 80% full on average.
+
+85
+00:03:42,813 --> 00:03:45,593
+The jet, the pilots, and the airport
+gate are paid for either way.
+
+86
+00:03:45,893 --> 00:03:49,673
+Putting an extra passenger into an open
+seat adds under $50 in extra fuel weight and
+
+87
+00:03:49,693 --> 00:03:49,973
+handling.
+
+88
+00:03:49,993 --> 00:03:52,713
+So anything above that helps
+pay down fixed overhead.
+
+89
+00:03:53,013 --> 00:03:55,273
+Airlines turned that math
+into an algorithmic science.
+
+90
+00:03:55,733 --> 00:03:59,653
+Back in 1972, Kenneth Littlewood at
+British Overseas Airways wrote a crisp rule:
+
+91
+00:03:59,853 --> 00:04:03,073
+sell a cheap seat only if it beats the
+expected value of holding it for a late
+
+92
+00:04:03,093 --> 00:04:03,793
+buyer.
+
+93
+00:04:03,813 --> 00:04:07,193
+MIT researchers later expanded that rule
+into multi-class yield management software.
+
+94
+00:04:07,693 --> 00:04:09,573
+Instead of cutting every
+fare to fight budget rivals,
+
+95
+00:04:09,833 --> 00:04:14,313
+American Airlines CEO Robert Crandall
+launched a yield engine called DINAMO in 1985
+
+96
+00:04:14,333 --> 00:04:17,233
+alongside discounted Super Saver fares.
+
+97
+00:04:17,253 --> 00:04:19,533
+Upstart rival People Express
+collapsed soon after.
+
+98
+00:04:19,553 --> 00:04:23,693
+A peer-reviewed operations journal later
+reported American's software generated $1.4
+
+99
+00:04:23,713 --> 00:04:26,213
+billion in added revenue over three years.
+
+100
+00:04:26,653 --> 00:04:29,973
+That code still builds invisible
+price fences inside every cabin today.
+
+101
+00:04:31,600 --> 00:04:35,380
+Picture a bright fortress hub terminal
+from above so you can watch both fares move
+
+102
+00:04:35,400 --> 00:04:36,120
+at once.
+
+103
+00:04:36,140 --> 00:04:38,860
+A commercial jet touches down on the
+Charlotte runway after flying in from
+
+104
+00:04:38,880 --> 00:04:39,540
+Gainesville.
+
+105
+00:04:39,560 --> 00:04:41,720
+Inside that cabin,
+passengers sit side by side.
+
+106
+00:04:42,040 --> 00:04:44,600
+They eat the exact same pretzels
+and breathe the exact same air.
+
+107
+00:04:44,980 --> 00:04:46,840
+Yet their fare stacks
+look totally different.
+
+108
+00:04:47,180 --> 00:04:49,840
+At the Charlotte nonstop gate,
+American controls nearly 89%
+
+109
+00:04:50,340 --> 00:04:53,200
+of the traffic, so the nonstop
+fare towers above $400.
+
+110
+00:04:53,960 --> 00:04:57,480
+Just past that gate, the connecting leg
+continues toward a fiercely contested New
+
+111
+00:04:57,500 --> 00:04:59,720
+York market, dropping the
+combined ticket to $150.
+
+112
+00:05:00,420 --> 00:05:01,420
+Same plane.
+
+113
+00:05:01,520 --> 00:05:02,240
+Same seat.
+
+114
+00:05:02,260 --> 00:05:03,260
+Wildly different leverage.
+
+115
+00:05:03,280 --> 00:05:05,980
+Hidden-city ticketing smashes
+straight through that price fence.
+
+116
+00:05:06,520 --> 00:05:09,580
+A hub traveler buys the cheaper contested
+ticket and walks out into Charlotte.
+
+117
+00:05:09,980 --> 00:05:12,320
+Still, the airline's physical
+network pushes back automatically.
+
+118
+00:05:12,780 --> 00:05:14,980
+Checked suitcases always get
+tagged to the final destination,
+
+119
+00:05:15,440 --> 00:05:18,880
+and skipping a connecting leg cancels
+every remaining flight on your itinerary.
+
+120
+00:05:19,020 --> 00:05:21,440
+Remember that large academic
+study of airline fares.
+
+121
+00:05:21,460 --> 00:05:24,740
+Early bookings showed modest
+hidden-city gaps around $24 on average.
+
+122
+00:05:25,140 --> 00:05:28,700
+Yet inside the final week before takeoff,
+when urgent business flyers can't wait,
+
+123
+00:05:28,720 --> 00:05:30,640
+average savings jumped past $100.
+
+124
+00:05:31,260 --> 00:05:32,560
+Timing widens the fence fast.
+
+125
+00:05:34,200 --> 00:05:36,000
+Here's the legal twist
+most travelers miss.
+
+126
+00:05:36,440 --> 00:05:39,120
+Getting off a plane during a layover
+isn't a crime under federal law.
+
+127
+00:05:39,480 --> 00:05:42,960
+Instead, airlines ban hidden-city tickets
+inside their private Contract of Carriage.
+
+128
+00:05:43,500 --> 00:05:46,000
+Break that fine print, and a
+carrier can cancel remaining legs,
+
+129
+00:05:46,320 --> 00:05:48,660
+wipe out frequent-flyer
+miles, or ban you from flying.
+
+130
+00:05:49,080 --> 00:05:51,160
+Enforcing rules against
+millions of flyers is messy,
+
+131
+00:05:51,460 --> 00:05:53,420
+so airlines went after the
+websites exposing the gaps.
+
+132
+00:05:53,900 --> 00:05:57,574
+In November 2014, United Airlines and
+Orbitz sued the founder of Skiplagged,
+
+133
+00:05:57,594 --> 00:06:01,700
+Aktarer Zaman, in Chicago for
+$75,000 in alleged lost revenue.
+
+134
+00:06:02,360 --> 00:06:03,080
+Orbitz reached a settlement.
+
+135
+00:06:03,100 --> 00:06:06,740
+Months later, Judge John Robert Blakey
+dismissed United's suit because Zaman
+
+136
+00:06:06,760 --> 00:06:08,440
+operated in New York, not Illinois.
+
+137
+00:06:08,820 --> 00:06:10,420
+European courts pushed back even harder.
+
+138
+00:06:10,780 --> 00:06:15,300
+In 2019, a Berlin court rejected
+Lufthansa's claim for 2,112 euros against a
+
+139
+00:06:15,320 --> 00:06:18,520
+passenger who skipped the final return leg
+of a round-trip business ticket between
+
+140
+00:06:18,540 --> 00:06:19,860
+Oslo and Seattle via Frankfurt.
+
+141
+00:06:20,280 --> 00:06:22,360
+The judge tossed the suit
+over opaque fare rules,
+
+142
+00:06:22,380 --> 00:06:23,640
+and Lufthansa dropped its appeal.
+
+143
+00:06:24,020 --> 00:06:27,000
+So American Airlines tried a sharper
+legal weapon in Texas federal court.
+
+144
+00:06:27,700 --> 00:06:28,880
+Judge Mark Pittman dismissed American's
+
+145
+00:06:29,340 --> 00:06:32,520
+contract and interference claims, and
+jurors awarded $0 on trademark claims.
+
+146
+00:06:32,540 --> 00:06:35,940
+However, Judge Pittman had already found
+copyright infringement over American's
+
+147
+00:06:36,120 --> 00:06:40,380
+website materials, so jurors awarded $9.4
+million in damages and forfeited profits.
+
+148
+00:06:40,920 --> 00:06:43,540
+Pittman upheld that verdict plus
+a permanent injunction in 2025,
+
+149
+00:06:43,970 --> 00:06:45,220
+and both sides are now appealing.
+
+150
+00:06:46,800 --> 00:06:50,500
+After seeing a $400 nonstop sit
+beside a $150 connecting ticket,
+
+151
+00:06:50,780 --> 00:06:52,200
+the obvious fix sounds easy.
+
+152
+00:06:52,600 --> 00:06:56,040
+Force airlines to price strictly by miles,
+or ban them from enforcing hidden-city
+
+153
+00:06:56,060 --> 00:06:56,640
+rules.
+
+154
+00:06:56,660 --> 00:06:57,660
+Problem solved, right?
+
+155
+00:06:57,760 --> 00:06:58,760
+Not so fast.
+
+156
+00:06:58,940 --> 00:07:00,120
+Economics rarely hands out free lunches.
+
+157
+00:07:00,520 --> 00:07:04,220
+Back in 2001, federal GAO auditors
+investigated hidden-city rules after finding
+
+158
+00:07:04,240 --> 00:07:05,860
+inverted fares in roughly 17%
+
+159
+00:07:06,340 --> 00:07:07,360
+of surveyed domestic markets.
+
+160
+00:07:08,080 --> 00:07:09,380
+Federal analysts reached
+a blunt conclusion.
+
+161
+00:07:09,860 --> 00:07:12,300
+If Congress forced airlines to
+allow hidden-city ticketing,
+
+162
+00:07:12,660 --> 00:07:15,340
+carriers wouldn't slash nonstop
+hub prices down to match discounts.
+
+163
+00:07:15,360 --> 00:07:18,820
+Instead, they'd protect hub
+profits by hiking connecting fares.
+
+164
+00:07:19,380 --> 00:07:21,180
+Later mathematical modeling
+backed up that warning.
+
+165
+00:07:21,200 --> 00:07:25,180
+A 2016 Transportation Science study by
+Tong Wang and Hengqing Ye showed widespread
+
+166
+00:07:25,200 --> 00:07:27,920
+hidden-city arbitrage can cut
+airline revenue by up to 50%
+
+167
+00:07:28,380 --> 00:07:29,380
+in the worst case.
+
+168
+00:07:29,400 --> 00:07:32,340
+To stop the bleeding, airlines pull
+cheap fare buckets off thin spoke routes.
+
+169
+00:07:32,700 --> 00:07:35,960
+Smaller cities lose flights, and budget
+connecting travelers pay higher prices.
+
+170
+00:07:36,400 --> 00:07:39,820
+So your airline ticket isn't a mileage
+meter measuring jet fuel across the sky.
+
+171
+00:07:40,160 --> 00:07:42,580
+It's a live map of market
+power, perishable seats,
+
+172
+00:07:42,820 --> 00:07:45,580
+and cross-subsidies linking small
+towns to giant fortress hubs.
+
+173
+00:07:45,980 --> 00:07:48,560
+Every time a longer flight costs
+$200 less than a direct seat,
+
+174
+00:07:48,740 --> 00:07:52,480
+you're watching competition win across the
+full route while monopoly still holds the
+
+175
+00:07:52,500 --> 00:07:53,500
+hub.

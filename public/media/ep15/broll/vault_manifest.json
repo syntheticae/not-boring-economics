@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep15",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep15",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep15",
+  "assetName": "ep15_broll_vault.tar.gz",
+  "archiveBytes": 28405324,
+  "archiveSha256": "5a58198a32fa18f5a7d44bfea3f2f79ce43b9a6abc477009152ccf802151e282",
+  "rawTotalBytes": 28420862,
+  "clipCount": 18,
+  "archivedUtc": "2026-12-26T02:20:36Z",
+  "restoreCommand": "py scripts/archive_episode_media.py restore --episode ep15",
+  "files": [
+    {
+      "name": "broll_01_steaming_ramen_plate.mp4",
+      "bytes": 1597560,
+      "sha256": "cb8351319c2cad639ee1134ed64b9a3171d1ad3bb3696a81b6fa4ec3f7dfe98c"
+    },
+    {
+      "name": "broll_02_boiling_noodles.mp4",
+      "bytes": 2519380,
+      "sha256": "592bfc1800b9e8258f96e0c9b8f1fc2545406bb84231af88c9f3a425d47d0e49"
+    },
+    {
+      "name": "broll_03_fresh_noodles.mp4",
+      "bytes": 1436546,
+      "sha256": "b5ea81d0931dd0ec54ebd0d911326bbdb393b3fa7887efea230b706aea308eda"
+    },
+    {
+      "name": "broll_04_pot_noodles.mp4",
+      "bytes": 1304306,
+      "sha256": "d9f6678e1a9c2166ab2000cacc048813c451873513d879ef36437052b0a01848"
+    },
+    {
+      "name": "broll_05_dry_wheat_macro.mp4",
+      "bytes": 807902,
+      "sha256": "9cb06259a846b89f7dceaa3ae4d00693ae7252161442b1fb679cfe7ecbeaa9dc"
+    },
+    {
+      "name": "broll_06_cafeteria_trays.mp4",
+      "bytes": 1240517,
+      "sha256": "b024ca5b8040356d269f93b917c8c2b24eca45507992af2f13c79f7286ff47b7"
+    },
+    {
+      "name": "broll_07_kitchen_prep_tray.mp4",
+      "bytes": 954664,
+      "sha256": "17c851e6fcb69752c154afbfd77654731d327157fee301f4cf81873b16a7fe9f"
+    },
+    {
+      "name": "broll_08_cabbage_prep.mp4",
+      "bytes": 1843962,
+      "sha256": "08170cf59051af85f3567aba93b3bd81af9acee44d430a838df2b98df0f26b56"
+    },
+    {
+      "name": "broll_09_counting_dollars_white.mp4",
+      "bytes": 1013091,
+      "sha256": "77fb74ee1e78d2e226589fe5e69d45dee7d9a2c3b014f066cba7b27634d4f649"
+    },
+    {
+      "name": "broll_10_counting_twenties.mp4",
+      "bytes": 1825064,
+      "sha256": "04cb498af2412006498e1764dd7f25d0b68c31f92d7a6cdf80beb505cf727c01"
+    },
+    {
+      "name": "broll_11_dollar_fan.mp4",
+      "bytes": 1612003,
+      "sha256": "a7d638a80203f48082ab91200fb3586a647bb4b1f9233e8f45eccb8b238db526"
+    },
+    {
+      "name": "broll_12_one_dollar_macro.mp4",
+      "bytes": 3158716,
+      "sha256": "24c60c485feda97f87187e2a9a255f18802062cc41ba84170a92d2abfc857be9"
+    },
+    {
+      "name": "broll_13_hundred_bills_pile.mp4",
+      "bytes": 1751221,
+      "sha256": "688ca54f3dba0925948e96859262afe73d498180d10fdc9e6b6c6a16c49e9d19"
+    },
+    {
+      "name": "broll_14_warehouse_shelves.mp4",
+      "bytes": 1752149,
+      "sha256": "28ad8e31e58c59489c0530ad523cf4b1ca1ea952d416e4cb4ac3a3a6c567ad67"
+    },
+    {
+      "name": "broll_15_freight_trucks_dock.mp4",
+      "bytes": 1455157,
+      "sha256": "27690519ff3efdb522a7ff3a3c77e8152929a2b1bab8e1643ae797bd93784bf1"
+    },
+    {
+      "name": "broll_16_textile_garment_work.mp4",
+      "bytes": 2124241,
+      "sha256": "b6d49e98378239dd79fe799c1d9f788b3297577f85934823744f2f4706c56ea6"
+    },
+    {
+      "name": "broll_17_office_ledger_desk.mp4",
+      "bytes": 793297,
+      "sha256": "9018858cb5399a786fff4a1b88a63f66f1e6b062121d2dff4a1e0bb1c4e3bcad"
+    },
+    {
+      "name": "broll_18_typing_hands_desk.mp4",
+      "bytes": 1231086,
+      "sha256": "ed2c7fa7cfb250e9cca933b3488a6cb62c128c81c41702e9d5c6114ae75edb47"
+    }
+  ]
+}

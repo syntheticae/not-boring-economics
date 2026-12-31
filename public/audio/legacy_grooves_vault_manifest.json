@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-legacy-grooves",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-legacy-grooves",
+  "assetName": "nbe_legacy_grooves_vault.tar.gz",
+  "archiveBytes": 15461770,
+  "archiveSha256": "51750077e8a97ff9085ebdd54c5aae5d258db8bd3e5f6a00f52edca45ded0653",
+  "rawTotalBytes": 15844740,
+  "fileCount": 3,
+  "archivedUtc": "2026-12-31T03:35:09Z",
+  "files": [
+    {
+      "path": "public/audio/nbe_grooves/bgm_groove_float.mp3",
+      "bytes": 5281580,
+      "sha256": "4b10e4b50502f90cb1eba6fc08e8f4d3951993ca695b72c6805b6b41efa11bfc"
+    },
+    {
+      "path": "public/audio/nbe_grooves/bgm_groove_main.mp3",
+      "bytes": 5281580,
+      "sha256": "cfceef512f7d944e2b686886dba2fc81fca5ec6273cb4f1895514463a60b4e59"
+    },
+    {
+      "path": "public/audio/nbe_grooves/bgm_groove_pulse.mp3",
+      "bytes": 5281580,
+      "sha256": "2593238db0d88abf36d86b15a6510ce4d3be74562f159a4d8596debf30100840"
+    }
+  ]
+}

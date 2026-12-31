@@ -1,0 +1,31 @@
+{
+  "episode": "ep32",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "EBITDA": "ee bit dah",
+    "CME": "C M E",
+    "RSCS": "R S C S",
+    "Papa John's": "Papa Johns",
+    "Pizza Hut's": "Pizza Huts",
+    "$2.99 billion": "two point nine nine billion dollars"
+  },
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep32Short1Vertical",
+      "kind": "standalone_short",
+      "title": "Domino's Makes 60% of Revenue on Dough — Yet Profits Elsewhere",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "text": "[[BEAT:hook]] You assume Domino's makes its cash selling hot pizzas, while corporate actually pulls over 60% of its revenue shipping raw dough and cheese. [[BEAT:revenue_shock]] Across North America, corporate operates 30 regional supply centers and a massive fleet of leased trucks hauling fresh dough trays and cardboard boxes to franchised kitchens. That wholesale network pulled in $2.99 billion in revenue last year. [[PAUSE:0.52]] [[BEAT:profit_inversion]] Flip to the profit column, though, and the entire story turns upside down. Shipping flour and mozzarella is gritty, low-margin work, delivering just 27% of Domino's segment income. Meanwhile, franchise royalties carry zero ingredient costs and generate nearly 72% of gross profit excluding ad funds. Corporate runs low-margin trucks on purpose so store owners stay profitable, keep opening locations, and send pure royalty checks back home. [[PAUSE:0.50]] [[BEAT:loop_turn]] That's how corporate hides fast food's cleanest royalty machine right in plain sight, because"
+    },
+    {
+      "id": "short2",
+      "compId": "Ep32Short2Vertical",
+      "kind": "standalone_short",
+      "title": "Why 99.5% of Domino's Owners Buy Corporate Dough Voluntarily",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "text": "[[BEAT:hook]] Even when zero rules force you to buy Domino's dough and ingredients, over 99% of North American stores still send headquarters $2.99 billion. [[BEAT:voluntary_choice]] Most fast-food chains use strict contracts to trap franchisees inside corporate supply lines. Unlike rival Papa John's, which legally mandates domestic dough purchases, Domino's lets U.S. store owners source approved ingredients elsewhere whenever they want. Yet almost nobody ever walks away. [[PAUSE:0.52]] [[BEAT:fifty_fifty_rebate]] Here's the contract that locks them in voluntarily. Agree to buy all your food from Domino's supply centers, and headquarters hands back 50% of pre-tax supply chain profits at year-end. Last year, those profit-sharing checks hit $193 million, averaging roughly $25,500 per franchised store across the U.S. and Canada. [[PAUSE:0.50]] [[BEAT:loop_turn]] Instead of resenting a supplier markup, store owners treat headquarters like a bulk-buying co-op paying them a yearly bonus, which explains why"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "episode": "ep29",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "GAAP": "gap",
+    "GAO": "G A O",
+    "SEC": "S E C",
+    "VisaNet": "Visa Net"
+  },
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep29Short1Vertical",
+      "kind": "standalone_short",
+      "title": "Why Visa Only Takes 14 Cents From a $2.30 Swipe Fee",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "text": "[[BEAT:hook]] Shops lose $2.30 on your $100 card tap, yet Visa still takes only pennies. [[BEAT:fee_split]] Tap plastic at a local coffee shop or neighborhood grocery store, and owners fume over card processing costs. Most shoppers blame the Visa logo stamped right on the front. Actually, Federal Reserve and government reviews show your issuing bank grabs roughly 80% as interchange. That cut funds your rewards and covers unpaid bills. [[PAUSE:0.52]] [[BEAT:toll_scale]] The store's payment processor takes the next small cut to settle deposits. Visa's baseline network assessment is only around 14 cents. Pennies look tiny until you multiply them across hundreds of billions of everyday taps. [[PAUSE:0.50]] [[BEAT:loop_turn]] Because Visa never lends money, those tiny tolls still clear 61% operating margins while your bank keeps the giant interchange fee, which is why"
+    },
+    {
+      "id": "short2",
+      "compId": "Ep29Short2Vertical",
+      "kind": "standalone_short",
+      "title": "Why Visa Loses $0 When You Stop Paying Your Card Bill",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "text": "[[BEAT:hook]] If you stop paying your Visa card tomorrow, Visa loses $0 while JPMorgan sets aside $14.2 billion for credit losses. [[BEAT:bank_pain]] Pull out your credit card and Visa's logo stares right back at you. Naturally, you'd assume Visa lent you that cash. Yet open Visa's audited SEC filing, and consumer credit card loans sit at nothing. Meanwhile, American Express booked $5.3 billion in credit losses because it lends directly to cardholders. [[PAUSE:0.52]] [[BEAT:bridge_shield]] Visa dodged that entire lending headache when member banks spun it off as a shared clearing network decades ago. Your bank sets your credit limit, collects the interest, and absorbs the write-off when bills go unpaid. Visa just runs the digital toll bridge linking banks and stores, clearing a 61% operating margin without consumer loans. [[PAUSE:0.50]] [[BEAT:loop_turn]] That leaves partner banks carrying every penny of cardholder default risk, so"
+    }
+  ]
+}

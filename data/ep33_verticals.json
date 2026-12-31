@@ -1,0 +1,27 @@
+{
+  "episode": "ep33",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "Akerlof": "Ack er loff",
+    "$5,100": "five thousand one hundred dollars"
+  },
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep33Short1Vertical",
+      "kind": "standalone_short",
+      "title": "Why Driving a New Car 10 Feet Costs You $5,100",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "text": "[[BEAT:hook]] You lose $5,100 in 10 feet without denting your new car, yet nothing inside the engine broke. [[BEAT:myth_vs_math]] People love repeating that new cars drop 20% at the curb, which is actually a myth. Auto trackers show that bigger slide takes a full year, while rolling off the dealership lot instantly wipes out roughly 10% of an average American new car's purchase price. [[PAUSE:0.52]] [[BEAT:lemon_twist]] Why won't any stranger pay you full price moments after you buy it? Because the second you turn around to sell an untouched car, buyers assume you spotted a hidden defect they can't see. Economists call that adverse selection, the exact trap George Akerlof proved in his Nobel Prize used-car paper. [[PAUSE:0.50]] [[BEAT:loop_turn]] You aren't paying for tire wear at all, just for buyer suspicion, so"
+    },
+    {
+      "id": "short2",
+      "compId": "Ep33Short2Vertical",
+      "kind": "standalone_short",
+      "title": "The Rejected Used-Car Paper That Won the Nobel Prize",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "text": "[[BEAT:hook]] You still lose $5,100 at the dealership curb, yet three top journals rejected the 1970 paper explaining why. [[BEAT:rejections]] When young Berkeley economist George Akerlof wrote about shady used cars, the American Economic Review dismissed his draft as trivial. Next, the Journal of Political Economy called it flat-out wrong, and another elite journal turned it away too. [[PAUSE:0.52]] [[BEAT:nobel_proof]] Yet his short paper proved a brutal market rule. Whenever sellers unload a barely driven car and buyers must guess from shiny paint, buyers bid low for an average car. Good owners walk away, leaving defective lemons behind until honest trade unravels. That rejected manuscript won the 2001 Nobel Prize and explains why modern factory warranties, certified inspections, and vehicle history reports exist. [[PAUSE:0.50]] [[BEAT:loop_turn]] Whenever a stranger doubts why you're selling a barely used car, that hidden fear slashes their offer, so"
+    }
+  ]
+}

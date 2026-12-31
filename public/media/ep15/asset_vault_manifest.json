@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep15",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep15",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep15",
+  "assetName": "ep15_assets_vault.tar.gz",
+  "archiveBytes": 21547098,
+  "archiveSha256": "e1dc4e19ad4e00bc6ae79be8e29a616bfceb4e9531e7c4c1385090b3c9b5da79",
+  "rawTotalBytes": 23378775,
+  "fileCount": 15,
+  "archivedUtc": "2026-12-31T03:36:00Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep15 --scope all",
+  "files": [
+    {
+      "path": "public/audio/ep15/full/ep15_ch01_vo.mp3",
+      "bytes": 2415405,
+      "sha256": "a6d596ffbe6df85d21d7107818c32ae609438fc047e9b779a8edfd66ef25e5df"
+    },
+    {
+      "path": "public/audio/ep15/full/ep15_ch02_vo.mp3",
+      "bytes": 2731053,
+      "sha256": "b7505b48c42d57ca25755eb2100944b8024dddab5494aacb5e0aaa9cb4b6390a"
+    },
+    {
+      "path": "public/audio/ep15/full/ep15_ch03_vo.mp3",
+      "bytes": 2724141,
+      "sha256": "69324d85079b0123b1da5d7a61229d3c5cbb172b5d6c7ab399bbc8ea8ef30f31"
+    },
+    {
+      "path": "public/audio/ep15/full/ep15_ch04_vo.mp3",
+      "bytes": 2566701,
+      "sha256": "d6108c7e512a2b5f0d9640317821b2b5f35cc67d02bd2a9ff8594c57d782bcd3"
+    },
+    {
+      "path": "public/audio/ep15/full/ep15_ch05_vo.mp3",
+      "bytes": 983085,
+      "sha256": "99004a2029221c4c2386136a53284e9988c20ce572b42669110404335a62c7ec"
+    },
+    {
+      "path": "public/audio/ep15/full/ep15_ch06_vo.mp3",
+      "bytes": 2816301,
+      "sha256": "99dc184dbd853c20c408d9d8f9e989add4375a9b93598e5cd1f90f6974c3752a"
+    },
+    {
+      "path": "public/audio/ep15/full/ep15_ch07_vo.mp3",
+      "bytes": 2555181,
+      "sha256": "a1f18a01d20286eddb0d79b0ae507d521f85a1fd2d5a81a25775fd4a8e04ae22"
+    },
+    {
+      "path": "public/audio/ep15/vertical/ep15_short1_vo.mp3",
+      "bytes": 1262637,
+      "sha256": "5d094f28d1ee284c10f780a8bc8fe55d868da41009593eddd0c3f154d29b85c4"
+    },
+    {
+      "path": "public/audio/ep15/vertical/ep15_short2_vo.mp3",
+      "bytes": 1268013,
+      "sha256": "534b66d9353df85e5d2675582e67fe7483172c96340785e93b6eb5eddb798bf5"
+    },
+    {
+      "path": "public/media/ep15/Ep15_Thumb_A.png",
+      "bytes": 1245336,
+      "sha256": "20d17062d7340b142cb2326fb2e90fe519f84758843f7ca426552522ac7aa285"
+    },
+    {
+      "path": "public/media/ep15/crossed_cigarette_stamp.svg",
+      "bytes": 1432,
+      "sha256": "9e296f3fe20221383b79206e71ff13d0338c3db592bffa5d9d6366e30eeaccf0"
+    },
+    {
+      "path": "public/media/ep15/crossed_fiat_note.svg",
+      "bytes": 1038,
+      "sha256": "31ec16832191cf6eae32486810c6fd8c9ba400b9f39e23b1084b2fc131526e0f"
+    },
+    {
+      "path": "public/media/ep15/ep15_thumb_a.png",
+      "bytes": 1245336,
+      "sha256": "20d17062d7340b142cb2326fb2e90fe519f84758843f7ca426552522ac7aa285"
+    },
+    {
+      "path": "public/media/ep15/noodle_brick_cutout.png",
+      "bytes": 759974,
+      "sha256": "ed897fcddf112e3d2396ac5bf717126e3e4888079cc80d3d69f2919b86f3f631"
+    },
+    {
+      "path": "public/media/ep15/ramen_pack_cutout.png",
+      "bytes": 803142,
+      "sha256": "bf5182881426e9a53fffce81a7246b9e9caf365ad7f22d2780e1241df115ef7a"
+    }
+  ]
+}

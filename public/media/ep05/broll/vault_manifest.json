@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep05",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep05",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep05",
+  "assetName": "ep05_broll_vault.tar.gz",
+  "archiveBytes": 37123613,
+  "archiveSha256": "e14c24b169e321c522162fa9cdeebbcf20a84c0916dcfc17fcaf2be0b5e1db04",
+  "rawTotalBytes": 37138055,
+  "clipCount": 12,
+  "archivedUtc": "2026-12-23T02:42:56Z",
+  "restoreCommand": "py scripts/archive_episode_media.py restore --episode ep05",
+  "files": [
+    {
+      "name": "broll_01_concert_crowd.mp4",
+      "bytes": 2408684,
+      "sha256": "633e5b86a9991db251c6017426ffe76a7d8dd8c7dd7ffae6b7955e340940ded7"
+    },
+    {
+      "name": "broll_02_phone_buy.mp4",
+      "bytes": 2960068,
+      "sha256": "d54e4d6f9cf49a65a3d82aab3e086a21f914521e291d0e4d6a3a12e10d224257"
+    },
+    {
+      "name": "broll_03_arena_aerial.mp4",
+      "bytes": 5876732,
+      "sha256": "1f98320d51e9c0ea7ed1862ddc1d2ee8e75c85e63c4960bd0c61fffeb8ad610a"
+    },
+    {
+      "name": "broll_04_stadium_day.mp4",
+      "bytes": 2085100,
+      "sha256": "8752c80c5ec4ff827c04fbef2513ccd33924233934c23feeb655a593d6fdb1f7"
+    },
+    {
+      "name": "broll_05_live_band.mp4",
+      "bytes": 4296841,
+      "sha256": "b8ae83778f55c988dd299651121a917b10caef2475ad3b3ea5df788fdf316574"
+    },
+    {
+      "name": "broll_06_phone_hands.mp4",
+      "bytes": 1006903,
+      "sha256": "ebb25fac5fa8a939d3a6da7f88ff9a6e1d6d03b7c802613d5bd7da3747438d2e"
+    },
+    {
+      "name": "broll_07_stadium_arch.mp4",
+      "bytes": 2391841,
+      "sha256": "07cab8928f4edf459a741f4da7d3b0701db58c70deb01c9ce721bbf64338641a"
+    },
+    {
+      "name": "broll_08_office_charts.mp4",
+      "bytes": 752972,
+      "sha256": "c27ae0d0e2ec68210d8c3632412b3dd43bcf7cd4fa3e11e4035b4701cb315605"
+    },
+    {
+      "name": "broll_09_accounting_desk.mp4",
+      "bytes": 3012396,
+      "sha256": "c3b6c4fde74e382ef6c9a08ca7de6fd51f75a95f04ff33088fffa152dc59df72"
+    },
+    {
+      "name": "broll_10_cash_bills.mp4",
+      "bytes": 2301447,
+      "sha256": "e4d42fc7985f4bf8e6ee2cf8db43f46125eec36825b8354ea4ccb73bdaaee4b6"
+    },
+    {
+      "name": "broll_11_capitol_doj.mp4",
+      "bytes": 8633780,
+      "sha256": "a294e906aa6e8a1a273ea742a21c964402da69e7c4879b5a13f1ac24606e0fc3"
+    },
+    {
+      "name": "broll_12_court_gavel.mp4",
+      "bytes": 1411291,
+      "sha256": "73b85bdff64754565037a838722c241742262e628486052fc4720f74f0a8e625"
+    }
+  ]
+}

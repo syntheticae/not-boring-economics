@@ -1,0 +1,23 @@
+{
+  "episode": "ep20",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep20Short1Vertical",
+      "kind": "standalone_short",
+      "title": "Why a $1.95T Bank Had to Reject Customer Cash",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "text": "[[BEAT:hook]] Why would a giant American bank literally turn away corporate cash? Banks make money by pulling in deposits! Yet for over seven years, Wells Fargo had to tell big depositors no. [[BEAT:cap_math]] After tellers opened millions of fake accounts chasing roughly two point six million dollars in fees, the Federal Reserve slapped Wells Fargo with a hard one point nine five trillion dollar asset cap in twenty eighteen. Because every dollar of customer deposits adds a dollar of cash to a bank's assets, an asset cap is secretly a deposit cap! [[BEAT:peer_gap_breakout]] From twenty seventeen through twenty twenty-four, audited SEC Form 10-Ks show Wells Fargo's assets shrank one point one percent while JPMorgan exploded fifty-eight percent to four trillion dollars! The second the Fed lifted that cap in June twenty twenty-five, Wells Fargo surged three hundred twenty-three billion dollars in fifteen months."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep20Short2Vertical",
+      "kind": "standalone_short",
+      "title": "How Punishing Wells Fargo Shook Regional Banks",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_payoff_a.mp3",
+      "text": "[[BEAT:hook]] How did a Federal Reserve punishment on one giant bank accidentally make smaller American banks more fragile? Follow the rejected deposits! [[BEAT:spillover_gap]] In twenty eighteen, the Fed froze Wells Fargo at one point nine five trillion dollars in assets over its fake-account scandal. When pandemic stimulus flooded the economy, Wells Fargo couldn't hold the extra cash. Finance professors Tianyue Ruan and Siddharth Vij found the cap forced Wells Fargo to leave a deposit gap equal to two point two percent of all U.S. bank deposits by twenty twenty-one! [[BEAT:regional_crisis]] Wells Fargo kept insured retail accounts and shed large, uninsured corporate cash above the two hundred fifty thousand dollar FDIC limit. Nearby regional banks soaked up that flighty money, leaving them far more exposed when interest rates spiked in twenty twenty-three! Punishing one giant pushed systemic risk straight next door."
+    }
+  ]
+}

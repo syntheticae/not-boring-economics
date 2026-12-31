@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep23",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep23",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep23",
+  "assetName": "ep23_assets_vault.tar.gz",
+  "archiveBytes": 21571533,
+  "archiveSha256": "57746adbdf192769951a07c8e52c069619567d455a2e11bea1fc12500855b842",
+  "rawTotalBytes": 23706949,
+  "fileCount": 10,
+  "archivedUtc": "2026-12-31T03:36:03Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep23 --scope all",
+  "files": [
+    {
+      "path": "public/audio/ep23/full/ep23_ch01_vo.mp3",
+      "bytes": 2665005,
+      "sha256": "4c7b45eea4d74f61bb770216a4a09bff0e823b7ed6fdf21733797d4e28368fa5"
+    },
+    {
+      "path": "public/audio/ep23/full/ep23_ch02_vo.mp3",
+      "bytes": 2680365,
+      "sha256": "10b55f84eb7f87c46030b0c8f269c87edb74a256b81e216889193ae241dc3d92"
+    },
+    {
+      "path": "public/audio/ep23/full/ep23_ch03_vo.mp3",
+      "bytes": 2883885,
+      "sha256": "0354d31d0cddcecc874e6db76f7e8c9a7854a157907bc3c6a3c7cb6386893a3f"
+    },
+    {
+      "path": "public/audio/ep23/full/ep23_ch04_vo.mp3",
+      "bytes": 2785581,
+      "sha256": "bd347dd6c40281d79479f82ed31d72ae81cb1372801eb7ae8f14d1d339287070"
+    },
+    {
+      "path": "public/audio/ep23/full/ep23_ch05_vo.mp3",
+      "bytes": 2846253,
+      "sha256": "993bc551914368654f77b6b0f24e8f67414f721ffb56692e413660413ac6a7fe"
+    },
+    {
+      "path": "public/audio/ep23/full/ep23_ch06_vo.mp3",
+      "bytes": 2595885,
+      "sha256": "11210088050eead0575cee83b0ab5f0a0940038a8dad68d8488ca60ac8f4506e"
+    },
+    {
+      "path": "public/audio/ep23/full/ep23_ch07_vo.mp3",
+      "bytes": 2834733,
+      "sha256": "1b0ad7fd0ef130e0d0e2ea611c3e7e7c32a7b5a41751063e8b3938d55180e8a2"
+    },
+    {
+      "path": "public/audio/ep23/vertical/ep23_short1_vo.mp3",
+      "bytes": 1403949,
+      "sha256": "9323e6dfe99d4136b186e79d403785587edc56bea0c5c6cf06d19539cc1e7f02"
+    },
+    {
+      "path": "public/audio/ep23/vertical/ep23_short2_vo.mp3",
+      "bytes": 1468461,
+      "sha256": "946737292759c030f13b11889bfc3530b648bbd8146554ce26010029b98ab6e6"
+    },
+    {
+      "path": "public/media/ep23/Ep23_Thumb_A.png",
+      "bytes": 1542832,
+      "sha256": "05aa85290d3457b966c668039978813794ec13b3ca454bfe064f4bd2acd7c308"
+    }
+  ]
+}
