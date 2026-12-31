@@ -1,0 +1,1738 @@
+{
+  "episode": "ep36",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep36Short1Vertical",
+      "title": "How Isaac Newton Beat the 1720 Bubble First \u2014 Then Lost \u00a320,000",
+      "voSrc": "audio/ep36/vertical/ep36_short1_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "voDurationSec": 48.127,
+      "wpm": 179.6,
+      "durationFrames": 1467,
+      "durationSec": 48.9,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.32,
+      "maxBeatSec": 18.73,
+      "pauseWindowsSec": [
+        [
+          20.81,
+          21.33
+        ],
+        [
+          39.52,
+          40.02
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 258,
+          "durationFrames": 258,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 86
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 86,
+              "durationFrames": 86
+            },
+            {
+              "id": "b01_hook_s03",
+              "startFrame": 172,
+              "durationFrames": 86
+            }
+          ]
+        },
+        {
+          "id": "b02_mint_exit",
+          "role": "mint_exit",
+          "startFrame": 258,
+          "endFrame": 646,
+          "durationFrames": 388,
+          "subBeats": [
+            {
+              "id": "b02_mint_exit_s01",
+              "startFrame": 0,
+              "durationFrames": 78
+            },
+            {
+              "id": "b02_mint_exit_s02",
+              "startFrame": 78,
+              "durationFrames": 77
+            },
+            {
+              "id": "b02_mint_exit_s03",
+              "startFrame": 155,
+              "durationFrames": 78
+            },
+            {
+              "id": "b02_mint_exit_s04",
+              "startFrame": 233,
+              "durationFrames": 77
+            },
+            {
+              "id": "b02_mint_exit_s05",
+              "startFrame": 310,
+              "durationFrames": 78
+            }
+          ]
+        },
+        {
+          "id": "b03_june_fomo",
+          "role": "june_fomo",
+          "startFrame": 646,
+          "endFrame": 1208,
+          "durationFrames": 562,
+          "subBeats": [
+            {
+              "id": "b03_june_fomo_s01",
+              "startFrame": 0,
+              "durationFrames": 82
+            },
+            {
+              "id": "b03_june_fomo_s02",
+              "startFrame": 82,
+              "durationFrames": 79
+            },
+            {
+              "id": "b03_june_fomo_s03",
+              "startFrame": 161,
+              "durationFrames": 80
+            },
+            {
+              "id": "b03_june_fomo_s04",
+              "startFrame": 241,
+              "durationFrames": 80
+            },
+            {
+              "id": "b03_june_fomo_s05",
+              "startFrame": 321,
+              "durationFrames": 87
+            },
+            {
+              "id": "b03_june_fomo_s06",
+              "startFrame": 408,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_june_fomo_s07",
+              "startFrame": 483,
+              "durationFrames": 79
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_turn",
+          "role": "loop_turn",
+          "startFrame": 1208,
+          "endFrame": 1467,
+          "durationFrames": 259,
+          "subBeats": [
+            {
+              "id": "b04_loop_turn_s01",
+              "startFrame": 0,
+              "durationFrames": 75
+            },
+            {
+              "id": "b04_loop_turn_s02",
+              "startFrame": 75,
+              "durationFrames": 98
+            },
+            {
+              "id": "b04_loop_turn_s03",
+              "startFrame": 173,
+              "durationFrames": 86
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Everyone",
+          "startSec": 0.0,
+          "endSec": 0.18
+        },
+        {
+          "word": "tells",
+          "startSec": 0.18,
+          "endSec": 0.48
+        },
+        {
+          "word": "you",
+          "startSec": 0.48,
+          "endSec": 0.68
+        },
+        {
+          "word": "Isaac",
+          "startSec": 0.68,
+          "endSec": 1.06
+        },
+        {
+          "word": "Newton",
+          "startSec": 1.06,
+          "endSec": 1.26
+        },
+        {
+          "word": "bought",
+          "startSec": 1.26,
+          "endSec": 1.62
+        },
+        {
+          "word": "a",
+          "startSec": 1.62,
+          "endSec": 1.72
+        },
+        {
+          "word": "bubble",
+          "startSec": 1.72,
+          "endSec": 1.96
+        },
+        {
+          "word": "blindly,",
+          "startSec": 1.96,
+          "endSec": 2.32
+        },
+        {
+          "word": "yet",
+          "startSec": 2.88,
+          "endSec": 3.02
+        },
+        {
+          "word": "how",
+          "startSec": 3.02,
+          "endSec": 3.42
+        },
+        {
+          "word": "did",
+          "startSec": 3.42,
+          "endSec": 3.54
+        },
+        {
+          "word": "he",
+          "startSec": 3.54,
+          "endSec": 3.6
+        },
+        {
+          "word": "bank",
+          "startSec": 3.6,
+          "endSec": 3.78
+        },
+        {
+          "word": "\u00a320,000",
+          "startSec": 3.78,
+          "endSec": 4.94
+        },
+        {
+          "word": "first",
+          "startSec": 4.94,
+          "endSec": 5.3
+        },
+        {
+          "word": "and",
+          "startSec": 5.64,
+          "endSec": 5.92
+        },
+        {
+          "word": "still",
+          "startSec": 5.92,
+          "endSec": 6.24
+        },
+        {
+          "word": "get",
+          "startSec": 6.24,
+          "endSec": 6.42
+        },
+        {
+          "word": "trapped",
+          "startSec": 6.42,
+          "endSec": 6.62
+        },
+        {
+          "word": "in",
+          "startSec": 6.62,
+          "endSec": 6.84
+        },
+        {
+          "word": "an",
+          "startSec": 6.84,
+          "endSec": 6.92
+        },
+        {
+          "word": "88%",
+          "startSec": 6.92,
+          "endSec": 7.18
+        },
+        {
+          "word": "crash?",
+          "startSec": 7.7,
+          "endSec": 7.98
+        },
+        {
+          "word": "Newton",
+          "startSec": 8.6,
+          "endSec": 8.76
+        },
+        {
+          "word": "wasn't",
+          "startSec": 8.76,
+          "endSec": 9.28
+        },
+        {
+          "word": "a",
+          "startSec": 9.28,
+          "endSec": 9.38
+        },
+        {
+          "word": "clueless",
+          "startSec": 9.38,
+          "endSec": 9.58
+        },
+        {
+          "word": "academic.",
+          "startSec": 9.58,
+          "endSec": 10.02
+        },
+        {
+          "word": "He",
+          "startSec": 10.48,
+          "endSec": 10.52
+        },
+        {
+          "word": "ran",
+          "startSec": 10.52,
+          "endSec": 10.66
+        },
+        {
+          "word": "Britain's",
+          "startSec": 10.66,
+          "endSec": 11.04
+        },
+        {
+          "word": "Royal",
+          "startSec": 11.04,
+          "endSec": 11.2
+        },
+        {
+          "word": "Mint",
+          "startSec": 11.2,
+          "endSec": 11.46
+        },
+        {
+          "word": "and",
+          "startSec": 11.46,
+          "endSec": 11.64
+        },
+        {
+          "word": "traded",
+          "startSec": 11.64,
+          "endSec": 11.88
+        },
+        {
+          "word": "London",
+          "startSec": 11.88,
+          "endSec": 12.2
+        },
+        {
+          "word": "shares",
+          "startSec": 12.2,
+          "endSec": 12.46
+        },
+        {
+          "word": "for",
+          "startSec": 12.46,
+          "endSec": 12.74
+        },
+        {
+          "word": "years.",
+          "startSec": 12.74,
+          "endSec": 13.04
+        },
+        {
+          "word": "When",
+          "startSec": 13.56,
+          "endSec": 13.66
+        },
+        {
+          "word": "South",
+          "startSec": 13.66,
+          "endSec": 13.935
+        },
+        {
+          "word": "Sea",
+          "startSec": 13.935,
+          "endSec": 14.1
+        },
+        {
+          "word": "stock",
+          "startSec": 14.1,
+          "endSec": 14.28
+        },
+        {
+          "word": "surged",
+          "startSec": 14.28,
+          "endSec": 14.56
+        },
+        {
+          "word": "to",
+          "startSec": 14.56,
+          "endSec": 14.8
+        },
+        {
+          "word": "\u00a3350",
+          "startSec": 14.8,
+          "endSec": 15.76
+        },
+        {
+          "word": "that",
+          "startSec": 15.76,
+          "endSec": 15.94
+        },
+        {
+          "word": "spring,",
+          "startSec": 15.94,
+          "endSec": 16.2
+        },
+        {
+          "word": "audited",
+          "startSec": 16.64,
+          "endSec": 16.88
+        },
+        {
+          "word": "Bank",
+          "startSec": 16.88,
+          "endSec": 17.1
+        },
+        {
+          "word": "of",
+          "startSec": 17.1,
+          "endSec": 17.28
+        },
+        {
+          "word": "England",
+          "startSec": 17.28,
+          "endSec": 17.38
+        },
+        {
+          "word": "ledgers",
+          "startSec": 17.38,
+          "endSec": 17.82
+        },
+        {
+          "word": "show",
+          "startSec": 17.82,
+          "endSec": 18.02
+        },
+        {
+          "word": "he",
+          "startSec": 18.02,
+          "endSec": 18.18
+        },
+        {
+          "word": "exited",
+          "startSec": 18.18,
+          "endSec": 18.54
+        },
+        {
+          "word": "early",
+          "startSec": 18.54,
+          "endSec": 19.0
+        },
+        {
+          "word": "and",
+          "startSec": 19.0,
+          "endSec": 19.44
+        },
+        {
+          "word": "banked",
+          "startSec": 19.44,
+          "endSec": 19.72
+        },
+        {
+          "word": "a",
+          "startSec": 19.72,
+          "endSec": 19.8
+        },
+        {
+          "word": "massive",
+          "startSec": 19.8,
+          "endSec": 20.24
+        },
+        {
+          "word": "windfall.",
+          "startSec": 20.24,
+          "endSec": 20.62
+        },
+        {
+          "word": "Then",
+          "startSec": 21.52,
+          "endSec": 21.64
+        },
+        {
+          "word": "came",
+          "startSec": 21.64,
+          "endSec": 22.02
+        },
+        {
+          "word": "the",
+          "startSec": 22.02,
+          "endSec": 22.18
+        },
+        {
+          "word": "cruelest",
+          "startSec": 22.18,
+          "endSec": 22.66
+        },
+        {
+          "word": "trap",
+          "startSec": 22.66,
+          "endSec": 22.84
+        },
+        {
+          "word": "in",
+          "startSec": 22.84,
+          "endSec": 23.02
+        },
+        {
+          "word": "finance.",
+          "startSec": 23.02,
+          "endSec": 23.24
+        },
+        {
+          "word": "Weeks",
+          "startSec": 23.86,
+          "endSec": 23.92
+        },
+        {
+          "word": "later,",
+          "startSec": 23.92,
+          "endSec": 24.28
+        },
+        {
+          "word": "shares",
+          "startSec": 24.56,
+          "endSec": 24.74
+        },
+        {
+          "word": "doubled",
+          "startSec": 24.74,
+          "endSec": 25.08
+        },
+        {
+          "word": "again",
+          "startSec": 25.08,
+          "endSec": 25.52
+        },
+        {
+          "word": "to",
+          "startSec": 25.52,
+          "endSec": 25.82
+        },
+        {
+          "word": "\u00a3700",
+          "startSec": 25.82,
+          "endSec": 26.7
+        },
+        {
+          "word": "while",
+          "startSec": 26.7,
+          "endSec": 27.1
+        },
+        {
+          "word": "his",
+          "startSec": 27.1,
+          "endSec": 27.24
+        },
+        {
+          "word": "friends",
+          "startSec": 27.24,
+          "endSec": 27.54
+        },
+        {
+          "word": "celebrated",
+          "startSec": 27.54,
+          "endSec": 27.92
+        },
+        {
+          "word": "easy",
+          "startSec": 27.92,
+          "endSec": 28.4
+        },
+        {
+          "word": "riches.",
+          "startSec": 28.4,
+          "endSec": 28.78
+        },
+        {
+          "word": "Watching",
+          "startSec": 28.78,
+          "endSec": 29.22
+        },
+        {
+          "word": "everyone",
+          "startSec": 29.22,
+          "endSec": 29.92
+        },
+        {
+          "word": "win",
+          "startSec": 29.92,
+          "endSec": 30.22
+        },
+        {
+          "word": "without",
+          "startSec": 30.22,
+          "endSec": 30.52
+        },
+        {
+          "word": "him",
+          "startSec": 30.52,
+          "endSec": 30.7
+        },
+        {
+          "word": "broke",
+          "startSec": 30.7,
+          "endSec": 30.98
+        },
+        {
+          "word": "his",
+          "startSec": 30.98,
+          "endSec": 31.22
+        },
+        {
+          "word": "discipline.",
+          "startSec": 31.22,
+          "endSec": 31.54
+        },
+        {
+          "word": "In",
+          "startSec": 32.0,
+          "endSec": 32.08
+        },
+        {
+          "word": "mid-June,",
+          "startSec": 32.08,
+          "endSec": 32.9
+        },
+        {
+          "word": "Newton",
+          "startSec": 32.9,
+          "endSec": 32.94
+        },
+        {
+          "word": "dumped",
+          "startSec": 32.94,
+          "endSec": 33.36
+        },
+        {
+          "word": "his",
+          "startSec": 33.36,
+          "endSec": 33.64
+        },
+        {
+          "word": "safe",
+          "startSec": 33.64,
+          "endSec": 33.84
+        },
+        {
+          "word": "bank",
+          "startSec": 33.84,
+          "endSec": 34.12
+        },
+        {
+          "word": "bonds",
+          "startSec": 34.12,
+          "endSec": 34.38
+        },
+        {
+          "word": "all",
+          "startSec": 34.38,
+          "endSec": 34.76
+        },
+        {
+          "word": "at",
+          "startSec": 34.76,
+          "endSec": 34.92
+        },
+        {
+          "word": "once,",
+          "startSec": 34.92,
+          "endSec": 35.12
+        },
+        {
+          "word": "bought",
+          "startSec": 35.52,
+          "endSec": 35.56
+        },
+        {
+          "word": "back",
+          "startSec": 35.56,
+          "endSec": 35.78
+        },
+        {
+          "word": "in",
+          "startSec": 35.78,
+          "endSec": 35.96
+        },
+        {
+          "word": "at",
+          "startSec": 35.96,
+          "endSec": 36.12
+        },
+        {
+          "word": "double",
+          "startSec": 36.12,
+          "endSec": 36.36
+        },
+        {
+          "word": "his",
+          "startSec": 36.36,
+          "endSec": 36.6
+        },
+        {
+          "word": "exit",
+          "startSec": 36.6,
+          "endSec": 36.82
+        },
+        {
+          "word": "price,",
+          "startSec": 36.82,
+          "endSec": 37.08
+        },
+        {
+          "word": "and",
+          "startSec": 37.08,
+          "endSec": 37.52
+        },
+        {
+          "word": "made",
+          "startSec": 37.52,
+          "endSec": 37.64
+        },
+        {
+          "word": "zero",
+          "startSec": 37.64,
+          "endSec": 38.08
+        },
+        {
+          "word": "sales",
+          "startSec": 38.08,
+          "endSec": 38.5
+        },
+        {
+          "word": "as",
+          "startSec": 38.5,
+          "endSec": 38.72
+        },
+        {
+          "word": "shares",
+          "startSec": 38.72,
+          "endSec": 38.9
+        },
+        {
+          "word": "crashed.",
+          "startSec": 38.9,
+          "endSec": 39.26
+        },
+        {
+          "word": "Doing",
+          "startSec": 40.28,
+          "endSec": 40.32
+        },
+        {
+          "word": "literally",
+          "startSec": 40.3,
+          "endSec": 40.74
+        },
+        {
+          "word": "nothing",
+          "startSec": 40.74,
+          "endSec": 41.2
+        },
+        {
+          "word": "would",
+          "startSec": 41.2,
+          "endSec": 41.42
+        },
+        {
+          "word": "have",
+          "startSec": 41.42,
+          "endSec": 41.48
+        },
+        {
+          "word": "gained",
+          "startSec": 41.48,
+          "endSec": 41.62
+        },
+        {
+          "word": "up",
+          "startSec": 41.62,
+          "endSec": 41.78
+        },
+        {
+          "word": "to",
+          "startSec": 41.78,
+          "endSec": 41.88
+        },
+        {
+          "word": "50%,",
+          "startSec": 41.88,
+          "endSec": 42.78
+        },
+        {
+          "word": "yet",
+          "startSec": 42.78,
+          "endSec": 43.06
+        },
+        {
+          "word": "his",
+          "startSec": 43.06,
+          "endSec": 43.2
+        },
+        {
+          "word": "peak",
+          "startSec": 43.2,
+          "endSec": 43.4
+        },
+        {
+          "word": "re-entry",
+          "startSec": 43.4,
+          "endSec": 43.76
+        },
+        {
+          "word": "turned",
+          "startSec": 43.76,
+          "endSec": 44.18
+        },
+        {
+          "word": "a",
+          "startSec": 44.18,
+          "endSec": 44.38
+        },
+        {
+          "word": "smart",
+          "startSec": 44.38,
+          "endSec": 44.64
+        },
+        {
+          "word": "exit",
+          "startSec": 44.64,
+          "endSec": 44.98
+        },
+        {
+          "word": "into",
+          "startSec": 44.98,
+          "endSec": 45.66
+        },
+        {
+          "word": "a",
+          "startSec": 45.66,
+          "endSec": 46.02
+        },
+        {
+          "word": "cautionary",
+          "startSec": 46.02,
+          "endSec": 46.62
+        },
+        {
+          "word": "punchline,",
+          "startSec": 46.62,
+          "endSec": 47.06
+        },
+        {
+          "word": "which",
+          "startSec": 47.3,
+          "endSec": 47.46
+        },
+        {
+          "word": "is",
+          "startSec": 47.46,
+          "endSec": 47.58
+        },
+        {
+          "word": "why",
+          "startSec": 47.58,
+          "endSec": 47.78
+        }
+      ]
+    },
+    {
+      "id": "short2",
+      "compId": "Ep36Short2Vertical",
+      "title": "How the 1720 Bubble Act Backfired and Crashed South Sea Stock 88%",
+      "voSrc": "audio/ep36/vertical/ep36_short2_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "voDurationSec": 49.444,
+      "wpm": 179.7,
+      "durationFrames": 1506,
+      "durationSec": 50.2,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.32,
+      "maxBeatSec": 20.53,
+      "pauseWindowsSec": [
+        [
+          27.17,
+          27.69
+        ],
+        [
+          44.5,
+          45.0
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 220,
+          "durationFrames": 220,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 110
+            },
+            {
+              "id": "b01_hook_s02",
+              "startFrame": 110,
+              "durationFrames": 110
+            }
+          ]
+        },
+        {
+          "id": "b02_reflexive_loop",
+          "role": "reflexive_loop",
+          "startFrame": 220,
+          "endFrame": 836,
+          "durationFrames": 616,
+          "subBeats": [
+            {
+              "id": "b02_reflexive_loop_s01",
+              "startFrame": 0,
+              "durationFrames": 88
+            },
+            {
+              "id": "b02_reflexive_loop_s02",
+              "startFrame": 88,
+              "durationFrames": 106
+            },
+            {
+              "id": "b02_reflexive_loop_s03",
+              "startFrame": 194,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_reflexive_loop_s04",
+              "startFrame": 269,
+              "durationFrames": 106
+            },
+            {
+              "id": "b02_reflexive_loop_s05",
+              "startFrame": 375,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_reflexive_loop_s06",
+              "startFrame": 450,
+              "durationFrames": 78
+            },
+            {
+              "id": "b02_reflexive_loop_s07",
+              "startFrame": 528,
+              "durationFrames": 88
+            }
+          ]
+        },
+        {
+          "id": "b03_bubble_act_backfire",
+          "role": "bubble_act_backfire",
+          "startFrame": 836,
+          "endFrame": 1357,
+          "durationFrames": 521,
+          "subBeats": [
+            {
+              "id": "b03_bubble_act_backfire_s01",
+              "startFrame": 0,
+              "durationFrames": 95
+            },
+            {
+              "id": "b03_bubble_act_backfire_s02",
+              "startFrame": 95,
+              "durationFrames": 79
+            },
+            {
+              "id": "b03_bubble_act_backfire_s03",
+              "startFrame": 174,
+              "durationFrames": 92
+            },
+            {
+              "id": "b03_bubble_act_backfire_s04",
+              "startFrame": 266,
+              "durationFrames": 81
+            },
+            {
+              "id": "b03_bubble_act_backfire_s05",
+              "startFrame": 347,
+              "durationFrames": 87
+            },
+            {
+              "id": "b03_bubble_act_backfire_s06",
+              "startFrame": 434,
+              "durationFrames": 87
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_turn",
+          "role": "loop_turn",
+          "startFrame": 1357,
+          "endFrame": 1506,
+          "durationFrames": 149,
+          "subBeats": [
+            {
+              "id": "b04_loop_turn_s01",
+              "startFrame": 0,
+              "durationFrames": 149
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "You",
+          "startSec": 0.0,
+          "endSec": 0.06
+        },
+        {
+          "word": "borrow",
+          "startSec": 0.06,
+          "endSec": 0.18
+        },
+        {
+          "word": "cash",
+          "startSec": 0.18,
+          "endSec": 0.44
+        },
+        {
+          "word": "straight",
+          "startSec": 0.44,
+          "endSec": 0.8
+        },
+        {
+          "word": "from",
+          "startSec": 0.8,
+          "endSec": 1.0
+        },
+        {
+          "word": "a",
+          "startSec": 1.0,
+          "endSec": 1.1
+        },
+        {
+          "word": "company",
+          "startSec": 1.1,
+          "endSec": 1.4
+        },
+        {
+          "word": "to",
+          "startSec": 1.4,
+          "endSec": 1.56
+        },
+        {
+          "word": "buy",
+          "startSec": 1.56,
+          "endSec": 1.7
+        },
+        {
+          "word": "its",
+          "startSec": 1.7,
+          "endSec": 1.84
+        },
+        {
+          "word": "own",
+          "startSec": 1.84,
+          "endSec": 2.08
+        },
+        {
+          "word": "stock,",
+          "startSec": 2.08,
+          "endSec": 2.5
+        },
+        {
+          "word": "yet",
+          "startSec": 2.96,
+          "endSec": 3.12
+        },
+        {
+          "word": "how",
+          "startSec": 3.12,
+          "endSec": 3.36
+        },
+        {
+          "word": "did",
+          "startSec": 3.36,
+          "endSec": 3.5
+        },
+        {
+          "word": "a",
+          "startSec": 3.5,
+          "endSec": 3.6
+        },
+        {
+          "word": "debt",
+          "startSec": 3.6,
+          "endSec": 3.8
+        },
+        {
+          "word": "swap",
+          "startSec": 3.8,
+          "endSec": 4.12
+        },
+        {
+          "word": "worth",
+          "startSec": 4.12,
+          "endSec": 4.42
+        },
+        {
+          "word": "\u00a331.5",
+          "startSec": 4.42,
+          "endSec": 4.996
+        },
+        {
+          "word": "million",
+          "startSec": 4.996,
+          "endSec": 6.34
+        },
+        {
+          "word": "crash",
+          "startSec": 6.34,
+          "endSec": 6.72
+        },
+        {
+          "word": "88%?",
+          "startSec": 6.72,
+          "endSec": 7.32
+        },
+        {
+          "word": "That",
+          "startSec": 7.32,
+          "endSec": 7.799
+        },
+        {
+          "word": "spring,",
+          "startSec": 7.799,
+          "endSec": 8.78
+        },
+        {
+          "word": "Britain",
+          "startSec": 8.78,
+          "endSec": 9.14
+        },
+        {
+          "word": "let",
+          "startSec": 9.14,
+          "endSec": 9.36
+        },
+        {
+          "word": "the",
+          "startSec": 9.36,
+          "endSec": 9.48
+        },
+        {
+          "word": "South",
+          "startSec": 9.48,
+          "endSec": 9.755
+        },
+        {
+          "word": "Sea",
+          "startSec": 9.755,
+          "endSec": 9.92
+        },
+        {
+          "word": "Company",
+          "startSec": 9.92,
+          "endSec": 10.18
+        },
+        {
+          "word": "swap",
+          "startSec": 10.18,
+          "endSec": 10.5
+        },
+        {
+          "word": "public",
+          "startSec": 10.5,
+          "endSec": 10.88
+        },
+        {
+          "word": "war",
+          "startSec": 10.88,
+          "endSec": 11.14
+        },
+        {
+          "word": "debt",
+          "startSec": 11.14,
+          "endSec": 11.38
+        },
+        {
+          "word": "into",
+          "startSec": 11.38,
+          "endSec": 11.6
+        },
+        {
+          "word": "shares",
+          "startSec": 11.6,
+          "endSec": 11.96
+        },
+        {
+          "word": "without",
+          "startSec": 11.96,
+          "endSec": 12.32
+        },
+        {
+          "word": "fixing",
+          "startSec": 12.32,
+          "endSec": 12.9
+        },
+        {
+          "word": "the",
+          "startSec": 12.9,
+          "endSec": 13.12
+        },
+        {
+          "word": "conversion",
+          "startSec": 13.12,
+          "endSec": 13.32
+        },
+        {
+          "word": "rate.",
+          "startSec": 13.32,
+          "endSec": 13.8
+        },
+        {
+          "word": "Every",
+          "startSec": 14.16,
+          "endSec": 14.24
+        },
+        {
+          "word": "time",
+          "startSec": 14.24,
+          "endSec": 14.44
+        },
+        {
+          "word": "the",
+          "startSec": 14.44,
+          "endSec": 14.58
+        },
+        {
+          "word": "stock",
+          "startSec": 14.58,
+          "endSec": 14.74
+        },
+        {
+          "word": "climbed,",
+          "startSec": 14.74,
+          "endSec": 15.08
+        },
+        {
+          "word": "the",
+          "startSec": 15.32,
+          "endSec": 15.4
+        },
+        {
+          "word": "company",
+          "startSec": 15.4,
+          "endSec": 15.64
+        },
+        {
+          "word": "needed",
+          "startSec": 15.64,
+          "endSec": 16.0
+        },
+        {
+          "word": "fewer",
+          "startSec": 16.0,
+          "endSec": 16.26
+        },
+        {
+          "word": "shares",
+          "startSec": 16.26,
+          "endSec": 16.68
+        },
+        {
+          "word": "to",
+          "startSec": 16.68,
+          "endSec": 16.9
+        },
+        {
+          "word": "pay",
+          "startSec": 16.9,
+          "endSec": 17.06
+        },
+        {
+          "word": "bondholders",
+          "startSec": 17.06,
+          "endSec": 17.6
+        },
+        {
+          "word": "and",
+          "startSec": 17.6,
+          "endSec": 18.02
+        },
+        {
+          "word": "kept",
+          "startSec": 18.02,
+          "endSec": 18.16
+        },
+        {
+          "word": "huge",
+          "startSec": 18.16,
+          "endSec": 18.54
+        },
+        {
+          "word": "surplus",
+          "startSec": 18.54,
+          "endSec": 18.88
+        },
+        {
+          "word": "stock",
+          "startSec": 18.88,
+          "endSec": 19.42
+        },
+        {
+          "word": "to",
+          "startSec": 19.42,
+          "endSec": 19.6
+        },
+        {
+          "word": "sell.",
+          "startSec": 19.6,
+          "endSec": 19.84
+        },
+        {
+          "word": "Better",
+          "startSec": 20.34,
+          "endSec": 20.4
+        },
+        {
+          "word": "yet,",
+          "startSec": 20.4,
+          "endSec": 20.62
+        },
+        {
+          "word": "directors",
+          "startSec": 21.08,
+          "endSec": 21.12
+        },
+        {
+          "word": "lent",
+          "startSec": 21.08,
+          "endSec": 21.28
+        },
+        {
+          "word": "out",
+          "startSec": 21.28,
+          "endSec": 21.48
+        },
+        {
+          "word": "\u00a311",
+          "startSec": 21.48,
+          "endSec": 21.76
+        },
+        {
+          "word": "million",
+          "startSec": 21.76,
+          "endSec": 22.74
+        },
+        {
+          "word": "backed",
+          "startSec": 22.74,
+          "endSec": 23.04
+        },
+        {
+          "word": "by",
+          "startSec": 23.04,
+          "endSec": 23.3
+        },
+        {
+          "word": "their",
+          "startSec": 23.3,
+          "endSec": 23.46
+        },
+        {
+          "word": "own",
+          "startSec": 23.46,
+          "endSec": 23.68
+        },
+        {
+          "word": "inflated",
+          "startSec": 23.68,
+          "endSec": 23.96
+        },
+        {
+          "word": "shares",
+          "startSec": 23.96,
+          "endSec": 24.4
+        },
+        {
+          "word": "while",
+          "startSec": 24.4,
+          "endSec": 24.8
+        },
+        {
+          "word": "578",
+          "startSec": 24.8,
+          "endSec": 25.78
+        },
+        {
+          "word": "lawmakers",
+          "startSec": 25.78,
+          "endSec": 26.16
+        },
+        {
+          "word": "piled",
+          "startSec": 26.16,
+          "endSec": 26.7
+        },
+        {
+          "word": "in.",
+          "startSec": 26.7,
+          "endSec": 26.98
+        },
+        {
+          "word": "Most",
+          "startSec": 27.88,
+          "endSec": 28.1
+        },
+        {
+          "word": "people",
+          "startSec": 28.1,
+          "endSec": 28.24
+        },
+        {
+          "word": "think",
+          "startSec": 28.24,
+          "endSec": 28.54
+        },
+        {
+          "word": "Parliament",
+          "startSec": 28.54,
+          "endSec": 28.74
+        },
+        {
+          "word": "passed",
+          "startSec": 28.74,
+          "endSec": 29.12
+        },
+        {
+          "word": "the",
+          "startSec": 29.12,
+          "endSec": 29.32
+        },
+        {
+          "word": "Bubble",
+          "startSec": 29.32,
+          "endSec": 29.48
+        },
+        {
+          "word": "Act",
+          "startSec": 29.48,
+          "endSec": 29.72
+        },
+        {
+          "word": "to",
+          "startSec": 29.72,
+          "endSec": 29.9
+        },
+        {
+          "word": "stop",
+          "startSec": 29.9,
+          "endSec": 30.24
+        },
+        {
+          "word": "South",
+          "startSec": 30.24,
+          "endSec": 30.578
+        },
+        {
+          "word": "Sea",
+          "startSec": 30.578,
+          "endSec": 30.78
+        },
+        {
+          "word": "mania.",
+          "startSec": 30.78,
+          "endSec": 31.02
+        },
+        {
+          "word": "In",
+          "startSec": 31.44,
+          "endSec": 31.52
+        },
+        {
+          "word": "reality,",
+          "startSec": 31.52,
+          "endSec": 31.78
+        },
+        {
+          "word": "South",
+          "startSec": 31.78,
+          "endSec": 32.23
+        },
+        {
+          "word": "Sea",
+          "startSec": 32.23,
+          "endSec": 32.5
+        },
+        {
+          "word": "insiders",
+          "startSec": 32.5,
+          "endSec": 32.9
+        },
+        {
+          "word": "lobbied",
+          "startSec": 32.9,
+          "endSec": 33.46
+        },
+        {
+          "word": "for",
+          "startSec": 33.46,
+          "endSec": 33.74
+        },
+        {
+          "word": "that",
+          "startSec": 33.74,
+          "endSec": 33.88
+        },
+        {
+          "word": "law",
+          "startSec": 33.88,
+          "endSec": 34.04
+        },
+        {
+          "word": "themselves",
+          "startSec": 34.04,
+          "endSec": 34.28
+        },
+        {
+          "word": "to",
+          "startSec": 34.28,
+          "endSec": 34.82
+        },
+        {
+          "word": "crush",
+          "startSec": 34.82,
+          "endSec": 35.04
+        },
+        {
+          "word": "rival",
+          "startSec": 35.04,
+          "endSec": 35.3
+        },
+        {
+          "word": "stock",
+          "startSec": 35.3,
+          "endSec": 35.6
+        },
+        {
+          "word": "startups",
+          "startSec": 35.6,
+          "endSec": 36.1
+        },
+        {
+          "word": "stealing",
+          "startSec": 36.1,
+          "endSec": 36.48
+        },
+        {
+          "word": "cash.",
+          "startSec": 36.48,
+          "endSec": 36.72
+        },
+        {
+          "word": "When",
+          "startSec": 37.3,
+          "endSec": 37.38
+        },
+        {
+          "word": "their",
+          "startSec": 37.38,
+          "endSec": 37.52
+        },
+        {
+          "word": "legal",
+          "startSec": 37.52,
+          "endSec": 37.66
+        },
+        {
+          "word": "writs",
+          "startSec": 37.66,
+          "endSec": 38.08
+        },
+        {
+          "word": "slammed",
+          "startSec": 38.08,
+          "endSec": 38.38
+        },
+        {
+          "word": "rival",
+          "startSec": 38.38,
+          "endSec": 38.72
+        },
+        {
+          "word": "shares,",
+          "startSec": 38.72,
+          "endSec": 39.08
+        },
+        {
+          "word": "leveraged",
+          "startSec": 39.44,
+          "endSec": 39.78
+        },
+        {
+          "word": "London",
+          "startSec": 39.78,
+          "endSec": 39.94
+        },
+        {
+          "word": "traders",
+          "startSec": 39.94,
+          "endSec": 40.24
+        },
+        {
+          "word": "faced",
+          "startSec": 40.24,
+          "endSec": 40.64
+        },
+        {
+          "word": "margin",
+          "startSec": 40.64,
+          "endSec": 40.9
+        },
+        {
+          "word": "calls",
+          "startSec": 40.9,
+          "endSec": 41.22
+        },
+        {
+          "word": "everywhere",
+          "startSec": 41.22,
+          "endSec": 41.66
+        },
+        {
+          "word": "and",
+          "startSec": 41.66,
+          "endSec": 42.14
+        },
+        {
+          "word": "dumped",
+          "startSec": 42.14,
+          "endSec": 42.32
+        },
+        {
+          "word": "South",
+          "startSec": 42.32,
+          "endSec": 42.645
+        },
+        {
+          "word": "Sea",
+          "startSec": 42.645,
+          "endSec": 42.84
+        },
+        {
+          "word": "down",
+          "startSec": 42.84,
+          "endSec": 43.04
+        },
+        {
+          "word": "to",
+          "startSec": 43.04,
+          "endSec": 43.18
+        },
+        {
+          "word": "\u00a3124.",
+          "startSec": 43.18,
+          "endSec": 44.26
+        },
+        {
+          "word": "Their",
+          "startSec": 45.24,
+          "endSec": 45.38
+        },
+        {
+          "word": "own",
+          "startSec": 45.38,
+          "endSec": 45.64
+        },
+        {
+          "word": "monopoly",
+          "startSec": 45.64,
+          "endSec": 45.82
+        },
+        {
+          "word": "law",
+          "startSec": 45.82,
+          "endSec": 46.36
+        },
+        {
+          "word": "snapped",
+          "startSec": 46.36,
+          "endSec": 46.58
+        },
+        {
+          "word": "the",
+          "startSec": 46.58,
+          "endSec": 46.98
+        },
+        {
+          "word": "credit",
+          "startSec": 46.98,
+          "endSec": 47.18
+        },
+        {
+          "word": "chain",
+          "startSec": 47.18,
+          "endSec": 47.4
+        },
+        {
+          "word": "in",
+          "startSec": 47.4,
+          "endSec": 47.54
+        },
+        {
+          "word": "half,",
+          "startSec": 47.54,
+          "endSec": 47.78
+        },
+        {
+          "word": "proving",
+          "startSec": 48.02,
+          "endSec": 48.3
+        },
+        {
+          "word": "what",
+          "startSec": 48.3,
+          "endSec": 48.46
+        },
+        {
+          "word": "happens",
+          "startSec": 48.46,
+          "endSec": 48.74
+        },
+        {
+          "word": "when",
+          "startSec": 48.74,
+          "endSec": 48.96
+        }
+      ]
+    }
+  ]
+}

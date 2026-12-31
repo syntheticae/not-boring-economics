@@ -1,0 +1,31 @@
+{
+  "episode": "ep36",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "£20,000": "twenty thousand pounds",
+    "£350": "three hundred fifty pounds",
+    "£700": "seven hundred pounds",
+    "£31.5 million": "thirty one point five million pounds",
+    "£11 million": "eleven million pounds",
+    "£124": "one hundred twenty four pounds"
+  },
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep36Short1Vertical",
+      "kind": "standalone_short",
+      "title": "How Isaac Newton Beat the 1720 Bubble First — Then Lost £20,000",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "text": "[[BEAT:hook]] Everyone tells you Isaac Newton bought a bubble blindly, yet how did he bank £20,000 first and still get trapped in an 88% crash? [[BEAT:mint_exit]] Newton wasn't a clueless academic. He ran Britain's Royal Mint and traded London shares for years. When South Sea stock surged to £350 that spring, audited Bank of England ledgers show he exited early and banked a massive windfall. [[PAUSE:0.52]] [[BEAT:june_fomo]] Then came the cruelest trap in finance. Weeks later, shares doubled again to £700 while his friends celebrated easy riches. Watching everyone win without him broke his discipline. In mid-June, Newton dumped his safe bank bonds all at once, bought back in at double his exit price, and made zero sales as shares crashed. [[PAUSE:0.50]] [[BEAT:loop_turn]] Doing literally nothing would have gained up to 50%, yet his peak re-entry turned a smart exit into a cautionary punchline, which is why"
+    },
+    {
+      "id": "short2",
+      "compId": "Ep36Short2Vertical",
+      "kind": "standalone_short",
+      "title": "How the 1720 Bubble Act Backfired and Crashed South Sea Stock 88%",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "text": "[[BEAT:hook]] You borrow cash straight from a company to buy its own stock, yet how did a debt swap worth £31.5 million crash 88%? [[BEAT:reflexive_loop]] That spring, Britain let the South Sea Company swap public war debt into shares without fixing the conversion rate. Every time the stock climbed, the company needed fewer shares to pay bondholders and kept huge surplus stock to sell. Better yet, directors lent out £11 million backed by their own inflated shares while 578 lawmakers piled in. [[PAUSE:0.52]] [[BEAT:bubble_act_backfire]] Most people think Parliament passed the Bubble Act to stop South Sea mania. In reality, South Sea insiders lobbied for that law themselves to crush rival stock startups stealing cash. When their legal writs slammed rival shares, leveraged London traders faced margin calls everywhere and dumped South Sea down to £124. [[PAUSE:0.50]] [[BEAT:loop_turn]] Their own monopoly law snapped the credit chain in half, proving what happens when"
+    }
+  ]
+}

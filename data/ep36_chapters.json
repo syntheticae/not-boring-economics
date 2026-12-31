@@ -1,0 +1,97 @@
+{
+  "episode": "ep36",
+  "title": "How Newton Lost £20,000 in a 1720 Bubble",
+  "thumbnail": "FOMO RECEIPT",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "£20,000": "twenty thousand pounds",
+    "£32,000": "thirty two thousand pounds",
+    "£26,000": "twenty six thousand pounds",
+    "£11,000": "eleven thousand pounds",
+    "£30,333": "thirty thousand three hundred thirty three pounds",
+    "£2,000": "two thousand pounds",
+    "£350": "three hundred fifty pounds",
+    "£700": "seven hundred pounds",
+    "£1,050": "one thousand fifty pounds",
+    "£124": "one hundred twenty four pounds",
+    "£128": "one hundred twenty eight pounds",
+    "£300": "three hundred pounds",
+    "£50 million": "fifty million pounds",
+    "£5 million": "five million pounds",
+    "£31.5 million": "thirty one point five million pounds",
+    "£11 million": "eleven million pounds",
+    "£63 million": "sixty three million pounds",
+    "£3.06 million": "three point zero six million pounds",
+    "£19,355": "nineteen thousand three hundred fifty five pounds",
+    "£28,000": "twenty eight thousand pounds",
+    "£175,000": "one hundred seventy five thousand pounds",
+    "£200,000": "two hundred thousand pounds",
+    "Hoare's": "Hoar's"
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "compId": "Ep36Ch01",
+      "title": "The Genius Who Beat the Crash First",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:early_exit_hook]] Picture yourself banking £20,000 in profit ahead of a historic stock bubble, yet how did Isaac Newton still fall straight into an 88% crash? Every finance blog recycles the same lazy punchline about him. They paint a distracted physics professor wandering into London's market and buying near the peak because math nerds can't read a crowd. That cliché collapses the second you open the actual Bank of England ledgers. [[BEAT:myth_vs_mint_master]] Newton wasn't an ivory-tower amateur guessing at stock prices. He'd run Britain's Royal Mint since 1699, earning around £2,000 a year, a massive raise over his old Cambridge stipend. He fixed the gold guinea's official value, hunted coin counterfeiters across London, and actively traded London shares for years. Entering the boom, his personal portfolio already stood near £32,000 across stock and government debt. [[BEAT:fomo_reversal_tease]] Better yet, he didn't miss the warning signs when mania broke out that spring. Newton spotted the frenzy early, took his money off the table, and locked in a huge gain while London was still celebrating. You'd think the story ends there with a victory lap. Instead, a brutal psychological trap pulled him right back into the fire just weeks later. [[BEAT:ledger_mystery_open]] Before you can understand why Britain's sharpest financial official reversed his smartest trade, you have to inspect the bizarre debt engine powering the South Sea Company. Because the bubble wasn't driven by lucky ships sailing across an ocean. It was engineered right inside Parliament."
+      ]
+    },
+    {
+      "id": "ch02",
+      "compId": "Ep36Ch02",
+      "title": "The War-Debt Deal & Newton's Smart Exit",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:britain_war_debt]] Start with the fiscal crisis squeezing London at the end of 1719. Years of European war left Britain buried under roughly £50 million in long-term national debt. Meanwhile, the government's entire peacetime budget sat under £5 million a year. Ministers desperately needed to slash interest payments, but raising taxes risked an immediate public revolt. [[BEAT:south_sea_mirage]] So Parliament turned to the South Sea Company. On paper, it held a royal monopoly over British trade with South America. In reality, its actual merchant shipping brought in tiny profits, yet investors barely cared about ships or cargo holds. They chased the stock because directors pitched ministers a bold financial swap instead. [[BEAT:april_debt_swap]] Under the South Sea Act in April, the company won permission to convert £31.5 million of expensive government debt into its own shares. Bondholders surrendered fixed government bonds in exchange for rising stock. Speculation had already lit up Exchange Alley, so shares jumped from £128 in January to around £350 by late April. [[BEAT:newtons_smart_exit]] Now watch what Newton actually did on the transfer books. Popular internet charts claim he doubled a tiny stake and panicked, yet audited Bank of England transfer ledgers tell a far sharper story. Between April and May, Newton sold the bulk of his holdings near £350, booked over £20,000 in profit, and parked £26,000 safely in Bank of England annuities. He'd played the opening act like a seasoned pro. Then the stock kept climbing without him."
+      ]
+    },
+    {
+      "id": "ch03",
+      "compId": "Ep36Ch03",
+      "title": "The Reflexive Surplus-Stock Machine",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:unfixed_swap_loophole]] Why didn't South Sea stock stall once sensible investors like Newton walked away? Look closely at one lethal omission inside Parliament's legislation. Lawmakers refused to fix how many shares debtholders would receive for each pound of government debt, so that missing clause turned the company into a self-feeding price rocket. [[BEAT:surplus_stock_engine]] Here's the arithmetic you'd notice right away on a scratchpad. Every time South Sea stock rose, the company needed fewer shares to buy out the same pile of public debt. All the authorized shares left over became pure surplus equity that directors could sell straight to the public. At £300 a share, that loophole left £63 million in surplus market value on the table. Higher prices didn't slow buyers down; instead, higher prices created more profit to justify even higher prices. [[BEAT:ten_percent_margin]] Directors poured jet fuel onto that loop with cheap leverage. Across four public subscriptions, buyers only had to put 10% to 20% cash down upfront and pay the rest in future installments. You didn't need a fortune to chase the rally, so ordinary clerks and aristocrats piled into Exchange Alley side by side. [[BEAT:self_collateral_loans]] Better yet, the company started acting like its own margin lender. South Sea lent over £11 million of company cash to buyers using its inflated shares as collateral, while promising annual dividends up to 50%. Even Britain's political class bought straight in, as 578 members of Parliament subscribed for shares and off-books stock greased senior ministers."
+      ]
+    },
+    {
+      "id": "ch04",
+      "compId": "Ep36Ch04",
+      "title": "The June Re-Entry & The Backfired Law",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:three_week_envy]] Put yourself in Newton's shoes during early June. You're sitting safely in low-yield bank bonds after selling near £350. Yet every coffeehouse across London is buzzing about neighbors who ignored your caution and doubled their money again. Within weeks of Newton's disciplined exit, South Sea stock tore straight past £700. [[BEAT:june_14_reentry]] Watching others get rich on a trade you already quit breaks almost anyone's discipline. So in mid-June, Newton liquidated his safe Bank annuities in a single day and bought right back in near £700, paying roughly double his own exit price. Days later, shares peaked at £1,050 just as the company shut its transfer books for the rest of summer. While prices hovered near the top in late July, he converted government long annuities into stock, then joined a late-August subscription on installment terms. [[BEAT:bubble_act_reversal]] Most people assume Parliament stepped in with the Bubble Act that June to stop the South Sea frenzy. However, the historical truth runs completely backward. South Sea insiders actually lobbied for that law and carved out an explicit exemption for themselves, because they wanted to outlaw copycat joint-stock startups draining cash away from their own share sales. [[BEAT:august_writs_spark]] That power play backfired catastrophically. In mid-August, directors pushed legal writs against four rival firms to choke off competition. Rival stocks plunged 30% within a week. Yet leveraged London traders owned both those rivals and South Sea on margin, so forced selling instantly spilled straight back into South Sea itself."
+      ]
+    },
+    {
+      "id": "ch05",
+      "compId": "Ep36Ch05",
+      "title": "The Credit Crunch & Ledger Autopsy",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:sword_blade_collapse]] Once margin calls started firing, the reflexive machine reversed at terrifying speed. Cash dried up across London and Amsterdam at the same time Paris suffered its own stock bust. In late September, the company's own financial house, Sword Blade Bank, stopped paying depositors because the Bank of England refused a rescue. Credit vanished overnight. [[BEAT:exchange_alley_3d]] Inside Exchange Alley, every lever that pushed prices skyward now shoved them off a cliff. Buyers couldn't meet installment calls on their subscriptions, so lenders dumped stock collateral into an empty market. By December, South Sea shares crashed 88% from their summer peak down to £124. Yet through the entire collapse, transfer ledgers show Newton made zero sales after mid-June. [[BEAT:odlyzko_ledger_audit]] Now check the real bill audited from Bank of England transfer books and published by the Royal Society. Newton's direct holdings dropped by roughly £11,000 compared with his starting wealth. However, once you count his forfeited spring profit and locked annuity swaps, total damage lands right near the £20,000 his family remembered. In basic modern retail prices, that equals roughly £3.06 million. [[BEAT:sitting_still_paradox]] Here is the sharpest irony on the entire ledger. You'd think Newton failed because he held a doomed stock. Yet if he'd simply locked his shares in a drawer and ignored 1720 completely, untouched stock still finished up to 50% higher over the next few years."
+      ]
+    },
+    {
+      "id": "ch06",
+      "compId": "Ep36Ch06",
+      "title": "Who Actually Beat the 1720 Bubble?",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:hoares_bank_trades]] Did everyone in London get steamrolled by the same mania? Not even close. Look at the private ledgers of Hoare's Bank, audited by economic historians. Its partners knew South Sea shares were wildly overpriced, yet they didn't sit out or buy blindly. Across 54 calculated trades, they watched credit conditions like hawks and sold out in early September, clearing £19,355 on South Sea and over £28,000 in total profit. [[BEAT:thomas_guy_hospital]] An elderly bookseller named Thomas Guy beat the peak with even colder discipline. Between April and June, Guy steadily unloaded his massive stake as prices rose and locked in roughly £175,000 in profit. Unlike Newton, he never chased the final vertical spike. Instead, he used over £200,000 to endow Guy's Hospital in London, which still treats patients today. [[BEAT:newtons_final_estate]] Even Newton's aftermath gets exaggerated by viral retellings. He didn't die penniless in a gutter. He still collected his Royal Mint pay, shifted half his remaining stake into safer Bank of England shares, and died in 1727 with a personal estate worth £30,333. You'd still call him wealthy, just badly scarred. [[BEAT:madness_quote_audit]] Even his most famous quote got polished after his death. You've probably read that he could calculate the motions of the heavenly bodies, yet not the madness of people. The earliest surviving notebook tells a drier story. Asked mid-boom if the stock would keep rising, Newton simply said he couldn't calculate the madness of the people."
+      ]
+    },
+    {
+      "id": "ch07",
+      "compId": "Ep36Ch07",
+      "title": "Why Leverage Beats Genius Every Century",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:leverage_not_iq]] Four years after the crash, Newton admitted in a private letter that South Sea left his pockets empty and his mind sick of dealing in markets. His ledger proves an uncomfortable rule about market manias. Raw intelligence can spot an overpriced asset in April, yet intelligence doesn't protect you from the pain of watching your neighbors get rich in June. [[BEAT:social_proof_trap]] Notice the exact two traps that caught him. First came peer regret after a smart early exit. Second came illiquidity: converting steady annuities and signing onto installment shares locked his capital inside a burning room right before the doors jammed. Hoare's Bank stayed liquid and walked out rich, whereas Newton scaled up right when credit turned brittle. [[BEAT:modern_echo_loop]] Strip away the powdered wigs, oak desks, and parchment certificates, and the South Sea collapse looks eerily familiar today. Whenever a company lends against its own surging shares, sells leverage on tiny deposits, and turns political insiders into loud cheerleaders, prices can detach from real cash flows for months. Until one sudden liquidity squeeze snaps the entire chain backward and exposes who stayed liquid. [[BEAT:end_screen_bridge]] Once you see how a single emotional blind spot outsmarted Britain's sharpest mathematician, an even stranger modern riddle jumps off the ledger. How do today's biggest subscription giants deliberately engineer that exact gap between human optimism and actual behavior to mint massive recurring margins year after year? That full forensic breakdown is waiting right here on your screen."
+      ]
+    }
+  ]
+}

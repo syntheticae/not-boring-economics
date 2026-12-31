@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-31T06:07:00Z",
+  "updatedUtc": "2026-12-31T12:21:37Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -633,6 +633,20 @@
         "oversell_grid",
         "utilization_breakage",
         "subscription_economics"
+      ]
+    },
+    {
+      "path": "src/components/nbe/BubbleReEntryTrapBoard.tsx",
+      "episode": "ep36",
+      "verdict": "PROMOTE (Gate B 95/100)",
+      "tags": [
+        "bubble",
+        "fomo",
+        "re-entry",
+        "leverage",
+        "drawdown",
+        "history",
+        "psychology"
       ]
     }
   ],
@@ -1823,6 +1837,33 @@
         "ep35"
       ],
       "source": "ep35_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/newton_bust_cutout.png",
+      "tags": [
+        "newton",
+        "bust",
+        "ep36"
+      ],
+      "source": "ep36_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/share_cert_cutout.png",
+      "tags": [
+        "share",
+        "cert",
+        "ep36"
+      ],
+      "source": "ep36_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/mint_scale_cutout.png",
+      "tags": [
+        "mint",
+        "scale",
+        "ep36"
+      ],
+      "source": "ep36_magenta_keyed"
     }
   ],
   "archivedBrollVaults": [

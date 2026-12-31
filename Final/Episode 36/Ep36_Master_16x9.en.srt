@@ -1,0 +1,859 @@
+1
+00:00:00,000 --> 00:00:04,360
+Picture yourself banking £20,000 in
+profit ahead of a historic stock bubble,
+
+2
+00:00:04,680 --> 00:00:07,600
+yet how did Isaac Newton still
+fall straight into an 88%
+
+3
+00:00:08,120 --> 00:00:08,900
+crash?
+
+4
+00:00:08,920 --> 00:00:11,940
+Every finance blog recycles the
+same lazy punchline about him.
+
+5
+00:00:12,140 --> 00:00:15,960
+They paint a distracted physics professor
+wandering into London's market and buying
+
+6
+00:00:15,980 --> 00:00:18,040
+near the peak because math
+nerds can't read a crowd.
+
+7
+00:00:18,600 --> 00:00:22,180
+That cliché collapses the second you
+open the actual Bank of England ledgers.
+
+8
+00:00:22,440 --> 00:00:25,460
+Newton wasn't an ivory-tower
+amateur guessing at stock prices.
+
+9
+00:00:25,960 --> 00:00:29,720
+He'd run Britain's Royal Mint since
+1699, earning around £2,000 a year,
+
+10
+00:00:30,060 --> 00:00:32,380
+a massive raise over his
+old Cambridge stipend.
+
+11
+00:00:32,640 --> 00:00:34,060
+He fixed the gold guinea's official value,
+
+12
+00:00:34,560 --> 00:00:38,500
+hunted coin counterfeiters across London,
+and actively traded London shares for
+
+13
+00:00:38,520 --> 00:00:39,260
+years.
+
+14
+00:00:39,280 --> 00:00:43,620
+Entering the boom, his personal portfolio
+already stood near £32,000 across stock
+
+15
+00:00:43,640 --> 00:00:44,640
+and government debt.
+
+16
+00:00:44,800 --> 00:00:48,160
+Better yet, he didn't miss the warning
+signs when mania broke out that spring.
+
+17
+00:00:48,480 --> 00:00:50,960
+Newton spotted the frenzy early,
+took his money off the table,
+
+18
+00:00:50,980 --> 00:00:53,800
+and locked in a huge gain while
+London was still celebrating.
+
+19
+00:00:53,820 --> 00:00:56,100
+You'd think the story ends
+there with a victory lap.
+
+20
+00:00:56,120 --> 00:01:00,320
+Instead, a brutal psychological trap
+pulled him right back into the fire just weeks
+
+21
+00:01:00,340 --> 00:01:01,100
+later.
+
+22
+00:01:01,120 --> 00:01:04,140
+Before you can understand why Britain's
+sharpest financial official reversed his
+
+23
+00:01:04,160 --> 00:01:08,200
+smartest trade, you have to inspect the
+bizarre debt engine powering the South Sea
+
+24
+00:01:08,220 --> 00:01:08,500
+Company.
+
+25
+00:01:08,520 --> 00:01:11,560
+Because the bubble wasn't driven by
+lucky ships sailing across an ocean.
+
+26
+00:01:11,940 --> 00:01:13,560
+It was engineered right inside Parliament.
+
+27
+00:01:15,367 --> 00:01:18,547
+Start with the fiscal crisis
+squeezing London at the end of 1719.
+
+28
+00:01:18,867 --> 00:01:23,467
+Years of European war left Britain buried
+under roughly £50 million in long-term
+
+29
+00:01:23,487 --> 00:01:24,327
+national debt.
+
+30
+00:01:24,347 --> 00:01:27,967
+Meanwhile, the government's entire
+peacetime budget sat under £5 million a year.
+
+31
+00:01:28,467 --> 00:01:30,427
+Ministers desperately needed
+to slash interest payments,
+
+32
+00:01:30,667 --> 00:01:32,947
+but raising taxes risked
+an immediate public revolt.
+
+33
+00:01:33,467 --> 00:01:35,167
+So Parliament turned to
+the South Sea Company.
+
+34
+00:01:35,547 --> 00:01:38,407
+On paper, it held a royal monopoly
+over British trade with South America.
+
+35
+00:01:39,007 --> 00:01:42,007
+In reality, its actual merchant
+shipping brought in tiny profits,
+
+36
+00:01:42,467 --> 00:01:44,627
+yet investors barely cared
+about ships or cargo holds.
+
+37
+00:01:44,647 --> 00:01:48,227
+They chased the stock because directors
+pitched ministers a bold financial swap
+
+38
+00:01:48,247 --> 00:01:48,947
+instead.
+
+39
+00:01:48,967 --> 00:01:52,037
+Under the South Sea Act in April, the
+company won permission to convert £31.5
+
+40
+00:01:52,057 --> 00:01:55,447
+million of expensive government
+debt into its own shares.
+
+41
+00:01:55,467 --> 00:01:58,807
+Bondholders surrendered fixed government
+bonds in exchange for rising stock.
+
+42
+00:01:59,207 --> 00:02:03,687
+Speculation had already lit up Exchange
+Alley, so shares jumped from £128 in January
+
+43
+00:02:03,707 --> 00:02:06,027
+to around £350 by late April.
+
+44
+00:02:06,467 --> 00:02:08,687
+Now watch what Newton actually
+did on the transfer books.
+
+45
+00:02:09,087 --> 00:02:11,547
+Popular internet charts claim he
+doubled a tiny stake and panicked,
+
+46
+00:02:11,567 --> 00:02:14,967
+yet audited Bank of England transfer
+ledgers tell a far sharper story.
+
+47
+00:02:15,567 --> 00:02:18,767
+Between April and May, Newton sold
+the bulk of his holdings near £350,
+
+48
+00:02:18,927 --> 00:02:23,527
+booked over £20,000 in profit, and
+parked £26,000 safely in Bank of England
+
+49
+00:02:23,547 --> 00:02:23,887
+annuities.
+
+50
+00:02:23,907 --> 00:02:26,067
+He'd played the opening
+act like a seasoned pro.
+
+51
+00:02:26,647 --> 00:02:28,967
+Then the stock kept climbing without him.
+
+52
+00:02:30,467 --> 00:02:34,367
+Why didn't South Sea stock stall once
+sensible investors like Newton walked away?
+
+53
+00:02:34,747 --> 00:02:38,147
+Look closely at one lethal omission
+inside Parliament's legislation.
+
+54
+00:02:38,667 --> 00:02:42,687
+Lawmakers refused to fix how many shares
+debtholders would receive for each pound of
+
+55
+00:02:42,707 --> 00:02:46,527
+government debt, so that missing clause
+turned the company into a self-feeding price
+
+56
+00:02:46,547 --> 00:02:47,307
+rocket.
+
+57
+00:02:47,327 --> 00:02:49,327
+Here's the arithmetic you'd
+notice right away on a scratchpad.
+
+58
+00:02:49,667 --> 00:02:53,567
+Every time South Sea stock rose, the
+company needed fewer shares to buy out the same
+
+59
+00:02:53,587 --> 00:02:54,607
+pile of public debt.
+
+60
+00:02:54,927 --> 00:02:58,527
+All the authorized shares left over became
+pure surplus equity that directors could
+
+61
+00:02:58,547 --> 00:02:59,507
+sell straight to the public.
+
+62
+00:02:59,527 --> 00:03:04,547
+At £300 a share, that loophole left
+£63 million in surplus market value
+
+63
+00:03:04,567 --> 00:03:05,567
+on the table.
+
+64
+00:03:05,807 --> 00:03:09,887
+Higher prices didn't slow buyers down;
+instead, higher prices created more profit to
+
+65
+00:03:09,907 --> 00:03:11,347
+justify even higher prices.
+
+66
+00:03:11,787 --> 00:03:14,167
+Directors poured jet fuel onto
+that loop with cheap leverage.
+
+67
+00:03:14,647 --> 00:03:15,707
+Across four public subscriptions,
+
+68
+00:03:16,187 --> 00:03:20,347
+buyers only had to put 10% to 20% cash
+down upfront and pay the rest in future
+
+69
+00:03:20,367 --> 00:03:21,367
+installments.
+
+70
+00:03:21,387 --> 00:03:24,367
+You didn't need a fortune to chase the
+rally, so ordinary clerks and aristocrats
+
+71
+00:03:24,387 --> 00:03:26,867
+piled into Exchange Alley side by side.
+
+72
+00:03:26,887 --> 00:03:29,227
+Better yet, the company started
+acting like its own margin lender.
+
+73
+00:03:29,847 --> 00:03:34,007
+South Sea lent over £11 million of company
+cash to buyers using its inflated shares
+
+74
+00:03:34,027 --> 00:03:37,187
+as collateral, while promising
+annual dividends up to 50%.
+
+75
+00:03:37,207 --> 00:03:39,487
+Even Britain's political
+class bought straight in,
+
+76
+00:03:39,507 --> 00:03:44,487
+as 578 members of Parliament subscribed
+for shares and off-books stock greased
+
+77
+00:03:44,507 --> 00:03:45,507
+senior ministers.
+
+78
+00:03:46,800 --> 00:03:48,800
+Put yourself in Newton's
+shoes during early June.
+
+79
+00:03:49,160 --> 00:03:52,560
+You're sitting safely in low-yield
+bank bonds after selling near £350.
+
+80
+00:03:52,900 --> 00:03:56,400
+Yet every coffeehouse across London is
+buzzing about neighbors who ignored your
+
+81
+00:03:56,420 --> 00:03:58,480
+caution and doubled their money again.
+
+82
+00:03:58,800 --> 00:04:03,120
+Within weeks of Newton's disciplined exit,
+South Sea stock tore straight past £700.
+
+83
+00:04:03,440 --> 00:04:07,000
+Watching others get rich on a trade
+you already quit breaks almost anyone's
+
+84
+00:04:07,020 --> 00:04:07,800
+discipline.
+
+85
+00:04:07,820 --> 00:04:11,860
+So in mid-June, Newton liquidated his safe
+Bank annuities in a single day and bought
+
+86
+00:04:11,880 --> 00:04:15,540
+right back in near £700, paying
+roughly double his own exit price.
+
+87
+00:04:15,560 --> 00:04:20,460
+Days later, shares peaked at £1,050 just
+as the company shut its transfer books for
+
+88
+00:04:20,480 --> 00:04:21,380
+the rest of summer.
+
+89
+00:04:21,400 --> 00:04:22,980
+While prices hovered near
+the top in late July,
+
+90
+00:04:23,440 --> 00:04:25,560
+he converted government
+long annuities into stock,
+
+91
+00:04:25,940 --> 00:04:28,500
+then joined a late-August
+subscription on installment terms.
+
+92
+00:04:28,860 --> 00:04:32,300
+Most people assume Parliament stepped in
+with the Bubble Act that June to stop the
+
+93
+00:04:32,320 --> 00:04:33,320
+South Sea frenzy.
+
+94
+00:04:33,420 --> 00:04:35,680
+However, the historical truth
+runs completely backward.
+
+95
+00:04:35,700 --> 00:04:39,400
+South Sea insiders actually lobbied
+for that law and carved out an explicit
+
+96
+00:04:39,420 --> 00:04:40,500
+exemption for themselves,
+
+97
+00:04:41,100 --> 00:04:44,740
+because they wanted to outlaw copycat
+joint-stock startups draining cash away from
+
+98
+00:04:44,760 --> 00:04:45,760
+their own share sales.
+
+99
+00:04:46,020 --> 00:04:48,000
+That power play backfired
+catastrophically.
+
+100
+00:04:48,420 --> 00:04:51,740
+In mid-August, directors pushed legal
+writs against four rival firms to choke off
+
+101
+00:04:51,760 --> 00:04:52,660
+competition.
+
+102
+00:04:52,680 --> 00:04:54,580
+Rival stocks plunged 30% within a week.
+
+103
+00:04:54,860 --> 00:04:58,420
+Yet leveraged London traders owned both
+those rivals and South Sea on margin,
+
+104
+00:04:58,960 --> 00:05:01,860
+so forced selling instantly spilled
+straight back into South Sea itself.
+
+105
+00:05:03,433 --> 00:05:07,013
+Once margin calls started firing, the
+reflexive machine reversed at terrifying
+
+106
+00:05:07,033 --> 00:05:07,893
+speed.
+
+107
+00:05:07,913 --> 00:05:11,293
+Cash dried up across London and Amsterdam
+at the same time Paris suffered its own
+
+108
+00:05:11,313 --> 00:05:12,193
+stock bust.
+
+109
+00:05:12,213 --> 00:05:14,333
+In late September, the
+company's own financial house,
+
+110
+00:05:14,533 --> 00:05:18,133
+Sword Blade Bank, stopped paying
+depositors because the Bank of England refused a
+
+111
+00:05:18,153 --> 00:05:18,953
+rescue.
+
+112
+00:05:18,973 --> 00:05:19,973
+Credit vanished overnight.
+
+113
+00:05:20,473 --> 00:05:23,953
+Inside Exchange Alley, every lever that
+pushed prices skyward now shoved them off a
+
+114
+00:05:23,973 --> 00:05:24,733
+cliff.
+
+115
+00:05:24,753 --> 00:05:26,533
+Buyers couldn't meet installment
+calls on their subscriptions,
+
+116
+00:05:26,933 --> 00:05:29,213
+so lenders dumped stock
+collateral into an empty market.
+
+117
+00:05:29,533 --> 00:05:34,353
+By December, South Sea shares crashed
+88% from their summer peak down to £124.
+
+118
+00:05:34,913 --> 00:05:39,253
+Yet through the entire collapse, transfer
+ledgers show Newton made zero sales after
+
+119
+00:05:39,273 --> 00:05:40,013
+mid-June.
+
+120
+00:05:40,033 --> 00:05:43,473
+Now check the real bill audited from Bank
+of England transfer books and published by
+
+121
+00:05:43,493 --> 00:05:44,493
+the Royal Society.
+
+122
+00:05:44,793 --> 00:05:48,453
+Newton's direct holdings dropped by
+roughly £11,000 compared with his starting
+
+123
+00:05:48,473 --> 00:05:49,193
+wealth.
+
+124
+00:05:49,213 --> 00:05:52,533
+However, once you count his forfeited
+spring profit and locked annuity swaps,
+
+125
+00:05:53,053 --> 00:05:55,853
+total damage lands right near the
+£20,000 his family remembered.
+
+126
+00:05:56,393 --> 00:06:00,233
+In basic modern retail prices,
+that equals roughly £3.06 million.
+
+127
+00:06:00,253 --> 00:06:02,553
+Here is the sharpest irony
+on the entire ledger.
+
+128
+00:06:02,973 --> 00:06:05,013
+You'd think Newton failed
+because he held a doomed stock.
+
+129
+00:06:05,473 --> 00:06:08,913
+Yet if he'd simply locked his shares in
+a drawer and ignored 1720 completely,
+
+130
+00:06:09,253 --> 00:06:12,573
+untouched stock still finished up to
+50% higher over the next few years.
+
+131
+00:06:14,133 --> 00:06:16,753
+Did everyone in London get
+steamrolled by the same mania?
+
+132
+00:06:17,193 --> 00:06:18,193
+Not even close.
+
+133
+00:06:18,253 --> 00:06:21,313
+Look at the private ledgers of Hoare's
+Bank, audited by economic historians.
+
+134
+00:06:21,873 --> 00:06:24,433
+Its partners knew South Sea
+shares were wildly overpriced,
+
+135
+00:06:24,613 --> 00:06:26,313
+yet they didn't sit out or buy blindly.
+
+136
+00:06:26,733 --> 00:06:31,013
+Across 54 calculated trades, they watched
+credit conditions like hawks and sold out
+
+137
+00:06:31,033 --> 00:06:35,533
+in early September, clearing
+£19,355 on South Sea and over
+
+138
+00:06:35,553 --> 00:06:37,373
+£28,000 in total profit.
+
+139
+00:06:37,733 --> 00:06:41,193
+An elderly bookseller named Thomas Guy
+beat the peak with even colder discipline.
+
+140
+00:06:41,613 --> 00:06:44,133
+Between April and June,
+
+141
+00:06:44,153 --> 00:06:46,113
+Guy steadily unloaded his massive stake
+as prices rose and locked in roughly
+
+142
+00:06:46,133 --> 00:06:48,613
+£175,000 in profit.
+
+143
+00:06:48,933 --> 00:06:51,133
+Unlike Newton, he never chased
+the final vertical spike.
+
+144
+00:06:51,473 --> 00:06:54,933
+Instead, he used over £200,000 to
+endow Guy's Hospital in London,
+
+145
+00:06:55,193 --> 00:06:56,393
+which still treats patients today.
+
+146
+00:06:56,673 --> 00:06:59,593
+Even Newton's aftermath gets
+exaggerated by viral retellings.
+
+147
+00:06:59,813 --> 00:07:01,273
+He didn't die penniless in a gutter.
+
+148
+00:07:01,553 --> 00:07:04,733
+He still collected his Royal Mint pay,
+shifted half his remaining stake into safer
+
+149
+00:07:04,753 --> 00:07:08,414
+Bank of England shares, and died in
+1727 with a personal estate worth
+
+150
+00:07:08,434 --> 00:07:10,553
+£30,333.
+
+151
+00:07:10,913 --> 00:07:12,753
+You'd still call him
+wealthy, just badly scarred.
+
+152
+00:07:12,773 --> 00:07:15,153
+Even his most famous quote
+got polished after his death.
+
+153
+00:07:15,493 --> 00:07:18,173
+You've probably read that he could
+calculate the motions of the heavenly bodies,
+
+154
+00:07:18,313 --> 00:07:19,613
+yet not the madness of people.
+
+155
+00:07:20,073 --> 00:07:21,913
+The earliest surviving
+notebook tells a drier story.
+
+156
+00:07:21,933 --> 00:07:25,573
+Asked mid-boom if the stock would keep
+rising, Newton simply said he couldn't
+
+157
+00:07:25,593 --> 00:07:27,013
+calculate the madness of the people.
+
+158
+00:07:28,566 --> 00:07:32,166
+Four years after the crash, Newton
+admitted in a private letter that South Sea left
+
+159
+00:07:32,186 --> 00:07:35,166
+his pockets empty and his mind
+sick of dealing in markets.
+
+160
+00:07:35,706 --> 00:07:38,046
+His ledger proves an uncomfortable
+rule about market manias.
+
+161
+00:07:38,366 --> 00:07:41,286
+Raw intelligence can spot an
+overpriced asset in April,
+
+162
+00:07:41,846 --> 00:07:45,086
+yet intelligence doesn't protect you from
+the pain of watching your neighbors get
+
+163
+00:07:45,106 --> 00:07:46,106
+rich in June.
+
+164
+00:07:46,466 --> 00:07:47,866
+Notice the exact two
+traps that caught him.
+
+165
+00:07:48,186 --> 00:07:50,166
+First came peer regret
+after a smart early exit.
+
+166
+00:07:50,846 --> 00:07:54,446
+Second came illiquidity: converting steady
+annuities and signing onto installment
+
+167
+00:07:54,466 --> 00:07:58,506
+shares locked his capital inside a burning
+room right before the doors jammed.
+
+168
+00:07:58,526 --> 00:08:00,866
+Hoare's Bank stayed liquid
+and walked out rich,
+
+169
+00:08:01,086 --> 00:08:03,526
+whereas Newton scaled up right
+when credit turned brittle.
+
+170
+00:08:03,846 --> 00:08:06,726
+Strip away the powdered wigs, oak
+desks, and parchment certificates,
+
+171
+00:08:07,086 --> 00:08:09,386
+and the South Sea collapse
+looks eerily familiar today.
+
+172
+00:08:09,726 --> 00:08:12,226
+Whenever a company lends
+against its own surging shares,
+
+173
+00:08:12,526 --> 00:08:15,766
+sells leverage on tiny deposits, and
+turns political insiders into loud
+
+174
+00:08:15,786 --> 00:08:18,926
+cheerleaders, prices can detach
+from real cash flows for months.
+
+175
+00:08:19,346 --> 00:08:23,886
+Until one sudden liquidity squeeze snaps
+the entire chain backward and exposes who
+
+176
+00:08:23,906 --> 00:08:24,766
+stayed liquid.
+
+177
+00:08:24,786 --> 00:08:28,406
+Once you see how a single emotional
+blind spot outsmarted Britain's sharpest
+
+178
+00:08:28,426 --> 00:08:31,646
+mathematician, an even stranger
+modern riddle jumps off the ledger.
+
+179
+00:08:32,046 --> 00:08:35,306
+How do today's biggest subscription giants
+deliberately engineer that exact gap
+
+180
+00:08:35,326 --> 00:08:39,486
+between human optimism and actual behavior
+to mint massive recurring margins year
+
+181
+00:08:39,506 --> 00:08:40,346
+after year?
+
+182
+00:08:40,366 --> 00:08:43,106
+That full forensic breakdown is
+waiting right here on your screen.
