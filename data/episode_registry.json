@@ -4079,7 +4079,128 @@
         "archiveSha256": "904285958bd9e27dee6c7fc181be6ce1e8fc84745f1f0bf3d014d88675de897b",
         "archivedUtc": "2026-12-30T07:50:32Z"
       }
+    },
+    {
+      "id": "ep34",
+      "status": "completed",
+      "title": "The Math That Killed the $12 Buffet",
+      "evidenceTrack": "Track 2",
+      "primaryFiling": "BLS CPI CUSR0000SEFV / FRED Ground Beef APU0000703112 / BLS NAICS 722 + NRA Jul 2026 + Buffets Inc. SEC Form S-4 & FY08 10-K + QSR/NRN/Casino.org + 6 Non-Retracted Economics Papers",
+      "pillar": "Everyday Paradox",
+      "ticker": null,
+      "thumbnailFile": "Ep34_Thumb_A.png",
+      "openingArchetype": "PhysicalObjectTearDown",
+      "thumbnailArchetype": "TactilePhysicalMetaphor",
+      "bgPalette": "OBSIDIAN",
+      "layoutGeometry": "Diagonal Close-Up",
+      "bgmActs": [
+        "bgm_nbe_market_a.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "52888850428",
+      "distinctiveEntities": [
+        "Golden Corral",
+        "Old Country Buffet",
+        "Buffets Incorporated",
+        "Souplantation",
+        "Sweet Tomatoes",
+        "Cicis Pizza",
+        "MGM Grand",
+        "Caesars",
+        "Rothschild & Stiglitz"
+      ],
+      "durationSec16x9": 387.61,
+      "verticalPack": {
+        "files": [
+          "Ep34_Short1_9x16.mp4",
+          "Ep34_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          46.61,
+          44.31
+        ],
+        "metrics": {
+          "lufs": [
+            -14.6,
+            -14.5
+          ],
+          "truePeak": [
+            -4.4,
+            -4.3
+          ],
+          "brollCoverageAvg": 47.4
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "rounds": 1,
+          "verdict": "PASS",
+          "score": 92,
+          "winner": "OptA (OBSIDIAN / Diagonal Close-Up / Top Massive Solid Banner / PLATE LOSS)",
+          "minDeltaE": 24.32
+        },
+        "gateS": {
+          "rounds": 2,
+          "verdict": "PASS",
+          "score": 93,
+          "puckTargetedResynths": 1,
+          "wpmRange16x9": "189.7-191.7",
+          "wpmRangeShorts": "179.5-179.6"
+        },
+        "gateB": {
+          "rounds": 2,
+          "verdict": "PASS",
+          "score": 94,
+          "rndVerdict": "PROMOTE",
+          "promotedComponent": "FlatFeeAdverseSelectionBoard.tsx"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.5,
+        "truePeak16x9": -4.0,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 28.5,
+        "dioramaLumaMin": 233.74
+      },
+      "innovationBet": {
+        "boardComponent": "FlatFeeAdverseSelectionBoard.tsx",
+        "dioramaComponent": "BuffetSteamTableDiorama.tsx",
+        "rndVerdict": "PROMOTE",
+        "promotedTo": "src/components/nbe/FlatFeeAdverseSelectionBoard.tsx",
+        "gateBScore": 94
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.4",
+        "startedUtc": "2026-12-31T01:19:05Z",
+        "dispatchedUtc": "2026-12-31T02:46:49Z",
+        "completedUtc": "2026-12-31T02:59:45Z",
+        "totalCycleMinutes": 100.7,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 100.7,
+        "preProdMinutes": 87.7,
+        "cloudRenderMinutes": 11.1,
+        "proofQaMinutes": 1.4,
+        "deltaVsPrevMinutes": -7.1,
+        "tempoMedianPct": null,
+        "lufs": -14.5,
+        "truePeak": -4.0,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 1.5,
+          "sec_research": 8.7,
+          "script_vo": 31.0,
+          "tsx": 11.8,
+          "stills_qa": 34.8,
+          "qa_handoff": 1.4,
+          "cloudRender": 11.1
+        },
+        "topBottleneck": "stills_qa (34.8m incl. Ch05 3D window centering + Gate B R1 86->R2 94/100) & script_vo (31.0m incl. Gate S R1 75->R2 93/100 + 1 targeted ch01 25s Puck re-synth).",
+        "upgradeApplied": "Promoted FlatFeeAdverseSelectionBoard.tsx (Gate B R2 94/100 PROMOTE) pre-dispatch to src/components/nbe/ (+ 3 cutouts hoisted to public/media/nbe/); globally upgraded MarkerSplitBar solid value pills in MarkerCharts.tsx and StagedMarkerLineChart point-0 padding + #FF7A73 dark-ink contrast; shipped Gate A R1 (92/100), Gate S R2 (93/100), 16 screened daylight B-roll clips (24 MB, 0 foreign signs), and Bright Studio 3D BuffetSteamTableDiorama (luma 233.74-235.16)."
+      }
     }
   ],
-  "updatedUtc": "2026-12-30T07:49:38Z"
+  "updatedUtc": "2026-12-31T02:59:45Z"
 }

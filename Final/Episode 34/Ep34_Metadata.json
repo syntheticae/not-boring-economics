@@ -1,0 +1,132 @@
+{
+  "episode": "ep34",
+  "title": "The Math That Killed the $12 Buffet",
+  "pillar": "Everyday Paradox",
+  "evidenceTrack": "Track 2",
+  "ticker": null,
+  "thumbnailText": "PLATE LOSS",
+  "thumbnailFile": "Final/Episode 34/Ep34_Thumb_A.png",
+  "srtEnFile": "Final/Episode 34/Ep34_Master_16x9.en.srt",
+  "description": "A decade ago, Golden Corral ran national TV ads promising unlimited dinner for $11.99 while rival chains served dinner near $10. Today that same dinner plus a separate fountain drink clears $20 before tax or tip — yet America's biggest buffet chains still collapsed into bankruptcy. Inside the flat-fee cross-subsidy inversion between gyms and buffets, Rothschild & Stiglitz's adverse-selection death spiral, BLS beef/egg/wage inflation, SEC Form S-4 buffet food-cost filings, Finnish & Norwegian buffet waste audits, and how survivors rewrote the equation with 90% margin fountain drinks, $87.99 Vegas rooms, and tableside pacing.\n\nDisclaimer: Educational economic and primary-source analysis only — never financial, tax, or investment advice.\n\nChapters:\n0:00 Why Raising the $12 Buffet Ticket Still Broke the Chains\n0:51 Why Flat-Fee Pricing Works for Gyms and Breaks Buffets\n1:44 Inside the Adverse-Selection Buffet Death Spiral\n2:41 Beef, Eggs, and Wages: The Triple Cost Shock\n3:36 The Steam-Table Abundance Penalty and Floor Engineering\n4:28 How America's Biggest Buffet Chains Collapsed\n5:26 How Surviving Buffets Rewrite the Flat-Fee Equation\n\nPrimary Sources:\n- BLS CPI Nov '26: https://www.bls.gov/news.release/cpi.nr0.htm\n- FRED Beef (`APU0000703112`): https://fred.stlouisfed.org/series/APU0000703112\n- BLS NAICS 722: https://www.bls.gov/iag/tgs/iag722.htm\n- NRA Profits (Jul '26): https://www.restaurant.org/research-and-media/research/restaurant-economic-insights/analysis-commentary/elevated-costs-continue-to-pressure-restaurant-profitability/\n- Buffets SEC S-4: https://www.sec.gov/Archives/edgar/data/355622/000095012306015272/y27246sv4.htm\n- NRN Golden Corral: https://www.nrn.com/casual-dining/golden-corral-is-closing-more-restaurants-than-usual-this-year\n- QSR Souplantation: https://www.qsrmagazine.com/uncategorized/garden-fresh-restaurants-declares-chapter-7-bankruptcy/\n- Casino.org Vegas: https://www.casino.org/news/mgm-grand-to-close-buffet-leaving-vegas-strip-with-7/\n- Kallbekken & Saelen: https://doi.org/10.1016/j.econlet.2013.03.019\n- Silvennoinen et al.: https://projects.luke.fi/ravintolafoorumi/wp-content/uploads/sites/4/2019/09/Silvennoinen_WM_2019.pdf",
+  "tags": [
+    "Not Boring Economics",
+    "All You Can Eat Buffet",
+    "Buffet Economics",
+    "Golden Corral",
+    "Souplantation",
+    "Old Country Buffet",
+    "Las Vegas Buffets",
+    "Adverse Selection",
+    "Food Inflation",
+    "Restaurant Margins",
+    "Flat Fee Pricing",
+    "Microeconomics"
+  ],
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep34Short1Vertical",
+      "role": "standalone_short",
+      "title": "Why Raising Buffet Prices Breaks the Kitchen's Math",
+      "description": "Why raising a $12 buffet bill to $19 actually breaks the kitchen's math: higher flat tickets chase out light eaters first, concentrating heavier diners in an adverse-selection death spiral as ground beef surged 77% and Golden Corral shrank 30.4%. Educational economics analysis only."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep34Short2Vertical",
+      "role": "standalone_short",
+      "title": "Why Buffets Shrink Your Plate and Charge $3.99 for Soda",
+      "description": "Why buffets shrink your plate by 3 centimeters (cutting waste 19.5% across 52 hotels) and charge up to $3.99 for separate fountain soda (~90% gross margin): a Finnish audit found 17.5% of prepared buffet food gets wasted straight off the serving line. Educational economics analysis only."
+    }
+  ],
+  "openingArchetype": "PhysicalObjectTearDown",
+  "thumbnailArchetype": "TactilePhysicalMetaphor",
+  "bgPalette": "OBSIDIAN",
+  "layoutGeometry": "Diagonal Close-Up",
+  "bgmActs": [
+    "bgm_nbe_market_a.mp3"
+  ],
+  "durationSec": 387.61,
+  "gateReviews": {
+    "gateA": {
+      "rounds": 1,
+      "verdict": "PASS",
+      "score": 92,
+      "winner": "OptA (OBSIDIAN / Diagonal Close-Up / Top Massive Solid Banner / PLATE LOSS)",
+      "minDeltaE": 24.32
+    },
+    "gateS": {
+      "rounds": 2,
+      "verdict": "PASS",
+      "score": 93,
+      "puckTargetedResynths": 1,
+      "wpmRange16x9": "189.7-191.7",
+      "wpmRangeShorts": "179.5-179.6"
+    },
+    "gateB": {
+      "rounds": 2,
+      "verdict": "PASS",
+      "score": 94,
+      "rndVerdict": "PROMOTE",
+      "promotedComponent": "FlatFeeAdverseSelectionBoard.tsx"
+    }
+  },
+  "cloudRunId": "52888850428",
+  "outputs": {
+    "master16x9": {
+      "file": "Ep34_Master_16x9.mp4",
+      "durationSec": 387.61,
+      "sizeMiB": 376.52,
+      "lufs": -14.5,
+      "truePeak": -4.0,
+      "bgmActCount": 1,
+      "sha256": "40e111123624196b174f656b102989a0535fb55452a07ed33754060c2c4a0635"
+    },
+    "verticals": [
+      {
+        "file": "Ep34_Short1_9x16.mp4",
+        "durationSec": 46.61,
+        "sizeMiB": 33.44,
+        "lufs": -14.6,
+        "truePeak": -4.4,
+        "sha256": "8153c5d9e989c4b0ca129a7c1cc0dff85df21bd4a039b2d784aa4f5207c7da6d"
+      },
+      {
+        "file": "Ep34_Short2_9x16.mp4",
+        "durationSec": 44.31,
+        "sizeMiB": 29.49,
+        "lufs": -14.5,
+        "truePeak": -4.3,
+        "sha256": "b9af12302ab4c20e62a48d146c58da033a68bc19435c46f232280d12e3f18c9e"
+      }
+    ]
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v5.4",
+    "startedUtc": "2026-12-31T01:19:05Z",
+    "dispatchedUtc": "2026-12-31T02:46:49Z",
+    "completedUtc": "2026-12-31T02:59:45Z",
+    "totalCycleMinutes": 100.7,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 100.7,
+    "preProdMinutes": 87.7,
+    "cloudRenderMinutes": 11.1,
+    "proofQaMinutes": 1.4,
+    "deltaVsPrevMinutes": -7.1,
+    "tempoMedianPct": null,
+    "lufs": -14.5,
+    "truePeak": -4.0,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 1.5,
+      "sec_research": 8.7,
+      "script_vo": 31.0,
+      "tsx": 11.8,
+      "stills_qa": 34.8,
+      "qa_handoff": 1.4,
+      "cloudRender": 11.1
+    },
+    "topBottleneck": "stills_qa (34.8m incl. Ch05 3D window centering + Gate B R1 86->R2 94/100) & script_vo (31.0m incl. Gate S R1 75->R2 93/100 + 1 targeted ch01 25s Puck re-synth).",
+    "upgradeApplied": "Promoted FlatFeeAdverseSelectionBoard.tsx (Gate B R2 94/100 PROMOTE) pre-dispatch to src/components/nbe/ (+ 3 cutouts hoisted to public/media/nbe/); globally upgraded MarkerSplitBar solid value pills in MarkerCharts.tsx and StagedMarkerLineChart point-0 padding + #FF7A73 dark-ink contrast; shipped Gate A R1 (92/100), Gate S R2 (93/100), 16 screened daylight B-roll clips (24 MB, 0 foreign signs), and Bright Studio 3D BuffetSteamTableDiorama (luma 233.74-235.16)."
+  }
+}
