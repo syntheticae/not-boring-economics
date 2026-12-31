@@ -162,6 +162,20 @@ test("EditorialTextReveal, MarkerCharts auto-dark/auto-fit, and EpisodeEditorial
   assert.ok(helpersSrc.includes("createChapterHelpers") && helpersSrc.includes("createVerticalHelpers"), "src/lib/episodeHelpers.ts must export chapter/vertical helper factories");
 });
 
+test("NBE v5.5 mobile legibility floors eliminate sub-15px micro-text across shared editorial charts and kits", () => {
+  for (const fname of ["MarkerCharts.tsx", "MarkerChart.tsx", "EpisodeEditorialKit.tsx"]) {
+    const src = fs.readFileSync(path.join(NBE_DIR, fname), "utf-8");
+    for (const m of src.matchAll(/fontSize\s*[:=]\s*\{?\s*(\d+)\b/g)) {
+      const sz = Number(m[1]);
+      assert.ok(sz >= 15, `${fname} contains sub-15px mobile fontSize=${sz} (${m[0]})`);
+    }
+  }
+  const chartsSrc = fs.readFileSync(path.join(NBE_DIR, "MarkerCharts.tsx"), "utf-8");
+  assert.ok(chartsSrc.includes("pillH = 32"), "MarkerFlowDiagram edge label pill must use upgraded pillH = 32");
+  const kitSrc = fs.readFileSync(path.join(NBE_DIR, "EpisodeEditorialKit.tsx"), "utf-8");
+  assert.ok(kitSrc.includes('padding: "8px 16px"'), "SourceBadge must use upgraded 16px typography padding");
+});
+
 test("DioramaEditorialLayer provides kinetic 3D editorial overlays with avoidRects and SwapChainDiorama integrates it cleanly", () => {
   const layerPath = path.join(NBE_DIR, "DioramaEditorialLayer.tsx");
   assert.ok(fs.existsSync(layerPath), "Missing src/components/nbe/DioramaEditorialLayer.tsx");
@@ -187,7 +201,10 @@ test("v5.4 rules, skills, and rolling evolution-log stay strictly within SSOT by
     [".agents/skills/nbe-pipeline/references/evolution-log.md", 32000],
   ];
   for (const [rel, maxB] of budgets) {
-    const size = fs.statSync(path.join(ROOT, rel)).size;
+    const size = Buffer.byteLength(
+      fs.readFileSync(path.join(ROOT, rel), "utf-8").replace(/\r\n/g, "\n"),
+      "utf-8",
+    );
     assert.ok(size <= maxB, `${rel} exceeded v5.4 byte budget: ${size} > ${maxB}`);
   }
   const syncSrc = fs.readFileSync(path.join(ROOT, "scripts", "sync-sheet-episode.js"), "utf-8");

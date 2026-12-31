@@ -132,7 +132,7 @@ export const MarkerChart: React.FC<MarkerChartProps> = ({
         <EditorialSubtitleReveal
           text={subtitle}
           startFrame={startFrame < 0 ? startFrame : startFrame + 6}
-          fontSize={16}
+          fontSize={20}
           color={mutedCol}
           animate={animateHeader}
           style={{ marginTop: 8 }}
@@ -202,7 +202,7 @@ export const MarkerChart: React.FC<MarkerChartProps> = ({
                 y={labelY}
                 textAnchor="middle"
                 fontFamily={NBE_FONTS.body}
-                fontSize={21}
+                fontSize={23}
                 fontWeight={datum.isRed ? 700 : 500}
                 fill={datum.isRed ? pal.accentText : subTextCol}
               >

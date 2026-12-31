@@ -206,7 +206,7 @@ export const SourceBadge: React.FC<SourceBadgeProps> = ({
         display: "inline-flex",
         alignItems: "center",
         gap: 10,
-        padding: "7px 15px",
+        padding: "8px 16px",
         backgroundColor: isDark ? "rgba(17,17,17,0.92)" : "rgba(253,253,251,0.96)",
         border: `2px solid ${borderCol}`,
         boxShadow: "0 10px 22px rgba(17,17,17,0.16)",
@@ -216,7 +216,7 @@ export const SourceBadge: React.FC<SourceBadgeProps> = ({
       <span
         style={{
           fontFamily: NBE_FONTS.mono,
-          fontSize: 12,
+          fontSize: 16,
           fontWeight: 800,
           letterSpacing: 1.5,
           color: isDark ? "#FFFFFF" : NBE_COLORS.red,
@@ -230,7 +230,7 @@ export const SourceBadge: React.FC<SourceBadgeProps> = ({
       <span
         style={{
           fontFamily: NBE_FONTS.mono,
-          fontSize: 12,
+          fontSize: 16,
           fontWeight: 800,
           color: isDark ? "rgba(255,255,255,0.65)" : NBE_COLORS.red,
         }}
@@ -240,7 +240,7 @@ export const SourceBadge: React.FC<SourceBadgeProps> = ({
       <span
         style={{
           fontFamily: NBE_FONTS.mono,
-          fontSize: 12,
+          fontSize: 16,
           fontWeight: 600,
           color: isDark ? "#FFFFFF" : NBE_COLORS.ink,
           whiteSpace: "nowrap",
@@ -309,7 +309,7 @@ export const HeroMetricCard: React.FC<HeroMetricCardProps> = ({
       <div
         style={{
           fontFamily: NBE_FONTS.mono,
-          fontSize: 14,
+          fontSize: 17,
           fontWeight: 700,
           letterSpacing: 1.9,
           color: tagFg,
@@ -403,7 +403,7 @@ export const CutoutSpecimenStrip: React.FC<CutoutSpecimenStripProps> = ({
       <div
         style={{
           fontFamily: NBE_FONTS.mono,
-          fontSize: 12,
+          fontSize: 15,
           fontWeight: 800,
           letterSpacing: 1.5,
           color: NBE_COLORS.red,
@@ -414,7 +414,7 @@ export const CutoutSpecimenStrip: React.FC<CutoutSpecimenStripProps> = ({
       <div
         style={{
           fontFamily: NBE_FONTS.body,
-          fontSize: 16,
+          fontSize: 19,
           fontWeight: 700,
           color: NBE_COLORS.ink,
           lineHeight: 1.18,
@@ -496,7 +496,7 @@ export const LowerLedgerAnchor: React.FC<LowerLedgerAnchorProps> = ({
             <div
               style={{
                 fontFamily: NBE_FONTS.mono,
-                fontSize: 14,
+                fontSize: 17,
                 fontWeight: 800,
                 letterSpacing: 1.5,
                 color: isDark ? "rgba(250,250,247,0.88)" : NBE_COLORS.muted,
@@ -560,7 +560,7 @@ export const VerticalEvidenceStrip: React.FC<VerticalEvidenceStripProps> = ({
     <span
       style={{
         fontFamily: NBE_FONTS.mono,
-        fontSize: 15,
+        fontSize: 18,
         fontWeight: 800,
         letterSpacing: 1.6,
         color: "#FFFFFF",
@@ -571,7 +571,7 @@ export const VerticalEvidenceStrip: React.FC<VerticalEvidenceStripProps> = ({
     <span
       style={{
         fontFamily: NBE_FONTS.mono,
-        fontSize: 14,
+        fontSize: 17,
         fontWeight: 700,
         letterSpacing: 1.2,
         color: NBE_SURFACES.ink.accentText,

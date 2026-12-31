@@ -920,6 +920,17 @@ def lint_pre_still(ep: str, errors: list[str], warnings: list[str]) -> None:
                                     f"NBE v5.3 VO chapter tempo jump: {ch_wpms[idx - 1][0]} ({ch_wpms[idx - 1][1]:.1f}) -> "
                                     f"{ch_wpms[idx][0]} ({ch_wpms[idx][1]:.1f}) delta {jump:.1f} > 10.0 WPM"
                                 )
+                if ep_num >= 35:
+                    tl_chapters = tl_doc.get("chapters") or []
+                    total_dur = float(
+                        tl_doc.get("totalDurationSec")
+                        or sum(float(c.get("durationSec") or c.get("voDurationSec") or 0.0) for c in tl_chapters)
+                    )
+                    if total_dur > 0.0 and total_dur < 510.0:
+                        errors.append(
+                            f"NBE v5.5 mid-roll duration floor: {tl_path.name} total runtime {total_dur:.1f}s < 510.0s "
+                            f"(8m 30s floor protects YouTube's 8:00 mid-roll threshold; target 1600-1800w @ 192 WPM)"
+                        )
                 if ep_num >= 22 and tl_bgms:
                     prev_ep_id, prev_opener = _prev_completed_bgm_opener(ep_num)
                     curr_opener = Path(tl_bgms[0]).name.lower()

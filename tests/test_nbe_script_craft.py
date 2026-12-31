@@ -225,6 +225,65 @@ class TestNbeV51ScriptCraftAndTempo(unittest.TestCase):
         self.assertTrue(any("identical 2-word opener stem" in w for w in warns_ep21), warns_ep21)
         self.assertFalse(any("40-char mobile" in w for w in warns_ep21), warns_ep21)
 
+    def test_v55_midroll_word_floor_ch01_filler_closer_cliche_and_hookscore_fix(self) -> None:
+        chs, vts, titles = _make_clean_ep21_scripts()
+        # Inject banned Ch01 sentence-2 filler & Ch07 essay wrap cliché; fixture is also < 1550w
+        bad_chs = dict(chs)
+        bad_chs["ch01"] = (
+            "[[BEAT:hook]] If you pay $12 for an all-you-can-eat plate, why does the restaurant lose money? "
+            "Wait a second. Sounds backward, right? You eat twice as much while margins vanish."
+        )
+        bad_chs["ch07"] = (
+            "[[BEAT:verdict]] Next time you grab a buffet tray, you aren't really buying food at all. "
+            "Pure economic forensics, never financial advice."
+        )
+        errs_v55, _, rep_v55 = craft.audit_script_spec(
+            bad_chs, vts, titles, strict=True, v55_strict=True, min_hook_score=65
+        )
+        joined = "\n".join(errs_v55)
+        self.assertIn("< 1550 mid-roll floor", joined)
+        self.assertIn("banned AI reaction filler", joined)
+        self.assertIn("banned essay wrap cliché", joined)
+        self.assertTrue(rep_v55["ch01FillerHits"])
+        self.assertTrue(rep_v55["closerClicheHits"])
+
+        # Same script on v55_strict=False (historical EP01-EP34) stays warning-only for v5.5 rules
+        errs_old, warns_old, _ = craft.audit_script_spec(
+            bad_chs, vts, titles, strict=True, v55_strict=False, min_hook_score=65
+        )
+        self.assertFalse(any("< 1550 mid-roll floor" in e for e in errs_old), errs_old)
+        self.assertTrue(any("< 1550 mid-roll floor" in w for w in warns_old), warns_old)
+
+        # Pad clean chapters to >= 1,620 words with clean opener/closer -> passes v55_strict=True
+        pad_sentence = (
+            " Every morning you step up to the counter, so the ledger shifts steadily under your feet, "
+            "yet managers still chase steady traffic. Costs climb fast. Margins stay razor thin. "
+        )
+        padded_chs = {cid: txt + (pad_sentence * 8) for cid, txt in chs.items()}
+        # Vary short2 opener stem so unique stems pass too
+        clean_vts = dict(vts)
+        clean_vts["short2"] = clean_vts["short2"].replace("If you ban prices", "When you ban prices", 1)
+        errs_ok, _, rep_ok = craft.audit_script_spec(
+            padded_chs, clean_vts, titles, strict=True, v55_strict=True, min_hook_score=65, enforce_unique_short_stems=True
+        )
+        self.assertGreaterEqual(rep_ok["totalMasterWords"], 1600)
+        self.assertEqual(errs_ok, [], f"Expected >=1600w clean v5.5 script to pass, got: {errs_ok}")
+
+        # Verify hookscore.py gives zero curiosity boost for 'actually' and no double-dip on 'before'
+        import importlib.util
+
+        hs_spec = importlib.util.spec_from_file_location(
+            "nbe_hookscore", ROOT / ".agents" / "skills" / "nbe-yt-hooks" / "hookscore.py"
+        )
+        hs_mod = importlib.util.module_from_spec(hs_spec)
+        hs_spec.loader.exec_module(hs_mod)
+        base_line = "Your bank holds $500 of your cash at zero interest."
+        act_line = "Your bank actually holds $500 of your cash at zero interest."
+        self.assertEqual(hs_mod.curiosity(base_line), hs_mod.curiosity(act_line))
+        self.assertLess(hs_mod.specificity(act_line), hs_mod.specificity(base_line))
+        bef_line = "Your bank drains $500 from your cash before lunch."
+        self.assertEqual(hs_mod.curiosity(base_line), hs_mod.curiosity(bef_line))
+
 
 if __name__ == "__main__":
     unittest.main()

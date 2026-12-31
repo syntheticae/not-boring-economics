@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Not Boring Economics v5.4 — Deterministic Pre-TTS Script Craft & Anti-Slop Auditor.
+"""Not Boring Economics v5.5 — Deterministic Pre-TTS Script Craft & Anti-Slop Auditor.
 
 Runs BEFORE spending Gemini TTS quota (Gate S prerequisite, synced 100% with Gate S):
   1. Hook scoring via repo `.agents/skills/nbe-yt-hooks/hookscore.py` on Ch01, Short1, and Short2 (>= 65),
@@ -121,6 +121,16 @@ SHORT_PROMO_OUTRO_RE = re.compile(
 CLICHE_RE = re.compile(
     r"\b(?:every single|with zero warning|in one stroke|without lifting a finger|"
     r"vanish into thin air|slap on the wrist)\b",
+    re.I,
+)
+# NBE v5.5 anti-template opener filler & closing cliché guards (EP35+)
+CH01_FILLER_RE = re.compile(
+    r"(?:^|[.!?]\s+)(wait a second|sounds (?:backward|like free money|absurd|crazy)|"
+    r"look past the|think about that)\b",
+    re.I,
+)
+CLOSER_CLICHE_RE = re.compile(
+    r"\b(?:you aren't really|next time you|didn't die because[^.!?]{2,60}it died because)\b",
     re.I,
 )
 
@@ -560,6 +570,7 @@ def audit_script_spec(
     *,
     strict: bool = False,
     v54_strict: bool = False,
+    v55_strict: bool = False,
     min_hook_score: int = 65,
     hookscore_path: Path | None = None,
     episode_title: str = "",
@@ -568,11 +579,12 @@ def audit_script_spec(
     sources_text: str = "",
     overrides_by_unit: dict[str, dict[str, str]] | None = None,
 ) -> tuple[list[str], list[str], dict[str, Any]]:
-    """Run all NBE v5.4 deterministic script craft checks. Returns (errors, warnings, report)."""
+    """Run all NBE v5.5 deterministic script craft checks. Returns (errors, warnings, report)."""
     errors: list[str] = []
     warnings: list[str] = []
     bucket = errors if strict else warnings
     v54_bucket = errors if (strict and v54_strict) else warnings
+    v55_bucket = errors if (strict and v55_strict) else warnings
     titles = vertical_titles or {}
     ov_map = overrides_by_unit or {}
 
@@ -801,6 +813,44 @@ def audit_script_spec(
                 f"ScriptCraft: ch05 has {ch05_wc}w > 250w target (~78s @ 192 WPM) — keep 3D diorama chapter tight for fast cloud render"
             )
 
+    # 4b. NBE v5.5 mid-roll word floor (>= 1,550w @ 192 WPM -> >= 8m30s) & anti-template opener/closer guards
+    total_master_words = sum(len(t.split()) for t in chapters_clean.values())
+    if len(chapters_clean) >= 5:
+        if total_master_words < 1550:
+            v55_bucket.append(
+                f"ScriptCraft: total 16:9 spoken words {total_master_words} < 1550 mid-roll floor "
+                f"(NBE v5.5 requires >= 1550w @ 192 WPM to stay >= 8m30s; target 1600-1800w)"
+            )
+        elif total_master_words < 1600:
+            warnings.append(
+                f"ScriptCraft: total 16:9 spoken words {total_master_words} < 1600 sweet spot (target 1600-1800w)"
+            )
+        elif total_master_words > 2100:
+            warnings.append(
+                f"ScriptCraft: total 16:9 spoken words {total_master_words} > 2100 target (tighten toward 1600-1800w)"
+            )
+
+    ch01_filler_hits: list[str] = []
+    if ch01_id and chapters_clean.get(ch01_id):
+        ch01_head40 = " ".join(chapters_clean[ch01_id].split()[:40])
+        ch01_filler_hits = [m.group(1).strip() for m in CH01_FILLER_RE.finditer(ch01_head40)]
+        if ch01_filler_hits:
+            v55_bucket.append(
+                f"ScriptCraft: {ch01_id} opening 40w contains banned AI reaction filler(s) {ch01_filler_hits} "
+                f"(cut 'Wait a second.' / 'Sounds...' fillers — let the paradox speak directly)"
+            )
+
+    closer_cliche_hits: list[str] = []
+    if chapters_clean:
+        last_ch_id = "ch07" if "ch07" in chapters_clean else list(chapters_clean.keys())[-1]
+        closer_tail55 = " ".join(chapters_clean[last_ch_id].split()[-55:])
+        closer_cliche_hits = [m.group(0).strip() for m in CLOSER_CLICHE_RE.finditer(closer_tail55)]
+        if closer_cliche_hits:
+            v55_bucket.append(
+                f"ScriptCraft: {last_ch_id} closing 55w contains banned essay wrap cliché(s) {closer_cliche_hits} "
+                f"(replace with a 10-15s forward curiosity bridge to the End Screen)"
+            )
+
     # 5. Standalone Shorts breathability, number cap, pause tag, promo ban, loop seam & caption safety
     shorts_report: dict[str, Any] = {}
     for vid, raw_txt in verticals_raw.items():
@@ -951,6 +1001,10 @@ def audit_script_spec(
     report: dict[str, Any] = {
         "strict": strict,
         "v54Strict": v54_strict,
+        "v55Strict": v55_strict,
+        "totalMasterWords": total_master_words,
+        "ch01FillerHits": ch01_filler_hits,
+        "closerClicheHits": closer_cliche_hits,
         "hooks": hooks_report,
         "prevOpenerCheck": prev_opener_report,
         "openingNumbers": opening_nums,
@@ -1002,6 +1056,7 @@ def audit_nbe_episode(
     *,
     strict: bool = False,
     v54_strict: bool | None = None,
+    v55_strict: bool | None = None,
     min_hook_score: int = 65,
     root_dir: Path = ROOT_DIR,
 ) -> tuple[list[str], list[str], dict[str, Any]]:
@@ -1020,6 +1075,7 @@ def audit_nbe_episode(
     ep_m = re.match(r"ep(\d+)$", ep.strip().lower())
     ep_num = int(ep_m.group(1)) if ep_m else 0
     eff_v54 = (ep_num == 0 or ep_num >= 26) if v54_strict is None else bool(v54_strict)
+    eff_v55 = (ep_num >= 35) if v55_strict is None else bool(v55_strict)
 
     prev_opener = _load_prev_ch01_opener(ep_num, root_dir) if ep_num >= 2 else ""
     sources_path = root_dir / "data" / f"{ep}_sources.md"
@@ -1032,6 +1088,7 @@ def audit_nbe_episode(
         vt_titles,
         strict=strict,
         v54_strict=eff_v54,
+        v55_strict=eff_v55,
         min_hook_score=min_hook_score,
         hookscore_path=root_dir / ".agents" / "skills" / "nbe-yt-hooks" / "hookscore.py",
         episode_title=ep_title,
@@ -1045,10 +1102,11 @@ def audit_nbe_episode(
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="Not Boring Economics v5.4 Pre-TTS Script Craft Auditor")
-    ap.add_argument("--episode", required=True, help="Episode id, e.g. ep26")
+    ap = argparse.ArgumentParser(description="Not Boring Economics v5.5 Pre-TTS Script Craft Auditor")
+    ap.add_argument("--episode", required=True, help="Episode id, e.g. ep35")
     ap.add_argument("--strict", action="store_true", help="Fail with exit code 1 on craft violations")
     ap.add_argument("--v54-strict", action="store_true", help="Force v5.4 strict caps even on historical EP01-EP25")
+    ap.add_argument("--v55-strict", action="store_true", help="Force v5.5 strict caps even on historical EP01-EP34")
     ap.add_argument("--warn-only", action="store_true", help="Report all findings as warnings (exit 0)")
     ap.add_argument("--json", action="store_true", help="Emit JSON output (default format; kept for CLI compatibility)")
     ap.add_argument("--min-hook-score", type=int, default=65)
@@ -1059,11 +1117,13 @@ def main() -> None:
     ep_num = int(ep_m.group(1)) if ep_m else 0
     strict = bool(args.strict or (not args.warn_only and ep_num >= 21))
     v54_strict = True if args.v54_strict else None
+    v55_strict = True if args.v55_strict else None
 
     errs, warns, rep = audit_nbe_episode(
         ep,
         strict=strict,
         v54_strict=v54_strict,
+        v55_strict=v55_strict,
         min_hook_score=args.min_hook_score,
     )
     out = {

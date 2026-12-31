@@ -452,6 +452,63 @@ class TestNbeV5MusicAndLint(unittest.TestCase):
         finally:
             lint_mod.ROOT_DIR = orig_root
 
+    def test_v55_pre_still_enforces_510s_midroll_duration_floor_only_at_ep35_plus(self) -> None:
+        orig_root = lint_mod.ROOT_DIR
+        try:
+            with tempfile.TemporaryDirectory() as td:
+                tmp_root = Path(td)
+                (tmp_root / "data").mkdir(parents=True)
+                (tmp_root / "src" / "data").mkdir(parents=True)
+                for ep in ("ep34", "ep35"):
+                    ep_ch = tmp_root / "src" / "episodes" / ep / "chapters"
+                    ep_ch.mkdir(parents=True)
+                    (tmp_root / "public" / "media" / ep / "broll").mkdir(parents=True)
+                    (tmp_root / "public" / "media" / ep / "broll" / "broll_manifest.json").write_text('{"clips":[]}', encoding="utf-8")
+                    (ep_ch / f"{ep.capitalize()}Ch01.tsx").write_text(
+                        'export const brollDurationFrames = 300;\n'
+                        f'export const {ep.capitalize()}Ch01 = () => (\n'
+                        '  <>\n'
+                        f'    <CinemaAudioBedNBE voSrc="audio/{ep}/full/{ep}_ch01_vo.mp3" bgmSrc="audio/nbe_studio/bgm_nbe_market_a.mp3" bgmMode="master" totalFrames={{900}} bgmUnderVoVol={{0.28}} sfxCues={{[]}} />\n'
+                        '    <BrollStickerPopupNBE stickerSrc="a.png" label="X" />\n'
+                        '    <BrollRedMarkerSpotNBE x={10} y={10} width={80} height={80} />\n'
+                        '    <MarkerChart /><MarkerLineChart /><MarkerDonutChart />\n'
+                        '  </>\n'
+                        ');\n',
+                        encoding="utf-8",
+                    )
+                    (tmp_root / "src" / "data" / f"{ep}_timeline.json").write_text(json.dumps({
+                        "episode": ep,
+                        "bgmMode": "master",
+                        "totalDurationSec": 450.0,
+                        "chapters": [
+                            {"id": "ch01", "bgmSrc": "audio/nbe_studio/bgm_nbe_market_a.mp3", "durationSec": 450.0, "wpm": 192.0, "words": []},
+                        ],
+                    }), encoding="utf-8")
+
+                lint_mod.ROOT_DIR = tmp_root
+                errs34: list[str] = []
+                lint_mod.lint_pre_still("ep34", errs34, [])
+                self.assertFalse(any("mid-roll duration floor" in e for e in errs34), errs34)
+
+                errs35: list[str] = []
+                lint_mod.lint_pre_still("ep35", errs35, [])
+                self.assertTrue(any("mid-roll duration floor" in e for e in errs35), errs35)
+
+                # Expand EP35 runtime to 530s -> passes cleanly
+                (tmp_root / "src" / "data" / "ep35_timeline.json").write_text(json.dumps({
+                    "episode": "ep35",
+                    "bgmMode": "master",
+                    "totalDurationSec": 530.0,
+                    "chapters": [
+                        {"id": "ch01", "bgmSrc": "audio/nbe_studio/bgm_nbe_market_a.mp3", "durationSec": 530.0, "wpm": 192.0, "words": []},
+                    ],
+                }), encoding="utf-8")
+                errs35_ok: list[str] = []
+                lint_mod.lint_pre_still("ep35", errs35_ok, [])
+                self.assertEqual(errs35_ok, [], f"Expected 530s ep35 to pass, got: {errs35_ok}")
+        finally:
+            lint_mod.ROOT_DIR = orig_root
+
 
 if __name__ == "__main__":
     unittest.main()

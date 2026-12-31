@@ -82,10 +82,10 @@ const ChartHeader: React.FC<{
       <EditorialSubtitleReveal
         text={subtitle}
         startFrame={startFrame < 0 ? startFrame : startFrame + 6}
-        fontSize={15}
+        fontSize={20}
         color={mutedColor}
         animate={animate}
-        style={{ marginTop: 6 }}
+        style={{ marginTop: 8 }}
       />
     )}
   </>
@@ -235,7 +235,7 @@ export const MarkerLineChart: React.FC<MarkerLineChartProps> = ({
               strokeDasharray="8 8"
               opacity={0.72}
             />
-            <text x={cLeft - 12} y={toY(0) + 6} textAnchor="end" fontFamily={NBE_FONTS.mono} fontSize={16} fontWeight={700} fill={theme.muted}>
+            <text x={cLeft - 12} y={toY(0) + 6} textAnchor="end" fontFamily={NBE_FONTS.mono} fontSize={19} fontWeight={700} fill={theme.muted}>
               $0
             </text>
           </g>
@@ -284,7 +284,7 @@ export const MarkerLineChart: React.FC<MarkerLineChartProps> = ({
                         y={labelY}
                         textAnchor={steepDropLeft ? "start" : "middle"}
                         fontFamily={NBE_FONTS.mono}
-                        fontSize={20}
+                        fontSize={23}
                         fontWeight={700}
                         fill={textCol}
                         stroke={theme.haloBg}
@@ -323,7 +323,7 @@ export const MarkerLineChart: React.FC<MarkerLineChartProps> = ({
       </svg>
       <div style={{ position: "absolute", right: 28, top: 14, display: "flex", gap: 22 }}>
         {series.map((s, i) => (
-          <div key={i} style={{ display: "flex", alignItems: "center", gap: 8, fontFamily: NBE_FONTS.mono, fontSize: 16, fontWeight: 700, color: s.isRed ? theme.accentText : theme.text }}>
+          <div key={i} style={{ display: "flex", alignItems: "center", gap: 8, fontFamily: NBE_FONTS.mono, fontSize: 19, fontWeight: 700, color: s.isRed ? theme.accentText : theme.text }}>
             <span style={{ width: 20, height: 5, backgroundColor: s.isRed ? theme.accentStroke : theme.lineNeutral, display: "inline-block" }} />
             {s.name}
           </div>
@@ -899,7 +899,7 @@ export const MarkerFlowDiagram: React.FC<MarkerFlowDiagramProps> = ({
                 {b.node.label}
               </text>
               {b.node.sub && (
-                <text x={b.cx} y={b.cy + 26} textAnchor="middle" fontFamily={NBE_FONTS.mono} fontSize={layout === "horizontal" ? 14 : 16} fill={b.node.isRed && theme.isInk ? "rgba(255,255,255,0.92)" : theme.muted}>
+                <text x={b.cx} y={b.cy + 26} textAnchor="middle" fontFamily={NBE_FONTS.mono} fontSize={layout === "horizontal" ? 18 : 19} fill={b.node.isRed && theme.isInk ? "rgba(255,255,255,0.92)" : theme.muted}>
                   {b.node.sub}
                 </text>
               )}
@@ -924,8 +924,8 @@ export const MarkerFlowDiagram: React.FC<MarkerFlowDiagramProps> = ({
           if (!ed.edge.label || ep <= 0.45) return null;
           const strokeCol = ed.edge.isRed ? theme.accentStroke : theme.lineNeutral;
           const textCol = ed.edge.isRed ? theme.accentText : theme.text;
-          const pillW = Math.max(82, ed.edge.label.length * 9.0 + 20);
-          const pillH = 28;
+          const pillW = Math.max(92, ed.edge.label.length * 10.6 + 24);
+          const pillH = 32;
           return (
             <g key={`lbl-${ed.idx}`}>
               <rect
@@ -940,10 +940,10 @@ export const MarkerFlowDiagram: React.FC<MarkerFlowDiagramProps> = ({
               />
               <text
                 x={ed.lx}
-                y={ed.ly + 5}
+                y={ed.ly + 6}
                 textAnchor="middle"
                 fontFamily={NBE_FONTS.mono}
-                fontSize={14}
+                fontSize={17}
                 fontWeight={700}
                 fill={textCol}
               >
@@ -1016,7 +1016,7 @@ export const EditorialBarChart: React.FC<EditorialBarChartProps> = ({
   const padX = framed ? 32 : 8;
   const innerW = width - padX * 2;
   const maxChars = Math.max(...rows.map((r) => r.displayValue.length), 6);
-  const maxValFont = maxChars > 16 ? 20 : maxChars > 12 ? 24 : rows.some((r) => r.isRed) ? 30 : 25;
+  const maxValFont = maxChars > 16 ? 24 : maxChars > 12 ? 25 : rows.some((r) => r.isRed) ? 30 : 25;
   const labelColW = Math.min(
     Math.round(innerW * 0.34),
     Math.max(210, Math.ceil(maxChars * maxValFont * 0.64) + 24),
@@ -1106,7 +1106,7 @@ export const EditorialBarChart: React.FC<EditorialBarChartProps> = ({
           const draw = barDrawables[idx];
           const clipId = `nbe-ebar-${seed}-${idx}`;
           const accentText = row.isRed ? theme.accentText : theme.text;
-          const valFont = maxChars > 16 ? 20 : maxChars > 12 ? 24 : row.isRed ? 30 : 25;
+          const valFont = maxChars > 16 ? 24 : maxChars > 12 ? 25 : row.isRed ? 30 : 25;
 
           return (
             <div key={idx} style={{ display: "flex", flexDirection: "column", gap: 6 }}>
@@ -1114,7 +1114,7 @@ export const EditorialBarChart: React.FC<EditorialBarChartProps> = ({
                 <SyncedLabelWipe
                   text={row.label}
                   progress={labelP}
-                  fontSize={23}
+                  fontSize={25}
                   fontWeight={700}
                   color={accentText}
                 />
@@ -1122,7 +1122,7 @@ export const EditorialBarChart: React.FC<EditorialBarChartProps> = ({
                   <span
                     style={{
                       fontFamily: NBE_FONTS.mono,
-                      fontSize: 14,
+                      fontSize: 19,
                       color: theme.muted,
                       opacity: valOp,
                     }}

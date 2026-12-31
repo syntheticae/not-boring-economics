@@ -32,7 +32,7 @@ STAKE = re.compile(
     re.I,
 )
 CURIOSITY = re.compile(
-    r"\b(?:why|how|what|which|until|before|but|nobody|almost|except|reason|actually|"
+    r"\b(?:why|how|what|which|until|but|nobody|almost|except|reason|"
     r"yet|while|still|more than|without|even (?:though|when|if)|banned|illegal|refuses|tiny|half|"
     r"never|zero percent|interest-free)\b",
     re.I,
