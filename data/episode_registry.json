@@ -4944,7 +4944,128 @@
         "archiveSha256": "faf60f7b812c4b9f87960f9695ebe5d04842f3f0ed79bcc9db6061b7c18d4f5a",
         "archivedUtc": "2026-12-31T15:18:36Z"
       }
+    },
+    {
+      "id": "ep38",
+      "status": "completed",
+      "title": "Why Ferrari Caps Sales for 30% Margins",
+      "evidenceTrack": "Track 1",
+      "primaryFiling": "Ferrari N.V. FY2025 SEC Form 20-F (filed 2026-02-19) & Q3/9M 2026 Form 6-K (filed 2026-11-03); Toyota Motor FY2026 Form 20-F; Ford Motor FY2025 Form 10-K",
+      "pillar": "Company Forensics",
+      "ticker": "RACE",
+      "thumbnailFile": "Ep38_Thumb_A.png",
+      "openingArchetype": "CounterintuitiveNumberReveal",
+      "thumbnailArchetype": "TactilePhysicalMetaphor",
+      "bgPalette": "OBSIDIAN",
+      "layoutGeometry": "Diagonal Close-Up",
+      "bgmActs": [
+        "bgm_nbe_forensic_a.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "53058951836",
+      "distinctiveEntities": [
+        "Ferrari N.V. (RACE)",
+        "Toyota Motor (TM)",
+        "Ford Motor (F)",
+        "Porsche AG",
+        "Hermès",
+        "Maranello",
+        "Enzo Ferrari",
+        "Purosangue",
+        "Ferrari F80"
+      ],
+      "durationSec16x9": 528.71,
+      "verticalPack": {
+        "files": [
+          "Ep38_Short1_9x16.mp4",
+          "Ep38_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          39.51,
+          40.61
+        ],
+        "metrics": {
+          "lufs": [
+            -14.2,
+            -14.3
+          ],
+          "truePeak": [
+            -1.4,
+            -1.6
+          ],
+          "brollCoverageAvg": 35.2
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "rounds": 1,
+          "verdict": "PASS",
+          "score": 93,
+          "winner": "OptA R1 (OBSIDIAN / Diagonal Close-Up / Top Massive Solid Banner / SCARCITY MATH)",
+          "minDeltaE": 49.86
+        },
+        "gateS": {
+          "rounds": 2,
+          "verdict": "PASS",
+          "score": 95,
+          "puckTargetedResynths": 2,
+          "wpmRange16x9": "186.7-191.8",
+          "wpmRangeShorts": "167.4-170.7"
+        },
+        "gateB": {
+          "rounds": 2,
+          "verdict": "PASS",
+          "score": 95,
+          "rndVerdict": "PROMOTE",
+          "promotedComponent": "UnitMarginLadderBoard.tsx"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.2,
+        "truePeak16x9": -1.0,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 26.6,
+        "dioramaLumaMin": 216.75
+      },
+      "innovationBet": {
+        "component": "UnitMarginLadderBoard.tsx",
+        "diorama": "MaranelloScarcityVaultDiorama.tsx",
+        "verdict": "PROMOTE",
+        "gateBScore": 95,
+        "promotedPath": "src/components/nbe/UnitMarginLadderBoard.tsx"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.4",
+        "startedUtc": "2026-12-31T22:08:05Z",
+        "dispatchedUtc": "2026-12-31T23:59:59Z",
+        "completedUtc": "2027-01-01T00:29:06Z",
+        "totalCycleMinutes": 141.0,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 141.0,
+        "preProdMinutes": 111.9,
+        "cloudRenderMinutes": 20.2,
+        "proofQaMinutes": 7.3,
+        "deltaVsPrevMinutes": 21.8,
+        "tempoMedianPct": null,
+        "lufs": -14.2,
+        "truePeak": -1.0,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 1.2,
+          "sec_research": 13.6,
+          "script_vo": 40.0,
+          "tsx": 17.8,
+          "stills_qa": 39.2,
+          "qa_handoff": 7.3,
+          "cloudRender": 20.2
+        },
+        "topBottleneck": "script_vo (40.0m incl. diagnosing 4-wide Gemini TTS transient HTTP 503 burst + Gate S R1 78->R2 95/100 + 2 targeted Puck re-synths on ch06/short2) and stills_qa (39.2m incl. pre-Gate-B Ch05 Beat 1 diorama reorder + Gate B R1 88->R2 95/100 fixing UnitMarginLadderBoard Supply Cap pill spacing & 16px compact mobile legibility).",
+        "upgradeApplied": "Promoted UnitMarginLadderBoard.tsx (Gate B R2 95/100 PROMOTE, strict 3-color Ink/Cream/Red NbeSurfaceContext 16:9 + native unscaled 760px compact='vertical' 15-16px portrait mode) and MaranelloScarcityVaultDiorama.tsx (luma 216.75-218.39) pre-dispatch to src/components/nbe/; patched scripts/closeout_episode.py promote to auto-copy --cutouts PNGs into public/media/nbe/ (hoisted red_supercar_cutout.png & tailor_swatch_cutout.png); cleared Gate A on R1 (93/100) and reused promoted WaitlistAllocationLedger.tsx in Ch04."
+      }
     }
   ],
-  "updatedUtc": "2026-12-31T15:17:50Z"
+  "updatedUtc": "2027-01-01T00:29:06Z"
 }

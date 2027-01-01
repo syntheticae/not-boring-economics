@@ -1,0 +1,136 @@
+{
+  "episode": "ep38",
+  "title": "Why Ferrari Caps Sales for 30% Margins",
+  "pillar": "Company Forensics",
+  "evidenceTrack": "Track 1",
+  "ticker": "RACE",
+  "thumbnailText": "SCARCITY MATH",
+  "thumbnailFile": "Final/Episode 38/Ep38_Thumb_A.png",
+  "srtEnFile": "Final/Episode 38/Ep38_Master_16x9.en.srt",
+  "description": "Ferrari actually shipped 112 fewer cars in 2025 — trimming output from 13,752 down to 13,640 vehicles — yet revenue climbed 7% to €7.15 billion and operating profit jumped nearly 12% to €2.11 billion, hitting a 29.5% EBIT margin that crossed 30.2% in the first nine months of 2026. Using audited SEC Form 20-F, Form 6-K, and Form 10-K filings for Ferrari (RACE), Toyota Motor (TM), and Ford Motor (F) alongside Porsche AG and Hermès FY2025 annual reports, we dissect how Maranello earns roughly $175,000 (€154,671) in operating profit per car — meaning it takes 67 Toyotas or 113 adjusted Fords to match one Ferrari — through deliberate production caps, ~20% bespoke personalization, an escalating repeat-collector ladder (84% existing owners, 56% multi-Ferrari collectors), and a €820 million Formula One and brand profit center.\n\nDisclaimer: Educational corporate unit-economics and audited SEC filing analysis only — never financial, tax, or investment advice.\n\nChapters:\n0:00 The Scarcity Paradox\n1:11 One Ferrari Equals 67 Toyotas\n2:34 Price Power Over Factory Volume\n3:51 The Collector Allocation Ladder\n5:17 Inside the Maranello Margin Machine\n6:29 The Porsche Warning Shot\n7:44 The Real Price of Saying No\n\nPrimary Sources:\n- RACE FY25 20-F (26-02-19, `0001648416-26-000024`): https://www.sec.gov/Archives/edgar/data/1648416/000164841626000024/0001648416-26-000024-index.html\n- RACE Q3/9M 26 6-K (26-11-03, `...-26-000141`): https://www.sec.gov/Archives/edgar/data/1648416/000164841626000141/0001648416-26-000141-index.html\n- RACE CMD 2030 6-K (25-10-09, `...-25-000095`/`96`): https://www.sec.gov/Archives/edgar/data/1648416/000164841625000095/0001648416-25-000095-index.html\n- RACE CMD 2022 6-K (22-06-16, `...-22-000118`): https://www.sec.gov/Archives/edgar/data/1648416/000164841622000118/0001648416-22-000118-index.html\n- RACE FY15 20-F (`...-16-000057`; FY19/22 `-20-000022`/`-23-000043`): https://www.sec.gov/Archives/edgar/data/1648416/000164841616000057/0001648416-16-000057-index.html\n- TM FY26 20-F (26-06-10, `0001193125-26-264811`): https://www.sec.gov/Archives/edgar/data/1094517/000119312526264811/0001193125-26-264811-index.html\n- TM FY26 6-K (26-05-08, `...-26-213363`): https://www.sec.gov/Archives/edgar/data/1094517/000119312526213363/0001193125-26-213363-index.html\n- F FY25 10-K (26-02-11, `0000037996-26-000015`): https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/0000037996-26-000015-index.html\n- Porsche AG FY25: https://newsroom.porsche.com/en/annual-sustainability-report/combined-management-report/results-of-operations-financial-position-and-net-assets/\n- Hermès FY25 URD: https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2026-04/1777391712/260320_hermes_urd2025_en.pdf",
+  "pinnedComment": "If Ferrari opened a second factory and doubled output to 27,000 cars a year, how quickly do you think its 30% margins would follow Porsche's path?",
+  "tags": [
+    "Not Boring Economics",
+    "Ferrari",
+    "Ferrari Business Model",
+    "Ferrari Margins",
+    "Company Forensics",
+    "SEC Form 20-F",
+    "Luxury Economics",
+    "Artificial Scarcity",
+    "Ferrari vs Toyota",
+    "Ferrari vs Porsche",
+    "Unit Economics",
+    "Pricing Power",
+    "Maranello",
+    "Purosangue",
+    "Hermes"
+  ],
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep38Short1Vertical",
+      "role": "standalone_short",
+      "title": "Why 1 Ferrari Beats 67 Toyotas in Pure Profit",
+      "description": "Toyota ships more than 700x as many vehicles as Ferrari every year, yet audited SEC filings flip the profit math upside down: Ferrari earns roughly $175,000 (€154,671) operating profit per car vs $2,599 at Toyota and $1,543 adjusted EBIT at Ford — meaning 1 Ferrari equals 67 Toyotas or 113 Fords. Educational unit-economics analysis only."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep38Short2Vertical",
+      "role": "standalone_short",
+      "title": "Why Past Owners Take 84% of New Ferraris",
+      "description": "Ferrari shipped 112 fewer cars in FY2025 yet lifted operating margins toward 30% (crossing 30.2% in 9M 2026). Audited SEC Form 20-Fs show existing owners took ~84% of deliveries (56% multi-Ferrari collectors), while Ferrari capped its hit four-door Purosangue below 20% of output to defend resale values. Educational unit-economics analysis only."
+    }
+  ],
+  "openingArchetype": "CounterintuitiveNumberReveal",
+  "thumbnailArchetype": "TactilePhysicalMetaphor",
+  "bgPalette": "OBSIDIAN",
+  "layoutGeometry": "Diagonal Close-Up",
+  "bgmActs": [
+    "bgm_nbe_forensic_a.mp3"
+  ],
+  "durationSec": 528.71,
+  "gateReviews": {
+    "gateA": {
+      "rounds": 1,
+      "verdict": "PASS",
+      "score": 93,
+      "winner": "OptA R1 (OBSIDIAN / Diagonal Close-Up / Top Massive Solid Banner / SCARCITY MATH)",
+      "minDeltaE": 49.86
+    },
+    "gateS": {
+      "rounds": 2,
+      "verdict": "PASS",
+      "score": 95,
+      "puckTargetedResynths": 2,
+      "wpmRange16x9": "186.7-191.8",
+      "wpmRangeShorts": "167.4-170.7"
+    },
+    "gateB": {
+      "rounds": 2,
+      "verdict": "PASS",
+      "score": 95,
+      "rndVerdict": "PROMOTE",
+      "promotedComponent": "UnitMarginLadderBoard.tsx"
+    }
+  },
+  "cloudRunId": "53058951836",
+  "outputs": {
+    "master16x9": {
+      "file": "Ep38_Master_16x9.mp4",
+      "durationSec": 528.71,
+      "sizeMiB": 513.07,
+      "lufs": -14.2,
+      "truePeak": -1.0,
+      "bgmActCount": 1,
+      "sha256": "820a35855e19370a312b5ecec25d5f1973e5102c2d76198cb4578b4c9f76f980"
+    },
+    "verticals": [
+      {
+        "file": "Ep38_Short1_9x16.mp4",
+        "durationSec": 39.51,
+        "sizeMiB": 25.01,
+        "lufs": -14.2,
+        "truePeak": -1.4,
+        "sha256": "f85258839d23952ed46a9036c96ab68cf34f7a402559dc254703f12d76620576"
+      },
+      {
+        "file": "Ep38_Short2_9x16.mp4",
+        "durationSec": 40.61,
+        "sizeMiB": 29.84,
+        "lufs": -14.3,
+        "truePeak": -1.6,
+        "sha256": "072aa4c4ea0430e6c05298ae7728492f6e31113b43d5f7c541a0203b6b8f802b"
+      }
+    ]
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v5.4",
+    "startedUtc": "2026-12-31T22:08:05Z",
+    "dispatchedUtc": "2026-12-31T23:59:59Z",
+    "completedUtc": "2027-01-01T00:29:06Z",
+    "totalCycleMinutes": 141.0,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 141.0,
+    "preProdMinutes": 111.9,
+    "cloudRenderMinutes": 20.2,
+    "proofQaMinutes": 7.3,
+    "deltaVsPrevMinutes": 21.8,
+    "tempoMedianPct": null,
+    "lufs": -14.2,
+    "truePeak": -1.0,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 1.2,
+      "sec_research": 13.6,
+      "script_vo": 40.0,
+      "tsx": 17.8,
+      "stills_qa": 39.2,
+      "qa_handoff": 7.3,
+      "cloudRender": 20.2
+    },
+    "topBottleneck": "script_vo (40.0m incl. diagnosing 4-wide Gemini TTS transient HTTP 503 burst + Gate S R1 78->R2 95/100 + 2 targeted Puck re-synths on ch06/short2) and stills_qa (39.2m incl. pre-Gate-B Ch05 Beat 1 diorama reorder + Gate B R1 88->R2 95/100 fixing UnitMarginLadderBoard Supply Cap pill spacing & 16px compact mobile legibility).",
+    "upgradeApplied": "Promoted UnitMarginLadderBoard.tsx (Gate B R2 95/100 PROMOTE, strict 3-color Ink/Cream/Red NbeSurfaceContext 16:9 + native unscaled 760px compact='vertical' 15-16px portrait mode) and MaranelloScarcityVaultDiorama.tsx (luma 216.75-218.39) pre-dispatch to src/components/nbe/; patched scripts/closeout_episode.py promote to auto-copy --cutouts PNGs into public/media/nbe/ (hoisted red_supercar_cutout.png & tailor_swatch_cutout.png); cleared Gate A on R1 (93/100) and reused promoted WaitlistAllocationLedger.tsx in Ch04."
+  }
+}
