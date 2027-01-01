@@ -5064,6 +5064,24 @@
         },
         "topBottleneck": "script_vo (40.0m incl. diagnosing 4-wide Gemini TTS transient HTTP 503 burst + Gate S R1 78->R2 95/100 + 2 targeted Puck re-synths on ch06/short2) and stills_qa (39.2m incl. pre-Gate-B Ch05 Beat 1 diorama reorder + Gate B R1 88->R2 95/100 fixing UnitMarginLadderBoard Supply Cap pill spacing & 16px compact mobile legibility).",
         "upgradeApplied": "Promoted UnitMarginLadderBoard.tsx (Gate B R2 95/100 PROMOTE, strict 3-color Ink/Cream/Red NbeSurfaceContext 16:9 + native unscaled 760px compact='vertical' 15-16px portrait mode) and MaranelloScarcityVaultDiorama.tsx (luma 216.75-218.39) pre-dispatch to src/components/nbe/; patched scripts/closeout_episode.py promote to auto-copy --cutouts PNGs into public/media/nbe/ (hoisted red_supercar_cutout.png & tailor_swatch_cutout.png); cleared Gate A on R1 (93/100) and reused promoted WaitlistAllocationLedger.tsx in Ch04."
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 35.27,
+        "archiveMb": 35.26,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep38",
+        "archiveSha256": "e6d1872543937983fa974dcef54e8ddd476ff7dae0e356a057745117375cbb78",
+        "archivedUtc": "2027-01-01T00:29:25Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 19.37,
+        "archiveMb": 17.58,
+        "fileCount": 11,
+        "releaseTag": "asset-vault-ep38",
+        "archiveSha256": "80419a962b80b1b7d0ec10e506f2466b2cfaddf56ae4c0dec30a9fe71718ef76",
+        "archivedUtc": "2027-01-01T00:29:29Z"
       }
     }
   ],

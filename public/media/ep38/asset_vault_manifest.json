@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep38",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep38",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep38",
+  "assetName": "ep38_assets_vault.tar.gz",
+  "archiveBytes": 18438704,
+  "archiveSha256": "80419a962b80b1b7d0ec10e506f2466b2cfaddf56ae4c0dec30a9fe71718ef76",
+  "rawTotalBytes": 20312141,
+  "fileCount": 11,
+  "archivedUtc": "2027-01-01T00:29:29Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep38 --scope all",
+  "files": [
+    {
+      "path": "public/audio/ep38/full/ep38_ch01_vo.mp3",
+      "bytes": 2235693,
+      "sha256": "8e924dcb35e1f0cd93138a99542f4722b3c267c22b7df3b1c5e251f08f6a4ffa"
+    },
+    {
+      "path": "public/audio/ep38/full/ep38_ch02_vo.mp3",
+      "bytes": 2607405,
+      "sha256": "94dc669e5875898609edbcc7a1b3f05bdfac9c43eb1a11c1937baece2ed8ea3d"
+    },
+    {
+      "path": "public/audio/ep38/full/ep38_ch03_vo.mp3",
+      "bytes": 2435373,
+      "sha256": "61bcf351b5b9d77775fb1be16931e790ce8bb24b6ecad3520702e537975e88cf"
+    },
+    {
+      "path": "public/audio/ep38/full/ep38_ch04_vo.mp3",
+      "bytes": 2706477,
+      "sha256": "48b7e4c7595e30aec311d156f5be3cbd79b67b870d6238d6f0163948e51296a8"
+    },
+    {
+      "path": "public/audio/ep38/full/ep38_ch05_vo.mp3",
+      "bytes": 2274861,
+      "sha256": "fedb1b76d05c51fc68ea8d797d301b746116f960df68105747ae569323d897ba"
+    },
+    {
+      "path": "public/audio/ep38/full/ep38_ch06_vo.mp3",
+      "bytes": 2377005,
+      "sha256": "96839ce9743635f8684903286e11d651d039bd55f12ead70b6c3710bdf05ca6d"
+    },
+    {
+      "path": "public/audio/ep38/full/ep38_ch07_vo.mp3",
+      "bytes": 1956141,
+      "sha256": "9d1ea8a0bca21f195d97c115f7d8805e5f8cfaf758b0a5189d7a57f258d0602b"
+    },
+    {
+      "path": "public/audio/ep38/vertical/ep38_short1_vo.mp3",
+      "bytes": 1238061,
+      "sha256": "13d229019d63391573f80b11389a9826b918b84ea0078b5fbf0b3acd7aacc080"
+    },
+    {
+      "path": "public/audio/ep38/vertical/ep38_short2_vo.mp3",
+      "bytes": 1273389,
+      "sha256": "86d68d0c807ad1bf849394d95c8d2e720ac303d72648c9b9e858d5bb94cb2d82"
+    },
+    {
+      "path": "public/media/ep38/red_supercar_cutout.png",
+      "bytes": 404188,
+      "sha256": "34119c8dd98428ec3f8ae641528110d40edcba2ec950fadec7d3744c57cc98c0"
+    },
+    {
+      "path": "public/media/ep38/tailor_swatch_cutout.png",
+      "bytes": 803548,
+      "sha256": "90099feec3e3a1f4207c5208c138d9b98908e10a79ab19eca04fc592c895d8ea"
+    }
+  ]
+}

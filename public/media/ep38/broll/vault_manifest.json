@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep38",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep38",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep38",
+  "assetName": "ep38_broll_vault.tar.gz",
+  "archiveBytes": 36968427,
+  "archiveSha256": "e6d1872543937983fa974dcef54e8ddd476ff7dae0e356a057745117375cbb78",
+  "rawTotalBytes": 36982294,
+  "clipCount": 16,
+  "archivedUtc": "2027-01-01T00:29:25Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep38",
+  "files": [
+    {
+      "name": "broll_01_sports_cars_lineup.mp4",
+      "bytes": 2360272,
+      "sha256": "3aa59715585736fcd2144790e1e853a23e96764a84360e7ab32cdeb098650807"
+    },
+    {
+      "name": "broll_02_showroom_coupe.mp4",
+      "bytes": 1044960,
+      "sha256": "e69da48353e53ed72e19a05141157a5673cec02a390680342e98e2f0593faa45"
+    },
+    {
+      "name": "broll_03_coastal_coupe.mp4",
+      "bytes": 5347896,
+      "sha256": "4c696c48bec96e2a5640f6a66ec7a9769decc2edfdae397c11b1bee4012e6419"
+    },
+    {
+      "name": "broll_04_racetrack_aerial.mp4",
+      "bytes": 769516,
+      "sha256": "12d166216aedc09035ecf2433ccf967896f51ab292bcb3c82c8ec3c2ef72623c"
+    },
+    {
+      "name": "broll_05_precision_workshop.mp4",
+      "bytes": 1912910,
+      "sha256": "2f033cc3a8c8ed98cd404f55025d14a56c96c94ae6a5e1adf7233ac820182101"
+    },
+    {
+      "name": "broll_06_metal_lathe_craft.mp4",
+      "bytes": 1084080,
+      "sha256": "1988604e5213023d7d7e66277da750f5f886802679aeafee2dcf020a57c7adb6"
+    },
+    {
+      "name": "broll_07_red_steel_factory.mp4",
+      "bytes": 2301878,
+      "sha256": "6b114046b685f821b33ff1f8a26d4673363311722e86c309627515cd4426ad56"
+    },
+    {
+      "name": "broll_08_bespoke_stitching.mp4",
+      "bytes": 2153111,
+      "sha256": "e77be29fc7a6aca61671479c1294006c72852302949d285d29e036a06e6c582f"
+    },
+    {
+      "name": "broll_09_financial_skyline.mp4",
+      "bytes": 3906638,
+      "sha256": "e45320aa212321e19a7bfb8c5f613bbc7ff95242331dcfc91bc0792b38fbc925"
+    },
+    {
+      "name": "broll_10_italy_aerial.mp4",
+      "bytes": 2668845,
+      "sha256": "aa3b74818d567e86a57ecc46b7f53784505e3badce46cd6081841d0ae95c90c5"
+    },
+    {
+      "name": "broll_11_highway_bridge_cars.mp4",
+      "bytes": 2235840,
+      "sha256": "5aa8b48696ce063fc1149a365f82d3bef999a7feb2fe47730bdbea06737eeca0"
+    },
+    {
+      "name": "broll_12_auto_port_freight.mp4",
+      "bytes": 2830072,
+      "sha256": "eee6ce6e5e89ab5b3e30bbe3fc2240416760ce605915e19a66f77b507216ee7c"
+    },
+    {
+      "name": "broll_13_commuter_traffic.mp4",
+      "bytes": 2818270,
+      "sha256": "b87626522ecdcc2c4d53ddfcf9417765adedbc21382ced3f6c73ad9059dbd482"
+    },
+    {
+      "name": "broll_14_cash_counting.mp4",
+      "bytes": 1422272,
+      "sha256": "7682a63f7ae5ed49b67cc21acab5247e139d8eeb6af12e1d850b97c6ec7e1cb5"
+    },
+    {
+      "name": "broll_15_supercar_convoy.mp4",
+      "bytes": 3084378,
+      "sha256": "f19eb917dca1d48588817a0b3484eaef10ac7e0f18ccca432824f90e8e793a87"
+    },
+    {
+      "name": "broll_16_factory_robot.mp4",
+      "bytes": 1041356,
+      "sha256": "1ff7fdf7d226d6a0723999fb29e30596689b94f2231b47018b46ce62e6dcbfb3"
+    }
+  ]
+}
