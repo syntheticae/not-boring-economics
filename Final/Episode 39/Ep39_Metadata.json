@@ -1,0 +1,136 @@
+{
+  "episode": "ep39",
+  "title": "Why College Costs 3x More Than in 1980",
+  "pillar": "Everyday Paradox",
+  "evidenceTrack": "Track 2",
+  "ticker": null,
+  "thumbnailText": "LOAN LOOP",
+  "thumbnailFile": "Final/Episode 39/Ep39_Thumb_A.png",
+  "srtEnFile": "Final/Episode 39/Ep39_Master_16x9.en.srt",
+  "description": "Published four-year college tuition and mandatory fees tripled after inflation since 1980 — rising from $5,999 to $17,996 in constant 2023-24 dollars according to NCES Table 330.10 ($2,872 to $9,872 at public four-year universities and $12,925 to $39,408 at private nonprofits). Using official NCES, BLS, SHEEO SHEF FY 2025, New York Fed Staff Report 733 (Lucca, Nadauld & Shen, Review of Financial Studies 2019), College Board Trends 2026, Delta Cost Project IPEDS, and U.S. Federal Student Aid records, we dissect the four interlocking economic forces behind the tuition escalator: state per-student disinvestment (student share jumping from 20.9% to 38.4% overall and 48.8% at public four-year schools), ~60-cent subsidized loan cap pass-through into sticker prices, Baumol's cost disease across 70–80% labor budgets alongside non-instructional staffing expansion, and $88.9 billion in institutional tuition discounting that turns published college brochures into an airline-style price-discrimination funnel.\n\nDisclaimer: Purely empirical higher-education finance, public-finance, and credit-supply economics analysis only — zero partisan commentary and never financial, tax, or lending advice.\n\nChapters:\n0:00 The Tuition Paradox\n1:17 Sticker Price Versus Inflation\n2:34 When States Stepped Back\n3:58 The Loan Loop\n5:19 Cost Disease and Campus Payrolls\n6:35 The Sticker Price Illusion\n7:50 Why You Still Sign\n\nPrimary Sources:\n- **NCES Table 330.10** (2024) — https://nces.ed.gov/programs/digest/d24/tables/dt24_330.10.asp — *1980-81–2023-24 T&F/R&B (23-24$).*\n- **BLS *TED*** (Aug 2016) — https://www.bls.gov/opub/ted/2016/college-tuition-and-fees-increase-63-percent-since-january-2006.htm — *2006–16 CPI: +63% vs +21%.*\n- **Lucca, Nadauld & Shen, NY Fed SR 733 / *RFS* 2019** — https://www.newyorkfed.org/research/staff_reports/sr733.html — *~60¢ Sub, ~20¢ Unsub, Pell insig.*\n- **College Board *Trends 2026*** (Nov 2026) — https://research.collegeboard.org/media/pdf/trends-in-college-pricing-and-student-aid-2026.pdf — *26-27 sticker/net, $88.9B inst. grants.*\n- **SHEEO *SHEF FY 2025*** — https://shef.sheeo.org/report/ — *Student share 20.9%->38.4%/48.8%; 24 states <FY08.*\n- **Desrochers & Kirshstein, Delta Cost / AIR** (2014) — https://www.air.org/sites/default/files/2021-06/DeltaCostAIR-Labor-Expensive-Higher-Education-Staffing-Brief-Feb2014.pdf — *IPEDS 1990–2012 staffing.*\n- **Archibald & Feldman, WM WP #42 / *JHE* 2008** — https://economics.wm.edu/wp/cwm_wp42.pdf — *Baumol across 69 BEA categories.*\n- **Bundick & Pollard, KC Fed *Econ. Review* Q1 2019** — https://www.kansascityfed.org/documents/461/2019-The%20Rise%20and%20Fall%20of%20College%20Tuition%20Inflation.pdf — *CPI >7% vs ~4%; 80% BEA labor.*\n- **U.S. Dept. of Ed., FSA (GENERAL-26-74)** (Dec 2026) — https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-12-02/federal-student-aid-posts-updated-reports-fsa-data-center — *>$1.7T, 42.8M recipients (Sep 2026).*\n- **U.S. BLS *Education Pays*** (Sept 2026) — https://www.bls.gov/emp/tables/unemployment-earnings-education.htm — *2025 BA $1,578 vs HS $966/wk.*",
+  "pinnedComment": "If universities had to publish average net tuition right beside sticker price on every admissions letter, do you think college list prices would stop rising or just shift into housing and fees?",
+  "tags": [
+    "Not Boring Economics",
+    "College Tuition",
+    "Why College Costs 3x More",
+    "Student Loans",
+    "Student Debt",
+    "Higher Education Economics",
+    "Everyday Paradox",
+    "Bennett Hypothesis",
+    "NY Fed Student Loans",
+    "Baumol Cost Disease",
+    "Sticker Price vs Net Price",
+    "Tuition Discounting",
+    "Price Discrimination",
+    "NCES",
+    "College Board"
+  ],
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep39Short1Vertical",
+      "role": "standalone_short",
+      "title": "How Loan Caps Add 60¢ Per $1 to Tuition",
+      "description": "Federal student loans were designed to make college affordable, yet inflation-adjusted four-year tuition tripled since 1980. Tracking 5,560 colleges across federal loan limit hikes, New York Fed and Review of Financial Studies economists found ~60 cents of sticker tuition pass-through per extra $1 in subsidized loan caps and ~20 cents for unsubsidized limits — with zero offsetting rise in institutional grants. Purely empirical economics analysis only."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep39Short2Vertical",
+      "role": "standalone_short",
+      "title": "Why Grants Cut Public Tuition Bills 84%",
+      "description": "Open a 2026 college brochure and average published tuition hits $12,290 at public in-state schools and $46,350 at private nonprofits — yet combined federal, state, and campus grants cut average public in-state net tuition down to $1,920 (-84.4%). Powered by $88.9 billion in annual institutional discounts, universities run textbook airline-style price discrimination. Purely empirical economics analysis only."
+    }
+  ],
+  "openingArchetype": "PhysicalObjectTearDown",
+  "thumbnailArchetype": "EditorialFlatLayForensics",
+  "bgPalette": "EMERALD",
+  "layoutGeometry": "Asymmetric Split",
+  "bgmActs": [
+    "bgm_nbe_market_b.mp3"
+  ],
+  "durationSec": 546.11,
+  "gateReviews": {
+    "gateA": {
+      "rounds": 1,
+      "verdict": "PASS",
+      "score": 88,
+      "winner": "OptB R1 (EMERALD / Asymmetric Split / Side Asymmetric Print Stack / LOAN LOOP)",
+      "minDeltaE": 23.41
+    },
+    "gateS": {
+      "rounds": 2,
+      "verdict": "PASS",
+      "score": 93,
+      "puckTargetedResynths": 0,
+      "wpmRange16x9": "189.3-191.8",
+      "wpmRangeShorts": "155.6-179.3"
+    },
+    "gateB": {
+      "rounds": 2,
+      "verdict": "PASS",
+      "score": 95,
+      "rndVerdict": "PROMOTE",
+      "promotedComponent": "CreditPassThroughBoard.tsx"
+    }
+  },
+  "cloudRunId": "53105265718",
+  "outputs": {
+    "master16x9": {
+      "file": "Ep39_Master_16x9.mp4",
+      "durationSec": 546.11,
+      "sizeMiB": 556.4,
+      "lufs": -14.3,
+      "truePeak": -1.6,
+      "bgmActCount": 1,
+      "sha256": "f63997f857939cf0aff4e8bc405c21135c3c167d5d7b81458ea2045d1de024f0"
+    },
+    "verticals": [
+      {
+        "file": "Ep39_Short1_9x16.mp4",
+        "durationSec": 36.01,
+        "sizeMiB": 24.99,
+        "lufs": -14.2,
+        "truePeak": -1.7,
+        "sha256": "8e4d7a972fb962a311261e527ec4ddd6a27ecf9c9c740b2566b0f81d528a013a"
+      },
+      {
+        "file": "Ep39_Short2_9x16.mp4",
+        "durationSec": 39.21,
+        "sizeMiB": 27.83,
+        "lufs": -14.2,
+        "truePeak": -1.2,
+        "sha256": "cb8809db6778664d2acddb316e5c96a2baa1dc93b4a705554c5d40ca18b929cb"
+      }
+    ]
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v5.4",
+    "startedUtc": "2027-01-01T05:25:12Z",
+    "dispatchedUtc": "2027-01-01T07:12:14Z",
+    "completedUtc": "2027-01-01T07:34:45Z",
+    "totalCycleMinutes": 129.6,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 129.6,
+    "preProdMinutes": 107.0,
+    "cloudRenderMinutes": 14.1,
+    "proofQaMinutes": 6.7,
+    "deltaVsPrevMinutes": -11.4,
+    "tempoMedianPct": null,
+    "lufs": -14.3,
+    "truePeak": -1.6,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 1.6,
+      "sec_research": 11.7,
+      "script_vo": 28.3,
+      "tsx": 19.2,
+      "stills_qa": 46.1,
+      "qa_handoff": 6.7,
+      "cloudRender": 14.1
+    },
+    "topBottleneck": "stills_qa (46.1m incl. pre-Gate-B broll_01 Argentine bus swap, broll_09 mid-air cap re-trim, Gate B R1 88->R2 95/100 single vertical stamp clearance fix + pre-dispatch promote) and script_vo (28.3m incl. Gate S R1 71->R2 93/100 rigorous denominator/attribution tightening + 2m45s 9/9 zero-resynth 4-wide Puck VO).",
+    "upgradeApplied": "Promoted CreditPassThroughBoard.tsx (Gate B R2 95/100 PROMOTE, strict 3-color Cream/Ink/Red NbeSurfaceContext 16:9 + native unscaled 760px compact='vertical' >=15px mobile mode) pre-dispatch to src/components/nbe/ (+ graduation_cap, diploma_scroll, desk_calculator cutouts hoisted to public/media/nbe/); landed EP38 N-1 upgrades: strictly 1 continuous ThreeCanvas mount in Ch05 B2 (577f, luma 218.48), global DioramaEditorialLayer stamp padding fix, Gate A R1 PASS (88/100, EMERALD / Asymmetric Split), and 9/9 zero-resynth 4-wide Puck VO."
+  }
+}

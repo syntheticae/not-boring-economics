@@ -5083,7 +5083,127 @@
         "archiveSha256": "80419a962b80b1b7d0ec10e506f2466b2cfaddf56ae4c0dec30a9fe71718ef76",
         "archivedUtc": "2027-01-01T00:29:29Z"
       }
+    },
+    {
+      "id": "ep39",
+      "status": "completed",
+      "title": "Why College Costs 3x More Than in 1980",
+      "evidenceTrack": "Track 2",
+      "primaryFiling": "NCES Digest Table 330.10 (2024) + NY Fed SR 733 / RFS (2019) + College Board Trends 2026 + SHEEO SHEF FY 2025 + BLS CPI & Education Pays (2025) + U.S. FSA (Dec 2026)",
+      "pillar": "Everyday Paradox",
+      "ticker": null,
+      "thumbnailFile": "Ep39_Thumb_A.png",
+      "openingArchetype": "PhysicalObjectTearDown",
+      "thumbnailArchetype": "EditorialFlatLayForensics",
+      "bgPalette": "EMERALD",
+      "layoutGeometry": "Asymmetric Split",
+      "bgmActs": [
+        "bgm_nbe_market_b.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "53105265718",
+      "distinctiveEntities": [
+        "NCES",
+        "New York Fed",
+        "SHEEO",
+        "College Board",
+        "Delta Cost Project",
+        "Baumol",
+        "Federal Student Aid",
+        "BLS"
+      ],
+      "durationSec16x9": 546.11,
+      "verticalPack": {
+        "files": [
+          "Ep39_Short1_9x16.mp4",
+          "Ep39_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          36.01,
+          39.21
+        ],
+        "metrics": {
+          "lufs": [
+            -14.2,
+            -14.2
+          ],
+          "truePeak": [
+            -1.7,
+            -1.2
+          ],
+          "brollCoverageAvg": 43.12
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "rounds": 1,
+          "verdict": "PASS",
+          "score": 88,
+          "winner": "OptB R1 (EMERALD / Asymmetric Split / Side Asymmetric Print Stack / LOAN LOOP)",
+          "minDeltaE": 23.41
+        },
+        "gateS": {
+          "rounds": 2,
+          "verdict": "PASS",
+          "score": 93,
+          "puckTargetedResynths": 0,
+          "wpmRange16x9": "189.3-191.8",
+          "wpmRangeShorts": "155.6-179.3"
+        },
+        "gateB": {
+          "rounds": 2,
+          "verdict": "PASS",
+          "score": 95,
+          "rndVerdict": "PROMOTE",
+          "promotedComponent": "CreditPassThroughBoard.tsx"
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.3,
+        "truePeak16x9": -1.6,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 30.55,
+        "dioramaLumaMin": 218.48
+      },
+      "innovationBet": {
+        "board": "CreditPassThroughBoard.tsx",
+        "diorama": "CampusTuitionScaleDiorama.tsx",
+        "verdict": "PROMOTE",
+        "gateBScore": 95,
+        "fit": "Reusable NbeSurfaceContext-aware 16:9 + native unscaled 760px compact='vertical' (>=15px labels) subsidy-to-price pass-through loop board for tuition, housing, healthcare, and tax-credit episodes."
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.4",
+        "startedUtc": "2027-01-01T05:25:12Z",
+        "dispatchedUtc": "2027-01-01T07:12:14Z",
+        "completedUtc": "2027-01-01T07:34:45Z",
+        "totalCycleMinutes": 129.6,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 129.6,
+        "preProdMinutes": 107.0,
+        "cloudRenderMinutes": 14.1,
+        "proofQaMinutes": 6.7,
+        "deltaVsPrevMinutes": -11.4,
+        "tempoMedianPct": null,
+        "lufs": -14.3,
+        "truePeak": -1.6,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 1.6,
+          "sec_research": 11.7,
+          "script_vo": 28.3,
+          "tsx": 19.2,
+          "stills_qa": 46.1,
+          "qa_handoff": 6.7,
+          "cloudRender": 14.1
+        },
+        "topBottleneck": "stills_qa (46.1m incl. pre-Gate-B broll_01 Argentine bus swap, broll_09 mid-air cap re-trim, Gate B R1 88->R2 95/100 single vertical stamp clearance fix + pre-dispatch promote) and script_vo (28.3m incl. Gate S R1 71->R2 93/100 rigorous denominator/attribution tightening + 2m45s 9/9 zero-resynth 4-wide Puck VO).",
+        "upgradeApplied": "Promoted CreditPassThroughBoard.tsx (Gate B R2 95/100 PROMOTE, strict 3-color Cream/Ink/Red NbeSurfaceContext 16:9 + native unscaled 760px compact='vertical' >=15px mobile mode) pre-dispatch to src/components/nbe/ (+ graduation_cap, diploma_scroll, desk_calculator cutouts hoisted to public/media/nbe/); landed EP38 N-1 upgrades: strictly 1 continuous ThreeCanvas mount in Ch05 B2 (577f, luma 218.48), global DioramaEditorialLayer stamp padding fix, Gate A R1 PASS (88/100, EMERALD / Asymmetric Split), and 9/9 zero-resynth 4-wide Puck VO."
+      }
     }
   ],
-  "updatedUtc": "2027-01-01T00:29:06Z"
+  "updatedUtc": "2027-01-01T07:34:45Z"
 }
