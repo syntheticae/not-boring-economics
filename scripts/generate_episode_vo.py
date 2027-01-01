@@ -116,41 +116,55 @@ def synth_strict_puck(text: str, raw_wav: Path, style: str) -> dict[str, Any]:
     if not keys:
         raise RuntimeError("No GEMINI_API_KEYS configured in environment or .env")
 
-    tried: set[int] = set()
     errs: list[str] = []
+    retry_backoffs = (0, 8, 18, 32)
 
-    while True:
-        reserved = pool.reserve_tts_key(keys, tried_indices=tried)
-        if reserved is None:
-            break
-        idx, key_id, api_key = reserved
-        tried.add(idx)
-        try:
-            raw_bytes, mime = pool._synthesize_gemini_tts_once(
-                api_key=api_key,
-                text=text,
-                voice=VOICE,
-                style=style,
-                model=MODEL,
-                vertex_mode=False,
+    for attempt_idx, backoff_sec in enumerate(retry_backoffs):
+        if backoff_sec > 0:
+            print(
+                f"[generate_episode_vo] Transient 5xx/RPM spike on {MODEL}; "
+                f"retrying round {attempt_idx + 1}/{len(retry_backoffs)} in {backoff_sec}s...",
+                flush=True,
             )
-            tmp_raw = raw_wav.with_suffix(".gemini.tmp")
-            pool._write_raw_audio_to_temp_wav(raw_bytes, mime, tmp_raw)
-            pool._ffmpeg_convert_wav(tmp_raw, raw_wav, archival_filter=False)
-            tmp_raw.unlink(missing_ok=True)
-            dur = probe_duration(raw_wav)
-            pool.record_tts_key_success(key_id, vertex_mode=False)
-            return {"ok": True, "account": key_id, "voice": VOICE, "model": MODEL, "rawSec": round(dur, 3)}
-        except Exception as exc:
-            msg = str(exc)[:180]
-            errs.append(f"{key_id}: {msg}")
-            low = msg.lower()
-            if "429" in msg or "resource_exhausted" in low or "quota" in low:
-                pool.record_tts_key_exhausted(key_id)
-            else:
-                time.sleep(0.8)
-        finally:
-            pool.release_tts_key(idx)
+            time.sleep(backoff_sec)
+        tried: set[int] = set()
+        saw_retryable = False
+        while True:
+            reserved = pool.reserve_tts_key(keys, tried_indices=tried)
+            if reserved is None:
+                break
+            idx, key_id, api_key = reserved
+            tried.add(idx)
+            try:
+                raw_bytes, mime = pool._synthesize_gemini_tts_once(
+                    api_key=api_key,
+                    text=text,
+                    voice=VOICE,
+                    style=style,
+                    model=MODEL,
+                    vertex_mode=False,
+                )
+                tmp_raw = raw_wav.with_suffix(".gemini.tmp")
+                pool._write_raw_audio_to_temp_wav(raw_bytes, mime, tmp_raw)
+                pool._ffmpeg_convert_wav(tmp_raw, raw_wav, archival_filter=False)
+                tmp_raw.unlink(missing_ok=True)
+                dur = probe_duration(raw_wav)
+                pool.record_tts_key_success(key_id, vertex_mode=False)
+                return {"ok": True, "account": key_id, "voice": VOICE, "model": MODEL, "rawSec": round(dur, 3)}
+            except Exception as exc:
+                full_msg = str(exc)
+                errs.append(f"{key_id}: {full_msg[:180]}")
+                err_kind = pool.classify_rate_limit_error(full_msg)
+                if err_kind == "rpd":
+                    pool.record_tts_key_exhausted(key_id)
+                elif err_kind in ("rpm", "transient"):
+                    saw_retryable = True
+                else:
+                    time.sleep(0.8)
+            finally:
+                pool.release_tts_key(idx)
+        if not saw_retryable:
+            break
 
     raise pool.DailyQuotaExhaustedError(
         f"STRICT PUCK SYNTHESIS EXHAUSTED ALL KEYS (no fallback used): {errs}"

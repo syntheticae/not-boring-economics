@@ -147,6 +147,55 @@ class TestNbeV53AudioAndTempo(unittest.TestCase):
         finally:
             lint_mod.ROOT_DIR = orig_root
 
+    def test_rpm_429_does_not_blacklist_key_in_pool_or_generate_vo(self) -> None:
+        from unittest import mock
+
+        import gemini_tts_pool as pool
+        import generate_episode_vo as gvo
+
+        self.assertEqual(
+            pool.classify_rate_limit_error(
+                "HTTP 429: quotaId GenerateRequestsPerMinutePerProjectPerModel-FreeTier retryDelay 15s"
+            ),
+            "rpm",
+        )
+        self.assertEqual(
+            pool.classify_rate_limit_error(
+                "HTTP 429: quotaId GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+            ),
+            "rpd",
+        )
+        self.assertEqual(pool.classify_rate_limit_error("HTTP 429: RESOURCE_EXHAUSTED quota exceeded"), "rpd")
+        self.assertEqual(pool.classify_rate_limit_error("HTTP 503 UNAVAILABLE"), "transient")
+
+        calls: list[str] = []
+
+        def fake_synth(api_key: str, text: str, voice: str, style: str, model: str, vertex_mode: bool):
+            calls.append(api_key)
+            if len(calls) == 1:
+                raise RuntimeError(
+                    "HTTP 429: RESOURCE_EXHAUSTED quotaId GenerateRequestsPerMinutePerProjectPerModel-FreeTier retryDelay 18s"
+                )
+            with tempfile.TemporaryDirectory() as td:
+                tw = Path(td) / "ok.wav"
+                _write_tone_wav(tw, 0.4)
+                return tw.read_bytes(), "audio/wav"
+
+        with tempfile.TemporaryDirectory() as td:
+            dst = Path(td) / "puck_rpm.wav"
+            with (
+                mock.patch.object(pool, "_load_keys", return_value=["fake_k1"]),
+                mock.patch.object(pool, "reserve_tts_key", side_effect=[(0, "acct_1", "fake_k1"), None, (0, "acct_1", "fake_k1")]),
+                mock.patch.object(pool, "release_tts_key", return_value=None),
+                mock.patch.object(pool, "record_tts_key_success", return_value={}),
+                mock.patch.object(pool, "record_tts_key_exhausted", side_effect=AssertionError("RPM 429 must never blacklist key")),
+                mock.patch.object(pool, "_synthesize_gemini_tts_once", side_effect=fake_synth),
+                mock.patch("time.sleep", return_value=None),
+            ):
+                res = gvo.synth_strict_puck("Test RPM backoff.", dst, style="neutral")
+        self.assertTrue(res["ok"])
+        self.assertEqual(calls, ["fake_k1", "fake_k1"])
+
 
 if __name__ == "__main__":
     unittest.main()
