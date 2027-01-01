@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep39",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep39",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep39",
+  "assetName": "ep39_broll_vault.tar.gz",
+  "archiveBytes": 37706046,
+  "archiveSha256": "56c61a729bb59ac7c6b54c76e0f33432ab748d1a25958505994eeb1048468fc3",
+  "rawTotalBytes": 37721421,
+  "clipCount": 16,
+  "archivedUtc": "2027-01-01T07:35:20Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep39",
+  "files": [
+    {
+      "name": "broll_01.mp4",
+      "bytes": 5051495,
+      "sha256": "f002502bc99fea662164fb8cda6dd6ae6e3d605b8fba2fff031f5f621b2471af"
+    },
+    {
+      "name": "broll_02.mp4",
+      "bytes": 2561562,
+      "sha256": "dabdf7e836b077202507a4c481d9f27e9a6d6e9e597b86a61cbee65e7aa25a0b"
+    },
+    {
+      "name": "broll_03.mp4",
+      "bytes": 3524144,
+      "sha256": "3c2b5b5cbef7b14c54abeebb539225a41073c9abf4621cd76b41a20244a24b2e"
+    },
+    {
+      "name": "broll_04.mp4",
+      "bytes": 3205360,
+      "sha256": "0d3d4f031aed2cb0f62ef4a5f98bddbf3176164162d4717adc495750b284a90f"
+    },
+    {
+      "name": "broll_05.mp4",
+      "bytes": 586821,
+      "sha256": "a9b2f76f949d975cb7718d4c6d094d7ef4e3ac94c97109f5549c7f51b37c615b"
+    },
+    {
+      "name": "broll_06.mp4",
+      "bytes": 2141543,
+      "sha256": "749c1a218b9b32e3afbfc73e551b1776cd78c676dfb7a10bcb71294ac0b39a78"
+    },
+    {
+      "name": "broll_07.mp4",
+      "bytes": 993594,
+      "sha256": "77357515e300a0472a77e24265eedce1699fdc6fe2d0dabe92e00f675b257fb7"
+    },
+    {
+      "name": "broll_08.mp4",
+      "bytes": 2640580,
+      "sha256": "18082a5dd00514bdf0ccf36bd82ca925ce27c05f21abdda417f3540adca8793e"
+    },
+    {
+      "name": "broll_09.mp4",
+      "bytes": 770094,
+      "sha256": "60554658a3d26e83077f13547001d8b4998be8d8e7bae5d57ac8a6dec7bdc628"
+    },
+    {
+      "name": "broll_10.mp4",
+      "bytes": 729580,
+      "sha256": "f93dbad9405a78c8aaff53952eb9756e8d1b79c175b0fc2065828397a71cc777"
+    },
+    {
+      "name": "broll_11.mp4",
+      "bytes": 1895398,
+      "sha256": "bbd2d6773348c2aae90b4d38c36917c76c529083e8d7423cb9338bcb40ce0eda"
+    },
+    {
+      "name": "broll_12.mp4",
+      "bytes": 4371821,
+      "sha256": "22f5f562f73e1d7446431c2629e37342e2b1a6e3cfcd96ac8f07714e5c74c0a1"
+    },
+    {
+      "name": "broll_13.mp4",
+      "bytes": 1969086,
+      "sha256": "a59de81a8b82863135facaa4d6040e95cbee70b1785530e1d69b91b702cd8537"
+    },
+    {
+      "name": "broll_14.mp4",
+      "bytes": 3599357,
+      "sha256": "7225b877f95ba721e293200b2d6539d1e751aebef769643b849e1465386526fd"
+    },
+    {
+      "name": "broll_15.mp4",
+      "bytes": 2308739,
+      "sha256": "ee4cace7efbc929146cab9a97b35627bad7f99dca72e47d50668ffdd7188d4fc"
+    },
+    {
+      "name": "broll_16.mp4",
+      "bytes": 1372247,
+      "sha256": "8311b42f4cd4310e37af44ae51fb2d03a01dc51660a1429b0ac6d42495febdf6"
+    }
+  ]
+}

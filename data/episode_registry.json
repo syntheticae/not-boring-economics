@@ -5202,6 +5202,24 @@
         },
         "topBottleneck": "stills_qa (46.1m incl. pre-Gate-B broll_01 Argentine bus swap, broll_09 mid-air cap re-trim, Gate B R1 88->R2 95/100 single vertical stamp clearance fix + pre-dispatch promote) and script_vo (28.3m incl. Gate S R1 71->R2 93/100 rigorous denominator/attribution tightening + 2m45s 9/9 zero-resynth 4-wide Puck VO).",
         "upgradeApplied": "Promoted CreditPassThroughBoard.tsx (Gate B R2 95/100 PROMOTE, strict 3-color Cream/Ink/Red NbeSurfaceContext 16:9 + native unscaled 760px compact='vertical' >=15px mobile mode) pre-dispatch to src/components/nbe/ (+ graduation_cap, diploma_scroll, desk_calculator cutouts hoisted to public/media/nbe/); landed EP38 N-1 upgrades: strictly 1 continuous ThreeCanvas mount in Ch05 B2 (577f, luma 218.48), global DioramaEditorialLayer stamp padding fix, Gate A R1 PASS (88/100, EMERALD / Asymmetric Split), and 9/9 zero-resynth 4-wide Puck VO."
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 35.97,
+        "archiveMb": 35.96,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep39",
+        "archiveSha256": "56c61a729bb59ac7c6b54c76e0f33432ab748d1a25958505994eeb1048468fc3",
+        "archivedUtc": "2027-01-01T07:35:20Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 19.64,
+        "archiveMb": 17.79,
+        "fileCount": 12,
+        "releaseTag": "asset-vault-ep39",
+        "archiveSha256": "1bcd89895973f5abe3085cb5f99e14082aad45d2f40bf8838b47f772a2cb11a7",
+        "archivedUtc": "2027-01-01T07:35:23Z"
       }
     }
   ],

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep39",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep39",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep39",
+  "assetName": "ep39_assets_vault.tar.gz",
+  "archiveBytes": 18653044,
+  "archiveSha256": "1bcd89895973f5abe3085cb5f99e14082aad45d2f40bf8838b47f772a2cb11a7",
+  "rawTotalBytes": 20597772,
+  "fileCount": 12,
+  "archivedUtc": "2027-01-01T07:35:23Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep39 --scope all",
+  "files": [
+    {
+      "path": "public/audio/ep39/full/ep39_ch01_vo.mp3",
+      "bytes": 2425389,
+      "sha256": "7a303795f204853a5c903152341b64d193e4615f6ceda5b43779a8f7b97c997f"
+    },
+    {
+      "path": "public/audio/ep39/full/ep39_ch02_vo.mp3",
+      "bytes": 2436909,
+      "sha256": "d899a514cb06e1dcc37da870380441f3cad504bcbe1a483971819bf22c39c1a2"
+    },
+    {
+      "path": "public/audio/ep39/full/ep39_ch03_vo.mp3",
+      "bytes": 2635053,
+      "sha256": "cb7eef6d63c3ffb14590b999673ee9e4e8e2ca88ff3bd4bfa5350efd0c75a330"
+    },
+    {
+      "path": "public/audio/ep39/full/ep39_ch04_vo.mp3",
+      "bytes": 2564397,
+      "sha256": "fe7402536fadbf3a2572317f3c6b1b2680cf94cdc3a07c4edc97fa9f97153dec"
+    },
+    {
+      "path": "public/audio/ep39/full/ep39_ch05_vo.mp3",
+      "bytes": 2406957,
+      "sha256": "fbfceac6adf7041728530e859e1b63b905b4e736c9ec3ecfe8141bf267ec478d"
+    },
+    {
+      "path": "public/audio/ep39/full/ep39_ch06_vo.mp3",
+      "bytes": 2354733,
+      "sha256": "84dcb589f7d4728f70086f9fb402dd60ba50bcad1033086e8097293303d8496d"
+    },
+    {
+      "path": "public/audio/ep39/full/ep39_ch07_vo.mp3",
+      "bytes": 2326317,
+      "sha256": "96dfb32d276c1dba440bbe0ad8e8695fde446bec4fb2db03b46a8b011e12b40a"
+    },
+    {
+      "path": "public/audio/ep39/vertical/ep39_short1_vo.mp3",
+      "bytes": 1126701,
+      "sha256": "40120ac6fe5a085279729511d1b359f31a475ee4cfeea41f63400e606ac134ee"
+    },
+    {
+      "path": "public/audio/ep39/vertical/ep39_short2_vo.mp3",
+      "bytes": 1231149,
+      "sha256": "1fd62527bea3244dae880d92872e5ff73240516620d7a59833c7233cecbe9fb2"
+    },
+    {
+      "path": "public/media/ep39/desk_calculator_cutout.png",
+      "bytes": 427083,
+      "sha256": "84cd2fcb3240c4785df373a2b7bbf88e5841532a44f846a610d4a7c090f73c72"
+    },
+    {
+      "path": "public/media/ep39/diploma_scroll_cutout.png",
+      "bytes": 328682,
+      "sha256": "3593c0aacb12ba3e9de9df37bfe29ebb0881175e28a649fbea545cf6bc4004c4"
+    },
+    {
+      "path": "public/media/ep39/graduation_cap_cutout.png",
+      "bytes": 334402,
+      "sha256": "e494da69af494a8aafa17d391b8f644578ddf1f5573edef44ada0be99ab6bdf1"
+    }
+  ]
+}
