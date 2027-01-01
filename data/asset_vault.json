@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2026-12-31T23:54:55Z",
+  "updatedUtc": "2027-01-01T07:05:42Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -679,6 +679,16 @@
         "coins_only_gold",
         "shadow_catcher",
         "editorial_layer"
+      ]
+    },
+    {
+      "path": "src/components/nbe/CreditPassThroughBoard.tsx",
+      "episode": "ep39",
+      "verdict": "PROMOTE (Gate B 95/100)",
+      "tags": [
+        "ep39",
+        "roughjs",
+        "compact_9x16"
       ]
     }
   ],
@@ -1938,6 +1948,33 @@
         "ep38"
       ],
       "source": "ep38_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/graduation_cap_cutout.png",
+      "tags": [
+        "graduation",
+        "cap",
+        "ep39"
+      ],
+      "source": "ep39_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/diploma_scroll_cutout.png",
+      "tags": [
+        "diploma",
+        "scroll",
+        "ep39"
+      ],
+      "source": "ep39_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/desk_calculator_cutout.png",
+      "tags": [
+        "desk",
+        "calculator",
+        "ep39"
+      ],
+      "source": "ep39_magenta_keyed"
     }
   ],
   "archivedBrollVaults": [

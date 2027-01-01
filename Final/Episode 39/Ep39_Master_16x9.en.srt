@@ -1,0 +1,947 @@
+1
+00:00:00,000 --> 00:00:02,480
+You pay 3x more for college
+tuition than in 1980,
+
+2
+00:00:02,800 --> 00:00:04,400
+yet the lecture hall never changed.
+
+3
+00:00:04,820 --> 00:00:06,680
+Pick up a typical university
+invoice from that fall.
+
+4
+00:00:06,980 --> 00:00:10,560
+Back then, undergraduate tuition and
+mandatory fees across American universities
+
+5
+00:00:10,580 --> 00:00:13,800
+averaged just $1,679 a year.
+
+6
+00:00:14,100 --> 00:00:15,380
+That feels almost unreal today.
+
+7
+00:00:15,700 --> 00:00:18,240
+Even after you adjust that old invoice
+for decades of consumer inflation,
+
+8
+00:00:18,660 --> 00:00:20,520
+it still wouldn't crush a
+middle-class family budget.
+
+9
+00:00:20,860 --> 00:00:22,660
+Now lay the latest federal
+figures right beside it.
+
+10
+00:00:22,860 --> 00:00:26,300
+Data from the National Center for
+Education Statistics shows real inflation-adjusted
+
+11
+00:00:26,320 --> 00:00:29,480
+tuition climbed from $5,999 up to
+
+12
+00:00:29,500 --> 00:00:31,740
+$17,996.
+
+13
+00:00:31,760 --> 00:00:34,680
+That isn't ordinary inflation creeping
+along beside groceries or gasoline.
+
+14
+00:00:35,220 --> 00:00:39,320
+Strip general price growth completely out,
+and published tuition still costs 3x more
+
+15
+00:00:39,340 --> 00:00:40,340
+in real purchasing power.
+
+16
+00:00:40,520 --> 00:00:41,960
+Almost nothing else you
+buy behaved that way.
+
+17
+00:00:41,980 --> 00:00:43,800
+Flat-screen televisions
+collapsed in real price.
+
+18
+00:00:44,220 --> 00:00:46,100
+Personal computers got faster
+while getting far cheaper.
+
+19
+00:00:46,560 --> 00:00:48,740
+Yet higher education sprinted
+in the opposite direction,
+
+20
+00:00:49,120 --> 00:00:51,960
+even though a freshman lecture still runs
+on a professor speaking to rows of wooden
+
+21
+00:00:51,980 --> 00:00:52,640
+chairs.
+
+22
+00:00:52,660 --> 00:00:56,360
+At the same time, combined federal, state,
+and campus grants now knock roughly 84%
+
+23
+00:00:57,020 --> 00:00:58,600
+off average in-state
+public sticker tuition,
+
+24
+00:00:59,060 --> 00:01:02,240
+while full-time faculty salaries barely
+outpaced inflation during the 2000s.
+
+25
+00:01:02,440 --> 00:01:04,360
+You'd expect a market this
+expensive to empty out overnight.
+
+26
+00:01:05,000 --> 00:01:07,620
+Instead, campuses stayed packed
+and household debt kept climbing.
+
+27
+00:01:08,060 --> 00:01:09,780
+So where did every extra
+dollar actually go?
+
+28
+00:01:10,320 --> 00:01:13,280
+Open the official federal data, because
+a set of interlocking forces built an
+
+29
+00:01:13,300 --> 00:01:15,540
+automatic tuition escalator
+you're still paying for.
+
+30
+00:01:16,967 --> 00:01:20,007
+Split that national average apart, and
+the surge hits public and private schools
+
+31
+00:01:20,027 --> 00:01:20,627
+alike.
+
+32
+00:01:20,647 --> 00:01:21,647
+Start with public universities,
+
+33
+00:01:21,827 --> 00:01:25,107
+the institutions built specifically to
+keep higher education affordable for local
+
+34
+00:01:25,127 --> 00:01:25,887
+residents.
+
+35
+00:01:25,907 --> 00:01:29,747
+Back then, average public tuition
+and fees sat at $804 in nominal cash.
+
+36
+00:01:30,167 --> 00:01:34,187
+In the latest federal data,
+that public bill reached $9,872,
+
+37
+00:01:34,207 --> 00:01:36,847
+more than 3.4x higher even
+after stripping out inflation.
+
+38
+00:01:37,367 --> 00:01:40,187
+Private nonprofit universities climbed
+on a similarly steep trajectory.
+
+39
+00:01:40,547 --> 00:01:44,367
+Their published tuition and fees
+reached $39,408 in federal records,
+
+40
+00:01:44,387 --> 00:01:48,027
+roughly 3x higher in real terms than
+private colleges charged decades earlier.
+
+41
+00:01:48,367 --> 00:01:50,627
+Once families also add dorm
+housing and campus meal plans,
+
+42
+00:01:50,967 --> 00:01:54,367
+the full annual bill stretches far beyond
+what any summer job could ever cover.
+
+43
+00:01:54,607 --> 00:01:56,827
+Compare college prices against
+everything else your household buys.
+
+44
+00:01:57,247 --> 00:02:00,147
+Federal Reserve researchers tracking
+Bureau of Labor Statistics data found that
+
+45
+00:02:00,167 --> 00:02:03,987
+college tuition grew above 7% a year for
+decades while general inflation hovered
+
+46
+00:02:04,007 --> 00:02:05,007
+near half that pace.
+
+47
+00:02:05,407 --> 00:02:09,447
+Even during a calmer stretch later on, BLS
+measured tuition rising 63% while overall
+
+48
+00:02:09,467 --> 00:02:11,467
+consumer prices climbed just 21%.
+
+49
+00:02:11,487 --> 00:02:14,947
+Tuition consistently outran everyday
+inflation, yet students didn't walk away.
+
+50
+00:02:15,387 --> 00:02:18,327
+In any ordinary industry, raising prices
+that aggressively triggers a customer
+
+51
+00:02:18,347 --> 00:02:19,007
+revolt.
+
+52
+00:02:19,027 --> 00:02:21,207
+Shoppers leave, lean
+rivals undercut incumbents,
+
+53
+00:02:21,227 --> 00:02:22,467
+and profit margins snap back down.
+
+54
+00:02:22,847 --> 00:02:24,607
+Instead, millions of
+students kept enrolling.
+
+55
+00:02:24,827 --> 00:02:27,907
+Even more puzzling, public and private
+schools jumped in lockstep despite running on
+
+56
+00:02:27,927 --> 00:02:28,987
+totally different funding models.
+
+57
+00:02:29,467 --> 00:02:31,327
+So why didn't competition break the surge?
+
+58
+00:02:31,347 --> 00:02:32,567
+Start inside state capitol budget rooms.
+
+59
+00:02:34,267 --> 00:02:37,647
+For generations, public universities
+stayed cheap because state taxpayers covered
+
+60
+00:02:37,667 --> 00:02:40,427
+nearly all of the operating bill
+before you ever stepped on campus.
+
+61
+00:02:40,807 --> 00:02:43,647
+Open the annual state finance report
+from the State Higher Education Executive
+
+62
+00:02:43,667 --> 00:02:45,847
+Officers association, known as SHEEO.
+
+63
+00:02:45,867 --> 00:02:50,167
+In fiscal 1980, students contributed
+just 20.9% of public higher-education
+
+64
+00:02:50,187 --> 00:02:51,847
+educational revenue through net tuition.
+
+65
+00:02:52,487 --> 00:02:54,207
+State appropriations picked
+up almost everything else.
+
+66
+00:02:54,547 --> 00:02:57,567
+Over the decades that followed, that
+funding split tilted sharply toward families.
+
+67
+00:02:58,047 --> 00:03:01,667
+In the latest state finance cycle,
+students supplied 38.4% of public educational
+
+68
+00:03:01,687 --> 00:03:05,287
+revenue overall, and 48.8% at
+public four-year universities.
+
+69
+00:03:05,787 --> 00:03:08,787
+Across many states, student tuition
+now supplies more than half of public
+
+70
+00:03:08,807 --> 00:03:11,947
+educational revenue, while real net
+tuition per student more than doubled.
+
+71
+00:03:12,287 --> 00:03:13,487
+So why did state capitols pull back?
+
+72
+00:03:13,827 --> 00:03:16,187
+Higher education absorbs
+just 8.8% of state budgets,
+
+73
+00:03:16,387 --> 00:03:19,567
+so universities act like the classic
+fiscal balance wheel during downturns.
+
+74
+00:03:19,687 --> 00:03:22,867
+When tax receipts fall, lawmakers face
+rigid spending mandates elsewhere in the
+
+75
+00:03:22,887 --> 00:03:25,307
+state budget, so they cut
+campus appropriations instead.
+
+76
+00:03:25,687 --> 00:03:28,947
+Universities raise tuition to plug the
+hole, yet tuition almost never drops back
+
+77
+00:03:28,967 --> 00:03:29,787
+when the economy recovers.
+
+78
+00:03:29,807 --> 00:03:34,127
+Even recently, 24 states still funded less
+per student after inflation than before
+
+79
+00:03:34,147 --> 00:03:35,187
+the 2008 downturn.
+
+80
+00:03:35,487 --> 00:03:38,547
+Public campuses also recruited more
+nonresident freshmen paying far higher
+
+81
+00:03:38,567 --> 00:03:39,567
+nonresident tuition.
+
+82
+00:03:39,747 --> 00:03:42,027
+That shift lowered the local
+in-state freshman share from 82%
+
+83
+00:03:42,487 --> 00:03:43,707
+down to 76%.
+
+84
+00:03:43,727 --> 00:03:46,587
+State disinvestment explains a
+massive slice of public sticker shock.
+
+85
+00:03:46,887 --> 00:03:50,147
+However, private nonprofit universities
+don't rely on state appropriations at all,
+
+86
+00:03:50,527 --> 00:03:52,807
+yet their real tuition tripled
+right alongside public schools.
+
+87
+00:03:53,287 --> 00:03:54,687
+What lifted both sectors at the same time?
+
+88
+00:03:55,007 --> 00:03:56,247
+Follow the federal credit faucet.
+
+89
+00:03:57,767 --> 00:03:59,407
+When you shop for groceries
+or rent an apartment,
+
+90
+00:03:59,787 --> 00:04:02,427
+sellers hit a strict wall: your
+monthly paycheck and your bank balance.
+
+91
+00:04:02,787 --> 00:04:06,567
+Higher education broke that ceiling by
+plugging directly into guaranteed federal
+
+92
+00:04:06,587 --> 00:04:07,447
+student credit.
+
+93
+00:04:07,467 --> 00:04:10,847
+For decades, economists argued over
+whether generous student loans actually rescued
+
+94
+00:04:10,867 --> 00:04:13,447
+families or simply let
+campuses charge higher prices.
+
+95
+00:04:14,147 --> 00:04:17,407
+Economists David Lucca, Taylor Nadauld,
+and Karen Shen put that question to an
+
+96
+00:04:17,427 --> 00:04:20,447
+empirical test across 5,560 colleges.
+
+97
+00:04:21,027 --> 00:04:23,627
+Published as a New York Fed study and
+in the Review of Financial Studies,
+
+98
+00:04:23,807 --> 00:04:27,227
+their econometric study tracked tuition
+right after Congress raised federal loan
+
+99
+00:04:27,247 --> 00:04:27,807
+caps.
+
+100
+00:04:27,827 --> 00:04:28,887
+The pass-through was striking.
+
+101
+00:04:29,267 --> 00:04:31,667
+For every extra dollar in
+subsidized federal loan maximums,
+
+102
+00:04:31,727 --> 00:04:34,647
+universities raised sticker
+tuition by roughly 60 cents.
+
+103
+00:04:35,147 --> 00:04:37,687
+Unsubsidized federal loan hikes passed
+through roughly 20 cents per dollar,
+
+104
+00:04:38,047 --> 00:04:41,187
+and schools didn't offset those increases
+with larger institutional grants.
+
+105
+00:04:41,567 --> 00:04:42,607
+Keep the evidence balanced, though.
+
+106
+00:04:42,827 --> 00:04:45,407
+In their published journal paper,
+Pell Grant changes showed positive but
+
+107
+00:04:45,427 --> 00:04:48,547
+statistically insignificant pass-through,
+and the sharpest price hikes hit
+
+108
+00:04:48,567 --> 00:04:51,007
+expensive, private, for-profit,
+and two-year schools.
+
+109
+00:04:51,387 --> 00:04:54,867
+Meanwhile, a separate macroeconomic study
+cited by the Kansas City Fed attributed
+
+110
+00:04:54,887 --> 00:04:57,927
+roughly 40% of long-run tuition
+growth to higher borrowing limits.
+
+111
+00:04:58,347 --> 00:04:59,847
+You can spot the feedback
+trap immediately.
+
+112
+00:05:00,347 --> 00:05:03,367
+Tuition climbs, lawmakers expand loan
+limits so families can still afford
+
+113
+00:05:03,387 --> 00:05:07,067
+enrollment, yet supply-constrained
+colleges absorb a major share of that fresh
+
+114
+00:05:07,087 --> 00:05:09,027
+credit straight into
+higher sticker prices.
+
+115
+00:05:09,387 --> 00:05:12,587
+Credit explains how students could pay
+more, but it still doesn't explain why
+
+116
+00:05:12,607 --> 00:05:15,227
+universities spend so much per
+student once the cash arrives.
+
+117
+00:05:15,747 --> 00:05:17,567
+That answer hides inside campus payrolls.
+
+118
+00:05:19,067 --> 00:05:21,667
+Walk onto any college quad and look
+at what you're actually purchasing.
+
+119
+00:05:22,187 --> 00:05:24,487
+You aren't buying stamped
+aluminum or automated microchips.
+
+120
+00:05:24,807 --> 00:05:27,287
+You're buying live hours from
+highly educated specialists.
+
+121
+00:05:27,907 --> 00:05:29,947
+In economics, that triggers
+Baumol's cost disease.
+
+122
+00:05:30,367 --> 00:05:33,587
+Factory robotics let automakers assemble
+far more vehicles per worker than decades
+
+123
+00:05:33,607 --> 00:05:35,667
+ago, so real car prices stayed anchored.
+
+124
+00:05:36,007 --> 00:05:39,627
+Yet a college professor still teaches
+roughly the same seminar size as in 1980.
+
+125
+00:05:40,187 --> 00:05:41,187
+Labor absorbs nearly 80%
+
+126
+00:05:41,527 --> 00:05:43,167
+of a typical university operating budget.
+
+127
+00:05:43,427 --> 00:05:45,427
+Because skilled pay climbed
+across the broader economy,
+
+128
+00:05:45,447 --> 00:05:48,327
+colleges had to raise salaries just to
+keep staff from leaving for corporate
+
+129
+00:05:48,347 --> 00:05:49,147
+employers.
+
+130
+00:05:49,167 --> 00:05:52,767
+Economists Robert Archibald and David
+Feldman tracked 69 federal consumer categories
+
+131
+00:05:52,787 --> 00:05:56,447
+across decades and showed that higher
+education moved in lockstep with doctors,
+
+132
+00:05:56,547 --> 00:05:59,067
+dentists, and legal services
+instead of factory goods.
+
+133
+00:05:59,447 --> 00:06:00,987
+Still, one figure flips the story.
+
+134
+00:06:01,347 --> 00:06:05,067
+If rising skilled wages drove campus
+costs, why did real full-time faculty salaries
+
+135
+00:06:05,087 --> 00:06:07,587
+grow less than 1% a year during the 2000s?
+
+136
+00:06:07,807 --> 00:06:10,787
+Open a Delta Cost Project staffing
+report built on federal IPEDS records.
+
+137
+00:06:11,407 --> 00:06:15,107
+Across research campuses, the ratio of
+staff per administrator dropped roughly 40%.
+
+138
+00:06:15,127 --> 00:06:18,367
+Top executives stayed tiny at
+under 6% of public campus jobs.
+
+139
+00:06:18,847 --> 00:06:22,227
+Instead, campuses hired waves of
+non-instructional professionals across compliance,
+
+140
+00:06:22,667 --> 00:06:26,867
+technology, advising, and student
+services, swelling to a quarter of campus jobs and
+
+141
+00:06:26,887 --> 00:06:29,067
+outnumbering full-time faculty
+at major research schools.
+
+142
+00:06:29,507 --> 00:06:30,527
+Yet even with heavier staffing,
+
+143
+00:06:30,987 --> 00:06:33,827
+the number printed on a university
+brochure still hides one massive twist.
+
+144
+00:06:35,434 --> 00:06:38,454
+Open a college financial aid brochure
+today, and the headline sticker prices feel
+
+145
+00:06:38,474 --> 00:06:39,474
+impossible.
+
+146
+00:06:39,694 --> 00:06:42,734
+A pricing report from the College Board
+puts average published tuition and fees at
+
+147
+00:06:42,754 --> 00:06:47,894
+$12,290 for public in-state students
+and $46,350 at private nonprofit
+
+148
+00:06:47,914 --> 00:06:48,914
+universities.
+
+149
+00:06:49,094 --> 00:06:52,014
+Almost anyone glancing at those numbers
+assumes every freshman writes that full
+
+150
+00:06:52,034 --> 00:06:52,614
+check.
+
+151
+00:06:52,634 --> 00:06:53,634
+Most students never do.
+
+152
+00:06:53,694 --> 00:06:56,614
+Subtract federal, state, and campus
+grants, and average net tuition drops sharply.
+
+153
+00:06:56,954 --> 00:06:59,954
+At public universities, first-time local
+students pay an estimated average of just
+
+154
+00:06:59,974 --> 00:07:02,654
+$1,920 in net tuition, an 84%
+
+155
+00:07:03,194 --> 00:07:04,114
+discount off sticker.
+
+156
+00:07:04,134 --> 00:07:05,134
+At private nonprofits,
+
+157
+00:07:05,334 --> 00:07:08,054
+average net tuition
+drops to $17,280 instead.
+
+158
+00:07:08,374 --> 00:07:09,874
+Federal and state grants
+absorb part of that gap,
+
+159
+00:07:10,074 --> 00:07:13,854
+while universities themselves distribute
+$88.9 billion a year in institutional
+
+160
+00:07:13,874 --> 00:07:14,874
+tuition discounts.
+
+161
+00:07:15,114 --> 00:07:17,494
+Economists recognize that exact
+playbook from commercial airlines:
+
+162
+00:07:17,814 --> 00:07:19,614
+post a towering list price
+for wealthy families,
+
+163
+00:07:19,634 --> 00:07:20,634
+nonresident applicants,
+
+164
+00:07:21,034 --> 00:07:24,014
+and loan-backed students, then hand out
+customized grants to fill every remaining
+
+165
+00:07:24,034 --> 00:07:24,554
+chair.
+
+166
+00:07:24,574 --> 00:07:27,054
+Financial aid applications act like
+a live household pricing meter.
+
+167
+00:07:27,394 --> 00:07:29,334
+However, most headlines
+miss one real turning point.
+
+168
+00:07:29,354 --> 00:07:33,214
+Inflation-adjusted public sticker tuition
+actually peaked a decade ago and fell 8%
+
+169
+00:07:33,514 --> 00:07:34,154
+since then.
+
+170
+00:07:34,174 --> 00:07:36,294
+So why do you still feel
+squeezed at checkout?
+
+171
+00:07:36,314 --> 00:07:39,314
+Housing, meals, books, and living expenses
+push full annual student budgets far
+
+172
+00:07:39,334 --> 00:07:42,334
+higher than headline tuition, while
+median family incomes grew far slower.
+
+173
+00:07:42,694 --> 00:07:46,614
+With federal student debt past $1.7
+trillion across 42.8 million recipients,
+
+174
+00:07:47,094 --> 00:07:48,674
+why haven't families simply walked away?
+
+175
+00:07:50,201 --> 00:07:52,661
+With sticker tuition
+triple its 1980 real level,
+
+176
+00:07:52,881 --> 00:07:54,121
+you'd expect enrollment to collapse.
+
+177
+00:07:54,701 --> 00:07:57,821
+It hasn't, because skipping a degree
+still carries a heavy earnings penalty.
+
+178
+00:07:58,121 --> 00:08:01,121
+Recent Bureau of Labor Statistics data
+shows full-time workers with a bachelor's
+
+179
+00:08:01,141 --> 00:08:03,841
+degree earned a median $1,578 a week,
+
+180
+00:08:03,861 --> 00:08:06,281
+with far lower joblessness
+than non-graduates.
+
+181
+00:08:06,301 --> 00:08:08,001
+Compare that against workers
+holding only a high school diploma,
+
+182
+00:08:08,021 --> 00:08:10,441
+who earned a median $966 a week.
+
+183
+00:08:10,681 --> 00:08:13,661
+That creates a 63.4% weekly
+pay advantage before taxes.
+
+184
+00:08:14,101 --> 00:08:16,941
+Because that wage gap keeps student
+demand stubbornly inelastic,
+
+185
+00:08:16,961 --> 00:08:19,801
+universities hold pricing power
+few ordinary businesses ever enjoy.
+
+186
+00:08:20,261 --> 00:08:22,621
+So millions of families keep
+signing promissory notes anyway.
+
+187
+00:08:23,041 --> 00:08:25,921
+Even though total annual student borrowing
+fell sharply after inflation from its
+
+188
+00:08:25,941 --> 00:08:28,881
+peak, almost half of bachelor's
+graduates still finish carrying debt,
+
+189
+00:08:29,081 --> 00:08:31,561
+with borrowers averaging $30,220.
+
+190
+00:08:31,581 --> 00:08:32,921
+Borrowing shifted upward instead.
+
+191
+00:08:33,561 --> 00:08:36,761
+Graduate and professional students now
+absorb 48% of annual federal student loans
+
+192
+00:08:37,001 --> 00:08:39,121
+even though they represent
+just 17% of total enrollment.
+
+193
+00:08:39,521 --> 00:08:41,541
+Stack all of those gears together:
+retreating state budgets,
+
+194
+00:08:41,561 --> 00:08:44,001
+60-cent credit pass-through,
+labor-heavy cost disease,
+
+195
+00:08:44,241 --> 00:08:45,481
+and aggressive tuition discounting.
+
+196
+00:08:45,621 --> 00:08:48,821
+Higher education stops looking like an
+accidental pricing mistake and works like a
+
+197
+00:08:48,841 --> 00:08:51,001
+dual-price funnel built
+around inelastic demand.
+
+198
+00:08:51,381 --> 00:08:53,921
+Yet college isn't the only household
+bill running that exact playbook.
+
+199
+00:08:54,361 --> 00:08:56,821
+When third-party payers collide with
+rigid supply inside American healthcare,
+
+200
+00:08:57,201 --> 00:08:59,921
+the same sticker-price illusion
+pushes hospital bills even higher,
+
+201
+00:09:00,261 --> 00:09:02,481
+which leads straight into the
+forensic math behind medical pricing.

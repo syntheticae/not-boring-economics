@@ -1,0 +1,99 @@
+{
+  "episode": "ep39",
+  "title": "Why College Costs 3x More Than in 1980",
+  "thumbnail": "LOAN LOOP",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "3x": "three times",
+    "3.4x": "three point four times",
+    "BLS": "B L S",
+    "SHEEO": "Shee-oh",
+    "IPEDS": "Eye-peds",
+    "Baumol's": "Baw-mullz",
+    "Lucca": "Loo-kah",
+    "Nadauld": "Nay-dawld",
+    "Archibald": "Arch-ih-bald",
+    "5,560": "five thousand five hundred sixty",
+    "$1,679": "one thousand six hundred seventy nine dollars",
+    "$5,999": "five thousand nine hundred ninety nine dollars",
+    "$17,996": "seventeen thousand nine hundred ninety six dollars",
+    "$804": "eight hundred four dollars",
+    "$9,872": "nine thousand eight hundred seventy two dollars",
+    "$39,408": "thirty nine thousand four hundred eight dollars",
+    "$12,290": "twelve thousand two hundred ninety dollars",
+    "$46,350": "forty six thousand three hundred fifty dollars",
+    "$1,920": "one thousand nine hundred twenty dollars",
+    "$17,280": "seventeen thousand two hundred eighty dollars",
+    "$88.9 billion": "eighty eight point nine billion dollars",
+    "$1.7 trillion": "one point seven trillion dollars",
+    "$1,578": "one thousand five hundred seventy eight dollars",
+    "$966": "nine hundred sixty six dollars",
+    "$30,220": "thirty thousand two hundred twenty dollars"
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "compId": "Ep39Ch01",
+      "title": "The Tuition Paradox",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:tuition_paradox_hook]] You pay 3x more for college tuition than in 1980, yet the lecture hall never changed. Pick up a typical university invoice from that fall. Back then, undergraduate tuition and mandatory fees across American universities averaged just $1,679 a year. That feels almost unreal today. Even after you adjust that old invoice for decades of consumer inflation, it still wouldn't crush a middle-class family budget. [[BEAT:tripled_real_bill]] Now lay the latest federal figures right beside it. Data from the National Center for Education Statistics shows real inflation-adjusted tuition climbed from $5,999 up to $17,996. That isn't ordinary inflation creeping along beside groceries or gasoline. Strip general price growth completely out, and published tuition still costs 3x more in real purchasing power. [[BEAT:economic_contradiction]] Almost nothing else you buy behaved that way. Flat-screen televisions collapsed in real price. Personal computers got faster while getting far cheaper. Yet higher education sprinted in the opposite direction, even though a freshman lecture still runs on a professor speaking to rows of wooden chairs. [[BEAT:open_loop_setup]] At the same time, combined federal, state, and campus grants now knock roughly 84% off average in-state public sticker tuition, while full-time faculty salaries barely outpaced inflation during the 2000s. You'd expect a market this expensive to empty out overnight. Instead, campuses stayed packed and household debt kept climbing. So where did every extra dollar actually go? Open the official federal data, because a set of interlocking forces built an automatic tuition escalator you're still paying for."
+      ]
+    },
+    {
+      "id": "ch02",
+      "compId": "Ep39Ch02",
+      "title": "Sticker Price Versus Inflation",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:public_vs_private_split]] Split that national average apart, and the surge hits public and private schools alike. Start with public universities, the institutions built specifically to keep higher education affordable for local residents. Back then, average public tuition and fees sat at $804 in nominal cash. In the latest federal data, that public bill reached $9,872, more than 3.4x higher even after stripping out inflation. [[BEAT:private_nonprofit_surge]] Private nonprofit universities climbed on a similarly steep trajectory. Their published tuition and fees reached $39,408 in federal records, roughly 3x higher in real terms than private colleges charged decades earlier. Once families also add dorm housing and campus meal plans, the full annual bill stretches far beyond what any summer job could ever cover. [[BEAT:cpi_outrun]] Compare college prices against everything else your household buys. Federal Reserve researchers tracking Bureau of Labor Statistics data found that college tuition grew above 7% a year for decades while general inflation hovered near half that pace. Even during a calmer stretch later on, BLS measured tuition rising 63% while overall consumer prices climbed just 21%. [[BEAT:open_loop_one]] Tuition consistently outran everyday inflation, yet students didn't walk away. In any ordinary industry, raising prices that aggressively triggers a customer revolt. Shoppers leave, lean rivals undercut incumbents, and profit margins snap back down. Instead, millions of students kept enrolling. Even more puzzling, public and private schools jumped in lockstep despite running on totally different funding models. So why didn't competition break the surge? Start inside state capitol budget rooms."
+      ]
+    },
+    {
+      "id": "ch03",
+      "compId": "Ep39Ch03",
+      "title": "When States Stepped Back",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:taxpayer_shift_intro]] For generations, public universities stayed cheap because state taxpayers covered nearly all of the operating bill before you ever stepped on campus. Open the annual state finance report from the State Higher Education Executive Officers association, known as SHEEO. In fiscal 1980, students contributed just 20.9% of public higher-education educational revenue through net tuition. State appropriations picked up almost everything else. [[BEAT:revenue_flip_ledger]] Over the decades that followed, that funding split tilted sharply toward families. In the latest state finance cycle, students supplied 38.4% of public educational revenue overall, and 48.8% at public four-year universities. Across many states, student tuition now supplies more than half of public educational revenue, while real net tuition per student more than doubled. [[BEAT:recession_ratchet]] So why did state capitols pull back? Higher education absorbs just 8.8% of state budgets, so universities act like the classic fiscal balance wheel during downturns. When tax receipts fall, lawmakers face rigid spending mandates elsewhere in the state budget, so they cut campus appropriations instead. Universities raise tuition to plug the hole, yet tuition almost never drops back when the economy recovers. Even recently, 24 states still funded less per student after inflation than before the 2008 downturn. [[BEAT:open_loop_two]] Public campuses also recruited more nonresident freshmen paying far higher nonresident tuition. That shift lowered the local in-state freshman share from 82% down to 76%. State disinvestment explains a massive slice of public sticker shock. However, private nonprofit universities don't rely on state appropriations at all, yet their real tuition tripled right alongside public schools. What lifted both sectors at the same time? Follow the federal credit faucet."
+      ]
+    },
+    {
+      "id": "ch04",
+      "compId": "Ep39Ch04",
+      "title": "The Loan Loop",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:credit_wall_contrast]] When you shop for groceries or rent an apartment, sellers hit a strict wall: your monthly paycheck and your bank balance. Higher education broke that ceiling by plugging directly into guaranteed federal student credit. For decades, economists argued over whether generous student loans actually rescued families or simply let campuses charge higher prices. [[BEAT:ny_fed_passthrough]] Economists David Lucca, Taylor Nadauld, and Karen Shen put that question to an empirical test across 5,560 colleges. Published as a New York Fed study and in the Review of Financial Studies, their econometric study tracked tuition right after Congress raised federal loan caps. The pass-through was striking. For every extra dollar in subsidized federal loan maximums, universities raised sticker tuition by roughly 60 cents. [[BEAT:nuance_and_limits]] Unsubsidized federal loan hikes passed through roughly 20 cents per dollar, and schools didn't offset those increases with larger institutional grants. Keep the evidence balanced, though. In their published journal paper, Pell Grant changes showed positive but statistically insignificant pass-through, and the sharpest price hikes hit expensive, private, for-profit, and two-year schools. Meanwhile, a separate macroeconomic study cited by the Kansas City Fed attributed roughly 40% of long-run tuition growth to higher borrowing limits. [[BEAT:feedback_trap]] You can spot the feedback trap immediately. Tuition climbs, lawmakers expand loan limits so families can still afford enrollment, yet supply-constrained colleges absorb a major share of that fresh credit straight into higher sticker prices. Credit explains how students could pay more, but it still doesn't explain why universities spend so much per student once the cash arrives. That answer hides inside campus payrolls."
+      ]
+    },
+    {
+      "id": "ch05",
+      "compId": "Ep39Ch05",
+      "title": "Cost Disease and Campus Payrolls",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:baumol_seminar_trap]] Walk onto any college quad and look at what you're actually purchasing. You aren't buying stamped aluminum or automated microchips. You're buying live hours from highly educated specialists. In economics, that triggers Baumol's cost disease. Factory robotics let automakers assemble far more vehicles per worker than decades ago, so real car prices stayed anchored. Yet a college professor still teaches roughly the same seminar size as in 1980. [[BEAT:service_sector_lockstep]] Labor absorbs nearly 80% of a typical university operating budget. Because skilled pay climbed across the broader economy, colleges had to raise salaries just to keep staff from leaving for corporate employers. Economists Robert Archibald and David Feldman tracked 69 federal consumer categories across decades and showed that higher education moved in lockstep with doctors, dentists, and legal services instead of factory goods. [[BEAT:admin_staff_surge]] Still, one figure flips the story. If rising skilled wages drove campus costs, why did real full-time faculty salaries grow less than 1% a year during the 2000s? Open a Delta Cost Project staffing report built on federal IPEDS records. Across research campuses, the ratio of staff per administrator dropped roughly 40%. [[BEAT:professional_wave]] Top executives stayed tiny at under 6% of public campus jobs. Instead, campuses hired waves of non-instructional professionals across compliance, technology, advising, and student services, swelling to a quarter of campus jobs and outnumbering full-time faculty at major research schools. Yet even with heavier staffing, the number printed on a university brochure still hides one massive twist."
+      ]
+    },
+    {
+      "id": "ch06",
+      "compId": "Ep39Ch06",
+      "title": "The Sticker Price Illusion",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:sticker_shock_brochure]] Open a college financial aid brochure today, and the headline sticker prices feel impossible. A pricing report from the College Board puts average published tuition and fees at $12,290 for public in-state students and $46,350 at private nonprofit universities. Almost anyone glancing at those numbers assumes every freshman writes that full check. [[BEAT:net_price_reveal]] Most students never do. Subtract federal, state, and campus grants, and average net tuition drops sharply. At public universities, first-time local students pay an estimated average of just $1,920 in net tuition, an 84% discount off sticker. At private nonprofits, average net tuition drops to $17,280 instead. [[BEAT:price_discrimination_engine]] Federal and state grants absorb part of that gap, while universities themselves distribute $88.9 billion a year in institutional tuition discounts. Economists recognize that exact playbook from commercial airlines: post a towering list price for wealthy families, nonresident applicants, and loan-backed students, then hand out customized grants to fill every remaining chair. Financial aid applications act like a live household pricing meter. [[BEAT:total_cost_squeeze]] However, most headlines miss one real turning point. Inflation-adjusted public sticker tuition actually peaked a decade ago and fell 8% since then. So why do you still feel squeezed at checkout? Housing, meals, books, and living expenses push full annual student budgets far higher than headline tuition, while median family incomes grew far slower. With federal student debt past $1.7 trillion across 42.8 million recipients, why haven't families simply walked away?"
+      ]
+    },
+    {
+      "id": "ch07",
+      "compId": "Ep39Ch07",
+      "title": "Why You Still Sign",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:wage_premium_magnet]] With sticker tuition triple its 1980 real level, you'd expect enrollment to collapse. It hasn't, because skipping a degree still carries a heavy earnings penalty. Recent Bureau of Labor Statistics data shows full-time workers with a bachelor's degree earned a median $1,578 a week, with far lower joblessness than non-graduates. [[BEAT:earnings_gap_math]] Compare that against workers holding only a high school diploma, who earned a median $966 a week. That creates a 63.4% weekly pay advantage before taxes. Because that wage gap keeps student demand stubbornly inelastic, universities hold pricing power few ordinary businesses ever enjoy. So millions of families keep signing promissory notes anyway. [[BEAT:grad_debt_shift]] Even though total annual student borrowing fell sharply after inflation from its peak, almost half of bachelor's graduates still finish carrying debt, with borrowers averaging $30,220. Borrowing shifted upward instead. Graduate and professional students now absorb 48% of annual federal student loans even though they represent just 17% of total enrollment. [[BEAT:forward_bridge]] Stack all of those gears together: retreating state budgets, 60-cent credit pass-through, labor-heavy cost disease, and aggressive tuition discounting. Higher education stops looking like an accidental pricing mistake and works like a dual-price funnel built around inelastic demand. Yet college isn't the only household bill running that exact playbook. When third-party payers collide with rigid supply inside American healthcare, the same sticker-price illusion pushes hospital bills even higher, which leads straight into the forensic math behind medical pricing."
+      ]
+    }
+  ]
+}

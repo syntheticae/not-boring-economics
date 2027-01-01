@@ -1,0 +1,29 @@
+{
+  "episode": "ep39",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "$12,290": "twelve thousand two hundred ninety dollars",
+    "$46,350": "forty six thousand three hundred fifty dollars",
+    "$1,920": "one thousand nine hundred twenty dollars",
+    "$88.9 billion": "eighty eight point nine billion dollars"
+  },
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep39Short1Vertical",
+      "kind": "standalone_short",
+      "title": "How Loan Caps Add 60¢ Per $1 to Tuition",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "text": "[[BEAT:hook]] How can your extra loan dollar still cost 60 cents more? [[BEAT:loan_paradox]] Federal student loans were built to make college affordable. Yet real tuition tripled since 1980. [[PAUSE:0.52]] [[BEAT:ny_fed_engine]] New York Fed economists tracked over five thousand colleges after Congress raised federal loan caps. For every extra dollar in subsidized student loan limits, schools raised sticker tuition by roughly 60 cents, while unsubsidized loan hikes passed through 20 cents per dollar. Campuses absorbed bigger borrowing ceilings into higher list prices without raising grants. [[PAUSE:0.50]] [[BEAT:loop_turn]] Lawmakers expand credit, colleges capture the spread, and your loan balance climbs faster. The full college price breakdown is linked right below."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep39Short2Vertical",
+      "kind": "standalone_short",
+      "title": "Why Grants Cut Public Tuition Bills 84%",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "text": "[[BEAT:hook]] Grants slash your public tuition bill 84%, yet debt still climbs. [[BEAT:sticker_illusion]] Open a college brochure, and in-state public tuition averages $12,290 while private nonprofits hit $46,350. Most freshmen never pay those list prices. [[PAUSE:0.52]] [[BEAT:net_discount_engine]] College Board data shows combined federal, state, and campus grants cut average net public tuition down to $1,920. Universities supply $88.9 billion a year in institutional discounts to run textbook price discrimination. High sticker prices capture wealthier families and loan-backed borrowers while tailored grants fill empty desks. [[PAUSE:0.50]] [[BEAT:loop_turn]] Your college invoice works just like airline seat pricing. The full tuition breakdown is linked right below."
+    }
+  ]
+}

@@ -1,0 +1,1263 @@
+{
+  "episode": "ep39",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep39Short1Vertical",
+      "title": "How Loan Caps Add 60\u00a2 Per $1 to Tuition",
+      "voSrc": "audio/ep39/vertical/ep39_short1_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "voDurationSec": 35.155,
+      "wpm": 179.3,
+      "durationFrames": 1078,
+      "durationSec": 35.933,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.48,
+      "maxBeatSec": 19.4,
+      "pauseWindowsSec": [
+        [
+          8.41,
+          8.93
+        ],
+        [
+          27.74,
+          28.24
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 116,
+          "durationFrames": 116,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 116
+            }
+          ]
+        },
+        {
+          "id": "b02_loan_paradox",
+          "role": "loan_paradox",
+          "startFrame": 116,
+          "endFrame": 276,
+          "durationFrames": 160,
+          "subBeats": [
+            {
+              "id": "b02_loan_paradox_s01",
+              "startFrame": 0,
+              "durationFrames": 80
+            },
+            {
+              "id": "b02_loan_paradox_s02",
+              "startFrame": 80,
+              "durationFrames": 80
+            }
+          ]
+        },
+        {
+          "id": "b03_ny_fed_engine",
+          "role": "ny_fed_engine",
+          "startFrame": 276,
+          "endFrame": 858,
+          "durationFrames": 582,
+          "subBeats": [
+            {
+              "id": "b03_ny_fed_engine_s01",
+              "startFrame": 0,
+              "durationFrames": 83
+            },
+            {
+              "id": "b03_ny_fed_engine_s02",
+              "startFrame": 83,
+              "durationFrames": 83
+            },
+            {
+              "id": "b03_ny_fed_engine_s03",
+              "startFrame": 166,
+              "durationFrames": 83
+            },
+            {
+              "id": "b03_ny_fed_engine_s04",
+              "startFrame": 249,
+              "durationFrames": 84
+            },
+            {
+              "id": "b03_ny_fed_engine_s05",
+              "startFrame": 333,
+              "durationFrames": 80
+            },
+            {
+              "id": "b03_ny_fed_engine_s06",
+              "startFrame": 413,
+              "durationFrames": 86
+            },
+            {
+              "id": "b03_ny_fed_engine_s07",
+              "startFrame": 499,
+              "durationFrames": 83
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_turn",
+          "role": "loop_turn",
+          "startFrame": 858,
+          "endFrame": 1078,
+          "durationFrames": 220,
+          "subBeats": [
+            {
+              "id": "b04_loop_turn_s01",
+              "startFrame": 0,
+              "durationFrames": 119
+            },
+            {
+              "id": "b04_loop_turn_s02",
+              "startFrame": 119,
+              "durationFrames": 101
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "How",
+          "startSec": 0.0,
+          "endSec": 0.1
+        },
+        {
+          "word": "can",
+          "startSec": 0.1,
+          "endSec": 0.22
+        },
+        {
+          "word": "your",
+          "startSec": 0.22,
+          "endSec": 0.34
+        },
+        {
+          "word": "extra",
+          "startSec": 0.34,
+          "endSec": 0.52
+        },
+        {
+          "word": "loan",
+          "startSec": 0.52,
+          "endSec": 0.94
+        },
+        {
+          "word": "dollar",
+          "startSec": 0.94,
+          "endSec": 1.26
+        },
+        {
+          "word": "still",
+          "startSec": 1.26,
+          "endSec": 1.6
+        },
+        {
+          "word": "cost",
+          "startSec": 1.6,
+          "endSec": 1.98
+        },
+        {
+          "word": "60",
+          "startSec": 1.98,
+          "endSec": 2.42
+        },
+        {
+          "word": "cents",
+          "startSec": 2.42,
+          "endSec": 2.84
+        },
+        {
+          "word": "more?",
+          "startSec": 2.84,
+          "endSec": 3.22
+        },
+        {
+          "word": "Federal",
+          "startSec": 3.88,
+          "endSec": 3.92
+        },
+        {
+          "word": "student",
+          "startSec": 3.88,
+          "endSec": 4.1
+        },
+        {
+          "word": "loans",
+          "startSec": 4.1,
+          "endSec": 4.4
+        },
+        {
+          "word": "were",
+          "startSec": 4.4,
+          "endSec": 4.62
+        },
+        {
+          "word": "built",
+          "startSec": 4.62,
+          "endSec": 4.76
+        },
+        {
+          "word": "to",
+          "startSec": 4.76,
+          "endSec": 4.88
+        },
+        {
+          "word": "make",
+          "startSec": 4.88,
+          "endSec": 4.98
+        },
+        {
+          "word": "college",
+          "startSec": 4.98,
+          "endSec": 5.2
+        },
+        {
+          "word": "affordable.",
+          "startSec": 5.2,
+          "endSec": 5.52
+        },
+        {
+          "word": "Yet",
+          "startSec": 5.94,
+          "endSec": 6.04
+        },
+        {
+          "word": "real",
+          "startSec": 6.04,
+          "endSec": 6.26
+        },
+        {
+          "word": "tuition",
+          "startSec": 6.26,
+          "endSec": 6.54
+        },
+        {
+          "word": "tripled",
+          "startSec": 6.54,
+          "endSec": 7.18
+        },
+        {
+          "word": "since",
+          "startSec": 7.18,
+          "endSec": 7.6
+        },
+        {
+          "word": "1980.",
+          "startSec": 7.6,
+          "endSec": 8.14
+        },
+        {
+          "word": "New",
+          "startSec": 9.2,
+          "endSec": 9.32
+        },
+        {
+          "word": "York",
+          "startSec": 9.32,
+          "endSec": 9.48
+        },
+        {
+          "word": "Fed",
+          "startSec": 9.48,
+          "endSec": 9.7
+        },
+        {
+          "word": "economists",
+          "startSec": 9.7,
+          "endSec": 10.1
+        },
+        {
+          "word": "tracked",
+          "startSec": 10.1,
+          "endSec": 10.46
+        },
+        {
+          "word": "over",
+          "startSec": 10.46,
+          "endSec": 10.78
+        },
+        {
+          "word": "five",
+          "startSec": 10.78,
+          "endSec": 11.047
+        },
+        {
+          "word": "thousand",
+          "startSec": 11.047,
+          "endSec": 11.58
+        },
+        {
+          "word": "colleges",
+          "startSec": 11.58,
+          "endSec": 11.98
+        },
+        {
+          "word": "after",
+          "startSec": 11.98,
+          "endSec": 12.26
+        },
+        {
+          "word": "Congress",
+          "startSec": 12.26,
+          "endSec": 12.6
+        },
+        {
+          "word": "raised",
+          "startSec": 12.6,
+          "endSec": 13.04
+        },
+        {
+          "word": "federal",
+          "startSec": 13.04,
+          "endSec": 13.26
+        },
+        {
+          "word": "loan",
+          "startSec": 13.26,
+          "endSec": 13.52
+        },
+        {
+          "word": "caps.",
+          "startSec": 13.52,
+          "endSec": 13.76
+        },
+        {
+          "word": "For",
+          "startSec": 14.24,
+          "endSec": 14.28
+        },
+        {
+          "word": "every",
+          "startSec": 14.26,
+          "endSec": 14.46
+        },
+        {
+          "word": "extra",
+          "startSec": 14.46,
+          "endSec": 14.68
+        },
+        {
+          "word": "dollar",
+          "startSec": 14.68,
+          "endSec": 15.18
+        },
+        {
+          "word": "in",
+          "startSec": 15.18,
+          "endSec": 15.36
+        },
+        {
+          "word": "subsidized",
+          "startSec": 15.36,
+          "endSec": 15.58
+        },
+        {
+          "word": "student",
+          "startSec": 15.58,
+          "endSec": 16.08
+        },
+        {
+          "word": "loan",
+          "startSec": 16.08,
+          "endSec": 16.26
+        },
+        {
+          "word": "limits,",
+          "startSec": 16.26,
+          "endSec": 16.54
+        },
+        {
+          "word": "schools",
+          "startSec": 16.76,
+          "endSec": 17.02
+        },
+        {
+          "word": "raised",
+          "startSec": 17.02,
+          "endSec": 17.38
+        },
+        {
+          "word": "sticker",
+          "startSec": 17.38,
+          "endSec": 17.82
+        },
+        {
+          "word": "tuition",
+          "startSec": 17.82,
+          "endSec": 18.06
+        },
+        {
+          "word": "by",
+          "startSec": 18.06,
+          "endSec": 18.44
+        },
+        {
+          "word": "roughly",
+          "startSec": 18.44,
+          "endSec": 18.7
+        },
+        {
+          "word": "60",
+          "startSec": 18.7,
+          "endSec": 19.26
+        },
+        {
+          "word": "cents,",
+          "startSec": 19.26,
+          "endSec": 19.78
+        },
+        {
+          "word": "while",
+          "startSec": 20.18,
+          "endSec": 20.38
+        },
+        {
+          "word": "unsubsidized",
+          "startSec": 20.38,
+          "endSec": 21.08
+        },
+        {
+          "word": "loan",
+          "startSec": 21.08,
+          "endSec": 21.28
+        },
+        {
+          "word": "hikes",
+          "startSec": 21.28,
+          "endSec": 21.52
+        },
+        {
+          "word": "passed",
+          "startSec": 21.52,
+          "endSec": 21.76
+        },
+        {
+          "word": "through",
+          "startSec": 21.76,
+          "endSec": 22.02
+        },
+        {
+          "word": "20",
+          "startSec": 22.02,
+          "endSec": 22.34
+        },
+        {
+          "word": "cents",
+          "startSec": 22.34,
+          "endSec": 22.56
+        },
+        {
+          "word": "per",
+          "startSec": 22.56,
+          "endSec": 22.74
+        },
+        {
+          "word": "dollar.",
+          "startSec": 22.74,
+          "endSec": 22.96
+        },
+        {
+          "word": "Campuses",
+          "startSec": 23.38,
+          "endSec": 23.58
+        },
+        {
+          "word": "absorbed",
+          "startSec": 23.58,
+          "endSec": 23.94
+        },
+        {
+          "word": "bigger",
+          "startSec": 23.94,
+          "endSec": 24.26
+        },
+        {
+          "word": "borrowing",
+          "startSec": 24.26,
+          "endSec": 24.66
+        },
+        {
+          "word": "ceilings",
+          "startSec": 24.66,
+          "endSec": 24.88
+        },
+        {
+          "word": "into",
+          "startSec": 24.88,
+          "endSec": 25.26
+        },
+        {
+          "word": "higher",
+          "startSec": 25.26,
+          "endSec": 25.68
+        },
+        {
+          "word": "list",
+          "startSec": 25.68,
+          "endSec": 25.96
+        },
+        {
+          "word": "prices",
+          "startSec": 25.96,
+          "endSec": 26.28
+        },
+        {
+          "word": "without",
+          "startSec": 26.28,
+          "endSec": 26.6
+        },
+        {
+          "word": "raising",
+          "startSec": 26.6,
+          "endSec": 27.1
+        },
+        {
+          "word": "grants.",
+          "startSec": 27.1,
+          "endSec": 27.38
+        },
+        {
+          "word": "Lawmakers",
+          "startSec": 28.6,
+          "endSec": 28.84
+        },
+        {
+          "word": "expand",
+          "startSec": 28.84,
+          "endSec": 29.22
+        },
+        {
+          "word": "credit,",
+          "startSec": 29.22,
+          "endSec": 29.54
+        },
+        {
+          "word": "colleges",
+          "startSec": 29.54,
+          "endSec": 30.12
+        },
+        {
+          "word": "capture",
+          "startSec": 30.12,
+          "endSec": 30.42
+        },
+        {
+          "word": "the",
+          "startSec": 30.42,
+          "endSec": 30.7
+        },
+        {
+          "word": "spread,",
+          "startSec": 30.7,
+          "endSec": 30.94
+        },
+        {
+          "word": "and",
+          "startSec": 31.18,
+          "endSec": 31.36
+        },
+        {
+          "word": "your",
+          "startSec": 31.36,
+          "endSec": 31.46
+        },
+        {
+          "word": "loan",
+          "startSec": 31.46,
+          "endSec": 31.6
+        },
+        {
+          "word": "balance",
+          "startSec": 31.6,
+          "endSec": 31.88
+        },
+        {
+          "word": "climbs",
+          "startSec": 31.88,
+          "endSec": 32.1
+        },
+        {
+          "word": "faster.",
+          "startSec": 32.1,
+          "endSec": 32.56
+        },
+        {
+          "word": "The",
+          "startSec": 33.1,
+          "endSec": 33.14
+        },
+        {
+          "word": "full",
+          "startSec": 33.1,
+          "endSec": 33.26
+        },
+        {
+          "word": "college",
+          "startSec": 33.26,
+          "endSec": 33.5
+        },
+        {
+          "word": "price",
+          "startSec": 33.5,
+          "endSec": 33.74
+        },
+        {
+          "word": "breakdown",
+          "startSec": 33.74,
+          "endSec": 34.04
+        },
+        {
+          "word": "is",
+          "startSec": 34.04,
+          "endSec": 34.4
+        },
+        {
+          "word": "linked",
+          "startSec": 34.4,
+          "endSec": 34.54
+        },
+        {
+          "word": "right",
+          "startSec": 34.54,
+          "endSec": 34.7
+        },
+        {
+          "word": "below.",
+          "startSec": 34.7,
+          "endSec": 34.86
+        }
+      ]
+    },
+    {
+      "id": "short2",
+      "compId": "Ep39Short2Vertical",
+      "title": "Why Grants Cut Public Tuition Bills 84%",
+      "voSrc": "audio/ep39/vertical/ep39_short2_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "voDurationSec": 38.412,
+      "wpm": 155.6,
+      "durationFrames": 1175,
+      "durationSec": 39.167,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.28,
+      "maxBeatSec": 18.47,
+      "pauseWindowsSec": [
+        [
+          14.7,
+          15.22
+        ],
+        [
+          33.18,
+          33.68
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 140,
+          "durationFrames": 140,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 140
+            }
+          ]
+        },
+        {
+          "id": "b02_sticker_illusion",
+          "role": "sticker_illusion",
+          "startFrame": 140,
+          "endFrame": 464,
+          "durationFrames": 324,
+          "subBeats": [
+            {
+              "id": "b02_sticker_illusion_s01",
+              "startFrame": 0,
+              "durationFrames": 81
+            },
+            {
+              "id": "b02_sticker_illusion_s02",
+              "startFrame": 81,
+              "durationFrames": 81
+            },
+            {
+              "id": "b02_sticker_illusion_s03",
+              "startFrame": 162,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_sticker_illusion_s04",
+              "startFrame": 237,
+              "durationFrames": 87
+            }
+          ]
+        },
+        {
+          "id": "b03_net_discount_engine",
+          "role": "net_discount_engine",
+          "startFrame": 464,
+          "endFrame": 1018,
+          "durationFrames": 554,
+          "subBeats": [
+            {
+              "id": "b03_net_discount_engine_s01",
+              "startFrame": 0,
+              "durationFrames": 79
+            },
+            {
+              "id": "b03_net_discount_engine_s02",
+              "startFrame": 79,
+              "durationFrames": 79
+            },
+            {
+              "id": "b03_net_discount_engine_s03",
+              "startFrame": 158,
+              "durationFrames": 79
+            },
+            {
+              "id": "b03_net_discount_engine_s04",
+              "startFrame": 237,
+              "durationFrames": 80
+            },
+            {
+              "id": "b03_net_discount_engine_s05",
+              "startFrame": 317,
+              "durationFrames": 79
+            },
+            {
+              "id": "b03_net_discount_engine_s06",
+              "startFrame": 396,
+              "durationFrames": 79
+            },
+            {
+              "id": "b03_net_discount_engine_s07",
+              "startFrame": 475,
+              "durationFrames": 79
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_turn",
+          "role": "loop_turn",
+          "startFrame": 1018,
+          "endFrame": 1175,
+          "durationFrames": 157,
+          "subBeats": [
+            {
+              "id": "b04_loop_turn_s01",
+              "startFrame": 0,
+              "durationFrames": 78
+            },
+            {
+              "id": "b04_loop_turn_s02",
+              "startFrame": 78,
+              "durationFrames": 79
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Grants",
+          "startSec": 0.0,
+          "endSec": 0.22
+        },
+        {
+          "word": "slash",
+          "startSec": 0.22,
+          "endSec": 0.52
+        },
+        {
+          "word": "your",
+          "startSec": 0.52,
+          "endSec": 0.82
+        },
+        {
+          "word": "public",
+          "startSec": 0.82,
+          "endSec": 1.02
+        },
+        {
+          "word": "tuition",
+          "startSec": 1.02,
+          "endSec": 1.2
+        },
+        {
+          "word": "bill",
+          "startSec": 1.2,
+          "endSec": 1.54
+        },
+        {
+          "word": "84%,",
+          "startSec": 1.54,
+          "endSec": 3.0
+        },
+        {
+          "word": "yet",
+          "startSec": 3.0,
+          "endSec": 3.26
+        },
+        {
+          "word": "debt",
+          "startSec": 3.26,
+          "endSec": 3.58
+        },
+        {
+          "word": "still",
+          "startSec": 3.58,
+          "endSec": 4.0
+        },
+        {
+          "word": "climbs.",
+          "startSec": 4.0,
+          "endSec": 4.24
+        },
+        {
+          "word": "Open",
+          "startSec": 4.68,
+          "endSec": 4.88
+        },
+        {
+          "word": "a",
+          "startSec": 4.88,
+          "endSec": 4.96
+        },
+        {
+          "word": "college",
+          "startSec": 4.96,
+          "endSec": 5.16
+        },
+        {
+          "word": "brochure,",
+          "startSec": 5.16,
+          "endSec": 5.58
+        },
+        {
+          "word": "and",
+          "startSec": 5.58,
+          "endSec": 5.772
+        },
+        {
+          "word": "in-state",
+          "startSec": 5.772,
+          "endSec": 6.22
+        },
+        {
+          "word": "public",
+          "startSec": 6.22,
+          "endSec": 6.4
+        },
+        {
+          "word": "tuition",
+          "startSec": 6.4,
+          "endSec": 6.64
+        },
+        {
+          "word": "averages",
+          "startSec": 6.64,
+          "endSec": 7.08
+        },
+        {
+          "word": "$12,290",
+          "startSec": 7.08,
+          "endSec": 9.08
+        },
+        {
+          "word": "while",
+          "startSec": 9.08,
+          "endSec": 9.24
+        },
+        {
+          "word": "private",
+          "startSec": 9.24,
+          "endSec": 9.58
+        },
+        {
+          "word": "nonprofits",
+          "startSec": 9.58,
+          "endSec": 10.04
+        },
+        {
+          "word": "hit",
+          "startSec": 10.04,
+          "endSec": 10.3
+        },
+        {
+          "word": "$46,350.",
+          "startSec": 10.3,
+          "endSec": 12.58
+        },
+        {
+          "word": "Most",
+          "startSec": 12.58,
+          "endSec": 12.8
+        },
+        {
+          "word": "freshmen",
+          "startSec": 12.8,
+          "endSec": 13.02
+        },
+        {
+          "word": "never",
+          "startSec": 13.02,
+          "endSec": 13.52
+        },
+        {
+          "word": "pay",
+          "startSec": 13.52,
+          "endSec": 13.82
+        },
+        {
+          "word": "those",
+          "startSec": 13.82,
+          "endSec": 14.02
+        },
+        {
+          "word": "list",
+          "startSec": 14.02,
+          "endSec": 14.2
+        },
+        {
+          "word": "prices.",
+          "startSec": 14.2,
+          "endSec": 14.46
+        },
+        {
+          "word": "College",
+          "startSec": 15.46,
+          "endSec": 15.7
+        },
+        {
+          "word": "Board",
+          "startSec": 15.7,
+          "endSec": 15.88
+        },
+        {
+          "word": "data",
+          "startSec": 15.88,
+          "endSec": 16.08
+        },
+        {
+          "word": "shows",
+          "startSec": 16.08,
+          "endSec": 16.36
+        },
+        {
+          "word": "combined",
+          "startSec": 16.36,
+          "endSec": 16.6
+        },
+        {
+          "word": "federal,",
+          "startSec": 16.6,
+          "endSec": 17.02
+        },
+        {
+          "word": "state,",
+          "startSec": 17.24,
+          "endSec": 17.38
+        },
+        {
+          "word": "and",
+          "startSec": 17.6,
+          "endSec": 17.66
+        },
+        {
+          "word": "campus",
+          "startSec": 17.66,
+          "endSec": 17.96
+        },
+        {
+          "word": "grants",
+          "startSec": 17.96,
+          "endSec": 18.16
+        },
+        {
+          "word": "cut",
+          "startSec": 18.16,
+          "endSec": 18.5
+        },
+        {
+          "word": "average",
+          "startSec": 18.5,
+          "endSec": 18.84
+        },
+        {
+          "word": "net",
+          "startSec": 18.84,
+          "endSec": 19.14
+        },
+        {
+          "word": "public",
+          "startSec": 19.14,
+          "endSec": 19.38
+        },
+        {
+          "word": "tuition",
+          "startSec": 19.38,
+          "endSec": 19.7
+        },
+        {
+          "word": "down",
+          "startSec": 19.7,
+          "endSec": 19.9
+        },
+        {
+          "word": "to",
+          "startSec": 19.9,
+          "endSec": 20.04
+        },
+        {
+          "word": "$1,920.",
+          "startSec": 20.04,
+          "endSec": 21.832
+        },
+        {
+          "word": "Universities",
+          "startSec": 21.832,
+          "endSec": 22.38
+        },
+        {
+          "word": "supply",
+          "startSec": 22.38,
+          "endSec": 22.7
+        },
+        {
+          "word": "$88.9",
+          "startSec": 22.7,
+          "endSec": 23.18
+        },
+        {
+          "word": "billion",
+          "startSec": 23.18,
+          "endSec": 24.3
+        },
+        {
+          "word": "a",
+          "startSec": 24.14,
+          "endSec": 24.64
+        },
+        {
+          "word": "year",
+          "startSec": 24.64,
+          "endSec": 24.8
+        },
+        {
+          "word": "in",
+          "startSec": 24.8,
+          "endSec": 24.96
+        },
+        {
+          "word": "institutional",
+          "startSec": 24.96,
+          "endSec": 25.28
+        },
+        {
+          "word": "discounts",
+          "startSec": 25.28,
+          "endSec": 25.8
+        },
+        {
+          "word": "to",
+          "startSec": 25.8,
+          "endSec": 26.12
+        },
+        {
+          "word": "run",
+          "startSec": 26.12,
+          "endSec": 26.24
+        },
+        {
+          "word": "textbook",
+          "startSec": 26.24,
+          "endSec": 26.7
+        },
+        {
+          "word": "price",
+          "startSec": 26.7,
+          "endSec": 27.1
+        },
+        {
+          "word": "discrimination.",
+          "startSec": 27.1,
+          "endSec": 27.48
+        },
+        {
+          "word": "High",
+          "startSec": 28.2,
+          "endSec": 28.24
+        },
+        {
+          "word": "sticker",
+          "startSec": 28.24,
+          "endSec": 28.46
+        },
+        {
+          "word": "prices",
+          "startSec": 28.46,
+          "endSec": 28.7
+        },
+        {
+          "word": "capture",
+          "startSec": 28.7,
+          "endSec": 29.04
+        },
+        {
+          "word": "wealthier",
+          "startSec": 29.04,
+          "endSec": 29.4
+        },
+        {
+          "word": "families",
+          "startSec": 29.4,
+          "endSec": 29.9
+        },
+        {
+          "word": "and",
+          "startSec": 29.9,
+          "endSec": 30.2
+        },
+        {
+          "word": "loan-backed",
+          "startSec": 30.2,
+          "endSec": 30.64
+        },
+        {
+          "word": "borrowers",
+          "startSec": 30.64,
+          "endSec": 30.94
+        },
+        {
+          "word": "while",
+          "startSec": 31.3,
+          "endSec": 31.36
+        },
+        {
+          "word": "tailored",
+          "startSec": 31.36,
+          "endSec": 31.52
+        },
+        {
+          "word": "grants",
+          "startSec": 31.52,
+          "endSec": 31.96
+        },
+        {
+          "word": "fill",
+          "startSec": 31.96,
+          "endSec": 32.34
+        },
+        {
+          "word": "empty",
+          "startSec": 32.34,
+          "endSec": 32.64
+        },
+        {
+          "word": "desks.",
+          "startSec": 32.64,
+          "endSec": 32.92
+        },
+        {
+          "word": "Your",
+          "startSec": 33.94,
+          "endSec": 33.98
+        },
+        {
+          "word": "college",
+          "startSec": 33.96,
+          "endSec": 34.24
+        },
+        {
+          "word": "invoice",
+          "startSec": 34.24,
+          "endSec": 34.44
+        },
+        {
+          "word": "works",
+          "startSec": 34.44,
+          "endSec": 34.78
+        },
+        {
+          "word": "just",
+          "startSec": 34.78,
+          "endSec": 35.12
+        },
+        {
+          "word": "like",
+          "startSec": 35.12,
+          "endSec": 35.34
+        },
+        {
+          "word": "airline",
+          "startSec": 35.34,
+          "endSec": 35.5
+        },
+        {
+          "word": "seat",
+          "startSec": 35.5,
+          "endSec": 35.86
+        },
+        {
+          "word": "pricing.",
+          "startSec": 35.86,
+          "endSec": 36.06
+        },
+        {
+          "word": "The",
+          "startSec": 36.56,
+          "endSec": 36.6
+        },
+        {
+          "word": "full",
+          "startSec": 36.6,
+          "endSec": 36.74
+        },
+        {
+          "word": "tuition",
+          "startSec": 36.74,
+          "endSec": 36.96
+        },
+        {
+          "word": "breakdown",
+          "startSec": 36.96,
+          "endSec": 37.2
+        },
+        {
+          "word": "is",
+          "startSec": 37.2,
+          "endSec": 37.6
+        },
+        {
+          "word": "linked",
+          "startSec": 37.6,
+          "endSec": 37.74
+        },
+        {
+          "word": "right",
+          "startSec": 37.74,
+          "endSec": 37.98
+        },
+        {
+          "word": "below.",
+          "startSec": 37.98,
+          "endSec": 38.14
+        }
+      ]
+    }
+  ]
+}

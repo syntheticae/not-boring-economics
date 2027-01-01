@@ -492,7 +492,7 @@ const StampCueItem: React.FC<{ stamp: DioramaStampCue; localFrame: number }> = (
         outline: `2px solid ${color}`,
         outlineOffset: 4,
         backgroundColor: "rgba(250, 250, 247, 0.94)",
-        padding: "10px 16px",
+        padding: "12px 16px 15px 16px",
         textAlign: "center",
         transform: `rotate(${stamp.rotationDeg ?? -4}deg) scale(${(1.22 - slam * 0.22).toFixed(4)})`,
         opacity: Math.min(1, slam * 1.8) * fadeOut,
