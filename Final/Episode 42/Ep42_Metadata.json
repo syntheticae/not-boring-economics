@@ -1,0 +1,131 @@
+{
+  "episode": "ep42",
+  "title": "How $1 Coins Paid for Free Flights",
+  "pillar": "Wild Money & History",
+  "evidenceTrack": "Track 2",
+  "ticker": null,
+  "thumbnailText": "MINT LOOPHOLE",
+  "thumbnailFile": "Final/Episode 42/Ep42_Thumb_A.png",
+  "srtEnFile": "Final/Episode 42/Ep42_Master_16x9.en.srt",
+  "description": "Between 2008 and 2011, you could visit usmint.gov, buy $250 boxes of brass $1 coins on a rewards credit card with $0 standard shipping, deposit the boxes straight at your bank, pay off your bill, and keep thousands of airline miles for zero out-of-pocket spend. Auditing the Presidential $1 Coin Act (P.L. 109-145), sworn June 2010 Senate testimony (S. Hrg. 111-845), GAO-11-281 and GAO-19-300, Federal Reserve Reports to Congress (2011 and December 2026), and the U.S. Mint's 2025 Annual Report, we trace how $284 million in Direct Ship orders exposed a split-budget credit-card blind spot, why nearly 1.4 billion idle coins piled into Reserve Bank vaults (with $715 million still sitting there in 2026), and why improved Fed bill sensors later flipped the $1 coin math into a net loss.\n\nDisclaimer: Educational economic and primary-source historical analysis only — never financial, tax, or investment advice. The U.S. Mint Direct Ship credit-card program ended permanently in July 2011.\n\nChapters:\n0:00 The Free-Shipping Box of Cash\n1:12 The $5.5 Billion Pitch Congress Half-Built\n2:27 The Four-Step Mileage Machine\n3:40 The Hidden Split-Budget Blind Spot\n4:57 The Boomerang Vault Glut\n6:03 The Shutdown and the 2019 Reversal\n7:19 The Ghost Coins Still Sitting Today\n\nPrimary Sources:\n- Presidential $1 Coin Act of 2005 (P.L. 109-145, Dec 22, 2005): https://www.govinfo.gov/content/pkg/PLAW-109publ145/pdf/PLAW-109publ145.pdf\n- U.S. Mint Direct Ship Program Launch (June 11, 2008): https://www.usmint.gov/news/press-releases/20080611-united-states-mint-introduces-new-program-to-ship-presidential-1-coins-at-face-value-directly-to-retailers-financial-institutions-and-the-public\n- U.S. GAO, GAO-11-281 (March 2011): https://www.gao.gov/assets/gao-11-281.pdf\n- U.S. GAO, GAO-19-300 (March 2019): https://www.gao.gov/assets/gao-19-300.pdf\n- Federal Reserve Board, 2011 $1 Coin Report to Congress: https://www.federalreserve.gov/boarddocs/rptcongress/dollarcoin/2011/dollarcoin2011.pdf\n- Federal Reserve Board, Dec 2026 $1 Coin Report to Congress: https://www.federalreserve.gov/publications/files/dollarcoin2026.pdf\n- White House Archives, Dec 13, 2011 Presidential $1 Coin Halt: https://obamawhitehouse.archives.gov/the-press-office/2011/12/13/campaign-cut-waste-vice-president-biden-announces-us-will-halt-productio\n- U.S. Senate Hearing S. Hrg. 111-845 (June 16, 2010): https://www.govinfo.gov/content/pkg/CHRG-111shrg57097/html/CHRG-111shrg57097.htm\n- U.S. Mint, 2025 Annual Report: https://www.usmint.gov/content/dam/usmint/reports/2025-annual-report.pdf\n- Numismatic News (U.S. Mint Direct Ship data, July 28, 2011): https://www.numismaticnews.net/archive/mint-ends-credit-sales-for-direct-ship",
+  "pinnedComment": "If a government storefront legally lets you earn free flights while taxpayers quietly eat the credit-card swipe fee, who was really at fault — the buyers who looped the coins, or the lawmakers who kept the paper $1 bill alive?",
+  "tags": [
+    "Not Boring Economics",
+    "US Mint loophole",
+    "dollar coin loophole",
+    "free flights credit card",
+    "Presidential dollar coin",
+    "seigniorage",
+    "Federal Reserve vaults",
+    "credit card interchange",
+    "GAO audit",
+    "monetary history",
+    "arbitrage economics",
+    "US Mint Direct Ship"
+  ],
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep42Short1Vertical",
+      "role": "standalone_short",
+      "title": "How $1 Coins Bought Free Flights",
+      "description": "Between 2008 and 2011, the U.S. Mint let buyers order $1,000 in brass $1 coins at face value on a credit card with $0 shipping — earning ~$20 in travel points while Treasury's General Fund separately absorbed the average 1.9% swipe fee (S. Hrg. 111-845; $284M cycled before credit cards were banned July 22, 2011).\n\nDisclaimer: Educational economic and primary-source historical analysis only — never financial, tax, or investment advice."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep42Short2Vertical",
+      "role": "standalone_short",
+      "title": "Why the Fed Still Holds $715M in Coins",
+      "description": "Congress mandated rotating $1 coins without retiring the paper $1 bill — and nearly 60% of Native American $1 coins bounced straight into Federal Reserve vaults even though Reserve Banks ordered zero. Stockpiles peaked near 1.4 billion coins, and $715 million still sit locked in Fed vaults as of June 2026 (Federal Reserve Reports to Congress).\n\nDisclaimer: Educational economic and primary-source historical analysis only — never financial, tax, or investment advice."
+    }
+  ],
+  "openingArchetype": "PriceTagParadoxSplit",
+  "thumbnailArchetype": "RippedPaperMacroReveal",
+  "bgPalette": "BRUSHED_METAL",
+  "layoutGeometry": "Macro Edge-to-Edge",
+  "bgmActs": [
+    "bgm_nbe_market_b.mp3"
+  ],
+  "durationSec": 523.91,
+  "gateReviews": {
+    "gateA": {
+      "round": 1,
+      "verdict": "PASS",
+      "score": 88,
+      "winner": "B",
+      "notes": "BRUSHED_METAL / Macro Edge-to-Edge / Diegetic Stamped ('MINT LOOPHOLE', minDeltaE=31.41, pillEdge=3.69, pillStd=7.73, 0 hard blockers on R1)."
+    },
+    "gateS": {
+      "round": 2,
+      "verdict": "PASS",
+      "score": 93,
+      "notes": "1,640w mid-roll master + 2 standalone Shorts (103w/95w), 0 craft errors/warnings, 0 ungrounded figures, 0 TTS hazards; dated 2011 GAO-11-281 & 2019 GAO-19-300 reversal cleanly, added usmint.gov + Geithner pronunciationOverrides."
+    },
+    "gateB": {
+      "round": 2,
+      "verdict": "PASS",
+      "score": 93,
+      "rndVerdict": "PROMOTE",
+      "notes": "Visual-only R2 PASS (93/100, 0 auto-fails, 0 blockers): ArbitrageLoopLedgerBoard promoted pre-dispatch to src/components/nbe/ + coin_box_cutout.png & dollar_coin_cutout.png hoisted to public/media/nbe/; MintLoopArbitrageDiorama Bright Studio 3D luma 208.17 (Ch05 360f B2 diorama) / 219.47 (Short 2); sparseLowerHalfStills=[]."
+    }
+  },
+  "cloudRunId": "53264454680",
+  "outputs": {
+    "master16x9": {
+      "file": "Ep42_Master_16x9.mp4",
+      "durationSec": 523.91,
+      "sizeMiB": 525.0,
+      "lufs": -14.2,
+      "truePeak": -1.4,
+      "bgmActCount": 1,
+      "sha256": "3d3357f8bc3e2a6846a8a59867e36ee19942d0e38cb88d72d6c21b595a99db8e"
+    },
+    "verticals": [
+      {
+        "file": "Ep42_Short1_9x16.mp4",
+        "durationSec": 36.31,
+        "sizeMiB": 28.04,
+        "lufs": -14.4,
+        "truePeak": -1.7,
+        "sha256": "bfe11526d6ee1ff2e514a95bf5efa7c111e4a93f2fee2b08d6279e64645fbf3d"
+      },
+      {
+        "file": "Ep42_Short2_9x16.mp4",
+        "durationSec": 33.61,
+        "sizeMiB": 22.79,
+        "lufs": -14.3,
+        "truePeak": -1.5,
+        "sha256": "cb194d53203fb29baa0724bce94fd63153519ef51fd8905e030dbd4caca821fe"
+      }
+    ]
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v5.4",
+    "startedUtc": "2027-01-02T05:36:18Z",
+    "dispatchedUtc": "2027-01-02T07:10:24Z",
+    "completedUtc": "2027-01-02T07:30:36Z",
+    "totalCycleMinutes": 114.3,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 114.3,
+    "preProdMinutes": 94.1,
+    "cloudRenderMinutes": 12.9,
+    "proofQaMinutes": 5.2,
+    "deltaVsPrevMinutes": -4.7,
+    "tempoMedianPct": null,
+    "lufs": -14.2,
+    "truePeak": -1.4,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 3.4,
+      "sec_research": 9.3,
+      "script_vo": 28.2,
+      "tsx": 18.1,
+      "stills_qa": 35.0,
+      "qa_handoff": 5.2,
+      "cloudRender": 12.9
+    },
+    "topBottleneck": "stills_qa (35.0m due to 1 R1->R2 Gate B loop on ch01_02 cutout occlusion & ch02_02 lower-half void) + script_vo (28.2m due to 1 R1->R2 Gate S loop + 2 ear-caught Puck re-synths)",
+    "upgradeApplied": "Parameterized shared SeigniorageFloorLedger.tsx Stage 1 bar labels + promoted ArbitrageLoopLedgerBoard.tsx + capped Ch05 3D shadow map at 512px/360f; pre-dispatch time dropped -8.0m vs EP41 (94.0m vs 102.0m)."
+  }
+}

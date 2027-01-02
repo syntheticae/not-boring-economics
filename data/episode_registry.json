@@ -5494,7 +5494,125 @@
         "archiveSha256": "3b8e07234dbf016783484e5ecb544d6c236f1679b63ab8c55977ea42f2865ae4",
         "archivedUtc": "2027-01-02T04:38:07Z"
       }
+    },
+    {
+      "id": "ep42",
+      "status": "completed",
+      "title": "How $1 Coins Paid for Free Flights",
+      "evidenceTrack": "Track 2",
+      "primaryFiling": "P.L. 109-145, GAO-11-281, GAO-19-300, S. Hrg. 111-845, Fed $1 Coin Reports (2011 & Dec 2026), U.S. Mint 2025 Annual Report",
+      "pillar": "Wild Money & History",
+      "ticker": null,
+      "thumbnailFile": "Ep42_Thumb_A.png",
+      "openingArchetype": "PriceTagParadoxSplit",
+      "thumbnailArchetype": "RippedPaperMacroReveal",
+      "bgPalette": "BRUSHED_METAL",
+      "layoutGeometry": "Macro Edge-to-Edge",
+      "bgmActs": [
+        "bgm_nbe_market_b.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "53264454680",
+      "distinctiveEntities": [
+        "U.S. Mint",
+        "Federal Reserve",
+        "U.S. Treasury General Fund",
+        "GAO",
+        "Presidential $1 Coin Act",
+        "Direct Ship Program",
+        "Timothy Geithner",
+        "Canadian Loonie"
+      ],
+      "durationSec16x9": 523.91,
+      "verticalPack": {
+        "files": [
+          "Ep42_Short1_9x16.mp4",
+          "Ep42_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          36.31,
+          33.61
+        ],
+        "metrics": {
+          "lufs": [
+            -14.4,
+            -14.3
+          ],
+          "truePeak": [
+            -1.7,
+            -1.5
+          ],
+          "brollCoverageAvg": 44.5
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "round": 1,
+          "verdict": "PASS",
+          "score": 88,
+          "winner": "B",
+          "notes": "BRUSHED_METAL / Macro Edge-to-Edge / Diegetic Stamped ('MINT LOOPHOLE', minDeltaE=31.41, pillEdge=3.69, pillStd=7.73, 0 hard blockers on R1)."
+        },
+        "gateS": {
+          "round": 2,
+          "verdict": "PASS",
+          "score": 93,
+          "notes": "1,640w mid-roll master + 2 standalone Shorts (103w/95w), 0 craft errors/warnings, 0 ungrounded figures, 0 TTS hazards; dated 2011 GAO-11-281 & 2019 GAO-19-300 reversal cleanly, added usmint.gov + Geithner pronunciationOverrides."
+        },
+        "gateB": {
+          "round": 2,
+          "verdict": "PASS",
+          "score": 93,
+          "rndVerdict": "PROMOTE",
+          "notes": "Visual-only R2 PASS (93/100, 0 auto-fails, 0 blockers): ArbitrageLoopLedgerBoard promoted pre-dispatch to src/components/nbe/ + coin_box_cutout.png & dollar_coin_cutout.png hoisted to public/media/nbe/; MintLoopArbitrageDiorama Bright Studio 3D luma 208.17 (Ch05 360f B2 diorama) / 219.47 (Short 2); sparseLowerHalfStills=[]."
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.2,
+        "truePeak16x9": -1.4,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 27.4,
+        "dioramaLumaMin": 208.17
+      },
+      "innovationBet": {
+        "componentName": "ArbitrageLoopLedgerBoard",
+        "status": "PROMOTED",
+        "promotedPath": "src/components/nbe/ArbitrageLoopLedgerBoard.tsx",
+        "gateBScore": 93,
+        "summary": "Reusable NbeSurfaceContext-aware 16:9 + native unscaled 760px compact='vertical' 4-station closed-loop arbitrage & two-sided private-vs-public subsidy leakage ledger."
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.4",
+        "startedUtc": "2027-01-02T05:36:18Z",
+        "dispatchedUtc": "2027-01-02T07:10:24Z",
+        "completedUtc": "2027-01-02T07:30:36Z",
+        "totalCycleMinutes": 114.3,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 114.3,
+        "preProdMinutes": 94.1,
+        "cloudRenderMinutes": 12.9,
+        "proofQaMinutes": 5.2,
+        "deltaVsPrevMinutes": -4.7,
+        "tempoMedianPct": null,
+        "lufs": -14.2,
+        "truePeak": -1.4,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 3.4,
+          "sec_research": 9.3,
+          "script_vo": 28.2,
+          "tsx": 18.1,
+          "stills_qa": 35.0,
+          "qa_handoff": 5.2,
+          "cloudRender": 12.9
+        },
+        "topBottleneck": "stills_qa (35.0m due to 1 R1->R2 Gate B loop on ch01_02 cutout occlusion & ch02_02 lower-half void) + script_vo (28.2m due to 1 R1->R2 Gate S loop + 2 ear-caught Puck re-synths)",
+        "upgradeApplied": "Parameterized shared SeigniorageFloorLedger.tsx Stage 1 bar labels + promoted ArbitrageLoopLedgerBoard.tsx + capped Ch05 3D shadow map at 512px/360f; pre-dispatch time dropped -8.0m vs EP41 (94.0m vs 102.0m)."
+      }
     }
   ],
-  "updatedUtc": "2027-01-02T04:37:27Z"
+  "updatedUtc": "2027-01-02T07:30:37Z"
 }
