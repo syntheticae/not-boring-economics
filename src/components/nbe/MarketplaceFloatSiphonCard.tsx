@@ -228,7 +228,7 @@ export const MarketplaceFloatSiphonCard: React.FC<MarketplaceFloatSiphonCardProp
           }}
         >
           <span style={{ fontFamily: NBE_FONTS.mono, fontSize: 12, fontWeight: 800, letterSpacing: 1.2, color: NBE_COLORS.muted }}>
-            SEC 10-K SCHED. II · UBER FLOAT
+            {filingTag}
           </span>
           <span
             style={{

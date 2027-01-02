@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2027-01-02T01:36:51Z",
+  "updatedUtc": "2027-01-02T04:14:37Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -700,6 +700,32 @@
         "roughjs",
         "compact_9x16"
       ]
+    },
+    {
+      "path": "src/components/nbe/EscrowFloatCalendarBoard.tsx",
+      "episode": "ep41",
+      "verdict": "PROMOTE (Gate B 95/100)",
+      "tags": [
+        "float",
+        "escrow",
+        "seasonal",
+        "airbnb",
+        "booking",
+        "cashflow",
+        "working-capital"
+      ]
+    },
+    {
+      "path": "src/components/nbe/BookingEscrowVaultDiorama.tsx",
+      "episode": "ep41",
+      "verdict": "Bright Studio 3D v5.4 (luma 209.8)",
+      "tags": [
+        "3d",
+        "ep41",
+        "coins_only_gold",
+        "shadow_catcher",
+        "editorial_layer"
+      ]
     }
   ],
   "dioramas3D": [
@@ -870,6 +896,12 @@
       "file": "src/components/nbe/MaranelloScarcityVaultDiorama.tsx",
       "meanLumaVerified": 217.57,
       "notes": "Bright Studio 3D v5.4 (EP38) Maranello Quota Gate, sculptural Rosso Corsa supercar, 3D metallic gold profit coin arc, and €1.54B Cash Fortress vault with DioramaEditorialLayer."
+    },
+    {
+      "name": "BookingEscrowVaultDiorama",
+      "file": "src/components/nbe/BookingEscrowVaultDiorama.tsx",
+      "meanLumaVerified": 209.8,
+      "notes": "Bright Studio 3D (luma 209.29-210.30) single continuous 395f B1 sequence: host-owned homes ($33M CapEx) -> rotating brushed-steel segregated escrow vault ($12.22B peak) -> zero-hotel $4.61B FCF crown (+77% vs Marriott $2.61B) with 3D metallic gold coin arcs and DioramaEditorialLayer"
     }
   ],
   "audioGrooves": [
@@ -2012,6 +2044,24 @@
         "ep40"
       ],
       "source": "ep40_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/key_lockbox_cutout.png",
+      "tags": [
+        "key",
+        "lockbox",
+        "ep41"
+      ],
+      "source": "ep41_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/booking_calendar_cutout.png",
+      "tags": [
+        "booking",
+        "calendar",
+        "ep41"
+      ],
+      "source": "ep41_magenta_keyed"
     }
   ],
   "archivedBrollVaults": [

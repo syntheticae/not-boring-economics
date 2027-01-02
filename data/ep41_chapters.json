@@ -1,0 +1,120 @@
+{
+  "episode": "ep41",
+  "title": "Airbnb Holds $10B+ Before Hosts Get Paid",
+  "thumbnail": "BOOKING FLOAT",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "SEC": "S E C",
+    "10-K": "ten K",
+    "10-Q": "ten Q",
+    "CapEx": "cap ex",
+    "ABNB": "A B N B",
+    "GBV": "G B V",
+    "Q1": "Q one",
+    "Q2": "Q two",
+    "Q3": "Q three",
+    "Q4": "Q four",
+    "24": "twenty four",
+    "$12.22 billion": "twelve point two two billion dollars",
+    "$15.06 billion": "fifteen point zero six billion dollars",
+    "$11.07 billion": "eleven point zero seven billion dollars",
+    "$6.96 billion": "six point nine six billion dollars",
+    "$7.42 billion": "seven point four two billion dollars",
+    "$1.54 billion": "one point five four billion dollars",
+    "$12.24 billion": "twelve point two four billion dollars",
+    "$2.51 billion": "two point five one billion dollars",
+    "$4.61 billion": "four point six one billion dollars",
+    "$2.61 billion": "two point six one billion dollars",
+    "$91.27 billion": "ninety one point two seven billion dollars",
+    "$18.74 billion": "eighteen point seven four billion dollars",
+    "$16.20 billion": "sixteen point two billion dollars",
+    "$15.43 billion": "fifteen point four three billion dollars",
+    "$10.12 billion": "ten point one two billion dollars",
+    "$9.53 billion": "nine point five three billion dollars",
+    "$2.5 billion": "two point five billion dollars",
+    "$2 billion": "two billion dollars",
+    "$1.62 billion": "one point six two billion dollars",
+    "$818 million": "eight hundred eighteen million dollars",
+    "$705 million": "seven hundred five million dollars",
+    "$13 million": "thirteen million dollars",
+    "$173 million": "one hundred seventy three million dollars",
+    "$38 million": "thirty eight million dollars",
+    "$809 million": "eight hundred nine million dollars",
+    "$767 million": "seven hundred sixty seven million dollars",
+    "$696 million": "six hundred ninety six million dollars",
+    "$604 million": "six hundred four million dollars",
+    "$107 million": "one hundred seven million dollars",
+    "$103 million": "one hundred three million dollars",
+    "$44 million": "forty four million dollars",
+    "$33 million": "thirty three million dollars",
+    "$2 million": "two million dollars",
+    "$520 million": "five hundred twenty million dollars",
+    "$0": "zero dollars"
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "compId": "Ep41Ch01",
+      "title": "The Twelve Billion Dollar Balance Sheet Line",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "parts": [
+        "[[BEAT:filing_line_slam]] Your host can't touch your payment until check-in, yet Airbnb sits on $12.22 billion of prepaid travel cash. Look halfway down the current assets column inside Airbnb's summer Q2 SEC Form 10-Q. One line labeled funds receivable and amounts held on behalf of customers hits that exact peak. That money isn't Airbnb's revenue. [[BEAT:guest_checkout_scene]] Picture booking a beach house in March for a family week in July. You enter your card, tap confirm, and the full charge leaves your account right away. You feel done. Your trip sits on your calendar, so you assume your cash went straight to the homeowner preparing the house. [[BEAT:host_empty_hand]] It didn't. On the other side of that screen, the host sees a confirmed reservation and an empty bank balance. Under Airbnb's payout schedule, hosts don't receive their money until roughly 24 hours after you actually walk through the front door. Months can pass between your card swipe and their deposit. [[BEAT:cash_pool_scale]] Across more than 9 million listings worldwide, those delayed payouts stack into a massive cash reservoir every spring. Plus, fold in Airbnb's unearned booking fees, and total advance customer cash hit $15.06 billion at that summer peak. Yet Airbnb doesn't own a hotel tower or a resort chain. [[BEAT:chapter_bridge]] Most people think of Airbnb as a travel app taking a simple listing cut. That description misses half the machine. Holding billions of other people's travel cash between checkout and check-in changes how the company finances itself, so the real leverage hides inside the payment terms you scrolled past."
+      ]
+    },
+    {
+      "id": "ch02",
+      "compId": "Ep41Ch02",
+      "title": "How the Booking Float Builds Every Spring",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "parts": [
+        "[[BEAT:traditional_hotel_timing]] Think about how a classic hotel stay works when you book directly. You drop a credit card on file in February to hold a room for July, yet your bank account stays untouched. Instead, you pay when you check in or hand back the keycard at checkout. The hotel carries the empty calendar risk without holding your cash in advance. [[BEAT:airbnb_escrow_flip]] Airbnb flipped that cash clock completely around. Because millions of strangers are renting private homes from each other, Airbnb steps in as the payment middleman. Collecting your money upfront protects hosts from no-shows, while holding funds until after check-in protects you from fake listings. Both sides get trust. Airbnb gets the cash float. [[BEAT:seasonal_sawtooth]] Track the quarterly SEC filings closely and a rhythmic seasonal wave jumps off the page. Every winter, after holiday travel settles, customer funds hit their annual floor. At year end, that balance sat down at $6.96 billion. Then January arrives, so travelers across North America and Europe start locking in summer trips. [[BEAT:summer_peak_surge]] Cash pours in much faster than winter check-ins drain it out. That spring buildup surged all the way to $12.22 billion at its latest June peak. Once July and August guests finally check in, host payouts flush that vault back down to $7.42 billion by autumn. Every year, the tide repeats. [[BEAT:open_loop_one]] Even when you pick a split payment plan, an accounting footnote in the Form 10-K shows Airbnb still pulls 100% of its service fee from your first installment. That leaves a huge question sitting on the ledger. If Airbnb holds over $12 billion at peak that legally belongs to hosts and guests, who gets to pocket the interest while it sits in the bank?"
+      ]
+    },
+    {
+      "id": "ch03",
+      "compId": "Ep41Ch03",
+      "title": "Section 3.9 and the Interest Rocket Ship",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "parts": [
+        "[[BEAT:terms_clause_reveal]] You don't have to guess who keeps the yield, because Airbnb prints the answer in black and white. Pull up Airbnb Payments Terms of Service and scroll to Section 3.9 on handling of funds. The contract states that Airbnb Payments may combine guest collections, invest them under applicable laws, and retain any interest earned on those investments. [[BEAT:rate_cycle_jump]] You earn zero interest on your summer deposit. Your host earns nothing while waiting for July. When central bank rates sat near floor levels a few years back, Airbnb's total annual interest income sat at just $13 million. Then interest rates climbed, so those massive cash balances turned into an earnings engine. [[BEAT:interest_rocket]] Annual interest income exploded 63 times to a high of $818 million before settling at $705 million in the latest full fiscal year. Keep the accounting boundary strict here, however. Airbnb's Form 10-K reports interest income combined across both corporate cash and customer funds held on behalf of travelers, and doesn't split the two pools apart. [[BEAT:pool_share_audit]] Even with that guardrail, customer funds averaged roughly 43% of Airbnb's combined cash pool across the year, parked in money market funds and major bank deposits. Combined interest income still equaled 28% of total annual net income. That isn't pocket change. [[BEAT:winter_profit_cushion]] Look at off-season quarters and that cushion gets even wilder. During the slow winter quarter of 2025, Airbnb earned $173 million in interest income versus just $38 million in operating profit. Yet rival booking giants hold billions in customer float too, so why do their balance sheets bleed interest while Airbnb keeps its surplus?"
+      ]
+    },
+    {
+      "id": "ch04",
+      "compId": "Ep41Ch04",
+      "title": "Why Competitors Don't Keep Their Float Yield",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "parts": [
+        "[[BEAT:open_loop_two]] That raises an obvious puzzle when you look across the travel industry. Booking Holdings and Expedia also collect billions in prepaid merchant bookings before travelers ever board a plane. At summer peak, Booking held $10.12 billion in deferred merchant bookings while Expedia held $15.43 billion. So why is Airbnb the only one of these travel giants earning positive net interest? [[BEAT:debt_load_contrast]] The answer sits on the liability side of the ledger. While you're watching Booking and Expedia collect upfront fares, both rivals carry heavy corporate debt loads that chew right through their treasury returns. Booking earned hefty interest on its cash, yet paid $1.62 billion in interest expense on $18.74 billion of debt. The debt bill wiped out the float. [[BEAT:net_interest_scoreboard]] Put the audited annual SEC filings side by side and the gap looks stark. Booking finished at negative $696 million in net interest. Expedia landed in negative territory too. Marriott, weighed down by massive corporate borrowing, bled $767 million in net interest over the year. [[BEAT:airbnb_clean_sheet]] Airbnb stood on the opposite side of the scoreboard. Its main balance-sheet debt was $2 billion in zero-percent convertible notes, so cash interest paid all year totaled just $2 million. Against $705 million of interest income, Airbnb pocketed a massive net interest surplus instead of paying bondholders. That flips the whole business model. [[BEAT:segregated_safety_check]] There's another subtle distinction in how that cash sits on the books. Expedia's peak deferred bookings actually topped its total corporate cash and short-term investments of $9.53 billion. By contrast, Airbnb keeps customer funds segregated dollar for dollar in dedicated cash and money market accounts, completely apart from its corporate war chest."
+      ]
+    },
+    {
+      "id": "ch05",
+      "compId": "Ep41Ch05",
+      "title": "Inside the Zero-Hotel Cash Machine",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "parts": [
+        "[[BEAT:diorama_intro]] Float interest only tells half the story of why Airbnb's balance sheet behaves unlike a hotel chain. Check what your vacation booking actually pays for inside the audited Form 10-K. Guests spent $91.27 billion in gross bookings across the year, so Airbnb's 13.4% take rate turned software traffic into huge revenue. [[BEAT:ppe_disappearing_act]] Now hunt for property and equipment on Airbnb's balance sheet. You won't even find a standalone line item for it. Net property and equipment totaled just $107 million, buried deep inside other noncurrent assets. Yet nearly half of its gross property and equipment before depreciation isn't concrete or hotel beds at all. It's internal software. [[BEAT:capex_vs_marriott]] Compare that against Marriott, which manages or franchises thousands of hotels worldwide while owning or leasing only a tiny sliver of them. Even with an asset-light franchise model, Marriott spent $604 million on capital expenditures. Airbnb spent just $33 million instead. You can barely spot that on the cash flow statement. [[BEAT:fcf_crown]] Every individual host buys the house, replaces the roof, pays local property taxes, and carries the mortgage. Meanwhile, Airbnb just routes keys, software, and payments at global scale. Annual free cash flow hit $4.61 billion, beating Marriott's $2.61 billion by 77% without owning a hotel room. Yet even this cash machine hit a surprise snag when Airbnb's own new checkout feature started squeezing the vault."
+      ]
+    },
+    {
+      "id": "ch06",
+      "compId": "Ep41Ch06",
+      "title": "Where the Float Engine Hits Its Limits",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "parts": [
+        "[[BEAT:not_a_real_bank]] Calling Airbnb a shadow bank makes a catchy headline, yet strict legal rules keep that vault tightly fenced in. Unlike a commercial bank that lends your checking deposits into long mortgages, payment safeguarding laws force Airbnb to park customer cash in liquid, segregated bank accounts and money market funds. It can't chase risky yields. [[BEAT:rate_cut_gravity]] That makes the float engine directly exposed to central bank rate cycles. You can already spot gravity pulling inside the latest SEC filings. As benchmark rates eased off their peak, Airbnb's annual interest income dropped 14% down to $705 million. Float acts like a tailwind only while rates stay high. [[BEAT:rnpl_self_disruption]] Even bigger, Airbnb started disrupting its own upfront cash clock to win more bookings. Rolling out across the United States and then globally, Airbnb launched Reserve Now, Pay Later, so you can lock in eligible trips with $0 upfront. Guests love keeping their money longer. However, the float feels the pinch. [[BEAT:unearned_fee_dip]] Look at the autumn Q3 Form 10-Q and that accounting shift shows up immediately. Even while gross bookings jumped 21% year over year, unearned fees fell 16% to $1.54 billion because Reserve Now, Pay Later pushes collection closer to check-in. Winning more bookings means Airbnb holds your cash for less time. [[BEAT:new_debt_era]] Finally, Airbnb's zero-percent debt era ended when those convertible notes matured and the company issued $2.5 billion in new senior notes. Interest expense climbed to $103 million from January through September. Net interest still stays firmly positive, yet the free-money cushion now carries real trade-offs."
+      ]
+    },
+    {
+      "id": "ch07",
+      "compId": "Ep41Ch07",
+      "title": "The Hidden Economics of Payment Timing",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "parts": [
+        "[[BEAT:two_engines_synthesis]] Step back from the accounting tables and Airbnb's real architecture clicks into place. Most travelers only notice the service fee tacked onto checkout. Yet under the hood, the company runs two compounding engines at once: a high-margin software marketplace taking roughly 13.4% on $91 billion in bookings, plus a seasonal escrow vault fueled by timing gaps. [[BEAT:why_timing_wins]] Upfront service fees and the interest earned on that prepaid float reduce Airbnb's need for heavy borrowing, while asset-light free cash flow funds stock buybacks and product expansion cleanly. Even after rate cuts and new senior notes, combined interest income still reached $520 million through autumn. That buffer changes how a company survives downturns. [[BEAT:marketplace_blueprint]] That same payment-timing logic shows up far beyond vacation rentals. Whenever a digital platform sits between buyers who pay today and suppliers who get paid weeks or months later, working capital flips negative in the platform's favor. Growth stops consuming cash. Instead, growth manufactures cash ahead of delivery. [[BEAT:consumer_takeaway]] Seeing that mechanism changes how you read every checkout screen and terms update you accept online. Whether you're booking a summer cabin, loading a coffee app, or holding a prepaid airline credit, the gap between when you pay and when value gets delivered is an asset somebody monetizes. [[BEAT:forward_bridge]] Airbnb built a multibillion dollar float engine on travel timing, yet another consumer giant turned billions in prepaid coffee card balances into an even wilder zero-cost loan with zero bank charter. Click the video on screen to audit how Starbucks built its own unbanked float vault."
+      ]
+    }
+  ]
+}

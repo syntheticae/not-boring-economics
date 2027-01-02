@@ -51,6 +51,7 @@ export interface FloatYieldLedgerBoardProps {
   stampFrame?: number;
   width?: number;
   compact?: boolean;
+  auditFileTag?: string;
 }
 
 const DEFAULT_FLOAT_ROWS: FloatInputRow[] = [
@@ -183,6 +184,7 @@ const COMPACT_SETTLEMENT_METRICS: SettlementMetric[] = [
  * Supports both 16:9 documentary hero beats and compact 9:16 vertical slabs with solid lower-half anchoring.
  */
 export const FloatYieldLedgerBoard: React.FC<FloatYieldLedgerBoardProps> = ({
+  auditFileTag = "AUDIT FILE · EP26",
   sourceTag = "SBUX FY2026 FORM 10-K (NOTES 1, 9, 11) + FDIC DEC 2026",
   modelBadge = "SHADOW FLOAT & YIELD SPREAD LEDGER",
   headline = "The *0.00% Float* vs. *Commercial Funding* Cost",
@@ -342,7 +344,7 @@ export const FloatYieldLedgerBoard: React.FC<FloatYieldLedgerBoardProps> = ({
             flexShrink: 0,
           }}
         >
-          AUDIT FILE · EP26
+          {auditFileTag}
         </span>
       </div>
 

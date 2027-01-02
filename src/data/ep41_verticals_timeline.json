@@ -1,0 +1,1188 @@
+{
+  "episode": "ep41",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep41Short1Vertical",
+      "title": "How Airbnb Holds $12B Before Hosts Get Paid",
+      "voSrc": "audio/ep41/vertical/ep41_short1_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "voDurationSec": 33.687,
+      "wpm": 174.5,
+      "durationFrames": 1034,
+      "durationSec": 34.467,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.28,
+      "maxBeatSec": 12.0,
+      "pauseWindowsSec": [
+        [
+          11.36,
+          11.88
+        ],
+        [
+          23.3,
+          23.8
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 141,
+          "durationFrames": 141,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 141
+            }
+          ]
+        },
+        {
+          "id": "b02_checkout_gap",
+          "role": "checkout_gap",
+          "startFrame": 141,
+          "endFrame": 361,
+          "durationFrames": 220,
+          "subBeats": [
+            {
+              "id": "b02_checkout_gap_s01",
+              "startFrame": 0,
+              "durationFrames": 86
+            },
+            {
+              "id": "b02_checkout_gap_s02",
+              "startFrame": 86,
+              "durationFrames": 134
+            }
+          ]
+        },
+        {
+          "id": "b03_terms_yield",
+          "role": "terms_yield",
+          "startFrame": 361,
+          "endFrame": 721,
+          "durationFrames": 360,
+          "subBeats": [
+            {
+              "id": "b03_terms_yield_s01",
+              "startFrame": 0,
+              "durationFrames": 90
+            },
+            {
+              "id": "b03_terms_yield_s02",
+              "startFrame": 90,
+              "durationFrames": 76
+            },
+            {
+              "id": "b03_terms_yield_s03",
+              "startFrame": 166,
+              "durationFrames": 104
+            },
+            {
+              "id": "b03_terms_yield_s04",
+              "startFrame": 270,
+              "durationFrames": 90
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_turn",
+          "role": "loop_turn",
+          "startFrame": 721,
+          "endFrame": 1034,
+          "durationFrames": 313,
+          "subBeats": [
+            {
+              "id": "b04_loop_turn_s01",
+              "startFrame": 0,
+              "durationFrames": 78
+            },
+            {
+              "id": "b04_loop_turn_s02",
+              "startFrame": 78,
+              "durationFrames": 78
+            },
+            {
+              "id": "b04_loop_turn_s03",
+              "startFrame": 156,
+              "durationFrames": 79
+            },
+            {
+              "id": "b04_loop_turn_s04",
+              "startFrame": 235,
+              "durationFrames": 78
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Why",
+          "startSec": 0.0,
+          "endSec": 0.22
+        },
+        {
+          "word": "do",
+          "startSec": 0.22,
+          "endSec": 0.36
+        },
+        {
+          "word": "you",
+          "startSec": 0.36,
+          "endSec": 0.5
+        },
+        {
+          "word": "pay",
+          "startSec": 0.5,
+          "endSec": 0.74
+        },
+        {
+          "word": "Airbnb",
+          "startSec": 0.74,
+          "endSec": 0.92
+        },
+        {
+          "word": "while",
+          "startSec": 0.92,
+          "endSec": 1.62
+        },
+        {
+          "word": "it",
+          "startSec": 1.62,
+          "endSec": 1.9
+        },
+        {
+          "word": "holds",
+          "startSec": 1.9,
+          "endSec": 2.2
+        },
+        {
+          "word": "$12.22",
+          "startSec": 2.2,
+          "endSec": 3.109
+        },
+        {
+          "word": "billion?",
+          "startSec": 3.109,
+          "endSec": 4.7
+        },
+        {
+          "word": "Book",
+          "startSec": 4.7,
+          "endSec": 4.84
+        },
+        {
+          "word": "a",
+          "startSec": 4.84,
+          "endSec": 4.96
+        },
+        {
+          "word": "summer",
+          "startSec": 4.96,
+          "endSec": 5.12
+        },
+        {
+          "word": "rental",
+          "startSec": 5.12,
+          "endSec": 5.38
+        },
+        {
+          "word": "in",
+          "startSec": 5.38,
+          "endSec": 5.5
+        },
+        {
+          "word": "March",
+          "startSec": 5.5,
+          "endSec": 5.66
+        },
+        {
+          "word": "and",
+          "startSec": 5.66,
+          "endSec": 5.9
+        },
+        {
+          "word": "Airbnb",
+          "startSec": 5.9,
+          "endSec": 6.28
+        },
+        {
+          "word": "charges",
+          "startSec": 6.28,
+          "endSec": 6.62
+        },
+        {
+          "word": "your",
+          "startSec": 6.62,
+          "endSec": 6.88
+        },
+        {
+          "word": "card",
+          "startSec": 6.88,
+          "endSec": 7.06
+        },
+        {
+          "word": "right",
+          "startSec": 7.06,
+          "endSec": 7.36
+        },
+        {
+          "word": "away.",
+          "startSec": 7.36,
+          "endSec": 7.56
+        },
+        {
+          "word": "Yet",
+          "startSec": 7.9,
+          "endSec": 8.02
+        },
+        {
+          "word": "your",
+          "startSec": 8.02,
+          "endSec": 8.18
+        },
+        {
+          "word": "host",
+          "startSec": 8.18,
+          "endSec": 8.48
+        },
+        {
+          "word": "gets",
+          "startSec": 8.48,
+          "endSec": 8.74
+        },
+        {
+          "word": "nothing",
+          "startSec": 8.74,
+          "endSec": 9.0
+        },
+        {
+          "word": "until",
+          "startSec": 9.0,
+          "endSec": 9.44
+        },
+        {
+          "word": "24",
+          "startSec": 9.44,
+          "endSec": 9.82
+        },
+        {
+          "word": "hours",
+          "startSec": 9.82,
+          "endSec": 10.16
+        },
+        {
+          "word": "after",
+          "startSec": 10.16,
+          "endSec": 10.66
+        },
+        {
+          "word": "you",
+          "startSec": 10.66,
+          "endSec": 10.84
+        },
+        {
+          "word": "check",
+          "startSec": 10.84,
+          "endSec": 11.04
+        },
+        {
+          "word": "in.",
+          "startSec": 11.04,
+          "endSec": 11.22
+        },
+        {
+          "word": "Across",
+          "startSec": 12.02,
+          "endSec": 12.14
+        },
+        {
+          "word": "millions",
+          "startSec": 12.14,
+          "endSec": 12.52
+        },
+        {
+          "word": "of",
+          "startSec": 12.52,
+          "endSec": 12.88
+        },
+        {
+          "word": "trips,",
+          "startSec": 12.88,
+          "endSec": 13.04
+        },
+        {
+          "word": "Airbnb's",
+          "startSec": 13.46,
+          "endSec": 13.96
+        },
+        {
+          "word": "Q2",
+          "startSec": 13.96,
+          "endSec": 14.242
+        },
+        {
+          "word": "SEC",
+          "startSec": 14.242,
+          "endSec": 14.58
+        },
+        {
+          "word": "filing",
+          "startSec": 14.58,
+          "endSec": 15.04
+        },
+        {
+          "word": "shows",
+          "startSec": 15.04,
+          "endSec": 15.3
+        },
+        {
+          "word": "that",
+          "startSec": 15.3,
+          "endSec": 15.52
+        },
+        {
+          "word": "customer",
+          "startSec": 15.52,
+          "endSec": 15.86
+        },
+        {
+          "word": "pool",
+          "startSec": 15.86,
+          "endSec": 16.18
+        },
+        {
+          "word": "peaking",
+          "startSec": 16.18,
+          "endSec": 16.54
+        },
+        {
+          "word": "at",
+          "startSec": 16.54,
+          "endSec": 16.76
+        },
+        {
+          "word": "that",
+          "startSec": 16.76,
+          "endSec": 16.88
+        },
+        {
+          "word": "record",
+          "startSec": 16.88,
+          "endSec": 17.26
+        },
+        {
+          "word": "high.",
+          "startSec": 17.26,
+          "endSec": 17.56
+        },
+        {
+          "word": "Under",
+          "startSec": 18.02,
+          "endSec": 18.06
+        },
+        {
+          "word": "Payments",
+          "startSec": 18.04,
+          "endSec": 18.3
+        },
+        {
+          "word": "Terms",
+          "startSec": 18.3,
+          "endSec": 18.62
+        },
+        {
+          "word": "Section",
+          "startSec": 18.88,
+          "endSec": 18.92
+        },
+        {
+          "word": "3.9,",
+          "startSec": 18.92,
+          "endSec": 19.9
+        },
+        {
+          "word": "Airbnb",
+          "startSec": 19.9,
+          "endSec": 20.22
+        },
+        {
+          "word": "legally",
+          "startSec": 20.22,
+          "endSec": 20.64
+        },
+        {
+          "word": "invests",
+          "startSec": 20.64,
+          "endSec": 21.24
+        },
+        {
+          "word": "those",
+          "startSec": 21.24,
+          "endSec": 21.66
+        },
+        {
+          "word": "pooled",
+          "startSec": 21.66,
+          "endSec": 21.88
+        },
+        {
+          "word": "funds",
+          "startSec": 21.88,
+          "endSec": 22.16
+        },
+        {
+          "word": "and",
+          "startSec": 22.16,
+          "endSec": 22.4
+        },
+        {
+          "word": "keeps",
+          "startSec": 22.4,
+          "endSec": 22.64
+        },
+        {
+          "word": "the",
+          "startSec": 22.64,
+          "endSec": 22.88
+        },
+        {
+          "word": "yield.",
+          "startSec": 22.88,
+          "endSec": 23.06
+        },
+        {
+          "word": "Alongside",
+          "startSec": 24.04,
+          "endSec": 24.32
+        },
+        {
+          "word": "corporate",
+          "startSec": 24.32,
+          "endSec": 24.54
+        },
+        {
+          "word": "cash,",
+          "startSec": 24.54,
+          "endSec": 24.88
+        },
+        {
+          "word": "that",
+          "startSec": 25.22,
+          "endSec": 25.3
+        },
+        {
+          "word": "strategy",
+          "startSec": 25.3,
+          "endSec": 25.54
+        },
+        {
+          "word": "powered",
+          "startSec": 25.54,
+          "endSec": 25.92
+        },
+        {
+          "word": "$705",
+          "startSec": 25.92,
+          "endSec": 26.424
+        },
+        {
+          "word": "million",
+          "startSec": 26.424,
+          "endSec": 27.6
+        },
+        {
+          "word": "in",
+          "startSec": 27.44,
+          "endSec": 28.24
+        },
+        {
+          "word": "annual",
+          "startSec": 28.24,
+          "endSec": 28.58
+        },
+        {
+          "word": "interest",
+          "startSec": 28.58,
+          "endSec": 28.88
+        },
+        {
+          "word": "income",
+          "startSec": 28.88,
+          "endSec": 29.22
+        },
+        {
+          "word": "while",
+          "startSec": 29.22,
+          "endSec": 29.6
+        },
+        {
+          "word": "you",
+          "startSec": 29.6,
+          "endSec": 29.78
+        },
+        {
+          "word": "and",
+          "startSec": 29.78,
+          "endSec": 29.86
+        },
+        {
+          "word": "your",
+          "startSec": 29.86,
+          "endSec": 29.96
+        },
+        {
+          "word": "host",
+          "startSec": 29.96,
+          "endSec": 30.16
+        },
+        {
+          "word": "earned",
+          "startSec": 30.16,
+          "endSec": 30.56
+        },
+        {
+          "word": "nothing.",
+          "startSec": 30.56,
+          "endSec": 31.02
+        },
+        {
+          "word": "The",
+          "startSec": 31.4,
+          "endSec": 31.44
+        },
+        {
+          "word": "full",
+          "startSec": 31.44,
+          "endSec": 31.62
+        },
+        {
+          "word": "SEC",
+          "startSec": 31.62,
+          "endSec": 31.947
+        },
+        {
+          "word": "float",
+          "startSec": 31.947,
+          "endSec": 32.22
+        },
+        {
+          "word": "breakdown",
+          "startSec": 32.22,
+          "endSec": 32.52
+        },
+        {
+          "word": "is",
+          "startSec": 32.52,
+          "endSec": 32.82
+        },
+        {
+          "word": "linked",
+          "startSec": 32.82,
+          "endSec": 32.98
+        },
+        {
+          "word": "right",
+          "startSec": 32.98,
+          "endSec": 33.24
+        },
+        {
+          "word": "below.",
+          "startSec": 33.24,
+          "endSec": 33.4
+        }
+      ]
+    },
+    {
+      "id": "short2",
+      "compId": "Ep41Short2Vertical",
+      "title": "How Zero-Hotel Airbnb Beats Marriott on Cash",
+      "voSrc": "audio/ep41/vertical/ep41_short2_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "voDurationSec": 31.833,
+      "wpm": 179.1,
+      "durationFrames": 978,
+      "durationSec": 32.6,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.28,
+      "maxBeatSec": 10.47,
+      "pauseWindowsSec": [
+        [
+          12.91,
+          13.43
+        ],
+        [
+          21.48,
+          21.98
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 109,
+          "durationFrames": 109,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 109
+            }
+          ]
+        },
+        {
+          "id": "b02_hotel_burden",
+          "role": "hotel_burden",
+          "startFrame": 109,
+          "endFrame": 412,
+          "durationFrames": 303,
+          "subBeats": [
+            {
+              "id": "b02_hotel_burden_s01",
+              "startFrame": 0,
+              "durationFrames": 76
+            },
+            {
+              "id": "b02_hotel_burden_s02",
+              "startFrame": 76,
+              "durationFrames": 76
+            },
+            {
+              "id": "b02_hotel_burden_s03",
+              "startFrame": 152,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_hotel_burden_s04",
+              "startFrame": 227,
+              "durationFrames": 76
+            }
+          ]
+        },
+        {
+          "id": "b03_airbnb_light",
+          "role": "airbnb_light",
+          "startFrame": 412,
+          "endFrame": 664,
+          "durationFrames": 252,
+          "subBeats": [
+            {
+              "id": "b03_airbnb_light_s01",
+              "startFrame": 0,
+              "durationFrames": 84
+            },
+            {
+              "id": "b03_airbnb_light_s02",
+              "startFrame": 84,
+              "durationFrames": 84
+            },
+            {
+              "id": "b03_airbnb_light_s03",
+              "startFrame": 168,
+              "durationFrames": 84
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_turn",
+          "role": "loop_turn",
+          "startFrame": 664,
+          "endFrame": 978,
+          "durationFrames": 314,
+          "subBeats": [
+            {
+              "id": "b04_loop_turn_s01",
+              "startFrame": 0,
+              "durationFrames": 78
+            },
+            {
+              "id": "b04_loop_turn_s02",
+              "startFrame": 78,
+              "durationFrames": 79
+            },
+            {
+              "id": "b04_loop_turn_s03",
+              "startFrame": 157,
+              "durationFrames": 79
+            },
+            {
+              "id": "b04_loop_turn_s04",
+              "startFrame": 236,
+              "durationFrames": 78
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Why",
+          "startSec": 0.0,
+          "endSec": 0.18
+        },
+        {
+          "word": "does",
+          "startSec": 0.18,
+          "endSec": 0.3
+        },
+        {
+          "word": "your",
+          "startSec": 0.3,
+          "endSec": 0.42
+        },
+        {
+          "word": "hotel",
+          "startSec": 0.42,
+          "endSec": 0.6
+        },
+        {
+          "word": "bill",
+          "startSec": 0.6,
+          "endSec": 0.94
+        },
+        {
+          "word": "pay",
+          "startSec": 0.94,
+          "endSec": 1.16
+        },
+        {
+          "word": "$809",
+          "startSec": 1.16,
+          "endSec": 1.55
+        },
+        {
+          "word": "million",
+          "startSec": 1.55,
+          "endSec": 2.46
+        },
+        {
+          "word": "in",
+          "startSec": 2.3,
+          "endSec": 2.88
+        },
+        {
+          "word": "interest?",
+          "startSec": 2.88,
+          "endSec": 3.1
+        },
+        {
+          "word": "Even",
+          "startSec": 3.62,
+          "endSec": 3.78
+        },
+        {
+          "word": "though",
+          "startSec": 3.78,
+          "endSec": 3.88
+        },
+        {
+          "word": "Marriott",
+          "startSec": 3.88,
+          "endSec": 4.14
+        },
+        {
+          "word": "franchises",
+          "startSec": 4.14,
+          "endSec": 4.7
+        },
+        {
+          "word": "almost",
+          "startSec": 4.7,
+          "endSec": 5.0
+        },
+        {
+          "word": "all",
+          "startSec": 5.0,
+          "endSec": 5.36
+        },
+        {
+          "word": "its",
+          "startSec": 5.36,
+          "endSec": 5.46
+        },
+        {
+          "word": "hotels,",
+          "startSec": 5.46,
+          "endSec": 5.8
+        },
+        {
+          "word": "audited",
+          "startSec": 6.2,
+          "endSec": 6.5
+        },
+        {
+          "word": "SEC",
+          "startSec": 6.5,
+          "endSec": 6.86
+        },
+        {
+          "word": "filings",
+          "startSec": 6.86,
+          "endSec": 7.34
+        },
+        {
+          "word": "show",
+          "startSec": 7.34,
+          "endSec": 7.58
+        },
+        {
+          "word": "it",
+          "startSec": 7.58,
+          "endSec": 7.76
+        },
+        {
+          "word": "still",
+          "startSec": 7.76,
+          "endSec": 8.0
+        },
+        {
+          "word": "pays",
+          "startSec": 8.0,
+          "endSec": 8.28
+        },
+        {
+          "word": "that",
+          "startSec": 8.28,
+          "endSec": 8.46
+        },
+        {
+          "word": "massive",
+          "startSec": 8.46,
+          "endSec": 8.88
+        },
+        {
+          "word": "sum",
+          "startSec": 8.88,
+          "endSec": 9.16
+        },
+        {
+          "word": "in",
+          "startSec": 9.16,
+          "endSec": 9.32
+        },
+        {
+          "word": "annual",
+          "startSec": 9.32,
+          "endSec": 9.56
+        },
+        {
+          "word": "debt",
+          "startSec": 9.56,
+          "endSec": 9.8
+        },
+        {
+          "word": "interest,",
+          "startSec": 9.8,
+          "endSec": 10.1
+        },
+        {
+          "word": "plus",
+          "startSec": 10.36,
+          "endSec": 10.54
+        },
+        {
+          "word": "$604",
+          "startSec": 10.54,
+          "endSec": 10.906
+        },
+        {
+          "word": "million",
+          "startSec": 10.906,
+          "endSec": 11.76
+        },
+        {
+          "word": "in",
+          "startSec": 11.6,
+          "endSec": 12.1
+        },
+        {
+          "word": "capital",
+          "startSec": 12.1,
+          "endSec": 12.28
+        },
+        {
+          "word": "spending.",
+          "startSec": 12.28,
+          "endSec": 12.62
+        },
+        {
+          "word": "Airbnb",
+          "startSec": 13.72,
+          "endSec": 13.86
+        },
+        {
+          "word": "owns",
+          "startSec": 13.86,
+          "endSec": 14.38
+        },
+        {
+          "word": "zero",
+          "startSec": 14.38,
+          "endSec": 14.78
+        },
+        {
+          "word": "hotels",
+          "startSec": 14.78,
+          "endSec": 15.12
+        },
+        {
+          "word": "instead.",
+          "startSec": 15.72,
+          "endSec": 15.9
+        },
+        {
+          "word": "Because",
+          "startSec": 15.96,
+          "endSec": 16.28
+        },
+        {
+          "word": "hosts",
+          "startSec": 16.28,
+          "endSec": 16.52
+        },
+        {
+          "word": "buy",
+          "startSec": 16.52,
+          "endSec": 16.7
+        },
+        {
+          "word": "the",
+          "startSec": 16.7,
+          "endSec": 16.84
+        },
+        {
+          "word": "homes",
+          "startSec": 16.84,
+          "endSec": 17.0
+        },
+        {
+          "word": "and",
+          "startSec": 17.0,
+          "endSec": 17.16
+        },
+        {
+          "word": "pay",
+          "startSec": 17.16,
+          "endSec": 17.28
+        },
+        {
+          "word": "the",
+          "startSec": 17.28,
+          "endSec": 17.4
+        },
+        {
+          "word": "mortgages,",
+          "startSec": 17.4,
+          "endSec": 17.62
+        },
+        {
+          "word": "Airbnb",
+          "startSec": 18.04,
+          "endSec": 18.28
+        },
+        {
+          "word": "spent",
+          "startSec": 18.28,
+          "endSec": 18.64
+        },
+        {
+          "word": "just",
+          "startSec": 18.64,
+          "endSec": 18.84
+        },
+        {
+          "word": "$33",
+          "startSec": 18.84,
+          "endSec": 19.086
+        },
+        {
+          "word": "million",
+          "startSec": 19.086,
+          "endSec": 19.947
+        },
+        {
+          "word": "on",
+          "startSec": 19.947,
+          "endSec": 20.04
+        },
+        {
+          "word": "capital",
+          "startSec": 20.04,
+          "endSec": 20.2
+        },
+        {
+          "word": "expenses",
+          "startSec": 20.2,
+          "endSec": 20.62
+        },
+        {
+          "word": "all",
+          "startSec": 20.62,
+          "endSec": 21.06
+        },
+        {
+          "word": "year.",
+          "startSec": 21.06,
+          "endSec": 21.32
+        },
+        {
+          "word": "Yet",
+          "startSec": 22.14,
+          "endSec": 22.32
+        },
+        {
+          "word": "Airbnb",
+          "startSec": 22.32,
+          "endSec": 22.7
+        },
+        {
+          "word": "pulled",
+          "startSec": 22.7,
+          "endSec": 23.08
+        },
+        {
+          "word": "in",
+          "startSec": 23.08,
+          "endSec": 23.24
+        },
+        {
+          "word": "$4.61",
+          "startSec": 23.24,
+          "endSec": 23.63
+        },
+        {
+          "word": "billion",
+          "startSec": 23.63,
+          "endSec": 24.54
+        },
+        {
+          "word": "in",
+          "startSec": 24.38,
+          "endSec": 25.02
+        },
+        {
+          "word": "free",
+          "startSec": 25.02,
+          "endSec": 25.14
+        },
+        {
+          "word": "cash",
+          "startSec": 25.14,
+          "endSec": 25.4
+        },
+        {
+          "word": "flow,",
+          "startSec": 25.4,
+          "endSec": 25.66
+        },
+        {
+          "word": "beating",
+          "startSec": 25.92,
+          "endSec": 26.18
+        },
+        {
+          "word": "Marriott",
+          "startSec": 26.18,
+          "endSec": 26.38
+        },
+        {
+          "word": "by",
+          "startSec": 26.38,
+          "endSec": 26.64
+        },
+        {
+          "word": "77%",
+          "startSec": 26.64,
+          "endSec": 26.98
+        },
+        {
+          "word": "while",
+          "startSec": 27.54,
+          "endSec": 27.72
+        },
+        {
+          "word": "holding",
+          "startSec": 27.72,
+          "endSec": 27.96
+        },
+        {
+          "word": "billions",
+          "startSec": 27.96,
+          "endSec": 28.28
+        },
+        {
+          "word": "in",
+          "startSec": 28.28,
+          "endSec": 28.64
+        },
+        {
+          "word": "prepaid",
+          "startSec": 28.64,
+          "endSec": 28.82
+        },
+        {
+          "word": "travel",
+          "startSec": 28.82,
+          "endSec": 29.18
+        },
+        {
+          "word": "float.",
+          "startSec": 29.18,
+          "endSec": 29.42
+        },
+        {
+          "word": "The",
+          "startSec": 29.42,
+          "endSec": 29.78
+        },
+        {
+          "word": "full",
+          "startSec": 29.78,
+          "endSec": 29.94
+        },
+        {
+          "word": "balance",
+          "startSec": 29.94,
+          "endSec": 30.1
+        },
+        {
+          "word": "sheet",
+          "startSec": 30.1,
+          "endSec": 30.32
+        },
+        {
+          "word": "showdown",
+          "startSec": 30.32,
+          "endSec": 30.56
+        },
+        {
+          "word": "is",
+          "startSec": 30.56,
+          "endSec": 30.86
+        },
+        {
+          "word": "linked",
+          "startSec": 30.86,
+          "endSec": 30.98
+        },
+        {
+          "word": "right",
+          "startSec": 30.98,
+          "endSec": 31.22
+        },
+        {
+          "word": "below.",
+          "startSec": 31.22,
+          "endSec": 31.42
+        }
+      ]
+    }
+  ]
+}

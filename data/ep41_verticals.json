@@ -1,0 +1,37 @@
+{
+  "episode": "ep41",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "SEC": "S E C",
+    "10-Q": "ten Q",
+    "10-K": "ten K",
+    "CapEx": "cap ex",
+    "Q2": "Q two",
+    "24": "twenty four",
+    "$12.22 billion": "twelve point two two billion dollars",
+    "$705 million": "seven hundred five million dollars",
+    "$809 million": "eight hundred nine million dollars",
+    "$604 million": "six hundred four million dollars",
+    "$33 million": "thirty three million dollars",
+    "$4.61 billion": "four point six one billion dollars"
+  },
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep41Short1Vertical",
+      "kind": "standalone_short",
+      "title": "How Airbnb Holds $12B Before Hosts Get Paid",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "text": "[[BEAT:hook]] Why do you pay Airbnb while it holds $12.22 billion? [[BEAT:checkout_gap]] Book a summer rental in March and Airbnb charges your card right away. Yet your host gets nothing until 24 hours after you check in. [[PAUSE:0.52]] [[BEAT:terms_yield]] Across millions of trips, Airbnb's Q2 SEC filing shows that customer pool peaking at that record high. Under Payments Terms Section 3.9, Airbnb legally invests those pooled funds and keeps the yield. [[PAUSE:0.50]] [[BEAT:loop_turn]] Alongside corporate cash, that strategy powered $705 million in annual interest income while you and your host earned nothing. The full SEC float breakdown is linked right below."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep41Short2Vertical",
+      "kind": "standalone_short",
+      "title": "How Zero-Hotel Airbnb Beats Marriott on Cash",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "text": "[[BEAT:hook]] Why does your hotel bill pay $809 million in interest? [[BEAT:hotel_burden]] Even though Marriott franchises almost all its hotels, audited SEC filings show it still pays that massive sum in annual debt interest, plus $604 million in capital spending. [[PAUSE:0.52]] [[BEAT:airbnb_light]] Airbnb owns zero hotels instead. Because hosts buy the homes and pay the mortgages, Airbnb spent just $33 million on capital expenses all year. [[PAUSE:0.50]] [[BEAT:loop_turn]] Yet Airbnb pulled in $4.61 billion in free cash flow, beating Marriott by 77% while holding billions in prepaid travel float. The full balance sheet showdown is linked right below."
+    }
+  ]
+}
