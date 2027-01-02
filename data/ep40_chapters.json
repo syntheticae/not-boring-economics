@@ -1,0 +1,112 @@
+{
+  "episode": "ep40",
+  "title": "The $7 Medium Popcorn Built Not to Sell",
+  "thumbnail": "DECOY MENU",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "Cinemark": "Sin-uh-mark",
+    "Cinemark's": "Sin-uh-marks",
+    "AMC": "A M C",
+    "AMC's": "A M C's",
+    "SEC": "S E C",
+    "10-K": "ten K",
+    "MIT": "M I T",
+    "Sloan": "Slohn",
+    "MBA": "M B A",
+    "Ariely": "Ah-ree-eh-lee",
+    "Puto": "Pew-toh",
+    "Luce": "Loos",
+    "Itamar": "Ee-tah-mar",
+    "Simonson": "Sy-mun-sun",
+    "Tversky": "Tver-skee",
+    "Minolta": "Mih-nol-tah",
+    "Cosguner": "Koz-goo-ner",
+    "Chunhua": "Chun-hwah",
+    "Koray": "Kor-eye",
+    "Baskin": "Bas-kin",
+    "Sybil": "Sih-bul",
+    "$7": "seven dollars",
+    "$7.50": "seven dollars and fifty cents",
+    "$3": "three dollars",
+    "$6.50": "six dollars and fifty cents",
+    "$1.80": "one dollar and eighty cents",
+    "$2.60": "two dollars and sixty cents",
+    "$59": "fifty nine dollars",
+    "$125": "one hundred twenty five dollars",
+    "$1.23 billion": "one point two three billion dollars",
+    "$8.57": "eight dollars and fifty seven cents",
+    "$275": "two hundred seventy five dollars",
+    "$429": "four hundred twenty nine dollars",
+    "$239.99": "two hundred thirty nine dollars and ninety nine cents",
+    "$469.99": "four hundred sixty nine dollars and ninety nine cents",
+    "$799": "seven hundred ninety nine dollars",
+    "$899": "eight hundred ninety nine dollars",
+    "$999": "nine hundred ninety nine dollars"
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "compId": "Ep40Ch01",
+      "title": "The Concession Counter Illusion",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:popcorn_receipt_hook]] Theaters show you medium popcorn at $7 built for zero sales, yet your receipt still hits $7.50. Picture yourself stepping up to a glowing lobby counter on a Friday night. You walked through the doors planning to order a small bag, keep your snack bill modest, and head straight to your seat. That plan lasts about four seconds. [[BEAT:menu_gap_illusion]] Your eyes scan the classic three-size menu board hanging overhead. Small popcorn sits down at $3. Medium climbs close to the ceiling, while the oversized tub towers right beside it for pocket change more. Suddenly the small bag looks stingy. Upgrading to the giant bucket feels like an obvious win, so you tap your card and walk away pleased. [[BEAT:empty_middle_shelf]] Watch the counter crew behind the glass warmer, though. Tall stacks of large buckets line the top rail, small bags fill the lower bin, and those medium cups barely move all night. Nobody wants the middle cup. In any normal factory or supermarket aisle, an item shoppers ignore gets pulled off the shelf fast. Dead stock wastes counter space, confuses suppliers, and slows down the weekend rush. [[BEAT:open_loop_setup]] Yet movie chains, coffee counters, cloud software platforms, and gadget makers keep printing unloved middle tiers year after year. Every tier sits there by design. Don't blame weak willpower or warm butter. That idle middle price breaks a foundational rule of rational economics, and sellers keep it on the sign because rejecting it reshapes what you buy next."
+      ]
+    },
+    {
+      "id": "ch02",
+      "compId": "Ep40Ch02",
+      "title": "Breaking Rational Choice",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:regularity_law]] For generations, classical choice theory rested on an ironclad boundary called regularity. Formalized by mathematician Duncan Luce in 1959 and expanded by Amos Tversky, regularity states a clean logical rule. Adding a new option to a menu can never raise the odds that you choose an existing option. [[BEAT:vote_splitting_logic]] Think of a local election vote. A fresh candidate entering the race might split votes or sit ignored, yet their arrival shouldn't make an older candidate more popular than before. That logic seemed unbreakable. Economists treated regularity as the bedrock law of consumer probability, because nobody had ever broken it in a controlled market test. [[BEAT:huber_beer_shock]] Then in 1982, researchers Joel Huber, John Payne, and Christopher Puto put that assumption to work across everyday goods like cars, restaurants, and beer. Shoppers first compared a bargain beer pack at $1.80 against a higher-rated brew at $2.60. Slightly more than half picked the better brew, while frugal buyers pocketed the savings. Both choices made total sense. [[BEAT:open_loop_one]] Next, the team slipped an inferior decoy onto the table at $3 with no extra quality at all. Almost nobody fell for that bad deal, which drew just 2% of choices across the entire study. Yet preference for the target brew surged all the way to 75%. Across category after category, useless decoys broke rational regularity. If you spot the trap and reject it, why does its presence still rewire your choice?"
+      ]
+    },
+    {
+      "id": "ch03",
+      "compId": "Ep40Ch03",
+      "title": "The Zero-Sale Revenue Machine",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:tradeoff_friction]] Your brain hates weighing apples against oranges when a queue forms behind you. Comparing raw cash against fuzzy quality in a vacuum takes real mental work. You don't carry an internal meter telling you exact fair value for extra popcorn volume or weekend archive access, so uncertainty stalls your hand. Hard trade-offs feel risky. [[BEAT:reason_based_shortcut]] Decision scientist Itamar Simonson showed in 1989 that uncertain shoppers hunt for a clean, defensible reason to act. An asymmetrically dominated decoy hands you that alibi right away. One target option crushes the decoy outright, even though it still trades off ambiguously against the cheap tier. Instead of agonizing over price, upgrading feels sharp and rational. [[BEAT:ariely_economist_test]] Behavioral economist Dan Ariely tested how much cash that shortcut unlocks in a classroom experiment with MIT Sloan MBA cohorts using subscription plans from The Economist. One group saw only web access at $59 alongside a print plus web bundle at $125. Without any middle anchor on the page, 68% stayed frugal on web access. Paper looked too expensive. [[BEAT:zero_sale_lift]] Most students refused to pay top dollar for print issues they might leave unread on a desk. Then Ariely showed a comparable cohort the full ad by adding a print-only tier at that identical top price. Not a student picked print alone. Yet bundle buyers soared to 84%, lifting group revenue by 42.8% without selling a copy of the decoy."
+      ]
+    },
+    {
+      "id": "ch04",
+      "compId": "Ep40Ch04",
+      "title": "Why Popcorn Carries the Multiplex",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:cinema_field_demo]] Walk back into the multiplex lobby, and that classroom flip runs at industrial scale every weekend. In a live theater experiment filmed on National Geographic for Brain Games, audiences offered small popcorn at $3 versus large at $7 mostly stuck with small. The jump looked too steep. Once staff added a medium decoy at $6.50, moviegoers swung straight into the large tub. [[BEAT:box_office_split]] Pull open the audited fiscal 2025 SEC Form 10-K filings for Cinemark and AMC, and you see why cinema chains fight for every snack upgrade. Box-office premieres pack the seats, yet studio film rentals and advertising swallowed 56.8% of Cinemark's ticket revenue. More than half of your ticket money left the building before covering theater rent, power, or staff. [[BEAT:concession_profit_engine]] Walk right over to the popcorn kettle, and the income statement turns upside down. Raw corn kernels, cooking oil, and striped tubs cost pennies on the dollar. Cinemark rang up $1.23 billion at the snack counter and kept an 80.4% concession gross margin. Concessions generated far more gross profit dollars than movie tickets and kept Cinemark solidly profitable overall. Snacks carry the building. [[BEAT:open_loop_two]] AMC reported that exact same snack margin percentage in its own filing, averaging $8.57 in food and beverage revenue across every American patron despite an overall operating loss. Every decoy upgrade drops almost pure cash onto razor-thin theater margins. So why did 27 modern lab experiments watch decoy pricing completely fail?"
+      ]
+    },
+    {
+      "id": "ch05",
+      "compId": "Ep40Ch05",
+      "title": "Decoys Versus Compromise Ladders",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:two_three_tier_engines]] Before we unpack that lab failure, step behind the register and inspect the full pricing blueprint. Retailers actually run two distinct context engines that shoppers mix up every day. Both reshape how you judge value on a shelf, yet they steer your wallet toward completely different targets. Structure dictates the winner. [[BEAT:asymmetric_decoy_push]] Engine A is asymmetric dominance, the pure decoy trap. Here, a seller parks an awkward middle option right up against the top price. That middle tier exists strictly to lose a direct comparison, launching you straight to the priciest bucket. [[BEAT:williams_sonoma_compromise]] Engine B builds from high-anchor contrast into the compromise effect, mapped by Itamar Simonson and Amos Tversky in 1992. Even on a simple shelf, an expensive top anchor reframes everything below it. When Williams-Sonoma struggled to sell a bread maker at $275, parking a larger machine beside it at $429 sold few big units, yet nearly doubled sales of the original model. [[BEAT:camera_middle_shift]] Stretch that high anchor across a full lineup, and shoppers dodge both extremes for the safe middle. On Minolta cameras, buyers initially split evenly between a budget body and a midrange model at $239.99. Adding a flagship camera at $469.99 broke the tie and pulled 57% of buyers straight into that middle camera. One ladder vaults you upward. The other herds you into the center."
+      ]
+    },
+    {
+      "id": "ch06",
+      "compId": "Ep40Ch06",
+      "title": "When Decoys Backfire",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:limits_of_attraction]] Both engines have real limits, and copying textbook decoys blindly has sunk plenty of sloppy product launches. Real shoppers push back. In 2014, researchers Shane Frederick, Leonard Lee, and Ernest Baskin published a sharp reality check in the Journal of Marketing Research. When they tested clean number grids, decoys worked in four out of five trials. [[BEAT:zero_for_twenty_seven]] Then the team swapped naked spreadsheets for real product photos, physical samples, and live taste tests. The magic vanished overnight. Across 27 perceptual experiments, the classic attraction effect scored zero wins. Even worse, clumsy decoys triggered active repulsion, so annoyed buyers backed away from the target item whenever a menu looked manipulative. [[BEAT:yang_lynn_skepticism]] In that very same journal issue, Sybil Yang and Michael Lynn tested 91 replications across broad consumer categories and found reliable decoy lifts in just 12.1% of trials. Skeptics quickly argued that decoy pricing barely survived outside classroom worksheets. They missed a crucial clue. [[BEAT:numeric_grid_reconciliation]] Huber, Payne, and Puto highlighted the exact boundary dividing failure from profit. When you can sip roast coffee or feel wool fabric directly, your own senses override menu geometry. Flatten a purchase back into cold numeric specs, however, and the trap snaps shut again. In 2020, Chunhua Wu and Koray Cosguner audited online diamond grids and found visible decoy pairs boosted retailer gross profit by 14.3%."
+      ]
+    },
+    {
+      "id": "ch07",
+      "compId": "Ep40Ch07",
+      "title": "Why Screens Strip Choices to Numbers",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:digital_grid_design]] That sharp boundary explains why modern digital checkout screens look almost identical across industries. Smart sellers don't wait around for decoy psychology to fade on physical inspection. Numbers replace touch. Retailers deliberately flatten your decision into tidy columns of bare specs where asymmetric comparisons dominate your attention from the start, before you ever hold the product. [[BEAT:apple_step_ladder]] Pull up the Apple smartphone launch ladder. Moving from a base handset at $799 to a larger Plus screen at $899 leaves a tiny bridge up to the Pro model at $999. Storage capacities, display refresh rates, and camera counts stack up in clean numeric rows that tug your eyes rightward. Every row invites comparison. [[BEAT:thumb_cover_defense]] Business software pricing pages run that identical play, wedging a cramped middle plan right beneath an unlimited tier so upgrading feels effortless. Whenever a counter sign or checkout screen hands you tidy columns of ounces, seats, or gigabytes, cover the middle column with your thumb. Test the remaining pair on its own merits. Ask yourself whether you'd still pay for the top tier if only the cheapest and priciest options existed. Hide the decoy, and the artificial bargain vanishes. [[BEAT:end_screen_bridge]] Tiered menus steer you upward one order at a time, yet what happens when a restaurant scraps price tiers completely and charges every guest one flat unlimited buffet fee? That opposite gamble sets off a brutal customer-sorting spiral, and you can watch how that math implodes right here."
+      ]
+    }
+  ]
+}

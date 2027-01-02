@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2027-01-01T07:05:42Z",
+  "updatedUtc": "2027-01-02T01:36:51Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -687,6 +687,16 @@
       "verdict": "PROMOTE (Gate B 95/100)",
       "tags": [
         "ep39",
+        "roughjs",
+        "compact_9x16"
+      ]
+    },
+    {
+      "path": "src/components/nbe/AsymmetricDecoyMenuBoard.tsx",
+      "episode": "ep40",
+      "verdict": "PROMOTE (Gate B 96/100)",
+      "tags": [
+        "ep40",
         "roughjs",
         "compact_9x16"
       ]
@@ -1975,6 +1985,33 @@
         "ep39"
       ],
       "source": "ep39_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/popcorn_tub_cutout.png",
+      "tags": [
+        "popcorn",
+        "tub",
+        "ep40"
+      ],
+      "source": "ep40_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/print_bundle_cutout.png",
+      "tags": [
+        "print",
+        "bundle",
+        "ep40"
+      ],
+      "source": "ep40_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/menu_stamp_cutout.png",
+      "tags": [
+        "menu",
+        "stamp",
+        "ep40"
+      ],
+      "source": "ep40_magenta_keyed"
     }
   ],
   "archivedBrollVaults": [

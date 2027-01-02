@@ -1,0 +1,1258 @@
+{
+  "episode": "ep40",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep40Short1Vertical",
+      "title": "Why Medium Popcorn Exists Not to Sell",
+      "voSrc": "audio/ep40/vertical/ep40_short1_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "voDurationSec": 33.787,
+      "wpm": 179.4,
+      "durationFrames": 1037,
+      "durationSec": 34.567,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.34,
+      "maxBeatSec": 13.5,
+      "pauseWindowsSec": [
+        [
+          14.71,
+          15.23
+        ],
+        [
+          28.19,
+          28.69
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 116,
+          "durationFrames": 116,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 116
+            }
+          ]
+        },
+        {
+          "id": "b02_menu_trap",
+          "role": "menu_trap",
+          "startFrame": 116,
+          "endFrame": 463,
+          "durationFrames": 347,
+          "subBeats": [
+            {
+              "id": "b02_menu_trap_s01",
+              "startFrame": 0,
+              "durationFrames": 105
+            },
+            {
+              "id": "b02_menu_trap_s02",
+              "startFrame": 105,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_menu_trap_s03",
+              "startFrame": 180,
+              "durationFrames": 79
+            },
+            {
+              "id": "b02_menu_trap_s04",
+              "startFrame": 259,
+              "durationFrames": 88
+            }
+          ]
+        },
+        {
+          "id": "b03_concession_engine",
+          "role": "concession_engine",
+          "startFrame": 463,
+          "endFrame": 868,
+          "durationFrames": 405,
+          "subBeats": [
+            {
+              "id": "b03_concession_engine_s01",
+              "startFrame": 0,
+              "durationFrames": 81
+            },
+            {
+              "id": "b03_concession_engine_s02",
+              "startFrame": 81,
+              "durationFrames": 81
+            },
+            {
+              "id": "b03_concession_engine_s03",
+              "startFrame": 162,
+              "durationFrames": 81
+            },
+            {
+              "id": "b03_concession_engine_s04",
+              "startFrame": 243,
+              "durationFrames": 81
+            },
+            {
+              "id": "b03_concession_engine_s05",
+              "startFrame": 324,
+              "durationFrames": 81
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_turn",
+          "role": "loop_turn",
+          "startFrame": 868,
+          "endFrame": 1037,
+          "durationFrames": 169,
+          "subBeats": [
+            {
+              "id": "b04_loop_turn_s01",
+              "startFrame": 0,
+              "durationFrames": 87
+            },
+            {
+              "id": "b04_loop_turn_s02",
+              "startFrame": 87,
+              "durationFrames": 82
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Why",
+          "startSec": 0.0,
+          "endSec": 0.14
+        },
+        {
+          "word": "do",
+          "startSec": 0.14,
+          "endSec": 0.26
+        },
+        {
+          "word": "you",
+          "startSec": 0.26,
+          "endSec": 0.32
+        },
+        {
+          "word": "pay",
+          "startSec": 0.32,
+          "endSec": 0.52
+        },
+        {
+          "word": "more",
+          "startSec": 0.52,
+          "endSec": 0.94
+        },
+        {
+          "word": "after",
+          "startSec": 0.94,
+          "endSec": 1.26
+        },
+        {
+          "word": "skipping",
+          "startSec": 1.26,
+          "endSec": 1.6
+        },
+        {
+          "word": "medium",
+          "startSec": 1.6,
+          "endSec": 2.12
+        },
+        {
+          "word": "popcorn",
+          "startSec": 2.12,
+          "endSec": 2.44
+        },
+        {
+          "word": "at",
+          "startSec": 2.44,
+          "endSec": 2.82
+        },
+        {
+          "word": "$7?",
+          "startSec": 2.82,
+          "endSec": 3.856
+        },
+        {
+          "word": "Glance",
+          "startSec": 3.856,
+          "endSec": 4.24
+        },
+        {
+          "word": "up",
+          "startSec": 4.24,
+          "endSec": 4.4
+        },
+        {
+          "word": "at",
+          "startSec": 4.4,
+          "endSec": 4.52
+        },
+        {
+          "word": "a",
+          "startSec": 4.52,
+          "endSec": 4.58
+        },
+        {
+          "word": "classic",
+          "startSec": 4.58,
+          "endSec": 4.78
+        },
+        {
+          "word": "theater",
+          "startSec": 4.78,
+          "endSec": 5.1
+        },
+        {
+          "word": "sign.",
+          "startSec": 5.1,
+          "endSec": 5.44
+        },
+        {
+          "word": "Small",
+          "startSec": 5.66,
+          "endSec": 5.84
+        },
+        {
+          "word": "popcorn",
+          "startSec": 5.84,
+          "endSec": 6.14
+        },
+        {
+          "word": "sits",
+          "startSec": 6.14,
+          "endSec": 6.44
+        },
+        {
+          "word": "at",
+          "startSec": 6.44,
+          "endSec": 6.68
+        },
+        {
+          "word": "$3,",
+          "startSec": 6.68,
+          "endSec": 7.38
+        },
+        {
+          "word": "medium",
+          "startSec": 7.38,
+          "endSec": 7.6
+        },
+        {
+          "word": "climbs",
+          "startSec": 7.6,
+          "endSec": 7.86
+        },
+        {
+          "word": "near",
+          "startSec": 7.86,
+          "endSec": 8.18
+        },
+        {
+          "word": "the",
+          "startSec": 8.18,
+          "endSec": 8.3
+        },
+        {
+          "word": "ceiling,",
+          "startSec": 8.3,
+          "endSec": 8.54
+        },
+        {
+          "word": "and",
+          "startSec": 8.84,
+          "endSec": 9.0
+        },
+        {
+          "word": "large",
+          "startSec": 9.0,
+          "endSec": 9.22
+        },
+        {
+          "word": "hits",
+          "startSec": 9.22,
+          "endSec": 9.42
+        },
+        {
+          "word": "$7.50.",
+          "startSec": 9.42,
+          "endSec": 11.06
+        },
+        {
+          "word": "Almost",
+          "startSec": 11.06,
+          "endSec": 11.36
+        },
+        {
+          "word": "nobody",
+          "startSec": 11.36,
+          "endSec": 11.8
+        },
+        {
+          "word": "orders",
+          "startSec": 11.8,
+          "endSec": 12.32
+        },
+        {
+          "word": "medium,",
+          "startSec": 12.32,
+          "endSec": 12.5
+        },
+        {
+          "word": "yet",
+          "startSec": 12.86,
+          "endSec": 12.96
+        },
+        {
+          "word": "theaters",
+          "startSec": 12.96,
+          "endSec": 13.3
+        },
+        {
+          "word": "keep",
+          "startSec": 13.3,
+          "endSec": 13.54
+        },
+        {
+          "word": "printing",
+          "startSec": 13.54,
+          "endSec": 13.84
+        },
+        {
+          "word": "it",
+          "startSec": 13.84,
+          "endSec": 14.04
+        },
+        {
+          "word": "on",
+          "startSec": 14.04,
+          "endSec": 14.12
+        },
+        {
+          "word": "every",
+          "startSec": 14.12,
+          "endSec": 14.3
+        },
+        {
+          "word": "board.",
+          "startSec": 14.3,
+          "endSec": 14.5
+        },
+        {
+          "word": "That",
+          "startSec": 15.44,
+          "endSec": 15.52
+        },
+        {
+          "word": "unloved",
+          "startSec": 15.52,
+          "endSec": 16.06
+        },
+        {
+          "word": "cup",
+          "startSec": 16.06,
+          "endSec": 16.24
+        },
+        {
+          "word": "is",
+          "startSec": 16.24,
+          "endSec": 16.68
+        },
+        {
+          "word": "an",
+          "startSec": 16.68,
+          "endSec": 16.76
+        },
+        {
+          "word": "asymmetric",
+          "startSec": 16.76,
+          "endSec": 17.4
+        },
+        {
+          "word": "decoy",
+          "startSec": 17.4,
+          "endSec": 17.94
+        },
+        {
+          "word": "built",
+          "startSec": 18.12,
+          "endSec": 18.28
+        },
+        {
+          "word": "to",
+          "startSec": 18.28,
+          "endSec": 18.44
+        },
+        {
+          "word": "make",
+          "startSec": 18.44,
+          "endSec": 18.48
+        },
+        {
+          "word": "upgrading",
+          "startSec": 18.48,
+          "endSec": 18.78
+        },
+        {
+          "word": "feel",
+          "startSec": 18.78,
+          "endSec": 19.14
+        },
+        {
+          "word": "smart.",
+          "startSec": 19.14,
+          "endSec": 19.54
+        },
+        {
+          "word": "Audited",
+          "startSec": 20.06,
+          "endSec": 20.28
+        },
+        {
+          "word": "fiscal",
+          "startSec": 20.28,
+          "endSec": 20.48
+        },
+        {
+          "word": "2025",
+          "startSec": 20.48,
+          "endSec": 21.16
+        },
+        {
+          "word": "SEC",
+          "startSec": 21.16,
+          "endSec": 21.62
+        },
+        {
+          "word": "filings",
+          "startSec": 21.62,
+          "endSec": 22.14
+        },
+        {
+          "word": "show",
+          "startSec": 22.14,
+          "endSec": 22.42
+        },
+        {
+          "word": "Cinemark",
+          "startSec": 22.42,
+          "endSec": 22.78
+        },
+        {
+          "word": "earns",
+          "startSec": 22.78,
+          "endSec": 22.98
+        },
+        {
+          "word": "an",
+          "startSec": 22.98,
+          "endSec": 23.16
+        },
+        {
+          "word": "80.4%",
+          "startSec": 23.16,
+          "endSec": 24.28
+        },
+        {
+          "word": "gross",
+          "startSec": 24.28,
+          "endSec": 24.48
+        },
+        {
+          "word": "margin",
+          "startSec": 24.48,
+          "endSec": 24.82
+        },
+        {
+          "word": "on",
+          "startSec": 24.82,
+          "endSec": 25.04
+        },
+        {
+          "word": "concessions,",
+          "startSec": 25.04,
+          "endSec": 25.42
+        },
+        {
+          "word": "nearly",
+          "startSec": 25.86,
+          "endSec": 26.12
+        },
+        {
+          "word": "double",
+          "startSec": 26.12,
+          "endSec": 26.46
+        },
+        {
+          "word": "its",
+          "startSec": 26.46,
+          "endSec": 26.7
+        },
+        {
+          "word": "ticket",
+          "startSec": 26.7,
+          "endSec": 26.9
+        },
+        {
+          "word": "margin",
+          "startSec": 26.9,
+          "endSec": 27.1
+        },
+        {
+          "word": "after",
+          "startSec": 27.1,
+          "endSec": 27.38
+        },
+        {
+          "word": "studio",
+          "startSec": 27.38,
+          "endSec": 27.66
+        },
+        {
+          "word": "rentals.",
+          "startSec": 27.66,
+          "endSec": 27.94
+        },
+        {
+          "word": "You",
+          "startSec": 28.94,
+          "endSec": 28.98
+        },
+        {
+          "word": "reject",
+          "startSec": 28.98,
+          "endSec": 29.18
+        },
+        {
+          "word": "the",
+          "startSec": 29.18,
+          "endSec": 29.42
+        },
+        {
+          "word": "decoy,",
+          "startSec": 29.42,
+          "endSec": 29.76
+        },
+        {
+          "word": "grab",
+          "startSec": 30.0,
+          "endSec": 30.16
+        },
+        {
+          "word": "the",
+          "startSec": 30.16,
+          "endSec": 30.4
+        },
+        {
+          "word": "tub,",
+          "startSec": 30.4,
+          "endSec": 30.54
+        },
+        {
+          "word": "and",
+          "startSec": 30.54,
+          "endSec": 30.88
+        },
+        {
+          "word": "fund",
+          "startSec": 30.88,
+          "endSec": 31.16
+        },
+        {
+          "word": "the",
+          "startSec": 31.16,
+          "endSec": 31.38
+        },
+        {
+          "word": "multiplex.",
+          "startSec": 31.38,
+          "endSec": 31.84
+        },
+        {
+          "word": "The",
+          "startSec": 32.16,
+          "endSec": 32.24
+        },
+        {
+          "word": "full",
+          "startSec": 32.24,
+          "endSec": 32.34
+        },
+        {
+          "word": "menu",
+          "startSec": 32.34,
+          "endSec": 32.5
+        },
+        {
+          "word": "breakdown",
+          "startSec": 32.5,
+          "endSec": 32.7
+        },
+        {
+          "word": "is",
+          "startSec": 32.7,
+          "endSec": 33.08
+        },
+        {
+          "word": "linked",
+          "startSec": 33.08,
+          "endSec": 33.22
+        },
+        {
+          "word": "right",
+          "startSec": 33.22,
+          "endSec": 33.38
+        },
+        {
+          "word": "below.",
+          "startSec": 33.38,
+          "endSec": 33.52
+        }
+      ]
+    },
+    {
+      "id": "short2",
+      "compId": "Ep40Short2Vertical",
+      "title": "How a Zero-Sale Option Raised Revenue 43%",
+      "voSrc": "audio/ep40/vertical/ep40_short2_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "voDurationSec": 35.147,
+      "wpm": 179.3,
+      "durationFrames": 1077,
+      "durationSec": 35.9,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.34,
+      "maxBeatSec": 13.4,
+      "pauseWindowsSec": [
+        [
+          14.67,
+          15.19
+        ],
+        [
+          28.32,
+          28.82
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 100,
+          "durationFrames": 100,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 100
+            }
+          ]
+        },
+        {
+          "id": "b02_two_option_base",
+          "role": "two_option_base",
+          "startFrame": 100,
+          "endFrame": 463,
+          "durationFrames": 363,
+          "subBeats": [
+            {
+              "id": "b02_two_option_base_s01",
+              "startFrame": 0,
+              "durationFrames": 91
+            },
+            {
+              "id": "b02_two_option_base_s02",
+              "startFrame": 91,
+              "durationFrames": 91
+            },
+            {
+              "id": "b02_two_option_base_s03",
+              "startFrame": 182,
+              "durationFrames": 85
+            },
+            {
+              "id": "b02_two_option_base_s04",
+              "startFrame": 267,
+              "durationFrames": 96
+            }
+          ]
+        },
+        {
+          "id": "b03_decoy_flip",
+          "role": "decoy_flip",
+          "startFrame": 463,
+          "endFrame": 865,
+          "durationFrames": 402,
+          "subBeats": [
+            {
+              "id": "b03_decoy_flip_s01",
+              "startFrame": 0,
+              "durationFrames": 97
+            },
+            {
+              "id": "b03_decoy_flip_s02",
+              "startFrame": 97,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_decoy_flip_s03",
+              "startFrame": 172,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_decoy_flip_s04",
+              "startFrame": 247,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_decoy_flip_s05",
+              "startFrame": 322,
+              "durationFrames": 80
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_turn",
+          "role": "loop_turn",
+          "startFrame": 865,
+          "endFrame": 1077,
+          "durationFrames": 212,
+          "subBeats": [
+            {
+              "id": "b04_loop_turn_s01",
+              "startFrame": 0,
+              "durationFrames": 126
+            },
+            {
+              "id": "b04_loop_turn_s02",
+              "startFrame": 126,
+              "durationFrames": 86
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "How",
+          "startSec": 0.0,
+          "endSec": 0.16
+        },
+        {
+          "word": "does",
+          "startSec": 0.16,
+          "endSec": 0.3
+        },
+        {
+          "word": "a",
+          "startSec": 0.3,
+          "endSec": 0.42
+        },
+        {
+          "word": "trap",
+          "startSec": 0.42,
+          "endSec": 0.62
+        },
+        {
+          "word": "make",
+          "startSec": 0.62,
+          "endSec": 0.92
+        },
+        {
+          "word": "you",
+          "startSec": 0.92,
+          "endSec": 1.02
+        },
+        {
+          "word": "pay",
+          "startSec": 1.02,
+          "endSec": 1.14
+        },
+        {
+          "word": "$125",
+          "startSec": 1.14,
+          "endSec": 1.66
+        },
+        {
+          "word": "without",
+          "startSec": 1.66,
+          "endSec": 2.74
+        },
+        {
+          "word": "selling?",
+          "startSec": 2.74,
+          "endSec": 3.32
+        },
+        {
+          "word": "Economist",
+          "startSec": 3.32,
+          "endSec": 4.0
+        },
+        {
+          "word": "Dan",
+          "startSec": 4.0,
+          "endSec": 4.24
+        },
+        {
+          "word": "Ariely",
+          "startSec": 4.24,
+          "endSec": 4.82
+        },
+        {
+          "word": "tested",
+          "startSec": 4.82,
+          "endSec": 5.08
+        },
+        {
+          "word": "MIT",
+          "startSec": 5.08,
+          "endSec": 5.468
+        },
+        {
+          "word": "Sloan",
+          "startSec": 5.468,
+          "endSec": 5.792
+        },
+        {
+          "word": "MBA",
+          "startSec": 5.792,
+          "endSec": 6.18
+        },
+        {
+          "word": "cohorts",
+          "startSec": 6.18,
+          "endSec": 6.66
+        },
+        {
+          "word": "on",
+          "startSec": 6.66,
+          "endSec": 6.98
+        },
+        {
+          "word": "magazine",
+          "startSec": 6.98,
+          "endSec": 7.2
+        },
+        {
+          "word": "plans.",
+          "startSec": 7.2,
+          "endSec": 7.62
+        },
+        {
+          "word": "Offered",
+          "startSec": 7.96,
+          "endSec": 8.22
+        },
+        {
+          "word": "web",
+          "startSec": 8.22,
+          "endSec": 8.42
+        },
+        {
+          "word": "access",
+          "startSec": 8.42,
+          "endSec": 8.76
+        },
+        {
+          "word": "at",
+          "startSec": 8.76,
+          "endSec": 9.04
+        },
+        {
+          "word": "$59",
+          "startSec": 9.04,
+          "endSec": 9.5
+        },
+        {
+          "word": "versus",
+          "startSec": 9.5,
+          "endSec": 10.14
+        },
+        {
+          "word": "a",
+          "startSec": 10.14,
+          "endSec": 10.38
+        },
+        {
+          "word": "print",
+          "startSec": 10.38,
+          "endSec": 10.56
+        },
+        {
+          "word": "plus",
+          "startSec": 10.56,
+          "endSec": 10.84
+        },
+        {
+          "word": "web",
+          "startSec": 10.84,
+          "endSec": 11.12
+        },
+        {
+          "word": "bundle",
+          "startSec": 11.12,
+          "endSec": 11.42
+        },
+        {
+          "word": "at",
+          "startSec": 11.42,
+          "endSec": 11.6
+        },
+        {
+          "word": "that",
+          "startSec": 11.6,
+          "endSec": 11.74
+        },
+        {
+          "word": "top",
+          "startSec": 11.74,
+          "endSec": 11.92
+        },
+        {
+          "word": "price,",
+          "startSec": 11.92,
+          "endSec": 12.22
+        },
+        {
+          "word": "most",
+          "startSec": 12.7,
+          "endSec": 12.8
+        },
+        {
+          "word": "students",
+          "startSec": 12.8,
+          "endSec": 13.06
+        },
+        {
+          "word": "stayed",
+          "startSec": 13.06,
+          "endSec": 13.3
+        },
+        {
+          "word": "frugal",
+          "startSec": 13.3,
+          "endSec": 13.72
+        },
+        {
+          "word": "on",
+          "startSec": 13.72,
+          "endSec": 13.88
+        },
+        {
+          "word": "web",
+          "startSec": 13.88,
+          "endSec": 14.06
+        },
+        {
+          "word": "access.",
+          "startSec": 14.06,
+          "endSec": 14.42
+        },
+        {
+          "word": "Then",
+          "startSec": 15.44,
+          "endSec": 15.62
+        },
+        {
+          "word": "Ariely",
+          "startSec": 15.62,
+          "endSec": 16.2
+        },
+        {
+          "word": "inserted",
+          "startSec": 16.2,
+          "endSec": 16.38
+        },
+        {
+          "word": "a",
+          "startSec": 16.38,
+          "endSec": 16.66
+        },
+        {
+          "word": "print-only",
+          "startSec": 16.66,
+          "endSec": 17.22
+        },
+        {
+          "word": "tier",
+          "startSec": 17.22,
+          "endSec": 17.48
+        },
+        {
+          "word": "at",
+          "startSec": 17.48,
+          "endSec": 17.64
+        },
+        {
+          "word": "that",
+          "startSec": 17.64,
+          "endSec": 17.76
+        },
+        {
+          "word": "identical",
+          "startSec": 17.76,
+          "endSec": 18.12
+        },
+        {
+          "word": "top",
+          "startSec": 18.12,
+          "endSec": 18.42
+        },
+        {
+          "word": "fee.",
+          "startSec": 18.42,
+          "endSec": 18.68
+        },
+        {
+          "word": "Zero",
+          "startSec": 18.98,
+          "endSec": 19.2
+        },
+        {
+          "word": "students",
+          "startSec": 19.2,
+          "endSec": 19.56
+        },
+        {
+          "word": "bought",
+          "startSec": 19.56,
+          "endSec": 19.74
+        },
+        {
+          "word": "print",
+          "startSec": 19.74,
+          "endSec": 19.9
+        },
+        {
+          "word": "alone.",
+          "startSec": 19.9,
+          "endSec": 20.16
+        },
+        {
+          "word": "Yet",
+          "startSec": 20.6,
+          "endSec": 20.7
+        },
+        {
+          "word": "that",
+          "startSec": 20.7,
+          "endSec": 20.9
+        },
+        {
+          "word": "inferior",
+          "startSec": 20.9,
+          "endSec": 21.36
+        },
+        {
+          "word": "decoy",
+          "startSec": 21.36,
+          "endSec": 21.98
+        },
+        {
+          "word": "made",
+          "startSec": 21.98,
+          "endSec": 22.16
+        },
+        {
+          "word": "the",
+          "startSec": 22.16,
+          "endSec": 22.3
+        },
+        {
+          "word": "bundle",
+          "startSec": 22.3,
+          "endSec": 22.46
+        },
+        {
+          "word": "look",
+          "startSec": 22.46,
+          "endSec": 22.7
+        },
+        {
+          "word": "like",
+          "startSec": 22.7,
+          "endSec": 22.82
+        },
+        {
+          "word": "a",
+          "startSec": 22.82,
+          "endSec": 22.9
+        },
+        {
+          "word": "free",
+          "startSec": 22.9,
+          "endSec": 23.2
+        },
+        {
+          "word": "upgrade,",
+          "startSec": 23.2,
+          "endSec": 23.58
+        },
+        {
+          "word": "flipping",
+          "startSec": 23.96,
+          "endSec": 24.14
+        },
+        {
+          "word": "84%",
+          "startSec": 24.14,
+          "endSec": 24.58
+        },
+        {
+          "word": "into",
+          "startSec": 25.22,
+          "endSec": 25.42
+        },
+        {
+          "word": "the",
+          "startSec": 25.42,
+          "endSec": 25.56
+        },
+        {
+          "word": "top",
+          "startSec": 25.56,
+          "endSec": 25.74
+        },
+        {
+          "word": "tier",
+          "startSec": 25.74,
+          "endSec": 26.0
+        },
+        {
+          "word": "and",
+          "startSec": 26.0,
+          "endSec": 26.38
+        },
+        {
+          "word": "lifting",
+          "startSec": 26.38,
+          "endSec": 26.52
+        },
+        {
+          "word": "revenue",
+          "startSec": 26.52,
+          "endSec": 26.8
+        },
+        {
+          "word": "42.8%.",
+          "startSec": 26.8,
+          "endSec": 28.32
+        },
+        {
+          "word": "A",
+          "startSec": 28.82,
+          "endSec": 29.12
+        },
+        {
+          "word": "zero-sale",
+          "startSec": 29.12,
+          "endSec": 29.64
+        },
+        {
+          "word": "decoy",
+          "startSec": 29.64,
+          "endSec": 30.12
+        },
+        {
+          "word": "flipped",
+          "startSec": 30.12,
+          "endSec": 30.4
+        },
+        {
+          "word": "the",
+          "startSec": 30.4,
+          "endSec": 30.62
+        },
+        {
+          "word": "room",
+          "startSec": 30.62,
+          "endSec": 30.86
+        },
+        {
+          "word": "and",
+          "startSec": 30.86,
+          "endSec": 31.34
+        },
+        {
+          "word": "reshaped",
+          "startSec": 31.34,
+          "endSec": 31.8
+        },
+        {
+          "word": "what",
+          "startSec": 31.8,
+          "endSec": 31.98
+        },
+        {
+          "word": "looked",
+          "startSec": 31.98,
+          "endSec": 32.2
+        },
+        {
+          "word": "fair",
+          "startSec": 32.2,
+          "endSec": 32.46
+        },
+        {
+          "word": "to",
+          "startSec": 32.46,
+          "endSec": 32.78
+        },
+        {
+          "word": "you.",
+          "startSec": 32.78,
+          "endSec": 33.04
+        },
+        {
+          "word": "The",
+          "startSec": 33.34,
+          "endSec": 33.42
+        },
+        {
+          "word": "full",
+          "startSec": 33.42,
+          "endSec": 33.54
+        },
+        {
+          "word": "pricing",
+          "startSec": 33.54,
+          "endSec": 33.72
+        },
+        {
+          "word": "breakdown",
+          "startSec": 33.72,
+          "endSec": 34.1
+        },
+        {
+          "word": "is",
+          "startSec": 34.1,
+          "endSec": 34.4
+        },
+        {
+          "word": "linked",
+          "startSec": 34.4,
+          "endSec": 34.52
+        },
+        {
+          "word": "right",
+          "startSec": 34.52,
+          "endSec": 34.72
+        },
+        {
+          "word": "below.",
+          "startSec": 34.72,
+          "endSec": 34.88
+        }
+      ]
+    }
+  ]
+}

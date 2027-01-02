@@ -1,0 +1,38 @@
+{
+  "episode": "ep40",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "Cinemark": "Sin-uh-mark",
+    "Cinemark's": "Sin-uh-marks",
+    "SEC": "S E C",
+    "10-K": "ten K",
+    "MIT": "M I T",
+    "Sloan": "Slohn",
+    "MBA": "M B A",
+    "Ariely": "Ah-ree-eh-lee",
+    "$7": "seven dollars",
+    "$7.50": "seven dollars and fifty cents",
+    "$3": "three dollars",
+    "$59": "fifty nine dollars",
+    "$125": "one hundred twenty five dollars"
+  },
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep40Short1Vertical",
+      "kind": "standalone_short",
+      "title": "Why Medium Popcorn Exists Not to Sell",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "text": "[[BEAT:hook]] Why do you pay more after skipping medium popcorn at $7? [[BEAT:menu_trap]] Glance up at a classic theater sign. Small popcorn sits at $3, medium climbs near the ceiling, and large hits $7.50. Almost nobody orders medium, yet theaters keep printing it on every board. [[PAUSE:0.52]] [[BEAT:concession_engine]] That unloved cup is an asymmetric decoy built to make upgrading feel smart. Audited fiscal 2025 SEC filings show Cinemark earns an 80.4% gross margin on concessions, nearly double its ticket margin after studio rentals. [[PAUSE:0.50]] [[BEAT:loop_turn]] You reject the decoy, grab the tub, and fund the multiplex. The full menu breakdown is linked right below."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep40Short2Vertical",
+      "kind": "standalone_short",
+      "title": "How a Zero-Sale Option Raised Revenue 43%",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "text": "[[BEAT:hook]] How does a trap make you pay $125 without selling? [[BEAT:two_option_base]] Economist Dan Ariely tested MIT Sloan MBA cohorts on magazine plans. Offered web access at $59 versus a print plus web bundle at that top price, most students stayed frugal on web access. [[PAUSE:0.52]] [[BEAT:decoy_flip]] Then Ariely inserted a print-only tier at that identical top fee. Zero students bought print alone. Yet that inferior decoy made the bundle look like a free upgrade, flipping 84% into the top tier and lifting revenue 42.8%. [[PAUSE:0.50]] [[BEAT:loop_turn]] A zero-sale decoy flipped the room and reshaped what looked fair to you. The full pricing breakdown is linked right below."
+    }
+  ]
+}

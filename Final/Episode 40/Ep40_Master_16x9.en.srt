@@ -1,0 +1,838 @@
+1
+00:00:00,000 --> 00:00:04,260
+Theaters show you medium popcorn
+at $7 built for zero sales,
+
+2
+00:00:04,600 --> 00:00:07,440
+yet your receipt still hits $7.50.
+
+3
+00:00:07,460 --> 00:00:10,640
+Picture yourself stepping up to a
+glowing lobby counter on a Friday night.
+
+4
+00:00:10,920 --> 00:00:13,060
+You walked through the doors
+planning to order a small bag,
+
+5
+00:00:13,480 --> 00:00:16,020
+keep your snack bill modest,
+and head straight to your seat.
+
+6
+00:00:16,340 --> 00:00:18,100
+That plan lasts about four seconds.
+
+7
+00:00:18,520 --> 00:00:21,320
+Your eyes scan the classic three-size
+menu board hanging overhead.
+
+8
+00:00:21,860 --> 00:00:23,980
+Small popcorn sits down at $3.
+
+9
+00:00:24,000 --> 00:00:28,320
+Medium climbs close to the ceiling, while
+the oversized tub towers right beside it
+
+10
+00:00:28,340 --> 00:00:29,560
+for pocket change more.
+
+11
+00:00:29,580 --> 00:00:31,700
+Suddenly the small bag looks stingy.
+
+12
+00:00:31,900 --> 00:00:33,960
+Upgrading to the giant bucket
+feels like an obvious win,
+
+13
+00:00:34,260 --> 00:00:36,280
+so you tap your card
+and walk away pleased.
+
+14
+00:00:36,760 --> 00:00:38,660
+Watch the counter crew behind
+the glass warmer, though.
+
+15
+00:00:38,880 --> 00:00:42,620
+Tall stacks of large buckets line the
+top rail, small bags fill the lower bin,
+
+16
+00:00:42,920 --> 00:00:45,380
+and those medium cups
+barely move all night.
+
+17
+00:00:45,720 --> 00:00:46,980
+Nobody wants the middle cup.
+
+18
+00:00:47,340 --> 00:00:51,220
+In any normal factory or supermarket
+aisle, an item shoppers ignore gets pulled off
+
+19
+00:00:51,240 --> 00:00:51,840
+the shelf fast.
+
+20
+00:00:51,860 --> 00:00:54,600
+Dead stock wastes counter
+space, confuses suppliers,
+
+21
+00:00:55,040 --> 00:00:56,160
+and slows down the weekend rush.
+
+22
+00:00:56,680 --> 00:00:59,400
+Yet movie chains, coffee counters,
+cloud software platforms,
+
+23
+00:00:59,780 --> 00:01:03,440
+and gadget makers keep printing
+unloved middle tiers year after year.
+
+24
+00:01:03,780 --> 00:01:05,300
+Every tier sits there by design.
+
+25
+00:01:05,780 --> 00:01:07,740
+Don't blame weak willpower or warm butter.
+
+26
+00:01:08,160 --> 00:01:11,260
+That idle middle price breaks a
+foundational rule of rational economics,
+
+27
+00:01:11,960 --> 00:01:15,340
+and sellers keep it on the sign because
+rejecting it reshapes what you buy next.
+
+28
+00:01:16,933 --> 00:01:20,393
+For generations, classical choice theory
+rested on an ironclad boundary called
+
+29
+00:01:20,413 --> 00:01:21,333
+regularity.
+
+30
+00:01:21,353 --> 00:01:25,633
+Formalized by mathematician Duncan Luce
+in 1959 and expanded by Amos Tversky,
+
+31
+00:01:25,653 --> 00:01:27,573
+regularity states a clean logical rule.
+
+32
+00:01:27,973 --> 00:01:31,393
+Adding a new option to a menu can never
+raise the odds that you choose an existing
+
+33
+00:01:31,413 --> 00:01:32,253
+option.
+
+34
+00:01:32,273 --> 00:01:33,293
+Think of a local election vote.
+
+35
+00:01:33,633 --> 00:01:36,453
+A fresh candidate entering the race
+might split votes or sit ignored,
+
+36
+00:01:36,933 --> 00:01:40,033
+yet their arrival shouldn't make an
+older candidate more popular than before.
+
+37
+00:01:40,513 --> 00:01:41,893
+That logic seemed unbreakable.
+
+38
+00:01:42,373 --> 00:01:45,173
+Economists treated regularity as the
+bedrock law of consumer probability,
+
+39
+00:01:45,193 --> 00:01:48,373
+because nobody had ever broken
+it in a controlled market test.
+
+40
+00:01:48,813 --> 00:01:51,353
+Then in 1982, researchers
+Joel Huber, John Payne,
+
+41
+00:01:51,573 --> 00:01:55,313
+and Christopher Puto put that assumption
+to work across everyday goods like cars,
+
+42
+00:01:55,413 --> 00:01:56,513
+restaurants, and beer.
+
+43
+00:01:56,893 --> 00:02:01,013
+Shoppers first compared a bargain beer
+pack at $1.80 against a higher-rated brew at
+
+44
+00:02:01,033 --> 00:02:02,393
+$2.60.
+
+45
+00:02:02,413 --> 00:02:05,573
+Slightly more than half picked the better
+brew, while frugal buyers pocketed the
+
+46
+00:02:05,593 --> 00:02:06,413
+savings.
+
+47
+00:02:06,433 --> 00:02:07,753
+Both choices made total sense.
+
+48
+00:02:08,193 --> 00:02:12,493
+Next, the team slipped an inferior decoy
+onto the table at $3 with no extra quality
+
+49
+00:02:12,513 --> 00:02:12,853
+at all.
+
+50
+00:02:12,873 --> 00:02:16,693
+Almost nobody fell for that bad deal,
+which drew just 2% of choices across the
+
+51
+00:02:16,713 --> 00:02:17,533
+entire study.
+
+52
+00:02:17,553 --> 00:02:21,053
+Yet preference for the target
+brew surged all the way to 75%.
+
+53
+00:02:21,073 --> 00:02:25,433
+Across category after category, useless
+decoys broke rational regularity.
+
+54
+00:02:25,633 --> 00:02:29,413
+If you spot the trap and reject it, why
+does its presence still rewire your choice?
+
+55
+00:02:31,033 --> 00:02:34,573
+Your brain hates weighing apples against
+oranges when a queue forms behind you.
+
+56
+00:02:34,773 --> 00:02:38,953
+Comparing raw cash against fuzzy quality
+in a vacuum takes real mental work.
+
+57
+00:02:39,253 --> 00:02:42,733
+You don't carry an internal meter telling
+you exact fair value for extra popcorn
+
+58
+00:02:42,753 --> 00:02:46,413
+volume or weekend archive access,
+so uncertainty stalls your hand.
+
+59
+00:02:46,773 --> 00:02:47,793
+Hard trade-offs feel risky.
+
+60
+00:02:48,153 --> 00:02:52,433
+Decision scientist Itamar Simonson showed
+in 1989 that uncertain shoppers hunt for a
+
+61
+00:02:52,453 --> 00:02:54,133
+clean, defensible reason to act.
+
+62
+00:02:54,553 --> 00:02:57,573
+An asymmetrically dominated decoy
+hands you that alibi right away.
+
+63
+00:02:57,913 --> 00:03:01,013
+One target option crushes the decoy
+outright, even though it still trades off
+
+64
+00:03:01,033 --> 00:03:02,393
+ambiguously against the cheap tier.
+
+65
+00:03:02,793 --> 00:03:05,733
+Instead of agonizing over price,
+upgrading feels sharp and rational.
+
+66
+00:03:06,133 --> 00:03:10,033
+Behavioral economist Dan Ariely tested
+how much cash that shortcut unlocks in a
+
+67
+00:03:10,053 --> 00:03:13,993
+classroom experiment with MIT Sloan MBA
+cohorts using subscription plans from The
+
+68
+00:03:14,013 --> 00:03:14,753
+Economist.
+
+69
+00:03:14,773 --> 00:03:19,853
+One group saw only web access at $59
+alongside a print plus web bundle at $125.
+
+70
+00:03:19,873 --> 00:03:23,713
+Without any middle anchor on the
+page, 68% stayed frugal on web access.
+
+71
+00:03:24,133 --> 00:03:25,133
+Paper looked too expensive.
+
+72
+00:03:25,333 --> 00:03:28,433
+Most students refused to pay top dollar
+for print issues they might leave unread on
+
+73
+00:03:28,453 --> 00:03:28,693
+a desk.
+
+74
+00:03:28,713 --> 00:03:33,213
+Then Ariely showed a comparable cohort
+the full ad by adding a print-only tier at
+
+75
+00:03:33,233 --> 00:03:34,413
+that identical top price.
+
+76
+00:03:34,853 --> 00:03:36,293
+Not a student picked print alone.
+
+77
+00:03:36,753 --> 00:03:41,613
+Yet bundle buyers soared to 84%, lifting
+group revenue by 42.8% without selling a
+
+78
+00:03:41,633 --> 00:03:42,633
+copy of the decoy.
+
+79
+00:03:43,933 --> 00:03:48,033
+Walk back into the multiplex lobby, and
+that classroom flip runs at industrial scale
+
+80
+00:03:48,053 --> 00:03:49,053
+every weekend.
+
+81
+00:03:49,073 --> 00:03:51,933
+In a live theater experiment filmed on
+National Geographic for Brain Games,
+
+82
+00:03:52,193 --> 00:03:56,773
+audiences offered small popcorn at $3
+versus large at $7 mostly stuck with small.
+
+83
+00:03:57,173 --> 00:03:58,173
+The jump looked too steep.
+
+84
+00:03:58,553 --> 00:04:01,193
+Once staff added a medium decoy at $6.50,
+
+85
+00:04:01,213 --> 00:04:02,993
+moviegoers swung straight
+into the large tub.
+
+86
+00:04:03,253 --> 00:04:07,773
+Pull open the audited fiscal 2025 SEC
+Form 10-K filings for Cinemark and AMC,
+
+87
+00:04:07,793 --> 00:04:10,233
+and you see why cinema chains
+fight for every snack upgrade.
+
+88
+00:04:10,253 --> 00:04:13,993
+Box-office premieres pack the seats,
+yet studio film rentals and advertising
+
+89
+00:04:14,013 --> 00:04:16,653
+swallowed 56.8% of
+Cinemark's ticket revenue.
+
+90
+00:04:17,053 --> 00:04:20,093
+More than half of your ticket money left
+the building before covering theater rent,
+
+91
+00:04:20,173 --> 00:04:21,173
+power, or staff.
+
+92
+00:04:21,433 --> 00:04:24,353
+Walk right over to the popcorn kettle, and
+the income statement turns upside down.
+
+93
+00:04:24,613 --> 00:04:28,013
+Raw corn kernels, cooking oil, and
+striped tubs cost pennies on the dollar.
+
+94
+00:04:28,033 --> 00:04:33,033
+Cinemark rang up $1.23 billion at the
+snack counter and kept an 80.4% concession
+
+95
+00:04:33,053 --> 00:04:33,873
+gross margin.
+
+96
+00:04:33,893 --> 00:04:36,973
+Concessions generated far more gross
+profit dollars than movie tickets and kept
+
+97
+00:04:36,993 --> 00:04:38,513
+Cinemark solidly profitable overall.
+
+98
+00:04:38,953 --> 00:04:39,893
+Snacks carry the building.
+
+99
+00:04:39,913 --> 00:04:43,013
+AMC reported that exact same snack
+margin percentage in its own filing,
+
+100
+00:04:43,393 --> 00:04:47,893
+averaging $8.57 in food and beverage
+revenue across every American patron despite an
+
+101
+00:04:47,913 --> 00:04:48,913
+overall operating loss.
+
+102
+00:04:49,353 --> 00:04:52,753
+Every decoy upgrade drops almost pure
+cash onto razor-thin theater margins.
+
+103
+00:04:53,353 --> 00:04:57,213
+So why did 27 modern lab experiments
+watch decoy pricing completely fail?
+
+104
+00:04:58,733 --> 00:05:02,173
+Before we unpack that lab failure, step
+behind the register and inspect the full
+
+105
+00:05:02,193 --> 00:05:03,193
+pricing blueprint.
+
+106
+00:05:03,293 --> 00:05:07,113
+Retailers actually run two distinct
+context engines that shoppers mix up every day.
+
+107
+00:05:07,433 --> 00:05:10,673
+Both reshape how you judge value on a
+shelf, yet they steer your wallet toward
+
+108
+00:05:10,693 --> 00:05:11,853
+completely different targets.
+
+109
+00:05:12,733 --> 00:05:13,733
+Structure dictates the winner.
+
+110
+00:05:14,093 --> 00:05:16,533
+Engine A is asymmetric
+dominance, the pure decoy trap.
+
+111
+00:05:16,953 --> 00:05:20,493
+Here, a seller parks an awkward middle
+option right up against the top price.
+
+112
+00:05:20,933 --> 00:05:23,213
+That middle tier exists strictly
+to lose a direct comparison,
+
+113
+00:05:23,633 --> 00:05:25,413
+launching you straight
+to the priciest bucket.
+
+114
+00:05:25,753 --> 00:05:29,013
+Engine B builds from high-anchor
+contrast into the compromise effect,
+
+115
+00:05:29,033 --> 00:05:31,853
+mapped by Itamar Simonson
+and Amos Tversky in 1992.
+
+116
+00:05:32,393 --> 00:05:36,273
+Even on a simple shelf, an expensive
+top anchor reframes everything below it.
+
+117
+00:05:36,473 --> 00:05:39,733
+When Williams-Sonoma struggled
+to sell a bread maker at $275,
+
+118
+00:05:39,753 --> 00:05:44,013
+parking a larger machine beside
+it at $429 sold few big units,
+
+119
+00:05:44,193 --> 00:05:46,153
+yet nearly doubled sales
+of the original model.
+
+120
+00:05:46,473 --> 00:05:50,333
+Stretch that high anchor across a full
+lineup, and shoppers dodge both extremes for
+
+121
+00:05:50,353 --> 00:05:51,133
+the safe middle.
+
+122
+00:05:51,153 --> 00:05:54,773
+On Minolta cameras, buyers initially
+split evenly between a budget body and a
+
+123
+00:05:54,793 --> 00:05:56,933
+midrange model at $239.99.
+
+124
+00:05:56,953 --> 00:06:01,593
+Adding a flagship camera at $469.99
+broke the tie and pulled 57%
+
+125
+00:06:02,133 --> 00:06:03,653
+of buyers straight into
+that middle camera.
+
+126
+00:06:04,113 --> 00:06:05,113
+One ladder vaults you upward.
+
+127
+00:06:05,373 --> 00:06:06,553
+The other herds you into the center.
+
+128
+00:06:08,166 --> 00:06:12,386
+Both engines have real limits, and copying
+textbook decoys blindly has sunk plenty
+
+129
+00:06:12,406 --> 00:06:13,406
+of sloppy product launches.
+
+130
+00:06:13,766 --> 00:06:14,766
+Real shoppers push back.
+
+131
+00:06:15,006 --> 00:06:17,006
+In 2014, researchers Shane
+Frederick, Leonard Lee,
+
+132
+00:06:17,026 --> 00:06:20,426
+and Ernest Baskin published a sharp
+reality check in the Journal of Marketing
+
+133
+00:06:20,446 --> 00:06:21,166
+Research.
+
+134
+00:06:21,186 --> 00:06:24,106
+When they tested clean number grids,
+decoys worked in four out of five trials.
+
+135
+00:06:24,646 --> 00:06:27,386
+Then the team swapped naked
+spreadsheets for real product photos,
+
+136
+00:06:27,566 --> 00:06:29,086
+physical samples, and live taste tests.
+
+137
+00:06:29,526 --> 00:06:30,526
+The magic vanished overnight.
+
+138
+00:06:30,986 --> 00:06:34,946
+Across 27 perceptual experiments, the
+classic attraction effect scored zero wins.
+
+139
+00:06:35,486 --> 00:06:37,786
+Even worse, clumsy decoys
+triggered active repulsion,
+
+140
+00:06:37,806 --> 00:06:40,946
+so annoyed buyers backed away from
+the target item whenever a menu looked
+
+141
+00:06:40,966 --> 00:06:41,846
+manipulative.
+
+142
+00:06:41,866 --> 00:06:45,606
+In that very same journal issue, Sybil
+Yang and Michael Lynn tested 91 replications
+
+143
+00:06:45,626 --> 00:06:49,826
+across broad consumer categories and found
+reliable decoy lifts in just 12.1% of
+
+144
+00:06:49,846 --> 00:06:50,446
+trials.
+
+145
+00:06:50,466 --> 00:06:53,726
+Skeptics quickly argued that decoy
+pricing barely survived outside classroom
+
+146
+00:06:53,746 --> 00:06:54,406
+worksheets.
+
+147
+00:06:54,426 --> 00:06:55,426
+They missed a crucial clue.
+
+148
+00:06:55,766 --> 00:06:59,266
+Huber, Payne, and Puto highlighted the
+exact boundary dividing failure from profit.
+
+149
+00:06:59,686 --> 00:07:01,926
+When you can sip roast coffee
+or feel wool fabric directly,
+
+150
+00:07:02,266 --> 00:07:03,866
+your own senses override menu geometry.
+
+151
+00:07:04,546 --> 00:07:06,246
+Flatten a purchase back
+into cold numeric specs,
+
+152
+00:07:06,486 --> 00:07:08,106
+however, and the trap snaps shut again.
+
+153
+00:07:08,466 --> 00:07:12,126
+In 2020, Chunhua Wu and Koray Cosguner
+audited online diamond grids and found
+
+154
+00:07:12,146 --> 00:07:15,946
+visible decoy pairs boosted
+retailer gross profit by 14.3%.
+
+155
+00:07:17,633 --> 00:07:21,013
+That sharp boundary explains why modern
+digital checkout screens look almost
+
+156
+00:07:21,033 --> 00:07:22,633
+identical across industries.
+
+157
+00:07:23,013 --> 00:07:26,513
+Smart sellers don't wait around for decoy
+psychology to fade on physical inspection.
+
+158
+00:07:27,133 --> 00:07:28,233
+Numbers replace touch.
+
+159
+00:07:28,693 --> 00:07:32,633
+Retailers deliberately flatten your
+decision into tidy columns of bare specs where
+
+160
+00:07:32,653 --> 00:07:35,313
+asymmetric comparisons dominate
+your attention from the start,
+
+161
+00:07:35,333 --> 00:07:37,013
+before you ever hold the product.
+
+162
+00:07:37,473 --> 00:07:38,913
+Pull up the Apple
+smartphone launch ladder.
+
+163
+00:07:39,313 --> 00:07:44,213
+Moving from a base handset at $799 to a
+larger Plus screen at $899 leaves a tiny
+
+164
+00:07:44,233 --> 00:07:46,633
+bridge up to the Pro model at $999.
+
+165
+00:07:46,653 --> 00:07:48,913
+Storage capacities, display refresh rates,
+
+166
+00:07:48,933 --> 00:07:52,573
+and camera counts stack up in clean
+numeric rows that tug your eyes rightward.
+
+167
+00:07:52,853 --> 00:07:53,853
+Every row invites comparison.
+
+168
+00:07:54,373 --> 00:07:56,693
+Business software pricing
+pages run that identical play,
+
+169
+00:07:56,913 --> 00:08:00,573
+wedging a cramped middle plan right
+beneath an unlimited tier so upgrading feels
+
+170
+00:08:00,593 --> 00:08:01,593
+effortless.
+
+171
+00:08:01,653 --> 00:08:04,753
+Whenever a counter sign or checkout
+screen hands you tidy columns of ounces,
+
+172
+00:08:05,013 --> 00:08:07,593
+seats, or gigabytes, cover the
+middle column with your thumb.
+
+173
+00:08:07,873 --> 00:08:09,333
+Test the remaining pair on its own merits.
+
+174
+00:08:09,833 --> 00:08:13,193
+Ask yourself whether you'd still pay for
+the top tier if only the cheapest and
+
+175
+00:08:13,213 --> 00:08:14,493
+priciest options existed.
+
+176
+00:08:14,513 --> 00:08:17,453
+Hide the decoy, and the
+artificial bargain vanishes.
+
+177
+00:08:17,833 --> 00:08:20,233
+Tiered menus steer you
+upward one order at a time,
+
+178
+00:08:20,553 --> 00:08:24,293
+yet what happens when a restaurant scraps
+price tiers completely and charges every
+
+179
+00:08:24,313 --> 00:08:26,713
+guest one flat unlimited buffet fee?
+
+180
+00:08:26,973 --> 00:08:29,713
+That opposite gamble sets off a
+brutal customer-sorting spiral,
+
+181
+00:08:29,733 --> 00:08:31,913
+and you can watch how that
+math implodes right here.
