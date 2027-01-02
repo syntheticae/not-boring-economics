@@ -5339,6 +5339,24 @@
         },
         "topBottleneck": "script_vo (41.1m incl. Gate S R1 86->R2 95/100 + 4-wide Puck TTS + 20s 3-track diction re-synth) & tsx (29.8m 3-worker fan-out); stills_qa cut -55% vs EP39 (20.6m vs 46.1m) via Gate B R1 PASS (96/100 PROMOTE) and 0 first-try tsc/lint errors.",
         "upgradeApplied": "Cleared BOTH Gate A R1 (91/100, SIGNAL_RED / Z-Depth Breakthrough 'DECOY MENU', minDeltaE=62.32) and Gate B R1 (96/100, PROMOTE) on Pass 1 — cutting stills_qa -55% vs EP39 (20.6m vs 46.1m) and Ch05 3D cloud render to 5m59s (-2m30s vs EP39); promoted AsymmetricDecoyMenuBoard.tsx pre-dispatch to src/components/nbe/ + hoisted 3 #FF00FF cutouts to public/media/nbe/."
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 26.67,
+        "archiveMb": 26.65,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep40",
+        "archiveSha256": "39c34cf5bfd1ed68938ba3a6280898bb026877597c79ceeb2a60c36968f4374f",
+        "archivedUtc": "2027-01-02T02:01:14Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 19.05,
+        "archiveMb": 17.29,
+        "fileCount": 12,
+        "releaseTag": "asset-vault-ep40",
+        "archiveSha256": "ab6a57cd4c43c4612ec7794bb5224460f674939a3b5f78b786206a5a8a2a5d26",
+        "archivedUtc": "2027-01-02T02:01:31Z"
       }
     }
   ],

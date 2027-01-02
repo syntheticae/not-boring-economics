@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep40",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep40",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep40",
+  "assetName": "ep40_assets_vault.tar.gz",
+  "archiveBytes": 18133820,
+  "archiveSha256": "ab6a57cd4c43c4612ec7794bb5224460f674939a3b5f78b786206a5a8a2a5d26",
+  "rawTotalBytes": 19971444,
+  "fileCount": 12,
+  "archivedUtc": "2027-01-02T02:01:31Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep40 --scope all",
+  "files": [
+    {
+      "path": "public/audio/ep40/full/ep40_ch01_vo.mp3",
+      "bytes": 2425389,
+      "sha256": "17aa5d0b7fe55bcf0fa78f429d68ed6f3b1e5d51bb35222949a797a99a4e4b38"
+    },
+    {
+      "path": "public/audio/ep40/full/ep40_ch02_vo.mp3",
+      "bytes": 2334765,
+      "sha256": "474a2b484d999c1766732e6fffbb6cbbbccc697f0b18caa7c15b9c6ddffa9d9f"
+    },
+    {
+      "path": "public/audio/ep40/full/ep40_ch03_vo.mp3",
+      "bytes": 2295597,
+      "sha256": "7e2902fe21373cc48d9a8569a1b3e55542406d61889144522834c1c09c042e54"
+    },
+    {
+      "path": "public/audio/ep40/full/ep40_ch04_vo.mp3",
+      "bytes": 2356269,
+      "sha256": "7ab258493e96cc237a59593df42496f5d35b4ace90f71e6c5ca637217c28af0b"
+    },
+    {
+      "path": "public/audio/ep40/full/ep40_ch05_vo.mp3",
+      "bytes": 2185005,
+      "sha256": "15ff387636421b8598874002fec6382ef1a6c3f6c35b1f3f0dd06b8dd7e5322f"
+    },
+    {
+      "path": "public/audio/ep40/full/ep40_ch06_vo.mp3",
+      "bytes": 2185773,
+      "sha256": "efb60248bc4fdd662ac89e0c2c9000ca8f045ae73e0bc3c1dabaec3fcc6f0563"
+    },
+    {
+      "path": "public/audio/ep40/full/ep40_ch07_vo.mp3",
+      "bytes": 2386221,
+      "sha256": "ef44363361b4f20c6fd43603989e722cf6355a70884f5e4b2216f4622c56ad72"
+    },
+    {
+      "path": "public/audio/ep40/vertical/ep40_short1_vo.mp3",
+      "bytes": 1082925,
+      "sha256": "0111adc79c037cef4f8e7cd931723cbde4c4cda6962add6b36a03e9e4e290fa1"
+    },
+    {
+      "path": "public/audio/ep40/vertical/ep40_short2_vo.mp3",
+      "bytes": 1126701,
+      "sha256": "358f86bdd2234689f77ebf82537b6fff0cb3112ec9ede18b12ea00c639c1482d"
+    },
+    {
+      "path": "public/media/ep40/menu_stamp_cutout.png",
+      "bytes": 434576,
+      "sha256": "9f158bd12f549b67506c35d4d9a0804b3325ea8670ff35fc93c041ae5bede46e"
+    },
+    {
+      "path": "public/media/ep40/popcorn_tub_cutout.png",
+      "bytes": 672015,
+      "sha256": "11b9df4865b4337b2994028b1e96b0021db4e79dd0637cf9c41580474831e995"
+    },
+    {
+      "path": "public/media/ep40/print_bundle_cutout.png",
+      "bytes": 486208,
+      "sha256": "71b0b135ffbb592cb62adf266fc9e27e1d4a44246356715ebfa649e11905703c"
+    }
+  ]
+}
