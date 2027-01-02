@@ -5221,7 +5221,126 @@
         "archiveSha256": "1bcd89895973f5abe3085cb5f99e14082aad45d2f40bf8838b47f772a2cb11a7",
         "archivedUtc": "2027-01-01T07:35:23Z"
       }
+    },
+    {
+      "id": "ep40",
+      "status": "completed",
+      "title": "The $7 Medium Popcorn Built Not to Sell",
+      "evidenceTrack": "Track 3",
+      "primaryFiling": "Huber, Payne & Puto (JCR 1982) + Simonson & Tversky (JMR 1992) + Frederick, Lee & Baskin (JMR 2014) + Wu & Cosguner (Marketing Science 2020) + Cinemark (CNK) & AMC FY2025 SEC Form 10-K",
+      "pillar": "Economic Thought Experiments",
+      "ticker": null,
+      "thumbnailFile": "Ep40_Thumb_A.png",
+      "openingArchetype": "LiveWarehouseReceiptHook",
+      "thumbnailArchetype": "TactilePhysicalMetaphor",
+      "bgPalette": "SIGNAL_RED",
+      "layoutGeometry": "Z-Depth Breakthrough",
+      "bgmActs": [
+        "bgm_nbe_market_a.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "53230853165",
+      "distinctiveEntities": [
+        "Joel Huber, John Payne & Christopher Puto (1982)",
+        "Duncan Luce (1959) Regularity Axiom",
+        "Itamar Simonson & Amos Tversky (1992)",
+        "Dan Ariely MIT Sloan Economist Test",
+        "Cinemark Holdings (CNK) FY2025 Form 10-K",
+        "AMC Entertainment (AMC) FY2025 Form 10-K",
+        "Williams-Sonoma Bread-Maker Contrast",
+        "Shane Frederick, Leonard Lee & Ernest Baskin (2014)",
+        "Chunhua Wu & Koray Cosguner (2020)"
+      ],
+      "durationSec16x9": 515.51,
+      "verticalPack": {
+        "files": [
+          "Ep40_Short1_9x16.mp4",
+          "Ep40_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          34.61,
+          36.01
+        ],
+        "metrics": {
+          "lufs": [
+            -14.3,
+            -14.4
+          ],
+          "truePeak": [
+            -1.5,
+            -1.7
+          ],
+          "brollCoverageAvg": 41.16
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "round": 1,
+          "verdict": "PASS",
+          "score": 91,
+          "winner": "A",
+          "notes": "SIGNAL_RED / Z-Depth Breakthrough / Top Massive Solid Banner ('DECOY MENU', minDeltaE=62.32, pillEdge=1.03, 0 hard blockers on R1)."
+        },
+        "gateS": {
+          "round": 2,
+          "verdict": "PASS",
+          "score": 95,
+          "notes": "1,613w mid-roll master + 2 standalone Shorts (98w/102w), 0 craft errors/warnings, 0 ungrounded figures, 0 TTS hazards, Puto->Pew-toh pronunciation override, Williams-Sonoma tradeoff contrast vs Minolta compromise cleanly separated."
+        },
+        "gateB": {
+          "round": 1,
+          "verdict": "PASS",
+          "score": 96,
+          "rndVerdict": "PROMOTE",
+          "notes": "Visual-only R1 PASS (96/100, 0 auto-fails, 0 blockers): AsymmetricDecoyMenuBoard promoted pre-dispatch to src/components/nbe/ + 3 cutouts hoisted to public/media/nbe/; ConcessionDecoyCounterDiorama luma 220.79 in 1 continuous B2 sequence; sparseLowerHalfStills=[]."
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.3,
+        "truePeak16x9": -1.5,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 30.5,
+        "dioramaLumaMin": 220.75
+      },
+      "innovationBet": {
+        "component": "AsymmetricDecoyMenuBoard.tsx",
+        "promotedTo": "src/components/nbe/AsymmetricDecoyMenuBoard.tsx",
+        "verdict": "PROMOTE",
+        "score": 96,
+        "diorama": "ConcessionDecoyCounterDiorama.tsx"
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.4",
+        "startedUtc": "2027-01-01T23:46:31Z",
+        "dispatchedUtc": "2027-01-02T01:40:30Z",
+        "completedUtc": "2027-01-02T02:00:54Z",
+        "totalCycleMinutes": 134.4,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 134.4,
+        "preProdMinutes": 114.0,
+        "cloudRenderMinutes": 13.7,
+        "proofQaMinutes": 6.3,
+        "deltaVsPrevMinutes": 4.8,
+        "tempoMedianPct": null,
+        "lufs": -14.3,
+        "truePeak": -1.5,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 1.5,
+          "sec_research": 21.0,
+          "script_vo": 41.1,
+          "tsx": 29.8,
+          "stills_qa": 20.6,
+          "qa_handoff": 6.3,
+          "cloudRender": 13.7
+        },
+        "topBottleneck": "script_vo (41.1m incl. Gate S R1 86->R2 95/100 + 4-wide Puck TTS + 20s 3-track diction re-synth) & tsx (29.8m 3-worker fan-out); stills_qa cut -55% vs EP39 (20.6m vs 46.1m) via Gate B R1 PASS (96/100 PROMOTE) and 0 first-try tsc/lint errors.",
+        "upgradeApplied": "Cleared BOTH Gate A R1 (91/100, SIGNAL_RED / Z-Depth Breakthrough 'DECOY MENU', minDeltaE=62.32) and Gate B R1 (96/100, PROMOTE) on Pass 1 — cutting stills_qa -55% vs EP39 (20.6m vs 46.1m) and Ch05 3D cloud render to 5m59s (-2m30s vs EP39); promoted AsymmetricDecoyMenuBoard.tsx pre-dispatch to src/components/nbe/ + hoisted 3 #FF00FF cutouts to public/media/nbe/."
+      }
     }
   ],
-  "updatedUtc": "2027-01-01T07:34:45Z"
+  "updatedUtc": "2027-01-02T02:00:54Z"
 }

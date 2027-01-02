@@ -1,0 +1,131 @@
+{
+  "episode": "ep40",
+  "title": "The $7 Medium Popcorn Built Not to Sell",
+  "pillar": "Economic Thought Experiments",
+  "evidenceTrack": "Track 3",
+  "ticker": null,
+  "thumbnailText": "DECOY MENU",
+  "thumbnailFile": "Final/Episode 40/Ep40_Thumb_A.png",
+  "srtEnFile": "Final/Episode 40/Ep40_Master_16x9.en.srt",
+  "description": "Why do movie theaters, coffee counters, software platforms, and smartphone makers keep printing unloved middle tiers that almost nobody buys? Using foundational behavioral-choice research from Joel Huber, John Payne, and Christopher Puto (1982), Itamar Simonson and Amos Tversky (1992), Dan Ariely's MIT Sloan subscription test, Shane Frederick, Leonard Lee, and Ernest Baskin's 2014 perceptual boundary audit, Chunhua Wu and Koray Cosguner's 2020 online retail study, and audited FY2025 SEC Form 10-K filings for Cinemark (CNK) and AMC Entertainment (AMC), we trace how asymmetric dominance breaks classical rational choice — and why modern screens flatten decisions into three bare columns of numbers.\n\nDisclaimer: Educational economic and primary-source analysis only — never financial, tax, or investment advice.\n\nChapters:\n0:00 The Concession Counter Illusion\n1:17 Breaking Rational Choice\n2:31 The Zero-Sale Revenue Machine\n3:44 Why Popcorn Carries the Multiplex\n4:59 Decoys Versus Compromise Ladders\n6:08 When Decoys Backfire\n7:18 Why Screens Strip Choices to Numbers\n\nPrimary Sources:\n- Cinemark Holdings (CNK) FY2025 Form 10-K (Feb 18, 2026): https://www.sec.gov/Archives/edgar/data/1385280/000119312526056015/0001193125-26-056015-index.html\n- AMC Entertainment (AMC) FY2025 Form 10-K (Feb 23, 2026): https://www.sec.gov/Archives/edgar/data/1411579/000141157926000016/0001411579-26-000016-index.html\n- Tversky, A. (1972), Elimination by Aspects, Psych. Review 79(4), 281-299: https://doi.org/10.1037/h0032955\n- Huber, J., Payne, J. W., & Puto, C. (1982), Asymmetrically Dominated Alternatives, JCR 9(1), 90-98: https://doi.org/10.1086/208899\n- Simonson, I. (1989), Choice Based on Reasons, JCR 16(2), 158-174: https://doi.org/10.1086/209205\n- Simonson, I., & Tversky, A. (1992), Choice in Context, JMR 29(3), 281-295: https://doi.org/10.1177/002224379202900301\n- Frederick, S., Lee, L., & Baskin, E. (2014), The Limits of Attraction, JMR 51(4), 487-507: https://doi.org/10.1509/jmr.12.0061\n- Yang, S., & Lynn, M. (2014), Challenging the Attraction Effect, JMR 51(4), 508-513: https://doi.org/10.1509/jmr.14.0020\n- Wu, C., & Cosguner, K. (2020), Profiting from the Decoy Effect, Marketing Science 39(5), 974-995: https://doi.org/10.1287/mksc.2020.1231\n- Apple Newsroom (Sept 9, 2024), iPhone 16 & 16 Plus ($799/$899/$999 Pro): https://www.apple.com/newsroom/2024/09/apple-introduces-iphone-16-and-iphone-16-plus/",
+  "pinnedComment": "What's the most obvious decoy tier you've spotted on a real menu, phone lineup, or subscription page — and did covering the middle option change what you bought?",
+  "tags": [
+    "Not Boring Economics",
+    "decoy effect",
+    "asymmetric dominance",
+    "pricing psychology",
+    "behavioral economics",
+    "popcorn pricing",
+    "movie theater economics",
+    "Cinemark 10-K",
+    "Dan Ariely Economist",
+    "compromise effect",
+    "choice architecture",
+    "three tier pricing"
+  ],
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep40Short1Vertical",
+      "role": "standalone_short",
+      "title": "Why Medium Popcorn Exists Not to Sell",
+      "description": "Why movie theaters keep printing an unloved middle popcorn price — and how an 80.4% concession gross margin (Cinemark FY2025 SEC Form 10-K) funds the entire multiplex.\n\nDisclaimer: Educational economic and primary-source analysis only — never financial, tax, or investment advice."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep40Short2Vertical",
+      "role": "standalone_short",
+      "title": "How a Zero-Sale Option Raised Revenue 43%",
+      "description": "How adding a $125 print-only subscription tier that 0 students bought flipped 84% of MIT Sloan MBA students into the top bundle and lifted cohort revenue by 42.8%.\n\nDisclaimer: Educational economic and primary-source analysis only — never financial, tax, or investment advice."
+    }
+  ],
+  "openingArchetype": "LiveWarehouseReceiptHook",
+  "thumbnailArchetype": "TactilePhysicalMetaphor",
+  "bgPalette": "SIGNAL_RED",
+  "layoutGeometry": "Z-Depth Breakthrough",
+  "bgmActs": [
+    "bgm_nbe_market_a.mp3"
+  ],
+  "durationSec": 515.51,
+  "gateReviews": {
+    "gateA": {
+      "round": 1,
+      "verdict": "PASS",
+      "score": 91,
+      "winner": "A",
+      "notes": "SIGNAL_RED / Z-Depth Breakthrough / Top Massive Solid Banner ('DECOY MENU', minDeltaE=62.32, pillEdge=1.03, 0 hard blockers on R1)."
+    },
+    "gateS": {
+      "round": 2,
+      "verdict": "PASS",
+      "score": 95,
+      "notes": "1,613w mid-roll master + 2 standalone Shorts (98w/102w), 0 craft errors/warnings, 0 ungrounded figures, 0 TTS hazards, Puto->Pew-toh pronunciation override, Williams-Sonoma tradeoff contrast vs Minolta compromise cleanly separated."
+    },
+    "gateB": {
+      "round": 1,
+      "verdict": "PASS",
+      "score": 96,
+      "rndVerdict": "PROMOTE",
+      "notes": "Visual-only R1 PASS (96/100, 0 auto-fails, 0 blockers): AsymmetricDecoyMenuBoard promoted pre-dispatch to src/components/nbe/ + 3 cutouts hoisted to public/media/nbe/; ConcessionDecoyCounterDiorama luma 220.79 in 1 continuous B2 sequence; sparseLowerHalfStills=[]."
+    }
+  },
+  "cloudRunId": "53230853165",
+  "outputs": {
+    "master16x9": {
+      "file": "Ep40_Master_16x9.mp4",
+      "durationSec": 515.51,
+      "sizeMiB": 508.32,
+      "lufs": -14.3,
+      "truePeak": -1.5,
+      "bgmActCount": 1,
+      "sha256": "274db9e82c1774db1a4711c27c1f42565c7e099890a769de5bec458a7cf74424"
+    },
+    "verticals": [
+      {
+        "file": "Ep40_Short1_9x16.mp4",
+        "durationSec": 34.61,
+        "sizeMiB": 25.96,
+        "lufs": -14.3,
+        "truePeak": -1.5,
+        "sha256": "d0e49181708293fd37c5d178617df38b596b1acbe9712f8c21f89b22f390320e"
+      },
+      {
+        "file": "Ep40_Short2_9x16.mp4",
+        "durationSec": 36.01,
+        "sizeMiB": 25.19,
+        "lufs": -14.4,
+        "truePeak": -1.7,
+        "sha256": "be538e82a515f5a2102fbbe628272841e00b58c6b4aca84e37ce9340c2c6ea13"
+      }
+    ]
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v5.4",
+    "startedUtc": "2027-01-01T23:46:31Z",
+    "dispatchedUtc": "2027-01-02T01:40:30Z",
+    "completedUtc": "2027-01-02T02:00:54Z",
+    "totalCycleMinutes": 134.4,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 134.4,
+    "preProdMinutes": 114.0,
+    "cloudRenderMinutes": 13.7,
+    "proofQaMinutes": 6.3,
+    "deltaVsPrevMinutes": 4.8,
+    "tempoMedianPct": null,
+    "lufs": -14.3,
+    "truePeak": -1.5,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 1.5,
+      "sec_research": 21.0,
+      "script_vo": 41.1,
+      "tsx": 29.8,
+      "stills_qa": 20.6,
+      "qa_handoff": 6.3,
+      "cloudRender": 13.7
+    },
+    "topBottleneck": "script_vo (41.1m incl. Gate S R1 86->R2 95/100 + 4-wide Puck TTS + 20s 3-track diction re-synth) & tsx (29.8m 3-worker fan-out); stills_qa cut -55% vs EP39 (20.6m vs 46.1m) via Gate B R1 PASS (96/100 PROMOTE) and 0 first-try tsc/lint errors.",
+    "upgradeApplied": "Cleared BOTH Gate A R1 (91/100, SIGNAL_RED / Z-Depth Breakthrough 'DECOY MENU', minDeltaE=62.32) and Gate B R1 (96/100, PROMOTE) on Pass 1 — cutting stills_qa -55% vs EP39 (20.6m vs 46.1m) and Ch05 3D cloud render to 5m59s (-2m30s vs EP39); promoted AsymmetricDecoyMenuBoard.tsx pre-dispatch to src/components/nbe/ + hoisted 3 #FF00FF cutouts to public/media/nbe/."
+  }
+}
