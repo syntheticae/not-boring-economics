@@ -1,0 +1,37 @@
+{
+  "episode": "ep43",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "Braess's": "BRESS-iz",
+    "Braess": "BRESS",
+    "Dietrich": "DEE-trikh",
+    "Cheonggyecheon": "Chong-gyeh-chon",
+    "Katy": "KAY-tee",
+    "MTA": "M T A",
+    "$9": "nine dollars",
+    "$2.8 billion": "two point eight billion dollars",
+    "11%": "eleven percent",
+    "22%": "twenty two percent",
+    "51%": "fifty one percent",
+    "55%": "fifty five percent"
+  },
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep43Short1Vertical",
+      "kind": "standalone_short",
+      "title": "Why a 26-Lane Freeway Slowed Traffic Down",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "text": "[[BEAT:hook]] How do you pay for 26 Houston lanes yet stay trapped? [[BEAT:katy_shock]] Texas spent $2.8 billion widening Houston's Katy Freeway, yet TranStar data showed rapid growth and fresh driving pushed evening commutes 55% longer. [[PAUSE:0.52]] [[BEAT:braess_math]] Even without new cars, mathematician Dietrich Braess proved a new road can slow everyone down. Picture balanced routes taking 65 minutes, each pairing a steady bypass with a narrow bridge. Open a free shortcut linking those bridges, and every selfish driver crams through both bottlenecks together. [[PAUSE:0.50]] [[BEAT:loop_turn]] Every trip jumps to 80 minutes, yet cities still bet billions on wider concrete, so"
+    },
+    {
+      "id": "short2",
+      "compId": "Ep43Short2Vertical",
+      "kind": "standalone_short",
+      "title": "Why Charging $9 Cut Manhattan Traffic",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "text": "[[BEAT:hook]] Why would paying $9 save you time in Manhattan? [[BEAT:nyc_receipt]] In its first year, official MTA data showed traffic entries dropped 11%, while the Holland Tunnel sped up 51% during morning rush hour. [[PAUSE:0.52]] [[BEAT:global_proof]] Free peak lanes force you to pay in deadweight waiting time instead of cash. Stockholm saw cordon traffic fall 22% and afternoon delays drop in half after pricing busy bridges. Seoul even tore down its Cheonggyecheon highway, upgraded buses and subways, and watched commuters adapt smoothly. [[PAUSE:0.50]] [[BEAT:loop_turn]] Whether cities price busy bridges or swap concrete for fast transit, charging drivers sounds like a penalty rather than a shortcut, so"
+    }
+  ]
+}

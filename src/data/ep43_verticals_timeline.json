@@ -1,0 +1,1223 @@
+{
+  "episode": "ep43",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep43Short1Vertical",
+      "title": "Why a 26-Lane Freeway Slowed Traffic Down",
+      "voSrc": "audio/ep43/vertical/ep43_short1_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "voDurationSec": 33.268,
+      "wpm": 174.9,
+      "durationFrames": 1021,
+      "durationSec": 34.033,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.28,
+      "maxBeatSec": 15.5,
+      "pauseWindowsSec": [
+        [
+          12.34,
+          12.86
+        ],
+        [
+          27.85,
+          28.35
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 106,
+          "durationFrames": 106,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 106
+            }
+          ]
+        },
+        {
+          "id": "b02_katy_shock",
+          "role": "katy_shock",
+          "startFrame": 106,
+          "endFrame": 391,
+          "durationFrames": 285,
+          "subBeats": [
+            {
+              "id": "b02_katy_shock_s01",
+              "startFrame": 0,
+              "durationFrames": 105
+            },
+            {
+              "id": "b02_katy_shock_s02",
+              "startFrame": 105,
+              "durationFrames": 85
+            },
+            {
+              "id": "b02_katy_shock_s03",
+              "startFrame": 190,
+              "durationFrames": 95
+            }
+          ]
+        },
+        {
+          "id": "b03_braess_math",
+          "role": "braess_math",
+          "startFrame": 391,
+          "endFrame": 856,
+          "durationFrames": 465,
+          "subBeats": [
+            {
+              "id": "b03_braess_math_s01",
+              "startFrame": 0,
+              "durationFrames": 93
+            },
+            {
+              "id": "b03_braess_math_s02",
+              "startFrame": 93,
+              "durationFrames": 108
+            },
+            {
+              "id": "b03_braess_math_s03",
+              "startFrame": 201,
+              "durationFrames": 77
+            },
+            {
+              "id": "b03_braess_math_s04",
+              "startFrame": 278,
+              "durationFrames": 94
+            },
+            {
+              "id": "b03_braess_math_s05",
+              "startFrame": 372,
+              "durationFrames": 93
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_turn",
+          "role": "loop_turn",
+          "startFrame": 856,
+          "endFrame": 1021,
+          "durationFrames": 165,
+          "subBeats": [
+            {
+              "id": "b04_loop_turn_s01",
+              "startFrame": 0,
+              "durationFrames": 82
+            },
+            {
+              "id": "b04_loop_turn_s02",
+              "startFrame": 82,
+              "durationFrames": 83
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "How",
+          "startSec": 0.0,
+          "endSec": 0.1
+        },
+        {
+          "word": "do",
+          "startSec": 0.1,
+          "endSec": 0.18
+        },
+        {
+          "word": "you",
+          "startSec": 0.18,
+          "endSec": 0.24
+        },
+        {
+          "word": "pay",
+          "startSec": 0.24,
+          "endSec": 0.4
+        },
+        {
+          "word": "for",
+          "startSec": 0.4,
+          "endSec": 0.6
+        },
+        {
+          "word": "26",
+          "startSec": 0.6,
+          "endSec": 0.98
+        },
+        {
+          "word": "Houston",
+          "startSec": 0.98,
+          "endSec": 1.44
+        },
+        {
+          "word": "lanes",
+          "startSec": 1.44,
+          "endSec": 1.74
+        },
+        {
+          "word": "yet",
+          "startSec": 2.22,
+          "endSec": 2.3
+        },
+        {
+          "word": "stay",
+          "startSec": 2.5,
+          "endSec": 2.7
+        },
+        {
+          "word": "trapped?",
+          "startSec": 2.7,
+          "endSec": 3.06
+        },
+        {
+          "word": "Texas",
+          "startSec": 3.52,
+          "endSec": 3.78
+        },
+        {
+          "word": "spent",
+          "startSec": 3.78,
+          "endSec": 4.02
+        },
+        {
+          "word": "$2.8",
+          "startSec": 4.02,
+          "endSec": 4.3
+        },
+        {
+          "word": "billion",
+          "startSec": 4.3,
+          "endSec": 5.28
+        },
+        {
+          "word": "widening",
+          "startSec": 5.12,
+          "endSec": 5.96
+        },
+        {
+          "word": "Houston's",
+          "startSec": 5.96,
+          "endSec": 6.44
+        },
+        {
+          "word": "Katy",
+          "startSec": 6.44,
+          "endSec": 6.58
+        },
+        {
+          "word": "Freeway,",
+          "startSec": 6.58,
+          "endSec": 7.04
+        },
+        {
+          "word": "yet",
+          "startSec": 7.22,
+          "endSec": 7.46
+        },
+        {
+          "word": "TranStar",
+          "startSec": 7.46,
+          "endSec": 7.96
+        },
+        {
+          "word": "data",
+          "startSec": 7.96,
+          "endSec": 8.16
+        },
+        {
+          "word": "showed",
+          "startSec": 8.16,
+          "endSec": 8.44
+        },
+        {
+          "word": "rapid",
+          "startSec": 8.44,
+          "endSec": 8.78
+        },
+        {
+          "word": "growth",
+          "startSec": 8.78,
+          "endSec": 9.14
+        },
+        {
+          "word": "and",
+          "startSec": 9.14,
+          "endSec": 9.34
+        },
+        {
+          "word": "fresh",
+          "startSec": 9.34,
+          "endSec": 9.6
+        },
+        {
+          "word": "driving",
+          "startSec": 9.6,
+          "endSec": 9.9
+        },
+        {
+          "word": "pushed",
+          "startSec": 9.9,
+          "endSec": 10.22
+        },
+        {
+          "word": "evening",
+          "startSec": 10.22,
+          "endSec": 10.52
+        },
+        {
+          "word": "commutes",
+          "startSec": 10.52,
+          "endSec": 10.86
+        },
+        {
+          "word": "55%",
+          "startSec": 10.86,
+          "endSec": 11.88
+        },
+        {
+          "word": "longer.",
+          "startSec": 11.88,
+          "endSec": 12.18
+        },
+        {
+          "word": "Even",
+          "startSec": 13.02,
+          "endSec": 13.16
+        },
+        {
+          "word": "without",
+          "startSec": 13.16,
+          "endSec": 13.38
+        },
+        {
+          "word": "new",
+          "startSec": 13.38,
+          "endSec": 13.66
+        },
+        {
+          "word": "cars,",
+          "startSec": 13.66,
+          "endSec": 13.88
+        },
+        {
+          "word": "mathematician",
+          "startSec": 14.36,
+          "endSec": 14.48
+        },
+        {
+          "word": "Dietrich",
+          "startSec": 14.48,
+          "endSec": 15.06
+        },
+        {
+          "word": "Braess",
+          "startSec": 15.06,
+          "endSec": 15.3
+        },
+        {
+          "word": "proved",
+          "startSec": 15.3,
+          "endSec": 15.6
+        },
+        {
+          "word": "a",
+          "startSec": 15.6,
+          "endSec": 15.76
+        },
+        {
+          "word": "new",
+          "startSec": 15.76,
+          "endSec": 15.94
+        },
+        {
+          "word": "road",
+          "startSec": 15.94,
+          "endSec": 16.12
+        },
+        {
+          "word": "can",
+          "startSec": 16.12,
+          "endSec": 16.34
+        },
+        {
+          "word": "slow",
+          "startSec": 16.34,
+          "endSec": 16.54
+        },
+        {
+          "word": "everyone",
+          "startSec": 16.54,
+          "endSec": 16.98
+        },
+        {
+          "word": "down.",
+          "startSec": 16.98,
+          "endSec": 17.4
+        },
+        {
+          "word": "Picture",
+          "startSec": 17.72,
+          "endSec": 17.92
+        },
+        {
+          "word": "balanced",
+          "startSec": 17.92,
+          "endSec": 18.18
+        },
+        {
+          "word": "routes",
+          "startSec": 18.18,
+          "endSec": 18.5
+        },
+        {
+          "word": "taking",
+          "startSec": 18.5,
+          "endSec": 18.8
+        },
+        {
+          "word": "65",
+          "startSec": 18.8,
+          "endSec": 19.32
+        },
+        {
+          "word": "minutes,",
+          "startSec": 19.32,
+          "endSec": 19.74
+        },
+        {
+          "word": "each",
+          "startSec": 20.0,
+          "endSec": 20.22
+        },
+        {
+          "word": "pairing",
+          "startSec": 20.22,
+          "endSec": 20.44
+        },
+        {
+          "word": "a",
+          "startSec": 20.44,
+          "endSec": 20.68
+        },
+        {
+          "word": "steady",
+          "startSec": 20.68,
+          "endSec": 20.86
+        },
+        {
+          "word": "bypass",
+          "startSec": 20.86,
+          "endSec": 21.14
+        },
+        {
+          "word": "with",
+          "startSec": 21.14,
+          "endSec": 21.6
+        },
+        {
+          "word": "a",
+          "startSec": 21.6,
+          "endSec": 21.8
+        },
+        {
+          "word": "narrow",
+          "startSec": 21.8,
+          "endSec": 21.98
+        },
+        {
+          "word": "bridge.",
+          "startSec": 21.98,
+          "endSec": 22.3
+        },
+        {
+          "word": "Open",
+          "startSec": 22.64,
+          "endSec": 22.84
+        },
+        {
+          "word": "a",
+          "startSec": 22.84,
+          "endSec": 22.94
+        },
+        {
+          "word": "free",
+          "startSec": 22.94,
+          "endSec": 23.08
+        },
+        {
+          "word": "shortcut",
+          "startSec": 23.08,
+          "endSec": 23.44
+        },
+        {
+          "word": "linking",
+          "startSec": 23.44,
+          "endSec": 23.88
+        },
+        {
+          "word": "those",
+          "startSec": 23.88,
+          "endSec": 24.18
+        },
+        {
+          "word": "bridges,",
+          "startSec": 24.18,
+          "endSec": 24.42
+        },
+        {
+          "word": "and",
+          "startSec": 24.82,
+          "endSec": 24.9
+        },
+        {
+          "word": "every",
+          "startSec": 24.9,
+          "endSec": 25.26
+        },
+        {
+          "word": "selfish",
+          "startSec": 25.26,
+          "endSec": 25.56
+        },
+        {
+          "word": "driver",
+          "startSec": 25.56,
+          "endSec": 25.96
+        },
+        {
+          "word": "crams",
+          "startSec": 25.96,
+          "endSec": 26.46
+        },
+        {
+          "word": "through",
+          "startSec": 26.46,
+          "endSec": 26.6
+        },
+        {
+          "word": "both",
+          "startSec": 26.6,
+          "endSec": 26.92
+        },
+        {
+          "word": "bottlenecks",
+          "startSec": 26.92,
+          "endSec": 27.46
+        },
+        {
+          "word": "together.",
+          "startSec": 27.46,
+          "endSec": 27.68
+        },
+        {
+          "word": "Every",
+          "startSec": 28.52,
+          "endSec": 28.66
+        },
+        {
+          "word": "trip",
+          "startSec": 28.66,
+          "endSec": 28.82
+        },
+        {
+          "word": "jumps",
+          "startSec": 28.82,
+          "endSec": 29.06
+        },
+        {
+          "word": "to",
+          "startSec": 29.06,
+          "endSec": 29.26
+        },
+        {
+          "word": "80",
+          "startSec": 29.26,
+          "endSec": 29.56
+        },
+        {
+          "word": "minutes,",
+          "startSec": 29.56,
+          "endSec": 29.82
+        },
+        {
+          "word": "yet",
+          "startSec": 29.82,
+          "endSec": 30.32
+        },
+        {
+          "word": "cities",
+          "startSec": 30.32,
+          "endSec": 30.66
+        },
+        {
+          "word": "still",
+          "startSec": 30.66,
+          "endSec": 30.94
+        },
+        {
+          "word": "bet",
+          "startSec": 30.94,
+          "endSec": 31.12
+        },
+        {
+          "word": "billions",
+          "startSec": 31.12,
+          "endSec": 31.56
+        },
+        {
+          "word": "on",
+          "startSec": 31.56,
+          "endSec": 31.94
+        },
+        {
+          "word": "wider",
+          "startSec": 31.94,
+          "endSec": 32.12
+        },
+        {
+          "word": "concrete,",
+          "startSec": 32.12,
+          "endSec": 32.62
+        },
+        {
+          "word": "so",
+          "startSec": 33.0,
+          "endSec": 33.24
+        }
+      ]
+    },
+    {
+      "id": "short2",
+      "compId": "Ep43Short2Vertical",
+      "title": "Why Charging $9 Cut Manhattan Traffic",
+      "voSrc": "audio/ep43/vertical/ep43_short2_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "voDurationSec": 34.457,
+      "wpm": 179.4,
+      "durationFrames": 1057,
+      "durationSec": 35.233,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.28,
+      "maxBeatSec": 16.53,
+      "pauseWindowsSec": [
+        [
+          10.57,
+          11.09
+        ],
+        [
+          27.01,
+          27.51
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 96,
+          "durationFrames": 96,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 96
+            }
+          ]
+        },
+        {
+          "id": "b02_nyc_receipt",
+          "role": "nyc_receipt",
+          "startFrame": 96,
+          "endFrame": 339,
+          "durationFrames": 243,
+          "subBeats": [
+            {
+              "id": "b02_nyc_receipt_s01",
+              "startFrame": 0,
+              "durationFrames": 81
+            },
+            {
+              "id": "b02_nyc_receipt_s02",
+              "startFrame": 81,
+              "durationFrames": 81
+            },
+            {
+              "id": "b02_nyc_receipt_s03",
+              "startFrame": 162,
+              "durationFrames": 81
+            }
+          ]
+        },
+        {
+          "id": "b03_global_proof",
+          "role": "global_proof",
+          "startFrame": 339,
+          "endFrame": 835,
+          "durationFrames": 496,
+          "subBeats": [
+            {
+              "id": "b03_global_proof_s01",
+              "startFrame": 0,
+              "durationFrames": 97
+            },
+            {
+              "id": "b03_global_proof_s02",
+              "startFrame": 97,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_global_proof_s03",
+              "startFrame": 172,
+              "durationFrames": 76
+            },
+            {
+              "id": "b03_global_proof_s04",
+              "startFrame": 248,
+              "durationFrames": 83
+            },
+            {
+              "id": "b03_global_proof_s05",
+              "startFrame": 331,
+              "durationFrames": 77
+            },
+            {
+              "id": "b03_global_proof_s06",
+              "startFrame": 408,
+              "durationFrames": 88
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_turn",
+          "role": "loop_turn",
+          "startFrame": 835,
+          "endFrame": 1057,
+          "durationFrames": 222,
+          "subBeats": [
+            {
+              "id": "b04_loop_turn_s01",
+              "startFrame": 0,
+              "durationFrames": 89
+            },
+            {
+              "id": "b04_loop_turn_s02",
+              "startFrame": 89,
+              "durationFrames": 133
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Why",
+          "startSec": 0.0,
+          "endSec": 0.16
+        },
+        {
+          "word": "would",
+          "startSec": 0.16,
+          "endSec": 0.3
+        },
+        {
+          "word": "paying",
+          "startSec": 0.3,
+          "endSec": 0.48
+        },
+        {
+          "word": "$9",
+          "startSec": 0.48,
+          "endSec": 0.92
+        },
+        {
+          "word": "save",
+          "startSec": 0.92,
+          "endSec": 1.58
+        },
+        {
+          "word": "you",
+          "startSec": 1.58,
+          "endSec": 1.76
+        },
+        {
+          "word": "time",
+          "startSec": 1.76,
+          "endSec": 2.1
+        },
+        {
+          "word": "in",
+          "startSec": 2.1,
+          "endSec": 2.44
+        },
+        {
+          "word": "Manhattan?",
+          "startSec": 2.44,
+          "endSec": 2.64
+        },
+        {
+          "word": "In",
+          "startSec": 3.2,
+          "endSec": 3.24
+        },
+        {
+          "word": "its",
+          "startSec": 3.24,
+          "endSec": 3.34
+        },
+        {
+          "word": "first",
+          "startSec": 3.34,
+          "endSec": 3.46
+        },
+        {
+          "word": "year,",
+          "startSec": 3.46,
+          "endSec": 3.78
+        },
+        {
+          "word": "official",
+          "startSec": 3.9,
+          "endSec": 4.16
+        },
+        {
+          "word": "MTA",
+          "startSec": 4.16,
+          "endSec": 4.56
+        },
+        {
+          "word": "data",
+          "startSec": 4.56,
+          "endSec": 4.88
+        },
+        {
+          "word": "showed",
+          "startSec": 4.88,
+          "endSec": 5.18
+        },
+        {
+          "word": "traffic",
+          "startSec": 5.18,
+          "endSec": 5.5
+        },
+        {
+          "word": "entries",
+          "startSec": 5.5,
+          "endSec": 5.92
+        },
+        {
+          "word": "dropped",
+          "startSec": 5.92,
+          "endSec": 6.16
+        },
+        {
+          "word": "11%,",
+          "startSec": 6.16,
+          "endSec": 7.16
+        },
+        {
+          "word": "while",
+          "startSec": 7.16,
+          "endSec": 7.44
+        },
+        {
+          "word": "the",
+          "startSec": 7.44,
+          "endSec": 7.54
+        },
+        {
+          "word": "Holland",
+          "startSec": 7.54,
+          "endSec": 7.72
+        },
+        {
+          "word": "Tunnel",
+          "startSec": 7.72,
+          "endSec": 7.98
+        },
+        {
+          "word": "sped",
+          "startSec": 7.98,
+          "endSec": 8.28
+        },
+        {
+          "word": "up",
+          "startSec": 8.28,
+          "endSec": 8.44
+        },
+        {
+          "word": "51%",
+          "startSec": 8.44,
+          "endSec": 9.5
+        },
+        {
+          "word": "during",
+          "startSec": 9.5,
+          "endSec": 9.7
+        },
+        {
+          "word": "morning",
+          "startSec": 9.7,
+          "endSec": 9.9
+        },
+        {
+          "word": "rush",
+          "startSec": 9.9,
+          "endSec": 10.14
+        },
+        {
+          "word": "hour.",
+          "startSec": 10.14,
+          "endSec": 10.36
+        },
+        {
+          "word": "Free",
+          "startSec": 11.3,
+          "endSec": 11.34
+        },
+        {
+          "word": "peak",
+          "startSec": 11.3,
+          "endSec": 11.5
+        },
+        {
+          "word": "lanes",
+          "startSec": 11.5,
+          "endSec": 11.7
+        },
+        {
+          "word": "force",
+          "startSec": 11.7,
+          "endSec": 12.12
+        },
+        {
+          "word": "you",
+          "startSec": 12.12,
+          "endSec": 12.32
+        },
+        {
+          "word": "to",
+          "startSec": 12.32,
+          "endSec": 12.4
+        },
+        {
+          "word": "pay",
+          "startSec": 12.4,
+          "endSec": 12.56
+        },
+        {
+          "word": "in",
+          "startSec": 12.56,
+          "endSec": 12.74
+        },
+        {
+          "word": "deadweight",
+          "startSec": 12.74,
+          "endSec": 13.2
+        },
+        {
+          "word": "waiting",
+          "startSec": 13.2,
+          "endSec": 13.54
+        },
+        {
+          "word": "time",
+          "startSec": 13.54,
+          "endSec": 13.96
+        },
+        {
+          "word": "instead",
+          "startSec": 13.96,
+          "endSec": 14.28
+        },
+        {
+          "word": "of",
+          "startSec": 14.28,
+          "endSec": 14.38
+        },
+        {
+          "word": "cash.",
+          "startSec": 14.38,
+          "endSec": 14.54
+        },
+        {
+          "word": "Stockholm",
+          "startSec": 15.5,
+          "endSec": 15.54
+        },
+        {
+          "word": "saw",
+          "startSec": 15.5,
+          "endSec": 15.86
+        },
+        {
+          "word": "cordon",
+          "startSec": 15.86,
+          "endSec": 16.16
+        },
+        {
+          "word": "traffic",
+          "startSec": 16.16,
+          "endSec": 16.46
+        },
+        {
+          "word": "fall",
+          "startSec": 16.46,
+          "endSec": 16.74
+        },
+        {
+          "word": "22%",
+          "startSec": 16.74,
+          "endSec": 17.835
+        },
+        {
+          "word": "and",
+          "startSec": 17.835,
+          "endSec": 18.04
+        },
+        {
+          "word": "afternoon",
+          "startSec": 18.04,
+          "endSec": 18.38
+        },
+        {
+          "word": "delays",
+          "startSec": 18.38,
+          "endSec": 18.62
+        },
+        {
+          "word": "drop",
+          "startSec": 18.62,
+          "endSec": 18.92
+        },
+        {
+          "word": "in",
+          "startSec": 18.92,
+          "endSec": 19.14
+        },
+        {
+          "word": "half",
+          "startSec": 19.14,
+          "endSec": 19.46
+        },
+        {
+          "word": "after",
+          "startSec": 19.46,
+          "endSec": 19.84
+        },
+        {
+          "word": "pricing",
+          "startSec": 19.84,
+          "endSec": 20.1
+        },
+        {
+          "word": "busy",
+          "startSec": 20.1,
+          "endSec": 20.32
+        },
+        {
+          "word": "bridges.",
+          "startSec": 20.32,
+          "endSec": 20.56
+        },
+        {
+          "word": "Seoul",
+          "startSec": 21.18,
+          "endSec": 21.36
+        },
+        {
+          "word": "even",
+          "startSec": 21.36,
+          "endSec": 21.7
+        },
+        {
+          "word": "tore",
+          "startSec": 21.7,
+          "endSec": 21.92
+        },
+        {
+          "word": "down",
+          "startSec": 21.92,
+          "endSec": 22.28
+        },
+        {
+          "word": "its",
+          "startSec": 22.28,
+          "endSec": 22.46
+        },
+        {
+          "word": "Cheonggyecheon",
+          "startSec": 22.46,
+          "endSec": 23.0
+        },
+        {
+          "word": "highway,",
+          "startSec": 23.0,
+          "endSec": 23.24
+        },
+        {
+          "word": "upgraded",
+          "startSec": 23.68,
+          "endSec": 23.88
+        },
+        {
+          "word": "buses",
+          "startSec": 23.88,
+          "endSec": 24.22
+        },
+        {
+          "word": "and",
+          "startSec": 24.22,
+          "endSec": 24.54
+        },
+        {
+          "word": "subways,",
+          "startSec": 24.54,
+          "endSec": 24.9
+        },
+        {
+          "word": "and",
+          "startSec": 25.18,
+          "endSec": 25.34
+        },
+        {
+          "word": "watched",
+          "startSec": 25.34,
+          "endSec": 25.52
+        },
+        {
+          "word": "commuters",
+          "startSec": 25.52,
+          "endSec": 25.84
+        },
+        {
+          "word": "adapt",
+          "startSec": 25.84,
+          "endSec": 26.32
+        },
+        {
+          "word": "smoothly.",
+          "startSec": 26.32,
+          "endSec": 26.7
+        },
+        {
+          "word": "Whether",
+          "startSec": 27.82,
+          "endSec": 27.86
+        },
+        {
+          "word": "cities",
+          "startSec": 27.82,
+          "endSec": 28.08
+        },
+        {
+          "word": "price",
+          "startSec": 28.08,
+          "endSec": 28.34
+        },
+        {
+          "word": "busy",
+          "startSec": 28.34,
+          "endSec": 28.6
+        },
+        {
+          "word": "bridges",
+          "startSec": 28.6,
+          "endSec": 28.94
+        },
+        {
+          "word": "or",
+          "startSec": 28.94,
+          "endSec": 29.22
+        },
+        {
+          "word": "swap",
+          "startSec": 29.22,
+          "endSec": 29.46
+        },
+        {
+          "word": "concrete",
+          "startSec": 29.46,
+          "endSec": 29.8
+        },
+        {
+          "word": "for",
+          "startSec": 29.8,
+          "endSec": 30.22
+        },
+        {
+          "word": "fast",
+          "startSec": 30.22,
+          "endSec": 30.44
+        },
+        {
+          "word": "transit,",
+          "startSec": 30.44,
+          "endSec": 30.8
+        },
+        {
+          "word": "charging",
+          "startSec": 31.4,
+          "endSec": 31.44
+        },
+        {
+          "word": "drivers",
+          "startSec": 31.44,
+          "endSec": 31.76
+        },
+        {
+          "word": "sounds",
+          "startSec": 31.76,
+          "endSec": 32.12
+        },
+        {
+          "word": "like",
+          "startSec": 32.12,
+          "endSec": 32.36
+        },
+        {
+          "word": "a",
+          "startSec": 32.36,
+          "endSec": 32.42
+        },
+        {
+          "word": "penalty",
+          "startSec": 32.42,
+          "endSec": 32.68
+        },
+        {
+          "word": "rather",
+          "startSec": 32.68,
+          "endSec": 33.02
+        },
+        {
+          "word": "than",
+          "startSec": 33.02,
+          "endSec": 33.28
+        },
+        {
+          "word": "a",
+          "startSec": 33.28,
+          "endSec": 33.34
+        },
+        {
+          "word": "shortcut,",
+          "startSec": 33.34,
+          "endSec": 33.56
+        },
+        {
+          "word": "so",
+          "startSec": 33.98,
+          "endSec": 34.06
+        }
+      ]
+    }
+  ]
+}

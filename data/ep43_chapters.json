@@ -1,0 +1,113 @@
+{
+  "episode": "ep43",
+  "title": "Why a 26-Lane Freeway Made Traffic Worse",
+  "thumbnail": "BUILT TO JAM",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "Braess's": "Bress's",
+    "Braess": "Bress",
+    "Dietrich": "DEE-trikh",
+    "Cheonggyecheon": "Chong-gyeh-chon",
+    "Jin-Hyuk": "Jin Hyuk",
+    "Vickrey's": "VIK-reez",
+    "Vickrey": "VIK-ree",
+    "Duranton": "doo-RAHN-tohn",
+    "Gilles": "Zheel",
+    "Tardos": "TAR-dosh",
+    "Éva": "Ay-vuh",
+    "Katy": "KAY-tee",
+    "MTA": "M T A",
+    "gantries": "gan-trees",
+    "brake-light": "brake light",
+    "deadweight": "dead weight",
+    "26-lane": "twenty six lane",
+    "45-minute": "forty five minute",
+    "$9": "nine dollars",
+    "$2.8 billion": "two point eight billion dollars",
+    "$550 million": "five hundred fifty million dollars",
+    "1.03": "one point zero three",
+    "9%": "nine percent",
+    "11%": "eleven percent",
+    "13.7%": "thirteen point seven percent",
+    "15.1%": "fifteen point one percent",
+    "22%": "twenty two percent",
+    "23%": "twenty three percent",
+    "29%": "twenty nine percent",
+    "30%": "thirty percent",
+    "33%": "thirty three percent",
+    "45%": "forty five percent",
+    "51%": "fifty one percent",
+    "53%": "fifty three percent",
+    "55%": "fifty five percent",
+    "77%": "seventy seven percent",
+    "144%": "one hundred forty four percent",
+    "4,000": "four thousand",
+    "168,000": "one hundred sixty eight thousand"
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "compId": "Ep43Ch01",
+      "title": "The $2.8 Billion Traffic Trap",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:freeway_paradox_hook]] Why are you still trapped on a 26-lane Houston freeway that cost taxpayers $2.8 billion? Drive west out of downtown Houston on Interstate Ten, better known as the Katy Freeway, and the concrete stretches wider than a football field. Counting managed toll lanes and flanking frontage roads, it stands among the widest highway spans on earth. [[BEAT:widening_promise]] Texas finished that massive reconstruction back in 2008 to crush a notorious regional chokepoint. Right after the ribbon cutting, rush-hour speeds jumped and local boosters celebrated an engineering victory. Yet that relief vanished fast. [[BEAT:transtar_receipt]] Official Houston TranStar sensor logs analyzed just a few years after opening exposed a stunning reversal. Morning commutes grew 30% longer across monitored segments, while evening rush-hour drives surged 55% longer. Instead of gliding home, commuters sat behind endless red brake lights. [[BEAT:fair_growth_check]] Now, let's give Houston fair context. The metro region was booming, expanding its population 77% over a quarter century. Surely rapid urban growth explains the gridlock, right? Actually, population tells only part of the story. [[BEAT:chapter_bridge]] Across major cities, pouring free concrete triggers two ruthless economic forces that swallow extra lanes whole. Even stranger, mathematical game theory proves a brand-new road can slow everyone down even when no extra cars ever join traffic. So why does wider asphalt fail so reliably, and what actually clears the jam?"
+      ]
+    },
+    {
+      "id": "ch02",
+      "compId": "Ep43Ch02",
+      "title": "The Shortcut That Slowed Everyone Down",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:braess_origin]] Before a new driver even turns an ignition key, traffic can sabotage itself. Back in 1968, German mathematician Dietrich Braess uncovered a wild quirk of network math that still shocks engineers. Inside a decentralized road grid, you optimize only for your own dashboard clock. You never bill yourself for the slowdown you dump onto everyone behind you. [[BEAT:network_board_before]] Picture 4,000 commuters driving from Start to End across a simple diamond network. Each route pairs a steady 45-minute bypass with a narrow bridge that slows down as cars pile on. Without any cross-link, drivers split evenly across both halves. Everyone finishes in 65 minutes. [[BEAT:shortcut_flip]] Now planners open an instant one-way shortcut connecting those two middle junctions. It looks like pure extra capacity. Yet check what every selfish driver calculates at the entrance. Even if the entire crowd packs onto the first narrow bridge, it tops out at 40 minutes, still beating the steady bypass. [[BEAT:nash_gridlock]] Reaching the middle junction, you face that exact same trap again. Crossing the shortcut onto the second narrow bridge beats the bypass every time. So everyone abandons the wide bypasses and crams through both bottlenecks together. Every commute jumps straight to 80 minutes. [[BEAT:price_of_anarchy]] You lost 15 minutes, a 23% slowdown, without adding a new car to the map. Computer scientists Tim Roughgarden and Éva Tardos later proved selfish routing can stretch linear networks up to 33% slower than coordinated flow. Yet what happens when wider freeways don't just reroute existing commuters, but actually summon brand-new drivers onto the asphalt?"
+      ]
+    },
+    {
+      "id": "ch03",
+      "compId": "Ep43Ch03",
+      "title": "The Fundamental Law of Road Congestion",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:braess_vs_induced]] Braess's paradox hits a fixed pool of cars, yet real urban highways face an even bigger force: elastic demand. Economist Anthony Downs spotted this back in 1962 through triple convergence. The moment wider pavement speeds up your commute, drivers shift from off-peak hours, detour off side streets, and leave buses to grab the open asphalt. [[BEAT:aer_audit]] Half a century later, economists Gilles Duranton and Matthew Turner put that theory to the ultimate test. In their landmark 2011 American Economic Review study, they tracked 228 American metro areas across decades of federal highway logs. To separate cause from correlation, they used historic road plans and rail networks as statistical instruments. [[BEAT:one_to_one_law]] Their verdict hit transport planning like a brick. Across interstate highways, the elasticity of vehicle miles traveled to lane capacity sits right around 1.03. Pour extra lanes, and driving expands nearly one for one until congestion returns. They named it the Fundamental Law of Road Congestion. [[BEAT:four_channels]] Where do those fresh miles come from? Existing households start taking longer car trips, commercial freight trucks account for up to 29% of the jump, and new residents move into the metro. Later national highway data confirmed the pattern: across America's largest metro areas, freeway lane building even outpaced population growth, yet total traffic delays still soared 144%. [[BEAT:transit_backfill_twist]] However, Duranton and Turner uncovered an even sharper surprise for you. Expanding bus service alone barely reduced highway traffic, because whenever riders left cars behind, waiting drivers quickly backfilled the empty lane. So if widening fails and buses alone backfill, what happens if a giant city does the unthinkable and tears a major downtown highway down?"
+      ]
+    },
+    {
+      "id": "ch04",
+      "compId": "Ep43Ch04",
+      "title": "The City That Tore Down Its Highway",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:seoul_gamble]] In 2003, Seoul tried an experiment that looked like urban madness. Cutting straight through the crowded downtown core stood the Cheonggyecheon elevated expressway. Combined with the surface road underneath, that corridor carried roughly 168,000 vehicles every day. Yet city leaders decided to demolish the concrete overpass, narrow the remaining street lanes, and uncover the historic stream buried below. [[BEAT:gridlock_fear]] Local merchants protested fiercely, and you can imagine why motorists braced for permanent paralysis. However, when the restored waterfront opened in 2005, the predicted traffic apocalypse never showed up. Traffic didn't collapse. Instead, the teardown shattered the old assumption that city traffic flows like incompressible water. [[BEAT:self_compliance]] A Seoul research team led by Jin-Hyuk Chung tracked the corridor for years in Transport Policy. After an initial slowdown during construction, commuters adjusted through what the authors called self-compliance. Downtown car traffic dropped 9%, so gridlock eased instead of spiraling out of control. [[BEAT:transit_credit]] Still, Seoul didn't rely on demolition magic alone. Planners paired the highway removal with dedicated median bus rapid transit lanes, longer subway hours, and steeper downtown parking fees. Soon bus ridership climbed 15.1%, while subway patronage rose 13.7%. [[BEAT:disappearing_traffic]] Seoul wasn't a lucky fluke either. British researchers Sally Cairns, Stephen Atkins, and Phil Goodwin audited over 70 road-capacity reductions across major cities worldwide. Across those studies, a median 11% of former vehicles simply disappeared from surrounding streets. So if tearing down lanes works, why do engineers keep hitting a geometric wall whenever they try to build their way out?"
+      ]
+    },
+    {
+      "id": "ch05",
+      "compId": "Ep43Ch05",
+      "title": "Why You Can't Outbuild a Bottleneck",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:diorama]] Watch a sprawling highway interchange in miniature and the geometric ceiling jumps straight out at you. Cities can bolt wider concrete onto outer suburbs all decade long. Yet every commuter still funnels into the exact same downtown exit ramps, river tunnels, and street grids. Once volume hits that narrow neck, the backup spills across every shiny new lane behind it. [[BEAT:common_pool_trap]] Economists call unpriced rush-hour asphalt a classic common-pool resource trap. When you merge onto a crowded freeway at five o'clock, you pay for your own fuel and your own minutes. However, you never pay a cent for the chain-reaction delay you force onto hundreds of drivers queued behind your bumper. Because nobody gets billed for that spillback, everyone overconsumes peak road space. Everyone piles in. [[BEAT:vickrey_insight]] Back in 1963, Columbia economist William Vickrey cracked the math, pioneering congestion theory that helped earn him the 1996 Nobel Prize. Vickrey saw that unpriced roads don't make rush hour free. Instead, they force you to pay in deadweight waiting time rather than cash. [[BEAT:tax_switching]] His fix swapped the currency. Charge a dynamic peak toll matching the delay each extra car inflicts on the stream. That crisp price signal nudges flexible trips off-peak, dissolves the queue, and turns wasted brake-light hours into public revenue. Remarkably, Vickrey sketched electronic vehicle transponders decades before modern toll gantries even existed. It sounded like pure chalkboard theory until three global cities flipped the switch."
+      ]
+    },
+    {
+      "id": "ch06",
+      "compId": "Ep43Ch06",
+      "title": "Three Cities That Priced the Jam",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:singapore_lab]] Vickrey's blueprint looked brilliant on paper, yet three global cities actually ran the live test. Singapore went first with a downtown rush-hour cordon pass, cutting peak central traffic roughly 45%. Later, officials layered on vehicle quotas and switched to automated Electronic Road Pricing gantries, trimming traffic even further. [[BEAT:singapore_thermostat]] Think of Singapore's pricing like a speed thermostat. Officials audit speeds quarterly to keep expressways rolling between 45 and 65 kilometers per hour. If traffic moves faster than that ceiling, the toll drops. If speeds slip below the floor, the gantry nudges prices up. [[BEAT:stockholm_flip]] Still, you might wonder if voters would ever accept a peak traffic fee. Ask Stockholm. Before Sweden launched its congestion trial, 55% of regional residents opposed it. Yet once cameras turned on, cordon traffic fell 22% and afternoon arterial delays dropped in half. [[BEAT:stockholm_referendum]] Suddenly commuters glided across bridges that used to crawl. Seeing clear streets flipped public opinion fast. In the city referendum, 53% voted yes to make the tax permanent, and broad public support climbed even higher while local retail held firm. [[BEAT:nyc_launch]] Then America tested the same tool. New York launched a $9 peak toll for Manhattan south of Sixtieth Street. Official first-year MTA numbers showed vehicle entries dropped 11%. That took millions of cars off crowded avenues. [[BEAT:nyc_receipt]] Crossing speeds surged across the region, with the Holland Tunnel running 51% faster during morning rush hour. Better yet, fine air pollution dropped sharply while net revenue topped $550 million, unlocking billions for subway and bus upgrades without hurting city retail."
+      ]
+    },
+    {
+      "id": "ch07",
+      "compId": "Ep43Ch07",
+      "title": "The Hidden Price of Free Asphalt",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_a.mp3",
+      "parts": [
+        "[[BEAT:zero_price_illusion]] Put Houston, Seoul, Singapore, Stockholm, and New York side by side, and the hidden rule snaps into focus. Free urban highway lanes aren't actually free. When a city gives away a scarce bottleneck for nothing during peak rush hour, demand swells until traffic jams do the rationing for you. You still pay a hefty price, just in wasted hours nobody can spend or reinvest. [[BEAT:two_forces_recap]] Pouring extra concrete fails because it treats commuters like passive liquid flowing through wider pipes. In reality, drivers are strategic agents. On a fixed grid, Braess's paradox proves selfish rerouting can slow every commuter without a new car entering the road. Across growing metros, Duranton and Turner's law proves unpriced lanes summon fresh driving nearly one for one. [[BEAT:system_shift]] That explains why tearing down concrete worked in Seoul once fast buses and trains replaced it, and why modest peak pricing worked across three continents. Pricing doesn't erase driving. Instead, it nudges just the most flexible slice of rush-hour trips to shift times, share rides, or take transit, clearing space for trucks, ambulances, and drivers who genuinely need the road. [[BEAT:reinvestment_loop]] Better yet, unlike deadweight gridlock, toll revenue stays inside the city to modernize subways and buses so you get a faster escape from traffic altogether. [[BEAT:end_screen_bridge]] Yet free highways aren't the only massive system where hiding the true marginal price invites smart users to overwhelm the network. Whenever a public agency separates who collects revenue from who pays the transaction cost, everyday consumers will harvest the gap until vaults overflow. How a free-shipping offer on government dollar coins once paid for thousands of free airline tickets is the split-budget loophole we unpack right here."
+      ]
+    }
+  ]
+}

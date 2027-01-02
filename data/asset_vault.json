@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2027-01-02T07:07:11Z",
+  "updatedUtc": "2027-01-02T09:07:04Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -733,6 +733,16 @@
       "verdict": "PROMOTE (Gate B 93/100)",
       "tags": [
         "ep42",
+        "roughjs",
+        "compact_9x16"
+      ]
+    },
+    {
+      "path": "src/components/nbe/NetworkEquilibriumBoard.tsx",
+      "episode": "ep43",
+      "verdict": "PROMOTE (Gate B 96/100)",
+      "tags": [
+        "ep43",
         "roughjs",
         "compact_9x16"
       ]
@@ -2090,6 +2100,26 @@
         "ep42"
       ],
       "source": "ep42_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/ep43_highway_barricade_cutout.png",
+      "tags": [
+        "ep43",
+        "highway",
+        "barricade",
+        "ep43"
+      ],
+      "source": "ep43_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/ep43_traffic_signal_cutout.png",
+      "tags": [
+        "ep43",
+        "traffic",
+        "signal",
+        "ep43"
+      ],
+      "source": "ep43_magenta_keyed"
     }
   ],
   "archivedBrollVaults": [
