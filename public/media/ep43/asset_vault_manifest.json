@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep43",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep43",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep43",
+  "assetName": "ep43_assets_vault.tar.gz",
+  "archiveBytes": 17738554,
+  "archiveSha256": "04121da52e1f8ef2e12a6a40ae9c546b0ecd2f6ce5109a99f7e1ef52d792b323",
+  "rawTotalBytes": 19651221,
+  "fileCount": 9,
+  "archivedUtc": "2027-01-02T09:26:08Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep43 --scope all",
+  "files": [
+    {
+      "path": "public/audio/ep43/full/ep43_ch01_vo.mp3",
+      "bytes": 2186541,
+      "sha256": "2d8c469be6963e2ef8082efd0e3a3a5a89888d3cbfd84a49fcdef4ca147f47b3"
+    },
+    {
+      "path": "public/audio/ep43/full/ep43_ch02_vo.mp3",
+      "bytes": 2515245,
+      "sha256": "68c3c9404fae59b7232effcc5f43dae5630762fe1264c5e1562a6c2dc3c56ae9"
+    },
+    {
+      "path": "public/audio/ep43/full/ep43_ch03_vo.mp3",
+      "bytes": 2685741,
+      "sha256": "09c7059b4fe67a8031f7e9c3ef0cf6069309baaeacf49bb08fd2d25aa9795427"
+    },
+    {
+      "path": "public/audio/ep43/full/ep43_ch04_vo.mp3",
+      "bytes": 2466093,
+      "sha256": "ef47942336011fb45289aa7d79fe206720b12fcbbfc58fb31e0cf470075b59b8"
+    },
+    {
+      "path": "public/audio/ep43/full/ep43_ch05_vo.mp3",
+      "bytes": 2346285,
+      "sha256": "3068203fc93c7ad00242170a426593ea89f0d2f03ea0b703ff829d797f823bdb"
+    },
+    {
+      "path": "public/audio/ep43/full/ep43_ch06_vo.mp3",
+      "bytes": 2525229,
+      "sha256": "dac6af8a764c15fa606903730703a969625e528d2540aea208275d5c16556695"
+    },
+    {
+      "path": "public/audio/ep43/full/ep43_ch07_vo.mp3",
+      "bytes": 2754861,
+      "sha256": "35b51655f8658edeb4120ebedce408c67f400563862c35347a353c272a5e9668"
+    },
+    {
+      "path": "public/audio/ep43/vertical/ep43_short1_vo.mp3",
+      "bytes": 1066797,
+      "sha256": "d3151de47de25ab247a9a138110cbdd7b3371265caec381c2be3f0283cc37d97"
+    },
+    {
+      "path": "public/audio/ep43/vertical/ep43_short2_vo.mp3",
+      "bytes": 1104429,
+      "sha256": "1bc2a4fba0293ce94dd67343227e4287731e7a8a293e8d0841ee7c9f56b9766c"
+    }
+  ]
+}

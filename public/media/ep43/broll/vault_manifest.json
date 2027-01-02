@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep43",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep43",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep43",
+  "assetName": "ep43_broll_vault.tar.gz",
+  "archiveBytes": 39827472,
+  "archiveSha256": "287dba6c168926d9b241fde0b3455901dc32c69b3d2ba318fd21a20c8be0d138",
+  "rawTotalBytes": 39836420,
+  "clipCount": 16,
+  "archivedUtc": "2027-01-02T09:26:05Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep43",
+  "files": [
+    {
+      "name": "ep43_ch01_freeway_jam.mp4",
+      "bytes": 3029346,
+      "sha256": "9b4a356c4e6a64533b76e91895525ca477dadb4d958c09224b804f668c5f186c"
+    },
+    {
+      "name": "ep43_ch01_wide_freeway.mp4",
+      "bytes": 1400107,
+      "sha256": "d464fa5595cdbf67483285023e63f008d56f47f5e669749d4f3d039e4c11d7ba"
+    },
+    {
+      "name": "ep43_ch02_elevated_viaduct.mp4",
+      "bytes": 1934917,
+      "sha256": "521a1a730465ab158c63090043f9dbe4545e51b896c0af736beed2e64e5beb2c"
+    },
+    {
+      "name": "ep43_ch02_topdown_interchange.mp4",
+      "bytes": 1079085,
+      "sha256": "531848ab0576d6e74d44a916f532b2b28ca5e9b23a5454f57e61b5d00ef830b1"
+    },
+    {
+      "name": "ep43_ch03_freight_interstate.mp4",
+      "bytes": 1982367,
+      "sha256": "5e5dece42aa3b903f6e2f1a5f79e5ba6359978354cb8b3303f1e267d3ced0770"
+    },
+    {
+      "name": "ep43_ch03_interstate_flow.mp4",
+      "bytes": 2911569,
+      "sha256": "b29d72a3420bb01df949d0ccfe49a0f194fae8b35063ca2257155ce9d83eccef"
+    },
+    {
+      "name": "ep43_ch03_urban_ramps.mp4",
+      "bytes": 1835102,
+      "sha256": "0b9206684db1a642ab2e0d1e42ed132d5fb818a09a8280f2fbdc91d5198f2494"
+    },
+    {
+      "name": "ep43_ch04_seoul_aerial.mp4",
+      "bytes": 1984493,
+      "sha256": "6ed678bcb33b87cf62f68f2ce45337a6d92268bda6aeb0751068cbf22f221b3c"
+    },
+    {
+      "name": "ep43_ch04_seoul_river_park.mp4",
+      "bytes": 3807179,
+      "sha256": "991c0fb9fbe1eee34301f5769088da6bf53f142daf1c4809902650497da7fc27"
+    },
+    {
+      "name": "ep43_ch04_transit_hub.mp4",
+      "bytes": 4766139,
+      "sha256": "6b87616d8b4df9d26c716e28949c212f5b1283ff957159da1eabc287f7a993da"
+    },
+    {
+      "name": "ep43_ch05_commuter_train.mp4",
+      "bytes": 749625,
+      "sha256": "1ad72d2692cfe1bc19858aa13e4971c912c3ea714be349e117a2e8dd8da2c22d"
+    },
+    {
+      "name": "ep43_ch05_overpass_merge.mp4",
+      "bytes": 2791913,
+      "sha256": "c846175112b125d7a0f9f48dd140ad8bc7ec81146216c88e71f88a8fb8345be2"
+    },
+    {
+      "name": "ep43_ch06_nyc_manhattan_bridge.mp4",
+      "bytes": 5767353,
+      "sha256": "6907067e01bcdfba0c90adcf877e5646301eb2fa732371b0d6fdf134131c6c9a"
+    },
+    {
+      "name": "ep43_ch06_stockholm_bridges.mp4",
+      "bytes": 2052416,
+      "sha256": "7b00f3cf245384011c6bc313bd9347e52a7b565a770f83daa4a48b3f9a9a0054"
+    },
+    {
+      "name": "ep43_ch07_modern_skyline_bridge.mp4",
+      "bytes": 1580581,
+      "sha256": "947895af01c2dfb07003410dc28e81381aaacf40f6ccbe6599ff3194852becb6"
+    },
+    {
+      "name": "ep43_ch07_smooth_expressway.mp4",
+      "bytes": 2164228,
+      "sha256": "c9e54aa3dbbe4de77637c09dc22e0a95f34a5ee141cf99827538b9047ad48a55"
+    }
+  ]
+}

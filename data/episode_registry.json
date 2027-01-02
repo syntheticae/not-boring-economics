@@ -5748,6 +5748,24 @@
         },
         "topBottleneck": "stills_qa (33.4m across Gate B R1 79->R2 96/100 3-worker fix batch) + sec_research/Gate A+S (25.3m across Track 3 primary academic/MTA dossier + R1->R2 Gate A & Gate S iterations) — pre-dispatch dropped -3.4m vs EP42 (90.6m vs 94.0m).",
         "upgradeApplied": "Promoted NetworkEquilibriumBoard.tsx (Gate B R2 96/100 PROMOTE, 16:9 + native unscaled 760px compact='vertical') pre-dispatch to src/components/nbe/ + hoisted 2 highway/signal cutouts; shipped Bright Studio 3D InterchangeBottleneckDiorama (luma 214.50-216.38, single 360f 512px-shadow sequence); validated 9/9 Puck audio QA catching 4 diction slips pre-align and 0-leak public preflight."
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 37.99,
+        "archiveMb": 37.98,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep43",
+        "archiveSha256": "287dba6c168926d9b241fde0b3455901dc32c69b3d2ba318fd21a20c8be0d138",
+        "archivedUtc": "2027-01-02T09:26:05Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 18.74,
+        "archiveMb": 16.92,
+        "fileCount": 9,
+        "releaseTag": "asset-vault-ep43",
+        "archiveSha256": "04121da52e1f8ef2e12a6a40ae9c546b0ecd2f6ce5109a99f7e1ef52d792b323",
+        "archivedUtc": "2027-01-02T09:26:08Z"
       }
     }
   ],
