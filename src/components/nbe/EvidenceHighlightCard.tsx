@@ -46,7 +46,7 @@ const HighlightedText: React.FC<{
   const pct = (p * 100).toFixed(1);
   const fillCol =
     line.highlightColor === "red"
-      ? "rgba(215, 38, 30, 0.24)"
+      ? "rgba(215, 38, 30, 0.16)"
       : "rgba(255, 212, 59, 0.56)";
 
   return (
@@ -56,6 +56,7 @@ const HighlightedText: React.FC<{
         style={{
           fontWeight: 700,
           padding: "2px 6px",
+          borderBottom: line.highlightColor === "red" ? "3px solid #D7261E" : undefined,
           borderRadius: 4,
           backgroundImage:
             p > 0.01

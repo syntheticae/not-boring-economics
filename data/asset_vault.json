@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2027-01-02T09:07:04Z",
+  "updatedUtc": "2027-01-02T13:12:22Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -746,6 +746,28 @@
         "roughjs",
         "compact_9x16"
       ]
+    },
+    {
+      "path": "src/components/nbe/CapexBacklogBridgeBoard.tsx",
+      "episode": "ep44",
+      "verdict": "PROMOTE (Gate B 95/100)",
+      "tags": [
+        "ep44",
+        "roughjs",
+        "compact_9x16"
+      ]
+    },
+    {
+      "path": "src/components/nbe/CloudMortgageRackDiorama.tsx",
+      "episode": "ep44",
+      "verdict": "Bright Studio 3D v5.4 (luma >=165)",
+      "tags": [
+        "3d",
+        "ep44",
+        "coins_only_gold",
+        "shadow_catcher",
+        "editorial_layer"
+      ]
     }
   ],
   "dioramas3D": [
@@ -922,6 +944,12 @@
       "file": "src/components/nbe/BookingEscrowVaultDiorama.tsx",
       "meanLumaVerified": 209.8,
       "notes": "Bright Studio 3D (luma 209.29-210.30) single continuous 395f B1 sequence: host-owned homes ($33M CapEx) -> rotating brushed-steel segregated escrow vault ($12.22B peak) -> zero-hotel $4.61B FCF crown (+77% vs Marriott $2.61B) with 3D metallic gold coin arcs and DioramaEditorialLayer"
+    },
+    {
+      "name": "CloudMortgageRackDiorama",
+      "file": "src/components/nbe/CloudMortgageRackDiorama.tsx",
+      "meanLumaVerified": 210.0,
+      "notes": "Bright Studio 3D v5.4 (EP44) with DioramaEditorialLayer."
     }
   ],
   "audioGrooves": [
@@ -2120,6 +2148,36 @@
         "ep43"
       ],
       "source": "ep43_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/ep44_bond_certificate_cutout.png",
+      "tags": [
+        "ep44",
+        "bond",
+        "certificate",
+        "ep44"
+      ],
+      "source": "ep44_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/ep44_datacenter_chiller_cutout.png",
+      "tags": [
+        "ep44",
+        "datacenter",
+        "chiller",
+        "ep44"
+      ],
+      "source": "ep44_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/ep44_database_cylinder_cutout.png",
+      "tags": [
+        "ep44",
+        "database",
+        "cylinder",
+        "ep44"
+      ],
+      "source": "ep44_magenta_keyed"
     }
   ],
   "archivedBrollVaults": [

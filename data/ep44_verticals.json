@@ -1,0 +1,35 @@
+{
+  "episode": "ep44",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "OCI": "O C I",
+    "RPO": "R P O",
+    "GPU": "G P U",
+    "GPUs": "G P Us",
+    "SEC": "S E C",
+    "AI": "A I",
+    "IOU": "I O U",
+    "Q2": "Q two",
+    "FY26": "fiscal twenty six",
+    "FY27": "fiscal twenty seven"
+  },
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep44Short1Vertical",
+      "kind": "standalone_short",
+      "title": "Why Oracle Borrowed $135B to Rent GPUs",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "text": "[[BEAT:hook]] Why does your cloud landlord owe $135 billion yet bleed cash? [[BEAT:cash_shock]] Inside the Q2 FY27 SEC filing, Oracle's booming cloud demand hides a brutal cash reversal. Half-year capital outlays surged to 143% of total revenue, pushing trailing free cash flow down to minus $43.2 billion. [[PAUSE:0.52]] [[BEAT:lease_trap]] Worse, Oracle signed $263 billion in future unbooked data center leases locked across long terms up to 19 years. Meanwhile, rented GPU servers wear out quickly and customer cloud deals run far shorter. [[PAUSE:0.50]] [[BEAT:loop_turn]] Oracle traded asset-light software profit for rigid utility bills that keep ticking every calendar quarter, so"
+    },
+    {
+      "id": "short2",
+      "compId": "Ep44Short2Vertical",
+      "kind": "standalone_short",
+      "title": "Why a $638B Backlog Still Forced Oracle to Sell Stock",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "text": "[[BEAT:hook]] How do you pay 19 years of rent on short deals? [[BEAT:backlog_illusion]] Oracle stunned Wall Street with a $638 billion cloud backlog, yet backlog stays an IOU until the servers turn on. Building those halls drained cash so fast that bond buyers demanded 8.65% on new long debt. [[PAUSE:0.52]] [[BEAT:equity_u_turn]] By its Q2 FY27 report, Oracle cut stock buybacks to $0 while issuing $34.7 billion in preferred and common equity across FY26 and early FY27 to fund server construction and rebuild stockholders' equity. [[PAUSE:0.50]] [[BEAT:loop_turn]] A giant order book looks like guaranteed cash, yet building landlords still demand rent first, so"
+    }
+  ]
+}

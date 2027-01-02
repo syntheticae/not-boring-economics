@@ -1,4 +1,4 @@
-# Not Boring Economics — Promoted Component Catalog (`src/components/nbe/`, EP05–EP43)
+# Not Boring Economics — Promoted Component Catalog (`src/components/nbe/`, EP05–EP44)
 
 Every component below graduated via Gate B `PROMOTE`, obeys zero-2D-gold and zero-cyanotype-blue guardrails, and supports both 16:9 and `compact` 9:16 `SAFE_9X16` layouts. Reuse from this catalog (and `data/asset_vault.json`) before building new boards.
 
@@ -43,4 +43,5 @@ Every component below graduated via Gate B `PROMOTE`, obeys zero-2D-gold and zer
 | `EscrowFloatCalendarBoard.tsx` | EP41 (`95/100`) | Reusable NbeSurfaceContext-aware 16:9 + native unscaled 760px compact='vertical' (>=15px labels) pre-delivery escrow clock & multi-quarter seasonal customer-funds sawtooth board (Hotel vs Escrow timeline conduit + 6-quarter roughjs sawtooth bars with dashed ridge, circled peak pill, and 3-metric settlement strip; fits airlines, OTAs, ticketing, insurance float, gift cards, and marketplace escrow) |
 | `ArbitrageLoopLedgerBoard.tsx` | EP42 (`93/100`) | Reusable NbeSurfaceContext-aware 16:9 + native unscaled 760px compact='vertical' (>=15px labels) 4-station closed-loop arbitrage & two-sided private-vs-public subsidy leakage ledger (4-station active cycle conduit + proportional roughjs hachure leakage bars + DOM RedPenWrap + 3-metric settlement tape; fits card interchange loops, loyalty arbitrage, tax-credit round-tripping, split-budget leaks, and subsidy capture) |
 | `NetworkEquilibriumBoard.tsx` | EP43 (`96/100`) | Braess / network-game equilibrium shifts, supply-chain bottlenecks, and before-vs-after routing collapse (16:9 + native unscaled 760px compact='vertical') |
+| `CapexBacklogBridgeBoard.tsx` | EP44 (`95/100`) | Reusable NbeSurfaceContext-aware 16:9 + native unscaled 760px compact='vertical' (>=15px labels) upfront CapEx-vs-OCF cash chasm, duration-mismatch bridge, and balance-sheet stress ledger (fits hyperscaler AI CapEx cycles, telecom fiber buildouts, airline fleet orderbooks, and debt-funded infrastructure backlogs) |
 | `DioramaEditorialLayer.tsx` | v5.2 (Core Kit) | Reusable 3D overlay stage: subtle ledger grid, timed `Caveat` spidol arrows, `roughjs` markers, 3D cutout stickers, floating mini-chart, slamming stamp |

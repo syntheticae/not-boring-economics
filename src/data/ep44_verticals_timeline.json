@@ -1,0 +1,1208 @@
+{
+  "episode": "ep44",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep44Short1Vertical",
+      "title": "Why Oracle Borrowed $135B to Rent GPUs",
+      "voSrc": "audio/ep44/vertical/ep44_short1_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "voDurationSec": 36.663,
+      "wpm": 158.2,
+      "durationFrames": 1123,
+      "durationSec": 37.433,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.26,
+      "maxBeatSec": 14.8,
+      "pauseWindowsSec": [
+        [
+          18.19,
+          18.71
+        ],
+        [
+          30.53,
+          31.03
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 128,
+          "durationFrames": 128,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 128
+            }
+          ]
+        },
+        {
+          "id": "b02_cash_shock",
+          "role": "cash_shock",
+          "startFrame": 128,
+          "endFrame": 572,
+          "durationFrames": 444,
+          "subBeats": [
+            {
+              "id": "b02_cash_shock_s01",
+              "startFrame": 0,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_cash_shock_s02",
+              "startFrame": 75,
+              "durationFrames": 91
+            },
+            {
+              "id": "b02_cash_shock_s03",
+              "startFrame": 166,
+              "durationFrames": 100
+            },
+            {
+              "id": "b02_cash_shock_s04",
+              "startFrame": 266,
+              "durationFrames": 89
+            },
+            {
+              "id": "b02_cash_shock_s05",
+              "startFrame": 355,
+              "durationFrames": 89
+            }
+          ]
+        },
+        {
+          "id": "b03_lease_trap",
+          "role": "lease_trap",
+          "startFrame": 572,
+          "endFrame": 938,
+          "durationFrames": 366,
+          "subBeats": [
+            {
+              "id": "b03_lease_trap_s01",
+              "startFrame": 0,
+              "durationFrames": 92
+            },
+            {
+              "id": "b03_lease_trap_s02",
+              "startFrame": 92,
+              "durationFrames": 109
+            },
+            {
+              "id": "b03_lease_trap_s03",
+              "startFrame": 201,
+              "durationFrames": 75
+            },
+            {
+              "id": "b03_lease_trap_s04",
+              "startFrame": 276,
+              "durationFrames": 90
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_turn",
+          "role": "loop_turn",
+          "startFrame": 938,
+          "endFrame": 1123,
+          "durationFrames": 185,
+          "subBeats": [
+            {
+              "id": "b04_loop_turn_s01",
+              "startFrame": 0,
+              "durationFrames": 92
+            },
+            {
+              "id": "b04_loop_turn_s02",
+              "startFrame": 92,
+              "durationFrames": 93
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Why",
+          "startSec": 0.0,
+          "endSec": 0.14
+        },
+        {
+          "word": "does",
+          "startSec": 0.14,
+          "endSec": 0.24
+        },
+        {
+          "word": "your",
+          "startSec": 0.24,
+          "endSec": 0.36
+        },
+        {
+          "word": "cloud",
+          "startSec": 0.36,
+          "endSec": 0.58
+        },
+        {
+          "word": "landlord",
+          "startSec": 0.58,
+          "endSec": 0.9
+        },
+        {
+          "word": "owe",
+          "startSec": 0.9,
+          "endSec": 1.24
+        },
+        {
+          "word": "$135",
+          "startSec": 1.24,
+          "endSec": 1.82
+        },
+        {
+          "word": "billion",
+          "startSec": 1.82,
+          "endSec": 2.54
+        },
+        {
+          "word": "yet",
+          "startSec": 3.18,
+          "endSec": 3.32
+        },
+        {
+          "word": "bleed",
+          "startSec": 3.32,
+          "endSec": 3.54
+        },
+        {
+          "word": "cash?",
+          "startSec": 3.54,
+          "endSec": 3.86
+        },
+        {
+          "word": "Inside",
+          "startSec": 4.28,
+          "endSec": 4.62
+        },
+        {
+          "word": "the",
+          "startSec": 4.62,
+          "endSec": 4.78
+        },
+        {
+          "word": "Q2",
+          "startSec": 4.78,
+          "endSec": 5.16
+        },
+        {
+          "word": "FY27",
+          "startSec": 5.16,
+          "endSec": 5.949
+        },
+        {
+          "word": "SEC",
+          "startSec": 5.949,
+          "endSec": 6.26
+        },
+        {
+          "word": "filing,",
+          "startSec": 6.26,
+          "endSec": 6.78
+        },
+        {
+          "word": "Oracle's",
+          "startSec": 7.02,
+          "endSec": 7.5
+        },
+        {
+          "word": "booming",
+          "startSec": 7.5,
+          "endSec": 7.76
+        },
+        {
+          "word": "cloud",
+          "startSec": 7.76,
+          "endSec": 8.08
+        },
+        {
+          "word": "demand",
+          "startSec": 8.08,
+          "endSec": 8.36
+        },
+        {
+          "word": "hides",
+          "startSec": 8.36,
+          "endSec": 8.68
+        },
+        {
+          "word": "a",
+          "startSec": 8.68,
+          "endSec": 8.86
+        },
+        {
+          "word": "brutal",
+          "startSec": 8.86,
+          "endSec": 9.18
+        },
+        {
+          "word": "cash",
+          "startSec": 9.18,
+          "endSec": 9.44
+        },
+        {
+          "word": "reversal.",
+          "startSec": 9.44,
+          "endSec": 9.8
+        },
+        {
+          "word": "Half-year",
+          "startSec": 9.8,
+          "endSec": 10.72
+        },
+        {
+          "word": "capital",
+          "startSec": 10.72,
+          "endSec": 10.98
+        },
+        {
+          "word": "outlays",
+          "startSec": 10.98,
+          "endSec": 11.48
+        },
+        {
+          "word": "surged",
+          "startSec": 11.48,
+          "endSec": 11.64
+        },
+        {
+          "word": "to",
+          "startSec": 11.64,
+          "endSec": 11.84
+        },
+        {
+          "word": "143%",
+          "startSec": 11.84,
+          "endSec": 12.38
+        },
+        {
+          "word": "of",
+          "startSec": 13.22,
+          "endSec": 13.5
+        },
+        {
+          "word": "total",
+          "startSec": 13.5,
+          "endSec": 13.66
+        },
+        {
+          "word": "revenue,",
+          "startSec": 13.66,
+          "endSec": 14.12
+        },
+        {
+          "word": "pushing",
+          "startSec": 14.5,
+          "endSec": 14.64
+        },
+        {
+          "word": "trailing",
+          "startSec": 14.64,
+          "endSec": 14.96
+        },
+        {
+          "word": "free",
+          "startSec": 14.96,
+          "endSec": 15.22
+        },
+        {
+          "word": "cash",
+          "startSec": 15.22,
+          "endSec": 15.44
+        },
+        {
+          "word": "flow",
+          "startSec": 15.44,
+          "endSec": 15.68
+        },
+        {
+          "word": "down",
+          "startSec": 15.68,
+          "endSec": 16.02
+        },
+        {
+          "word": "to",
+          "startSec": 16.02,
+          "endSec": 16.48
+        },
+        {
+          "word": "minus",
+          "startSec": 16.48,
+          "endSec": 16.68
+        },
+        {
+          "word": "$43.2",
+          "startSec": 16.68,
+          "endSec": 17.66
+        },
+        {
+          "word": "billion.",
+          "startSec": 17.66,
+          "endSec": 17.82
+        },
+        {
+          "word": "Worse,",
+          "startSec": 19.08,
+          "endSec": 19.24
+        },
+        {
+          "word": "Oracle",
+          "startSec": 19.46,
+          "endSec": 19.66
+        },
+        {
+          "word": "signed",
+          "startSec": 19.66,
+          "endSec": 19.98
+        },
+        {
+          "word": "$263",
+          "startSec": 19.98,
+          "endSec": 20.7
+        },
+        {
+          "word": "billion",
+          "startSec": 20.7,
+          "endSec": 21.34
+        },
+        {
+          "word": "in",
+          "startSec": 21.34,
+          "endSec": 21.98
+        },
+        {
+          "word": "future",
+          "startSec": 21.98,
+          "endSec": 22.2
+        },
+        {
+          "word": "unbooked",
+          "startSec": 22.2,
+          "endSec": 22.72
+        },
+        {
+          "word": "data",
+          "startSec": 22.72,
+          "endSec": 22.84
+        },
+        {
+          "word": "center",
+          "startSec": 22.84,
+          "endSec": 23.08
+        },
+        {
+          "word": "leases",
+          "startSec": 23.08,
+          "endSec": 23.3
+        },
+        {
+          "word": "locked",
+          "startSec": 23.6,
+          "endSec": 23.78
+        },
+        {
+          "word": "across",
+          "startSec": 23.78,
+          "endSec": 24.1
+        },
+        {
+          "word": "long",
+          "startSec": 24.1,
+          "endSec": 24.38
+        },
+        {
+          "word": "terms",
+          "startSec": 24.38,
+          "endSec": 24.72
+        },
+        {
+          "word": "up",
+          "startSec": 24.72,
+          "endSec": 24.9
+        },
+        {
+          "word": "to",
+          "startSec": 24.9,
+          "endSec": 25.04
+        },
+        {
+          "word": "19",
+          "startSec": 25.04,
+          "endSec": 25.24
+        },
+        {
+          "word": "years.",
+          "startSec": 25.24,
+          "endSec": 25.76
+        },
+        {
+          "word": "Meanwhile,",
+          "startSec": 26.18,
+          "endSec": 26.4
+        },
+        {
+          "word": "rented",
+          "startSec": 26.66,
+          "endSec": 26.84
+        },
+        {
+          "word": "GPU",
+          "startSec": 26.84,
+          "endSec": 27.08
+        },
+        {
+          "word": "servers",
+          "startSec": 27.08,
+          "endSec": 27.48
+        },
+        {
+          "word": "wear",
+          "startSec": 27.48,
+          "endSec": 27.72
+        },
+        {
+          "word": "out",
+          "startSec": 27.72,
+          "endSec": 27.92
+        },
+        {
+          "word": "quickly",
+          "startSec": 27.92,
+          "endSec": 28.14
+        },
+        {
+          "word": "and",
+          "startSec": 28.14,
+          "endSec": 28.54
+        },
+        {
+          "word": "customer",
+          "startSec": 28.54,
+          "endSec": 28.8
+        },
+        {
+          "word": "cloud",
+          "startSec": 28.8,
+          "endSec": 29.1
+        },
+        {
+          "word": "deals",
+          "startSec": 29.1,
+          "endSec": 29.26
+        },
+        {
+          "word": "run",
+          "startSec": 29.26,
+          "endSec": 29.56
+        },
+        {
+          "word": "far",
+          "startSec": 29.56,
+          "endSec": 29.84
+        },
+        {
+          "word": "shorter.",
+          "startSec": 29.84,
+          "endSec": 30.28
+        },
+        {
+          "word": "Oracle",
+          "startSec": 31.28,
+          "endSec": 31.32
+        },
+        {
+          "word": "traded",
+          "startSec": 31.28,
+          "endSec": 31.6
+        },
+        {
+          "word": "asset-light",
+          "startSec": 31.6,
+          "endSec": 32.2
+        },
+        {
+          "word": "software",
+          "startSec": 32.2,
+          "endSec": 32.52
+        },
+        {
+          "word": "profit",
+          "startSec": 32.52,
+          "endSec": 32.84
+        },
+        {
+          "word": "for",
+          "startSec": 32.84,
+          "endSec": 33.14
+        },
+        {
+          "word": "rigid",
+          "startSec": 33.14,
+          "endSec": 33.34
+        },
+        {
+          "word": "utility",
+          "startSec": 33.34,
+          "endSec": 33.72
+        },
+        {
+          "word": "bills",
+          "startSec": 33.72,
+          "endSec": 34.12
+        },
+        {
+          "word": "that",
+          "startSec": 34.12,
+          "endSec": 34.38
+        },
+        {
+          "word": "keep",
+          "startSec": 34.38,
+          "endSec": 34.6
+        },
+        {
+          "word": "ticking",
+          "startSec": 34.6,
+          "endSec": 34.84
+        },
+        {
+          "word": "every",
+          "startSec": 34.84,
+          "endSec": 35.28
+        },
+        {
+          "word": "calendar",
+          "startSec": 35.28,
+          "endSec": 35.6
+        },
+        {
+          "word": "quarter,",
+          "startSec": 35.6,
+          "endSec": 35.9
+        },
+        {
+          "word": "so",
+          "startSec": 36.42,
+          "endSec": 36.64
+        }
+      ]
+    },
+    {
+      "id": "short2",
+      "compId": "Ep44Short2Vertical",
+      "title": "Why a $638B Backlog Still Forced Oracle to Sell Stock",
+      "voSrc": "audio/ep44/vertical/ep44_short2_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_forensic_a.mp3",
+      "voDurationSec": 33.194,
+      "wpm": 179.0,
+      "durationFrames": 1019,
+      "durationSec": 33.967,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.28,
+      "maxBeatSec": 13.27,
+      "pauseWindowsSec": [
+        [
+          14.7,
+          15.22
+        ],
+        [
+          27.9,
+          28.4
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 81,
+          "durationFrames": 81,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 81
+            }
+          ]
+        },
+        {
+          "id": "b02_backlog_illusion",
+          "role": "backlog_illusion",
+          "startFrame": 81,
+          "endFrame": 461,
+          "durationFrames": 380,
+          "subBeats": [
+            {
+              "id": "b02_backlog_illusion_s01",
+              "startFrame": 0,
+              "durationFrames": 100
+            },
+            {
+              "id": "b02_backlog_illusion_s02",
+              "startFrame": 100,
+              "durationFrames": 100
+            },
+            {
+              "id": "b02_backlog_illusion_s03",
+              "startFrame": 200,
+              "durationFrames": 85
+            },
+            {
+              "id": "b02_backlog_illusion_s04",
+              "startFrame": 285,
+              "durationFrames": 95
+            }
+          ]
+        },
+        {
+          "id": "b03_equity_u_turn",
+          "role": "equity_u_turn",
+          "startFrame": 461,
+          "endFrame": 859,
+          "durationFrames": 398,
+          "subBeats": [
+            {
+              "id": "b03_equity_u_turn_s01",
+              "startFrame": 0,
+              "durationFrames": 80
+            },
+            {
+              "id": "b03_equity_u_turn_s02",
+              "startFrame": 80,
+              "durationFrames": 79
+            },
+            {
+              "id": "b03_equity_u_turn_s03",
+              "startFrame": 159,
+              "durationFrames": 80
+            },
+            {
+              "id": "b03_equity_u_turn_s04",
+              "startFrame": 239,
+              "durationFrames": 79
+            },
+            {
+              "id": "b03_equity_u_turn_s05",
+              "startFrame": 318,
+              "durationFrames": 80
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_turn",
+          "role": "loop_turn",
+          "startFrame": 859,
+          "endFrame": 1019,
+          "durationFrames": 160,
+          "subBeats": [
+            {
+              "id": "b04_loop_turn_s01",
+              "startFrame": 0,
+              "durationFrames": 80
+            },
+            {
+              "id": "b04_loop_turn_s02",
+              "startFrame": 80,
+              "durationFrames": 80
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "How",
+          "startSec": 0.0,
+          "endSec": 0.1
+        },
+        {
+          "word": "do",
+          "startSec": 0.1,
+          "endSec": 0.18
+        },
+        {
+          "word": "you",
+          "startSec": 0.18,
+          "endSec": 0.22
+        },
+        {
+          "word": "pay",
+          "startSec": 0.22,
+          "endSec": 0.36
+        },
+        {
+          "word": "19",
+          "startSec": 0.36,
+          "endSec": 0.7
+        },
+        {
+          "word": "years",
+          "startSec": 0.7,
+          "endSec": 1.16
+        },
+        {
+          "word": "of",
+          "startSec": 1.16,
+          "endSec": 1.34
+        },
+        {
+          "word": "rent",
+          "startSec": 1.34,
+          "endSec": 1.5
+        },
+        {
+          "word": "on",
+          "startSec": 1.5,
+          "endSec": 1.76
+        },
+        {
+          "word": "short",
+          "startSec": 1.76,
+          "endSec": 1.96
+        },
+        {
+          "word": "deals?",
+          "startSec": 1.96,
+          "endSec": 2.24
+        },
+        {
+          "word": "Oracle",
+          "startSec": 2.7,
+          "endSec": 2.86
+        },
+        {
+          "word": "stunned",
+          "startSec": 2.86,
+          "endSec": 3.18
+        },
+        {
+          "word": "Wall",
+          "startSec": 3.18,
+          "endSec": 3.5
+        },
+        {
+          "word": "Street",
+          "startSec": 3.5,
+          "endSec": 3.68
+        },
+        {
+          "word": "with",
+          "startSec": 3.68,
+          "endSec": 3.88
+        },
+        {
+          "word": "a",
+          "startSec": 3.88,
+          "endSec": 3.92
+        },
+        {
+          "word": "$638",
+          "startSec": 3.92,
+          "endSec": 4.56
+        },
+        {
+          "word": "billion",
+          "startSec": 4.56,
+          "endSec": 5.14
+        },
+        {
+          "word": "cloud",
+          "startSec": 5.14,
+          "endSec": 5.64
+        },
+        {
+          "word": "backlog,",
+          "startSec": 5.64,
+          "endSec": 6.04
+        },
+        {
+          "word": "yet",
+          "startSec": 6.44,
+          "endSec": 6.58
+        },
+        {
+          "word": "backlog",
+          "startSec": 6.58,
+          "endSec": 6.9
+        },
+        {
+          "word": "stays",
+          "startSec": 6.9,
+          "endSec": 7.3
+        },
+        {
+          "word": "an",
+          "startSec": 7.3,
+          "endSec": 7.445
+        },
+        {
+          "word": "IOU",
+          "startSec": 7.445,
+          "endSec": 7.88
+        },
+        {
+          "word": "until",
+          "startSec": 7.88,
+          "endSec": 8.24
+        },
+        {
+          "word": "the",
+          "startSec": 8.24,
+          "endSec": 8.66
+        },
+        {
+          "word": "servers",
+          "startSec": 8.66,
+          "endSec": 8.88
+        },
+        {
+          "word": "turn",
+          "startSec": 8.88,
+          "endSec": 9.16
+        },
+        {
+          "word": "on.",
+          "startSec": 9.16,
+          "endSec": 9.36
+        },
+        {
+          "word": "Building",
+          "startSec": 9.68,
+          "endSec": 9.8
+        },
+        {
+          "word": "those",
+          "startSec": 9.8,
+          "endSec": 10.02
+        },
+        {
+          "word": "halls",
+          "startSec": 10.02,
+          "endSec": 10.24
+        },
+        {
+          "word": "drained",
+          "startSec": 10.24,
+          "endSec": 10.54
+        },
+        {
+          "word": "cash",
+          "startSec": 10.54,
+          "endSec": 10.82
+        },
+        {
+          "word": "so",
+          "startSec": 10.82,
+          "endSec": 11.14
+        },
+        {
+          "word": "fast",
+          "startSec": 11.14,
+          "endSec": 11.58
+        },
+        {
+          "word": "that",
+          "startSec": 11.58,
+          "endSec": 11.74
+        },
+        {
+          "word": "bond",
+          "startSec": 11.74,
+          "endSec": 11.9
+        },
+        {
+          "word": "buyers",
+          "startSec": 11.9,
+          "endSec": 12.1
+        },
+        {
+          "word": "demanded",
+          "startSec": 12.1,
+          "endSec": 12.44
+        },
+        {
+          "word": "8.65%",
+          "startSec": 12.44,
+          "endSec": 13.68
+        },
+        {
+          "word": "on",
+          "startSec": 13.68,
+          "endSec": 13.94
+        },
+        {
+          "word": "new",
+          "startSec": 13.94,
+          "endSec": 14.1
+        },
+        {
+          "word": "long",
+          "startSec": 14.1,
+          "endSec": 14.28
+        },
+        {
+          "word": "debt.",
+          "startSec": 14.28,
+          "endSec": 14.54
+        },
+        {
+          "word": "By",
+          "startSec": 15.38,
+          "endSec": 15.46
+        },
+        {
+          "word": "its",
+          "startSec": 15.46,
+          "endSec": 15.58
+        },
+        {
+          "word": "Q2",
+          "startSec": 15.58,
+          "endSec": 15.92
+        },
+        {
+          "word": "FY27",
+          "startSec": 15.92,
+          "endSec": 16.64
+        },
+        {
+          "word": "report,",
+          "startSec": 16.64,
+          "endSec": 16.86
+        },
+        {
+          "word": "Oracle",
+          "startSec": 17.08,
+          "endSec": 17.2
+        },
+        {
+          "word": "cut",
+          "startSec": 17.2,
+          "endSec": 17.58
+        },
+        {
+          "word": "stock",
+          "startSec": 17.58,
+          "endSec": 17.78
+        },
+        {
+          "word": "buybacks",
+          "startSec": 17.78,
+          "endSec": 18.24
+        },
+        {
+          "word": "to",
+          "startSec": 18.24,
+          "endSec": 18.44
+        },
+        {
+          "word": "$0",
+          "startSec": 18.44,
+          "endSec": 18.82
+        },
+        {
+          "word": "while",
+          "startSec": 18.82,
+          "endSec": 19.46
+        },
+        {
+          "word": "issuing",
+          "startSec": 19.46,
+          "endSec": 19.7
+        },
+        {
+          "word": "$34.7",
+          "startSec": 19.7,
+          "endSec": 20.72
+        },
+        {
+          "word": "billion",
+          "startSec": 20.72,
+          "endSec": 20.96
+        },
+        {
+          "word": "in",
+          "startSec": 20.96,
+          "endSec": 21.18
+        },
+        {
+          "word": "preferred",
+          "startSec": 21.18,
+          "endSec": 21.38
+        },
+        {
+          "word": "and",
+          "startSec": 21.38,
+          "endSec": 21.68
+        },
+        {
+          "word": "common",
+          "startSec": 21.68,
+          "endSec": 21.92
+        },
+        {
+          "word": "equity",
+          "startSec": 21.92,
+          "endSec": 22.22
+        },
+        {
+          "word": "across",
+          "startSec": 22.22,
+          "endSec": 22.7
+        },
+        {
+          "word": "FY26",
+          "startSec": 22.7,
+          "endSec": 23.36
+        },
+        {
+          "word": "and",
+          "startSec": 23.36,
+          "endSec": 23.9
+        },
+        {
+          "word": "early",
+          "startSec": 23.9,
+          "endSec": 24.1
+        },
+        {
+          "word": "FY27",
+          "startSec": 24.1,
+          "endSec": 25.12
+        },
+        {
+          "word": "to",
+          "startSec": 25.12,
+          "endSec": 25.38
+        },
+        {
+          "word": "fund",
+          "startSec": 25.38,
+          "endSec": 25.54
+        },
+        {
+          "word": "server",
+          "startSec": 25.54,
+          "endSec": 25.82
+        },
+        {
+          "word": "construction",
+          "startSec": 25.82,
+          "endSec": 26.04
+        },
+        {
+          "word": "and",
+          "startSec": 26.04,
+          "endSec": 26.64
+        },
+        {
+          "word": "rebuild",
+          "startSec": 26.64,
+          "endSec": 26.88
+        },
+        {
+          "word": "stockholders'",
+          "startSec": 26.88,
+          "endSec": 27.44
+        },
+        {
+          "word": "equity.",
+          "startSec": 27.44,
+          "endSec": 27.66
+        },
+        {
+          "word": "A",
+          "startSec": 28.64,
+          "endSec": 28.68
+        },
+        {
+          "word": "giant",
+          "startSec": 28.66,
+          "endSec": 28.82
+        },
+        {
+          "word": "order",
+          "startSec": 28.82,
+          "endSec": 29.06
+        },
+        {
+          "word": "book",
+          "startSec": 29.06,
+          "endSec": 29.26
+        },
+        {
+          "word": "looks",
+          "startSec": 29.26,
+          "endSec": 29.46
+        },
+        {
+          "word": "like",
+          "startSec": 29.46,
+          "endSec": 29.7
+        },
+        {
+          "word": "guaranteed",
+          "startSec": 29.7,
+          "endSec": 29.88
+        },
+        {
+          "word": "cash,",
+          "startSec": 29.88,
+          "endSec": 30.26
+        },
+        {
+          "word": "yet",
+          "startSec": 30.26,
+          "endSec": 30.82
+        },
+        {
+          "word": "building",
+          "startSec": 30.82,
+          "endSec": 31.14
+        },
+        {
+          "word": "landlords",
+          "startSec": 31.14,
+          "endSec": 31.36
+        },
+        {
+          "word": "still",
+          "startSec": 31.36,
+          "endSec": 31.82
+        },
+        {
+          "word": "demand",
+          "startSec": 31.82,
+          "endSec": 32.02
+        },
+        {
+          "word": "rent",
+          "startSec": 32.02,
+          "endSec": 32.22
+        },
+        {
+          "word": "first,",
+          "startSec": 32.22,
+          "endSec": 32.54
+        },
+        {
+          "word": "so",
+          "startSec": 32.8,
+          "endSec": 32.92
+        }
+      ]
+    }
+  ]
+}

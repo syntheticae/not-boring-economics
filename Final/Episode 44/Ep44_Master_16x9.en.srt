@@ -1,0 +1,939 @@
+1
+00:00:00,000 --> 00:00:05,000
+What happens when your cloud landlord
+carries $135 billion in debt yet still bleeds
+
+2
+00:00:05,020 --> 00:00:06,020
+cash every quarter?
+
+3
+00:00:06,100 --> 00:00:09,420
+Pick up a modern GPU server blade, and
+you're holding precision silicon and steel
+
+4
+00:00:09,440 --> 00:00:11,460
+that age out rapidly
+in commercial service.
+
+5
+00:00:11,840 --> 00:00:14,460
+Now strap that server blade onto
+a massive corporate bond deed.
+
+6
+00:00:14,780 --> 00:00:16,480
+You're staring straight
+inside Oracle's balance sheet.
+
+7
+00:00:16,760 --> 00:00:20,020
+For decades, Oracle operated like a quiet,
+asset-light software toll booth that
+
+8
+00:00:20,040 --> 00:00:21,280
+rarely built physical factories.
+
+9
+00:00:21,780 --> 00:00:26,420
+In FY24, it banked $11.8 billion in
+positive free cash flow with minimal hardware
+
+10
+00:00:26,440 --> 00:00:27,200
+overhead.
+
+11
+00:00:27,220 --> 00:00:29,220
+Yet across the trailing
+year through November 2026,
+
+12
+00:00:29,240 --> 00:00:32,620
+free cash flow plunged straight
+to minus $43.2 billion.
+
+13
+00:00:33,320 --> 00:00:34,320
+Cash vanished.
+
+14
+00:00:34,500 --> 00:00:36,980
+Look inside Oracle's Q2 FY27 SEC report,
+
+15
+00:00:37,400 --> 00:00:39,260
+and the liability column
+jumps off the page.
+
+16
+00:00:39,620 --> 00:00:43,000
+Total reported notes payable and
+borrowings climbed to nearly $135 billion.
+
+17
+00:00:43,560 --> 00:00:44,560
+Customers didn't walk away.
+
+18
+00:00:44,980 --> 00:00:48,260
+Instead, Oracle took on massive debt
+because it couldn't build AI data centers fast
+
+19
+00:00:48,280 --> 00:00:49,680
+enough to satisfy inbound orders.
+
+20
+00:00:50,020 --> 00:00:51,960
+Check the top line, and the
+commercial boom looks undeniable.
+
+21
+00:00:51,980 --> 00:00:57,000
+Full-year FY26 revenue climbed to $67.4
+billion across enterprise cloud and
+
+22
+00:00:57,020 --> 00:00:57,500
+database lines.
+
+23
+00:00:57,520 --> 00:00:58,520
+Better still,
+
+24
+00:00:58,680 --> 00:01:01,880
+cloud infrastructure revenue reached
+$10 billion in Q2 FY27 alone.
+
+25
+00:01:02,160 --> 00:01:03,320
+Server halls are filling fast.
+
+26
+00:01:03,760 --> 00:01:07,220
+So why does surging cloud demand leave an
+iconic software giant piling on debt and
+
+27
+00:01:07,240 --> 00:01:08,680
+bleeding cash at the exact same moment?
+
+28
+00:01:09,000 --> 00:01:10,960
+Because Oracle didn't merely
+launch a fresh side product.
+
+29
+00:01:11,380 --> 00:01:14,560
+It mortgaged its entire legacy franchise
+to become a leveraged hardware landlord,
+
+30
+00:01:15,040 --> 00:01:16,940
+and the bill arrives years
+before the rent clears.
+
+31
+00:01:18,533 --> 00:01:20,853
+To understand why this pivot
+carries so much financial tension,
+
+32
+00:01:21,113 --> 00:01:22,933
+rewind to the business
+Oracle originally mastered.
+
+33
+00:01:23,253 --> 00:01:25,433
+Enterprise relational
+databases are famously sticky.
+
+34
+00:01:25,813 --> 00:01:28,913
+Once your bank, retailer, or hospital
+wires its core transaction ledger into Oracle,
+
+35
+00:01:29,213 --> 00:01:30,753
+ripping it out feels nearly impossible.
+
+36
+00:01:31,233 --> 00:01:34,493
+In FY24, recurring software
+support delivered $19.6 billion,
+
+37
+00:01:35,053 --> 00:01:38,333
+helping keep GAAP cloud and
+software gross margin at 78.8%.
+
+38
+00:01:38,353 --> 00:01:40,553
+Pure code doesn't demand
+sprawling industrial plants,
+
+39
+00:01:40,813 --> 00:01:43,313
+so excess profits accumulated
+effortlessly year after year.
+
+40
+00:01:43,633 --> 00:01:45,873
+Rather than parking that windfall
+inside a giant rainy-day vault,
+
+41
+00:01:46,133 --> 00:01:51,053
+Oracle spent $103.9 billion buying back
+its own stock from FY18 through FY22.
+
+42
+00:01:51,073 --> 00:01:52,213
+Share count shrank dramatically.
+
+43
+00:01:52,613 --> 00:01:55,273
+Yet stockholders' equity flipped
+negative to minus $6.2 billion.
+
+44
+00:01:55,813 --> 00:01:56,853
+The equity buffer was gone.
+
+45
+00:01:57,233 --> 00:02:00,473
+Then came a massive cash acquisition right
+before the generative AI hardware race
+
+46
+00:02:00,493 --> 00:02:01,433
+even started.
+
+47
+00:02:01,453 --> 00:02:04,253
+Oracle purchased healthcare software
+firm Cerner for $28.2 billion,
+
+48
+00:02:04,733 --> 00:02:06,533
+lifting total debt to $90.5 billion.
+
+49
+00:02:07,053 --> 00:02:10,053
+That transaction absorbed precious
+borrowing capacity right as benchmark interest
+
+50
+00:02:10,073 --> 00:02:12,053
+rates climbed steeply across
+global credit markets.
+
+51
+00:02:12,433 --> 00:02:15,053
+Even then, Oracle still looked like a
+classic software franchise on paper.
+
+52
+00:02:15,073 --> 00:02:18,693
+Capital outlays in FY24 consumed
+only 13% of total company sales.
+
+53
+00:02:19,053 --> 00:02:21,513
+It didn't own vast hyperscale server
+campuses across continents yet.
+
+54
+00:02:21,813 --> 00:02:24,973
+Its larger cloud competitors already held
+massive unencumbered cash reserves ready
+
+55
+00:02:24,993 --> 00:02:25,813
+to deploy.
+
+56
+00:02:25,833 --> 00:02:28,833
+So when major AI labs began scrambling
+everywhere for massive GPU clusters,
+
+57
+00:02:29,273 --> 00:02:32,033
+Oracle walked into the race carrying
+heavy legacy debt and thin equity.
+
+58
+00:02:32,353 --> 00:02:36,613
+Yet within a year, it stunned Wall Street
+by unveiling a $638 billion order book.
+
+59
+00:02:37,153 --> 00:02:39,273
+How did a latecomer stack
+up that colossal backlog,
+
+60
+00:02:39,693 --> 00:02:41,873
+and why did winning those
+contracts drain the treasury?
+
+61
+00:02:43,433 --> 00:02:46,213
+In corporate accounting, signed future
+customer contracts sit inside a footnote
+
+62
+00:02:46,233 --> 00:02:47,553
+called remaining performance obligations,
+
+63
+00:02:48,033 --> 00:02:48,713
+or RPO.
+
+64
+00:02:48,733 --> 00:02:53,453
+Between FY25 and FY26, Oracle's
+RPO leaped from $138 billion to
+
+65
+00:02:53,473 --> 00:02:54,813
+$638 billion.
+
+66
+00:02:55,073 --> 00:02:56,073
+Backlog exploded.
+
+67
+00:02:56,553 --> 00:02:59,513
+You almost never see that magnitude of
+contracted future billings land on a single
+
+68
+00:02:59,533 --> 00:03:00,653
+corporate ledger so rapidly.
+
+69
+00:03:01,053 --> 00:03:03,373
+Those mega-contracts rapidly
+reshaped the entire income statement.
+
+70
+00:03:03,733 --> 00:03:06,813
+In Q2 FY27, Oracle Cloud
+Infrastructure revenue surged 146%
+
+71
+00:03:07,793 --> 00:03:09,653
+year over year as fresh
+server clusters went live.
+
+72
+00:03:09,973 --> 00:03:11,013
+Raw cloud servers climbed to 45%
+
+73
+00:03:11,493 --> 00:03:14,653
+of total company revenue, finally
+overtaking the legacy software support engine that
+
+74
+00:03:14,673 --> 00:03:15,693
+financed Oracle for generations.
+
+75
+00:03:16,293 --> 00:03:19,693
+Yet backlog is only a promise to pay
+later, so physical servers still demand real
+
+76
+00:03:19,713 --> 00:03:20,533
+cash up front.
+
+77
+00:03:20,553 --> 00:03:23,773
+In FY26, cash capital spending
+jumped to $55.7 billion.
+
+78
+00:03:24,313 --> 00:03:28,293
+Then across the first half of FY27
+alone, cash outlays hit $59.3 billion,
+
+79
+00:03:28,713 --> 00:03:29,713
+equal to 143%
+
+80
+00:03:30,153 --> 00:03:31,073
+of total revenue.
+
+81
+00:03:31,093 --> 00:03:32,093
+Outflows crushed sales.
+
+82
+00:03:32,473 --> 00:03:35,113
+Look deeper into operating cash flow, and
+the liquidity pressure looks even sharper.
+
+83
+00:03:35,573 --> 00:03:38,933
+Upfront customer cloud prepayments
+injected $11.9 billion into that half-year
+
+84
+00:03:38,953 --> 00:03:41,913
+operating cash tally, masking how
+tight core collections really were.
+
+85
+00:03:41,933 --> 00:03:43,353
+However, a November U.S.
+
+86
+00:03:43,373 --> 00:03:46,953
+rule changed the accounting math
+overnight, turning $13.3 billion of accumulated
+
+87
+00:03:46,973 --> 00:03:48,873
+customer prepayments into
+refundable liabilities.
+
+88
+00:03:49,553 --> 00:03:51,353
+That's the cash chasm staring
+you straight in the face.
+
+89
+00:03:51,693 --> 00:03:54,433
+When hardware capital outlays swallow
+far more than every dollar of incoming
+
+90
+00:03:54,453 --> 00:03:56,813
+revenue, internal profits
+can't possibly cover the check.
+
+91
+00:03:57,173 --> 00:03:58,833
+Outside financiers have to
+wire fresh money instead,
+
+92
+00:03:59,413 --> 00:04:01,733
+so bond investors soon started
+demanding a much steeper price.
+
+93
+00:04:03,266 --> 00:04:05,186
+Most headlines stop right
+at Oracle's bond total,
+
+94
+00:04:05,446 --> 00:04:07,406
+yet the balance sheet carries
+heavy layers underneath.
+
+95
+00:04:07,826 --> 00:04:12,046
+Alongside reported borrowings, Oracle held
+$53 billion in discounted operating and
+
+96
+00:04:12,066 --> 00:04:14,706
+finance lease liabilities by Q2 FY27.
+
+97
+00:04:14,726 --> 00:04:17,886
+Every signed server hall adds rigid
+monthly rent that behaves just like debt.
+
+98
+00:04:18,206 --> 00:04:20,106
+Now flip past the main ledger
+into the lease footnote,
+
+99
+00:04:20,126 --> 00:04:23,166
+where undiscounted future obligations
+wait off the balance sheet.
+
+100
+00:04:23,326 --> 00:04:26,446
+Future unstarted data center
+leases jumped to $263 billion
+
+101
+00:04:26,906 --> 00:04:29,286
+across long real estate
+terms running up to 19 years.
+
+102
+00:04:29,586 --> 00:04:33,426
+Add $62.2 billion in unconditional
+purchase commitments for cloud gear and power,
+
+103
+00:04:33,746 --> 00:04:35,206
+and the hidden bill towers overhead.
+
+104
+00:04:35,646 --> 00:04:37,326
+Credit desks studied
+those footnotes closely.
+
+105
+00:04:37,806 --> 00:04:42,126
+Earlier in FY26, Oracle still sold
+long senior notes topping out at 6.85%.
+
+106
+00:04:42,146 --> 00:04:46,346
+Months later, its November bond offering
+had to pay up to 8.65% on long paper.
+
+107
+00:04:46,706 --> 00:04:47,426
+Spreads jumped sharply.
+
+108
+00:04:47,446 --> 00:04:50,886
+Bondholders saw heavy utility
+leverage riding on a fast tech cycle.
+
+109
+00:04:51,146 --> 00:04:52,766
+Oracle didn't stop at
+public bond markets either.
+
+110
+00:04:53,026 --> 00:04:56,666
+It signed a $15.7 billion fixed-rate
+supplier credit agreement backed by
+
+111
+00:04:56,686 --> 00:04:58,866
+first-priority liens on
+financed data center gear.
+
+112
+00:04:59,046 --> 00:05:02,166
+Even without drawing a penny yet, pledging
+physical server racks as collateral
+
+113
+00:05:02,186 --> 00:05:03,706
+signals how tight funding grew.
+
+114
+00:05:04,126 --> 00:05:05,846
+Then came the sharpest
+balance-sheet U-turn of all.
+
+115
+00:05:06,146 --> 00:05:09,886
+After years of heavy buybacks, Oracle cut
+stock repurchases to $0 in the first half
+
+116
+00:05:09,906 --> 00:05:10,986
+of FY27.
+
+117
+00:05:11,006 --> 00:05:15,726
+Across FY26 and that half-year, it flipped
+to issuing $34.7 billion in preferred and
+
+118
+00:05:15,746 --> 00:05:17,666
+common equity, expanding
+its share count 9%
+
+119
+00:05:18,126 --> 00:05:19,146
+to rebuild stockholders' equity.
+
+120
+00:05:19,546 --> 00:05:21,606
+Yet raising fresh cash only
+solved half the squeeze,
+
+121
+00:05:21,626 --> 00:05:24,226
+because the hardware inside
+those halls ages fast.
+
+122
+00:05:25,866 --> 00:05:27,966
+Put a single data center
+hall onto a studio scale,
+
+123
+00:05:27,986 --> 00:05:29,946
+and the physical squeeze
+turns crystal clear.
+
+124
+00:05:30,226 --> 00:05:34,526
+Net property, plant, and equipment
+soared to $152.8 billion by Q2
+
+125
+00:05:34,546 --> 00:05:35,586
+FY27.
+
+126
+00:05:35,606 --> 00:05:39,526
+Yet inside those steel halls, GPU servers
+and network switches don't last forever.
+
+127
+00:05:40,046 --> 00:05:41,966
+Oracle depreciates them
+straight-line over six years,
+
+128
+00:05:42,246 --> 00:05:43,906
+so every rack behaves
+like a melting clock.
+
+129
+00:05:44,326 --> 00:05:46,786
+That depreciation bill is already
+hitting reported earnings hard.
+
+130
+00:05:47,346 --> 00:05:51,746
+Annualized quarterly depreciation
+reached $16.8 billion in Q2 FY27,
+
+131
+00:05:51,766 --> 00:05:55,186
+surging far above the $3.1
+billion Oracle booked in FY24.
+
+132
+00:05:55,206 --> 00:05:56,506
+Wear never pauses.
+
+133
+00:05:56,886 --> 00:05:58,726
+So even when top-line cloud
+revenue climbs rapidly,
+
+134
+00:05:58,746 --> 00:06:02,086
+non-cash equipment decay eats deeper
+into accounting profit every quarter.
+
+135
+00:06:02,406 --> 00:06:05,306
+You can trace the business-model swap
+directly onto gross margins instead of
+
+136
+00:06:05,326 --> 00:06:05,986
+guessing.
+
+137
+00:06:06,006 --> 00:06:10,346
+GAAP cloud and software gross margin
+dropped from 78.8% in FY24 down to 61%
+
+138
+00:06:10,886 --> 00:06:12,406
+in Q2 FY27.
+
+139
+00:06:12,426 --> 00:06:14,026
+Pure database code copies for pennies.
+
+140
+00:06:14,166 --> 00:06:17,246
+However, running power grids, cooling
+chillers, and liquid-cooled GPU clusters
+
+141
+00:06:17,266 --> 00:06:19,126
+consumes real cash every hour.
+
+142
+00:06:19,526 --> 00:06:22,406
+Worst of all, Oracle's own risk filings
+warn of a stark duration mismatch.
+
+143
+00:06:22,426 --> 00:06:25,566
+Landlords lock Oracle into data
+center leases running up to 19 years,
+
+144
+00:06:25,726 --> 00:06:27,866
+yet most cloud customer
+deals run far shorter.
+
+145
+00:06:28,266 --> 00:06:30,826
+If GPU rental pricing drops
+before those long leases expire,
+
+146
+00:06:31,086 --> 00:06:32,426
+the building rent still comes due.
+
+147
+00:06:33,933 --> 00:06:37,333
+Is Oracle simply doing what every
+major cloud hyperscaler has to do?
+
+148
+00:06:37,613 --> 00:06:38,433
+Not quite.
+
+149
+00:06:38,453 --> 00:06:41,253
+Look at Microsoft's FY26 filing
+for the cleanest direct benchmark.
+
+150
+00:06:41,613 --> 00:06:43,613
+Even after pouring vast
+sums into server campuses,
+
+151
+00:06:43,973 --> 00:06:48,673
+Microsoft still banked $67 billion in
+positive free cash flow with debt to equity at
+
+152
+00:06:48,693 --> 00:06:50,393
+just 0.09x.
+
+153
+00:06:50,653 --> 00:06:54,313
+It issued no new debt in FY26, funding
+cash capital outlays straight from internal
+
+154
+00:06:54,333 --> 00:06:55,093
+cash.
+
+155
+00:06:55,113 --> 00:06:58,133
+Now compare Salesforce, the enterprise
+software peer that skipped the GPU landlord
+
+156
+00:06:58,153 --> 00:06:59,153
+race altogether.
+
+157
+00:06:59,213 --> 00:07:02,773
+Its FY26 capital spending stayed
+at just 1.4% of total revenue,
+
+158
+00:07:02,993 --> 00:07:05,693
+leaving $14.4 billion in
+steady annual free cash flow.
+
+159
+00:07:05,953 --> 00:07:08,853
+You skip the infrastructure gold rush,
+yet your asset-light margin shield stays
+
+160
+00:07:08,873 --> 00:07:09,873
+completely untouched.
+
+161
+00:07:10,113 --> 00:07:13,293
+Still, Oracle isn't the only giant
+feeling heavy capital strain right now.
+
+162
+00:07:13,473 --> 00:07:17,373
+Amazon's massive AI infrastructure
+buildout pushed its 9M26 free cash flow to minus
+
+163
+00:07:17,393 --> 00:07:19,133
+$61.8 billion as well.
+
+164
+00:07:19,473 --> 00:07:23,133
+Yet Amazon's towering equity cushion
+kept its debt to equity ratio at 0.28x,
+
+165
+00:07:23,373 --> 00:07:26,433
+compared with Oracle's 1.66x
+even after huge stock sales.
+
+166
+00:07:26,733 --> 00:07:28,453
+Give this bold strategy
+its fair credit too.
+
+167
+00:07:28,473 --> 00:07:31,773
+Without borrowing aggressively today, a
+database incumbent couldn't possibly capture
+
+168
+00:07:31,793 --> 00:07:35,993
+a $638 billion backlog or grow cloud
+infrastructure past its legacy software core.
+
+169
+00:07:36,353 --> 00:07:38,413
+If anchor tenants stay solvent
+and renew cleanly for years,
+
+170
+00:07:38,773 --> 00:07:40,253
+this debt bridge wins massive scale.
+
+171
+00:07:40,573 --> 00:07:42,033
+Demand isn't the question mark today.
+
+172
+00:07:42,393 --> 00:07:43,193
+Shock absorbers are.
+
+173
+00:07:43,213 --> 00:07:45,773
+Microsoft and Amazon absorb hardware
+cycles on thick equity pads,
+
+174
+00:07:46,053 --> 00:07:47,773
+while Oracle rides directly
+on borrowed springs.
+
+175
+00:07:49,433 --> 00:07:52,833
+Step back, and Oracle's filings lay out
+a vivid lesson in corporate finance.
+
+176
+00:07:53,213 --> 00:07:57,353
+Pure software earns rich valuations
+because code costs almost nothing to copy and
+
+177
+00:07:57,373 --> 00:07:59,113
+customers rarely rip out core systems.
+
+178
+00:07:59,533 --> 00:08:02,453
+Heavy cloud infrastructure runs
+on unforgiving utility math,
+
+179
+00:08:02,653 --> 00:08:07,233
+where annualized interest expense already
+sits at $6.1 billion before older bonds
+
+180
+00:08:07,253 --> 00:08:08,253
+even roll over.
+
+181
+00:08:08,353 --> 00:08:10,253
+Check the cash timing gap one last time.
+
+182
+00:08:10,553 --> 00:08:14,313
+Only 15% of Oracle's signed backlog
+converts into revenue over the coming year,
+
+183
+00:08:14,613 --> 00:08:18,073
+while building leases, power contracts,
+and chip decay tick every quarter.
+
+184
+00:08:18,093 --> 00:08:22,133
+Slow incoming collections paired with
+rigid fixed bills leave very thin room for
+
+185
+00:08:22,153 --> 00:08:22,693
+error.
+
+186
+00:08:22,713 --> 00:08:26,533
+That explains why bond desks judged the
+exact same order book so differently from
+
+187
+00:08:26,553 --> 00:08:27,533
+equity headlines.
+
+188
+00:08:27,553 --> 00:08:31,633
+Stock investors imagine blue-sky upside
+if every giant AI customer renews on
+
+189
+00:08:31,653 --> 00:08:32,393
+schedule.
+
+190
+00:08:32,413 --> 00:08:34,333
+Lenders ask one blunt question instead:
+
+191
+00:08:34,833 --> 00:08:38,133
+what happens if GPU rental rates fall
+sharply before those long building leases
+
+192
+00:08:38,153 --> 00:08:39,153
+expire?
+
+193
+00:08:39,193 --> 00:08:42,473
+Oracle funded its massive buildout by
+borrowing billions upfront and paying rising
+
+194
+00:08:42,493 --> 00:08:44,813
+yields while waiting years
+for customer checks to clear.
+
+195
+00:08:44,833 --> 00:08:48,293
+Yet a few modern tech platforms flip
+that entire cash clock backward.
+
+196
+00:08:48,953 --> 00:08:51,053
+Instead of paying lenders hefty
+interest while waiting on customers,
+
+197
+00:08:51,513 --> 00:08:54,713
+they hold billions of other people's
+deposits for months at zero interest.
+
+198
+00:08:55,193 --> 00:08:58,513
+Want to see how a booking marketplace
+turns upfront customer cash into a giant free
+
+199
+00:08:58,533 --> 00:08:59,193
+bank?
+
+200
+00:08:59,213 --> 00:09:00,993
+That's the hidden float
+waiting in our next breakdown.
