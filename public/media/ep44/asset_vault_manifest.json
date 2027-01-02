@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep44",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep44",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep44",
+  "assetName": "ep44_assets_vault.tar.gz",
+  "archiveBytes": 19687133,
+  "archiveSha256": "9d57c45f85d7a559bab57b2c89b06d2e547c3a7e088cd4307554dc9b2201ddd1",
+  "rawTotalBytes": 21655700,
+  "fileCount": 12,
+  "archivedUtc": "2027-01-02T13:33:50Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep44 --scope all",
+  "files": [
+    {
+      "path": "public/audio/ep44/full/ep44_ch01_vo.mp3",
+      "bytes": 2476077,
+      "sha256": "5ba126c51376b08d512aa204831ada71165deee7ae83052e1f18e99645f8876b"
+    },
+    {
+      "path": "public/audio/ep44/full/ep44_ch02_vo.mp3",
+      "bytes": 2680365,
+      "sha256": "c5d034b91af076dc99abbb21ff2417f63fc8168ad1cfa43787f54d80704853dd"
+    },
+    {
+      "path": "public/audio/ep44/full/ep44_ch03_vo.mp3",
+      "bytes": 2517549,
+      "sha256": "1a1950e0238dbeae0bfe241e6583f319c02206f21e7dcfbbc838df6c3d7c1c62"
+    },
+    {
+      "path": "public/audio/ep44/full/ep44_ch04_vo.mp3",
+      "bytes": 2606637,
+      "sha256": "dae2e923f951df612d0cb9f7473fea53ff9471b54a9c8a2f13f50b4cbb7e01fa"
+    },
+    {
+      "path": "public/audio/ep44/full/ep44_ch05_vo.mp3",
+      "bytes": 2141229,
+      "sha256": "54cb597f66f134977e4005d47c14a02153532d8ad061d7f0631e66e1f4fbfba5"
+    },
+    {
+      "path": "public/audio/ep44/full/ep44_ch06_vo.mp3",
+      "bytes": 2378541,
+      "sha256": "734694f356fde4ca01b4371593aaa6c625c250b63fda2fcec3a05d80d08f7dab"
+    },
+    {
+      "path": "public/audio/ep44/full/ep44_ch07_vo.mp3",
+      "bytes": 2306349,
+      "sha256": "fe22a577304753f9e77cfb9192268ca90e508ac490fb0dc9822fb10a6b6a3e0a"
+    },
+    {
+      "path": "public/audio/ep44/vertical/ep44_short1_vo.mp3",
+      "bytes": 1175085,
+      "sha256": "ffd187c5847efefc8fb78d257d836b3e2ea85eaf8f94ceed185230b26f0a92b0"
+    },
+    {
+      "path": "public/audio/ep44/vertical/ep44_short2_vo.mp3",
+      "bytes": 1064493,
+      "sha256": "e1d8521601e762015ccf04a68f9c1508c64de4c2d2421e2d7b506a3905b2f004"
+    },
+    {
+      "path": "public/media/ep44/ep44_bond_certificate_cutout.png",
+      "bytes": 927013,
+      "sha256": "332e5a34b9a5260367d93fc82ea78dae4bdf223243d267def087234138a6f131"
+    },
+    {
+      "path": "public/media/ep44/ep44_database_cylinder_cutout.png",
+      "bytes": 790955,
+      "sha256": "4e21d6fbecf8d3cdfb32038bc447dc2817bb41a659121bf231ea0901054087cf"
+    },
+    {
+      "path": "public/media/ep44/ep44_datacenter_chiller_cutout.png",
+      "bytes": 591407,
+      "sha256": "116f1d2e49bacf1ceadef8dcad2f2a08db8e54443eb477df16f238762140f5dd"
+    }
+  ]
+}

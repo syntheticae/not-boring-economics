@@ -5883,6 +5883,24 @@
         },
         "topBottleneck": "stills_qa (39.6m across pre-Gate-B polish + Gate B R1 82->R2 95/100 fix batch) + script_vo (38.2m across Gate S R1 78->R2 94/100 scope fixes and 4-track Puck WPM re-synth after verbose dollar overrides slowed raw TTS).",
         "upgradeApplied": "Promoted CapexBacklogBridgeBoard.tsx & CloudMortgageRackDiorama.tsx (Gate B R2 95/100 PROMOTE) pre-dispatch to src/components/nbe/ + hoisted 3 custom cutouts to public/media/nbe/; upgraded EvidenceHighlightCard.tsx red highlight with crisp #D7261E bottom pen underline studio-wide; proved lean acronym-only pronunciationOverrides cut Puck TTS slowdowns."
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 21.82,
+        "archiveMb": 21.8,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep44",
+        "archiveSha256": "a8664c25ae8f42a02fc6a8f0eca53cf241e04eb10c0d3b13d34005bc758ea578",
+        "archivedUtc": "2027-01-02T13:33:46Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 20.65,
+        "archiveMb": 18.78,
+        "fileCount": 12,
+        "releaseTag": "asset-vault-ep44",
+        "archiveSha256": "9d57c45f85d7a559bab57b2c89b06d2e547c3a7e088cd4307554dc9b2201ddd1",
+        "archivedUtc": "2027-01-02T13:33:50Z"
       }
     }
   ],
