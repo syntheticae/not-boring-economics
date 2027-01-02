@@ -1,0 +1,1248 @@
+{
+  "episode": "ep42",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep42Short1Vertical",
+      "title": "How $1 Coins Bought Free Flights",
+      "voSrc": "audio/ep42/vertical/ep42_short1_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "voDurationSec": 35.465,
+      "wpm": 179.4,
+      "durationFrames": 1087,
+      "durationSec": 36.233,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.34,
+      "maxBeatSec": 12.97,
+      "pauseWindowsSec": [
+        [
+          14.67,
+          15.19
+        ],
+        [
+          27.82,
+          28.32
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 119,
+          "durationFrames": 119,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 119
+            }
+          ]
+        },
+        {
+          "id": "b02_loop_steps",
+          "role": "loop_steps",
+          "startFrame": 119,
+          "endFrame": 461,
+          "durationFrames": 342,
+          "subBeats": [
+            {
+              "id": "b02_loop_steps_s01",
+              "startFrame": 0,
+              "durationFrames": 86
+            },
+            {
+              "id": "b02_loop_steps_s02",
+              "startFrame": 86,
+              "durationFrames": 99
+            },
+            {
+              "id": "b02_loop_steps_s03",
+              "startFrame": 185,
+              "durationFrames": 75
+            },
+            {
+              "id": "b02_loop_steps_s04",
+              "startFrame": 260,
+              "durationFrames": 82
+            }
+          ]
+        },
+        {
+          "id": "b03_hidden_fee",
+          "role": "hidden_fee",
+          "startFrame": 461,
+          "endFrame": 850,
+          "durationFrames": 389,
+          "subBeats": [
+            {
+              "id": "b03_hidden_fee_s01",
+              "startFrame": 0,
+              "durationFrames": 78
+            },
+            {
+              "id": "b03_hidden_fee_s02",
+              "startFrame": 78,
+              "durationFrames": 78
+            },
+            {
+              "id": "b03_hidden_fee_s03",
+              "startFrame": 156,
+              "durationFrames": 77
+            },
+            {
+              "id": "b03_hidden_fee_s04",
+              "startFrame": 233,
+              "durationFrames": 78
+            },
+            {
+              "id": "b03_hidden_fee_s05",
+              "startFrame": 311,
+              "durationFrames": 78
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_turn",
+          "role": "loop_turn",
+          "startFrame": 850,
+          "endFrame": 1087,
+          "durationFrames": 237,
+          "subBeats": [
+            {
+              "id": "b04_loop_turn_s01",
+              "startFrame": 0,
+              "durationFrames": 79
+            },
+            {
+              "id": "b04_loop_turn_s02",
+              "startFrame": 79,
+              "durationFrames": 79
+            },
+            {
+              "id": "b04_loop_turn_s03",
+              "startFrame": 158,
+              "durationFrames": 79
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Your",
+          "startSec": 0.0,
+          "endSec": 0.1
+        },
+        {
+          "word": "$1",
+          "startSec": 0.1,
+          "endSec": 0.46
+        },
+        {
+          "word": "coins",
+          "startSec": 0.46,
+          "endSec": 0.86
+        },
+        {
+          "word": "shipped",
+          "startSec": 0.86,
+          "endSec": 1.26
+        },
+        {
+          "word": "free,",
+          "startSec": 1.26,
+          "endSec": 1.64
+        },
+        {
+          "word": "yet",
+          "startSec": 1.88,
+          "endSec": 2.0
+        },
+        {
+          "word": "why",
+          "startSec": 2.14,
+          "endSec": 2.3
+        },
+        {
+          "word": "did",
+          "startSec": 2.3,
+          "endSec": 2.42
+        },
+        {
+          "word": "taxpayers",
+          "startSec": 2.42,
+          "endSec": 2.9
+        },
+        {
+          "word": "pay?",
+          "startSec": 2.9,
+          "endSec": 3.56
+        },
+        {
+          "word": "For",
+          "startSec": 3.98,
+          "endSec": 4.1
+        },
+        {
+          "word": "years,",
+          "startSec": 4.1,
+          "endSec": 4.3
+        },
+        {
+          "word": "the",
+          "startSec": 4.5,
+          "endSec": 4.56
+        },
+        {
+          "word": "U.S.",
+          "startSec": 4.56,
+          "endSec": 4.76
+        },
+        {
+          "word": "Mint",
+          "startSec": 4.76,
+          "endSec": 5.04
+        },
+        {
+          "word": "let",
+          "startSec": 5.04,
+          "endSec": 5.26
+        },
+        {
+          "word": "you",
+          "startSec": 5.26,
+          "endSec": 5.38
+        },
+        {
+          "word": "order",
+          "startSec": 5.38,
+          "endSec": 5.58
+        },
+        {
+          "word": "$1,000",
+          "startSec": 5.58,
+          "endSec": 6.7
+        },
+        {
+          "word": "in",
+          "startSec": 6.7,
+          "endSec": 6.98
+        },
+        {
+          "word": "dollar",
+          "startSec": 6.98,
+          "endSec": 7.18
+        },
+        {
+          "word": "coins",
+          "startSec": 7.18,
+          "endSec": 7.54
+        },
+        {
+          "word": "online",
+          "startSec": 7.54,
+          "endSec": 7.92
+        },
+        {
+          "word": "using",
+          "startSec": 7.92,
+          "endSec": 8.48
+        },
+        {
+          "word": "a",
+          "startSec": 8.48,
+          "endSec": 8.64
+        },
+        {
+          "word": "credit",
+          "startSec": 8.64,
+          "endSec": 8.86
+        },
+        {
+          "word": "card",
+          "startSec": 8.86,
+          "endSec": 9.22
+        },
+        {
+          "word": "at",
+          "startSec": 9.22,
+          "endSec": 9.46
+        },
+        {
+          "word": "face",
+          "startSec": 9.46,
+          "endSec": 9.82
+        },
+        {
+          "word": "value.",
+          "startSec": 9.82,
+          "endSec": 10.14
+        },
+        {
+          "word": "You",
+          "startSec": 10.56,
+          "endSec": 10.64
+        },
+        {
+          "word": "carried",
+          "startSec": 10.64,
+          "endSec": 10.8
+        },
+        {
+          "word": "the",
+          "startSec": 10.8,
+          "endSec": 11.02
+        },
+        {
+          "word": "heavy",
+          "startSec": 11.02,
+          "endSec": 11.18
+        },
+        {
+          "word": "boxes",
+          "startSec": 11.18,
+          "endSec": 11.5
+        },
+        {
+          "word": "straight",
+          "startSec": 11.5,
+          "endSec": 11.82
+        },
+        {
+          "word": "to",
+          "startSec": 11.82,
+          "endSec": 12.0
+        },
+        {
+          "word": "your",
+          "startSec": 12.0,
+          "endSec": 12.08
+        },
+        {
+          "word": "bank,",
+          "startSec": 12.08,
+          "endSec": 12.3
+        },
+        {
+          "word": "deposited",
+          "startSec": 12.7,
+          "endSec": 12.78
+        },
+        {
+          "word": "the",
+          "startSec": 12.78,
+          "endSec": 13.2
+        },
+        {
+          "word": "cash,",
+          "startSec": 13.2,
+          "endSec": 13.38
+        },
+        {
+          "word": "and",
+          "startSec": 13.7,
+          "endSec": 13.74
+        },
+        {
+          "word": "paid",
+          "startSec": 13.74,
+          "endSec": 13.92
+        },
+        {
+          "word": "off",
+          "startSec": 13.92,
+          "endSec": 14.14
+        },
+        {
+          "word": "your",
+          "startSec": 14.14,
+          "endSec": 14.3
+        },
+        {
+          "word": "bill.",
+          "startSec": 14.3,
+          "endSec": 14.48
+        },
+        {
+          "word": "Your",
+          "startSec": 15.38,
+          "endSec": 15.44
+        },
+        {
+          "word": "rewards",
+          "startSec": 15.44,
+          "endSec": 15.72
+        },
+        {
+          "word": "card",
+          "startSec": 15.72,
+          "endSec": 16.02
+        },
+        {
+          "word": "still",
+          "startSec": 16.02,
+          "endSec": 16.32
+        },
+        {
+          "word": "credited",
+          "startSec": 16.32,
+          "endSec": 16.54
+        },
+        {
+          "word": "roughly",
+          "startSec": 16.54,
+          "endSec": 16.9
+        },
+        {
+          "word": "$20",
+          "startSec": 16.9,
+          "endSec": 17.48
+        },
+        {
+          "word": "in",
+          "startSec": 17.48,
+          "endSec": 17.9
+        },
+        {
+          "word": "travel",
+          "startSec": 17.9,
+          "endSec": 18.12
+        },
+        {
+          "word": "points",
+          "startSec": 18.12,
+          "endSec": 18.46
+        },
+        {
+          "word": "while",
+          "startSec": 18.46,
+          "endSec": 18.76
+        },
+        {
+          "word": "you",
+          "startSec": 18.76,
+          "endSec": 18.94
+        },
+        {
+          "word": "paid",
+          "startSec": 18.94,
+          "endSec": 19.14
+        },
+        {
+          "word": "nothing",
+          "startSec": 19.14,
+          "endSec": 19.54
+        },
+        {
+          "word": "out",
+          "startSec": 19.54,
+          "endSec": 19.9
+        },
+        {
+          "word": "of",
+          "startSec": 19.9,
+          "endSec": 19.98
+        },
+        {
+          "word": "pocket.",
+          "startSec": 19.98,
+          "endSec": 20.26
+        },
+        {
+          "word": "Sworn",
+          "startSec": 20.7,
+          "endSec": 20.92
+        },
+        {
+          "word": "Senate",
+          "startSec": 20.92,
+          "endSec": 21.2
+        },
+        {
+          "word": "testimony",
+          "startSec": 21.2,
+          "endSec": 21.66
+        },
+        {
+          "word": "revealed",
+          "startSec": 21.66,
+          "endSec": 22.16
+        },
+        {
+          "word": "why",
+          "startSec": 22.16,
+          "endSec": 22.42
+        },
+        {
+          "word": "the",
+          "startSec": 22.42,
+          "endSec": 22.56
+        },
+        {
+          "word": "Mint",
+          "startSec": 22.56,
+          "endSec": 22.78
+        },
+        {
+          "word": "missed",
+          "startSec": 22.78,
+          "endSec": 23.1
+        },
+        {
+          "word": "the",
+          "startSec": 23.1,
+          "endSec": 23.34
+        },
+        {
+          "word": "leak:",
+          "startSec": 23.34,
+          "endSec": 23.48
+        },
+        {
+          "word": "Treasury's",
+          "startSec": 23.48,
+          "endSec": 24.14
+        },
+        {
+          "word": "General",
+          "startSec": 24.14,
+          "endSec": 24.44
+        },
+        {
+          "word": "Fund",
+          "startSec": 24.44,
+          "endSec": 24.76
+        },
+        {
+          "word": "paid",
+          "startSec": 24.76,
+          "endSec": 25.06
+        },
+        {
+          "word": "the",
+          "startSec": 25.06,
+          "endSec": 25.22
+        },
+        {
+          "word": "average",
+          "startSec": 25.22,
+          "endSec": 25.44
+        },
+        {
+          "word": "1.9%",
+          "startSec": 25.44,
+          "endSec": 26.88
+        },
+        {
+          "word": "swipe",
+          "startSec": 26.88,
+          "endSec": 27.14
+        },
+        {
+          "word": "fee",
+          "startSec": 27.14,
+          "endSec": 27.44
+        },
+        {
+          "word": "separately.",
+          "startSec": 27.44,
+          "endSec": 27.82
+        },
+        {
+          "word": "Buyers",
+          "startSec": 28.32,
+          "endSec": 29.04
+        },
+        {
+          "word": "cycled",
+          "startSec": 29.04,
+          "endSec": 29.48
+        },
+        {
+          "word": "$284",
+          "startSec": 29.48,
+          "endSec": 29.96
+        },
+        {
+          "word": "million",
+          "startSec": 29.96,
+          "endSec": 31.08
+        },
+        {
+          "word": "in",
+          "startSec": 30.92,
+          "endSec": 31.54
+        },
+        {
+          "word": "coins",
+          "startSec": 31.54,
+          "endSec": 31.74
+        },
+        {
+          "word": "before",
+          "startSec": 31.74,
+          "endSec": 32.16
+        },
+        {
+          "word": "cards",
+          "startSec": 32.16,
+          "endSec": 32.56
+        },
+        {
+          "word": "were",
+          "startSec": 32.56,
+          "endSec": 32.76
+        },
+        {
+          "word": "banned.",
+          "startSec": 32.76,
+          "endSec": 32.92
+        },
+        {
+          "word": "The",
+          "startSec": 33.38,
+          "endSec": 33.42
+        },
+        {
+          "word": "full",
+          "startSec": 33.4,
+          "endSec": 33.56
+        },
+        {
+          "word": "Mint",
+          "startSec": 33.56,
+          "endSec": 33.74
+        },
+        {
+          "word": "loophole",
+          "startSec": 33.74,
+          "endSec": 33.92
+        },
+        {
+          "word": "audit",
+          "startSec": 33.92,
+          "endSec": 34.32
+        },
+        {
+          "word": "is",
+          "startSec": 34.32,
+          "endSec": 34.58
+        },
+        {
+          "word": "linked",
+          "startSec": 34.58,
+          "endSec": 34.76
+        },
+        {
+          "word": "right",
+          "startSec": 34.76,
+          "endSec": 35.0
+        },
+        {
+          "word": "below.",
+          "startSec": 35.0,
+          "endSec": 35.2
+        }
+      ]
+    },
+    {
+      "id": "short2",
+      "compId": "Ep42Short2Vertical",
+      "title": "Why the Fed Still Holds $715M in Coins",
+      "voSrc": "audio/ep42/vertical/ep42_short2_vo.mp3",
+      "bgmSrc": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "voDurationSec": 32.795,
+      "wpm": 179.4,
+      "durationFrames": 1007,
+      "durationSec": 33.567,
+      "alignmentEngine": "faster-whisper",
+      "maxInternalSilenceSec": 0.28,
+      "maxBeatSec": 12.27,
+      "pauseWindowsSec": [
+        [
+          14.05,
+          14.57
+        ],
+        [
+          26.35,
+          26.85
+        ]
+      ],
+      "beats": [
+        {
+          "id": "b01_hook",
+          "role": "hook",
+          "startFrame": 0,
+          "endFrame": 133,
+          "durationFrames": 133,
+          "subBeats": [
+            {
+              "id": "b01_hook_s01",
+              "startFrame": 0,
+              "durationFrames": 133
+            }
+          ]
+        },
+        {
+          "id": "b02_boomerang",
+          "role": "boomerang",
+          "startFrame": 133,
+          "endFrame": 445,
+          "durationFrames": 312,
+          "subBeats": [
+            {
+              "id": "b02_boomerang_s01",
+              "startFrame": 0,
+              "durationFrames": 78
+            },
+            {
+              "id": "b02_boomerang_s02",
+              "startFrame": 78,
+              "durationFrames": 78
+            },
+            {
+              "id": "b02_boomerang_s03",
+              "startFrame": 156,
+              "durationFrames": 78
+            },
+            {
+              "id": "b02_boomerang_s04",
+              "startFrame": 234,
+              "durationFrames": 78
+            }
+          ]
+        },
+        {
+          "id": "b03_vault_glut",
+          "role": "vault_glut",
+          "startFrame": 445,
+          "endFrame": 813,
+          "durationFrames": 368,
+          "subBeats": [
+            {
+              "id": "b03_vault_glut_s01",
+              "startFrame": 0,
+              "durationFrames": 92
+            },
+            {
+              "id": "b03_vault_glut_s02",
+              "startFrame": 92,
+              "durationFrames": 108
+            },
+            {
+              "id": "b03_vault_glut_s03",
+              "startFrame": 200,
+              "durationFrames": 76
+            },
+            {
+              "id": "b03_vault_glut_s04",
+              "startFrame": 276,
+              "durationFrames": 92
+            }
+          ]
+        },
+        {
+          "id": "b04_loop_turn",
+          "role": "loop_turn",
+          "startFrame": 813,
+          "endFrame": 1007,
+          "durationFrames": 194,
+          "subBeats": [
+            {
+              "id": "b04_loop_turn_s01",
+              "startFrame": 0,
+              "durationFrames": 105
+            },
+            {
+              "id": "b04_loop_turn_s02",
+              "startFrame": 105,
+              "durationFrames": 89
+            }
+          ]
+        }
+      ],
+      "words": [
+        {
+          "word": "Why",
+          "startSec": 0.0,
+          "endSec": 0.08
+        },
+        {
+          "word": "are",
+          "startSec": 0.08,
+          "endSec": 0.18
+        },
+        {
+          "word": "you",
+          "startSec": 0.18,
+          "endSec": 0.3
+        },
+        {
+          "word": "still",
+          "startSec": 0.3,
+          "endSec": 0.6
+        },
+        {
+          "word": "storing",
+          "startSec": 0.6,
+          "endSec": 1.14
+        },
+        {
+          "word": "$715",
+          "startSec": 1.14,
+          "endSec": 1.626
+        },
+        {
+          "word": "million",
+          "startSec": 1.626,
+          "endSec": 2.76
+        },
+        {
+          "word": "in",
+          "startSec": 2.6,
+          "endSec": 3.3
+        },
+        {
+          "word": "dead",
+          "startSec": 3.3,
+          "endSec": 3.6
+        },
+        {
+          "word": "coins?",
+          "startSec": 3.6,
+          "endSec": 3.96
+        },
+        {
+          "word": "Congress",
+          "startSec": 4.44,
+          "endSec": 4.72
+        },
+        {
+          "word": "wanted",
+          "startSec": 4.72,
+          "endSec": 4.92
+        },
+        {
+          "word": "dollar",
+          "startSec": 4.92,
+          "endSec": 5.26
+        },
+        {
+          "word": "coins",
+          "startSec": 5.26,
+          "endSec": 5.6
+        },
+        {
+          "word": "in",
+          "startSec": 5.6,
+          "endSec": 5.74
+        },
+        {
+          "word": "your",
+          "startSec": 5.74,
+          "endSec": 5.82
+        },
+        {
+          "word": "pocket,",
+          "startSec": 5.82,
+          "endSec": 6.1
+        },
+        {
+          "word": "yet",
+          "startSec": 6.34,
+          "endSec": 6.44
+        },
+        {
+          "word": "lawmakers",
+          "startSec": 6.44,
+          "endSec": 6.74
+        },
+        {
+          "word": "refused",
+          "startSec": 6.74,
+          "endSec": 7.28
+        },
+        {
+          "word": "to",
+          "startSec": 7.28,
+          "endSec": 7.58
+        },
+        {
+          "word": "retire",
+          "startSec": 7.58,
+          "endSec": 7.82
+        },
+        {
+          "word": "the",
+          "startSec": 7.82,
+          "endSec": 8.14
+        },
+        {
+          "word": "paper",
+          "startSec": 8.14,
+          "endSec": 8.26
+        },
+        {
+          "word": "bill.",
+          "startSec": 8.26,
+          "endSec": 8.58
+        },
+        {
+          "word": "Unwanted",
+          "startSec": 8.98,
+          "endSec": 9.32
+        },
+        {
+          "word": "Mint",
+          "startSec": 9.32,
+          "endSec": 9.48
+        },
+        {
+          "word": "deliveries",
+          "startSec": 9.48,
+          "endSec": 9.72
+        },
+        {
+          "word": "piled",
+          "startSec": 9.72,
+          "endSec": 10.16
+        },
+        {
+          "word": "up,",
+          "startSec": 10.16,
+          "endSec": 10.5
+        },
+        {
+          "word": "and",
+          "startSec": 10.5,
+          "endSec": 10.72
+        },
+        {
+          "word": "rewards",
+          "startSec": 10.72,
+          "endSec": 11.1
+        },
+        {
+          "word": "hunters",
+          "startSec": 11.1,
+          "endSec": 11.42
+        },
+        {
+          "word": "dumped",
+          "startSec": 11.42,
+          "endSec": 11.72
+        },
+        {
+          "word": "credit-card",
+          "startSec": 11.72,
+          "endSec": 12.26
+        },
+        {
+          "word": "coin",
+          "startSec": 12.26,
+          "endSec": 12.46
+        },
+        {
+          "word": "boxes",
+          "startSec": 12.46,
+          "endSec": 12.84
+        },
+        {
+          "word": "straight",
+          "startSec": 12.84,
+          "endSec": 13.18
+        },
+        {
+          "word": "at",
+          "startSec": 13.18,
+          "endSec": 13.36
+        },
+        {
+          "word": "local",
+          "startSec": 13.36,
+          "endSec": 13.48
+        },
+        {
+          "word": "banks.",
+          "startSec": 13.48,
+          "endSec": 13.78
+        },
+        {
+          "word": "Federal",
+          "startSec": 14.84,
+          "endSec": 14.88
+        },
+        {
+          "word": "Reserve",
+          "startSec": 14.88,
+          "endSec": 15.26
+        },
+        {
+          "word": "reports",
+          "startSec": 15.26,
+          "endSec": 15.58
+        },
+        {
+          "word": "showed",
+          "startSec": 15.58,
+          "endSec": 15.88
+        },
+        {
+          "word": "nearly",
+          "startSec": 15.88,
+          "endSec": 16.12
+        },
+        {
+          "word": "60%",
+          "startSec": 16.12,
+          "endSec": 16.98
+        },
+        {
+          "word": "of",
+          "startSec": 16.98,
+          "endSec": 17.14
+        },
+        {
+          "word": "Native",
+          "startSec": 17.14,
+          "endSec": 17.28
+        },
+        {
+          "word": "American",
+          "startSec": 17.28,
+          "endSec": 17.58
+        },
+        {
+          "word": "dollar",
+          "startSec": 17.58,
+          "endSec": 17.86
+        },
+        {
+          "word": "coins",
+          "startSec": 17.86,
+          "endSec": 18.18
+        },
+        {
+          "word": "bounced",
+          "startSec": 18.18,
+          "endSec": 18.52
+        },
+        {
+          "word": "straight",
+          "startSec": 18.52,
+          "endSec": 18.92
+        },
+        {
+          "word": "into",
+          "startSec": 18.92,
+          "endSec": 19.06
+        },
+        {
+          "word": "Reserve",
+          "startSec": 19.06,
+          "endSec": 19.32
+        },
+        {
+          "word": "vaults,",
+          "startSec": 19.32,
+          "endSec": 19.74
+        },
+        {
+          "word": "even",
+          "startSec": 20.02,
+          "endSec": 20.16
+        },
+        {
+          "word": "though",
+          "startSec": 20.16,
+          "endSec": 20.24
+        },
+        {
+          "word": "Reserve",
+          "startSec": 20.24,
+          "endSec": 20.42
+        },
+        {
+          "word": "Banks",
+          "startSec": 20.42,
+          "endSec": 20.74
+        },
+        {
+          "word": "never",
+          "startSec": 20.74,
+          "endSec": 20.98
+        },
+        {
+          "word": "ordered",
+          "startSec": 20.98,
+          "endSec": 21.28
+        },
+        {
+          "word": "them.",
+          "startSec": 21.28,
+          "endSec": 21.5
+        },
+        {
+          "word": "Stockpiles",
+          "startSec": 21.5,
+          "endSec": 22.16
+        },
+        {
+          "word": "hit",
+          "startSec": 22.16,
+          "endSec": 22.44
+        },
+        {
+          "word": "nearly",
+          "startSec": 22.44,
+          "endSec": 22.66
+        },
+        {
+          "word": "1.4",
+          "startSec": 22.66,
+          "endSec": 22.887
+        },
+        {
+          "word": "billion",
+          "startSec": 22.887,
+          "endSec": 23.68
+        },
+        {
+          "word": "coins",
+          "startSec": 23.68,
+          "endSec": 24.06
+        },
+        {
+          "word": "before",
+          "startSec": 24.06,
+          "endSec": 24.6
+        },
+        {
+          "word": "Treasury",
+          "startSec": 24.6,
+          "endSec": 24.96
+        },
+        {
+          "word": "halted",
+          "startSec": 24.96,
+          "endSec": 25.36
+        },
+        {
+          "word": "circulating",
+          "startSec": 25.36,
+          "endSec": 25.74
+        },
+        {
+          "word": "production.",
+          "startSec": 25.74,
+          "endSec": 26.1
+        },
+        {
+          "word": "Even",
+          "startSec": 27.1,
+          "endSec": 27.22
+        },
+        {
+          "word": "today,",
+          "startSec": 27.22,
+          "endSec": 27.42
+        },
+        {
+          "word": "that",
+          "startSec": 27.6,
+          "endSec": 27.7
+        },
+        {
+          "word": "leftover",
+          "startSec": 27.7,
+          "endSec": 28.0
+        },
+        {
+          "word": "stash",
+          "startSec": 28.0,
+          "endSec": 28.28
+        },
+        {
+          "word": "covers",
+          "startSec": 28.28,
+          "endSec": 28.7
+        },
+        {
+          "word": "nearly",
+          "startSec": 28.7,
+          "endSec": 28.96
+        },
+        {
+          "word": "fourteen",
+          "startSec": 28.96,
+          "endSec": 29.34
+        },
+        {
+          "word": "more",
+          "startSec": 29.34,
+          "endSec": 29.82
+        },
+        {
+          "word": "years",
+          "startSec": 29.82,
+          "endSec": 30.14
+        },
+        {
+          "word": "of",
+          "startSec": 30.14,
+          "endSec": 30.38
+        },
+        {
+          "word": "demand.",
+          "startSec": 30.38,
+          "endSec": 30.6
+        },
+        {
+          "word": "The",
+          "startSec": 31.06,
+          "endSec": 31.1
+        },
+        {
+          "word": "full",
+          "startSec": 31.08,
+          "endSec": 31.26
+        },
+        {
+          "word": "vault",
+          "startSec": 31.26,
+          "endSec": 31.4
+        },
+        {
+          "word": "math",
+          "startSec": 31.4,
+          "endSec": 31.68
+        },
+        {
+          "word": "is",
+          "startSec": 31.68,
+          "endSec": 31.9
+        },
+        {
+          "word": "linked",
+          "startSec": 31.9,
+          "endSec": 32.1
+        },
+        {
+          "word": "right",
+          "startSec": 32.1,
+          "endSec": 32.38
+        },
+        {
+          "word": "below.",
+          "startSec": 32.38,
+          "endSec": 32.54
+        }
+      ]
+    }
+  ]
+}

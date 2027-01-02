@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUtc": "2027-01-02T04:14:37Z",
+  "updatedUtc": "2027-01-02T07:07:11Z",
   "purpose": "Reusable NBE v3 component, audio, cutout, and verified B-roll catalog so Ep02+ never starts from zero while keeping main lean (< 90 MB).",
   "components": [
     "src/components/nbe/AirlineBankDiorama.tsx",
@@ -725,6 +725,16 @@
         "coins_only_gold",
         "shadow_catcher",
         "editorial_layer"
+      ]
+    },
+    {
+      "path": "src/components/nbe/ArbitrageLoopLedgerBoard.tsx",
+      "episode": "ep42",
+      "verdict": "PROMOTE (Gate B 93/100)",
+      "tags": [
+        "ep42",
+        "roughjs",
+        "compact_9x16"
       ]
     }
   ],
@@ -2062,6 +2072,24 @@
         "ep41"
       ],
       "source": "ep41_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/coin_box_cutout.png",
+      "tags": [
+        "coin",
+        "box",
+        "ep42"
+      ],
+      "source": "ep42_magenta_keyed"
+    },
+    {
+      "path": "public/media/nbe/dollar_coin_cutout.png",
+      "tags": [
+        "dollar",
+        "coin",
+        "ep42"
+      ],
+      "source": "ep42_magenta_keyed"
     }
   ],
   "archivedBrollVaults": [

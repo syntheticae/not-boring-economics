@@ -1,0 +1,109 @@
+{
+  "episode": "ep42",
+  "title": "How $1 Coins Paid for Free Flights",
+  "thumbnail": "MINT LOOPHOLE",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "usmint.gov": "U S Mint dot gov",
+    "U.S.": "U S",
+    "GAO": "G A O",
+    "Geithner": "GUY-tner",
+    "seigniorage": "seen-yer-ij",
+    "$0": "zero dollars",
+    "$1": "one dollar",
+    "$20": "twenty dollars",
+    "$19": "nineteen dollars",
+    "$12.50": "twelve dollars and fifty cents",
+    "$100": "one hundred dollars",
+    "$250": "two hundred fifty dollars",
+    "$1,000": "one thousand dollars",
+    "$8,834": "eight thousand eight hundred thirty four dollars",
+    "$3 million": "three million dollars",
+    "$5.4 million": "five point four million dollars",
+    "$50 million": "fifty million dollars",
+    "$67 million": "sixty seven million dollars",
+    "$284 million": "two hundred eighty four million dollars",
+    "$611 million": "six hundred eleven million dollars",
+    "$715 million": "seven hundred fifteen million dollars",
+    "$5.5 billion": "five point five billion dollars",
+    "1.4 billion": "one point four billion",
+    "1.9%": "one point nine percent",
+    "2%": "two percent",
+    "40%": "forty percent",
+    "60%": "sixty percent",
+    "15¢": "fifteen cents",
+    "3.02¢": "three point zero two cents",
+    "13.31¢": "thirteen point three one cents",
+    "£1": "one pound",
+    "3.3": "three point three",
+    "7.9": "seven point nine",
+    "4.5": "four point five",
+    "32,150": "thirty two thousand one hundred fifty"
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "compId": "Ep42Ch01",
+      "title": "The Free-Shipping Box of Cash",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:price_paradox_hook]] You pay $1 for a $1 coin, yet why did taxpayers still pay for your flight? Back in 2008, you could open your laptop, visit usmint.gov, and buy a cardboard box of cash on your credit card. You didn't pay markup. You didn't even pay postage. [[BEAT:porch_drop_scene]] A delivery driver simply hauled a heavy brown parcel of gleaming brass coins straight onto your front porch. Inside sat exact legal tender at face value, billed like an ordinary online sweater purchase. Then you carried that box into your local bank branch, handed the sealed rolls to a teller, and deposited the whole balance straight into checking. [[BEAT:free_miles_payoff]] Next, you used that exact checking balance to pay your credit card bill in full. Your net cash outlay was $0. Yet your airline rewards account still kept every mile you earned on the swipe. It was completely legal. [[BEAT:arbitrage_scale]] Do it repeatedly and ordinary commuters stacked enough points for cross-country upgrades and international tickets without buying any real product. Frequent flyers traded checkout tips on travel forums while frustrated postal carriers complained about hauling heavy metal boxes up apartment stairs. [[BEAT:chapter_bridge]] Nobody hacked a database or forged a receipt. Instead, buyers simply followed the exact rules printed right on a federal storefront. So why did the federal government spend years subsidizing an open cash loop, and who actually got stuck with the tab?"
+      ]
+    },
+    {
+      "id": "ch02",
+      "compId": "Ep42Ch02",
+      "title": "The $5.5 Billion Pitch Congress Half-Built",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:capitol_mandate]] The loophole started inside Congress with a reasonable spreadsheet idea. Under the Presidential Dollar Coin Act signed in late 2005, lawmakers ordered the U.S. Mint to strike rotating portrait designs honoring past presidents every year. The pitch wasn't nostalgia. It was pure durability math. [[BEAT:bill_vs_coin_life]] Paper dollar bills take a beating in your wallet. A paper note cost just pennies to print, yet wore out in roughly 3.3 years. A brass dollar coin cost roughly 15¢ to stamp, yet it could circulate for thirty years or more. [[BEAT:seigniorage_pitch]] Because metal outlasts cotton paper many times over, switching permanently from bills to coins looked like a massive fiscal win. Lawmakers pitched the idea on long-run printing savings across American cash registers. In fact, a 2011 GAO audit later projected roughly $5.5 billion in thirty-year savings if Treasury eliminated the paper note altogether. [[BEAT:fatal_compromise]] Yet Congress left out the crucial clause. Lawmakers refused to retire the paper dollar bill, so your wallet stayed stocked with crisp green notes. Vending machines didn't want to retool, retail cashiers lacked an extra drawer slot, and shoppers hated carrying heavy pocket change. Nobody used them. [[BEAT:open_loop_desperation]] Commercial banks saw weak public demand, so they stopped ordering fresh coin boxes from the Federal Reserve. Still, federal law forced the Mint to keep striking new presidential portraits right on schedule. That political deadlock pushed Mint officials into a desperate workaround, and it handed rewards hunters a gold mine."
+      ]
+    },
+    {
+      "id": "ch03",
+      "compId": "Ep42Ch03",
+      "title": "The Four-Step Mileage Machine",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:direct_ship_launch]] If banks wouldn't distribute the coins for you, the Mint decided to bypass banks altogether. In June 2008, it launched the Direct Ship Program. Anyone could order a $250 box of fresh coins straight from the government at face value with $0 standard shipping. [[BEAT:credit_card_unlock]] Better yet, the checkout page accepted ordinary credit and debit cards. The Mint assumed local coffee shops and coin collectors would order boxes and spend them into daily commerce. Instead, reward cardholders read the checkout terms and spotted instant profit. [[BEAT:arbitrage_loop_board]] Look at the closed loop on a $1,000 order of heavy brass boxes. First, you swipe a 2% airline-miles card online. Free shipping lands the metal at your door while your issuer credits $20 in rewards. Next, you deposit the full boxes at your bank and pay off the card before interest hits. [[BEAT:scale_surge]] You didn't buy coffee, groceries, or plane tickets. You just moved government metal in a tight circle. Even after the Mint tightened order caps to slow bulk buyers, travelers cycled shipments week after week, recruiting spouses and friends to stretch their order limits. [[BEAT:volume_reveal]] By the time the Mint finally stopped taking credit cards, 32,150 buyers had cycled $284 million in shipped coins. That averaged roughly $8,834 per buyer, far above casual pocket change. Yet nobody at the Mint halted the checkout page for years, because the real cost never appeared on their screen."
+      ]
+    },
+    {
+      "id": "ch04",
+      "compId": "Ep42Ch04",
+      "title": "The Hidden Split-Budget Blind Spot",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:blind_spot_question]] How could a federal agency sell cash on credit cards for years without its own budget blowing up? Every merchant you visit pays a swipe fee to Visa or Mastercard whenever you tap plastic. If a corner grocery store sold you cash at par with free delivery, it would go broke by Friday. [[BEAT:senate_smoking_gun]] The answer surfaced in sworn Senate testimony before Congress. Treasury officials explicitly cited U.S. Mint coin sales while explaining a bizarre federal accounting quirk. For every $100 you swiped on a government site, the agency got credited at full face value. [[BEAT:split_budget_leak]] However, Treasury's General Fund got billed separately for the card processing fee. Treasury testimony showed the government paid an average 1.9% credit-card fee across federal collections. Because that bill landed in another Treasury bucket, the Mint didn't see the swipe penalty on its own coin ledger. [[BEAT:unit_cost_stack]] Now stack the real public tab behind your $1,000 mileage loop. Your card earned $20 in rewards, yet Treasury's General Fund absorbed roughly $19 in swipe fees. On top of that, the Mint ate free parcel shipping and heavy stamping costs on every box delivered to your porch. It bled cash. [[BEAT:hidden_transfer]] Even without a standalone Mint cost audit, applying that federal card rate across $284 million implies roughly $5.4 million in swipe fees alone, before postage or minting. So free flights weren't conjured from thin air. Instead, every mile was an invisible transfer from taxpayers and banks into private rewards accounts."
+      ]
+    },
+    {
+      "id": "ch05",
+      "compId": "Ep42Ch05",
+      "title": "The Boomerang Vault Glut",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:boomerang_problem]] Worse still, those shipped coins never stayed in circulation. Instead of buying sandwiches or bus fare, they turned into heavy financial boomerangs. You ordered a 4.5-pound box from the Mint, carried it straight to a teller window, and your bank immediately shipped the unwanted metal back to the Federal Reserve. [[BEAT:diorama]] Watch the physical loop unfold in miniature. Brass coins leave a Mint loading dock inside free cardboard parcels, slide onto residential porches, bounce across bank counters, and funnel right back into fortified Federal Reserve storage vaults. Freshly stamped metal traveled cross-country highways just to sit untouched inside steel cages. [[BEAT:fed_audit_ratio]] Federal Reserve reports to Congress exposed just how broken the pipe had become. Roughly 40% of Presidential dollar coins and nearly 60% of Native American dollar coins returned straight to Reserve Bank vaults. Yet Reserve Banks had ordered no Native American dollar coins directly from the Mint. Direct Ship buyers and local banks acted as an accidental conveyor belt. [[BEAT:vault_overflow]] Combined with statutory deliveries to banks, Federal Reserve stockpiles ballooned from $67 million to nearly 1.4 billion idle coins. Reserve Banks even budgeted over $3 million just to truck surplus metal between regional vaults. So taxpayers paid to stamp them, paid to ship them, and then paid to lock them away."
+      ]
+    },
+    {
+      "id": "ch06",
+      "compId": "Ep42Ch06",
+      "title": "The Shutdown and the 2019 Reversal",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:card_ban_moment]] Eventually, press headlines and angry bank complaints forced the Treasury to act. In July 2011, the U.S. Mint banned credit and debit cards on Direct Ship, restricting buyers to checks and wire transfers. Months later, it added a $12.50 shipping fee per box. The mileage loop died overnight. [[BEAT:mint_halt_quote]] Weeks later, the White House and Treasury suspended minting Presidential dollar coins for public circulation altogether. Treasury Secretary Timothy Geithner put it bluntly, saying the government shouldn't waste taxpayer money on money taxpayers aren't using. Halting circulating production immediately saved taxpayers at least $50 million every year. [[BEAT:peer_country_proof]] Why did America's coin push fail when peer nations won? Canada launched its golden dollar Loonie in 1987 and stopped issuing paper dollar bills shortly afterward, saving 450 million Canadian dollars early on. Britain rolled out its £1 coin and retired the competing paper pound note too. [[BEAT:paper_kill_rule]] Neither country tried bribing shoppers with free credit-card shipping or online doorstep delivery. Instead, policymakers simply removed the competing paper bill from circulation so cash registers, vending machines, and everyday habits adapted automatically. Without retiring paper first, a heavier coin never wins a fair fight in your pocket. [[BEAT:gao_2019_flip]] Yet the sharpest economic twist arrived in 2019. A fresh GAO audit overturned its earlier savings forecast completely. Because smarter Federal Reserve high-speed sorting sensors stretched median paper bill life to 7.9 years, ditching the paper dollar bill flipped into a projected net loss of at least $611 million."
+      ]
+    },
+    {
+      "id": "ch07",
+      "compId": "Ep42Ch07",
+      "title": "The Ghost Coins Still Sitting Today",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "parts": [
+        "[[BEAT:vault_today_reveal]] You might assume that surplus pile finally cleared out over the past decade. It hasn't. According to the Federal Reserve report to Congress in late 2026, $715 million in dollar coins still sit stacked inside vaults. At current demand, that leftover stash covers nearly fourteen more years of American supply. [[BEAT:structural_lesson]] That warehouse full of brass proves a durable rule of public finance. Lawmakers split who collects the revenue from who pays the transaction fee, so arbitrageurs will always find the seam. The Mint saw steady coin demand on its dashboard, while Treasury funded the card swipe on another ledger line. [[BEAT:penny_nickel_echo]] Even today, coin math keeps colliding with rising metal costs. The Mint's 2025 Annual Report logged another steep deficit on small change. Stamping a penny cost 3.02¢, while each nickel cost 13.31¢, so Treasury finally suspended circulating penny production. Metal lost the math war. [[BEAT:incentive_mirror]] Notice the pattern across every coin crisis. Money is more than metal or paper inside your wallet. Every coin rides a payment rail governed by fees, storage costs, and political inertia. Whenever a government tries to subsidize a new rail without retiring the old one, private users harvest the gap. [[BEAT:end_screen_bridge]] Yet travelers flying for free weren't the only winners inside that dollar coin cycle. Every time a box cycled from Mint checkout back to a bank vault, the card payment rails collected a toll without ever lending a dime. How those exact networks turn every ordinary tap of your card into one of finance's most profitable tollbooths is the machine we break down right here."
+      ]
+    }
+  ]
+}

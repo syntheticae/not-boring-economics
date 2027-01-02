@@ -1,0 +1,34 @@
+{
+  "episode": "ep42",
+  "voice": "Puck",
+  "model": "gemini-3.8-flash-tts",
+  "pronunciationOverrides": {
+    "U.S.": "U S",
+    "$1": "one dollar",
+    "$20": "twenty dollars",
+    "$1,000": "one thousand dollars",
+    "$284 million": "two hundred eighty four million dollars",
+    "$715 million": "seven hundred fifteen million dollars",
+    "1.4 billion": "one point four billion",
+    "1.9%": "one point nine percent",
+    "60%": "sixty percent"
+  },
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep42Short1Vertical",
+      "kind": "standalone_short",
+      "title": "How $1 Coins Bought Free Flights",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "text": "[[BEAT:hook]] Your $1 coins shipped free, yet why did taxpayers pay? [[BEAT:loop_steps]] For years, the U.S. Mint let you order $1,000 in dollar coins online using a credit card at face value. You carried the heavy boxes straight to your bank, deposited the cash, and paid off your bill. [[PAUSE:0.52]] [[BEAT:hidden_fee]] Your rewards card still credited roughly $20 in travel points while you paid nothing out of pocket. Sworn Senate testimony revealed why the Mint missed the leak: Treasury's General Fund paid the average 1.9% swipe fee separately. [[PAUSE:0.50]] [[BEAT:loop_turn]] Buyers cycled $284 million in coins before cards were banned. The full Mint loophole audit is linked right below."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep42Short2Vertical",
+      "kind": "standalone_short",
+      "title": "Why the Fed Still Holds $715M in Coins",
+      "bgmFile": "audio/nbe_studio/bgm_nbe_market_b.mp3",
+      "text": "[[BEAT:hook]] Why are you still storing $715 million in dead coins? [[BEAT:boomerang]] Congress wanted dollar coins in your pocket, yet lawmakers refused to retire the paper bill. Unwanted Mint deliveries piled up, and rewards hunters dumped credit-card coin boxes straight at local banks. [[PAUSE:0.52]] [[BEAT:vault_glut]] Federal Reserve reports showed nearly 60% of Native American dollar coins bounced straight into Reserve vaults, even though Reserve Banks never ordered them. Stockpiles hit nearly 1.4 billion coins before Treasury halted circulating production. [[PAUSE:0.50]] [[BEAT:loop_turn]] Even today, that leftover stash covers nearly fourteen more years of demand. The full vault math is linked right below."
+    }
+  ]
+}

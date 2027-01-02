@@ -26,6 +26,9 @@ export interface SeigniorageFloorLedgerProps {
   floorDisplay?: string;
   floorSub?: string;
   floorPct?: number;
+  peakBarLabel?: string;
+  floorBarChip?: string;
+  hatchBarLabel?: string;
   spreadDisplay?: string;
   spreadCaption?: string;
   spreadSub?: string;
@@ -98,6 +101,9 @@ export const SeigniorageFloorLedger: React.FC<SeigniorageFloorLedgerProps> = ({
   floorDisplay = "$0.03",
   floorSub = "Hard physical marginal cost (~33,000 SOS / USD floor by 2008)",
   floorPct = 11,
+  peakBarLabel = "1991 INITIAL VALUE · 100% BASELINE",
+  floorBarChip = "$0.03",
+  hatchBarLabel = "+$0.27 SEIGNIORAGE SQUEEZED -> $0.00",
   spreadDisplay = "$0.00",
   spreadCaption = "NET SEIGNIORAGE PROFIT AT $0.03 FLOOR",
   spreadSub = "Print cost ($0.03) = street value ($0.03) · smaller bills vanished",
@@ -375,7 +381,7 @@ export const SeigniorageFloorLedger: React.FC<SeigniorageFloorLedgerProps> = ({
                   }}
                 >
                   <span style={{ fontFamily: NBE_FONTS.mono, fontSize: compact ? 11 : 12.5, fontWeight: 700, color: "#FFFFFF", whiteSpace: "nowrap" }}>
-                    1991 INITIAL VALUE · 100% BASELINE
+                    {peakBarLabel}
                   </span>
                 </div>
               </div>
@@ -384,7 +390,7 @@ export const SeigniorageFloorLedger: React.FC<SeigniorageFloorLedgerProps> = ({
               </div>
             </div>
 
-            {/* Bar B: Fixed $0.03 Print Cost + Collapsed Seigniorage Hatch */}
+            {/* Bar B: Fixed Physical Print/Mint Cost + Squeezed Seigniorage Hatch */}
             <div>
               <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", marginBottom: 4 }}>
                 <span style={{ fontFamily: NBE_FONTS.body, fontSize: compact ? 14 : 17, fontWeight: 700, color: NBE_COLORS.red }}>
@@ -405,7 +411,7 @@ export const SeigniorageFloorLedger: React.FC<SeigniorageFloorLedgerProps> = ({
                   display: "flex",
                 }}
               >
-                {/* Solid $0.03 Physical Cost Block */}
+                {/* Solid Physical Cost Block */}
                 <div
                   style={{
                     width: `${costPct}%`,
@@ -418,7 +424,7 @@ export const SeigniorageFloorLedger: React.FC<SeigniorageFloorLedgerProps> = ({
                   }}
                 >
                   <span style={{ fontFamily: NBE_FONTS.mono, fontSize: compact ? 11 : 12.5, fontWeight: 800, color: "#FFFFFF" }}>
-                    $0.03
+                    {floorBarChip}
                   </span>
                 </div>
                 {/* Roughjs Signal Red Cross-Hachure = Squeezed Seigniorage Margin */}
@@ -462,7 +468,7 @@ export const SeigniorageFloorLedger: React.FC<SeigniorageFloorLedgerProps> = ({
                         whiteSpace: "nowrap",
                       }}
                     >
-                      +$0.27 SEIGNIORAGE SQUEEZED -&gt; $0.00
+                      {hatchBarLabel}
                     </span>
                   </div>
                 </div>
