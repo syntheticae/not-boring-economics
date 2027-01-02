@@ -1,0 +1,134 @@
+{
+  "episode": "ep43",
+  "title": "Why a 26-Lane Freeway Made Traffic Worse",
+  "pillar": "Economic Thought Experiments",
+  "evidenceTrack": "Track 3",
+  "ticker": null,
+  "thumbnailText": "BUILT TO JAM",
+  "thumbnailFile": "Final/Episode 43/Ep43_Thumb_A.png",
+  "srtEnFile": "Final/Episode 43/Ep43_Master_16x9.en.srt",
+  "description": "Texas spent $2.8 billion widening Houston's Katy Freeway (I-10 West) up to 26 total lanes including managed and frontage roads — yet official Houston TranStar logs from 2011 to 2014 showed morning commutes grew 30% longer and evening commutes surged 55% longer. Combining Dietrich Braess's 1968 game-theoretic routing paradox (where adding a free shortcut slows every driver from 65 to 80 minutes with zero new cars), Tim Roughgarden and Éva Tardos's 4/3 Price of Anarchy bound, and Gilles Duranton and Matthew Turner's 2011 American Economic Review audit across 228 U.S. metro areas (elasticity ~1.03), we break down why pouring free concrete fails — and examine real-world evidence from Seoul's Cheonggyecheon highway demolition alongside congestion pricing in Singapore, Stockholm, and New York City's official January 2026 first-year MTA results.\n\nDisclaimer: Educational economics, network game theory, and primary-source empirical analysis only — never financial, tax, legal, or investment advice.\n\nChapters:\n0:00 The $2.8 Billion Traffic Trap\n1:10 The Shortcut That Slowed Everyone Down\n2:29 The Fundamental Law of Road Congestion\n3:54 The City That Tore Down Its Highway\n5:13 Why You Can't Outbuild a Bottleneck\n6:27 Three Cities That Priced the Jam\n7:47 The Hidden Price of Free Asphalt\n\nPrimary Sources:\n- Braess, Nagurney & Wakolbinger (2005; orig. 1968), On a Paradox of Traffic Planning, Transportation Science 39(4):446-450: https://homepage.rub.de/Dietrich.Braess/Paradox-BNW.pdf\n- Roughgarden & Tardos (2002), How Bad is Selfish Routing?, Journal of the ACM 49(2):236-259: https://doi.org/10.1145/506147.506153\n- Duranton & Turner (2011), The Fundamental Law of Road Congestion: Evidence from US Cities, American Economic Review 101(6):2616-2652: https://doi.org/10.1257/aer.101.6.2616\n- Rice University Kinder Institute for Urban Research (2020), Houston Katy Freeway & 100-City FHWA/TTI Audit: https://kinder.rice.edu/urbanedge/what-if-we-spent-billions-improve-access-instead-gridlock\n- Chung, Hwang & Bae (2012), The Loss of Road Capacity and Self-Compliance: Lessons from the Cheonggyecheon Stream Restoration, Transport Policy 21:165-178: https://doi.org/10.1016/j.tranpol.2012.01.009\n- Cairns, Atkins & Goodwin (2002), Disappearing Traffic? The Story So Far, Municipal Engineer 151(1):13-22: https://nacto.org/wp-content/uploads/disappearing_traffic_cairns.pdf\n- Nobel Prize Committee (1996), William Vickrey Advanced Information (Vickrey 1963/1969 AER Bottleneck Pricing): https://www.nobelprize.org/prizes/economic-sciences/1996/advanced-information/\n- Singapore Ministry of Transport (MOT), How ERP Works as a Speed Booster (1975 ALS / 1998 ERP): https://www.mot.gov.sg/news-resources/resources/how-erp-works-as-a-speed-booster/\n- Eliasson, Hultkrantz, Nerhagen & Smidfelt Rosqvist (2009), The Stockholm Congestion-Charging Trial 2006, Transportation Research Part A 43(3):240-250: https://doi.org/10.1016/j.tra.2008.09.007\n- Metropolitan Transportation Authority (MTA, Jan 5, 2026), NYC Congestion Relief Zone First-Anniversary Results: https://www.mta.info/press-release/icymi-less-traffic-better-transit-its-first-anniversary-governor-hochul-celebrates",
+  "pinnedComment": "If adding lanes refills to gridlock almost one for one while peak tolls actually cut rush-hour delays by 20% to 50%, would you rather pay for rush-hour road space in cash or in wasted minutes behind brake lights?",
+  "tags": [
+    "Not Boring Economics",
+    "Braess paradox",
+    "induced demand",
+    "Katy Freeway",
+    "26 lane freeway",
+    "traffic economics",
+    "congestion pricing",
+    "Fundamental Law of Road Congestion",
+    "Duranton and Turner",
+    "William Vickrey",
+    "Cheonggyecheon Seoul",
+    "Stockholm congestion tax",
+    "Singapore ERP",
+    "NYC congestion pricing",
+    "game theory traffic"
+  ],
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep43Short1Vertical",
+      "role": "standalone_short",
+      "title": "Why a 26-Lane Freeway Slowed Traffic Down",
+      "description": "Texas spent $2.8 billion widening Houston's Katy Freeway up to 26 total lanes including managed and frontage roads, yet Houston TranStar data (2011–2014) showed evening commutes surged 55% longer as growth and induced driving refilled the pavement. Even with zero new cars, Dietrich Braess (1968/2005) proved adding one free shortcut between narrow bridges shifts selfish drivers from 65 minutes to 80 minutes.\n\nDisclaimer: Educational economics and game theory analysis only — never financial, tax, or investment advice."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep43Short2Vertical",
+      "role": "standalone_short",
+      "title": "Why Charging $9 Cut Manhattan Traffic",
+      "description": "In Year 1 of Manhattan's $9 peak Congestion Relief Zone (Jan 2025–Jan 2026), official MTA data logged 27 million fewer vehicles (-11%) and 51% faster morning crossings at the Holland Tunnel. Stockholm cut cordon traffic 22% and afternoon delays 50% (Eliasson et al. 2009), while Seoul demolished its 5.8 km Cheonggyecheon expressway alongside upgraded buses and subways and saw traffic self-comply (Chung et al. 2012).\n\nDisclaimer: Educational economics and empirical transport analysis only — never financial, tax, or investment advice."
+    }
+  ],
+  "openingArchetype": "CounterintuitiveNumberReveal",
+  "thumbnailArchetype": "MonumentalScaleDepth",
+  "bgPalette": "OBSIDIAN",
+  "layoutGeometry": "Z-Depth Breakthrough",
+  "bgmActs": [
+    "bgm_nbe_market_a.mp3"
+  ],
+  "durationSec": 556.51,
+  "gateReviews": {
+    "gateA": {
+      "round": 2,
+      "verdict": "PASS",
+      "score": 92,
+      "winner": "A",
+      "notes": "OBSIDIAN / Z-Depth Breakthrough / Top Massive Solid Banner ('BUILT TO JAM', minDeltaE=47.42, pillEdge=1.67, pillStd=3.47, leftTouch=0.0, rightTouch=0.0, 0 hard blockers on R2 vise-pinched sculptural highway slab)."
+    },
+    "gateS": {
+      "round": 2,
+      "verdict": "PASS",
+      "score": 95,
+      "notes": "1,744w mid-roll master + 2 standalone Shorts (94w/100w, seamless open-loop connectors, 0 promos), hooks 81/73/67, 0 craft errors/warnings, 0 ungrounded figures, 0 TTS hazards; fixed YPP phrasing, Cairns median precision, Katy/Braess split, and Puck pronunciationOverrides."
+    },
+    "gateB": {
+      "round": 2,
+      "verdict": "PASS",
+      "score": 96,
+      "rndVerdict": "PROMOTE",
+      "notes": "Visual-only R2 PASS (96/100, 0 auto-fails, 0 blockers): NetworkEquilibriumBoard.tsx promoted pre-dispatch to src/components/nbe/ + ep43_highway_barricade_cutout.png & ep43_traffic_signal_cutout.png hoisted to public/media/nbe/; InterchangeBottleneckDiorama Bright Studio 3D luma 216.38 / 214.50 (1 continuous 360f Ch05 sequence); sparseLowerHalfStills=[]."
+    }
+  },
+  "cloudRunId": "53276605414",
+  "outputs": {
+    "master16x9": {
+      "file": "Ep43_Master_16x9.mp4",
+      "durationSec": 556.51,
+      "sizeMiB": 593.47,
+      "lufs": -14.2,
+      "truePeak": -1.0,
+      "bgmActCount": 1,
+      "sha256": "0714c08b2a55c97d1bae5cdb9a9213691417124a295cacb5aaa7eb4c92b38d39"
+    },
+    "verticals": [
+      {
+        "file": "Ep43_Short1_9x16.mp4",
+        "durationSec": 34.11,
+        "sizeMiB": 24.71,
+        "lufs": -14.2,
+        "truePeak": -1.8,
+        "sha256": "d5aa56c475aa3f9ee97d6a8e4461a87bff29633ac95fa6ca6e08adadcf92ea91"
+      },
+      {
+        "file": "Ep43_Short2_9x16.mp4",
+        "durationSec": 35.31,
+        "sizeMiB": 27.03,
+        "lufs": -14.1,
+        "truePeak": -1.6,
+        "sha256": "5b2474705e5fb2cd1203020cdd4d6212a7a1a1103f9364959b02a19bb66986ab"
+      }
+    ]
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v5.4",
+    "startedUtc": "2027-01-02T07:40:00Z",
+    "dispatchedUtc": "2027-01-02T09:10:37Z",
+    "completedUtc": "2027-01-02T09:25:42Z",
+    "totalCycleMinutes": 105.7,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 105.7,
+    "preProdMinutes": 90.6,
+    "cloudRenderMinutes": 11.8,
+    "proofQaMinutes": 2.6,
+    "deltaVsPrevMinutes": -8.6,
+    "tempoMedianPct": null,
+    "lufs": -14.2,
+    "truePeak": -1.0,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 6.2,
+      "sec_research": 25.3,
+      "script_vo": 6.9,
+      "tsx": 18.8,
+      "stills_qa": 33.4,
+      "qa_handoff": 2.6,
+      "cloudRender": 11.8
+    },
+    "topBottleneck": "stills_qa (33.4m across Gate B R1 79->R2 96/100 3-worker fix batch) + sec_research/Gate A+S (25.3m across Track 3 primary academic/MTA dossier + R1->R2 Gate A & Gate S iterations) — pre-dispatch dropped -3.4m vs EP42 (90.6m vs 94.0m).",
+    "upgradeApplied": "Promoted NetworkEquilibriumBoard.tsx (Gate B R2 96/100 PROMOTE, 16:9 + native unscaled 760px compact='vertical') pre-dispatch to src/components/nbe/ + hoisted 2 highway/signal cutouts; shipped Bright Studio 3D InterchangeBottleneckDiorama (luma 214.50-216.38, single 360f 512px-shadow sequence); validated 9/9 Puck audio QA catching 4 diction slips pre-align and 0-leak public preflight."
+  }
+}
