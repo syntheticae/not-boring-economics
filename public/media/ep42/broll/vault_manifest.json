@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep42",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep42",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep42",
+  "assetName": "ep42_broll_vault.tar.gz",
+  "archiveBytes": 39177827,
+  "archiveSha256": "892f3b2908634a3df51c93d9dab105dbf3213ecf96a3bcb418e4ff0cd6633340",
+  "rawTotalBytes": 39194256,
+  "clipCount": 15,
+  "archivedUtc": "2027-01-02T07:31:14Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep42",
+  "files": [
+    {
+      "name": "broll_01_hands_cash.mp4",
+      "bytes": 2548675,
+      "sha256": "dd1a3d59c577adf63bf18b7b1755ebde4bb9d5b0915338a6eb5e780da1549841"
+    },
+    {
+      "name": "broll_02_one_dollar_bills.mp4",
+      "bytes": 4618274,
+      "sha256": "c69efc923ec129ec47e9d768feed4781c0d81f94506dc67254fd01560e0e1141"
+    },
+    {
+      "name": "broll_03_card_payment.mp4",
+      "bytes": 1751403,
+      "sha256": "e85dc9c22267bed8213ef77ab72c49563a3622c579ddcc2e735ae9a71551993c"
+    },
+    {
+      "name": "broll_04_warehouse_boxes.mp4",
+      "bytes": 2394475,
+      "sha256": "0574bcba4b2b3e8403c08774fa289c11aaec7dabc2f72df41d7f8ab5b0398d72"
+    },
+    {
+      "name": "broll_05_stacked_cartons.mp4",
+      "bytes": 1810054,
+      "sha256": "80a560fac32c327bf34b0e80b8cc0a3873a5eda9cd44140a84f856722eab4af4"
+    },
+    {
+      "name": "broll_06_freight_truck.mp4",
+      "bytes": 6776601,
+      "sha256": "08d6c35108bdf138897e8fd935d07f96f57c6f102b7542905c06bd73dbddc965"
+    },
+    {
+      "name": "broll_07_plane_wing_clouds.mp4",
+      "bytes": 1043944,
+      "sha256": "006b1aadeb00ede77ee9455d24591131244843e54279585a9b905efb03bd69ab"
+    },
+    {
+      "name": "broll_08_aerial_flight.mp4",
+      "bytes": 4415534,
+      "sha256": "69f8d303928d9b015216d55983aa07c75b3d2e4242cfbfc4c5f1ae53f04cecaa"
+    },
+    {
+      "name": "broll_09_daylight_sky.mp4",
+      "bytes": 503211,
+      "sha256": "c8ad7f2024d8b0a1836853e65c06f33b64aa17fd478505d37483d4dcab475fa8"
+    },
+    {
+      "name": "broll_10_us_capitol.mp4",
+      "bytes": 5787850,
+      "sha256": "2c0d748ef49e66d26ccdfc1b75883cba8be641956a9d0164e8c19ea584f2b959"
+    },
+    {
+      "name": "broll_11_desk_counting_cash.mp4",
+      "bytes": 2195049,
+      "sha256": "d3a268f1f63dd644291b8b2fdf368224e0da1d3750ec3580d1fea01fd9dbb484"
+    },
+    {
+      "name": "broll_12_cash_hand_count.mp4",
+      "bytes": 1422272,
+      "sha256": "7682a63f7ae5ed49b67cc21acab5247e139d8eeb6af12e1d850b97c6ec7e1cb5"
+    },
+    {
+      "name": "broll_13_airport_tarmac.mp4",
+      "bytes": 1055556,
+      "sha256": "7330fbd62f9808c3cc6e1e8e08138cd5b721d4d19414fc94553932d33d2c7d2a"
+    },
+    {
+      "name": "broll_14_jet_boarding.mp4",
+      "bytes": 1571131,
+      "sha256": "98e173ac070eed725a8fc8c5fc95fd55302f9fca6fdc1ffc6efcb7b37f86bd88"
+    },
+    {
+      "name": "broll_15_accounting_calc.mp4",
+      "bytes": 1300227,
+      "sha256": "2ca6113b83249ae44f5bd0c7ec34038bc63132b6db91f27eb25d54fb03ccd47e"
+    }
+  ]
+}

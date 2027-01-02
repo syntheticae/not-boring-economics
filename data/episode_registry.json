@@ -5611,6 +5611,24 @@
         },
         "topBottleneck": "stills_qa (35.0m due to 1 R1->R2 Gate B loop on ch01_02 cutout occlusion & ch02_02 lower-half void) + script_vo (28.2m due to 1 R1->R2 Gate S loop + 2 ear-caught Puck re-synths)",
         "upgradeApplied": "Parameterized shared SeigniorageFloorLedger.tsx Stage 1 bar labels + promoted ArbitrageLoopLedgerBoard.tsx + capped Ch05 3D shadow map at 512px/360f; pre-dispatch time dropped -8.0m vs EP41 (94.0m vs 102.0m)."
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 37.38,
+        "archiveMb": 37.36,
+        "clipCount": 15,
+        "releaseTag": "asset-vault-ep42",
+        "archiveSha256": "892f3b2908634a3df51c93d9dab105dbf3213ecf96a3bcb418e4ff0cd6633340",
+        "archivedUtc": "2027-01-02T07:31:14Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 19.33,
+        "archiveMb": 17.56,
+        "fileCount": 11,
+        "releaseTag": "asset-vault-ep42",
+        "archiveSha256": "b3c7e152ba86a5261eab68b8f532c3011b84f27d464a2d4b4f79ae960735f0b1",
+        "archivedUtc": "2027-01-02T07:31:17Z"
       }
     }
   ],

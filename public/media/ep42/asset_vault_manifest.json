@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep42",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep42",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep42",
+  "assetName": "ep42_assets_vault.tar.gz",
+  "archiveBytes": 18414588,
+  "archiveSha256": "b3c7e152ba86a5261eab68b8f532c3011b84f27d464a2d4b4f79ae960735f0b1",
+  "rawTotalBytes": 20273520,
+  "fileCount": 11,
+  "archivedUtc": "2027-01-02T07:31:17Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep42 --scope all",
+  "files": [
+    {
+      "path": "public/audio/ep42/full/ep42_ch01_vo.mp3",
+      "bytes": 2264109,
+      "sha256": "77f6af5351c1e47512fd27a5016edf5a65817b5cca9de9f1db112a21d8872009"
+    },
+    {
+      "path": "public/audio/ep42/full/ep42_ch02_vo.mp3",
+      "bytes": 2365485,
+      "sha256": "7cbad4ebfce92ff35758a5db3c88a878ee635c49d9bc83e06c41f157cdd99145"
+    },
+    {
+      "path": "public/audio/ep42/full/ep42_ch03_vo.mp3",
+      "bytes": 2304813,
+      "sha256": "29e5b6949c2d090f481dfa40c955bfb00ae40d5bcfe1e3d54ea7eb167978297c"
+    },
+    {
+      "path": "public/audio/ep42/full/ep42_ch04_vo.mp3",
+      "bytes": 2416173,
+      "sha256": "f77929c4aed1fcfd3bb84bd37ea084f682985f60c252b083be457cc93703dac8"
+    },
+    {
+      "path": "public/audio/ep42/full/ep42_ch05_vo.mp3",
+      "bytes": 2095917,
+      "sha256": "3927226109cb69474bbc8d298ea9f2da2ebff89f1d6acde9d5a165ba9a8bedbd"
+    },
+    {
+      "path": "public/audio/ep42/full/ep42_ch06_vo.mp3",
+      "bytes": 2395437,
+      "sha256": "24c5dc4ef70fd82d70d1f2f47d8ddde3f7a6e2cc5c48a067d23cbb44df108d11"
+    },
+    {
+      "path": "public/audio/ep42/full/ep42_ch07_vo.mp3",
+      "bytes": 2595885,
+      "sha256": "37904b6b9ba357a3716c6361944d022e0f2d0a7d8e68e9000e526a5f1ef4a17c"
+    },
+    {
+      "path": "public/audio/ep42/vertical/ep42_short1_vo.mp3",
+      "bytes": 1136685,
+      "sha256": "ca5b7724f9fe4a66ec8f6c5032f1f3f50d7807eee0d1a15de81f3ddbd266eee7"
+    },
+    {
+      "path": "public/audio/ep42/vertical/ep42_short2_vo.mp3",
+      "bytes": 1051437,
+      "sha256": "0c0f8b39357685b2cbd0fe4877f716086169eb375dc687c4b2529386b0f1de3c"
+    },
+    {
+      "path": "public/media/ep42/coin_box_cutout.png",
+      "bytes": 821135,
+      "sha256": "a4f6446a327be7eb25aa2094b36bd5df84cf416c6d97991b89bccc4d04f3c87a"
+    },
+    {
+      "path": "public/media/ep42/dollar_coin_cutout.png",
+      "bytes": 826444,
+      "sha256": "016edcec3e6eb6eeb5f273fe7397873ba75e37a1271142a23f3a6c3bf7a2fa81"
+    }
+  ]
+}
