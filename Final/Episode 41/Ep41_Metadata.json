@@ -1,0 +1,131 @@
+{
+  "episode": "ep41",
+  "title": "Airbnb Holds $10B+ Before Hosts Get Paid",
+  "pillar": "Company Forensics",
+  "evidenceTrack": "Track 1",
+  "ticker": "ABNB",
+  "thumbnailText": "BOOKING FLOAT",
+  "thumbnailFile": "Final/Episode 41/Ep41_Thumb_A.png",
+  "srtEnFile": "Final/Episode 41/Ep41_Master_16x9.en.srt",
+  "description": "Airbnb owns zero hotels, yet every spring its balance sheet swells past $10 billion in guest bookings paid weeks or months before hosts receive a dime after check-in. Auditing Airbnb's (ABNB) FY2025 SEC Form 10-K, Q2 and Q3 2026 Form 10-Qs, Payments Terms Section 3.9, and FY2025 10-K filings for Booking Holdings (BKNG), Expedia Group (EXPE), and Marriott International (MAR), we trace how peak customer funds hit $12.22 billion ($15.06 billion including unearned fees), how combined cash and customer-pool interest income surged from $13 million to $818 million before moderating to $705 million, why rivals lose their yield to debt service, and where rate cuts and Reserve Now, Pay Later push back against the float engine.\n\nDisclaimer: Educational economic and primary-source analysis only — never financial, tax, or investment advice.\n\nChapters:\n0:00 The Twelve Billion Dollar Balance Sheet Line\n1:20 How the Booking Float Builds Every Spring\n2:49 Section 3.9 and the Interest Rocket Ship\n4:11 Why Competitors Don't Keep Their Float Yield\n5:37 Inside the Zero-Hotel Cash Machine\n6:47 Where the Float Engine Hits Its Limits\n8:07 The Hidden Economics of Payment Timing\n\nPrimary Sources:\n- Airbnb Inc. (ABNB) FY2025 Form 10-K (Feb 12, 2026): https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/0001559720-26-000004-index.html\n- Airbnb Inc. (ABNB) Q2 2026 Form 10-Q ($12.22B customer funds peak, Aug 6, 2026): https://www.sec.gov/Archives/edgar/data/1559720/000155972026000027/0001559720-26-000027-index.html\n- Airbnb Inc. (ABNB) Q3 2026 Form 10-Q (9M 2026, RNPL & Senior Notes, Nov 5, 2026): https://www.sec.gov/Archives/edgar/data/1559720/000155972026000032/0001559720-26-000032-index.html\n- Booking Holdings Inc. (BKNG) FY2025 Form 10-K (Feb 18, 2026): https://www.sec.gov/Archives/edgar/data/1075531/000107553126000009/0001075531-26-000009-index.html\n- Expedia Group Inc. (EXPE) FY2025 Form 10-K (Feb 13, 2026): https://www.sec.gov/Archives/edgar/data/1324424/000132442426000008/0001324424-26-000008-index.html\n- Marriott International Inc. (MAR) FY2025 Form 10-K (Feb 10, 2026): https://www.sec.gov/Archives/edgar/data/1048286/000104828626000007/0001048286-26-000007-index.html\n- Airbnb Newsroom — About Us (9M+ listings, 5.5M+ hosts): https://news.airbnb.com/about-us\n- Airbnb Help — When you'll pay (~24h post check-in payout release): https://www.airbnb.com/help/article/92\n- Airbnb Payments Terms of Service (§3.9 Handling of Funds — interest retention): https://www.airbnb.com/help/article/2909",
+  "pinnedComment": "If you pay for a trip three months early and the platform keeps the interest until check-in, should that yield belong to the guest, the host, or the booking platform?",
+  "tags": [
+    "Not Boring Economics",
+    "Airbnb",
+    "ABNB",
+    "booking float",
+    "Airbnb business model",
+    "Airbnb 10-K",
+    "float economics",
+    "interest income",
+    "Booking vs Airbnb",
+    "Marriott vs Airbnb",
+    "asset light business",
+    "corporate finance"
+  ],
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep41Short1Vertical",
+      "role": "standalone_short",
+      "title": "How Airbnb Holds $12B Before Hosts Get Paid",
+      "description": "Every summer, Airbnb holds over $12.22 billion in guest booking cash before hosts receive payout 24 hours after check-in — and Payments Terms Section 3.9 lets Airbnb keep the investment interest earned along the way (ABNB Q2 2026 SEC Form 10-Q).\n\nDisclaimer: Educational economic and primary-source analysis only — never financial, tax, or investment advice."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep41Short2Vertical",
+      "role": "standalone_short",
+      "title": "How Zero-Hotel Airbnb Beats Marriott on Cash",
+      "description": "Airbnb owns zero hotels and spent just $33 million on FY2025 CapEx — yet generated $4.61 billion in free cash flow, 77% more than Marriott's $2.61 billion despite Marriott franchising nearly 10,000 hotels (ABNB & MAR FY2025 SEC Form 10-Ks).\n\nDisclaimer: Educational economic and primary-source analysis only — never financial, tax, or investment advice."
+    }
+  ],
+  "openingArchetype": "Form10KLineAuditSlam",
+  "thumbnailArchetype": "SurrealMaterialTransform",
+  "bgPalette": "WARM_CREAM",
+  "layoutGeometry": "Diagonal Close-Up",
+  "bgmActs": [
+    "bgm_nbe_forensic_a.mp3"
+  ],
+  "durationSec": 569.31,
+  "gateReviews": {
+    "gateA": {
+      "round": 1,
+      "verdict": "PASS",
+      "score": 91,
+      "winner": "A",
+      "notes": "WARM_CREAM / Diagonal Close-Up / Side Asymmetric Print Stack ('BOOKING FLOAT', minDeltaE=65.58, pillEdge=1.23, pillStd=1.97, edgeEnergy160=19.65, 0 hard blockers on R1)."
+    },
+    "gateS": {
+      "round": 2,
+      "verdict": "PASS",
+      "score": 94,
+      "notes": "1,785w mid-roll master + 2 standalone Shorts (95w/92w), 0 craft errors/warnings, 0 ungrounded figures, 0 TTS hazards, combined corp+customer interest pool & Marriott franchisor pass-through context cleanly verified."
+    },
+    "gateB": {
+      "round": 2,
+      "verdict": "PASS",
+      "score": 95,
+      "rndVerdict": "PROMOTE",
+      "notes": "Visual-only R2 PASS (95/100, 0 auto-fails, 0 blockers): EscrowFloatCalendarBoard & BookingEscrowVaultDiorama promoted pre-dispatch to src/components/nbe/ + 2 cutouts hoisted to public/media/nbe/; luma 209.29-210.30 in 1 continuous 395f B1 sequence; sparseLowerHalfStills=[]."
+    }
+  },
+  "cloudRunId": "53247423447",
+  "outputs": {
+    "master16x9": {
+      "file": "Ep41_Master_16x9.mp4",
+      "durationSec": 569.31,
+      "sizeMiB": 612.06,
+      "lufs": -14.2,
+      "truePeak": -1.5,
+      "bgmActCount": 1,
+      "sha256": "7a5548ed732a1f6bb498f4dcce645e2044a99996887b347fd0aed6855cf93a72"
+    },
+    "verticals": [
+      {
+        "file": "Ep41_Short1_9x16.mp4",
+        "durationSec": 34.51,
+        "sizeMiB": 26.36,
+        "lufs": -14.3,
+        "truePeak": -1.6,
+        "sha256": "9cc59f0cf84f3e31629a9b02a36d6f0bee93090b936627912fe45197e3b8e62f"
+      },
+      {
+        "file": "Ep41_Short2_9x16.mp4",
+        "durationSec": 32.71,
+        "sizeMiB": 24.41,
+        "lufs": -14.2,
+        "truePeak": -1.7,
+        "sha256": "f68d8dba85605b399e21dfcb67be12200d5b46f1385a040089d6447d2b178557"
+      }
+    ]
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v5.4",
+    "startedUtc": "2027-01-02T02:38:25Z",
+    "dispatchedUtc": "2027-01-02T04:20:25Z",
+    "completedUtc": "2027-01-02T04:37:27Z",
+    "totalCycleMinutes": 119.0,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 119.0,
+    "preProdMinutes": 102.0,
+    "cloudRenderMinutes": 15.3,
+    "proofQaMinutes": 1.3,
+    "deltaVsPrevMinutes": -15.4,
+    "tempoMedianPct": null,
+    "lufs": -14.2,
+    "truePeak": -1.5,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 2.0,
+      "sec_research": 12.7,
+      "script_vo": 31.0,
+      "tsx": 20.0,
+      "stills_qa": 36.3,
+      "qa_handoff": 1.3,
+      "cloudRender": 15.3
+    },
+    "topBottleneck": "stills_qa (36.3m incl. pre-Gate-B B1 diorama luma sequence realignment + Gate B R1 88->R2 95/100 single bottom-clearance fix + pre-dispatch promote) & script_vo (31.0m incl. Gate S R1 75->R2 94/100 + 4-wide Puck TTS + 3 targeted diction re-synths); cut pre-dispatch -12.0m vs EP40 (102.0m vs 114.0m).",
+    "upgradeApplied": "Promoted EscrowFloatCalendarBoard.tsx (Gate B R2 95/100 PROMOTE, strict 3-color Ink/Cream/Red NbeSurfaceContext 16:9 + native unscaled 760px compact='vertical' >=15px portrait mode) and BookingEscrowVaultDiorama.tsx (Bright Studio 3D, luma 209.29-210.30, 1 continuous 395f B1 sequence) pre-dispatch to src/components/nbe/ + hoisted key_lockbox & booking_calendar cutouts to public/media/nbe/; parameterized hardcoded prior-episode audit tags in shared FloatYieldLedgerBoard.tsx (auditFileTag prop) & MarketplaceFloatSiphonCard.tsx (filingTag); cleared Gate A R1 PASS (91/100, WARM_CREAM / Diagonal Close-Up 'BOOKING FLOAT')."
+  }
+}
