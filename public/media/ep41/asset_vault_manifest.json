@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep41",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep41",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep41",
+  "assetName": "ep41_assets_vault.tar.gz",
+  "archiveBytes": 18845333,
+  "archiveSha256": "3b8e07234dbf016783484e5ecb544d6c236f1679b63ab8c55977ea42f2865ae4",
+  "rawTotalBytes": 20842427,
+  "fileCount": 11,
+  "archivedUtc": "2027-01-02T04:38:07Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep41 --scope all",
+  "files": [
+    {
+      "path": "public/audio/ep41/full/ep41_ch01_vo.mp3",
+      "bytes": 2515245,
+      "sha256": "1a6e0382e1789d2b34c5b41179849479d1762c5595effe961aac3766e21eec11"
+    },
+    {
+      "path": "public/audio/ep41/full/ep41_ch02_vo.mp3",
+      "bytes": 2804781,
+      "sha256": "bc13b066971a547221716097556170693fedd3bf701ab44ace9bdd9eca779cc8"
+    },
+    {
+      "path": "public/audio/ep41/full/ep41_ch03_vo.mp3",
+      "bytes": 2606637,
+      "sha256": "19b21c08d0441eb263edda27be6bd4c8650e9d4ffd332580d4ec7cd88ca8111f"
+    },
+    {
+      "path": "public/audio/ep41/full/ep41_ch04_vo.mp3",
+      "bytes": 2696493,
+      "sha256": "e43a6845b579d79268b4ae3a05dda90e12ce3678e57af7fd7ef61eb6eb6b1d6b"
+    },
+    {
+      "path": "public/audio/ep41/full/ep41_ch05_vo.mp3",
+      "bytes": 2225709,
+      "sha256": "6f7bf9f0876bb8ffc2ebe8e5964285323240271d08f295e1251540462d46b8d8"
+    },
+    {
+      "path": "public/audio/ep41/full/ep41_ch06_vo.mp3",
+      "bytes": 2516013,
+      "sha256": "6f39be445cf21e0c9595cbee43e431351d375ca1419e2156392f3e9a2c9d9638"
+    },
+    {
+      "path": "public/audio/ep41/full/ep41_ch07_vo.mp3",
+      "bytes": 2524461,
+      "sha256": "1b4065f0d7a136efe5173328aa3f6cc039ffaec975774d12c6df04d8333a41ec"
+    },
+    {
+      "path": "public/audio/ep41/vertical/ep41_short1_vo.mp3",
+      "bytes": 1079853,
+      "sha256": "e3040ba3e955bb7c059513eabb9c58a2f9541f9d81b0c6055366945ee9f325cc"
+    },
+    {
+      "path": "public/audio/ep41/vertical/ep41_short2_vo.mp3",
+      "bytes": 1020717,
+      "sha256": "98d1174dc9c8f1db1995b8eaafab2eaac66fb4d7b9bf211f9af51d4589e915d1"
+    },
+    {
+      "path": "public/media/ep41/booking_calendar_cutout.png",
+      "bytes": 564764,
+      "sha256": "bc1a2a6207ba677cf063dc22b2e4879ac046cc73408b6230c33bdbdc4ad5ccce"
+    },
+    {
+      "path": "public/media/ep41/key_lockbox_cutout.png",
+      "bytes": 287754,
+      "sha256": "a4b929158ed041deb97dd6c6cd7a6b0ffccdd8cbc9cafe9ae8a47fc01eb9b176"
+    }
+  ]
+}

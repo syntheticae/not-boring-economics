@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "episode": "ep41",
+  "repo": "syntheticae/not-boring-economics",
+  "releaseTag": "asset-vault-ep41",
+  "releaseUrl": "https://github.com/syntheticae/not-boring-economics/releases/tag/asset-vault-ep41",
+  "assetName": "ep41_broll_vault.tar.gz",
+  "archiveBytes": 37733038,
+  "archiveSha256": "8da19fd1608cb8ff4c17088dacf6511d0bc4bd38750a44fad1c568e51f985d3d",
+  "rawTotalBytes": 37746718,
+  "clipCount": 16,
+  "archivedUtc": "2027-01-02T04:38:05Z",
+  "restoreCommand": "python3 scripts/archive_episode_media.py restore --episode ep41",
+  "files": [
+    {
+      "name": "01_white_villa_daylight.mp4",
+      "bytes": 2000426,
+      "sha256": "beb5957586e7974c37c8564e2c4c1d7f0126e1d56007b4114d3a5076e025f339"
+    },
+    {
+      "name": "02_courtyard_villa_pool.mp4",
+      "bytes": 5535216,
+      "sha256": "ec5da94911d0b57eb1278bd224d2a5a87ba9dbc4f4cb4191d8ffeb58cccb5e50"
+    },
+    {
+      "name": "03_coastal_cliff_villas.mp4",
+      "bytes": 1921418,
+      "sha256": "45c43dfdab2d55dec498ae9fd5086ecc15801da8875f7f9cc08be3e9ae388b4f"
+    },
+    {
+      "name": "04_resort_pool_umbrellas.mp4",
+      "bytes": 2341623,
+      "sha256": "628b4b8a4d49cc96b9be26cdf8930db9f89908444e540a843df4ac3b069770e5"
+    },
+    {
+      "name": "05_aerial_beach_peninsula.mp4",
+      "bytes": 1348144,
+      "sha256": "ced2226ba1730c5e731c462d1029bd6b3df2e9c690f9a99132f3bf628c204830"
+    },
+    {
+      "name": "06_beachfront_hotel_strip.mp4",
+      "bytes": 2171125,
+      "sha256": "50d1ddb544ce8fb4b5ce3cc94b0689ee5df9c478d5bb50b92d9d13daeff7808d"
+    },
+    {
+      "name": "07_patio_laptop_booking.mp4",
+      "bytes": 1473865,
+      "sha256": "fb7204d0ef1ac282206defe320347f76786c308300262fabe3e4cf9f0e6c237d"
+    },
+    {
+      "name": "08_bright_home_office.mp4",
+      "bytes": 926406,
+      "sha256": "650560e681e5fd5b95f8e7df236953afb9c762fd656aa1c550f539539d5b2690"
+    },
+    {
+      "name": "09_modern_apartment_facade.mp4",
+      "bytes": 4251476,
+      "sha256": "77f45cdc45abcae255ef1a1aaf1daeccc8e25dcb1fae78c60b09eb61e19d0cf0"
+    },
+    {
+      "name": "10_urban_facade_sky_pan.mp4",
+      "bytes": 1734148,
+      "sha256": "84f3d51570cfb94a46ee974fb81ee7d4a89389ad6ee6c9b95976b728e4dc510d"
+    },
+    {
+      "name": "11_aerial_apartment_blocks.mp4",
+      "bytes": 4063632,
+      "sha256": "ac693da0a7b5e78e268fdd6ef3ed4d651f6587bba27041aff13439b1c20b763b"
+    },
+    {
+      "name": "12_aerial_city_rooftops.mp4",
+      "bytes": 4545386,
+      "sha256": "667a67165090feeeb7a1d9e895efc49f60a16d7c5f9406f00d21d596b944541d"
+    },
+    {
+      "name": "13_keyboard_checkout_hands.mp4",
+      "bytes": 1281608,
+      "sha256": "aefe124a0dea0e46fdb71a7b38ecba5332794d9bfd7cee6a258d6ff2111de43c"
+    },
+    {
+      "name": "14_reading_terms_daylight.mp4",
+      "bytes": 878352,
+      "sha256": "34d65feb8f0abebf2d60f2136f58f62fb8146b04bea4fd4613db0997e7d00c5b"
+    },
+    {
+      "name": "15_filing_archive_folders.mp4",
+      "bytes": 1150921,
+      "sha256": "6fa24db2f407ad60322ed2621de9bbd69460a4a24745f92409a055a4c8fcae99"
+    },
+    {
+      "name": "16_sunlit_library_corridor.mp4",
+      "bytes": 2122972,
+      "sha256": "9e7c1bdc8a1cf17037bf6aaab5d52f9c1e93a792448a5cc1d81d5cf7ac4dcfc3"
+    }
+  ]
+}

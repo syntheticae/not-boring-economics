@@ -5475,6 +5475,24 @@
         },
         "topBottleneck": "stills_qa (36.3m incl. pre-Gate-B B1 diorama luma sequence realignment + Gate B R1 88->R2 95/100 single bottom-clearance fix + pre-dispatch promote) & script_vo (31.0m incl. Gate S R1 75->R2 94/100 + 4-wide Puck TTS + 3 targeted diction re-synths); cut pre-dispatch -12.0m vs EP40 (102.0m vs 114.0m).",
         "upgradeApplied": "Promoted EscrowFloatCalendarBoard.tsx (Gate B R2 95/100 PROMOTE, strict 3-color Ink/Cream/Red NbeSurfaceContext 16:9 + native unscaled 760px compact='vertical' >=15px portrait mode) and BookingEscrowVaultDiorama.tsx (Bright Studio 3D, luma 209.29-210.30, 1 continuous 395f B1 sequence) pre-dispatch to src/components/nbe/ + hoisted key_lockbox & booking_calendar cutouts to public/media/nbe/; parameterized hardcoded prior-episode audit tags in shared FloatYieldLedgerBoard.tsx (auditFileTag prop) & MarketplaceFloatSiphonCard.tsx (filingTag); cleared Gate A R1 PASS (91/100, WARM_CREAM / Diagonal Close-Up 'BOOKING FLOAT')."
+      },
+      "mediaArchive": {
+        "status": "archived",
+        "totalMb": 36.0,
+        "archiveMb": 35.99,
+        "clipCount": 16,
+        "releaseTag": "asset-vault-ep41",
+        "archiveSha256": "8da19fd1608cb8ff4c17088dacf6511d0bc4bd38750a44fad1c568e51f985d3d",
+        "archivedUtc": "2027-01-02T04:38:05Z"
+      },
+      "assetArchive": {
+        "status": "archived",
+        "totalMb": 19.88,
+        "archiveMb": 17.97,
+        "fileCount": 11,
+        "releaseTag": "asset-vault-ep41",
+        "archiveSha256": "3b8e07234dbf016783484e5ecb544d6c236f1679b63ab8c55977ea42f2865ae4",
+        "archivedUtc": "2027-01-02T04:38:07Z"
       }
     }
   ],
