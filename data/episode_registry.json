@@ -5767,7 +5767,124 @@
         "archiveSha256": "04121da52e1f8ef2e12a6a40ae9c546b0ecd2f6ce5109a99f7e1ef52d792b323",
         "archivedUtc": "2027-01-02T09:26:08Z"
       }
+    },
+    {
+      "id": "ep44",
+      "status": "completed",
+      "title": "Why Oracle Borrowed $135B to Rent GPUs",
+      "evidenceTrack": "Track 1",
+      "primaryFiling": "ORCL FY26 Form 10-K (2026-05-31, 0001193125-26-277521) & Q2 FY27 Form 10-Q (2026-11-30, 0001193125-26-497485)",
+      "pillar": "Company Forensics",
+      "ticker": "ORCL",
+      "thumbnailFile": "Ep44_Thumb_A.png",
+      "openingArchetype": "PhysicalObjectTearDown",
+      "thumbnailArchetype": "EditorialFlatLayForensics",
+      "bgPalette": "EMERALD",
+      "layoutGeometry": "Asymmetric Split",
+      "bgmActs": [
+        "bgm_nbe_forensic_a.mp3"
+      ],
+      "subtitleLanguages": [
+        "en"
+      ],
+      "cloudRunId": "53302772728",
+      "distinctiveEntities": [
+        "Oracle Corp (ORCL)",
+        "Oracle Cloud Infrastructure (OCI)",
+        "Cerner",
+        "Microsoft (MSFT)",
+        "Amazon (AMZN)",
+        "Salesforce (CRM)",
+        "Remaining Performance Obligations (RPO)"
+      ],
+      "durationSec16x9": 544.81,
+      "verticalPack": {
+        "files": [
+          "Ep44_Short1_9x16.mp4",
+          "Ep44_Short2_9x16.mp4"
+        ],
+        "durationsSec": [
+          37.51,
+          34.01
+        ],
+        "metrics": {
+          "lufs": [
+            -14.3,
+            -14.2
+          ],
+          "truePeak": [
+            -1.6,
+            -1.8
+          ],
+          "brollCoverageAvg": 38.88
+        }
+      },
+      "gateReviews": {
+        "gateA": {
+          "round": 2,
+          "verdict": "PASS",
+          "score": 91,
+          "winner": "B",
+          "notes": "EMERALD / Asymmetric Split / Diegetic Stamped ('CLOUD MORTGAGE', minDeltaE=34.79 vs EP42 and 41.47 vs EP43, pillEdge=3.68, pillStd=6.79, 0 hard blockers on R2 uncut dual-fan GPU bound by crimson notary ribbon & bank wax seal onto cream deed)."
+        },
+        "gateS": {
+          "round": 2,
+          "verdict": "PASS",
+          "score": 94,
+          "notes": "1,693w mid-roll master + 2 standalone Shorts (94w/96w, 2 pauses each, open grammatical loop endings, 0 promo outros), hooks 72/67/68, 0 strict craft errors, 0 TTS hazards, 0 ungrounded figures; fixed buyback FY18-22 scope, 15-19yr lease precision, FY26+6M27 equity chronology, MSFT no-new-debt scope, and AMZN 9M26 dating."
+        },
+        "gateB": {
+          "round": 2,
+          "verdict": "PASS",
+          "score": 95,
+          "rndVerdict": "PROMOTE",
+          "notes": "Visual-only R2 PASS (95/100, 0 auto-fails, 0 blockers): CapexBacklogBridgeBoard.tsx and CloudMortgageRackDiorama.tsx promoted pre-dispatch to src/components/nbe/ + 3 custom cutouts hoisted to public/media/nbe/; Bright Studio 3D luma 210.10 / 209.14 (single continuous 360f Ch05 sequence); sparseLowerHalfStills=[]; upgraded EvidenceHighlightCard red highlight underline studio-wide."
+        }
+      },
+      "metrics": {
+        "lufs16x9": -14.2,
+        "truePeak16x9": -1.5,
+        "bgmActCount": 1,
+        "brollCoverage16x9": 27.56,
+        "dioramaLumaMin": 209.14
+      },
+      "innovationBet": {
+        "name": "CapexBacklogBridgeBoard",
+        "file": "src/components/nbe/CapexBacklogBridgeBoard.tsx",
+        "verdict": "PROMOTE",
+        "score": 95,
+        "fit": "Reusable NbeSurfaceContext-aware 16:9 + native unscaled 760px compact='vertical' (>=15px labels) upfront CapEx-vs-OCF cash chasm, duration-mismatch bridge, and balance-sheet stress ledger."
+      },
+      "productionTiming": {
+        "track": "16:9+9:16 Unified",
+        "pipelineVersion": "v5.4",
+        "startedUtc": "2027-01-02T11:22:01Z",
+        "dispatchedUtc": "2027-01-02T13:18:02Z",
+        "completedUtc": "2027-01-02T13:33:10Z",
+        "totalCycleMinutes": 131.2,
+        "pausedMinutes": 0.0,
+        "activeCycleMinutes": 131.2,
+        "preProdMinutes": 116.0,
+        "cloudRenderMinutes": 13.3,
+        "proofQaMinutes": 1.4,
+        "deltaVsPrevMinutes": 25.5,
+        "tempoMedianPct": null,
+        "lufs": -14.2,
+        "truePeak": -1.5,
+        "phaseBreakdownMinutes": {
+          "bootstrap": 0.0,
+          "topic_scout": 3.9,
+          "sec_research": 14.2,
+          "script_vo": 38.2,
+          "tsx": 20.1,
+          "stills_qa": 39.6,
+          "qa_handoff": 1.4,
+          "cloudRender": 13.3
+        },
+        "topBottleneck": "stills_qa (39.6m across pre-Gate-B polish + Gate B R1 82->R2 95/100 fix batch) + script_vo (38.2m across Gate S R1 78->R2 94/100 scope fixes and 4-track Puck WPM re-synth after verbose dollar overrides slowed raw TTS).",
+        "upgradeApplied": "Promoted CapexBacklogBridgeBoard.tsx & CloudMortgageRackDiorama.tsx (Gate B R2 95/100 PROMOTE) pre-dispatch to src/components/nbe/ + hoisted 3 custom cutouts to public/media/nbe/; upgraded EvidenceHighlightCard.tsx red highlight with crisp #D7261E bottom pen underline studio-wide; proved lean acronym-only pronunciationOverrides cut Puck TTS slowdowns."
+      }
     }
   ],
-  "updatedUtc": "2027-01-02T09:25:42Z"
+  "updatedUtc": "2027-01-02T13:33:10Z"
 }

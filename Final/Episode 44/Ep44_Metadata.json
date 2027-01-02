@@ -1,0 +1,134 @@
+{
+  "episode": "ep44",
+  "title": "Why Oracle Borrowed $135B to Rent GPUs",
+  "pillar": "Company Forensics",
+  "evidenceTrack": "Track 1",
+  "ticker": "ORCL",
+  "thumbnailText": "CLOUD MORTGAGE",
+  "thumbnailFile": "Final/Episode 44/Ep44_Thumb_A.png",
+  "srtEnFile": "Final/Episode 44/Ep44_Master_16x9.en.srt",
+  "description": "Oracle turned a 49-year-old asset-light database franchise into big tech's most leveraged AI infrastructure landlord. Auditing Oracle's FY2026 Form 10-K (ended May 31, 2026) and Q2 FY2027 Form 10-Q (ended November 30, 2026) alongside peer filings from Microsoft, Amazon, and Salesforce, we trace how $11.8B of positive FY24 free cash flow flipped to -$43.2B trailing 12-month free cash flow as half-year cash capital spending hit $59.3B (143.2% of total revenue). We examine Oracle's $134.85B in reported notes payable and borrowings, $53.0B in on-balance-sheet operating and finance leases, $263.0B in off-balance-sheet not-yet-commenced 15-to-19-year data center leases, $638B in signed remaining performance obligations (only 15% converting within 12 months), a 9-month bond yield jump up to 8.65%, a $15.7B equipment-backed supplier credit agreement, and a sudden $34.7B equity-issuance U-turn after $103.9B in FY18-FY22 stock buybacks.\n\nDisclaimer: Educational corporate accounting, balance-sheet forensics, and primary SEC EDGAR filing analysis only — never financial, tax, legal, or investment advice.\n\nChapters:\n0:00 The $135 Billion Cloud Mortgage\n1:19 How an Asset-Light Giant Lost Its Cushion\n2:43 The $638 Billion Backlog and the Cash Chasm\n4:03 When the Bond Market Priced the Risk\n5:26 Inside the Cloud Mortgage Machine\n6:34 How Big Tech Rivals Play Without a Mortgage\n7:49 The Hidden Cost of Becoming a Utility\n\nPrimary SEC EDGAR Sources:\n- Oracle Corp (ORCL) FY2026 Form 10-K (Period Ended May 31, 2026; Accession 0001193125-26-277521): https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/0001193125-26-277521-index.html\n- Oracle Corp (ORCL) Q2 FY2027 Form 10-Q (Period Ended Nov 30, 2026; Accession 0001193125-26-497485): https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/0001193125-26-497485-index.html\n- Oracle Corp (ORCL) FY2025 Form 10-K (Period Ended May 31, 2025; Accession 0000950170-25-087926): https://www.sec.gov/Archives/edgar/data/1341439/000095017025087926/0000950170-25-087926-index.html\n- Oracle Corp (ORCL) FY2023 Form 10-K (Period Ended May 31, 2023; Accession 0000950170-23-028914): https://www.sec.gov/Archives/edgar/data/1341439/000095017023028914/0000950170-23-028914-index.html\n- Oracle Corp (ORCL) FY2020 Form 10-K (Period Ended May 31, 2020; Accession 0001564590-20-030125): https://www.sec.gov/Archives/edgar/data/1341439/000156459020030125/0001564590-20-030125-index.html\n- Microsoft Corp (MSFT) FY2026 Form 10-K (Period Ended June 30, 2026; Accession 0001193125-26-323660): https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/0001193125-26-323660-index.html\n- Amazon.com Inc (AMZN) FY2025 Form 10-K (Period Ended Dec 31, 2025; Accession 0001018724-26-000004): https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/0001018724-26-000004-index.html\n- Amazon.com Inc (AMZN) Q3 2026 Form 10-Q (Period Ended Sep 30, 2026; Accession 0001018724-26-000040): https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.html\n- Salesforce Inc (CRM) FY2026 Form 10-K (Period Ended Jan 31, 2026; Accession 0001108524-26-000060): https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/0001108524-26-000060-index.html",
+  "pinnedComment": "If Oracle locked into 15-to-19-year data center leases and $135B of debt to chase a $638B cloud backlog on 6-year GPUs, is this the boldest infrastructure land-grab in tech history or the riskiest duration mismatch on a public balance sheet?",
+  "tags": [
+    "Not Boring Economics",
+    "Oracle",
+    "ORCL",
+    "Oracle Cloud Infrastructure",
+    "Oracle debt",
+    "AI data center economics",
+    "cloud CapEx",
+    "Remaining Performance Obligations",
+    "RPO backlog",
+    "free cash flow",
+    "corporate bond yields",
+    "GPU cloud rental",
+    "SEC 10-K forensics",
+    "Microsoft vs Oracle",
+    "off balance sheet leases"
+  ],
+  "verticals": [
+    {
+      "id": "short1",
+      "compId": "Ep44Short1Vertical",
+      "role": "standalone_short",
+      "title": "Why Oracle Borrowed $135B to Rent GPUs",
+      "description": "Auditing Oracle's Q2 FY2027 Form 10-Q (ended Nov 30, 2026): reported notes payable reached $134.85B, half-year cash capital spending surged to $59.32B (143.2% of revenue), trailing 12-month free cash flow plunged to -$43.2B, and off-balance-sheet not-yet-commenced data center leases reached $263.0B across 15-to-19-year terms while servers depreciate over 6 years.\n\nDisclaimer: Educational corporate accounting and SEC filing analysis only — never financial or investment advice."
+    },
+    {
+      "id": "short2",
+      "compId": "Ep44Short2Vertical",
+      "role": "standalone_short",
+      "title": "Why a $638B Backlog Still Forced Oracle to Sell Stock",
+      "description": "Oracle unveiled a $638B remaining performance obligations (RPO) backlog in its FY2026 10-K and Q2 FY2027 10-Q — yet only 15% converts within 12 months. As cash CapEx drained liquidity, Oracle's Nov 2026 long bonds priced up to 8.65%, stock buybacks dropped to $0 in 6M FY27, and Oracle issued $34.74B in preferred and common equity across FY26 and 6M FY27.\n\nDisclaimer: Educational corporate accounting and SEC filing analysis only — never financial or investment advice."
+    }
+  ],
+  "openingArchetype": "PhysicalObjectTearDown",
+  "thumbnailArchetype": "EditorialFlatLayForensics",
+  "bgPalette": "EMERALD",
+  "layoutGeometry": "Asymmetric Split",
+  "bgmActs": [
+    "bgm_nbe_forensic_a.mp3"
+  ],
+  "durationSec": 544.81,
+  "gateReviews": {
+    "gateA": {
+      "round": 2,
+      "verdict": "PASS",
+      "score": 91,
+      "winner": "B",
+      "notes": "EMERALD / Asymmetric Split / Diegetic Stamped ('CLOUD MORTGAGE', minDeltaE=34.79 vs EP42 and 41.47 vs EP43, pillEdge=3.68, pillStd=6.79, 0 hard blockers on R2 uncut dual-fan GPU bound by crimson notary ribbon & bank wax seal onto cream deed)."
+    },
+    "gateS": {
+      "round": 2,
+      "verdict": "PASS",
+      "score": 94,
+      "notes": "1,693w mid-roll master + 2 standalone Shorts (94w/96w, 2 pauses each, open grammatical loop endings, 0 promo outros), hooks 72/67/68, 0 strict craft errors, 0 TTS hazards, 0 ungrounded figures; fixed buyback FY18-22 scope, 15-19yr lease precision, FY26+6M27 equity chronology, MSFT no-new-debt scope, and AMZN 9M26 dating."
+    },
+    "gateB": {
+      "round": 2,
+      "verdict": "PASS",
+      "score": 95,
+      "rndVerdict": "PROMOTE",
+      "notes": "Visual-only R2 PASS (95/100, 0 auto-fails, 0 blockers): CapexBacklogBridgeBoard.tsx and CloudMortgageRackDiorama.tsx promoted pre-dispatch to src/components/nbe/ + 3 custom cutouts hoisted to public/media/nbe/; Bright Studio 3D luma 210.10 / 209.14 (single continuous 360f Ch05 sequence); sparseLowerHalfStills=[]; upgraded EvidenceHighlightCard red highlight underline studio-wide."
+    }
+  },
+  "cloudRunId": "53302772728",
+  "outputs": {
+    "master16x9": {
+      "file": "Ep44_Master_16x9.mp4",
+      "durationSec": 544.81,
+      "sizeMiB": 507.53,
+      "lufs": -14.2,
+      "truePeak": -1.5,
+      "bgmActCount": 1,
+      "sha256": "8f865aebfff2619b3be76b1269b5037f951211ae0a437935c3c42d1c98d90900"
+    },
+    "verticals": [
+      {
+        "file": "Ep44_Short1_9x16.mp4",
+        "durationSec": 37.51,
+        "sizeMiB": 23.74,
+        "lufs": -14.3,
+        "truePeak": -1.6,
+        "sha256": "7a2baf6b44fb9130ed4d91c3b9d68bbcde471c57ce8ab8e37619a4c754269c7b"
+      },
+      {
+        "file": "Ep44_Short2_9x16.mp4",
+        "durationSec": 34.01,
+        "sizeMiB": 20.38,
+        "lufs": -14.2,
+        "truePeak": -1.8,
+        "sha256": "d0b0b4535b2af55df3ee67ce697eb53928812e3087753f44000ffacd6910deb2"
+      }
+    ]
+  },
+  "productionTiming": {
+    "track": "16:9+9:16 Unified",
+    "pipelineVersion": "v5.4",
+    "startedUtc": "2027-01-02T11:22:01Z",
+    "dispatchedUtc": "2027-01-02T13:18:02Z",
+    "completedUtc": "2027-01-02T13:33:10Z",
+    "totalCycleMinutes": 131.2,
+    "pausedMinutes": 0.0,
+    "activeCycleMinutes": 131.2,
+    "preProdMinutes": 116.0,
+    "cloudRenderMinutes": 13.3,
+    "proofQaMinutes": 1.4,
+    "deltaVsPrevMinutes": 25.5,
+    "tempoMedianPct": null,
+    "lufs": -14.2,
+    "truePeak": -1.5,
+    "phaseBreakdownMinutes": {
+      "bootstrap": 0.0,
+      "topic_scout": 3.9,
+      "sec_research": 14.2,
+      "script_vo": 38.2,
+      "tsx": 20.1,
+      "stills_qa": 39.6,
+      "qa_handoff": 1.4,
+      "cloudRender": 13.3
+    },
+    "topBottleneck": "stills_qa (39.6m across pre-Gate-B polish + Gate B R1 82->R2 95/100 fix batch) + script_vo (38.2m across Gate S R1 78->R2 94/100 scope fixes and 4-track Puck WPM re-synth after verbose dollar overrides slowed raw TTS).",
+    "upgradeApplied": "Promoted CapexBacklogBridgeBoard.tsx & CloudMortgageRackDiorama.tsx (Gate B R2 95/100 PROMOTE) pre-dispatch to src/components/nbe/ + hoisted 3 custom cutouts to public/media/nbe/; upgraded EvidenceHighlightCard.tsx red highlight with crisp #D7261E bottom pen underline studio-wide; proved lean acronym-only pronunciationOverrides cut Puck TTS slowdowns."
+  }
+}
